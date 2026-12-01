@@ -497,7 +497,7 @@ function renderSummary(){
   '<p class="small">Selected: '+(state.selected.size? [...state.selected].map(id=>{const l=leafById(id); return l?l.code:'';}).join(', ') : 'none')+' \u2022 Mode: '+state.mode+' \u2022 Order: '+state.order+'</p>'+
   (warnings.length?'<div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:10px;margin:10px 0">'+warnings.map(w=>'<div>\u26a0\ufe0f '+esc(w)+'</div>').join('')+'</div>':'')+
   allocHtml+replayHtml+
-  '<div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn" id="startBtn" type="button" '+(total===0||!Number.isInteger(requested)||requested<=0||requested>total?'disabled':'')+'>Start test ('+(requested||0)+' questions)</button><button class="btn secondary" id="useAllBtn" type="button">Use all eligible ('+total+')</button></div>';
+  '<p class="muted small">Start test creates a fresh attempt from this selection. To continue an unfinished attempt, use Resume test. The exam timer continues while you are away.</p><div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn" id="startBtn" type="button" '+(total===0||!Number.isInteger(requested)||requested<=0||requested>total?'disabled':'')+'>Start test ('+(requested||0)+' questions)</button><button class="btn secondary" id="useAllBtn" type="button">Use all eligible ('+total+')</button></div>';
   const startBtn=el.querySelector('#startBtn'); if(startBtn) startBtn.addEventListener('click',()=>{ startTest(false); });
   const useAll=el.querySelector('#useAllBtn'); if(useAll) useAll.addEventListener('click',()=>{ state.countMode='all'; renderConfig(); renderSummary(); });
   const replayBtn=el.querySelector('#replayBtn'); if(replayBtn) replayBtn.addEventListener('click',()=>{ startTest(true); });
@@ -508,19 +508,35 @@ function buildReplayQuestions(){
   pool.forEach((row,i)=>{ const prompt=originalPrompt(leaf,row); const opts=row[6].slice(); const correct=row[7]; questions.push({qid:'q'+(i+1), leafId, leafCode:leaf.code, leafTitle:leaf.title, kind:leaf.kind, loc:locator(leaf,row), pos:row[0], serial:row[2], exam:'', panel:'', set:row[1], pdf:row[3], printed:row[4], target:'', meaning:'', hindi:'', extra:'', prompt, type:'mcq', options:opts, correctIndex:correct, answerText:opts[correct]||'', acceptList:[norm(opts[correct]||'')] }); });
   return {questions, total:pool.length, requested:pool.length, warnings:[], allocation:[{leaf, count:pool.length, take:pool.length}], seed:12345};
 }
+// Only Resume test opens an existing draft.
+let attemptAction=false;
+async function allowNewAttempt(){
+  const existing=state.current?.status==='in-progress'?state.current:await loadInProgress();
+  if(existing?.status!=='in-progress')return true;
+  const topics=[...new Set(existing.questions.map(q=>q.leafTitle))].join(', ');
+  return confirm('You have an unfinished test: '+topics+' ('+existing.questions.length+' questions).\n\nStart a NEW test and discard that unfinished attempt? Submitted results will not be affected.\n\nCancel to keep it; use Resume test to continue it.');
+}
+async function beginAttempt(att){
+  pauseActive();stopTimer();recallState={};state.current=att;
+  await saveInProgress(att);
+  location.hash='#/exam';
+}
 async function startTest(isReplay){
-  const existing=await loadInProgress(); if(existing?.status==='in-progress'){state.current=existing;location.hash='#/exam';return;}
-  recallState={};
+  if(attemptAction)return;
+  attemptAction=true;
+  try{
   let built;
-  if(isReplay){ built=buildReplayQuestions(); state.order='source'; }
+  if(isReplay){ built=buildReplayQuestions(); }
   else { built=buildQuestions(); }
   if(!built.questions.length){ alert('No questions could be built: '+(built.warnings.join(' ')||'Empty scope.')); return; }
   if(built.questions.length!==built.requested){alert('The requested question count could not be generated. Adjust the range or count.');return;}
   if(built.warnings.length) { const msg='Warnings:\n'+built.warnings.join('\n')+'\n\nStart anyway?'; if(!confirm(msg)) return; }
+  if(!await allowNewAttempt())return;
   const now=new Date(); const durationSec=built.questions.length*20;
   const att={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:state.mode, order:isReplay?'source':state.order, studiedOnly:state.studiedOnly, scope:{leafIds:[...state.selected], perLeaf:JSON.parse(JSON.stringify(state.perLeaf)), requested:built.requested, capacity:built.total, allocation:built.allocation.map(a=>({leafId:a.leaf.id, count:a.count, take:a.take}))}, seed:built.seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:built.questions, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:null };
   for(const q of built.questions) att.answers[q.qid]={selected:null, text:'', marked:false, activeMs:0, visited:false};
-  state.current=att; await saveInProgress(att); location.hash='#/exam';
+  await beginAttempt(att);
+  }finally{attemptAction=false;}
 }
 
 // ---------- Exam ----------
@@ -529,10 +545,11 @@ function stopTimer(){ if(examTimer) clearInterval(examTimer); examTimer=null; }
 function pauseActive(){ if(activeStart!=null && state.current){ const q=state.current.questions[state.current.currentIndex]; if(q){ const a=state.current.answers[q.qid]; a.activeMs+=(Date.now()-activeStart); } activeStart=null; } }
 function resumeActive(){ if(document.visibilityState==='visible' && state.current?.status==='in-progress' && location.hash==='#/exam' && activeStart==null) activeStart=Date.now(); }
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden'){pauseActive(); if(state.current?.status==='in-progress')saveInProgress(state.current);} else resumeActive(); });
+window.addEventListener('pagehide',()=>{pauseActive();if(state.current?.status==='in-progress')saveInProgress(state.current);});
 function timeLeftSec(att){ return Math.max(0, Math.ceil((new Date(att.deadline).getTime()-Date.now())/1000)); }
 async function renderExam(){
   const el=document.getElementById('view-exam');
-  if(!state.current){ const prog=await loadInProgress(); if(prog){ state.current=prog; } else { location.hash='#/builder'; return; } }
+  if(state.current?.status!=='in-progress'){ const prog=await loadInProgress(); if(location.hash!=='#/exam')return; if(prog?.status==='in-progress'){state.current=prog;recallState={};} else {state.current=null;location.hash='#/builder';return;} }
   const att=state.current;
   if(new Date(att.deadline).getTime()<=Date.now() && att.status==='in-progress'){ await submitAttempt(); return; }
   stopTimer();
@@ -542,7 +559,7 @@ async function renderExam(){
   document.getElementById('clearBtn').addEventListener('click',()=>{ clearCurrent(); });
   document.getElementById('markBtn').addEventListener('click',()=>{ toggleMark(); });
   document.getElementById('finishBtn').addEventListener('click',()=>{ showFinishModal(); });
-  document.getElementById('saveExitBtn').addEventListener('click',async()=>{ pauseActive(); await saveInProgress(state.current); location.hash='#/builder'; });
+  document.getElementById('saveExitBtn').addEventListener('click',()=>{ if(attemptAction)return;pauseActive();stopTimer();location.hash='#/builder'; });
   document.getElementById('cancelFinish').addEventListener('click',()=>{ document.getElementById('finishModal').classList.remove('open'); });
   document.getElementById('confirmFinish').addEventListener('click',async()=>{ document.getElementById('finishModal').classList.remove('open'); await submitAttempt(); });
   examTimer=setInterval(()=>{ const t=document.getElementById('timerEl'); if(t) t.textContent=fmtClock(timeLeftSec(state.current)); if(timeLeftSec(state.current)<=0){ submitAttempt(); } },500);
@@ -617,11 +634,13 @@ function scoreAttempt(att){
   return {correct,wrong,skipped,attempted,total,score,max:total*2,accuracy,coverage,elapsedSec,avgActive};
 }
 async function submitAttempt(){
-  if(!state.current) return; const att=state.current; if(att.status==='submitted') { location.hash='#/results/'+att.id; return; }
-  pauseActive(); stopTimer(); att.submittedAt=new Date().toISOString(); att.status='submitted';
+  if(attemptAction||state.current?.status!=='in-progress')return;const att=state.current;attemptAction=true;
+  try{
+  pauseActive(); stopTimer(); att.submittedAt=new Date(Math.min(Date.now(),Date.parse(att.deadline))).toISOString(); att.status='submitted';
   // prevent duplicate: check existing
   const existing=await loadAttempts(); if(existing.some(x=>x.id===att.id && x.status==='submitted')){ await saveInProgress(null);state.current=null;location.hash='#/results/'+att.id; return; }
   await saveAttempt(att); await saveInProgress(null); const id=att.id; state.current=null; location.hash='#/results/'+id;
+  }finally{attemptAction=false;}
 }
 // ---------- Results ----------
 async function getAttempt(id){
@@ -706,15 +725,19 @@ function renderReview(att,s, focusIdx){
   }).join('');list.querySelector('#reviewPrev').onclick=()=>{if(page>0){page--;renderPage();}};list.querySelector('#reviewNext').onclick=()=>{if((page+1)*pageSize<items.length){page++;renderPage();}};};renderPage();
 }
 async function retryAttempt(att, kind){
-  const existing=await loadInProgress();if(existing?.status==='in-progress'){state.current=existing;location.hash='#/exam';return;}
+  if(attemptAction)return;
+  attemptAction=true;
+  try{
   const qs=att.questions.filter(q=>{ const o=outcomeFor(att,q); return kind==='wrong'? o==='wrong' : o==='skipped'; });
   if(!qs.length){ alert('No '+kind+' questions to retry.'); return; }
+  if(!await allowNewAttempt())return;
   const seed=(Date.now()%2147483647)+7; const rand=mulberry(seed);
   const newQs=qs.map((q,i)=>{ const nq=JSON.parse(JSON.stringify(q)); nq.qid='q'+(i+1); if(nq.type==='mcq' && att.mode==='drills'){ nq.options=shuffleArr(nq.options, rand); nq.correctIndex=nq.options.findIndex(o=>norm(o)===norm(nq.answerText)); } return nq; });
   const now=new Date(); const durationSec=newQs.length*20;
   const natt={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:att.mode, order:att.order, studiedOnly:att.studiedOnly, scope:{leafIds:[...new Set(newQs.map(q=>q.leafId))], perLeaf:att.scope.perLeaf, requested:newQs.length, capacity:newQs.length, allocation:[]}, seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:newQs, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:att.id };
   for(const q of newQs) natt.answers[q.qid]={selected:null, text:'', marked:false, activeMs:0, visited:false};
-  state.current=natt; recallState={}; await saveInProgress(natt); location.hash='#/exam';
+  await beginAttempt(natt);
+  }finally{attemptAction=false;}
 }
 // ---------- Test history ----------
 async function renderMyResults(){
@@ -855,13 +878,30 @@ function showView(name){
   for(const v of ['builder','exam','results','myresults','import','print']) document.getElementById('view-'+v).classList.toggle('hidden', v!==name);
   document.querySelectorAll('#mainnav a').forEach(a=>{ a.classList.toggle('active', a.dataset.nav===name || (name==='results'&&a.dataset.nav==='myresults') || (name==='print'&&a.dataset.nav==='myresults')); });
 }
-async function updateResumeBtn(){
-  const prog=await loadInProgress(); const btn=document.getElementById('resumeBtn'); if(prog && prog.status==='in-progress'){ btn.classList.remove('hidden'); btn.onclick=()=>{ location.hash='#/exam'; }; } else { btn.classList.add('hidden'); }
+async function resumeSavedTest(){
+  if(attemptAction)return;
+  const prog=await loadInProgress();
+  if(attemptAction||prog?.status!=='in-progress')return;
+  pauseActive();stopTimer();recallState={};state.current=prog;
+  location.hash='#/exam';
 }
+async function updateResumeBtn(){
+  const prog=await loadInProgress();const btn=document.getElementById('resumeBtn');
+  const show=prog?.status==='in-progress'&&location.hash!=='#/exam';
+  btn.classList.toggle('hidden',!show);
+  if(show){btn.textContent='Resume test ('+prog.questions.length+')';btn.onclick=resumeSavedTest;}
+}
+let routeVersion=0;
 async function route(){
-  const h=location.hash||'#/builder'; if(!h.startsWith('#/exam')){pauseActive();stopTimer();if(state.current?.status==='in-progress')await saveInProgress(state.current);}
+  const version=++routeVersion;const h=location.hash||'#/builder';
+  if(h!=='#/exam'){
+    pauseActive();stopTimer();const leaving=state.current;
+    if(leaving?.status==='in-progress'){await saveInProgress(leaving);if(state.current===leaving&&version===routeVersion){state.current=null;recallState={};}}
+  }
+  if(version!==routeVersion||h!==(location.hash||'#/builder'))return;
   await updateResumeBtn();
-  if(h.startsWith('#/exam')){ showView('exam'); await renderExam(); }
+  if(version!==routeVersion||h!==(location.hash||'#/builder'))return;
+  if(h==='#/exam'){ showView('exam'); await renderExam(); }
   else if(h.startsWith('#/results/')){ showView('results'); await renderResults(h.split('/')[2]); }
   else if(h.startsWith('#/print/')){ showView('print'); await renderPrint(h.split('/')[2]); }
   else if(h.startsWith('#/myresults')){ showView('myresults'); await renderMyResults(); }
