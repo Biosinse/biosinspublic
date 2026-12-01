@@ -17,7 +17,10 @@ const mockBank=JSON.parse(mockSource.match(/<script id="embedded-bank" type="app
 if(!mockBank.leaves?.length||!mockBank.leaves.every(leaf=>Array.isArray(leaf.rows)))throw new Error('Invalid Kaala Kitab question bank');
 const mockRoute=path.join(out,'exams/english-practice');
 await mkdir(mockRoute,{recursive:true});
-const mockPage=mockSource.replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>');
+const mockPage=mockSource
+  .replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>')
+  .replace('<main>','<main id="main">')
+  .replace('</head>',`<meta name="robots" content="index, follow"><link rel="canonical" href="${origin}/exams/english-practice/"></head>`);
 if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion failed');
 await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
