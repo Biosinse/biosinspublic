@@ -22,6 +22,7 @@ export const exams = [
   { slug: 'set-slet', name: 'SET / SLET', label: 'Life Sciences', description: 'State eligibility pathways, organised by topic.' }
 ];
 export const examSupport = [
+  { slug: 'english', name: 'English', label: 'SSC vocabulary', topics: ['One Word Substitutions','Idioms and Phrases','Synonyms and Antonyms','Spelling'] },
   { slug: 'ugc-net-paper-1', name: 'UGC NET Paper I', label: 'General paper', topics: ['Teaching Aptitude','Research Aptitude','Comprehension','Communication','Mathematical Reasoning and Aptitude','Logical Reasoning','Data Interpretation','Information and Communication Technology','People, Development and Environment','Higher Education System'] },
   { slug: 'csir-net-part-a', name: 'CSIR NET Part A', label: 'General aptitude', topics: ['Numerical and quantitative ability','Logical and analytical reasoning','Graphical analysis','Data interpretation','Series, patterns and puzzles'] },
   { slug: 'static-gk', name: 'Static GK', label: 'Exam support', topics: ['History','Geography','Polity','Economy','General Science','Environment','Art & Culture','Institutions and organisations','Awards and honours','Books and authors','Important days','Scientific discoveries'] }
