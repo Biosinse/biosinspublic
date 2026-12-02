@@ -1,3 +1,4 @@
+import {existsSync} from 'node:fs';
 import {cellWallTables} from '../data/csir-unit02-a1.mjs';
 import {escape,icon} from './ui.mjs';
 import {revisionButton,revisionNavigation,revisionTable,revisionHeading} from './revision-reader-ui.mjs';
@@ -24,6 +25,27 @@ function scientificFigure([file,author,license,licenseUrl,caption]){
  const src=imgRoot+path+'?width=640';
  return '<figure class="hy-science-figure"><a class="hy-figure-media" href="'+escape(full)+'" target="_blank" rel="noopener noreferrer" aria-label="View original scientific figure"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="hy-kicker">'+icon('cell')+' Scientific illustration</span><strong>Visual anchor</strong><p>'+escape(caption)+'</p>'+revisionButton(full,'View full figure',{external:true})+'<details class="hy-credits"><summary>Image attribution</summary><p>'+escape(author)+' · '+anchor(licenseUrl,license)+' · resized display</p></details></figcaption></figure>';
 }
+// Prefer the matching first-party illustration only when its asset is present.
+const localA1Figures={
+ 1:'Representative prokaryotic and eukaryotic cell organization; compare the nucleoid, nucleus and cellular compartments.',
+ 2:'Compare the Gram-positive thick peptidoglycan envelope with the Gram-negative outer membrane, periplasm and thin peptidoglycan.',
+ 3:'Representative cell wall compositions and animal extracellular matrix across major groups; structures vary by species.',
+ 6:'Compare selected bacterial envelope components, including lipopolysaccharide, teichoic acids and the mycobacterial envelope.',
+ 7:'Compare a capsule, slime layer, S-layer and biofilm extracellular matrix.'
+};
+export function a1LocalFigure(index){
+ const number=index+1,caption=localA1Figures[number];
+ if(!caption)return null;
+ const src='/assets/csir/unit02/a1/table-'+pad(number)+'.webp';
+ if(!existsSync(new URL('..'+src,import.meta.url)))return null;
+ return {src,caption};
+}
+function a1ScientificFigure(t,index){
+ const local=a1LocalFigure(index);
+ if(!local)return scientificFigure(t.figure);
+ const {src,caption}=local;
+ return '<figure class="hy-science-figure"><a class="hy-figure-media" href="'+escape(src)+'" target="_blank" rel="noopener noreferrer" aria-label="View full BioSins illustration"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async"></a><figcaption><span class="hy-kicker">'+icon('cell')+' Scientific illustration</span><strong>Visual anchor</strong><p>'+escape(caption)+'</p>'+revisionButton(src,'View full figure',{external:true})+'<details class="hy-credits"><summary>Image attribution</summary><p>BioSins · AI-assisted educational illustration · Schematic, not to scale.</p></details></figcaption></figure>';
+}
 function renderDetailedTable(t){return revisionTable(t.title,t.headers,t.rows,{detailed:true});}
 function pyqPanel(t){
  if(!t.pyq?.length)return '<p class="hy-pyq-status">Syllabus-based revision. No exact PYQ mapping verified for this table yet.</p>';
@@ -44,7 +66,7 @@ export function addUnit02Pages({root,uc,addPage,card,grid}){
   cellWallTables.forEach((t,i)=>{
    const navigation={previous:i>0?{href:tablePath(root,i-1),label:'Previous table'}:null,section:{href:a1,label:'All A1 tables'},next:i+1<cellWallTables.length?{href:tablePath(root,i+1),label:'Next table'}:{href:url,label:'Section A roadmap'},position:i+1,total:cellWallTables.length};
    const nav=revisionNavigation(navigation);
-   const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · A1.'+pad(i+1)+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+scientificFigure(t.figure)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology',{external:true})+revisionButton('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e',{external:true})+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+nav;
+   const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · A1.'+pad(i+1)+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+a1ScientificFigure(t,i)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology',{external:true})+revisionButton('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e',{external:true})+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+nav;
    addPage(tablePath(root,i),t.title,'Illustrated concept comparison and examination distinctions.',[...ac,[t.title]],body);
   });
  });
