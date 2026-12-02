@@ -1,5 +1,5 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
-491	Devise	Select the synonym of EXCOGITATE in this context: a novel solution.	Copy	Destroy	Reject	Excogitate means devise in this context.
+491	Devise	Select the synonym of EXCOGITATE in this context: excogitate a novel solution.	Copy	Destroy	Reject	Excogitate means devise in this context.
 492	Denounce	Select the synonym of EXECRATE in this context: execrate a tyrant.	Praise	Defend	Absolve	Execrate means denounce in this context.
 493	Implement	Select the synonym of EXECUTE in this context: execute the plan.	Abandon	Postpone	Propose	Execute means implement in this context.
 494	Excuse	Select the synonym of EXEMPT in this context: exempt a student from payment.	Compel	Charge	Include	Exempt means excuse in this context.
@@ -15,7 +15,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 504	Remove	Select the synonym of EXTRACT in this context: extract a damaged tooth.	Insert	Replace	Embed	Extract means remove in this context.
 505	Lavishly	Select the synonym of EXTRAVAGANTLY in this context: spend extravagantly.	Sparingly	Frugally	Economically	Extravagantly means lavishly in this context.
 506	Disentangle	Select the synonym of EXTRICATE in this context: extricate a trapped animal.	Ensnare	Confine	Entangle	Extricate means disentangle in this context.
-507	Outgoing	Select the synonym of EXTROVERT in this context: an extrovert at a party.	Withdrawn	Reticent	Solitary	Extrovert means outgoing in this context.
+507	Outgoing person	Select the synonym of EXTROVERT in this context: an extrovert at a social gathering.	Reserved person	Solitary person	Withdrawn person	Extrovert means outgoing person in this context.
 508	Enthusiastic	Select the synonym of EXUBERANT in this context: an exuberant audience.	Subdued	Indifferent	Dejected	Exuberant means enthusiastic in this context.
 509	Secrete	Select the synonym of EXUDE in this context: exude a sticky fluid.	Absorb	Retain	Ingest	Exude means secrete in this context.
 510	Wonderful	Select the synonym of FABULOUS in this context: a fabulous performance.	Mediocre	Ordinary	Disappointing	Fabulous means wonderful in this context.
@@ -57,7 +57,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 546	Abandoned	Select the synonym of FORSAKEN in this context: a forsaken settlement.	Occupied	Protected	Inhabited	Forsaken means abandoned in this context.
 547	Renounce	Select the synonym of FORSWEAR in this context: forswear violence.	Embrace	Practise	Advocate	Forswear means renounce in this context.
 548	Courage	Select the synonym of FORTITUDE in this context: fortitude during hardship.	Cowardice	Timidity	Weakness	Fortitude means courage in this context.
-549	Petrify	Select the synonym of FOSSILIZE in this context: fossilize organic remains.	Dissolve	Decompose	Liquefy	Fossilize means petrify in this context.
+549	Become fossilised	Select the synonym of FOSSILIZE in this context: organic remains may fossilize over time.	Decay completely	Dissolve rapidly	Remain unchanged	Fossilize means become fossilised in this context.
 550	Base	Select the synonym of FOUNDATION in this context: the foundation of a tower.	Roof	Facade	Apex	Foundation means base in this context.
 551	Bird	Select the synonym of FOWL in this context: a domesticated fowl.	Mammal	Reptile	Fish	Fowl means bird in this context.
 552	Lobby	Select the synonym of FOYER in this context: the theatre foyer.	Stage	Auditorium	Gallery	Foyer means lobby in this context.
@@ -83,7 +83,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 572	Garish	Select the synonym of GAUDY in this context: gaudy decorations.	Subdued	Plain	Tasteful	Gaudy means garish in this context.
 573	General	Select the synonym of GENERIC in this context: a generic description.	Specific	Unique	Individual	Generic means general in this context.
 574	Category	Select the synonym of GENRE in this context: a literary genre.	Chapter	Plot	Title	Genre means category in this context.
-575	Dazzle	Select the synonym of GLARE in this context: the headlights glare.	Dim	Fade	Darken	Glare means dazzle in this context.
+575	Shine dazzlingly	Select the synonym of GLARE in this context: the headlights glare.	Fade gradually	Darken completely	Flicker faintly	Glare means shine dazzlingly in this context.
 576	Glint	Select the synonym of GLEAM in this context: a gleam of light.	Shadow	Darkness	Opacity	Gleam means glint in this context.
 577	Smooth-talking	Select the synonym of GLIB in this context: a glib salesman.	Hesitant	Inarticulate	Diffident	Glib means smooth-talking in this context.
 578	Splendid	Select the synonym of GLORIOUS in this context: a glorious achievement.	Mediocre	Disgraceful	Ordinary	Glorious means splendid in this context.
