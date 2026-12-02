@@ -152,6 +152,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.match(a6,/class="hy-figure-media hy-enlarge-figure" href="[^"]*channel-gating-and-current-biosins\.svg" target="_blank"/);
  assert.doesNotMatch(a6,/hy-brand-underlay|hy-published-figure/);
  assert.ok(unit02Extended.A6[0].rows.some(row=>row[1].includes('zero net current at its reversal')));
+ const a7=byPath.get(unit+'section-a/subsection-a7/table-01/').content;
+ assert.match(a7,/hy-original-figure hy-blended-plate/);
+ assert.match(a7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*intracellular-protein-sorting-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(a7,/hy-brand-underlay|hy-published-figure/);
+ assert.ok(unit02Extended.A7[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const b6=byPath.get(unit+'section-b/subsection-b6/table-01/').content;
  assert.match(b6,/hy-brand-underlay/);assert.match(b6,/hy-original-figure/);
 });
