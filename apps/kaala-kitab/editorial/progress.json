@@ -2157,7 +2157,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "cb7d809252b6a022366266c7e9ece06f5ae03256"
     },
     {
       "id": "F-xii-0101-0168",
@@ -2165,7 +2165,7 @@
       "to": 168,
       "status": "validated",
       "completed": 68,
-      "contentCommit": null
+      "contentCommit": "cb7d809252b6a022366266c7e9ece06f5ae03256"
     },
     {
       "id": "F-xiii-0001-0060",
