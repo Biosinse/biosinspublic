@@ -1,0 +1,78 @@
+"""Revision reader browser regression, using generated local site files."""
+import mimetypes
+from pathlib import Path
+from urllib.parse import urlsplit
+from playwright.sync_api import sync_playwright, expect
+
+DIST = Path(__file__).resolve().parents[1] / "dist"
+ORIGIN = "https://revision.test"
+ROOT = "/exams/csir-net/life-sciences/quick-revision/high-yield-tables/"
+SECTION = ROOT + "unit-02/section-a/"
+SUB = SECTION + "subsection-a1/"
+FIRST = SUB + "table-01/"
+SECOND = SUB + "table-02/"
+STARTER = ROOT + "unit-01/section-01/subsection-01/"
+
+def serve(route):
+    file = (DIST / urlsplit(route.request.url).path.lstrip("/")).resolve()
+    if file.is_dir():
+        file = file / "index.html"
+    if DIST not in file.parents or not file.is_file():
+        route.fulfill(status=404, body="Missing fixture")
+    else:
+        route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
+
+def no_overflow(page):
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), page.url
+
+def run(browser, width, height):
+    context = browser.new_context(viewport={"width":width,"height":height}, reduced_motion="reduce")
+    context.route("**/*", lambda route: serve(route) if route.request.url.startswith(ORIGIN + "/") else route.abort())
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(ORIGIN + FIRST)
+    expect(page.locator(".hy-view-controls")).to_be_visible()
+    panel = page.locator(".hy-table-panel")
+    cards = page.locator('[data-hy-view="cards"]')
+    table = page.locator('[data-hy-view="table"]')
+    expect(cards if width <= 700 else table).to_have_attribute("aria-pressed","true")
+    no_overflow(page)
+    assert page.locator(".hy-table tbody td").first.evaluate("(e)=>parseFloat(getComputedStyle(e).fontSize)") >= 15
+    assert page.locator(".hy-nav-top .hy-btn").first.evaluate("(e)=>e.getBoundingClientRect().height") >= 44
+    assert page.locator(".hy-nav-top .hy-btn-primary").evaluate("(e)=>getComputedStyle(e).backgroundImage") != "none"
+    expect(page.locator(".hy-nav-top progress")).to_have_attribute("max","9")
+    cards.click()
+    expect(panel).to_have_class("hy-table-panel hy-cards")
+    expect(page.locator(".hy-cell-label").first).to_be_visible()
+    no_overflow(page)
+    table.click()
+    expect(table).to_have_attribute("aria-pressed","true")
+    expect(page.locator(".hy-cell-label").first).not_to_be_visible()
+    no_overflow(page)
+    if width <= 700:
+        assert page.locator(".hy-table-wrap").evaluate("(e)=>e.scrollWidth>e.clientWidth")
+    page.locator(".hy-nav-top").get_by_role("link",name="Next table").click()
+    expect(page).to_have_url(ORIGIN+SECOND)
+    page.locator(".hy-nav-bottom").get_by_role("link",name="Previous table").click()
+    expect(page).to_have_url(ORIGIN+FIRST)
+    page.locator(".hy-reference summary").click()
+    expect(page.get_by_role("link",name="OpenStax Microbiology",exact=True)).to_be_visible()
+    page.goto(ORIGIN+SECTION)
+    expect(page.locator(".hy-ready .hy-btn")).to_be_visible()
+    no_overflow(page)
+    page.get_by_role("link",name="Open tables").click()
+    expect(page).to_have_url(ORIGIN+SUB)
+    no_overflow(page)
+    page.goto(ORIGIN+STARTER)
+    expect(page.locator(".hy-view-controls")).to_be_visible()
+    no_overflow(page)
+    assert not errors, errors
+    context.close()
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(channel="chrome",args=["--no-sandbox"])
+    for width,height in [(360,800),(390,844),(844,390),(1280,900)]:
+        run(browser,width,height)
+        print(f"Revision reader passed at {width} × {height}")
+    browser.close()

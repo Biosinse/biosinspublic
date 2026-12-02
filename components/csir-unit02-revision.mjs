@@ -1,5 +1,6 @@
 import {cellWallTables} from '../data/csir-unit02-a1.mjs';
-import {escape} from './ui.mjs';
+import {escape,icon} from './ui.mjs';
+import {revisionButton,revisionNavigation,revisionTable,revisionHeading} from './revision-reader-ui.mjs';
 
 export const unit02Sections=[
  ['A','Cell wall and cell membrane: structure and function', ['Cell wall and cellular envelopes','Membrane architecture and models','Membrane proteins','Passive transport and osmosis','Active transport and membrane pumps','Ion channels and electrical properties','Intracellular protein sorting','Vesicular transport and intracellular trafficking']],
@@ -21,30 +22,29 @@ function scientificFigure([file,author,license,licenseUrl,caption]){
  const path=encodeURIComponent(file.replaceAll(' ','_'));
  const full=sourceRoot+path;
  const src=imgRoot+path+'?width=640';
- return '<figure class="hy-science-figure"><a href="'+escape(full)+'" target="_blank" rel="noopener noreferrer" aria-label="View original scientific figure"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><strong>Visual anchor</strong> '+escape(caption)+'<span class="hy-image-credit">'+escape(author)+' · '+anchor(licenseUrl,license)+' · '+anchor(full,'Original / full-size figure')+' · resized display</span></figcaption></figure>';
+ return '<figure class="hy-science-figure"><a class="hy-figure-media" href="'+escape(full)+'" target="_blank" rel="noopener noreferrer" aria-label="View original scientific figure"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="hy-kicker">'+icon('cell')+' Scientific illustration</span><strong>Visual anchor</strong><p>'+escape(caption)+'</p>'+revisionButton(full,'View full figure',{external:true})+'<details class="hy-credits"><summary>Image attribution</summary><p>'+escape(author)+' · '+anchor(licenseUrl,license)+' · resized display</p></details></figcaption></figure>';
 }
-function renderDetailedTable(t){
- return '<div class="hy-table-wrap hy-detailed" role="region" aria-label="'+escape(t.title)+'" tabindex="0"><table class="hy-table"><caption>'+escape(t.title)+'</caption><thead><tr>'+t.headers.map(h=>'<th scope="col">'+escape(h)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(row=>'<tr><th scope="row">'+escape(row[0])+'</th>'+row.slice(1).map(c=>'<td>'+escape(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-}
+function renderDetailedTable(t){return revisionTable(t.title,t.headers,t.rows,{detailed:true});}
 function pyqPanel(t){
  if(!t.pyq?.length)return '<p class="hy-pyq-status">Syllabus-based revision. No exact PYQ mapping verified for this table yet.</p>';
- return '<section class="hy-pyq"><h2>PYQ connections</h2>'+t.pyq.map(([label,concept,slug])=>'<article><h3>'+anchor(repoRoot+slug+'/native-questions.json',label)+'</h3><p>'+escape(concept)+'</p></article>').join('')+'</section>';
+ return '<section class="hy-pyq">'+revisionHeading('PYQ connections','question')+t.pyq.map(([label,concept,slug])=>'<article><h3>'+escape(label)+'</h3><p>'+escape(concept)+'</p>'+revisionButton(repoRoot+slug+'/native-questions.json','View source question',{external:true})+'</article>').join('')+'</section>';
 }
 export function unit02Overview({root,card,grid}){
- return '<div class="hy-unit-summary"><span class="eyebrow">Unit 02 · Revised syllabus</span><h2>Cellular organization — illustrated revision library</h2><p>9 detailed tables ready · 38 planned conceptual subsections · '+anchor(syllabus,'Official syllabus')+'</p></div>'+grid(unit02Sections.map(([letter,title,topics])=>card(sectionPath(root,letter),title,'Section '+letter,topics.length+' conceptual subsections · '+(letter==='A'?'9 illustrated tables ready':'Expansion pending'),'book')));
+ return '<div class="hy-unit-summary"><span class="eyebrow">Unit 02 · Revised syllabus</span><h2>Cellular organization — illustrated revision library</h2><p>9 detailed tables ready · 38 planned conceptual subsections</p><div class="hy-resource-buttons">'+revisionButton(syllabus,'Official syllabus',{symbol:'book',external:true})+'</div></div>'+grid(unit02Sections.map(([letter,title,topics])=>card(sectionPath(root,letter),title,'Section '+letter,topics.length+' conceptual subsections · '+(letter==='A'?'9 illustrated tables ready':'Expansion pending'),'book')));
 }
 export function addUnit02Pages({root,uc,addPage,card,grid}){
  unit02Sections.forEach(([letter,title,topics])=>{
   const url=sectionPath(root,letter),sc=[...uc,['Section '+letter,url]];
   const ready=letter==='A';
-  const outline='<section class="hy-outline"><h2>Planned subsection sequence</h2><ol>'+topics.map((topic,i)=>'<li><strong>'+letter+(i+1)+' · '+escape(topic)+'</strong><span>'+ (ready&&i===0?anchor(a1Path(root),'9 illustrated tables →'):'In preparation')+'</span></li>').join('')+'</ol></section>';
+  const outline='<section class="hy-outline">'+revisionHeading('Subsection roadmap','branch')+'<p class="hy-outline-intro">Follow the syllabus sequence. Completed material is available to open; planned topics remain clearly marked.</p><ol>'+topics.map((topic,i)=>'<li class="'+(ready&&i===0?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(ready&&i===0?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+letter+(i+1)+'</span><strong>'+escape(topic)+'</strong><span class="hy-topic-status">'+(ready&&i===0?'9 illustrated tables available':'In preparation')+'</span></div>'+(ready&&i===0?revisionButton(a1Path(root),'Open tables',{primary:true}):'<span class="hy-pending-label">Planned</span>')+'</li>').join('')+'</ol></section><div class="hy-nav-buttons">'+revisionButton(root,'All unit sections',{back:true})+'</div>';
   addPage(url,'Section '+letter+' · '+title,'Concept-wise table collection in official syllabus order.',[...uc,['Section '+letter]],outline);
   if(!ready)return;
   const a1=a1Path(root),ac=[...sc,['A1 · Cell wall and cellular envelopes',a1]];
-  addPage(a1,'A1 · Cell wall and cellular envelopes','Nine concept-wise, illustrated revision tables.',[...sc,['A1']],grid(cellWallTables.map((t,i)=>card(tablePath(root,i),t.title,'A1.'+pad(i+1),t.rows.length+' detailed comparisons · scientific figure','book'))));
+  addPage(a1,'A1 · Cell wall and cellular envelopes','Nine concept-wise, illustrated revision tables.',[...sc,['A1']],'<div class="hy-nav-buttons hy-index-actions">'+revisionButton(url,'All Section A subsections',{back:true})+'</div>'+grid(cellWallTables.map((t,i)=>card(tablePath(root,i),t.title,'A1.'+pad(i+1),t.rows.length+' detailed comparisons · scientific figure','book'))));
   cellWallTables.forEach((t,i)=>{
-   const nav='<nav class="hy-nav" aria-label="Table navigation">'+(i>0?anchor(tablePath(root,i-1),'← Previous table'):'')+anchor(a1,'All A1 tables')+(i+1<cellWallTables.length?anchor(tablePath(root,i+1),'Next table →'):'')+'</nav>';
-   const body='<div class="hy-detail-meta"><span>Unit 02 · A1.'+pad(i+1)+'</span><span>'+t.rows.length+' comparison rows</span><span>Parts B &amp; C</span></div>'+scientificFigure(t.figure)+renderDetailedTable(t)+'<aside class="hy-takeaway"><strong>Exam takeaway</strong><p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<p class="hy-reference">Further reading: '+anchor('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology, cellular organization')+' · '+anchor('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e, eukaryotic cells')+' · '+anchor(syllabus,'Official syllabus')+'</p>'+nav;
+   const navigation={previous:i>0?{href:tablePath(root,i-1),label:'Previous table'}:null,section:{href:a1,label:'All A1 tables'},next:i+1<cellWallTables.length?{href:tablePath(root,i+1),label:'Next table'}:{href:url,label:'Section A roadmap'},position:i+1,total:cellWallTables.length};
+   const nav=revisionNavigation(navigation);
+   const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · A1.'+pad(i+1)+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+scientificFigure(t.figure)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology',{external:true})+revisionButton('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e',{external:true})+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+nav;
    addPage(tablePath(root,i),t.title,'Illustrated concept comparison and examination distinctions.',[...ac,[t.title]],body);
   });
  });
