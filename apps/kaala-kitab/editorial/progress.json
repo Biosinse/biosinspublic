@@ -5,16 +5,16 @@
   "totalSourceEntries": 20389,
   "completedEntries": 20389,
   "pendingEntries": 0,
-  "correctedEntries": 18624,
-  "reconstructedQuestions": 18804,
+  "correctedEntries": 18633,
+  "reconstructedQuestions": 18813,
   "preservedEntries": 495,
   "repairedEntries": 540,
-  "verifiedDistractors": 59517,
+  "verifiedDistractors": 59544,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 54252,
+  "authoredDistractors": 54279,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 550,
+  "quarantinedEntries": 541,
   "legacyExcludedPendingReview": 0,
   "workstreams": {
     "editorialReconstruction": "in_progress",
@@ -201,12 +201,12 @@
       "id": "C7",
       "total": 100,
       "completed": 100,
-      "quarantined": 2,
+      "quarantined": 1,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 98,
-      "uniqueFullScopeQuestions": 98,
+      "eligibleSourceRows": 99,
+      "uniqueFullScopeQuestions": 99,
       "automatedFlags": 0
     },
     {
@@ -285,12 +285,12 @@
       "id": "E",
       "total": 1077,
       "completed": 1077,
-      "quarantined": 8,
+      "quarantined": 3,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 1069,
-      "uniqueFullScopeQuestions": 1069,
+      "eligibleSourceRows": 1074,
+      "uniqueFullScopeQuestions": 1074,
       "automatedFlags": 0
     },
     {
@@ -453,12 +453,12 @@
       "id": "F-xiii",
       "total": 60,
       "completed": 60,
-      "quarantined": 3,
+      "quarantined": 0,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 57,
-      "uniqueFullScopeQuestions": 57,
+      "eligibleSourceRows": 60,
+      "uniqueFullScopeQuestions": 60,
       "automatedFlags": 0
     },
     {
@@ -1301,7 +1301,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "12d34631345d7d186df115a066d91e09a2224970"
+      "contentCommit": "c3609ac02dec769d428c9315b68f471bd0987bab"
     },
     {
       "id": "C8-0001-0100",
@@ -1917,7 +1917,7 @@
       "to": 800,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "651e760442997586c3416cba4b15f3d20ed75820"
+      "contentCommit": "139a9f57de38bfc25f9e498f35ddb3d0110bfda0"
     },
     {
       "id": "E-0801-0900",
@@ -2173,7 +2173,7 @@
       "to": 60,
       "status": "validated",
       "completed": 60,
-      "contentCommit": "14dd755e3c1a99a4404aa3148dfb0ec5a4bf676d"
+      "contentCommit": "a03d787fc9a7bf008ecfd1f1b08c3dbf6c9bb9c7"
     },
     {
       "id": "F-xiv-0001-0100",
