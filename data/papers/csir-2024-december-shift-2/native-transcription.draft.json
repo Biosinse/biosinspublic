@@ -1677,14 +1677,14 @@
         0,
         50,
         768,
-        375
+        391
       ],
       "sourceSize": [
         768,
         579
       ],
       "file": "original-figures/figure-75.png",
-      "blobSha": "2a563cb6caef4f4f89cd1d736724406c16ac814e",
+      "blobSha": "109d9f92422758b9e8f9cef2e37f9206d60dfa25",
       "alt": "Original scientific figure for question 75"
     }
   },
@@ -1712,7 +1712,7 @@
       "page": 42,
       "box": [
         0,
-        60,
+        67,
         804,
         409
       ],
@@ -1721,7 +1721,7 @@
         636
       ],
       "file": "original-figures/figure-76.png",
-      "blobSha": "d08429bdff3fb6c2ec4274452eb8d2fb00e421fb",
+      "blobSha": "16882136251314acfe8663b74afb555ecb2196fa",
       "alt": "Original scientific figure for question 76"
     }
   },
