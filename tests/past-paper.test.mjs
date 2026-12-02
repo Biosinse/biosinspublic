@@ -14,7 +14,7 @@ test('original paper contains every question and artwork with stable option IDs'
  assert.deepEqual(p.questions[0].options,['4589083421','4589083422','4589083423','4589083424']);
  const a=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2026/'));assert.equal(a.length,14);
  assert.equal(new Set(a.map(x=>x.path)).size,14);
- for(const x of a){assert.match(x.path,/figure-.*\.svg$/);assert.match(x.bytes.toString('utf8'),/^<svg /);assert.doesNotMatch(x.bytes.toString('utf8'),/<(?:image|script|foreignObject)\b/i);}
+ for(const x of a){assert.match(x.path,/figure-.*\.png$/);assert.deepEqual([...x.bytes.subarray(0,8)],[137,80,78,71,13,10,26,10]);assert.ok(x.bytes.readUInt32BE(16)>0);assert.ok(x.bytes.readUInt32BE(20)>0);}
  assert.equal(p.questions.filter(q=>q.image).length,10);
  assert.equal(p.questions[140].optionFigures.length,4);
  for(const q of p.questions){assert.ok(q.stem.trim());assert.equal(q.optionText.length,4);assert.equal(new Set(q.optionText).size,4);assert.ok(q.optionText.every(o=>o.trim()));if(q.image)assert.ok(a.some(x=>x.path===q.image));for(const f of q.optionFigures??[])assert.ok(a.some(x=>x.path===f.image));}
