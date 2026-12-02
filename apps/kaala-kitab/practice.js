@@ -24,6 +24,7 @@ function reviewFor(leaf, row) {
   return original && JSON.stringify(original) === JSON.stringify(row) ? review : null;
 }
 function reviewedPrompt(leaf, review) {
+  if (leaf.kind.startsWith('idiom')) return 'Select the most appropriate meaning of the idiom or phrase.' + '\n' + review.stem;
   if (review.stem.includes('_____')) return 'Select the most appropriate option to complete the expression.' + '\n' + review.stem;
   if (review.answer.includes(' ')) return 'Select the expression that best fits the description.' + '\n' + review.stem;
   const instruction = leaf.kind.startsWith('ows')
@@ -226,7 +227,8 @@ function buildQuestions(){
       questions.push({
         qid: 'q'+(i+1), leafId, leafCode: leaf.code, leafTitle: leaf.title, kind: leaf.kind,
         loc: locator(leaf,row), pos: row[0], serial: row[1], exam: row[2], panel: row[3], set: '',
-        pdf: row[4], printed: row[5], target: review.answer, meaning: review.stem, explanation: review.explanation,
+        pdf: row[4], printed: row[5], target: leaf.kind.startsWith('idiom') ? review.stem : review.answer,
+        meaning: leaf.kind.startsWith('idiom') ? review.answer : review.stem, explanation: review.explanation,
         origin: 'authored-practice', prompt: options ? prompt : prompt.replace('Select','Enter'),
         type: options ? 'mcq' : 'recall', options, correctIndex: options ? options.indexOf(review.answer) : -1,
         answerText: review.answer, acceptList: [norm(review.answer)]
