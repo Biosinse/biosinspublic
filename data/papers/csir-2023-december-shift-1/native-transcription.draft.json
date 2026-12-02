@@ -1,7 +1,7 @@
 {
   "status": "draft-not-publishable",
-  "completed": 50,
-  "outstanding": "Q21–40 and Q71–145; figure visual validation and release tests.",
+  "completed": 70,
+  "outstanding": "Questions 71–145, original figure validation and release tests.",
   "rows": [
     {
       "n": 1,
@@ -652,6 +652,588 @@
         217
       ],
       "figureAlt": "Population in millions plotted for months zero through eight"
+    },
+    {
+      "n": 21,
+      "id": "703064",
+      "part": "B",
+      "stem": "During animal cell culture, which one of the following cell types would NOT require trypsin for passaging?",
+      "optionText": [
+        "Epithelial cells",
+        "Hematopoietic cells",
+        "Fibroblasts",
+        "Myoblasts"
+      ],
+      "options": [
+        "703064-local-1",
+        "703064-local-2",
+        "703064-local-3",
+        "703064-local-4"
+      ],
+      "sourceRegion": {
+        "page": 21,
+        "box": [
+          36.6,
+          72.11,
+          423.97,
+          183.72
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 22,
+      "id": "703024",
+      "part": "B",
+      "stem": "Which one of the following pairs of metabolic intermediates does NOT provide a backbone carbon skeleton for the synthesis of amino acids?",
+      "optionText": [
+        "Succinate and citrate",
+        "3-phosphoglycerate and phosphoenolpyruvate",
+        "Ribose 5-phosphate and erythrose 4-phosphate",
+        "α-ketoglutarate and oxaloacetate"
+      ],
+      "options": [
+        "703024-local-1",
+        "703024-local-2",
+        "703024-local-3",
+        "703024-local-4"
+      ],
+      "sourceRegion": {
+        "page": 21,
+        "box": [
+          36.6,
+          495.81,
+          399.96,
+          607.41
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 23,
+      "id": "703056",
+      "part": "B",
+      "stem": "Which one of the following four plant families has the largest number of species?",
+      "optionText": [
+        "Brassicaceae",
+        "Cucurbitaceae",
+        "Cactaceae",
+        "Rosaceae"
+      ],
+      "options": [
+        "703056-local-1",
+        "703056-local-2",
+        "703056-local-3",
+        "703056-local-4"
+      ],
+      "sourceRegion": {
+        "page": 22,
+        "box": [
+          36.6,
+          497.76,
+          405.8,
+          606.77
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 24,
+      "id": "703029",
+      "part": "B",
+      "stem": "During replication, over-winding of DNA is caused by ___ and removed by ___.",
+      "optionText": [
+        "primase, topoisomerase",
+        "primase, single stranded binding protein",
+        "helicase, gyrase",
+        "helicase, DNA polymerase"
+      ],
+      "options": [
+        "703029-local-1",
+        "703029-local-2",
+        "703029-local-3",
+        "703029-local-4"
+      ],
+      "sourceRegion": {
+        "page": 23,
+        "box": [
+          36.6,
+          473.75,
+          427.21,
+          585.35
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 25,
+      "id": "703067",
+      "part": "B",
+      "stem": "Which one of the following combinations of excitation light and objectives gives the best lateral resolution in a fluorescence microscope?",
+      "optionText": [
+        "480 nm, 63×, 1.4 NA",
+        "650 nm, 63×, 1.4 NA",
+        "550 nm, 100×, 1 NA",
+        "480 nm, 100×, 1.1 NA"
+      ],
+      "options": [
+        "703067-local-1",
+        "703067-local-2",
+        "703067-local-3",
+        "703067-local-4"
+      ],
+      "sourceRegion": {
+        "page": 24,
+        "box": [
+          36.6,
+          496.46,
+          414.23,
+          607.41
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 26,
+      "id": "703052",
+      "part": "B",
+      "stem": "In a mutagenesis experiment, the following pedigree was obtained. All progeny had the same phenotype.\n\n[[figure]]\n\nThe mutation is most likely to have occurred",
+      "optionText": [
+        "during maturation of the egg cell.",
+        "in the maternal somatic cell.",
+        "in the mother in the precursor to all germ cells.",
+        "in the embryo during development."
+      ],
+      "options": [
+        "703052-local-1",
+        "703052-local-2",
+        "703052-local-3",
+        "703052-local-4"
+      ],
+      "sourceRegion": {
+        "page": 25,
+        "box": [
+          36.6,
+          474.4,
+          398.66,
+          709.93
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Pedigree showing two unaffected parents and three affected offspring"
+    },
+    {
+      "n": 27,
+      "id": "703061",
+      "part": "B",
+      "stem": "Which one of the following geological events in the Cretaceous had a massive impact on the climate and biodiversity of India?",
+      "optionText": [
+        "Origin of Tibetan plateau",
+        "Deccan Trap volcanic activity",
+        "Formation of Lonar Lake",
+        "Origin of Himalayan mountains"
+      ],
+      "options": [
+        "703061-local-1",
+        "703061-local-2",
+        "703061-local-3",
+        "703061-local-4"
+      ],
+      "sourceRegion": {
+        "page": 27,
+        "box": [
+          36.6,
+          72.11,
+          394.77,
+          183.72
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 28,
+      "id": "703050",
+      "part": "B",
+      "stem": "Which one of the following options contains only those types of mapping populations that are characterized by ‘true-breeding’ individuals?",
+      "optionText": [
+        "RILs and F₂ populations",
+        "F₂ populations and BC₁F₂",
+        "Doubled haploid populations and BC₁F₂",
+        "Doubled haploid populations and RILs"
+      ],
+      "options": [
+        "703050-local-1",
+        "703050-local-2",
+        "703050-local-3",
+        "703050-local-4"
+      ],
+      "sourceRegion": {
+        "page": 27,
+        "box": [
+          36.6,
+          496.46,
+          410.34,
+          608.06
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 29,
+      "id": "703062",
+      "part": "B",
+      "stem": "Monogamy in sexually reproducing animals is seemingly paradoxical given that males must maximise their number of matings for higher fitness. Yet, many birds are known to be monogamous. Which one of the following statements represents a scenario where monogamy in birds is LEAST likely to evolve?",
+      "optionText": [
+        "Poor quality of habitat wherein resources are hard to find",
+        "Males guard females after mating with them",
+        "Mates are scattered and hard to find",
+        "Offspring do not require elaborate parental care"
+      ],
+      "options": [
+        "703062-local-1",
+        "703062-local-2",
+        "703062-local-3",
+        "703062-local-4"
+      ],
+      "sourceRegion": {
+        "page": 28,
+        "box": [
+          36.6,
+          497.76,
+          423.32,
+          650.24
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 30,
+      "id": "703036",
+      "part": "B",
+      "stem": "Kaposi's sarcoma is caused by",
+      "optionText": [
+        "Epstein-Barr virus",
+        "HIV and HHV-8",
+        "HTLV type 1",
+        "HPV"
+      ],
+      "options": [
+        "703036-local-1",
+        "703036-local-2",
+        "703036-local-3",
+        "703036-local-4"
+      ],
+      "sourceRegion": {
+        "page": 29,
+        "box": [
+          36.6,
+          597.03,
+          379.19,
+          715.12
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 31,
+      "id": "703060",
+      "part": "B",
+      "stem": "In which of the following ecosystems would the largest percentage of Net Primary Productivity (NPP) be taken up by the grazing food chain?",
+      "optionText": [
+        "Tropical rainforest",
+        "Temperate deciduous forest",
+        "Algal seabed",
+        "Open ocean"
+      ],
+      "options": [
+        "703060-local-1",
+        "703060-local-2",
+        "703060-local-3",
+        "703060-local-4"
+      ],
+      "sourceRegion": {
+        "page": 30,
+        "box": [
+          36.6,
+          357.61,
+          414.23,
+          469.21
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 32,
+      "id": "703043",
+      "part": "B",
+      "stem": "The defect in a major semi-dwarfing gene of rice, sd-1, leads to cultivar with short, thick culms and improved lodging resistance. The gene is related to which one of the following phytohormones?",
+      "optionText": [
+        "Gibberellins",
+        "Abscisic acid",
+        "Jasmonic Acid",
+        "Salicylic acid"
+      ],
+      "options": [
+        "703043-local-1",
+        "703043-local-2",
+        "703043-local-3",
+        "703043-local-4"
+      ],
+      "sourceRegion": {
+        "page": 31,
+        "box": [
+          36.6,
+          517.22,
+          405.8,
+          642.45
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 33,
+      "id": "703044",
+      "part": "B",
+      "stem": "In the model plant Arabidopsis thaliana, methionine is a precursor amino acid in the biosynthesis of",
+      "optionText": [
+        "Alkaloids",
+        "Glucosinolates",
+        "Phenolics",
+        "Terpenoids"
+      ],
+      "options": [
+        "703044-local-1",
+        "703044-local-2",
+        "703044-local-3",
+        "703044-local-4"
+      ],
+      "sourceRegion": {
+        "page": 32,
+        "box": [
+          36.6,
+          528.9,
+          411.64,
+          640.51
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 34,
+      "id": "703023",
+      "part": "B",
+      "stem": "One strand of a palindromic dsDNA is composed of 5′-CCGCGGCGG-3′. Which one of the following forms of nucleic acid structures will be adopted in water if sense and antisense strands are mixed in equal proportion followed by annealing?",
+      "optionText": [
+        "A-form of double-stranded nucleic acid",
+        "B-form of double-stranded nucleic acid",
+        "Z-form of double-stranded nucleic acid",
+        "Both will remain as single strands"
+      ],
+      "options": [
+        "703023-local-1",
+        "703023-local-2",
+        "703023-local-3",
+        "703023-local-4"
+      ],
+      "sourceRegion": {
+        "page": 33,
+        "box": [
+          36.6,
+          497.76,
+          412.29,
+          636.61
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 35,
+      "id": "703068",
+      "part": "B",
+      "stem": "Which one of the following techniques allows the study of all three types of interactions namely, protein:protein, protein:DNA, and protein:RNA?",
+      "optionText": [
+        "Differential display",
+        "Phage display",
+        "ChIP assay",
+        "Southwestern blotting"
+      ],
+      "options": [
+        "703068-local-1",
+        "703068-local-2",
+        "703068-local-3",
+        "703068-local-4"
+      ],
+      "sourceRegion": {
+        "page": 34,
+        "box": [
+          36.6,
+          564.59,
+          423.32,
+          676.19
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 36,
+      "id": "703049",
+      "part": "B",
+      "stem": "Which one of the following is true for Genome-wide association study (GWAS)?",
+      "optionText": [
+        "There is a need to make controlled crosses or work with human families with known parent-offspring relationship.",
+        "All alleles in the population are assayed at the same time.",
+        "Single nucleotide polymorphisms (SNPs) cannot be used for such studies.",
+        "Knowledge about candidate genes is essential."
+      ],
+      "options": [
+        "703049-local-1",
+        "703049-local-2",
+        "703049-local-3",
+        "703049-local-4"
+      ],
+      "sourceRegion": {
+        "page": 35,
+        "box": [
+          36.6,
+          497.11,
+          403.2,
+          635.96
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 37,
+      "id": "703040",
+      "part": "B",
+      "stem": "Which one of the following floral homeotic genes is transcribed in all four whorls during flower development?",
+      "optionText": [
+        "AP1",
+        "AP2",
+        "AP3/PI",
+        "AG"
+      ],
+      "options": [
+        "703040-local-1",
+        "703040-local-2",
+        "703040-local-3",
+        "703040-local-4"
+      ],
+      "sourceRegion": {
+        "page": 36,
+        "box": [
+          36.6,
+          582.11,
+          412.94,
+          691.12
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 38,
+      "id": "703070",
+      "part": "B",
+      "stem": "Which one of the following statistical methods compares the means of the populations?",
+      "optionText": [
+        "t-test",
+        "Chi-square test",
+        "Analysis of Variance",
+        "Principal Component Analysis"
+      ],
+      "options": [
+        "703070-local-1",
+        "703070-local-2",
+        "703070-local-3",
+        "703070-local-4"
+      ],
+      "sourceRegion": {
+        "page": 37,
+        "box": [
+          36.6,
+          470.51,
+          418.13,
+          582.11
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 39,
+      "id": "703039",
+      "part": "B",
+      "stem": "Which one of the following statements is correct for dosage compensation in human?",
+      "optionText": [
+        "X-chromosome inactivation in female occurs in a zygote immediately after fertilization.",
+        "X-chromosome inactivation is non-random, in some individuals maternal X is inactivated while in others paternal X-chromosome is inactivated.",
+        "Y-chromosome of males is seen as Barr body.",
+        "The body of female is a mosaic of cells, some having paternal X- and others having maternal X-inactivated."
+      ],
+      "options": [
+        "703039-local-1",
+        "703039-local-2",
+        "703039-local-3",
+        "703039-local-4"
+      ],
+      "sourceRegion": {
+        "page": 38,
+        "box": [
+          36.6,
+          478.29,
+          420.72,
+          644.4
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 40,
+      "id": "703059",
+      "part": "B",
+      "stem": "Which one of the following anthropogenic activities contributes the most nitrogen to the global nitrogen cycle?",
+      "optionText": [
+        "Industrial production of fertilizers",
+        "NOₓ production due to combustion of fossil fuels",
+        "Nitrogen fixation by soyabean farming",
+        "Nitrogen fixation by cultivation of legumes (excluding soyabean)"
+      ],
+      "options": [
+        "703059-local-1",
+        "703059-local-2",
+        "703059-local-3",
+        "703059-local-4"
+      ],
+      "sourceRegion": {
+        "page": 39,
+        "box": [
+          36.6,
+          589.9,
+          408.39,
+          703.44
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
     },
     {
       "n": 41,
