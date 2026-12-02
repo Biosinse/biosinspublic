@@ -35,7 +35,7 @@
       "The highest acceleration rate achieved during the journey is 20 kmph"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Speed versus time graph"
   },
   "5": {
@@ -56,7 +56,7 @@
       "T₁ > T₂ < T₃"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Pressure-volume curves labelled T₁, T₂, T₃"
   },
   "7": {
@@ -86,7 +86,7 @@
       "Population Interactions"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Diagram showing immigration, natality, mortality and emigration"
   },
   "10": {
@@ -134,7 +134,7 @@
       "The number of commodities that experienced a price decline for two or more consecutive years is 2"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Mid-year commodity prices A–E from 2020–2025"
   },
   "15": {
@@ -155,7 +155,7 @@
       "State A – 2024"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Paired population bars for states A and B from 2020 through 2025"
   },
   "17": {
@@ -743,7 +743,7 @@
       "a : No effectors, b : CTP, c : ATP"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Aspartate concentration versus initial rate plot with curves a, b and c"
   },
   "82": {
@@ -908,7 +908,7 @@
       "a: papain; b: mercaptoethanol"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "IgG cleavage schematic with pathways a and b and products I and II"
   },
   "100": {
@@ -947,7 +947,7 @@
       "Use of constitutive promoters at ‘a’ and ‘c’."
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Four-segment biosensor construct: a, Transcription factor, c, GFP"
   },
   "104": {
@@ -1175,7 +1175,7 @@
       "a: transcription start site, b: −10, c: extended −10, d: spacer, e: −35, f: UP element"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "Bacterial promoter schematic labelled a–f"
   },
   "129": {
@@ -1295,7 +1295,7 @@
       "Option 4 diagram"
     ],
     "figureRequired": true,
-    "figureStatus": "pending",
+    "figureStatus": "verified-original-crop",
     "figureAlt": "DNA sequence and adaptor with labelled ends"
   },
   "142": {
