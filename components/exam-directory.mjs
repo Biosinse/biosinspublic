@@ -1,4 +1,5 @@
 import {originalPaper} from '../data/past-papers.mjs';
+import {addHighYieldPages,tableLibraryRoot,tableUnitUrl} from './csir-revision-tables.mjs';
 import {paperYearPanel,makePaperPages} from './past-paper.mjs';
 import {practicePanel} from './biology-practice.mjs';
 import {scientificIcon,scientificSymbol,examSymbol,paperSymbol,unitSymbol} from './scientific-icons.mjs';
@@ -77,8 +78,9 @@ for(const e of examDirectory){
  add(pr+'practice/',p.name+' · Practice at Your Own Pace','Build a personalised biology practice session.',[...pc,['Practice at Your Own Pace']],practicePanel(e,p));
  pages.at(-1).styles.push('/css/biology-practice.css');pages.at(-1).scripts=['/js/biology-practice.js'];
  for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
- add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
+ add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],(kind==='quick-revision'&&lsArchive(e,p)?grid([card(tableLibraryRoot,'High-Yield Tables','Revision library','Unit → Section → Subsection · concise concept comparisons.','book')])+'<h2 class="directory-heading">Unit-wise revision</h2>':'')+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
  }
+ if(lsArchive(e,p))addHighYieldPages({add,card,grid,p,pc,unitSymbol});
  const archive=pr+'previous-year-papers/';
  if(lsArchive(e,p)){
  add(archive,p.name+' · Previous Year Papers','Browse by examination year, cycle, date and shift.',[...pc,['Previous Year Papers']],lsNotice+lsYearGrid(archive)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
@@ -122,7 +124,7 @@ for(const e of examDirectory){
  add(ur+'practice/',u+' · Practice at Your Own Pace','Build a session with this unit preselected.',[...uc,['Practice at Your Own Pace']],practicePanel(e,p,String(i+1).padStart(2,'0')));
  pages.at(-1).styles.push('/css/biology-practice.css');pages.at(-1).scripts=['/js/biology-practice.js'];
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],existing||pending('Study'));
- add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
+ add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],lsArchive(e,p)?grid([card(tableUnitUrl(i),'High-Yield Tables','Unit '+(i+1),'Choose a section and subsection.','book')]):pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
  add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+(lsArchive(e,p)?lsYearGrid(ua):yearGrid(ua))+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
  for(const y of (lsArchive(e,p)?lsYears:yearSlots))add(ua+y+'/',u+' · '+y,'Unit-specific question availability.',[...uc,['Previous Year Papers',ua],[String(y)]],yearNote(e,true)+'<p>'+button('Full paper archive for '+y,archive+y+'/','outline')+'</p>');
