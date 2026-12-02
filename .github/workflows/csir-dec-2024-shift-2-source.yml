@@ -1,4 +1,4 @@
-name: Extract December 2024 Shift 2 source draft
+name: Extract December 2024 Shift 2 reviewed source draft
 on:
   push:
     branches: ['feature/csir-dec-2024-shift-2-native']
