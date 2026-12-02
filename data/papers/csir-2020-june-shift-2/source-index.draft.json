@@ -632,9 +632,7 @@
         "8024373767",
         "8024373768"
       ],
-      "correctSourceOptionIds": [
-        "8024373766"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 43,
@@ -1367,9 +1365,7 @@
         "8024373963",
         "8024373964"
       ],
-      "correctSourceOptionIds": [
-        "8024373962"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 92,
@@ -1382,9 +1378,7 @@
         "8024373967",
         "8024373968"
       ],
-      "correctSourceOptionIds": [
-        "8024373966"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 93,
@@ -1772,9 +1766,7 @@
         "8024374071",
         "8024374072"
       ],
-      "correctSourceOptionIds": [
-        "8024374071"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 119,
