@@ -9,3 +9,127 @@ body:not(.note-page):not(.home-page) main{padding-bottom:85px}body:not(.note-pag
 @media(max-width:680px){.site-header{height:74px}.header-inner{width:calc(100% - 32px)}.brand{font-size:26px}.saved-link{border-radius:50%;padding:9px}.premium-hero{grid-template-columns:1fr;gap:40px;padding-block:43px 39px}.premium-hero-copy .eyebrow{font-size:8px;letter-spacing:.12em;margin-bottom:26px}.premium-hero h1{font-size:77px;line-height:1.02;margin-bottom:25px}.premium-lede{font-size:18px;line-height:1.7}.premium-description{font-size:13px;line-height:1.9;max-width:345px;margin-top:17px}.premium-actions{margin-top:25px;gap:10px}.premium-actions .button{font-size:10px;padding-inline:19px;min-height:46px;gap:16px}.premium-access{font-size:9px;margin-top:22px}.life-atlas{border-top-left-radius:120px;max-width:440px;width:100%;margin:auto}.atlas-top{font-size:7px;padding-left:60px}.atlas-art{padding:0 6px}.atlas-bottom{padding:0 24px 26px}.atlas-bottom>span:first-child{font-size:7px}.atlas-bottom strong{font-size:22px}.atlas-seal{width:47px;height:47px}.premium-search{grid-template-columns:1fr;gap:22px;padding-block:29px 33px}.premium-search>.search-large{max-width:none}.premium-search h2{font-size:31px}.premium-search .eyebrow{font-size:8px}.premium-search .intent-switch{gap:23px}.premium-search .intent-switch button{font-size:10px}.premium-search .search-form input[type=search]{font-size:11px;padding-inline:8px}.premium-paths{padding-block:44px}.premium-paths h2{font-size:42px}.premium-paths .section-heading{margin-bottom:28px}.premium-path-grid{grid-template-columns:1fr;gap:16px}.premium-path{padding:26px}.path-cap{padding-bottom:22px}.path-cap>span{font-size:8px}.premium-path h3{font-size:35px;min-height:0;max-width:none}.premium-path .path-headline{font-size:21px;min-height:0;margin-top:16px}.premium-path>p:not(.path-headline){font-size:13px;max-width:none;margin-top:11px;margin-bottom:26px}.path-cta{font-size:11px;padding-top:19px}.path-arrow{width:35px;height:35px}.premium-manifesto{padding-block:42px}.manifesto-inner{grid-template-columns:1fr;gap:30px}.manifesto-inner h2{font-size:38px}.manifesto-inner>div:nth-child(2)>p:not(.eyebrow){font-size:13px}.manifesto-principles{padding-top:7px}.manifesto-principles h3{font-size:15px}.manifesto-principles p{font-size:12px}.premium-end{padding-block:40px 46px}.premium-end .eyebrow{font-size:7px;max-width:250px;line-height:1.9;margin-bottom:17px}.premium-end h2{font-size:57px}.premium-end>a{top:85px;width:43px;height:43px}.premium-end>a .icon{width:20px;height:20px}.site-footer{padding-top:30px}.footer-top p{font-size:14px}.footer-bottom nav a{font-size:10px}.site-footer .brand{font-size:24px}body:not(.note-page):not(.home-page) main{padding-bottom:48px}body:not(.note-page) .page-intro{padding-block:38px 40px}body:not(.note-page) .page-intro h1{font-size:49px}body:not(.note-page) .lede{font-size:14px;line-height:1.9}body:not(.note-page) .breadcrumbs{font-size:9px}}
 @media(max-width:360px){.premium-hero h1{font-size:67px}.premium-actions .button{font-size:9px;padding-inline:15px;gap:11px}.premium-search .intent-switch{gap:16px}.premium-search .intent-switch button{font-size:9px}.atlas-top{font-size:6px}.atlas-bottom strong{font-size:19px}.premium-end h2{font-size:51px}.premium-path{padding:23px}body:not(.note-page) .page-intro h1{font-size:43px}}
 @media(prefers-reduced-motion:reduce){.premium-path,body:not(.note-page) .level-card,body:not(.note-page) .exam-card,body:not(.note-page) .category-grid>a{transition:none}.premium-path:hover,body:not(.note-page) .level-card:hover,body:not(.note-page) .exam-card:hover,body:not(.note-page) .category-grid>a:hover{transform:none}}}
+
+
+/* Sitewide design refinement: shared shell, discovery, reading and responsive controls.
+   The standalone English Practice application has its own stylesheet. */
+@layer responsive {
+@media screen {
+:root{--muted:#56665b}
+.site-header{height:76px;background:var(--paper)}
+.header-inner{gap:clamp(12px,2vw,30px)}
+.desktop-nav{margin-left:0;gap:clamp(20px,3vw,36px)}
+.desktop-nav a{font-size:14px;font-weight:550;padding:24px 0}
+.desktop-nav a[aria-current]:after{bottom:14px;width:100%;border-radius:2px}
+.header-actions{gap:10px}
+.header-actions .icon-button,.saved-link{min-height:44px;min-width:44px;justify-content:center}
+.saved-link{font-size:13px}
+.header-actions a,.header-actions button{border-radius:12px;transition:background-color .18s ease,color .18s ease}
+.header-actions a:hover,.header-actions button:hover{background:#e4ebda;color:#163d32}
+.mobile-nav{max-height:calc(100dvh - 76px);overflow-y:auto}
+.mobile-nav a{min-height:48px;align-items:center;font-size:15px}
+.mobile-nav a[aria-current]{font-weight:650;background:#e8efdf;padding-inline:12px;border-radius:8px}
+.breadcrumbs,body:not(.note-page) .breadcrumbs{font-size:12px;overflow-wrap:anywhere}
+body:not(.note-page) .page-intro{padding-block:clamp(32px,5vw,60px)}
+body:not(.note-page) .page-intro h1{font-size:clamp(38px,6vw,76px);overflow-wrap:anywhere}
+body:not(.note-page) .lede{font-size:17px;line-height:1.75}
+.premium-hero{grid-template-columns:minmax(0,1fr) minmax(0,.94fr);gap:clamp(30px,6vw,82px);padding-block:clamp(40px,6vw,72px)}
+.premium-hero h1{font-size:clamp(48px,7.2vw,96px);line-height:1.04}
+.premium-description{font-size:16px;line-height:1.75;max-width:46ch}
+.premium-hero-copy .eyebrow,.premium-access{font-size:11px}
+.premium-actions .button,.button{font-size:14px;min-height:46px;border-radius:10px}
+.premium-actions .button{border-radius:50px}
+.premium-search{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,65px)}
+.intent-switch,.premium-search .intent-switch,.search-page .intent-switch{gap:12px;flex-wrap:wrap}
+.intent-switch button,.premium-search .intent-switch button,.search-page .intent-switch button{font-size:13px;white-space:normal;min-height:44px;color:#425849}
+.search-form,.premium-search .search-form{border-radius:12px}
+.search-form input[type=search],.premium-search .search-form input[type=search],.search-page .search-form input[type=search]{font-size:16px}
+.search-form button,.premium-search .search-form button{width:44px;height:44px}
+.search-form:focus-within{border-color:#537a50;box-shadow:0 0 0 3px #6e95622b}
+.premium-path-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.premium-path,.level-card,.exam-card,.article-card,.category-grid>a,.support-grid>a{border-radius:14px;min-width:0;overflow-wrap:anywhere}
+.premium-path{padding:clamp(20px,2.5vw,30px)}
+.premium-path h3{min-height:0;line-height:1.15}
+.premium-path .path-headline{min-height:0;color:#465f3b}
+.premium-path>p:not(.path-headline),.level-card p,.exam-card p:not(.eyebrow),.category-grid p,.article-card p:not(.eyebrow),.collection-note p{font-size:15px;line-height:1.7}
+.path-cap>span,.path-cta,.text-link{font-size:12px}
+.path-cap>span{color:#53684f}
+.path-arrow{flex-shrink:0}
+.tag{font-size:12px}
+.tag.quiet{color:#536358;border-color:#c9d0c3}
+.tag.gold{color:#6b4c15}
+.eyebrow{color:#54675a}
+.premium-path:focus-visible,.level-card:focus-visible,.exam-card:focus-visible,.article-card:focus-visible,.category-grid>a:focus-visible,.support-grid>a:focus-visible{outline-offset:4px}
+.home-practice-feature{margin-block:0 clamp(30px,5vw,60px)}
+.home-practice-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;padding:clamp(22px,4vw,36px);border:1px solid #bed0b5;border-radius:18px;background:linear-gradient(115deg,#e6efdc,#f6f5eb);transition:box-shadow .2s,border-color .2s,transform .2s}
+.home-practice-mark{display:grid;place-items:center;width:72px;height:72px;border-radius:18px;background:#183e32;color:#eff5e9;font-family:var(--serif);font-size:30px;letter-spacing:-.05em}
+.home-practice-card h2{font-size:clamp(26px,3vw,38px);margin:7px 0;line-height:1.15}
+.home-practice-card p:not(.eyebrow){font-size:15px;line-height:1.6}
+.home-practice-card .practice-launch{display:inline-flex;align-items:center;gap:12px;border-radius:50px;padding:13px 18px;background:#183e32;color:#fff;font-size:14px;font-weight:600;white-space:nowrap}
+.support-grid a[href="/exams/english-practice/"]{background:#e7efdc;border-color:#b9cdb0}
+.note-header h1{overflow-wrap:anywhere}
+.note-content,.note-section,.note-layout>*{min-width:0}
+.note-section>p,.content-prose,.content-prose p{font-size:16px;line-height:1.8}
+.diagram-controls button,.segmented button,.step-controls button,.answer-options button{min-height:44px;font-size:13px}
+.table-wrap{max-width:100%;overflow-x:auto}
+.footer-bottom nav{flex-wrap:wrap;gap:4px 18px;justify-content:flex-start}
+.footer-bottom nav a{font-size:13px;min-height:44px}
+.footer-bottom>span{font-size:12px}
+.site-footer .footer-support{font-size:13px}
+}
+@media screen and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.premium-path:hover,.level-card:hover,.exam-card:hover,.article-card:hover,.category-grid>a:hover,.support-grid>a:hover,.home-practice-card:hover{transform:translateY(-3px);border-color:#8ba684;box-shadow:0 12px 30px #193c3114}
+.premium-path,.level-card,.exam-card,.article-card,.category-grid>a,.support-grid>a{transition:transform .2s,border-color .2s,box-shadow .2s}
+.path-arrow,.text-link .icon,.practice-launch .icon{transition:transform .2s}
+.premium-path:hover .path-arrow,.home-practice-card:hover .practice-launch .icon,.support-grid>a:hover .text-link .icon{transform:translateX(3px)}
+}
+@media screen and (max-width:1000px){.desktop-nav{display:none}.menu-toggle{display:inline-flex}}
+@media screen and (max-width:760px){
+.premium-hero,.premium-search,.premium-path-grid{grid-template-columns:minmax(0,1fr)}
+.premium-hero{gap:30px}
+.premium-hero h1{font-size:clamp(43px,10vw,70px)}
+.premium-paths h2{font-size:clamp(34px,7vw,46px)}
+.premium-paths .section-heading>p,.exam-support .section-heading>p{display:block}
+.premium-paths .section-heading,.exam-support .section-heading{flex-direction:column;gap:12px}
+.premium-path .path-headline{font-size:20px}
+.home-practice-card{grid-template-columns:48px minmax(0,1fr);gap:16px}
+.home-practice-mark{width:48px;height:48px;border-radius:12px;font-size:23px;align-self:start}
+.home-practice-card .practice-launch{grid-column:2;justify-self:start}
+}
+@media screen and (max-width:440px){
+.header-inner{width:calc(100% - 20px);gap:5px}
+.header-actions{gap:2px}
+.brand{font-size:24px;gap:5px}
+.brand>svg{width:23px}
+.saved-link>span:not(.saved-count){display:none}
+.saved-link{padding:6px}
+.saved-count{padding-inline:3px}
+.category-grid{grid-template-columns:minmax(0,1fr)}
+.category-grid h3,.category-grid p{min-height:0}
+.footer-top p{margin-left:0}
+.premium-end h2{font-size:clamp(38px,10vw,54px)}
+.premium-end>a{position:static;margin-top:18px}
+}
+@media screen and (prefers-reduced-motion:reduce){
+.home-practice-card,.header-actions a,.header-actions button{transition:none}
+.home-practice-card:hover{transform:none}
+}
+}
+
+@layer responsive {
+@media screen {
+.footer-bottom{flex-wrap:wrap}
+.up-subject-card p,.up-unit-card p,.up-exam-card p{font-size:15px;line-height:1.7}
+.up-mini,.up-note-state{color:#4f6756;font-size:12px}
+.up-note-title{font-size:15px}
+.up-jump a{min-height:44px;display:inline-flex;align-items:center;font-size:13px}
+.up-note-row{min-width:0}
+.up-note-title{overflow-wrap:anywhere}
+}
+@media screen and (max-width:480px){
+.up-note-row{grid-template-columns:36px minmax(0,1fr) 14px;gap:10px}
+.up-note-row .up-note-state{grid-column:2;grid-row:2;white-space:normal}
+.up-note-row .up-chevron{grid-column:3;grid-row:1 / span 2}
+.up-note-adjacent a{max-width:100%}
+}
+}
