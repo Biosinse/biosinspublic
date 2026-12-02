@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 10799,
-  "pendingEntries": 9590,
-  "correctedEntries": 9282,
-  "reconstructedQuestions": 9528,
+  "completedEntries": 13599,
+  "pendingEntries": 6790,
+  "correctedEntries": 12017,
+  "reconstructedQuestions": 12263,
   "preservedEntries": 337,
   "repairedEntries": 474,
-  "verifiedDistractors": 31017,
+  "verifiedDistractors": 39222,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 26424,
+  "authoredDistractors": 34629,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 460,
-  "legacyExcludedPendingReview": 431,
+  "quarantinedEntries": 525,
+  "legacyExcludedPendingReview": 389,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -236,14 +236,14 @@
     {
       "id": "D1",
       "total": 3749,
-      "completed": 500,
-      "quarantined": 3,
-      "pending": 3249,
-      "percentage": 13.34,
+      "completed": 3300,
+      "quarantined": 68,
+      "pending": 449,
+      "percentage": 88.02,
       "reused": 0,
-      "eligibleSourceRows": 3682,
-      "uniqueFullScopeQuestions": 3682,
-      "automatedFlags": 64
+      "eligibleSourceRows": 3659,
+      "uniqueFullScopeQuestions": 3659,
+      "automatedFlags": 22
     },
     {
       "id": "D2",
@@ -1411,225 +1411,225 @@
       "id": "D1-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "5df4392e174e0018f38f6c94cfb6145f9c073e42"
     },
     {
       "id": "D1-0601-0700",
       "from": 601,
       "to": 700,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "5df4392e174e0018f38f6c94cfb6145f9c073e42"
     },
     {
       "id": "D1-0701-0800",
       "from": 701,
       "to": 800,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "5df4392e174e0018f38f6c94cfb6145f9c073e42"
     },
     {
       "id": "D1-0801-0900",
       "from": 801,
       "to": 900,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "9b52f0fb33dfd3d3d33abe10fa3f514cfc711095"
     },
     {
       "id": "D1-0901-1000",
       "from": 901,
       "to": 1000,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "9b52f0fb33dfd3d3d33abe10fa3f514cfc711095"
     },
     {
       "id": "D1-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "9b52f0fb33dfd3d3d33abe10fa3f514cfc711095"
     },
     {
       "id": "D1-1101-1200",
       "from": 1101,
       "to": 1200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "6e7eee5aa7eeb86b09e3047f455e7901254ea5c1"
     },
     {
       "id": "D1-1201-1300",
       "from": 1201,
       "to": 1300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "6e7eee5aa7eeb86b09e3047f455e7901254ea5c1"
     },
     {
       "id": "D1-1301-1400",
       "from": 1301,
       "to": 1400,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "6e7eee5aa7eeb86b09e3047f455e7901254ea5c1"
     },
     {
       "id": "D1-1401-1500",
       "from": 1401,
       "to": 1500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "fc16c1f19ddbe663acf5184cb79fd4cefd82d7e6"
     },
     {
       "id": "D1-1501-1600",
       "from": 1501,
       "to": 1600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "fc16c1f19ddbe663acf5184cb79fd4cefd82d7e6"
     },
     {
       "id": "D1-1601-1700",
       "from": 1601,
       "to": 1700,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "fc16c1f19ddbe663acf5184cb79fd4cefd82d7e6"
     },
     {
       "id": "D1-1701-1800",
       "from": 1701,
       "to": 1800,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "88014243ff47654bab093e960c829e1dba508193"
     },
     {
       "id": "D1-1801-1900",
       "from": 1801,
       "to": 1900,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "88014243ff47654bab093e960c829e1dba508193"
     },
     {
       "id": "D1-1901-2000",
       "from": 1901,
       "to": 2000,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "88014243ff47654bab093e960c829e1dba508193"
     },
     {
       "id": "D1-2001-2100",
       "from": 2001,
       "to": 2100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "7a8d781ccd31937f05f1f6f1a5bbb5fa5221b118"
     },
     {
       "id": "D1-2101-2200",
       "from": 2101,
       "to": 2200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "42bf327cc0fff2c08abf45eca814b0a72371f4c7"
     },
     {
       "id": "D1-2201-2300",
       "from": 2201,
       "to": 2300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "42bf327cc0fff2c08abf45eca814b0a72371f4c7"
     },
     {
       "id": "D1-2301-2400",
       "from": 2301,
       "to": 2400,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "78918962786e1dab287bd250cff6d6de0d2a49fc"
     },
     {
       "id": "D1-2401-2500",
       "from": 2401,
       "to": 2500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "78918962786e1dab287bd250cff6d6de0d2a49fc"
     },
     {
       "id": "D1-2501-2600",
       "from": 2501,
       "to": 2600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "78918962786e1dab287bd250cff6d6de0d2a49fc"
     },
     {
       "id": "D1-2601-2700",
       "from": 2601,
       "to": 2700,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "44512ed7ef477e7cf70c1189ff1b92b3e616324a"
     },
     {
       "id": "D1-2701-2800",
       "from": 2701,
       "to": 2800,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "44512ed7ef477e7cf70c1189ff1b92b3e616324a"
     },
     {
       "id": "D1-2801-2900",
       "from": 2801,
       "to": 2900,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "3d48152c7a074498aab344dd0e7950ef528becb9"
     },
     {
       "id": "D1-2901-3000",
       "from": 2901,
       "to": 3000,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "5350143091dd79116747c85084317753413fe7a8"
     },
     {
       "id": "D1-3001-3100",
       "from": 3001,
       "to": 3100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "5350143091dd79116747c85084317753413fe7a8"
     },
     {
       "id": "D1-3101-3200",
       "from": 3101,
       "to": 3200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "8ed433ca4783de6396fbbecf955f21026c3f0971"
     },
     {
       "id": "D1-3201-3300",
       "from": 3201,
       "to": 3300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "0ffe23e54904529ff6649c418a79538a7f986259"
     },
     {
       "id": "D1-3301-3400",
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "D1-0401-0500",
-  "nextPendingBatch": "D1-0501-0600"
+  "lastCompletedCheckpoint": "D1-3201-3300",
+  "nextPendingBatch": "D1-3301-3400"
 }
