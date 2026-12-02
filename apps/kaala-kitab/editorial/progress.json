@@ -1301,7 +1301,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "12d34631345d7d186df115a066d91e09a2224970"
     },
     {
       "id": "C8-0001-0100",
@@ -1309,7 +1309,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "12d34631345d7d186df115a066d91e09a2224970"
     },
     {
       "id": "C8-0101-0200",
