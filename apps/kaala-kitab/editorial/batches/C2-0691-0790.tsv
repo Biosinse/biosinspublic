@@ -13,7 +13,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 702	Implanted	Select the synonym of INSTILLED in this context: instilled confidence in the pupils.	Destroyed	Undermined	Eradicated	Instilled means implanted in this context.
 703	Offend	Select the synonym of INSULT in this context: insult a guest.	Compliment	Flatter	Honour	Insult means offend in this context.
 704	Insurmountable	Select the synonym of INSUPERABLE in this context: an insuperable obstacle.	Manageable	Surmountable	Trivial	Insuperable means insurmountable in this context.
-705	Constituent	Select the synonym of INTEGRANT in this context: an integrant part of the whole.	Aggregate	Totality	Ensemble	Integrant means constituent in this context.
+705	Constituent	Select the synonym of INTEGRANT in this context: an integrant of the whole.	Aggregate	Totality	Ensemble	Integrant means constituent in this context.
 706	Heighten	Select the synonym of INTENSIFY in this context: intensify the pressure.	Reduce	Alleviate	Attenuate	Intensify means heighten in this context.
 707	Prohibition	Select the synonym of INTERDICTION in this context: an interdiction of trade.	Permission	Exemption	Authorisation	Interdiction means prohibition in this context.
 708	Intrude	Select the synonym of INTERFERE in this context: interfere in private affairs.	Withdraw	Abstain	Retreat	Interfere means intrude in this context.
@@ -92,7 +92,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 781	Enlarge	Select the synonym of MAGNIFY in this context: magnify a tiny image.	Shrink	Reduce	Minimise	Magnify means enlarge in this context.
 782	Illness	Select the synonym of MALADY in this context: a persistent malady.	Health	Recovery	Remedy	Malady means illness in this context.
 783	@quarantine	The damaged headword Ma; wae cannot be securely restored from Besmirch alone.
-784	Virulent	Select the synonym of MALIGNANT in this context: a malignant tumour.	Benign	Harmless	Innocuous	Malignant means virulent in this context.
+784	Cancerous	Select the synonym of MALIGNANT in this context: a malignant tumour.	Benign	Noncancerous	Harmless	Malignant means cancerous in this context.
 785	Directive	Select the synonym of MANDATE in this context: a legal mandate.	Suggestion	Request	Invitation	Mandate means directive in this context.
 786	Compulsory	Select the synonym of MANDATORY in this context: mandatory training.	Optional	Voluntary	Discretionary	Mandatory means compulsory in this context.
 787	Jaw	Select the synonym of MANDIBLE in this context: the lower mandible.	Skull	Spine	Rib	Mandible means jaw in this context.
