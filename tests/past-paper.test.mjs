@@ -44,3 +44,16 @@ test('invalid local attempts are rejected and valid answers retained without per
  const q=p.questions[0];const state=sanitise(p,{id:p.id,started:10,deadline:1000,index:0,answers:{[q.id]:q.options[1],fake:'bad'},flags:[q.id,'fake']});
  assert.deepEqual(state.answers,{[q.id]:q.options[1]});assert.deepEqual(state.flags,[q.id]);
 });
+
+test('CSIR archive keeps cycles, shifts and legacy paper routes distinct',()=>{
+ const pages=makePages(), map=new Map(pages.map(x=>[x.path,x]));
+ const root=base.replace('2026/',''), canonical=base+'june/shift-1/';
+ for(const route of [canonical,canonical+'view/',canonical+'attend/',base+'view/',base+'attend/',base+'december/shift-2/',root+'2024/december/shift-1/',root+'2024/december/shift-2/',root+'2023/december-2022-june-2023/shift-1/',root+'2023/december-2022-june-2023/shift-2/',root+'2019/december/2019-12-27-assam-meghalaya/',root+'2011/june/paper/']) assert.ok(map.has(route),route);
+ assert.match(map.get(root+'2022/').content,/2023\/december-2022-june-2023\//);
+ assert.match(map.get(base+'december/shift-2/').content,/Upcoming examination/);
+ assert.ok(!map.has(base+'december/shift-2/attend/'));
+ assert.ok(!map.has(root+'2024/december/shift-1/attend/'));
+ assert.equal((map.get(canonical+'view/').content.match(/data-question-number="/g)||[]).length,145);
+ assert.match(map.get(canonical+'view/').content,/csir-life-sciences-2026-june-shift-1/);
+ for(const page of pages.filter(x=>x.path.startsWith(root))) assert.equal(pages.filter(x=>x.path===page.path).length,1,page.path);
+});
