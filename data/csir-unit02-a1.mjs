@@ -82,13 +82,6 @@ export const cellWallTables = [
   },
   {
     "title": "Gram-positive versus Gram-negative cell envelopes",
-    "figure": [
-      "Bacteria cell wall.svg",
-      "Franciscosp2",
-      "CC BY 3.0",
-      "https://creativecommons.org/licenses/by/3.0/",
-      "Top: Gram-negative with an outer membrane and thin peptidoglycan; bottom: Gram-positive with thick peptidoglycan."
-    ],
     "headers": [
       "Feature",
       "Typical Gram-positive",
@@ -98,69 +91,69 @@ export const cellWallTables = [
     "rows": [
       [
         "Membranes",
-        "One cytoplasmic membrane",
-        "Inner and outer membranes",
-        "Peptidoglycan is outside the cytoplasmic membrane in both."
+        "One cytoplasmic membrane lies beneath the thick cell wall.",
+        "An inner cytoplasmic membrane and an outer membrane enclose the periplasm.",
+        "Both have peptidoglycan outside the cytoplasmic membrane; only the typical Gram-negative envelope has an outer membrane."
       ],
       [
         "Peptidoglycan",
-        "Thick, multilayered",
-        "Thin, within periplasm",
-        "Thickness varies with species and growth conditions."
+        "Multiple layers of peptidoglycan form a thick wall outside the membrane.",
+        "A thin peptidoglycan layer lies within the periplasm, beneath the outer membrane.",
+        "The wall material is the same in both. Its relative thickness and position distinguish the typical envelopes."
       ],
       [
         "Teichoic acids",
-        "Common wall teichoic acid and lipoteichoic acid",
-        "Usually absent",
-        "LTA anchors to membrane; WTA covalently links to wall."
+        "Wall teichoic acids attach to peptidoglycan; lipoteichoic acids carry a membrane lipid anchor.",
+        "These two classes are not typical components of the Gram-negative envelope.",
+        "The name identifies the attachment: wall teichoic acid to the wall, lipoteichoic acid to membrane lipid."
       ],
       [
-        "LPS",
-        "Absent in typical monoderm Gram-positive",
-        "Outer leaflet of outer membrane in many species",
-        "Lipid A is endotoxin, not O antigen."
+        "Lipopolysaccharide (LPS)",
+        "There is no LPS-bearing outer membrane in the typical envelope.",
+        "LPS occupies much of the outer leaflet of the outer membrane; lipid A anchors it.",
+        "Lipid A is the endotoxin-active part of LPS. O antigen is the outward-facing polysaccharide, not the membrane anchor."
       ],
       [
         "Porins",
-        "No classical Gram-negative outer membrane porins",
-        "Outer membrane channels",
-        "Porin loss can reduce drug penetration."
+        "A typical single-membrane envelope lacks classical outer-membrane porins.",
+        "Porins in the outer membrane allow selected small solutes to diffuse across it.",
+        "Porins are selective channels, not pumps. Selectivity depends on properties such as solute size and charge."
       ],
       [
         "Periplasm",
-        "Narrow extracellular compartment can exist",
-        "Well-defined between membranes",
-        "Do not claim Gram-positive has absolutely no periplasm."
+        "A narrow region may lie outside the cytoplasmic membrane beneath the wall; no outer membrane encloses it.",
+        "The region between the two membranes contains peptidoglycan and soluble proteins.",
+        "Look for the two membrane boundaries rather than assuming that Gram-positive cells have no extracytoplasmic space."
       ],
       [
-        "Gram staining",
-        "Retains crystal violet–iodine after decolorization; purple",
-        "Decolorized, then takes counterstain; pink",
-        "Alcohol treatment disrupts outer membrane and differentiates retention."
+        "Gram reaction",
+        "The cells retain the crystal violet–iodine complex and appear purple.",
+        "The cells lose the primary dye complex during differentiation and appear pink with the counterstain.",
+        "Pink does not mean absence of peptidoglycan; the two envelope arrangements differ in dye retention."
       ],
       [
         "Lysozyme access",
-        "Often directly accessible",
-        "Outer membrane can restrict access",
-        "EDTA-mediated permeabilization may increase susceptibility."
+        "Peptidoglycan is generally more directly exposed because there is no outer membrane.",
+        "The outer membrane can limit physical access to the underlying peptidoglycan.",
+        "Both walls contain lysozyme’s target bond. Access to that target is a separate question."
       ],
       [
         "Exceptions",
-        "Wall-less Mycoplasma; acid-fast Mycobacterium",
-        "Atypical envelopes and staining occur",
-        "Gram reaction is not identical to evolutionary classification."
+        "These features describe the usual Gram-positive pattern, not every member of a lineage.",
+        "These features describe the usual Gram-negative pattern, not every two-membrane bacterium.",
+        "A staining reaction is not a phylogenetic classification. Wall-less and acid-fast organisms need separate interpretation."
       ]
     ],
-    "takeaway": "Predict susceptibility from envelope access and the drug's actual target, not Gram category alone.",
-    "publishedFigures": [
-      {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cell_wall_composition_of_Gram-positive_and_Gram-negative_bacteria.jpg/960px-Cell_wall_composition_of_Gram-positive_and_Gram-negative_bacteria.jpg",
-        "author": "Malihe Mehdizadeh Allaf and Hassan Peerhossaini, Microorganisms (2022), Fig. 1",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "caption": "Compare thick peptidoglycan in a typical Gram-positive envelope with thin peptidoglycan and the outer membrane of a typical Gram-negative envelope.",
-        "source": "https://doi.org/10.3390/microorganisms10040696"
-      }
+    "takeaway": "Work outward from the cytoplasmic membrane. A thick external wall contrasts with thin periplasmic peptidoglycan protected by a second, outer membrane.",
+    "reading": [
+      [
+        "Prokaryotic cell envelopes and Gram reaction",
+        "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells"
+      ],
+      [
+        "Bacterial membranes and cell walls",
+        "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      ]
     ]
   },
   {
