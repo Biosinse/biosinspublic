@@ -1,3 +1,4 @@
+import {paperAssets} from '../data/past-papers.mjs';
 import {mkdir,rm,writeFile,copyFile,cp,readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -10,6 +11,7 @@ const out=path.join(root,'dist');
 const origin=new URL(process.env.BIOSINS_SITE_ORIGIN || 'https://biosins.goofyseal67.chatgpt.site').origin;
 await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
 for(const directory of ['css','js','assets']) await cp(path.join(root,directory),path.join(out,directory),{recursive:true});
+for(const asset of paperAssets()){const target=path.join(out,asset.path);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,asset.bytes);}
 const pages=makePages();
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin}));}
 // Publish the self-contained mock application at its existing English Practice route.
