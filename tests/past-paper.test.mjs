@@ -68,7 +68,12 @@ test('historical booklet variants and regional paper routes are catalogued witho
  const map=new Map(makePages().map(x=>[x.path,x])), root=base.replace('2026/','');
  for(const y of [2015,2016,2017,2018,2019])for(const cycle of (y===2019?['june']:['june','december']))for(const code of ['a','b','c']){
   const path=root+y+'/'+cycle+'/set-'+code+'/';
-  assert.ok(map.has(path),path);assert.match(map.get(path).content,/Awaiting original paper import/);assert.ok(!map.has(path+'attend/'));
+  assert.ok(map.has(path),path);
+  if(y===2019&&cycle==='june'&&code==='a'){
+   assert.ok(map.has(path+'attend/'));assert.ok(map.has(path+'view/'));
+  }else{
+   assert.match(map.get(path).content,/Awaiting original paper import/);assert.ok(!map.has(path+'attend/'));
+  }
  }
  assert.ok(map.has(root+'2013/december/guwahati/'));
  assert.ok(map.has(root+'2025/june/shift-1/'));
