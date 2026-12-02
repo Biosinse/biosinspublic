@@ -1,0 +1,3428 @@
+[
+  {
+    "n": 1,
+    "id": "135",
+    "part": "A",
+    "stem": "[[figure]]\n\nWhich one of the following, drawn in a linear scale, represents the triangle shown in the figure above?\nSelect the CORRECT option",
+    "optionText": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options": [
+      "537",
+      "538",
+      "539",
+      "540"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 3,
+      "box": [
+        72,
+        382,
+        308,
+        606
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Triangle drawn with logarithmic axes.",
+      "file": "original-figures/figure-1.png",
+      "blobSha": "43797c072616508482a7737a4e9b582f38de89ce"
+    },
+    "optionFigures": [
+      {
+        "page": 3,
+        "box": [
+          116,
+          726,
+          346,
+          894
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Linear-scale plot A",
+        "file": "original-figures/figure-1-option-1.png",
+        "blobSha": "69f904a7f708589dca85e297b39d82a752da8d27"
+      },
+      {
+        "page": 3,
+        "box": [
+          116,
+          908,
+          346,
+          1084
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Linear-scale plot B",
+        "file": "original-figures/figure-1-option-2.png",
+        "blobSha": "a3cfbbc61bbde3b5d362c9a4c2ee9fd21dd32566"
+      },
+      {
+        "page": 3,
+        "box": [
+          116,
+          1092,
+          346,
+          1266
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Linear-scale plot C",
+        "file": "original-figures/figure-1-option-3.png",
+        "blobSha": "72f827164f0625c42e0bbe44f2f721750c16b2db"
+      },
+      {
+        "page": 3,
+        "box": [
+          116,
+          1278,
+          346,
+          1438
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Linear-scale plot D",
+        "file": "original-figures/figure-1-option-4.png",
+        "blobSha": "b9255bb2a7f1fe16a2e526a2b50e383d974b6041"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "id": "139",
+    "part": "A",
+    "stem": "The sum of all the internal angles of a hexagon in degrees is",
+    "optionText": [
+      "360",
+      "540",
+      "720",
+      "600"
+    ],
+    "options": [
+      "553",
+      "554",
+      "555",
+      "556"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 3,
+    "id": "134",
+    "part": "A",
+    "stem": "The standard deviation of five numbers is zero. Which of the following must be true?",
+    "optionText": [
+      "All the numbers are zero",
+      "The median is zero",
+      "If at least one number is positive, then at least one number is negative",
+      "The difference between the median and mode of these numbers is zero"
+    ],
+    "options": [
+      "533",
+      "534",
+      "535",
+      "536"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 4,
+    "id": "144",
+    "part": "A",
+    "stem": "In a field there are some cows and ducks. If the number of heads are 33 and number of legs are 84, then what would be the ratio of the numbers of cows to ducks?",
+    "optionText": [
+      "5/6",
+      "3/8",
+      "2/5",
+      "3/5"
+    ],
+    "options": [
+      "573",
+      "574",
+      "575",
+      "576"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 5,
+    "id": "141",
+    "part": "A",
+    "stem": "Water is pumped into a long horizontal pipe at a fixed volumetric rate. The diameter of the pipe changes along its length as shown in the figure.\n\n[[figure]]\n\nThe speed of water is",
+    "optionText": [
+      "the same in sections S₁, S₂ and S₃.",
+      "lower in section S₂ compared to the other sections.",
+      "higher in section S₂ compared to the other sections.",
+      "reduces gradually from S₁ to S₃."
+    ],
+    "options": [
+      "561",
+      "562",
+      "563",
+      "564"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 4,
+      "box": [
+        68,
+        1000,
+        392,
+        1108
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Horizontal pipe with sections S₁, S₂ and S₃; the middle section is narrower.",
+      "file": "original-figures/figure-5.png",
+      "blobSha": "c3f5e1d9b891e3cb872cda93a07da798ef72f56a"
+    }
+  },
+  {
+    "n": 6,
+    "id": "140",
+    "part": "A",
+    "stem": "The wholesale price per unit of an item is C₀ up to first 19 units. The unit price falls by 10% if 20 to 29 units are purchased, and by another 10% if 30 or more units are purchased. If 120 units are bought, the unit price paid is",
+    "optionText": [
+      "0.89 C₀",
+      "0.97 C₀",
+      "0.91 C₀",
+      "0.81 C₀"
+    ],
+    "options": [
+      "557",
+      "558",
+      "559",
+      "560"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 7,
+    "id": "129",
+    "part": "A",
+    "stem": "Of the following which is the most precisely reported value of a speed measurement?",
+    "optionText": [
+      "125 km/s",
+      "12.5 × 10 km/s",
+      "125.00 km/s",
+      "1.250 × 10² km/s"
+    ],
+    "options": [
+      "513",
+      "514",
+      "515",
+      "516"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 8,
+    "id": "142",
+    "part": "A",
+    "stem": "If the length of the smallest side of a triangle is 5 units, and the sides are in arithmetic progression with positive integer difference, the number of such possible triangles is . . . . .",
+    "optionText": [
+      "3",
+      "4",
+      "5",
+      "infinite"
+    ],
+    "options": [
+      "565",
+      "566",
+      "567",
+      "568"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 9,
+    "id": "126",
+    "part": "A",
+    "stem": "When 100 balls were equally distributed among students in a class (having strength between 10 and 60), 7 balls remained undistributed. The number of balls that would remain if there were 125 balls to begin with is",
+    "optionText": [
+      "indeterminable.",
+      "1",
+      "5",
+      "9"
+    ],
+    "options": [
+      "501",
+      "502",
+      "503",
+      "504"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 10,
+    "id": "131",
+    "part": "A",
+    "stem": "States in the map below are to be coloured so that no two states having a common boundary have the same colour.\n\n[[figure]]\n\nThe minimum numbers of colours needed is",
+    "optionText": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "options": [
+      "521",
+      "522",
+      "523",
+      "524"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "kind": "original-crop-stacked",
+      "pieces": [
+        {
+          "page": 5,
+          "box": [
+            64,
+            1390,
+            488,
+            1606
+          ],
+          "sourceSize": [
+            1190,
+            1683
+          ]
+        },
+        {
+          "page": 6,
+          "box": [
+            64,
+            92,
+            488,
+            292
+          ],
+          "sourceSize": [
+            1190,
+            1683
+          ]
+        }
+      ],
+      "alt": "Map of adjacent states and sea, assembled from the two consecutive original page fragments.",
+      "file": "original-figures/figure-10.png",
+      "blobSha": "1ff2ed881eb0f53cb02fe006816bf0fb075d1946"
+    }
+  },
+  {
+    "n": 11,
+    "id": "133",
+    "part": "A",
+    "stem": "A box contains four jerseys with the players’ names printed. The four players pick up a jersey each at random. The total number of players wearing their own jersey CANNOT be",
+    "optionText": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options": [
+      "529",
+      "530",
+      "531",
+      "532"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 12,
+    "id": "127",
+    "part": "A",
+    "stem": "It is proposed to introduce daily trains between Chennai and New Delhi in both directions simultaneously, departing at each station at 6.00 PM. If the travel time is 36 hours, what is the minimum number of rakes (train sets) required to run the service?",
+    "optionText": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "options": [
+      "505",
+      "506",
+      "507",
+      "508"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 13,
+    "id": "130",
+    "part": "A",
+    "stem": "A person takes one hour more to cover a certain distance walking at a speed of 2 km/hour compared to walking at 3 km/hour. The distance is",
+    "optionText": [
+      "4 km",
+      "6 km",
+      "8 km",
+      "10 km"
+    ],
+    "options": [
+      "517",
+      "518",
+      "519",
+      "520"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 14,
+    "id": "143",
+    "part": "A",
+    "stem": "X is running around a circular track completing one round every 40 seconds. Y running in the opposite direction on the same circular track crosses X every 15 seconds. The time in seconds taken by Y to complete one round is",
+    "optionText": [
+      "12",
+      "24",
+      "30",
+      "36"
+    ],
+    "options": [
+      "569",
+      "570",
+      "571",
+      "572"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 15,
+    "id": "128",
+    "part": "A",
+    "stem": "What is the angle between the hour and minute hand of a clock at 3h:15m?",
+    "optionText": [
+      "10°",
+      "2.5°",
+      "5°",
+      "7.5°"
+    ],
+    "options": [
+      "509",
+      "510",
+      "511",
+      "512"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 16,
+    "id": "145",
+    "part": "A",
+    "stem": "In the given sequence of figures\n\n[[figure]]\n\nWhich of the following is the next figure?\nSelect the CORRECT option",
+    "optionText": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options": [
+      "577",
+      "578",
+      "579",
+      "580"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 7,
+      "box": [
+        68,
+        532,
+        434,
+        612
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Sequence of four squares containing arrows and plus signs, followed by a question mark.",
+      "file": "original-figures/figure-16.png",
+      "blobSha": "b750df7d39b49ce04ff65b59072ee5d793b7af22"
+    },
+    "optionFigures": [
+      {
+        "page": 7,
+        "box": [
+          110,
+          666,
+          202,
+          758
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Plus at top left, arrow points left.",
+        "file": "original-figures/figure-16-option-1.png",
+        "blobSha": "78671eb2188c62d3c9480ae96dde55a248610a13"
+      },
+      {
+        "page": 7,
+        "box": [
+          112,
+          766,
+          204,
+          856
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Plus at bottom left, arrow points down-left.",
+        "file": "original-figures/figure-16-option-2.png",
+        "blobSha": "f3c0def54d79cfca86d3fd66abf94917496a375e"
+      },
+      {
+        "page": 7,
+        "box": [
+          110,
+          874,
+          204,
+          966
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Plus at top left, arrow points up-left.",
+        "file": "original-figures/figure-16-option-3.png",
+        "blobSha": "a6b04b80dac9cf392f6239ff82cb6d9821702d37"
+      },
+      {
+        "page": 7,
+        "box": [
+          110,
+          974,
+          194,
+          1058
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Plus at bottom left, arrow points left.",
+        "file": "original-figures/figure-16-option-4.png",
+        "blobSha": "232f9fc44846d0627007f90f342a7883aea6e7a8"
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "id": "137",
+    "part": "A",
+    "stem": "A fair cubic die is rolled 5 times and we get the face with number 1 all 5 times on top. The probability of getting the same face on the sixth trial is",
+    "optionText": [
+      "(1 − 5/6)(1/6)",
+      "(1/6)",
+      "(1/6)⁶",
+      "5/6"
+    ],
+    "options": [
+      "545",
+      "546",
+      "547",
+      "548"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 18,
+    "id": "136",
+    "part": "A",
+    "stem": "The stacked bar chart shows the year-wise students’ participation in various games.\n\n[[figure]]\n\nWhich one of the following inferences is INCORRECT?",
+    "optionText": [
+      "In 2004, athletics was the most popular of these games.",
+      "The year 2003 witnessed highest participation in these games.",
+      "Among all the years, the popularity of Tennis was the highest in 2005.",
+      "In 2003, more students played Badminton than Cricket and Tennis combined."
+    ],
+    "options": [
+      "541",
+      "542",
+      "543",
+      "544"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 8,
+      "box": [
+        66,
+        698,
+        378,
+        868
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Stacked bars of student participation in five sports for 2001–2005.",
+      "file": "original-figures/figure-18.png",
+      "blobSha": "a42296a2708297afdb6c343637e3ee995007c5b1"
+    }
+  },
+  {
+    "n": 19,
+    "id": "138",
+    "part": "A",
+    "stem": "If 2ᵃ × 5ᵇ = 500, and a and b are integers, then a + b is",
+    "optionText": [
+      "5",
+      "6",
+      "7",
+      "indeterminable"
+    ],
+    "options": [
+      "549",
+      "550",
+      "551",
+      "552"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 20,
+    "id": "132",
+    "part": "A",
+    "stem": "The correct diagrammatic representation of the relations among the categories TEAM SPORTS, BALL GAMES, HOCKEY and KHO-KHO is\nSelect the CORRECT option",
+    "optionText": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options": [
+      "525",
+      "526",
+      "527",
+      "528"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "optionFigures": [
+      {
+        "page": 9,
+        "box": [
+          110,
+          276,
+          274,
+          360
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Venn diagram A",
+        "file": "original-figures/figure-20-option-1.png",
+        "blobSha": "d2488b4693d5883bc081517ba114fd5bced98b87"
+      },
+      {
+        "page": 9,
+        "box": [
+          112,
+          366,
+          274,
+          440
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Venn diagram B",
+        "file": "original-figures/figure-20-option-2.png",
+        "blobSha": "09d2ee2892f8fc2d77a3527a8a5f4e6ed599ce59"
+      },
+      {
+        "page": 9,
+        "box": [
+          112,
+          446,
+          272,
+          526
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Venn diagram C",
+        "file": "original-figures/figure-20-option-3.png",
+        "blobSha": "120711f9d65950c1b8b90a9992661c817fd9ddc0"
+      },
+      {
+        "page": 9,
+        "box": [
+          110,
+          532,
+          274,
+          618
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Venn diagram D",
+        "file": "original-figures/figure-20-option-4.png",
+        "blobSha": "01385401830b736719a37ac8027432dc2c3dac1f"
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "id": "14",
+    "part": "B",
+    "stem": "Which one of the following small molecule neurotransmitters is NOT synthesized from tyrosine?",
+    "optionText": [
+      "Epinephrine",
+      "Dopamine",
+      "Serotonin",
+      "Norepinephrine"
+    ],
+    "options": [
+      "53",
+      "54",
+      "55",
+      "56"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 22,
+    "id": "3",
+    "part": "B",
+    "stem": "Identify the ribose conformation in the nucleotide shown below.\n\n[[figure]]",
+    "optionText": [
+      "C2′-endo",
+      "C2′-exo",
+      "C3′-endo",
+      "C5′-exo"
+    ],
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 9,
+      "box": [
+        68,
+        1266,
+        246,
+        1406
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Nucleotide diagram with a ribose ring, base and phosphate groups.",
+      "file": "original-figures/figure-22.png",
+      "blobSha": "fe0f6dafbb8366d34bc064fc1da77d4e6d99717f"
+    }
+  },
+  {
+    "n": 23,
+    "id": "10",
+    "part": "B",
+    "stem": "Which one of the following statements made about the bacterial replisome is INCORRECT?",
+    "optionText": [
+      "The rate of forward movement of DnaB helicase along the template DNA increases 10-fold when DnaB and DNA Pol III interact, thus ensuring that the helicase does not move ahead rapidly without the polymerase.",
+      "The transient interaction of the primase with the helicase allows activation of primase activity by 1000-fold, promoting RNA primer synthesis.",
+      "The length of the Okazaki fragments is typically restricted to 1000–2000 nucleotides.",
+      "The E. coli oriC carries repeats of two sequence motifs: repeats of a 9-mer that collectively form the site at which the origin first becomes single-stranded, and repeats of a 13-mer to which the DnaA initiator protein binds."
+    ],
+    "options": [
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 24,
+    "id": "27",
+    "part": "B",
+    "stem": "Absorbed monosaccharides in intestinal epithelial cells exit via which one of the following transporters?",
+    "optionText": [
+      "GLUT2",
+      "GLUT3",
+      "GLUT4",
+      "GLUT5"
+    ],
+    "options": [
+      "105",
+      "106",
+      "107",
+      "108"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 25,
+    "id": "43",
+    "part": "B",
+    "stem": "Any movie that features dinosaurs should also have which of the following combinations of geological age-appropriate organisms? Choose the correct combination.",
+    "optionText": [
+      "Humans, angiosperms and gymnosperms, birds",
+      "Early diverging angiosperms, reptiles, amphibians",
+      "Apes, gymnosperms, birds",
+      "Early diverging gymnosperms, amphibians, reptiles"
+    ],
+    "options": [
+      "169",
+      "170",
+      "171",
+      "172"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 26,
+    "id": "18",
+    "part": "B",
+    "stem": "Which one of the following floral mutants shows the pattern ‘sepals-petals-petals’ repeated several times?",
+    "optionText": [
+      "agamous (ag)",
+      "apetala1 (ap1)",
+      "apetala3 (ap3)",
+      "pistillata (pi)"
+    ],
+    "options": [
+      "69",
+      "70",
+      "71",
+      "72"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 27,
+    "id": "28",
+    "part": "B",
+    "stem": "Given below is a pedigree indicating a pattern of inheritance:\n\n[[figure]]\n\nWhich one of the following options correctly describes the pattern of inheritance shown in the above pedigree?",
+    "optionText": [
+      "X-linked recessive",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "Autosomal dominant"
+    ],
+    "options": [
+      "109",
+      "110",
+      "111",
+      "112"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 11,
+      "box": [
+        64,
+        146,
+        206,
+        274
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Two-generation pedigree with an unshaded circle and square as parents, and a shaded circle and square as their children.",
+      "file": "original-figures/figure-27.png",
+      "blobSha": "91feb730dc3c72823ed633152f198ae4446f4687"
+    }
+  },
+  {
+    "n": 28,
+    "id": "12",
+    "part": "B",
+    "stem": "Which one of the following combinations of CD molecules and their associated functions is matched INCORRECTLY?",
+    "optionText": [
+      "CD1: Antigen-presenting proteins that present antigenic peptides to T-cell receptors on natural killer T cells (NKT)",
+      "CD8: Thymic differentiation marker for T cells",
+      "CD11a: A membrane glycoprotein that provides cell-cell adhesion by interaction with ICAM 1 (intercellular adhesion molecule 1)",
+      "CD14: Activates innate immune responses by transferring LPS-LBP complex to TLR4."
+    ],
+    "options": [
+      "45",
+      "46",
+      "47",
+      "48"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 29,
+    "id": "44",
+    "part": "B",
+    "stem": "If you want to selectively kill the newly dividing mammalian cells in a cell culture assay, which of the following methods will you use?",
+    "optionText": [
+      "Exposure to UV radiation at 250 nm.",
+      "Treatment with 5-ethynyl-2′-deoxyuridine (EdU), followed by doxorubicin hydrochloride treatment.",
+      "Treatment with 5-bromo-2′-deoxyuridine (BrdU), followed by UV-A exposure",
+      "Tritiated thymidine treatment followed by vinblastine treatment"
+    ],
+    "options": [
+      "173",
+      "174",
+      "175",
+      "176"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 30,
+    "id": "37",
+    "part": "B",
+    "stem": "Which of the following correctly represents the relationship between the rate of population growth and population size?",
+    "optionText": [
+      "Graph A",
+      "Graph B",
+      "Graph C",
+      "Graph D"
+    ],
+    "options": [
+      "145",
+      "146",
+      "147",
+      "148"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "optionFigures": [
+      {
+        "page": 12,
+        "box": [
+          76,
+          242,
+          242,
+          368
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Inverted U curve reaching the horizontal axis near K/2.",
+        "file": "original-figures/figure-30-option-1.png",
+        "blobSha": "917fd22a1e2e5e122c435771b3bb4734ce3bd424"
+      },
+      {
+        "page": 12,
+        "box": [
+          82,
+          392,
+          268,
+          530
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "Inverted U curve peaking at K/2.",
+        "file": "original-figures/figure-30-option-2.png",
+        "blobSha": "b28d407d444eae8dcd352aa405b6eeae3d8163b7"
+      },
+      {
+        "page": 12,
+        "box": [
+          78,
+          560,
+          284,
+          714
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "S-shaped growth-rate curve with a dashed line at K/2.",
+        "file": "original-figures/figure-30-option-3.png",
+        "blobSha": "e599d418e18d567f26a55d8a8f76ae9671ee12b3"
+      },
+      {
+        "page": 12,
+        "box": [
+          80,
+          742,
+          314,
+          914
+        ],
+        "sourceSize": [
+          1190,
+          1683
+        ],
+        "kind": "original-crop",
+        "alt": "S-shaped growth-rate curve with a dashed line at K.",
+        "file": "original-figures/figure-30-option-4.png",
+        "blobSha": "d21bd558e11c71c330b2c8bf85452b554635e136"
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "id": "4",
+    "part": "B",
+    "stem": "Which one of the following correctly describes the effect of a mutation in phosphofructokinase (PFK), that leads only to the loss of allosteric regulation by ATP?",
+    "optionText": [
+      "Decrease in the activity of PFK",
+      "Increase in the activity of PFK",
+      "Decrease in the amount of ADP generated by PFK",
+      "Increase in the amount of ATP generated by PFK"
+    ],
+    "options": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 32,
+    "id": "2",
+    "part": "B",
+    "stem": "At which one of the following electron transport chain complexes does Antimycin A typically inhibit the respiratory chain?",
+    "optionText": [
+      "Complex I",
+      "Complex II",
+      "Complex III",
+      "Complex IV"
+    ],
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 33,
+    "id": "9",
+    "part": "B",
+    "stem": "Histone variants play important roles in chromatin function in mammalian cells. Which one of the following statements is correct in the context of the histone variants?",
+    "optionText": [
+      "Histone variants have been reported for H3 and H4 but not for H2A and H2B",
+      "Histone variants have been reported for H3, H4, H2A but not for H2B",
+      "Histone variants have been reported for H3, H4, H2B but not for H2A",
+      "Histone variants have been reported for H3, H4, H2A and H2B"
+    ],
+    "options": [
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 34,
+    "id": "16",
+    "part": "B",
+    "stem": "Which one of the following statements is INCORRECT?",
+    "optionText": [
+      "Transient rise in Ca²⁺ is necessary for egg activation in mammals.",
+      "Sperm induces egg activation and does not involve Ca²⁺.",
+      "In many organisms, eggs secrete diffusible molecules that attract and activate sperm.",
+      "Capacitated mammalian sperm can penetrate the cumulus and bind the zona pellucida."
+    ],
+    "options": [
+      "61",
+      "62",
+      "63",
+      "64"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 35,
+    "id": "29",
+    "part": "B",
+    "stem": "In a conjugation experiment between bacterial Hfr strain ‘X’ and F⁻ cell, lac gene enters the recipient in 4 minutes, but the F⁻ cells remain auxotrophic for Leu, Trp, Ura, Glu, Phe and Gly. The mating is then allowed to proceed for 20 minutes and lac⁺ exconjugants are selected. Of the lac⁺ cells,\n\n35% are leu⁺\n98% are trp⁺\n10% are ura⁺\n65% are glu⁺\n0% are phe⁺\n81% are gly⁺\n\nSelect the correct order of the genes as they enter, from the choices given below:",
+    "optionText": [
+      "trp⁺, gly⁺, glu⁺, leu⁺, ura⁺, phe⁺, lac⁺",
+      "lac⁺, phe⁺, ura⁺, leu⁺, glu⁺, gly⁺, trp⁺",
+      "phe⁺, ura⁺, leu⁺, glu⁺, gly⁺, trp⁺, lac⁺",
+      "lac⁺, trp⁺, gly⁺, glu⁺, leu⁺, ura⁺, phe⁺"
+    ],
+    "options": [
+      "113",
+      "114",
+      "115",
+      "116"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 36,
+    "id": "31",
+    "part": "B",
+    "stem": "The additive nature of a genetic map as suggested by Alfred Sturtevant and T. H. Morgan is possible if there is:",
+    "optionText": [
+      "no interference in crossovers.",
+      "complete interference in crossovers.",
+      "partial interference in crossovers.",
+      "variable interference in crossovers dependent on the genetic distances."
+    ],
+    "options": [
+      "121",
+      "122",
+      "123",
+      "124"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 37,
+    "id": "7",
+    "part": "B",
+    "stem": "Which one of the following conditions represents autopolyploidy?",
+    "optionText": [
+      "More than two sets of chromosomes, both of which are from the same parental species.",
+      "More than two sets of chromosomes, both of which are from the different parental species.",
+      "More than two sets of chromosomes only from a single parent.",
+      "Duplication of a chromosomal locus leading to spontaneous increase in the copy number of a gene."
+    ],
+    "options": [
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 38,
+    "id": "26",
+    "part": "B",
+    "stem": "Which one does NOT occur as a physiological adjustment during heat acclimatization?",
+    "optionText": [
+      "Lowered threshold for start of sweating",
+      "Effective distribution of cardiac output",
+      "Improved skin blood flow",
+      "Increased salt concentration of sweat"
+    ],
+    "options": [
+      "101",
+      "102",
+      "103",
+      "104"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 39,
+    "id": "6",
+    "part": "B",
+    "stem": "Individual chromosomes are clearly seen during which phase of the cell cycle?",
+    "optionText": [
+      "G₀",
+      "G₁",
+      "S",
+      "M"
+    ],
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 40,
+    "id": "36",
+    "part": "B",
+    "stem": "Which of the following is typically true of invasive species?",
+    "optionText": [
+      "They are r-selected",
+      "They are K-selected",
+      "They are habitat specialists",
+      "They are always introduced by humans"
+    ],
+    "options": [
+      "141",
+      "142",
+      "143",
+      "144"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 41,
+    "id": "34",
+    "part": "B",
+    "stem": "The following are selected plant apomorphies:\n\nA. Development of xylem\nB. Development of cuticle\nC. Development of independent sporophyte\nD. Development of eustele\n\nWhich option represents the correct evolutionary sequence of the above?",
+    "optionText": [
+      "A–D–B–C",
+      "C–A–B–D",
+      "B–C–A–D",
+      "C–B–D–A"
+    ],
+    "options": [
+      "133",
+      "134",
+      "135",
+      "136"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 42,
+    "id": "30",
+    "part": "B",
+    "stem": "The following picture represents a gel profile of a pair of DNA markers observed in parents P1 and P2, their F₁ progeny and F₂ progeny. Four different profiles were observed in case of F₂. The number of F₂ progeny showing a given profile is indicated in brackets.\n\n[[figure]]\n\nBased on the above observation, which one of the following statements is correct?",
+    "optionText": [
+      "Co-dominant DNA markers were used for this study.",
+      "The polymorphic DNA bands represents two independent genes.",
+      "If the P1 parent was crossed to the F₁ individual, the progeny will show all the four profiles as observed in the case of F₂ progeny.",
+      "If an F₂ progeny which does not show either of the DNA markers (last lane of the above gel) is crossed to a P1 individual, the obtained progeny will have two types of individual, one which shows a band and the other where no band is observed."
+    ],
+    "options": [
+      "117",
+      "118",
+      "119",
+      "120"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 15,
+      "box": [
+        60,
+        1302,
+        440,
+        1516
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Gel diagram showing P1, P2, F1, and four F2 lane types with counts 93, 28, 33 and 11.",
+      "file": "original-figures/figure-42.png",
+      "blobSha": "3ec06573592f65b1bb3ca919b24ecbb1535bdc8d"
+    }
+  },
+  {
+    "n": 43,
+    "id": "47",
+    "part": "B",
+    "stem": "What is the 50th percentile of the numbers 9, 5, 11, 3 and 2?",
+    "optionText": [
+      "Five",
+      "Six",
+      "Nine",
+      "Fifteen"
+    ],
+    "options": [
+      "185",
+      "186",
+      "187",
+      "188"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 44,
+    "id": "32",
+    "part": "B",
+    "stem": "Which one of the following forest type occupies the largest area in India?",
+    "optionText": [
+      "Tropical rain forest",
+      "Tropical dry deciduous forest",
+      "Temperate deciduous forest",
+      "Temperate evergreen forest"
+    ],
+    "options": [
+      "125",
+      "126",
+      "127",
+      "128"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 45,
+    "id": "39",
+    "part": "B",
+    "stem": "There is a species that is critically endangered, found in the Russian Far East. It is solitary, but it has been reported that some males stay with females after mating, and may even help with rearing the young. Identify this species.",
+    "optionText": [
+      "Amur leopard",
+      "Snow leopard",
+      "Arctic fox",
+      "Black-footed ferret"
+    ],
+    "options": [
+      "153",
+      "154",
+      "155",
+      "156"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 46,
+    "id": "50",
+    "part": "B",
+    "stem": "Which one of the following correctly describes the spectroscopic experiment that would help distinguish between a α helix, a 3₁₀ helix and a π helix?",
+    "optionText": [
+      "Near UV absorption spectrum between 250–300 nm",
+      "Fluorescence emission spectra between 350–400 nm",
+      "¹H NMR spectroscopy involving Hydrogen/Deuterium exchange",
+      "Near UV Circular Dichroism spectrum between 250–300 nm"
+    ],
+    "options": [
+      "197",
+      "198",
+      "199",
+      "200"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 47,
+    "id": "8",
+    "part": "B",
+    "stem": "Which one of the following statements about the recognition of tRNAs by their cognate aminoacyl-tRNA synthetases is correct?",
+    "optionText": [
+      "Aminoacyl-tRNA synthetases recognize their cognate tRNAs by the exclusive recognition of their anticodons",
+      "Aminoacyl-tRNA synthetases recognize their cognate tRNAs by recognition of their anticodons in some tRNAs only.",
+      "Aminoacyl-tRNA synthetases cannot aminoacylate a tRNA that lacks the conserved modifications in the TΨC loop.",
+      "Aminoacyl-tRNA synthetases cannot aminoacylate a tRNA that lacks the conserved modifications in the DHU loop."
+    ],
+    "options": [
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 48,
+    "id": "46",
+    "part": "B",
+    "stem": "Species richness can be measured with the:",
+    "optionText": [
+      "abundance of species in an area.",
+      "number and the abundance of species in an area.",
+      "number of species in an area.",
+      "density of species in an area."
+    ],
+    "options": [
+      "181",
+      "182",
+      "183",
+      "184"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 49,
+    "id": "33",
+    "part": "B",
+    "stem": "Which one of the following biome is known to occur in India?",
+    "optionText": [
+      "Tundra",
+      "Boreal forest",
+      "Taiga",
+      "Alpine grasslands"
+    ],
+    "options": [
+      "129",
+      "130",
+      "131",
+      "132"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 50,
+    "id": "35",
+    "part": "B",
+    "stem": "The biological species concept defines species as a group of populations that are reproductively isolated from others. However, this definition is not applicable to groups where sexual reproduction has not been observed yet or is extremely rare. Choose the correct option of organisms where biological species concept may therefore not apply:",
+    "optionText": [
+      "Monocots and basal angiosperms",
+      "Ascomycetes and oligochaetes",
+      "Mosses and liverworts",
+      "Cyanobacteria and Euglenophyta"
+    ],
+    "options": [
+      "137",
+      "138",
+      "139",
+      "140"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 51,
+    "id": "22",
+    "part": "B",
+    "stem": "The product of nahG gene of Pseudomonas putida catalyzes the metabolism of salicylic acid to which one of the following compounds?",
+    "optionText": [
+      "Benzoic acid",
+      "Methyl salicylate",
+      "Catechol",
+      "Benzoyl-CoA"
+    ],
+    "options": [
+      "85",
+      "86",
+      "87",
+      "88"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 52,
+    "id": "41",
+    "part": "B",
+    "stem": "The correct hierarchy of geological times is:",
+    "optionText": [
+      "eon > era > period > epoch",
+      "period > era > epoch",
+      "epoch > period > era > eon",
+      "era > eon > period"
+    ],
+    "options": [
+      "161",
+      "162",
+      "163",
+      "164"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 53,
+    "id": "15",
+    "part": "B",
+    "stem": "While studying pathogenic bacteria, a protein with the following features was identified:\n\nA. It was secreted during infection conditions, but not in in-vitro cultures\nB. It was also observed to be present in the membranous fraction in traces, which was released upon bacterial lysis\nC. It had a heat labile N-terminal enzymatic domain that binds MHC molecules, stimulating T cells non-specifically\nD. It had a C-terminal non-enzymatic domain which was highly antigenic and heat-stable\n\nHow will you best classify the toxic nature of this protein?",
+    "optionText": [
+      "An endotoxin",
+      "Superantigen",
+      "Pore-forming toxin",
+      "A-B toxin"
+    ],
+    "options": [
+      "57",
+      "58",
+      "59",
+      "60"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 54,
+    "id": "20",
+    "part": "B",
+    "stem": "Which of the following statements regarding chlorophyll is NOT correct?",
+    "optionText": [
+      "Chlorophyll-a has a -CH₃ group in its porphyrin-like ring structure.",
+      "Chlorophyll-b has -CHO group in its porphyrin-like ring structure.",
+      "Only chlorophyll-a, but not chlorophyll-b, has a Mg²⁺ coordinated at the centre of the porphyrin-like ring structure.",
+      "The long hydrocarbon tails of chlorophyll anchors them in the photosynthetic membrane."
+    ],
+    "options": [
+      "77",
+      "78",
+      "79",
+      "80"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 55,
+    "id": "49",
+    "part": "B",
+    "stem": "The radioactive isotope of an element has a half-life of 100 hours. How many hours will it take for 15/16 of the source amount to decay?",
+    "optionText": [
+      "50",
+      "400",
+      "250",
+      "1000"
+    ],
+    "options": [
+      "193",
+      "194",
+      "195",
+      "196"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 56,
+    "id": "21",
+    "part": "B",
+    "stem": "Which of the following nitrogen containing compounds is formed during deamination of organic nitrogen in plants?",
+    "optionText": [
+      "NO",
+      "NO₂⁻",
+      "NO₃⁻",
+      "NH₄⁺"
+    ],
+    "options": [
+      "81",
+      "82",
+      "83",
+      "84"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 57,
+    "id": "48",
+    "part": "B",
+    "stem": "In remote sensing, which one of the following formulae is used for the calculation of normalized difference vegetation index (NDVI)?",
+    "optionText": [
+      "RED / (NIR + RED)",
+      "RED / (NIR − RED)",
+      "(NIR + RED) / (NIR − RED)",
+      "(NIR − RED) / (NIR + RED)"
+    ],
+    "options": [
+      "189",
+      "190",
+      "191",
+      "192"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 58,
+    "id": "24",
+    "part": "B",
+    "stem": "The activities of baroreceptors present in the carotid sinus are carried by the afferent fibers of neurons located in",
+    "optionText": [
+      "nodose ganglion",
+      "geniculate ganglion",
+      "petrosal ganglion",
+      "spiral ganglion"
+    ],
+    "options": [
+      "93",
+      "94",
+      "95",
+      "96"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 59,
+    "id": "40",
+    "part": "B",
+    "stem": "The measurement of distance based on counting steps or number of vertical bars by insects for navigation is called:",
+    "optionText": [
+      "path integration.",
+      "allocentric coding.",
+      "odometry.",
+      "alignment image-matching."
+    ],
+    "options": [
+      "157",
+      "158",
+      "159",
+      "160"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 60,
+    "id": "1",
+    "part": "B",
+    "stem": "In crystalline NaCl, how many chloride ions surround each sodium ion?",
+    "optionText": [
+      "Four",
+      "Six",
+      "Eight",
+      "Ten"
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 61,
+    "id": "25",
+    "part": "B",
+    "stem": "Which one is NOT a true response of pulmonary J-receptor stimulation by hyperventilation of lung?",
+    "optionText": [
+      "Bronchodilation",
+      "Decreased heart rate",
+      "Apnoea followed by rapid breathing",
+      "Low blood pressure"
+    ],
+    "options": [
+      "97",
+      "98",
+      "99",
+      "100"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 62,
+    "id": "11",
+    "part": "B",
+    "stem": "Which of the options correctly matches the proteins involved in transcription (Column A) with the DNA binding domains they carry (Column B)?\n\n| Column A | Column B |\n| A. TFIIIA | i. Helix-turn-helix |\n| B. MyoD | ii. Zinc finger |\n| C. Jun | iii. Helix-loop-helix |\n| D. Cro | iv. Leucine zipper |",
+    "optionText": [
+      "A-iv, B-iii, C-i, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-ii, B-iii, C-iv, D-i"
+    ],
+    "options": [
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 63,
+    "id": "19",
+    "part": "B",
+    "stem": "The table below lists cleavage pattern and names of species.\n\n| Cleavage pattern | Species |\n| A. Isolecithal bilateral | i. Amphibians |\n| B. Mesolecithal radial | ii. Birds |\n| C. Centrolecithal superficial | iii. Tunicates |\n| D. Telolecithal discoidal | iv. Insects |\n\nMatch the cleavage patterns with the species.",
+    "optionText": [
+      "A-i; B-ii; C-iii; D-iv",
+      "A-ii; B-iv; C-i; D-iii",
+      "A-iv; B-i; C-iii; D-ii",
+      "A-iii; B-i; C-iv; D-ii"
+    ],
+    "options": [
+      "73",
+      "74",
+      "75",
+      "76"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 64,
+    "id": "17",
+    "part": "B",
+    "stem": "In which one of the following developmental events, the fate of maternal somatic cell is determined first, which then determines the fate of the developing embryo?",
+    "optionText": [
+      "The specification of primary organizer in amphibian embryo.",
+      "The specification of dorso-ventral axis in Drosophila.",
+      "The formation of the vulval precursor cells during development of C. elegans.",
+      "Specification of the micromeres in case of sea urchin."
+    ],
+    "options": [
+      "65",
+      "66",
+      "67",
+      "68"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 65,
+    "id": "23",
+    "part": "B",
+    "stem": "Lr34, a broad-spectrum disease resistance gene in wheat, encodes for a putative:",
+    "optionText": [
+      "Serine hydroxymethyl transferase",
+      "ABC transporter",
+      "Host-specific toxin",
+      "TIR-NB-LRR protein"
+    ],
+    "options": [
+      "89",
+      "90",
+      "91",
+      "92"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 66,
+    "id": "5",
+    "part": "B",
+    "stem": "A few organelles that are present in a eukaryotic cell are mentioned below:\nA. Centrosomes\nB. Peroxisomes\nC. Nucleolus\nD. Endosomes\nWhich one of the following options represents organelles that are not membrane-bound?",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "A and C",
+      "A and D"
+    ],
+    "options": [
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 67,
+    "id": "38",
+    "part": "B",
+    "stem": "The Biodiversity Management Committees (BMCs) envisaged under the Biological Diversity Act (2002) and Rules (2004) are constituted at which one of the following administrative levels?",
+    "optionText": [
+      "Village",
+      "Tehsil / Taluka",
+      "District",
+      "State"
+    ],
+    "options": [
+      "149",
+      "150",
+      "151",
+      "152"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 68,
+    "id": "45",
+    "part": "B",
+    "stem": "Which one of the following traits would hypothetically NOT be considered for preferential selection during domestication of the corresponding crops listed below?",
+    "optionText": [
+      "Increased fruit size of tomato",
+      "Reduced spininess in okra",
+      "Shattering seeds of corn",
+      "Increased oil content of mustard"
+    ],
+    "options": [
+      "177",
+      "178",
+      "179",
+      "180"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 69,
+    "id": "13",
+    "part": "B",
+    "stem": "Which one of the following is a small sulfated peptide that is secreted by a rice pathogenic bacterium, Xanthomonas oryzae to modulate motility, biofilm formation and virulence?",
+    "optionText": [
+      "Coronatine",
+      "N-acylhomoserine lactones",
+      "Ax21",
+      "EPS"
+    ],
+    "options": [
+      "49",
+      "50",
+      "51",
+      "52"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 70,
+    "id": "42",
+    "part": "B",
+    "stem": "Consider a predator species foraging for prey in a habitat, where there are two prey species A and B. Assume the foraging predator can choose from a high-value prey A and low-value prey B. A and B occur at different frequencies in the environment, so it may take different average times to find the next A or B individual.\n\nChoose the correct option based on the optimal foraging theory.",
+    "optionText": [
+      "If it takes too long to search for A, predators may switch to eating B only.",
+      "If it takes too long to search for A, predators may eat both A and B, whichever is encountered.",
+      "Predators will only feed on B, regardless of search time.",
+      "Predators will never feed on B, irrespective of its relative frequency."
+    ],
+    "options": [
+      "165",
+      "166",
+      "167",
+      "168"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 71,
+    "id": "74",
+    "part": "C",
+    "stem": "The HIPPO signaling pathway is important for cell proliferation. It is regulated by the protein kinases MST1/2 and LATS1/2, and the transcriptional activators YAP and TAZ. Accordingly, the following events may be observed within a cell.\nA. Activation of TEADs by phosphorylated YAP/TAZ.\nB. Activation of YAP/TAZ on phosphorylation by MST/LATS.\nC. Activation of TEADs by dephosphorylated YAP/TAZ\nD. Inactivation of MST / LATS by repressors\nWhich one of the following situations can support progression of cancer?",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "options": [
+      "293",
+      "294",
+      "295",
+      "296"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 72,
+    "id": "98",
+    "part": "C",
+    "stem": "Two new chemical compounds X and Y are synthesized in a laboratory and tested for their potency as a mutagen. The nature of the mutation produced by these compounds is tested for reversal by other known mutagens and the following results were obtained:\n\nReversed by:\n\n| New compounds | 5-Bromouracil | EMS | Hydroxylamine | Acridine orange |\n| X | Yes | Yes | No | No |\n| Y | No | No | No | Yes |\n\nWhich statement best describes the nature of the two mutagens?",
+    "optionText": [
+      "Compound X produces single base substitutions that generate CG to TA transitions and Compound Y produces insertions or deletions",
+      "Compound X produces insertions or deletions and Compound Y produces single base substitutions that generate CG to TA transitions.",
+      "Compound X produces single base substitutions that generate CG to TA transitions and Compound Y produces TA to GC transitions.",
+      "Compound X produces single base substitutions that generate insertions and Compound Y produces deletions"
+    ],
+    "options": [
+      "389",
+      "390",
+      "391",
+      "392"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 73,
+    "id": "57",
+    "part": "C",
+    "stem": "Following statements were made about cell cycle regulation in eukaryotes:\nA. Activity of maturation promoting factor (MPF) rises and falls in synchrony with the concentration of cyclin B.\nB. Cdc25 phosphatase mediates removal of phosphate from the inhibitory tyrosine residue (Y15) to yield highly active MPF.\nC. MPF specifically phosphorylates and depolymerizes lamin A and C, but not lamin B.\nD. MPF phosphorylates H1 histone.\nE. In Schizosaccharomyces pombe, overproduction of Wee1 protein decreases the length of G₂ phase and extends the period of M phase by functioning as a mediator of MPF activity.\nWhich one of the following represents the combination of correct statements?",
+    "optionText": [
+      "A, B and C",
+      "A, B and D",
+      "B, C and E",
+      "C, D and E"
+    ],
+    "options": [
+      "225",
+      "226",
+      "227",
+      "228"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 74,
+    "id": "106",
+    "part": "C",
+    "stem": "If the weights of 10,000 seeds from 100 individuals of a tree species are measured, which one of the following distributions is expected?",
+    "optionText": [
+      "Binomial",
+      "Poisson",
+      "Gaussian",
+      "No predictable distribution"
+    ],
+    "options": [
+      "421",
+      "422",
+      "423",
+      "424"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 75,
+    "id": "86",
+    "part": "C",
+    "stem": "Following statements were made to explain the intracellular transport that occurs through apoplastic, symplastic and transcellular routes in plants:\nA. Apoplastic transport mostly occurs through cell-wall.\nB. Apoplastic transport mostly involves plasmodesmata.\nC. Symplastic transport predominantly occurs through plasmodesmata.\nD. Transcellular transport mostly occurs through tonoplast via vacuoles.\nWhich one of the following combination of statements is correct?",
+    "optionText": [
+      "A, B and D",
+      "B, C and D",
+      "A, C and D",
+      "A, B and C"
+    ],
+    "options": [
+      "341",
+      "342",
+      "343",
+      "344"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 76,
+    "id": "65",
+    "part": "C",
+    "stem": "The initiation of transcription is a complex process involving promoter recognition, conversion of the initiation complex from closed to open form, abortive initiation events, and finally promoter escape. The following statements are made regarding these steps in transcription initiation:\nA. Promoter escape in bacteria is usually accompanied by the release of the sigma factor from the RNA polymerase holoenzyme complex.\nB. Abortive initiation events in prokaryotes result in the formation of short transcripts ~10 nucleotides in length while such events in eukaryotes result in formation of transcripts ~75 nucleotides in length.\nC. Promoter escape in eukaryotes is accompanied by the phosphorylation of the RNA polymerase large subunit on its C-terminal domain (CTD).\nD. Promoter recognition in bacteria is governed by the sigma factor which binds to the -10 and -35 regions of the promoter followed by recruitment of the RNA Pol II core enzyme to form the holoenzyme.\nWhich one of the following options represents the combination of all correct statements?",
+    "optionText": [
+      "A and C only.",
+      "B and D only.",
+      "A, C and D.",
+      "A and D only."
+    ],
+    "options": [
+      "257",
+      "258",
+      "259",
+      "260"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 77,
+    "id": "87",
+    "part": "C",
+    "stem": "A number of statements have been made regarding heme, a component of hemoglobin, as given below:\nA. It is synthesized in mature erythrocytes\nB. It is synthesized by the condensation of succinyl-CoA and glycine\nC. It is synthesized by the condensation of acetyl-CoA and glycine\nD. Its synthesis is catalyzed by δ amino levulinate synthase\nWhich one of the following combinations has both INCORRECT statements?",
+    "optionText": [
+      "A and D",
+      "A and C",
+      "B and C",
+      "B and D"
+    ],
+    "options": [
+      "345",
+      "346",
+      "347",
+      "348"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 78,
+    "id": "91",
+    "part": "C",
+    "stem": "A human subject can voluntarily inhibit respiration for some time but the subject feels irresistible urge to resume breathing after a while at a point which is called the breaking point. The characteristic features of breaking point are suggested in the following statements:\nA. The breaking point is shorter in subjects after removal of carotid bodies compared to when they have intact carotid bodies.\nB. The breaking point is prolonged if the subject breathes 100% oxygen before breath holding.\nC. When the subject hyperventilates with room air before breath holding, the breaking point is delayed compared to when the subject breathes normally before breath holding.\nD. The breaking point can be reduced in a subject by making respiratory movements behind a closed glottis.\nE. The breaking point is shorter when the subject is told during breath holding that her/his performance is very good compared to a situation when she/he is not told so.\nChoose both the correct statements from the following options:",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "D and E"
+    ],
+    "options": [
+      "361",
+      "362",
+      "363",
+      "364"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 79,
+    "id": "121",
+    "part": "C",
+    "stem": "Protein ‘A’ was subjected to different experiments:\ni) SDS-PAGE with/without β-mercaptoethanol (β-ME) ii) Fluorescence iii) Far-UV and iv) Near-UV CD spectra at pH 7.0 (blue) and 3.0 (red)\n\nThe results are shown below:\n\n[[figure]]\n\nWhich one of the following options provides the correct inference?",
+    "optionText": [
+      "Protein ‘A’ is an S-S bonded homotetramer and each subunit has a molecular mass of 50 kDa, folded at pH 7.0 and molten globule at pH 3.0.",
+      "Protein ‘A’ has a molecular mass of 200 kDa, βME degrades the protein, low pH changes the conformation from α helix to β sheet.",
+      "SDS denatures protein ‘A’ into different oligomeric states, low pH changes the conformation from α helix to β sheet.",
+      "SDS promotes the formation of different oligomeric states of Protein ‘A’, low pH changes the conformation from β sheet to α helix."
+    ],
+    "options": [
+      "481",
+      "482",
+      "483",
+      "484"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 28,
+      "box": [
+        72,
+        82,
+        376,
+        384
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "SDS-PAGE, fluorescence, far-UV and near-UV circular dichroism results for protein A.",
+      "file": "original-figures/figure-79.png",
+      "blobSha": "b55769953e360c2cff580f1642fc6b5244256188"
+    }
+  },
+  {
+    "n": 80,
+    "id": "64",
+    "part": "C",
+    "stem": "Although introns are not a part of the processed transcript that gets translated, they are important for several reasons. The following statements are made with reference to the possible ways in which introns are crucial to cell survival.\nA. They permit the generation of different protein products from the same gene.\nB. They may encode miRNAs which modulate the expression of genes.\nC. They often encode peptides which play a role in regulating gene expression.\nD. They promote export of certain mRNAs through the recruitment of transport proteins by the Exon Junction Complex (EJC).\nE. They play a role in mRNA surveillance through the modulation of nonsense-mediated mRNA decay via the Exon Junction Complex (EJC).\nWhich one of the following options represents the combination of all correct statements?",
+    "optionText": [
+      "A, B and E only.",
+      "A, C and D only.",
+      "A, B, D and E.",
+      "B, C and D only."
+    ],
+    "options": [
+      "253",
+      "254",
+      "255",
+      "256"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 81,
+    "id": "79",
+    "part": "C",
+    "stem": "The interactions that maintain polarity during Planaria regeneration is shown in the figure below:\n\n[[figure]]\n\nFollowing statements regarding these interactions were made:\nA. When Notum expression is knocked down, the anterior facing blastema will still form a head.\nB. When Notum is expressed in the posterior end, Planaria with two heads will be formed.\nC. When Wnt pathway is blocked, the resulting Planaria will have heads on both the ends.\nD. High levels of Erk inhibit head specification.\nWhich one of the following options represents the correct combination of the statements?",
+    "optionText": [
+      "A and C",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "options": [
+      "313",
+      "314",
+      "315",
+      "316"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 29,
+      "box": [
+        66,
+        620,
+        280,
+        774
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Planarian polarity diagram with Erk, Wnt/β-catenin and Notum regions.",
+      "file": "original-figures/figure-81.png",
+      "blobSha": "01b87c7191d814daa31cd83d52763d873f035d64"
+    }
+  },
+  {
+    "n": 82,
+    "id": "81",
+    "part": "C",
+    "stem": "Glycolysis and citric acid cycle contribute precursors to many biosynthetic pathways in plants. Column X lists names of the precursors and column Y lists the product synthesized.\n\n| Column X | Column Y |\n| A. Hexose phosphate | i. Aspartate |\n| B. Pyruvate | ii. Alanine |\n| C. Pentose phosphate | iii. Cellulose |\n| D. Oxaloacetate | iv. Nucleotides |\n\nWhich one of the following options represents the correct match between column X and Y?",
+    "optionText": [
+      "A-ii, B-iii, C-i and D-iv",
+      "A-iii, B-ii, C-iv and D-i",
+      "A-iv, B-i, C-iii and D-ii",
+      "A-i, B-ii, C-iii and D-iv"
+    ],
+    "options": [
+      "321",
+      "322",
+      "323",
+      "324"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 83,
+    "id": "107",
+    "part": "C",
+    "stem": "The graph below depicts trajectories (A to D) of some of the major drivers of global environmental change (i to iv) that are mentioned alongside.\n\n[[figure]]\n\nMatch the trajectories with the correct drivers:",
+    "optionText": [
+      "A-iv, B-iii, C-ii, D-i",
+      "A-i, B-ii, C-iii, D-iv",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-i, C-iv, D-i"
+    ],
+    "options": [
+      "425",
+      "426",
+      "427",
+      "428"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 30,
+      "box": [
+        72,
+        1048,
+        492,
+        1348
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Graph with four plotted trajectories A to D and the four listed drivers of global environmental change.",
+      "file": "original-figures/figure-83.png",
+      "blobSha": "20450311dba9bcd9881f547bbdb55189525fab08"
+    }
+  },
+  {
+    "n": 84,
+    "id": "101",
+    "part": "C",
+    "stem": "The following statements were made about adaptive radiation:\nA. Adaptive radiation is a kind of divergent evolution driven by ecological diversification.\nB. Adaptive radiation is the divergence of unrelated taxa into different niches.\nC. Adaptive radiation is rare on archipelagos removed from the mainland.\nD. Processes unrelated to niche exploitation can be major drivers of species diversification\nChoose the option that represents all correct statements.",
+    "optionText": [
+      "A and B",
+      "C and D",
+      "B and C",
+      "A and D"
+    ],
+    "options": [
+      "401",
+      "402",
+      "403",
+      "404"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 85,
+    "id": "89",
+    "part": "C",
+    "stem": "Following are the statements made about major functions of some of the neuroglia in normal condition:\nA. Oligodendrocytes help maintain K⁺ level, and contribute to the blood-brain barrier.\nB. Microglia are capable of movement and phagocytosis of pathogens and damaged tissue.\nC. Astrocytes produce the myelin sheath to electrically insulate neurons of the CNS.\nD. Ependymal cells which are ciliated are involved in circulation of cerebrospinal fluid.\nWhich of the following options represents the combination of all INCORRECT statements?",
+    "optionText": [
+      "A and B",
+      "A and C",
+      "A and D",
+      "C and D"
+    ],
+    "options": [
+      "353",
+      "354",
+      "355",
+      "356"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 86,
+    "id": "56",
+    "part": "C",
+    "stem": "The hemagglutinin protein in influenza virus contains a long α-helix, with 53 residues. Which of the following correctly describes the attributes of this α helix?",
+    "optionText": [
+      "The length is 75.6 Å, 14 turns, total of 102 Hydrogen bonds",
+      "The length is 106 Å, 14 turns, total of 106 Hydrogen bonds",
+      "The length is 75.6 Å, 14 turns, total of 104 Hydrogen bonds",
+      "The length is 75.6 Å, 10 turns, total of 102 Hydrogen bonds"
+    ],
+    "options": [
+      "221",
+      "222",
+      "223",
+      "224"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 87,
+    "id": "62",
+    "part": "C",
+    "stem": "Column (A) lists enzymes involved in cell cycle and typical function in a particular cell cycle phase is listed in Column (B).\n\n| Enzyme (Column A) | Cell cycle function (Column B) |\n| A. Cdk1 | (i) Cytokinesis |\n| B. APC/Cᶜᵈᶜ²⁰ | (ii) S-phase entry |\n| C. Cdk2 | (iii) Mitotic entry |\n| D. Aurora B | (iv) Anaphase onset |\n\nWhich one of the following options represents the correct match between column A and column B?",
+    "optionText": [
+      "A-(iv), B-(iii), C-(ii), D-(i)",
+      "A-(iii), B-(iv), C-(ii), D-(i)",
+      "A-(i), B-(ii), C-(iii), D-(iv)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "options": [
+      "245",
+      "246",
+      "247",
+      "248"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 88,
+    "id": "80",
+    "part": "C",
+    "stem": "Given below are the list of proteins (Column X) and their functions (Column Y) during floral induction.\n\n| Column X | Column Y |\n| A. FLOWERING LOCUS C (FLC) | i. An activator of FLC |\n| B. FLOWERING LOCUS D (FD) | ii. A mobile signal that induces flowering |\n| C. FLOWERING LOCUS T (FT) | iii. Regulate target genes that mediate the reprogramming of meristem to produce flowers |\n| D. FRIGIDA (FRI) | iv. A strong repressor of flowering |\n\nWhich one of the following options represents the correct match between column X and column Y?",
+    "optionText": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iv, B-iii, C-ii, D-i"
+    ],
+    "options": [
+      "317",
+      "318",
+      "319",
+      "320"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 89,
+    "id": "125",
+    "part": "C",
+    "stem": "Different waves of EEG (Column A) are listed with their frequencies (Column B) below.\n\n| Column A: EEG waves | Column B: Frequencies |\n| A. α | i. 4–7 Hz |\n| B. β | ii. Less than 4 Hz |\n| C. θ | iii. 8–13 Hz |\n| D. δ | iv. 13–30 Hz |\n\nChoose the option with all correct matches of the wave with its frequency.",
+    "optionText": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iv, B-i, C-ii, D-iii"
+    ],
+    "options": [
+      "497",
+      "498",
+      "499",
+      "500"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 90,
+    "id": "82",
+    "part": "C",
+    "stem": "Young seedlings of Arabidopsis plants are exposed to the following light conditions:\nA. Far-Red light followed by Red light\nB. Far-Red light followed by Red light and then Dark phase\nC. Red light followed by Far-Red light\nD. Dark phase followed by Far-Red light and then Red light\nE. Far-Red light followed by Dark phase and then Red light\nF. Red light followed by Dark phase and then Far-Red light\nWhich of the above conditions will lead to photomorphogenesis?",
+    "optionText": [
+      "A, B and E",
+      "B and F",
+      "C and F",
+      "A, D and E"
+    ],
+    "options": [
+      "325",
+      "326",
+      "327",
+      "328"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 91,
+    "id": "111",
+    "part": "C",
+    "stem": "Which one of the following statements is NOT correct?",
+    "optionText": [
+      "Niche breadth tends to increase with interspecific competition while intraspecific competition tends to decrease it.",
+      "Species in unstable environments with fluctuating resource availabilities tend to have broad niche breadths.",
+      "K-strategists are likely to be better competitors than r-strategists in a climax community.",
+      "Diffuse competition increases with niche dimensionality."
+    ],
+    "options": [
+      "441",
+      "442",
+      "443",
+      "444"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 92,
+    "id": "67",
+    "part": "C",
+    "stem": "A ‘nonsense’ mutation in the protein coding region of an upstream gene of a group of genes in an operon often leads to depletion of the downstream gene products. This is a classic example of the phenomenon of “polar effect” of the mutation. Following statements are being made about this phenomenon.\nA. It occurs primarily because the termination codon generated in the upstream open reading frame (ORF) leads to termination of protein synthesis depleting the ribosomes for translation of the downstream ORFs but it does not affect the process of transcription.\nB. The phenomenon of polar effects of mutation occurs only in the operons where the point mutation leading to creation of ‘nonsense’ mutation also leads to formation of a stem-loop structure resulting in Rho-independent termination.\nC. While the presence of termination codon in the upstream ORF may deplete the ribosomes that travel down to the downstream ORF, the depletion of ribosomes downstream of the ‘nonsense’ mutation allows loading of the Rho factor that then results in premature transcription termination.\nD. Presence of the suppressor tRNA reading the ‘nonsense’ codon generated by the mutation, is essential for causing a polar effect of the mutation.\nE. Presence of the suppressor tRNA reading the ‘nonsense’ codon generated by the mutation diminishes the consequences of the polar effects.\nChoose the option that represents all correct statements.",
+    "optionText": [
+      "A and C",
+      "B and D",
+      "C and E",
+      "A and D"
+    ],
+    "options": [
+      "265",
+      "266",
+      "267",
+      "268"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 93,
+    "id": "110",
+    "part": "C",
+    "stem": "The graphs (A-C) below depict the seasonal variation in plankton biomass in three oceanic regions of Northern hemisphere (i to iii):\n\n[[figure]]\n\nOceanic regions of the world:\ni. Tropical oceans\nii. Polar oceans\niii. Temperate oceans\nMatch the graphs (A to C) to the correct oceanic region (i to iii).",
+    "optionText": [
+      "A-i, B-ii, C-iii",
+      "A-ii, B-i, C-iii",
+      "A-i, B-iii, C-ii",
+      "A-iii, B-ii, C-i"
+    ],
+    "options": [
+      "437",
+      "438",
+      "439",
+      "440"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 35,
+      "box": [
+        74,
+        956,
+        554,
+        1084
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Three charts comparing seasonal phytoplankton and zooplankton biomass.",
+      "file": "original-figures/figure-93.png",
+      "blobSha": "0670f8c4077acd0093140cca61177f4482cbd71b"
+    }
+  },
+  {
+    "n": 94,
+    "id": "102",
+    "part": "C",
+    "stem": "Which one of the following statements in relation to insect wings is NOT true?",
+    "optionText": [
+      "Insect wings are extensions of cuticle and not true appendages.",
+      "In beetles, the hind wings function in flight.",
+      "Males of many cricket species have forewings modified to bear sound-producing structures.",
+      "Flies have a structure called frenulum, which joins the forewing to the hind wing."
+    ],
+    "options": [
+      "405",
+      "406",
+      "407",
+      "408"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 95,
+    "id": "105",
+    "part": "C",
+    "stem": "A researcher examined the features of newly hatched birds. Species A showed open eyes, down feathers and was able to move around. Species B lacked down feathers and was incapable of walking and its eyes were closed. Given this, choose the correct option.",
+    "optionText": [
+      "Species A is altricial and species B is precocial.",
+      "Species A is precocial and species B is altricial.",
+      "Species A and B are both precocial.",
+      "Species A and B are both altricial"
+    ],
+    "options": [
+      "417",
+      "418",
+      "419",
+      "420"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 96,
+    "id": "100",
+    "part": "C",
+    "stem": "The following are a set of characteristics found in the animal kingdom:\nA. The body is usually streamlined. Some have spindle-shaped or elongated body.\nB. The body is covered with thick-seated scales, which provides protection to the internal organs.\nC. They may be herbivores or carnivores, oviparous or ovoviviparous.\nD. The nervous system comprises of the brain and ten pairs of the cranial nerves.\nE. All of them are oviparous and exhibit sexual dimorphism.\nSelect the correct set of characterizing features for the Class Pisces.",
+    "optionText": [
+      "B, D and E only",
+      "A, B and D only",
+      "B, C, D and E",
+      "A, B, C and D"
+    ],
+    "options": [
+      "397",
+      "398",
+      "399",
+      "400"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 97,
+    "id": "69",
+    "part": "C",
+    "stem": "The immune system of thymectomized and lethally irradiated (A × B) F₁ mice (H-2ᵃ/ᵇ) were reconstituted by grafting thymus from Strain B mice (H-2ᵇ) and with (A × B) F₁ bone marrow cells. These mice were then infected with lymphocytic choriomeningitis virus (LCMV). The CD8⁺ cytotoxic T lymphocytes from the reconstituted mice were then co-cultured with the following cells:\nA. Uninfected fibroblast cells from (A × B) F₁ mouse\nB. Uninfected fibroblast cells from strain-A mouse\nC. Uninfected fibroblast cells from strain-B mouse\nD. LCMV infected fibroblast cells from (A × B) F₁ mouse\nE. LCMV infected fibroblast cells from strain-A mouse\nF. LCMV infected fibroblast cells from strain-B mouse\n\nWhich of the options below indicate the cells that will be lysed by the CD8⁺ cytotoxic T lymphocytes from the reconstituted mice?",
+    "optionText": [
+      "A, C, D and F only",
+      "D, E and F only",
+      "D and F only",
+      "B and F only"
+    ],
+    "options": [
+      "273",
+      "274",
+      "275",
+      "276"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 98,
+    "id": "71",
+    "part": "C",
+    "stem": "Following statements are made about some of the abnormally expressing proteins in human cancers:\nA. Increased telomerase expression always contributes to increased cell death in cancer cells.\nB. Overproduction of anti-apoptotic protein (Bcl2) can lead to inappropriate cell survival and is associated with chronic lymphoblastic leukemia (CLL).\nC. The E5, E6 and E7 proteins encoded by human papilloma virus (HPV) are tumor suppressors.\nD. Overexpression of cyclin D1 or loss of p16 and Rb can cause inappropriate, unregulated passage through the restriction point in late G1.\nWhich of the following options represents the combination of all correct statements?",
+    "optionText": [
+      "A and B",
+      "A and C",
+      "B and D",
+      "C and D"
+    ],
+    "options": [
+      "281",
+      "282",
+      "283",
+      "284"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 99,
+    "id": "68",
+    "part": "C",
+    "stem": "Regulation of mRNA translation is a major mechanism that maintains stoichiometric availability of ribosomal proteins (r-proteins) to rRNA molecules they bind to. Translational regulation is facilitated by general occurrence of the r-protein genes in several operons containing multiple genes. Which one of the following represents an established mechanism to ensure optimal production of the r-proteins in E. coli, when the r-proteins accumulate in free form (molar excess over rRNA)?",
+    "optionText": [
+      "The free r-protein(s) often bind to corresponding DNA sequence and activate transcription of rRNA genes to increase rRNA availability.",
+      "The free r-protein(s) bind to RNA polymerase and represses transcription of the r-protein genes to decrease the availability of their mRNAs.",
+      "The free r-protein(s) bind to the mRNA(s) and downregulate their translation.",
+      "The free r-protein(s) bind free NTPs which then activates their cryptic ribonuclease activity leading to the degradation of their mRNAs."
+    ],
+    "options": [
+      "269",
+      "270",
+      "271",
+      "272"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 100,
+    "id": "84",
+    "part": "C",
+    "stem": "The figure below depicts a hypothetical scheme for synthesizing a target product in plants. Ⓐ, Ⓑ, and Ⓒ are the precursors of a target product Ⓓ, whereas Ⓔ is a by-product. The key enzymes of the pathway are indicated as E1–E6. To enhance the levels of target product Ⓓ, following strategies were tested:\n\n[[figure]]\n\nA. Enhancing the activity of the enzyme E5 by over-expression and/or protein engineering.\nB. Enhancing the activity of the enzyme E4 by over-expression and/or protein engineering.\nC. Enhancing the levels of Ⓒ.\nD. Blocking the activity of E6 by RNA-interference or CRISPR/Cas-mediated knockout.\nWhich of the above mentioned strategies are likely to provide the maximum enhancement of the target product compared to the by-product, if no feedback regulation exists for any of the enzymes in the pathway?",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "options": [
+      "333",
+      "334",
+      "335",
+      "336"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 38,
+      "box": [
+        64,
+        614,
+        202,
+        952
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Schematic of a hypothetical plant pathway with intermediates A, B and C and outputs D and E.",
+      "file": "original-figures/figure-100.png",
+      "blobSha": "dda2c41cf93762e7efcbbb7103c69d7f41be6e7b"
+    }
+  },
+  {
+    "n": 101,
+    "id": "118",
+    "part": "C",
+    "stem": "Given below are a few statements about plant breeding and transgenesis:\nA. Recombinant inbred lines and double haploid populations have high levels of genetic homozygosity.\nB. Gene pyramiding involves introducing different genes for resistance to a specific pest in different genotypes of a plant species.\nC. Agrobacterium strains with a disarmed Ti plasmid do not require vir genes for transfer of T-DNA.\nD. Molecular breeding can be used for crop improvement if the trait of interest is present in naturally occurring populations of the plant.\nWhich one of the following options represents a combination of INCORRECT statements?",
+    "optionText": [
+      "A and B",
+      "A and C",
+      "B and D",
+      "B and C"
+    ],
+    "options": [
+      "469",
+      "470",
+      "471",
+      "472"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 102,
+    "id": "59",
+    "part": "C",
+    "stem": "Following statements were made about some of the characteristics of the human genome:\nA. Evidence derived by chromosome conformation capture (3C) suggests that each chromosome comprises a series of topologically associated domains.\nB. Insulators typically mark the boundaries of topologically associated domains, preventing the genes within a domain from being influenced by the regulatory modules of an adjacent domain.\nC. Presence of insulators does not overcome the positional effect after integration of a transgene into the genome.\nD. Insulators can provide barrier against the spread of heterochromatin.\nE. Insulator sequences are absent in the Drosophila genome, which suggests their essentiality in achieving highest degree of gene regulation in humans.\nWhich one of the following represents the correct combination of above statements?",
+    "optionText": [
+      "A, B and C",
+      "A, B and D",
+      "B, C and D",
+      "C, D and E"
+    ],
+    "options": [
+      "233",
+      "234",
+      "235",
+      "236"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 103,
+    "id": "112",
+    "part": "C",
+    "stem": "Which one of the following statements best describes Bateman’s principle?",
+    "optionText": [
+      "Female gametes (eggs) are costlier than male gametes (sperms).",
+      "Reproductive variance is greater in males than in females.",
+      "Females are more likely to provide parental care than males.",
+      "Males use costly displays to advertise their genetic quality."
+    ],
+    "options": [
+      "445",
+      "446",
+      "447",
+      "448"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 104,
+    "id": "97",
+    "part": "C",
+    "stem": "An individual is heterozygous for a reciprocal translocation as shown below in the given diagram:\n\n[[figure]]\n\nThe following statements are made about segregation of such chromosomes during meiosis and gamete formation:\nA. The complexly paired 4 chromosomes fail to segregate, pass into one cell at anaphase I and the cell eventually dies.\nB. Chromosomes pair between regions of maximum homology keeping the translocated part unpaired and a normal meiosis occurs.\nC. One of the ways the chromosomes segregate is by alternate segregation (N1, N2 moving to one pole and T1, T2 moving to the other pole).\nD. Alternate segregation produces non-viable gametes.\nE. Reciprocal translocations are considered as crossover suppressors as no gametes with crossover product are produced.\nSelect the option from the following that describes the meiotic consequences of such translocation correctly:",
+    "optionText": [
+      "A only",
+      "C only",
+      "B and D",
+      "A and E"
+    ],
+    "options": [
+      "385",
+      "386",
+      "387",
+      "388"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 40,
+      "box": [
+        66,
+        486,
+        392,
+        738
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Two normal chromosomes and chromosomes with a reciprocal translocation.",
+      "file": "original-figures/figure-104.png",
+      "blobSha": "512353c0cd08656e7cedbf07e655e57c168cbc5a"
+    }
+  },
+  {
+    "n": 105,
+    "id": "94",
+    "part": "C",
+    "stem": "The following table enlists different ways of carrying out reverse genetics (Column X) and different strategies to achieve the same (Column Y).\n\n| Column X | Column Y |\n| A. Random mutagenesis | i. RNAi |\n| B. Targeted mutagenesis | ii. Transposable elements |\n| C. Phenocopying | iii. Homologous recombination |\n| | iv. UV mutagenesis |\n| | v. CRISPR |\n\nWhich one of the following options is a correct match between Column X and Y?",
+    "optionText": [
+      "A - i and iv; B - iii; C - ii and v",
+      "A - ii and iv; B - iii and v; C - i",
+      "A - i and iv; B - iii and v; C - ii",
+      "A - ii and iv; B - i and iii; C - v"
+    ],
+    "options": [
+      "373",
+      "374",
+      "375",
+      "376"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 106,
+    "id": "114",
+    "part": "C",
+    "stem": "Individuals belonging to the fossil genera Calamites are considered to be upright arborescent plants. They were characterized by stems which mostly arose from subterranean rhizomes. The cross sections of young stems showed the presence of a central pith canal and collateral vascular bundles with carinal canals. To which of the following extant genera is this plant most similar?",
+    "optionText": [
+      "Psilotum",
+      "Selaginella",
+      "Equisetum",
+      "Rhynia"
+    ],
+    "options": [
+      "453",
+      "454",
+      "455",
+      "456"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 107,
+    "id": "70",
+    "part": "C",
+    "stem": "The table below lists the characteristics of specific tumor types (Column A) and their names (Column B).\n\n| Column A: Tumor types | Column B: Nomenclature |\n| A. A tumor that has arisen from endodermal tissue | i. Neoplasm |\n| B. Cancer cells arisen from hematopoietic stem cells that do not grow as solid tumor | ii. Carcinoma |\n| C. A permanent change in the genome of a cell that results in abnormal growth | iii. Sarcoma |\n| D. A tumor that has arisen from mesodermal connective tissue | iv. Leukemia |\n| | v. Lymphoma |\n| | vi. Transformation |\n\nWhich of the following options represents the correct match between Column A and Column B?",
+    "optionText": [
+      "A-iii; B-iv; C-i; D-ii",
+      "A-ii; B-iv; C-vi; D-iii",
+      "A-iii; B-v; C-vi; D-i",
+      "A-iv; B-v; C-i; D-ii"
+    ],
+    "options": [
+      "277",
+      "278",
+      "279",
+      "280"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 108,
+    "id": "103",
+    "part": "C",
+    "stem": "Following are a few statements about India’s biodiversity:\nA. India has 2.4% of the world's land area, but accounts for 12% of all recorded species.\nB. India has over 45,000 species of animals and 91,000 species of plants.\nC. Four of the globally identified biodiversity hotspots can be found in India.\nD. India is estimated to harbour around 60% of the global tiger population.\nWhich one of the following options represents all correct statements?",
+    "optionText": [
+      "Only A",
+      "Only C",
+      "Both A and B",
+      "Both C and D"
+    ],
+    "options": [
+      "409",
+      "410",
+      "411",
+      "412"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 109,
+    "id": "60",
+    "part": "C",
+    "stem": "The signal transduction pathway involved in glycogen metabolism triggered in the liver by the hormone epinephrine involves the following steps:\nA. Activation of G protein (Gαβγ) by the activated receptor\nB. Protein kinase A activation\nC. Second messenger generation (3′,5′ cyclic AMP)\nD. Adenylyl cyclase activation\nWhich one of the following combinations describes these processes in the right order?",
+    "optionText": [
+      "A-D-C-B",
+      "A-C-D-B",
+      "D-A-B-C",
+      "A-D-B-C"
+    ],
+    "options": [
+      "237",
+      "238",
+      "239",
+      "240"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 110,
+    "id": "108",
+    "part": "C",
+    "stem": "The diagram below depicts the generalized distributional curves (A to D) of allochthonous organic matter and autocthonous production by different autotrophic groups, as a stream transitions to a river.\n\n[[figure]]\n\nThe following are sources of organic matter:\ni. Allochthonous\nii. Autochthonous from phytoplankton\niii. Autochthonous from bottom attached algae\niv. Autochthonous from aquatic macrophytes\nChoose the correct option that matches the distributional curves (A to D) to the sources (i to iv):",
+    "optionText": [
+      "A-i, B-ii, C-iv, D-iii",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "options": [
+      "429",
+      "430",
+      "431",
+      "432"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 43,
+      "box": [
+        62,
+        880,
+        400,
+        1104
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Four curves for sources of organic matter from smaller streams to larger rivers.",
+      "file": "original-figures/figure-110.png",
+      "blobSha": "4951ca764546b5253c5bfb325e8cf450cc0ba9e4"
+    }
+  },
+  {
+    "n": 111,
+    "id": "52",
+    "part": "C",
+    "stem": "Following statements are made regarding glycogen phosphorylase and glycogen synthase activities in relation to their phosphorylation status:\nA. Phosphorylation of glycogen phosphorylase increases its activity\nB. Phosphorylation of glycogen phosphorylase decreases its activity\nC. Phosphorylation of glycogen synthase increases its activity\nD. Phosphorylation of glycogen synthase decreases its activity\nWhich one of the following is a combination of correct statements?",
+    "optionText": [
+      "A and C",
+      "B and C",
+      "B and D",
+      "A and D"
+    ],
+    "options": [
+      "205",
+      "206",
+      "207",
+      "208"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 112,
+    "id": "93",
+    "part": "C",
+    "stem": "The following represents sequences of different alleles of a gene found in a family represented by mother (allele1/ allele2), father (allele1/allele 2) and their two sons: Son1 (allele1/allele 2) and Son 2 (allele1/allele2). Further, a new mutation was observed in one of the alleles of the son, which is marked with a triangle.\n\n[[figure]]\n\nThe following statements were made about the mutation:\nA. The mutation arose in the germline of the father.\nB. The mutation arose in the son.\nC. The given DNA sequences are present on the X chromosome.\nD. There is a possibility to use RFLP for tracking this variation.\nWhich one of the following options presents a combination of correct statements?",
+    "optionText": [
+      "B only",
+      "A and D",
+      "A and C",
+      "B and D"
+    ],
+    "options": [
+      "369",
+      "370",
+      "371",
+      "372"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 44,
+      "box": [
+        60,
+        1220,
+        424,
+        1474
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Family allele sequences, with triangles marking the mutation in both sons’ second allele.",
+      "file": "original-figures/figure-112.png",
+      "blobSha": "57fa4ec3ff4144c97ca4051848a73b741550effc"
+    }
+  },
+  {
+    "n": 113,
+    "id": "96",
+    "part": "C",
+    "stem": "Given below is a pedigree indicating a pattern of inheritance:\n\n[[figure]]\n\nThe following statements are drawn from the above pedigree towards understanding the pattern of inheritance:\nA. An affected male does not appear to pass the trait to his sons\nB. An affected male appears to pass the allele to a daughter who is unaffected\nC. All affected individuals have at least one affected parent\nD. The given trait appears to be a recessive one\nE. The given trait appears to be an autosomal recessive one\nSelect the option from the following that has all correct statements:",
+    "optionText": [
+      "C and E only",
+      "A, B and D only",
+      "E only",
+      "A, B, C, D and E"
+    ],
+    "options": [
+      "381",
+      "382",
+      "383",
+      "384"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 45,
+      "box": [
+        74,
+        952,
+        540,
+        1168
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Four-generation family pedigree.",
+      "file": "original-figures/figure-113.png",
+      "blobSha": "39d6c44adb9b566857a3b80434a7472f8d6db35d"
+    }
+  },
+  {
+    "n": 114,
+    "id": "113",
+    "part": "C",
+    "stem": "The diagrams A-D below shows the relative abundance of major groups of plants (refer to legend) in four different geological periods (Devonian, Carboniferous, Tertiary and Cretaceous).\n\n[[figure]]\n\nMatch the diagrams (A to D) with the correct geological period.",
+    "optionText": [
+      "A-Tertiary, B-Carboniferous, C-Devonian, D-Cretaceous",
+      "A-Cretaceous, B-Devonian, C-Tertiary, D-Carboniferous",
+      "A-Tertiary, B-Cretaceous, C-Carboniferous, D-Devonian",
+      "A-Devonian, B-Tertiary, C-Cretaceous, D-Carboniferous"
+    ],
+    "options": [
+      "449",
+      "450",
+      "451",
+      "452"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 46,
+      "box": [
+        68,
+        604,
+        546,
+        906
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Four geological-period plant abundance charts and their shared legend.",
+      "file": "original-figures/figure-114.png",
+      "blobSha": "ac9b7caa2634202d8228f7f29fd258bfa889596a"
+    }
+  },
+  {
+    "n": 115,
+    "id": "119",
+    "part": "C",
+    "stem": "Given below is a schematic representation of the T-DNA region of a binary vector used for genetic transformation of plants.\n\n[[figure]]\n\nLB: Left Border, RB: Right Border, M: Marker gene, P: Passenger gene, pA: poly-adenylation signal, Pr1: Promoter of M gene, Pr2: Promoter of P gene, E: Restriction enzyme (sites) used for digestion of genomic DNA for Southern blotting, Probe 1 and Probe 2: probes used for Southern blotting.\nTransgenic plants generated using the above construct were subjected to Southern hybridization following digestion of genomic DNA with restriction enzyme ‘E’, to identify true single copy integration events from LB and RB flanks of the DNA.\nBased on the above information, the following statements are made:\nA. Single copy events from the LB flank identified using Probe 1 would show two hybridization bands on the Southern blot.\nB. Single copy events from the RB flank identified using Probe 2 would show a single hybridization band on the Southern blot.\nC. For true single copy events, one hybridization band would be of the same length for each of the two probes used for hybridization.\nD. True single copy events would show two bands each for copy number on the left border and right border flanks.\nE. There would be no similar hybridization band obtained using Probe 1 and Probe 2.\nWhich one of the following options represents only correct statements?",
+    "optionText": [
+      "A, B and D",
+      "C, D and E",
+      "B, C and E",
+      "A, C and D"
+    ],
+    "options": [
+      "473",
+      "474",
+      "475",
+      "476"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 47,
+      "box": [
+        68,
+        268,
+        454,
+        400
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "T-DNA diagram with left and right borders, two genes and two probes.",
+      "file": "original-figures/figure-115.png",
+      "blobSha": "c97b993177e43306169e5c4eace2166f6c11a0c2"
+    }
+  },
+  {
+    "n": 116,
+    "id": "116",
+    "part": "C",
+    "stem": "The following table shows a list of evolutionary processes and their associated characteristics:\n\n| Evolutionary process | Characteristic |\n| A. Parallelism | i. closely related groups evolve similar characteristics |\n| B. Convergence | ii. individuals of different species crossbreed |\n| C. Introgression | iii. crossbreeding between species is mediated by repeated backcrossing |\n| D. Hybridization | iv. two or more distantly related groups acquire similar characteristics |\n\nSelect the correct option that matches the evolutionary process to its salient characteristic.",
+    "optionText": [
+      "A-iv, B-i, C-ii, D-iii",
+      "A-i, B-iv, C-iii, D-ii",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-iv, B-ii, C-iii, D-i"
+    ],
+    "options": [
+      "461",
+      "462",
+      "463",
+      "464"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 117,
+    "id": "85",
+    "part": "C",
+    "stem": "There are different kinds of reactive oxygen species (ROS) generated in plants. The following are the some of the statements related to ROS and its scavenging:\nA. H₂O₂ is relatively more stable and travels relatively long distances.\nB. ROS is scavenged only through enzymatic reactions.\nC. Ascorbate-glutathione cycle is associated with the scavenging of ROS.\nD. Monodehydroascorbate reductase is not an antioxidant enzyme.\nWhich one of the following combination of statements is correct?",
+    "optionText": [
+      "A and C",
+      "A and D",
+      "B and C",
+      "B and D"
+    ],
+    "options": [
+      "337",
+      "338",
+      "339",
+      "340"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 118,
+    "id": "55",
+    "part": "C",
+    "stem": "The figure below represents the denaturation-renaturation profile of a double stranded DNA in citrate buffer.\n\n[[figure]]\n\nThe percent of DNA that remains denatured at 30°C after cooling from 100°C is:",
+    "optionText": [
+      "< 25%",
+      "30 - 35%",
+      "> 75%",
+      "65-70%"
+    ],
+    "options": [
+      "217",
+      "218",
+      "219",
+      "220"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 49,
+      "box": [
+        68,
+        78,
+        376,
+        332
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Heating and cooling curves for double-stranded DNA in citrate buffer.",
+      "file": "original-figures/figure-118.png",
+      "blobSha": "13cafe7f4d75f491bcc28c7c59bf82d85ad9c5ef"
+    }
+  },
+  {
+    "n": 119,
+    "id": "104",
+    "part": "C",
+    "stem": "Which one of the options correctly represents organisms from the subphyla Chelicerata, Myriapoda, and Hexapoda, in this specific sequence?",
+    "optionText": [
+      "Arachnids, horseshoe crabs, centipedes",
+      "Horseshoe crabs, centipedes, springtails",
+      "Lobsters, millipedes, silverfish",
+      "Arachnids, insects, crabs"
+    ],
+    "options": [
+      "413",
+      "414",
+      "415",
+      "416"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 120,
+    "id": "122",
+    "part": "C",
+    "stem": "Given below are names and recognition sequences of a few restriction enzymes that are used for cloning experiments. The cleavage site of each enzyme is indicated by *.\nEcoRI – G*AATTC\nHincII – GTY*RAC\nEcoRV – GAT*ATC\nBamHI – G*GATCC\nBglII – A*GATCT\n\nGiven below are different vector (Column A) and insert (Column B) fragments generated by digestion using the above enzymes:\n\nVector and insert fragments\n\n| Column A: Vector fragment | Column B: Insert fragment |\n| A. EcoRI | i. EcoRV |\n| B. EcoRV | ii. HincII |\n| C. BamHI | iii. EcoRI |\n| D. BglII | iv. BamHI |\n| E. HincII | v. BglII |\n\nWhich one of the following options represents the correct combinations of the vector and insert, respectively, which generate compatible ends for ligation?",
+    "optionText": [
+      "A – ii, B – v, C – iv",
+      "B – ii, D – iv, E – i",
+      "A – v, C – i, E – iii",
+      "C – iv, D – i, E – ii"
+    ],
+    "options": [
+      "485",
+      "486",
+      "487",
+      "488"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 121,
+    "id": "51",
+    "part": "C",
+    "stem": "The pathway for de novo biosynthesis of purine nucleotides involves the production of inosine monophosphate (IMP) that serves as a precursor for AMP and GMP synthesis. IMP has the base hypoxanthine whose structure is given below:\n\n[[figure]]\n\nIf hypoxanthine were incorporated into double stranded DNA, which of the following options correctly represents the order of its pairing preference?",
+    "optionText": [
+      "adenine > thymine > guanine > cytosine",
+      "cytosine > adenine > thymine > guanine",
+      "guanine > adenine > thymine > cytosine",
+      "cytosine > thymine > adenine > guanine"
+    ],
+    "options": [
+      "201",
+      "202",
+      "203",
+      "204"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 50,
+      "box": [
+        66,
+        1046,
+        176,
+        1152
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Chemical structure of hypoxanthine",
+      "file": "original-figures/figure-121.png",
+      "blobSha": "95b6b3179a9b38420669173f53d1ec632b402b40"
+    }
+  },
+  {
+    "n": 122,
+    "id": "78",
+    "part": "C",
+    "stem": "C. elegans embryo uses both autonomous and conditional modes of specification. The following statements are about specification of cell lineages:\nA. The signals from the P1 blastomere instructs the EMS cell for its further development.\nB. In the absence of the instructive signal, the EMS cell will divide into two MS cells.\nC. In the absence of the POP-1 signal, the prospective MS cell can take up the E fate.\nD. The MOM-2 protein from the blastomere neighbouring the EMS cell instructs the dividing EMS blastomere to take up MS fate.\nWhich one of the following options represent both correct statements?",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "options": [
+      "309",
+      "310",
+      "311",
+      "312"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 123,
+    "id": "83",
+    "part": "C",
+    "stem": "Following are certain statements regarding gibberellic acid (GA) signal transduction:\nA. DELLA proteins negatively regulate GA signalling.\nB. Degradation of GA receptor (GID1) is mediated by DELLA proteins.\nC. Ubiquitination and subsequent degradation of DELLA proteins are independent of GID1.\nD. GA binding to GID1 promotes binding of GID1 to DELLA proteins.\nWhich one of the following combination of statements is correct?",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "options": [
+      "329",
+      "330",
+      "331",
+      "332"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 124,
+    "id": "53",
+    "part": "C",
+    "stem": "Dixon plot is used to study the enzyme inhibition by plotting various expressions of velocity (v) and inhibitor concentration [I] on the X-axis (column A) and Y-axis (column B) as given below:\n\nDixon plot axes\n\n| Column A (X-axis) | Column B (Y-axis) |\n| (i) v | (i) 1/v |\n| (ii) 1/v | (ii) [I] |\n| (iii) 1/[I] | (iii) 1/[I] |\n| (iv) [I] | (iv) v |\n\nWhich one of the following options is the correct combination from columns A and B to draw the Dixon plot?",
+    "optionText": [
+      "Column A – iv, Column B – i",
+      "Column A – i, Column B – ii",
+      "Column A – ii, Column B – iii",
+      "Column A – iii, Column B – iv"
+    ],
+    "options": [
+      "209",
+      "210",
+      "211",
+      "212"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 125,
+    "id": "77",
+    "part": "C",
+    "stem": "In the table below Column I lists terms related to development and Column II contains their descriptions not in a sequential manner:\n\nDevelopmental terms and descriptions\n\n| Column I | Column II |\n| A. Koller’s sickle | i. The delaminated cells from epiblast forming islands |\n| B. Primary hypoblast | ii. Homologous to amphibian blastopore |\n| C. Primitive groove | iii. Local thickening of the epiblast formed at posterior edge of area pellucida |\n| D. Hensen’s node | iv. Equivalent of dorsal blastopore lip of amphibian embryo |\n\nSelect the option with all correct matches between Column I and Column II.",
+    "optionText": [
+      "A-i, B-iii, C-ii, D-iv",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "options": [
+      "305",
+      "306",
+      "307",
+      "308"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 126,
+    "id": "120",
+    "part": "C",
+    "stem": "A student was asked to plot a graph representing enzyme kinetic data for initial velocity, v₀, and substrate concentration, [S] using any of the equations given below. The student used an equation for which neither X-axis nor Y-axis had independent variables. Which one of the following equations might the student have used?",
+    "optionText": [
+      "1/v₀ = (Kₘ/Vₘₐₓ)1/[S] + 1/Vₘₐₓ",
+      "[S]/v₀ = [S]/Vₘₐₓ + (Kₘ/Vₘₐₓ)",
+      "v₀/[S] = (Vₘₐₓ/Kₘ) − v₀/Kₘ",
+      "v₀ = Vₘₐₓ[S] / Kₘ + [S]"
+    ],
+    "options": [
+      "477",
+      "478",
+      "479",
+      "480"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 127,
+    "id": "66",
+    "part": "C",
+    "stem": "Fidelity of protein synthesis depends to a large extent on the accuracy of aminoacylation of tRNAs with correct amino acids. However, given that the side chains of many amino acids are not sufficiently different, aminoacyl-tRNA synthetases (aaRS) are often prone to misacylate the tRNAs. One such example of misacylation is of tRNAᵀʰʳ by ThrRS. In this context, following statements are being made about E. coli ThrRS.\nA. It misacylates tRNAᵀʰʳ equally with Ser and Cys\nB. It possesses a distinct editing site that preferentially deacylates the misacylated tRNAᵀʰʳ\nC. The editing of the misacylated tRNAᵀʰʳ occurs frequently in cis before the release of the misacylated tRNAᵀʰʳ\nD. It possesses a distinct editing site that does not discriminate between the misacylated tRNAᵀʰʳ and Thr-tRNAᵀʰʳ\nE. The aminoacylation and the editing sites of ThrRS are the same.\nChoose the option that represents all correct statements.",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "D and E"
+    ],
+    "options": [
+      "261",
+      "262",
+      "263",
+      "264"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 128,
+    "id": "54",
+    "part": "C",
+    "stem": "The following statements were made to describe a typical collagen structure.\nA. Collagen has a triple-helical domain structure which consists of three distinct α-chains.\nB. The collagen triple helix is stabilized by isoprenyl bonds.\nC. Each α-chain has a left-handed polyproline II-type helix.\nD. Each α-chain is composed of multiple triplet sequences of Gly-Y-Z in which Y is commonly proline and Z is usually hydroxyproline.\nWhich one of the following options has all correct statements?",
+    "optionText": [
+      "A, C and D",
+      "A, B and C",
+      "A and B only",
+      "B and D only"
+    ],
+    "options": [
+      "213",
+      "214",
+      "215",
+      "216"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 129,
+    "id": "90",
+    "part": "C",
+    "stem": "The autoregulation of blood flow in the active tissues is partly achieved locally by metabolites accumulated in these tissues. The contributions of different metabolites in this autoregulation are suggested in the following statements:\nA. The accumulation of K⁺ locally in active tissues has vasoconstrictor activity.\nB. The increase in osmolality in active tissues causes vasoconstriction.\nC. The accumulation of lactate in active tissues may contribute to vasoconstriction.\nD. The hypoxia-inducible factor-1α (HIF-1α) produced due to local fall in O₂ tension in active tissues, initiates the production of different vasodilatory substances.\nE. Histamine released from the damaged cells of active tissues increases capillary permeability.\nChoose the option with both correct statements.",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "D and E"
+    ],
+    "options": [
+      "357",
+      "358",
+      "359",
+      "360"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 130,
+    "id": "72",
+    "part": "C",
+    "stem": "There are many superfamilies of adhesion proteins, which play a central role in cell-cell adhesion in animals. Ig superfamily proteins are one such adhesion proteins. Which one of the following statements about Ig superfamily proteins is INCORRECT?",
+    "optionText": [
+      "The white blood cell proteins recognized by endothelial cell integrins are called ICAM (intercellular cell adhesion molecule) or VCAM (vascular cell adhesion molecules)",
+      "These are called Ig superfamily because they contain one or more extracellular Ig-like domains that are characteristic of antibody molecules.",
+      "ICAM and VCAM mediate heterotrophic binding to integrin, whereas NCAM (neural cell adhesion molecule) mediates homotropic binding.",
+      "They contain large quantities of sialic acid which inhibit adhesion by charge-based repulsion contributing to fine tuning of cell-cell adhesion."
+    ],
+    "options": [
+      "285",
+      "286",
+      "287",
+      "288"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 131,
+    "id": "115",
+    "part": "C",
+    "stem": "The following table shows a list of organisms and associated adaptive characteristics.\n\nOrganisms and adaptive characteristics\n\n| Organism | Adaptive characteristics |\n| A. Coral snake | i. Bioluminescence |\n| B. Crystal Jelly | ii. Mimicry |\n| C. African lungfish | iii. Aposematism |\n| D. Monarch butterflies | iv. Aestivation |\n\nSelect the correct option that matches the name of the organism with their correct adaptation.",
+    "optionText": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iv, B-i, C-ii, D-iii"
+    ],
+    "options": [
+      "457",
+      "458",
+      "459",
+      "460"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 132,
+    "id": "99",
+    "part": "C",
+    "stem": "The following table lists major food crops and the region of domestication:\n\nMajor food crops and regions of domestication\n\n| Food Crop | Region of Domestication |\n| A. Banana | i. Africa |\n| B. Mung bean | ii. India |\n| C. Sorghum | iii. Indonesia |\n| D. Wheat | iv. Middle East |\n\nWhich one of the following option represents the correct match between the food crop and its region of domestication?",
+    "optionText": [
+      "A-ii, B-iii, C-i, D-iv",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iv, B-i, C-iii, D-ii",
+      "A-ii, B-iv, C-iii, D-i"
+    ],
+    "options": [
+      "393",
+      "394",
+      "395",
+      "396"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 133,
+    "id": "73",
+    "part": "C",
+    "stem": "Interferons α, β and γ are cytokines produced and secreted by animal cells after infection by viruses. Which one of the following statements about interferons is INCORRECT?",
+    "optionText": [
+      "When mammalian cells are incubated with different interferons, activation of STATs (Signal Transducers and Activators of Transcription) links stimulation of cell surface receptors with gene expression.",
+      "Increase in the expression of genes after addition of IFNα results only after activation of the interferon-stimulated response element (ISRE).",
+      "The receptors of all three interferons belong to the Ig superfamily of receptors and do not lead to downstream phosphorylation events.",
+      "An important feature of interferon-STAT signaling pathway is its specificity: each type of interferon induces transcription of a unique subset of genes."
+    ],
+    "options": [
+      "289",
+      "290",
+      "291",
+      "292"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 134,
+    "id": "124",
+    "part": "C",
+    "stem": "Following statements are made regarding the properties of two-photon microscopy over traditional confocal microscopy:\nA. By using longer wavelength, two-photon microscopy induces less photobleaching of the tissue preparation.\nB. By using shorter wavelength, two-photon microscopy induces less photobleaching of the tissue preparation.\nC. The intensity of fluorescence emitted by the sample will remain the same even if only one of the two exciting photons impinge on the sample.\nD. No fluorescence is detected unless two exciting photons simultaneously impinge on the sample.\nWhich one of the following combination of statements is correct?",
+    "optionText": [
+      "A and C",
+      "A and D",
+      "B and C",
+      "B and D"
+    ],
+    "options": [
+      "493",
+      "494",
+      "495",
+      "496"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 135,
+    "id": "109",
+    "part": "C",
+    "stem": "Following are a set of statements about various models of succession:\nA. In inhibition model, strong competitive interaction is present as no species is completely superior.\nB. In tolerance model, later successional species are neither inhibited nor aided by species of previous stages.\nC. In inhibition model, competitive interaction is weak as no species is completely superior.\nD. In facilitation model, later successional species are neither inhibited nor aided by species of previous stages.\nWhich one of the following options represent correct statements?",
+    "optionText": [
+      "A and D",
+      "B and C",
+      "A and B",
+      "C and D"
+    ],
+    "options": [
+      "433",
+      "434",
+      "435",
+      "436"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 136,
+    "id": "75",
+    "part": "C",
+    "stem": "In mice, the gene encoding Tbx5 is transcribed in limb fields of the forelimbs, while the genes encoding Islet1, Tbx4 and Pitx1 are expressed in presumptive hindlimbs.\nFollowing statements are made about limb development in mouse:\nA. Loss of Tbx5 gene results in complete failure of forelimb formation.\nB. Hindlimb bud growth and initial patterning appears normal when Tbx4 is knocked out, although leg development is arrested prematurely.\nC. Misexpression of Pitx1 in forelimb ceases development of muscles, bones and tendons.\nD. When Islet1 is inactivated specifically in the lateral plate mesoderm, the hindlimbs still develop.\nWhich one of the following options represents a combination of correct statements?",
+    "optionText": [
+      "A and B",
+      "A and C",
+      "B and C",
+      "C and D"
+    ],
+    "options": [
+      "297",
+      "298",
+      "299",
+      "300"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 137,
+    "id": "95",
+    "part": "C",
+    "stem": "In Drosophila, balancer chromosomes are used to keep all the alleles on one chromosome together. A balancer contains multiple inversions; so that when it recombines with the corresponding wild type chromosome, no viable cross over products are formed. Balancers also carry an allele for a dominant phenotype.\n\nA Drosophila male with sepia eye color is crossed to a female carrying a third chromosome balancer (TM6B). The allele for sepia phenotype (se) is located on chromosome 3 and is recessive to the wild type eye color. The dominant marker for TM6B is a tubby phenotype. Further, an individual homozygous for TM6B balancer does not survive. F₁ progeny with tubby phenotype is sib-mated.\n\nThe F₂ progeny is expected to have:",
+    "optionText": [
+      "only sepia eye color",
+      "sepia, tubby and wild type flies in a ratio of 1:2:1",
+      "sepia and tubby flies in a ratio of 1:2",
+      "sepia and wild type flies in ratio of 3:1"
+    ],
+    "options": [
+      "377",
+      "378",
+      "379",
+      "380"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 138,
+    "id": "76",
+    "part": "C",
+    "stem": "The following statements are made about mammalian development:\nA. Zygote is a totipotent stem cell.\nB. The cells of inner cell mass are said to be pluripotent.\nC. The three regulatory transcription factors, Oct4, Nanog and Sox2 help maintain pluripotency of the inner cell mass.\nD. Cdx2 upregulates Oct4 and Nanog.\nWhich one of the following options represents the correct combination of the statements?",
+    "optionText": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "options": [
+      "301",
+      "302",
+      "303",
+      "304"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 139,
+    "id": "63",
+    "part": "C",
+    "stem": "Excision repair systems replace a short stretch of DNA around the site of damage. The following statements are made about nucleotide excision repair in E. coli:\nA. UvrB homodimer creates the nicks on one strand on both side of the lesion.\nB. The 50-60 residue-long stretch of DNA between the two nicks is removed by the action of UvrD.\nC. The gap generated is filled in typically by DNA polymerase I.\nD. The distortion caused by the lesion is recognized and bound by UvrA-UvrB complex.\nWhich one of the following options represents the combination of all correct statements?",
+    "optionText": [
+      "A and B only.",
+      "A, B and D.",
+      "C and D only.",
+      "B, C and D."
+    ],
+    "options": [
+      "249",
+      "250",
+      "251",
+      "252"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 140,
+    "id": "88",
+    "part": "C",
+    "stem": "Given below are some statements about pituitary hormones:\nA. Oxytocin and vasopressin are synthesized in posterior pituitary\nB. Prolactin is synthesized from anterior pituitary\nC. α and β MSH are secreted from intermediate lobe of pituitary in adult humans\nD. Growth hormone secretion from anterior pituitary is stimulated by hyperglycemia\nE. Prolactin secretion is markedly increased by sleep\nChoose the INCORRECT combination of statements from below:",
+    "optionText": [
+      "A, C and D",
+      "A, B and D",
+      "C, D and E",
+      "B, C and E"
+    ],
+    "options": [
+      "349",
+      "350",
+      "351",
+      "352"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 141,
+    "id": "117",
+    "part": "C",
+    "stem": "Mouse IgM (whole molecule) was injected into rabbit to generate antiserum. Which one of the following mouse antibody components (the same mouse from which IgM molecules were used for immunization) has the possibility to be recognized using the rabbit antiserum in Western blotting?",
+    "optionText": [
+      "IgG F(ab′)₂ fragment only",
+      "J chain only",
+      "IgG Fc fragment only",
+      "Both IgG F(ab′)₂ fragment and J chain"
+    ],
+    "options": [
+      "465",
+      "466",
+      "467",
+      "468"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 142,
+    "id": "61",
+    "part": "C",
+    "stem": "In eukaryotes, DNA replication must occur with extreme accuracy and only once to prevent the damaging effects of gene amplification. The following statements were made regarding possible mechanisms involved in achieving tight regulation of DNA replication:\nA. High APC/C activity in mitosis and early G₁ phase of the cell cycle that triggers the destruction of Cdt1 inhibitor geminin, thus allowing Cdt1 to be active in early G₁ to load helicases.\nB. Activation of S-Cdks that regulate the phosphorylation of specific initiator proteins in the S-phase.\nC. MCM helicase loads at the S-phase of the cell cycle, so that replication begins only at S-phase.\nD. Cdc6 and Cdt1 bind to the origin recognition complex (ORC) and help in pre-replicative complex assembly only after mitosis.\nWhich one of the options has all correct statements?",
+    "optionText": [
+      "A, B, and C only",
+      "B, C, and D only",
+      "A, B, and D only",
+      "A, B, C, and D"
+    ],
+    "options": [
+      "241",
+      "242",
+      "243",
+      "244"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 143,
+    "id": "92",
+    "part": "C",
+    "stem": "The intake of nutrients is under intricate control. A number of statements are made about factors controlling food intake:\nA. Cholecystokinin produced from small intestine stimulates food intake\nB. Leptin produced in adipose tissues stimulates food intake\nC. Leptin receptors are located in hypothalamus\nD. Ghrelin produced in the stomach inhibits food intake\nE. Leptin also stimulates the metabolic rate\nF. Ghrelin increases secretion of Neuropeptide Y\nChoose the combination of all correct statements from the following options:",
+    "optionText": [
+      "A, B and C",
+      "A, B and D",
+      "D, E and F",
+      "C, E and F"
+    ],
+    "options": [
+      "365",
+      "366",
+      "367",
+      "368"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  },
+  {
+    "n": 144,
+    "id": "123",
+    "part": "C",
+    "stem": "The diffraction patterns of two forms of DNA (A and B) and statements related to these patterns are given below.\n\n[[figure]]\n\nA. The diffraction pattern corresponding to A-DNA is shown by form 1 with 11.6 base pairs per turn.\nB. The diffraction pattern of B-DNA is shown by form 2 with 11.6 base pairs per turn.\nC. The diffraction pattern of A-DNA is shown by form 2 with 11.6 base pairs per turn.\nD. The diffraction pattern of B-DNA is shown by form 1 with 10 base pairs per turn.\nWhich one of the following options has all correct statements?",
+    "optionText": [
+      "C and D",
+      "A and B",
+      "B only",
+      "D only"
+    ],
+    "options": [
+      "489",
+      "490",
+      "491",
+      "492"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved.",
+    "figure": {
+      "page": 60,
+      "box": [
+        66,
+        960,
+        372,
+        1136
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "Two DNA diffraction patterns labeled Form 1 and Form 2",
+      "file": "original-figures/figure-144.png",
+      "blobSha": "000710510e16f01ea8cd4b417a08e3a67d6f6aae"
+    }
+  },
+  {
+    "n": 145,
+    "id": "58",
+    "part": "C",
+    "stem": "Following statements were made about chromatin remodeling in eukaryotes:\nA. Chromatin remodeling completely alters and/or slides the nucleosome, but cannot displace it.\nB. Chromatin remodeling is an energy driven, developmentally regulated active process.\nC. Histone acetylation is a reversible process, in which each direction of the reaction is catalyzed by different enzymes.\nD. In general, acetylation of core histones reduces their affinity for DNA and destabilizes the chromatin structure, causing transcriptional repression.\nE. Phosphorylation of Ser1 of histone H2A has been associated with transcription repression.\nWhich one of the following represents the combination of correct statements?",
+    "optionText": [
+      "A, B and C",
+      "A, C and D",
+      "B, C and E",
+      "C, D and E"
+    ],
+    "options": [
+      "229",
+      "230",
+      "231",
+      "232"
+    ],
+    "optionIdStatus": "Printed NTA choice IDs preserved."
+  }
+]

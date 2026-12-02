@@ -58,7 +58,8 @@ export const historicalSourceSlots=Object.freeze([
  ...[1,2].map(shift=>({year:2024,cycle:'december',session:'December 2024',date:'1 March 2025',shift})),
  ...[1,2].map(shift=>({year:2024,cycle:'june',session:'June 2024',date:'26 July 2024',shift})),
  ...[1,2].map(shift=>({year:2023,cycle:'december',session:'December 2023',date:'26 December 2023',shift})),
- ...[1,2].map(shift=>({year:2023,cycle:'december-2022-june-2023',session:'December 2022 – June 2023 (merged cycle)',date:'6 June 2023',shift}))
+ ...[1,2].map(shift=>({year:2023,cycle:'december-2022-june-2023',session:'December 2022 – June 2023 (merged cycle)',date:'6 June 2023',shift})),
+ ...[1,2].map(shift=>({year:2022,cycle:'june',session:'June 2022',date:'17 September 2022',shift}))
 ].map(m=>Object.freeze({...m,entry:'shift-'+m.shift,folder:'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
 for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shift-1',folder:'csir-2025-'+m.cycle})),...historicalSourceSlots]){
@@ -91,8 +92,19 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
   const expectedPart=n<=20?'A':n<=70?'B':'C';if(part!==expectedPart)throw Error('Unexpected part: '+n);
   ids.add(id);
   const crop=(f,suffix)=>{
-   if(!f||f.kind!=='original-crop'||typeof f.alt!=='string'||!f.alt.trim()||!Number.isInteger(f.page)||f.page<1||!Array.isArray(f.box)||f.box.length!==4||f.box.some(v=>!Number.isFinite(v)||v<0)||f.box[2]<=f.box[0]||f.box[3]<=f.box[1]||!Array.isArray(f.sourceSize)||f.sourceSize.length!==2||f.sourceSize.some(v=>!Number.isFinite(v)||v<=0)||f.box[2]>f.sourceSize[0]||f.box[3]>f.sourceSize[1])throw Error('Missing reviewed source crop metadata: '+n+suffix);
-   if(f.box[0]===0&&f.box[1]===0&&f.box[2]===f.sourceSize[0]&&f.box[3]===f.sourceSize[1])throw Error('Whole source image prohibited: '+n+suffix);
+   if(!f||typeof f.alt!=='string'||!f.alt.trim())throw Error('Missing figure alt: '+n+suffix);
+   const dimensions=piece=>{
+    if(!piece||!Number.isInteger(piece.page)||piece.page<1||!Array.isArray(piece.box)||piece.box.length!==4||piece.box.some(v=>!Number.isFinite(v)||v<0)||piece.box[2]<=piece.box[0]||piece.box[3]<=piece.box[1]||!Array.isArray(piece.sourceSize)||piece.sourceSize.length!==2||piece.sourceSize.some(v=>!Number.isFinite(v)||v<=0)||piece.box[2]>piece.sourceSize[0]||piece.box[3]>piece.sourceSize[1])throw Error('Missing reviewed source crop metadata: '+n+suffix);
+    if(piece.box[0]===0&&piece.box[1]===0&&piece.box[2]===piece.sourceSize[0]&&piece.box[3]===piece.sourceSize[1])throw Error('Whole source image prohibited: '+n+suffix);
+    return [piece.box[2]-piece.box[0],piece.box[3]-piece.box[1]];
+   };
+   let expected;
+   if(f.kind==='original-crop') expected=dimensions(f);
+   else if(f.kind==='original-crop-stacked'&&manifest.format==='native-v2'&&Array.isArray(f.pieces)&&f.pieces.length===2){
+    const pieces=f.pieces.map(dimensions);
+    if(f.pieces[1].page!==f.pieces[0].page+1||pieces[0][0]!==pieces[1][0]||f.pieces[1].box[0]!==f.pieces[0].box[0])throw Error('Mismatched consecutive crops: '+n+suffix);
+    expected=[pieces[0][0],pieces[0][1]+pieces[1][1]];
+   }else throw Error('Unreviewed source crop kind: '+n+suffix);
    let bytes;
    if(manifest.format==='native-v2'){
     if(f.file!=='original-figures/figure-'+n+suffix+'.png'||!/^[a-f0-9]{40}$/.test(f.blobSha))throw Error('Unsafe figure file reference: '+n+suffix);
@@ -101,7 +113,7 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
    }else bytes=Buffer.from(f.png??'','base64');
    if(bytes.length<33||!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||bytes.toString('ascii',12,16)!=='IHDR')throw Error('Invalid figure PNG: '+n+suffix);
    const width=bytes.readUInt32BE(16),height=bytes.readUInt32BE(20);
-   if(!width||!height||width>10000||height>10000||width!==f.box[2]-f.box[0]||height!==f.box[3]-f.box[1])throw Error('Invalid figure dimensions: '+n+suffix);
+   if(!width||!height||width>10000||height>10000||width!==expected[0]||height!==expected[1])throw Error('Invalid figure dimensions: '+n+suffix);
    const image=assetPrefix+'figure-'+n+suffix+'.png';pendingAssets.push({path:image,bytes});return {image,width,height,figureAlt:f.alt};
   };
   const q={n,id,part,options,stem,optionText,...(row.optionIdStatus?{optionIdStatus:row.optionIdStatus}:{}),...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
