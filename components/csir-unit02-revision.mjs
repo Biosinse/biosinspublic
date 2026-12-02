@@ -30,7 +30,7 @@ function pyqPanel(t){
  return '<section class="hy-pyq">'+revisionHeading('PYQ connections','question')+t.pyq.map(([label,concept,slug])=>'<article><h3>'+escape(label)+'</h3><p>'+escape(concept)+'</p>'+revisionButton(repoRoot+slug+'/native-questions.json','View source question',{external:true})+'</article>').join('')+'</section>';
 }
 export function unit02Overview({root,card,grid}){
- return '<div class="hy-unit-summary"><span class="eyebrow">Unit 02 · Revised syllabus</span><h2>Cellular organization — illustrated revision library</h2><p>9 detailed tables ready · 38 planned conceptual subsections · '+anchor(syllabus,'Official syllabus')+'</p></div>'+grid(unit02Sections.map(([letter,title,topics])=>card(sectionPath(root,letter),title,'Section '+letter,topics.length+' conceptual subsections · '+(letter==='A'?'9 illustrated tables ready':'Expansion pending'),'book')));
+ return '<div class="hy-unit-summary"><span class="eyebrow">Unit 02 · Revised syllabus</span><h2>Cellular organization — illustrated revision library</h2><p>9 detailed tables ready · 38 planned conceptual subsections</p><div class="hy-resource-buttons">'+revisionButton(syllabus,'Official syllabus',{symbol:'book',external:true})+'</div></div>'+grid(unit02Sections.map(([letter,title,topics])=>card(sectionPath(root,letter),title,'Section '+letter,topics.length+' conceptual subsections · '+(letter==='A'?'9 illustrated tables ready':'Expansion pending'),'book')));
 }
 export function addUnit02Pages({root,uc,addPage,card,grid}){
  unit02Sections.forEach(([letter,title,topics])=>{
@@ -40,7 +40,7 @@ export function addUnit02Pages({root,uc,addPage,card,grid}){
   addPage(url,'Section '+letter+' · '+title,'Concept-wise table collection in official syllabus order.',[...uc,['Section '+letter]],outline);
   if(!ready)return;
   const a1=a1Path(root),ac=[...sc,['A1 · Cell wall and cellular envelopes',a1]];
-  addPage(a1,'A1 · Cell wall and cellular envelopes','Nine concept-wise, illustrated revision tables.',[...sc,['A1']],grid(cellWallTables.map((t,i)=>card(tablePath(root,i),t.title,'A1.'+pad(i+1),t.rows.length+' detailed comparisons · scientific figure','book'))));
+  addPage(a1,'A1 · Cell wall and cellular envelopes','Nine concept-wise, illustrated revision tables.',[...sc,['A1']],'<div class="hy-nav-buttons hy-index-actions">'+revisionButton(url,'All Section A subsections',{back:true})+'</div>'+grid(cellWallTables.map((t,i)=>card(tablePath(root,i),t.title,'A1.'+pad(i+1),t.rows.length+' detailed comparisons · scientific figure','book'))));
   cellWallTables.forEach((t,i)=>{
    const navigation={previous:i>0?{href:tablePath(root,i-1),label:'Previous table'}:null,section:{href:a1,label:'All A1 tables'},next:i+1<cellWallTables.length?{href:tablePath(root,i+1),label:'Next table'}:null,position:i+1,total:cellWallTables.length};
    const nav=revisionNavigation(navigation);
