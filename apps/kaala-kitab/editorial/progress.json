@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 7727,
-  "pendingEntries": 12662,
-  "correctedEntries": 6606,
-  "reconstructedQuestions": 7104,
+  "completedEntries": 9227,
+  "pendingEntries": 11162,
+  "correctedEntries": 8038,
+  "reconstructedQuestions": 8343,
   "preservedEntries": 260,
-  "repairedEntries": 222,
-  "verifiedDistractors": 22758,
+  "repairedEntries": 415,
+  "verifiedDistractors": 27054,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 19152,
+  "authoredDistractors": 22869,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 141,
-  "legacyExcludedPendingReview": 836,
+  "quarantinedEntries": 209,
+  "legacyExcludedPendingReview": 616,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -164,38 +164,38 @@
     {
       "id": "C4",
       "total": 581,
-      "completed": 351,
-      "quarantined": 5,
-      "pending": 230,
-      "percentage": 60.41,
+      "completed": 581,
+      "quarantined": 11,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 549,
-      "uniqueFullScopeQuestions": 548,
-      "automatedFlags": 27
+      "eligibleSourceRows": 570,
+      "uniqueFullScopeQuestions": 570,
+      "automatedFlags": 0
     },
     {
       "id": "C5",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
+      "completed": 200,
+      "quarantined": 7,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 121,
-      "uniqueFullScopeQuestions": 121,
-      "automatedFlags": 79
+      "eligibleSourceRows": 193,
+      "uniqueFullScopeQuestions": 193,
+      "automatedFlags": 0
     },
     {
       "id": "C6",
       "total": 1267,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 1267,
-      "percentage": 0,
+      "completed": 1070,
+      "quarantined": 55,
+      "pending": 197,
+      "percentage": 84.45,
       "reused": 0,
-      "eligibleSourceRows": 1133,
-      "uniqueFullScopeQuestions": 1133,
-      "automatedFlags": 171
+      "eligibleSourceRows": 1192,
+      "uniqueFullScopeQuestions": 1192,
+      "automatedFlags": 28
     },
     {
       "id": "C7",
@@ -1155,128 +1155,128 @@
       "id": "C4-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "partial",
-      "completed": 51,
-      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": null
     },
     {
       "id": "C4-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C4-0501-0581",
       "from": 501,
       "to": 581,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 81,
       "contentCommit": null
     },
     {
       "id": "C5-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C5-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0601-0700",
       "from": 601,
       "to": 700,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0701-0800",
       "from": 701,
       "to": 800,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0801-0900",
       "from": 801,
       "to": 900,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-0901-1000",
       "from": 901,
       "to": 1000,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "pending",
-      "completed": 0,
+      "status": "partial",
+      "completed": 70,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "C4-0201-0300",
-  "nextPendingBatch": "C4-0301-0400"
+  "lastCompletedCheckpoint": "C6-0901-1000",
+  "nextPendingBatch": "C6-1001-1100"
 }

@@ -22,7 +22,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 472	Stimulus	Select the synonym of CATALYST in this sentence: The discovery became a catalyst for further research.	Constraint	Deterrent	Consequence	Catalyst denotes stimulus in the given context.
 473	Occurrence	Select the synonym of INCIDENT in this sentence: The witness described the incident in considerable detail.	Prediction	Allegation	Intention	Incident denotes occurrence in the given context.
 474	Filth	Select the synonym of SQUALOR in this sentence: The residents complained about the squalor of the abandoned building.	Splendour	Orderliness	Luxury	Squalor denotes filth in the given context.
-475	Affable	Select the synonym of CORDIAL in this sentence: The two officials maintained a cordial relationship despite their differences.	Hostile	Aloof	Formal	Cordial denotes affable in the given context.
+475	Amicable	Select the synonym of CORDIAL in this sentence: The two officials maintained a cordial relationship despite their differences.	Hostile	Aloof	Formal	Cordial means warm and friendly; amicable best describes the relationship.
 476	Hurried	Select the synonym of RUSHED in this sentence: The rushed preparations led to several avoidable mistakes.	Methodical	Deliberate	Thorough	Rushed denotes hurried in the given context.
 477	Privilege	Select the synonym of PREROGATIVE in this sentence: The final decision remained the chairperson's prerogative.	Liability	Restriction	Obligation	Prerogative denotes privilege in the given context.
 478	Intimidate	Select the synonym of THREATEN in this sentence: The extortionist attempted to threaten the shopkeeper into silence.	Reassure	Persuade	Protect	Threaten denotes intimidate in the given context.
@@ -47,7 +47,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 497	Exonerate	Select the synonym of VINDICATE in this sentence: The newly discovered evidence helped to vindicate the accused.	Incriminate	Condemn	Implicate	Vindicate denotes exonerate in the given context.
 498	Substantiated	Select the synonym of CORROBORATED in this sentence: The records corroborated the witness's account of the transaction.	Contradicted	Obscured	Discredited	Corroborated denotes substantiated in the given context.
 499	Persistent	Select the synonym of TENACIOUS in this sentence: The tenacious lawyer pursued the case despite repeated setbacks.	Fickle	Indifferent	Complacent	Tenacious denotes persistent in the given context.
-500	Wink	Select the synonym of BLINK in this sentence: The sudden flash made him blink involuntarily.	Stare	Glare	Gaze	Blink denotes wink in the given context.
+500	Close briefly	Select the synonym of BLINK in this sentence: The sudden flash made him blink involuntarily.	Stare	Glare	Gaze	Blink means close and reopen the eyes quickly, often involuntarily.
 501	Gloomy	Select the synonym of DISMAL in this sentence: The dismal atmosphere in the office reflected the recent losses.	Cheerful	Hopeful	Festive	Dismal denotes gloomy in the given context.
 502	Eagerness	Select the synonym of ALACRITY in this sentence: The volunteers responded to the urgent appeal with alacrity.	Reluctance	Apathy	Hesitation	Alacrity denotes eagerness in the given context.
 503	Renunciation	Select the synonym of ABNEGATION in this sentence: Her abnegation of material comforts surprised her relatives.	Indulgence	Acquisition	Possession	Abnegation denotes renunciation in the given context.
@@ -65,7 +65,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 515	Embarrassing	Select the synonym of AWKWARD in this sentence: The interview ended with an awkward silence after the sensitive question.	Comfortable	Reassuring	Pleasant	Awkward denotes embarrassing in the given context.
 516	Combat	Select the synonym of BATTLE in this sentence: The chronicler described the battle between the rival armies.	Truce	Alliance	Armistice	Battle denotes combat in the given context.
 517	Decreed	Select the synonym of ORDAINED in this sentence: The council ordained that the annual festival should be held in spring.	Revoked	Requested	Proposed	Ordained denotes decreed in the given context.
-518	Despondent	Select the synonym of PESSIMISTIC in this sentence: The analyst remained pessimistic about the company's prospects.	Optimistic	Confident	Hopeful	Pessimistic denotes despondent in the given context.
+518	Negative	Select the synonym of PESSIMISTIC in this sentence: The analyst remained pessimistic about the company's prospects.	Optimistic	Confident	Hopeful	Pessimistic means expecting an unfavourable outcome.
 519	Reprimanded	Select the synonym of CHASTISED in this sentence: The supervisor chastised the employee for ignoring the protocol.	Commended	Exonerated	Rewarded	Chastised denotes reprimanded in the given context.
 520	Risky	Select the synonym of DICEY in this sentence: Crossing the damaged bridge in heavy rain seemed dicey.	Secure	Prudent	Predictable	Dicey denotes risky in the given context.
 521	Displayed	Select the synonym of EXHIBITED in this sentence: The apprentice exhibited remarkable skill during the demonstration.	Concealed	Suppressed	Misjudged	Exhibited denotes displayed in the given context.
@@ -122,7 +122,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 572	Equivocal	Select the synonym of AMBIGUOUS in this sentence: The ambiguous wording of the contract led to conflicting interpretations.	Explicit	Definite	Unambiguous	Ambiguous denotes equivocal in the given context.
 573	Enthusiasm	Select the synonym of PASSION in this sentence: Her passion for classical music inspired years of dedicated practice.	Apathy	Aversion	Indifference	Passion denotes enthusiasm in the given context.
 574	Tidy	Select the synonym of CLEAN in this sentence: The inspector expected the storage area to remain clean and orderly.	Filthy	Cluttered	Messy	Clean denotes tidy in the given context.
-575	Sudden	Select the synonym of ABRUPT in this sentence: The abrupt termination of the meeting surprised everyone.	Gradual	Anticipated	Prolonged	Abrupt denotes sudden in the given context.
+575	Sudden	Select the synonym of ABRUPT in this sentence: The abrupt termination of the meeting surprised everyone.	Gradual	Anticipated	Prolonged	Abrupt means sudden and unexpected in this context.
 576	Baffle	Select the synonym of PERPLEX in this sentence: The contradictory results continued to perplex the researchers.	Enlighten	Reassure	Clarify	Perplex denotes baffle in the given context.
 577	Forecast	Select the synonym of PREDICT in this sentence: Meteorologists use satellite data to predict changes in the weather.	Document	Recount	Verify	Predict denotes forecast in the given context.
 578	Dreadful	Select the synonym of GRIM in this sentence: The report presented a grim picture of the humanitarian crisis.	Encouraging	Promising	Cheerful	Grim denotes dreadful in the given context.

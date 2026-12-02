@@ -4,7 +4,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 354	Charm	Select the synonym of APPEAL as used here: The village retains much of its appeal despite recent development.	Ugliness	Reputation	Isolation	Appeal means charm in this context.
 355	Obstruct	Select the synonym of CHOKE as used here: The debris threatened to choke the narrow drainage channel.	Widen	Drain	Clean	Choke means obstruct in this context.
 356	Wonderful	Select the synonym of MARVELLOUS as used here: The exhibition offered a marvellous opportunity to see rare manuscripts.	Ordinary	Doubtful	Unfortunate	Marvellous means wonderful in this context.
-357	Alike	Select the synonym of SIMILAR as used here: The two designs are similar in their overall appearance.	Distinct	Contrasting	Unrelated	Similar means alike in this context.
+357	Alike	Select the synonym of SIMILAR as used here: The two designs are similar in their overall appearance.	Distinct	Contrasting	Unrelated	Similar means alike in important respects, not necessarily identical.
 358	Transform	Select the synonym of CONVERT as used here: The factory plans to convert the waste into useful materials.	Discard	Store	Extract	Convert means transform in this context.
 359	Reject	Select the synonym of SPURN as used here: The applicant chose to spurn the insulting offer.	Accept	Consider	Solicit	Spurn means reject in this context.
 360	Modest	Select the synonym of HUMBLE as used here: Despite her achievements, the scientist remained humble.	Proud	Arrogant	Pretentious	Humble means modest in this context.
@@ -47,7 +47,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 397	Irregular	Select the synonym of UNEVEN as used here: The uneven surface made the cart difficult to manoeuvre.	Uniform	Level	Smooth	Uneven means irregular in this context. Missing source answer; independently reconstructed.
 398	Advancement	Select the synonym of PROMOTION as used here: Her promotion to a senior position followed years of excellent work.	Demotion	Dismissal	Transfer	promotion means advancement in this context.
 399	Crafty	Select the synonym of CUNNING as used here: The cunning broker exploited the buyer's ignorance.	Naive	Honest	Trusting	cunning means crafty in this context.
-400	Scuff	Select the synonym of SHUFFLE as used here: The weary traveller began to shuffle his feet along the platform.	Stride	Sprint	Leap	Shuffle means scuff in this context. Headword repaired from ghuffle.
+400	Drag	Select the synonym of SHUFFLE as used here: The weary traveller began to shuffle his feet along the platform.	Stride	Sprint	Leap	Shuffle means move with a dragging or sliding motion of the feet; the damaged headword has been restored.
 401	Labour	Select the synonym of TOIL as used here: The farmers had to toil in the fields from dawn until dusk.	Rest	Recline	Idle	Toil means labour in this context.
 402	Eager	Select the synonym of KEEN as used here: The keen apprentice volunteered for extra training.	Reluctant	Indifferent	Hesitant	Keen means eager in this context.
 403	Undertaking	Select the synonym of VENTURE as used here: The commercial venture required a substantial initial investment.	Withdrawal	Settlement	Failure	Venture means undertaking in this context.
@@ -76,7 +76,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 426	Perform	Select the synonym of FARE as used here: The examiner wanted to know how the candidates would fare in the difficult test.	Withdraw	Compete	Depart	Fare means perform in this context.
 427	Unwieldy	Select the synonym of CUMBERSOME as used here: The cumbersome equipment was difficult to transport through narrow passages.	Portable	Compact	Lightweight	Cumbersome means unwieldy in this context.
 428	Immorality	Select the synonym of VICE as used here: The reformer campaigned against vice in public life.	Virtue	Integrity	Honesty	Vice means immorality in this context.
-429	Resilience	Select the synonym of FORTITUDE as used here: The patient endured months of hardship with remarkable fortitude.	Cowardice	Impatience	Despondency	Fortitude means resilience in this context.
+429	Courage	Select the synonym of FORTITUDE as used here: The patient endured months of hardship with remarkable fortitude.	Cowardice	Impatience	Despondency	Fortitude is courage and endurance in the face of pain or adversity.
 430	Disguise	Select the synonym of CAMOUFLAGE as used here: The patterned fabric helped to camouflage the equipment.	Reveal	Display	Illuminate	Camouflage means disguise in this context.
 431	Rogue	Select the synonym of KNAVE as used here: The tale depicts a knave who deceives unsuspecting travellers.	Benefactor	Guardian	Patron	Knave means rogue in this context.
 432	Fortunate	Select the synonym of LUCKY as used here: The lucky passenger escaped without injury.	Unfortunate	Reckless	Careless	Lucky means fortunate in this context.

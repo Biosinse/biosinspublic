@@ -1,5 +1,5 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
-1	@original	{"stem":"Implicit","options":["Explicit","Literal","Implied","Deliberate"]}	Implicit means implied in this sense. Choices editorially revised from a damaged source.
+1	@original	{"stem":"IMPLICIT in the sense of expressed indirectly.","options":["Explicit","Literal","Implied","Deliberate"]}	Implied is the closest meaning in this context. Stem and choices editorially revised.
 2	@quarantine	Only a fragment of an option survives; no identifiable headword.
 3	@original	{"stem":"Hasty","options":["Cautious","Methodical","Measured","Hurried"]}	Hasty means hurried in this sense. Choices editorially revised from a damaged source.
 4	@original	{"stem":"Behoove","options":["Compel","Prevent","Befit","Excuse"]}	Behoove means befit in this sense. Choices editorially revised from a damaged source.
@@ -13,7 +13,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 12	@original	{"stem":"Adversary","options":["Mediator","Accomplice","Opponent","Spectator"]}	Adversary means opponent in this sense. Choices editorially revised.
 13	@original	{"stem":"Hind","options":["Lateral","Frontal","Central","Rear"]}	Hind means rear in this sense. Choices editorially revised from a damaged source.
 14	@original	{"stem":"Fortify","options":["Decorate","Strengthen","Inspect","Enlarge"]}	Fortify means strengthen in this sense. Choices editorially revised.
-15	@original	{"stem":"Current","options":["Traditional","Prospective","Obsolete","Contemporary"]}	Current means contemporary in this sense. Choices editorially revised from a damaged source.
+15	@original	{"stem":"The CURRENT regulations apply to all applicants.","options":["Traditional","Prospective","Obsolete","Present"]}	Present is the closest meaning in this context. Stem and choices editorially revised.
 16	@original	{"stem":"ADHERE to a rule.","options":["Comply","Object","Depart","Deviate"]}	Adhere means comply in this sense. Choices editorially revised.
 17	@original	{"stem":"Combustible","options":["Corrosive","Volatile","Soluble","Flammable"]}	Combustible means flammable in this sense. Choices editorially revised from a damaged source.
 18	@original	{"stem":"Embed","options":["Extract","Implant","Detach","Dislodge"]}	Embed means implant in this sense. Choices editorially revised from a damaged source.
@@ -22,8 +22,8 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 21	@original	{"stem":"Unruly","options":["Impetuous","Disobedient","Restless","Indecisive"]}	Unruly means disobedient in this sense. Choices editorially revised from a damaged source.
 22	@original	{"stem":"Ennui","options":["Anxiety","Fatigue","Remorse","Boredom"]}	Ennui means boredom in this sense. Choices editorially revised.
 23	@original	{"stem":"Clandestine","options":["Private","Secret","Restricted","Informal"]}	Clandestine means secret in this sense. Choices editorially revised.
-24	@original	{"stem":"Cloistered","options":["Secluded","Confined","Protected","Crowded"]}	Cloistered means secluded in this sense. Choices editorially revised.
-25	@original	{"stem":"Laconic","options":["Concise","Taciturn","Vague","Abrupt"]}	Laconic means concise in this sense. Choices editorially revised.
+24	@original	{"stem":"A CLOISTERED life away from society.","options":["Secluded","Constrained","Protected","Crowded"]}	Secluded is the closest meaning in this context. Stem and choices editorially revised.
+25	@original	{"stem":"A LACONIC reply containing very few words.","options":["Concise","Taciturn","Vague","Abrupt"]}	Concise is the closest meaning in this context. Stem and choices editorially revised.
 26	@original	{"stem":"Propitious","options":["Fortuitous","Inauspicious","Premature","Favourable"]}	Propitious means favourable in this sense. Choices editorially revised.
 27	@original	{"stem":"Hyperbole","options":["Irony","Exaggeration","Metaphor","Euphemism"]}	Hyperbole means exaggeration in this sense. Choices editorially revised.
 28	@original	{"stem":"Lucid","options":["Plausible","Clear","Accurate","Elaborate"]}	Lucid means clear in this sense. Choices editorially revised.
@@ -35,7 +35,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 34	@original	{"stem":"Handy","options":["Compact","Convenient","Portable","Affordable"]}	Handy means convenient in this sense. Choices editorially revised.
 35	@original	{"stem":"Avenge","options":["Retaliate for","Forgive","Condone","Atone for"]}	Avenge means retaliate for in this sense. Choices editorially revised.
 36	@original	{"stem":"Scrap","options":["Repair","Salvage","Store","Discard"]}	Scrap means discard in this sense. Choices editorially revised.
-37	@original	{"stem":"Candid","options":["Tactful","Frank","Reserved","Circumspect"]}	Candid means frank in this sense. Choices editorially revised.
+37	@original	{"stem":"A CANDID assessment of the team's shortcomings.","options":["Tactful","Frank","Reserved","Circumspect"]}	Frank is the closest meaning in this context. Stem and choices editorially revised.
 38	@original	{"stem":"Sane","options":["Rational","Cautious","Intuitive","Optimistic"]}	Sane means rational in this sense. Choices editorially revised.
 39	@original	{"stem":"Opportune","options":["Fortuitous","Immediate","Timely","Expected"]}	Opportune means timely in this sense. Choices editorially revised.
 40	@original	{"stem":"Pathetic","options":["Tragic","Frightening","Distasteful","Pitiful"]}	Pathetic means pitiful in this sense. Choices editorially revised.
@@ -51,7 +51,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 50	@original	{"stem":"Conflagration","options":["Blaze","Explosion","Drought","Tremor"]}	Conflagration means blaze in this sense. Choices editorially revised from a damaged source.
 51	@original	{"stem":"Thrifty","options":["Prudent","Extravagant","Frugal","Generous"]}	Thrifty means frugal in this sense. Choices editorially revised.
 52	@original	{"stem":"Stern","options":["Sombre","Stiff","Reserved","Strict"]}	Stern means strict in this sense. Choices editorially revised.
-53	@original	{"stem":"Temperate","options":["Moderate","Tolerant","Severe","Indulgent"]}	Temperate means moderate in this sense. Choices editorially revised.
+53	@original	{"stem":"A TEMPERATE response to criticism.","options":["Moderate","Tolerant","Severe","Indulgent"]}	Moderate is the closest meaning in this context. Stem and choices editorially revised.
 54	@original	{"stem":"Defiance","options":["Resentment","Disapproval","Resistance","Hesitation"]}	Defiance means resistance in this sense. Choices editorially revised.
 55	@original	{"stem":"Reprimand","options":["Rebuke","Warn","Advise","Question"]}	Reprimand means rebuke in this sense. Choices editorially revised from a damaged source.
 56	@original	{"stem":"Resolute","options":["Confident","Determined","Hopeful","Cautious"]}	Resolute means determined in this sense. Choices editorially revised from a damaged source.
@@ -81,9 +81,9 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 80	@original	{"stem":"Radiance","options":["Warmth","Vibrancy","Brilliance","Clarity"]}	Radiance means brilliance in this sense. Choices editorially revised.
 81	@quarantine	The damaged headword pebor ait is not recoverable with confidence.
 82	@original	{"stem":"RIVET the audience's attention.","options":["Divert","Inform","Absorb","Surprise"]}	Rivet means absorb in this sense. Choices editorially revised from a damaged source.
-83	@original	{"stem":"Glib","options":["Candid","Fluent","Coherent","Tactful"]}	Glib means fluent in this sense. Choices editorially revised from a damaged source.
-84	@original	{"stem":"Indissoluble","options":["Inseparable","Indestructible","Temporary","Unalterable"]}	Indissoluble means inseparable in this sense. Choices editorially revised from a damaged source.
-85	@original	{"stem":"Heretic","options":["Sceptic","Dissenter","Apostle","Devotee"]}	Heretic means dissenter in this sense. Choices editorially revised.
+83	@original	{"stem":"A GLIB salesman speaking smoothly but without sincerity.","options":["Candid","Fluent","Hesitant","Tactful"]}	Fluent is the closest meaning in this context. Stem and choices editorially revised.
+84	@original	{"stem":"An INDISSOLUBLE bond between the two institutions.","options":["Inseparable","Fragile","Temporary","Conditional"]}	Inseparable is the closest meaning in this context. Stem and choices editorially revised.
+85	@original	{"stem":"A HERETIC who rejects an established religious doctrine.","options":["Apostle","Dissenter","Devotee","Missionary"]}	Dissenter is the closest meaning in this context. Stem and choices editorially revised.
 86	@original	{"stem":"Covenant","options":["Declaration","Petition","Agreement","Directive"]}	Covenant means agreement in this sense. Choices editorially revised from a damaged source.
 87	@original	{"stem":"Obstreperous","options":["Disruptive","Restless","Exuberant","Impatient"]}	Obstreperous means disruptive in this sense. Choices editorially revised.
 88	@original	{"stem":"Deluge","options":["Avalanche","Flood","Drizzle","Drought"]}	Deluge means flood in this sense. Choices editorially revised from a damaged source.
@@ -96,6 +96,6 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 95	@original	{"stem":"Dedication","options":["Enthusiasm","Obedience","Persistence","Commitment"]}	Dedication means commitment in this sense. Choices editorially revised.
 96	@original	{"stem":"Miniature","options":["Diminutive","Compact","Narrow","Slender"]}	Miniature means diminutive in this sense. Choices editorially revised.
 97	@original	{"stem":"Camouflage","options":["Exposure","Disguise","Decoration","Imitation"]}	Camouflage means disguise in this sense. Choices editorially revised from a damaged source.
-98	@original	{"stem":"Climax","options":["Conclusion","Turning point","Culmination","Prelude"]}	Climax means culmination in this sense. Choices editorially revised.
+98	@original	{"stem":"The CLIMAX of the dramatic narrative.","options":["Exposition","Prelude","Culmination","Epilogue"]}	Culmination is the closest meaning in this context. Stem and choices editorially revised.
 99	@original	{"stem":"Manual","options":["Catalogue","Handbook","Directory","Glossary"]}	Manual means handbook in this sense. Choices editorially revised.
 100	@original	{"stem":"Sordid","options":["Squalid","Shabby","Ordinary","Congested"]}	Sordid means squalid in this sense. Choices editorially revised from a damaged source.
