@@ -66,10 +66,10 @@ test('CSIR archive keeps cycles, shifts and legacy paper routes distinct',()=>{
 
 test('historical booklet variants and regional paper routes are catalogued without playable placeholders',()=>{
  const map=new Map(makePages().map(x=>[x.path,x])), root=base.replace('2026/','');
- for(const y of [2015,2016,2017,2018,2019])for(const cycle of (y===2019?['june']:['june','december']))for(const code of ['a','b','c']){
+ for(const y of [2014,2015,2016,2017,2018,2019])for(const cycle of (y===2019?['june']:y===2014?['december']:['june','december']))for(const code of ['a','b','c']){
   const path=root+y+'/'+cycle+'/set-'+code+'/';
   assert.ok(map.has(path),path);
-  if((code==='a'&&[2018,2019].includes(y)&&cycle==='june')||y===2018||y===2017||(y===2016)||(y===2015)){
+  if((code==='a'&&[2018,2019].includes(y)&&cycle==='june')||y===2018||y===2017||(y===2016)||(y===2015)||(y===2014&&cycle==='december'&&code==='a')){
    assert.ok(map.has(path+'attend/'));assert.ok(map.has(path+'view/'));
   }else{
    assert.match(map.get(path).content,/Awaiting original paper import/);assert.ok(!map.has(path+'attend/'));
