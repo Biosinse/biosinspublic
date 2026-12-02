@@ -1,0 +1,101 @@
+position	answer	stem	distractor1	distractor2	distractor3	explanation
+1	@original	{"stem":"After one's own heart"}	Share another person's tastes or opinions.
+2	@original	{}	Deceive someone, especially by concealing the truth.
+3	@original	{}	In this sense, have someone else bear the cost.
+4	@original	{}	An implausible invented explanation or excuse.
+5	@original	{}	A fugitive who is at large has not been captured.
+6	@original	{"stem":"Head over heels"}	In this context, be deeply in love.
+7	@original	{"stem":"A walk of life"}	A person's occupation or social circumstances.
+8	@original	{}	Get directly to the essential point.
+9	@quarantine	The keyed meaning describes appearing in force, not the usual expression be in force, meaning currently valid or operative.
+10	@original	{"options":["To perform beautifully in front of an audience.","Make a public disturbance or excited emotional display.","To narrate an elaborate false story.","Describe a scene in so much detail that it becomes vivid."]}	Cause a conspicuous public disturbance.
+11	@original	{"stem":"Ask for trouble","options":["Act in a way that is likely to incur problems or difficulties.","Be the self-appointed guardian of your neighbourhood.","A clumsy person who keeps making mistakes.","A person who has no work is bound to create trouble for others."]}	Act in a way likely to bring about trouble.
+12	@original	{"stem":"Drive someone up the wall","options":["To help someone achieve success.","To overcome an obstacle by going over it.","To close someone's path of escape.","Make someone very irritated or angry."]}	Make someone extremely irritated or angry.
+13	@original	{"stem":"At the top of your lungs","options":["Be a habitual smoker.","Be breathless after an exhausting physical task.","Feel suffocated in a very crowded place.","Extremely loudly."]}	Speak or shout as loudly as possible.
+14	@original	{"stem":"The wheels have come off","options":["To use something so much that it wears out.","Things start to fail or go wrong, especially after a period of success.","To do a shoddy job which is destined to fail.","Make an excuse to avoid doing a task."]}	A previously successful situation begins to fail.
+15	@original	{"options":["Unable to leave somewhere because of a problem.","Suffer a bad hair day.","Having only a single thing to hold on to save yourself.","To be the last person on whom the blame eventually falls."]}	Be unable to leave a place because of a difficulty.
+16	@original	{}	Be clumsy, especially when using one's hands.
+17	@original	{"stem":"A wet blanket"}	A person who dampens others' enjoyment.
+18	@original	{"stem":"A thorn in the flesh","options":["To fight despite being injured.","A minor discomfort which is easily ignored.","A source of continual annoyance or trouble.","A person within close family whom you secretly hate."]}	A persistent source of annoyance.
+19	@original	{"stem":"A ray of hope","options":["Even in a very bad situation one should try to see a good thing.","Good days are sure to follow difficult ones.","Be very happy even if the reason is very small.","Something that provides a small amount of optimism in a difficult situation."]}	A small reason for optimism in a difficult situation.
+20	@original	{"options":["To put a lot of effort into understanding what the other person is trying to say.","To speak first and think later.","Tell someone to speak politely.","To speak grammatically incorrect language."]}	Be careful to speak politely or appropriately.
+21	@original	{"stem":"Be in two minds"}	Be undecided between alternatives.
+22	@original	{"options":["To take a bath.","Lacking experience or being immature.","To speak badly behind another person's back.","Not able to eavesdrop despite trying hard."]}	Be inexperienced or immature.
+23	@original	{}	A subject that causes persistent disagreement.
+24	@original	{}	Keep silent about a matter.
+25	@original	{}	With very little advance warning.
+26	@original	{"stem":"Alphabet soup"}	A bewildering mixture, especially of abbreviations or acronyms.
+27	@original	{}	Be broadcast on radio or television.
+28	@original	{"options":["Someone or something with potential or talent but lacking training or polish.","A person who dresses shabbily","A diamond will shine out even when it is not polished.","A person of character will shine through even in tough times."]}	Someone with considerable potential but insufficient polish.
+29	@original	{}	Be very different from each other.
+30	@original	{"options":["A very expensive solution used only as the last measure.","A simple and seemingly magical solution to a complicated problem.","A solution which is worse than the problem.","A thing of beauty which is actually deadly."]}	A seemingly simple solution to a complex problem.
+31	@original	{"stem":"Come true","options":["Pray hard for your wishes.","To happen in the way you had hoped.","Daydream about success.","Be finally proved that you were right."]}	Happen as hoped or expected.
+32	@original	{"stem":"Catch red-handed","options":["Apprehend someone in the course of wrongdoing.","Successfully accomplish a difficult physical task.","Catch someone with colour on his hands.","Be warned of imminent danger."]}	Catch someone while they are committing a wrongful act.
+33	@original	{"stem":"Great minds think alike","options":["When an evil plan is hatched criminals agree.","Said to those people who don't like each other to make them agree.","Said when two people have the same opinion or make the same choice.","Intelligent people will think of plans to which everybody will say yes."]}	A humorous remark when two people think alike.
+34	@original	{"stem":"A sea change","options":["A profound or notable transformation.","An upcoming storm.","Someone who appears turbulent on the outside but is actually calm deep inside.","As you go deeper into the situation you will see a very different picture."]}	A significant transformation.
+35	@original	{"stem":"By courtesy of","options":["Be very polite.","Do a philanthropic act forcefully.","Be brave and face risks for the team.","Given or allowed by."]}	Through the permission or assistance of another person.
+36	@original	{"options":["When the option that you have is equally bad as the situation you are in.","Life like the river throws the same challenges for all boats.","Be in the same difficult circumstances as others.","Big and small boats suffer the same fate in a storm."]}	Share the same difficult circumstances.
+37	@original	{}	Consider or discuss something carefully.
+38	@original	{"stem":"On a wing and a prayer"}	With little prospect of success and much reliance on hope.
+39	@original	{}	An amount insignificant compared with what is needed.
+40	@original	{"options":["To be blessed with the best things in life.","Be grateful for what one has.","Keep a track of your wealth or else you may lose it.","Something which you thought lucky turns unlucky."]}	Appreciate the good things one already has.
+41	@original	{"stem":"Be in the air"}	An idea or feeling is widely sensed or discussed.
+42	@original	{}	The proverb expresses an old expectation that children remain quiet in adults' company.
+43	@original	{}	Relieve someone's anxiety.
+44	@original	{"stem":"An axe to grind","options":["One cannot cut wood with a blunt axe.","To have important jobs to do.","Have an ulterior motive.","A weapon is useful only when it is sharp."]}	Have a private motive or grievance.
+45	@original	{"options":["At the last moment","Very late at night.","At a very odd time.","Luckily have sufficient time to wrap up things."]}	At the latest possible moment.
+46	@original	{}	The essential practical details.
+47	@original	{"options":["To fire someone from a job.","To cheat with someone.","To give up on a difficult person.","To stop helping someone, especially when the support is needed."]}	Stop supporting someone who needs help.
+48	@original	{}	An informal apology for swearing.
+49	@original	{}	Withdraw from a course of action through fear.
+50	@original	{"options":["A day which has a bad start will eventually become better.","A day on which everything seems to go wrong.","Don’t worry over hair loss or else you will lose more.","A day when you forget to comb your hair."]}	A day when many things seem to go wrong.
+51	@original	{}	A polite invitation to tell someone what they are thinking.
+52	@original	{}	Something accepted as a normal part of one's duties.
+53	@original	{}	Something initially unfortunate that produces a good outcome.
+54	@original	{}	An image can convey information more effectively than words.
+55	@original	{}	Openly disregard or challenge authority.
+56	@original	{}	Happiness based on ignorance of a potentially unpleasant reality.
+57	@original	{}	Annoy or irritate someone.
+58	@original	{}	Something that provokes surprise or disapproval.
+59	@original	{"options":["Be always welcome whenever you go back.","Talk badly about somebody you hate behind their back.","Be happy when a person leaves.","Feel happy that you backed off from a fruitless plan."]}	Be pleased that someone or something has gone.
+60	@original	{}	With anxious or eager anticipation.
+61	@original	{"stem":"Add insult to injury"}	Worsen an existing injury or misfortune by adding humiliation.
+62	@original	{}	Get married.
+63	@original	{}	Something is easier to discuss than to accomplish.
+64	@original	{"stem":"A red rag to a bull","options":["A few inspirational words can do wonderful things.","An object, utterance, or act which is certain to provoke someone.","A signal or symbol used to warn a person.","All prepared and waiting for the signal to start."]}	Something certain to provoke an angry reaction.
+65	@original	{}	Recognise the true situation without false expectations.
+66	@original	{"options":["A game played where the weaker side is given an advantage to make it a fair fight.","A situation in which everyone has a fair and equal chance of succeeding.","A game where you progress level by level.","A game which appears unfair but is actually fair."]}	A situation offering equal opportunities to participants.
+67	@original	{}	Prepare oneself for demanding work.
+68	@original	{"options":["Getting punished for the deeds of another person who is just like you.","An imaginary double humorously invoked to explain or excuse uncharacteristic or reprehensible behaviour.","When two people are alike then one will be good and the other evil.","To show behaviour which randomly switches between good and evil."]}	A humorous imaginary double blamed for uncharacteristic behaviour.
+69	@original	{"options":["Be the top performer.","To be in a loss or debt.","Be in the list of people who are never invited.","Be in the bad books of a person."]}	Be in debt or operating at a loss.
+70	@original	{}	Be in alliance with someone, often secretly.
+71	@quarantine	The source splits Achilles' heel across positions and the recorded key does not match the recovered correct choice.
+72	@quarantine	This row is a continuation of the preceding damaged question rather than an independently identifiable question.
+73	@original	{"stem":"Come what may","options":["Welcome all visitors with open arms.","No matter what happens.","Insure all your property from all kinds of losses.","Willing to become whatever fate has in store for your future."]}	Regardless of what happens.
+74	@original	{"stem":"Back-seat driver","options":["A passenger who gives unwanted or unneeded directions to the driver.","A person who gives unwanted advice is sometimes right.","When too many people are controlling a project it is bound to fail.","A person who acts as a remote control taking orders from others."]}	A passenger who offers unwanted driving instructions, or a person giving intrusive advice.
+75	@original	{"stem":"A bad patch","options":["A potholed road.","A medical bandage.","A period of difficulty.","Shoddy repair work."]}	A period of difficulty.
+76	@original	{"stem":"A dime a dozen"}	Very common and therefore of little special value.
+77	@original	{}	Work or study late into the night.
+78	@original	{}	Admit defeat or give up.
+79	@original	{}	Do not judge someone or something solely by appearance.
+80	@original	{}	An excessively severe law.
+81	@original	{"stem":"No dice"}	An informal refusal or indication that success is impossible.
+82	@original	{"options":["Keep your loved ones protected even when they are faced with problems.","To control something and prevent it from causing you problems.","Hide your precious stuff.","Be alert at all times."]}	Keep something harmful at a distance or under control.
+83	@original	{}	Protect allocated resources so they cannot be used for another purpose.
+84	@original	{}	Remain cheerful and brave during adversity.
+85	@original	{"options":["It is wise to have many baskets before you start collecting eggs.","The strength of the safe has to be in proportion to the value of goods it has to protect.","Have a foolproof plan before venturing on a risky mission.","Don't risk everything on the success of one venture."]}	Do not risk all one's resources on a single undertaking.
+86	@original	{"stem":"Let your hair down"}	Relax and behave without restraint.
+87	@original	{}	Vigilant or exceptionally observant.
+88	@original	{"stem":"Off the hook","options":["Everything prepared and kept ready for you.","Accept something without checking its veracity.","Put a person who is helping you into a difficult situation.","No longer in difficulty or trouble."]}	No longer in trouble or under an obligation.
+89	@original	{}	Very healthy and physically fit.
+90	@original	{"options":["A person who is acting smart to impress others.","Be inexperienced in company of veterans.","To block the path of success of outsiders.","Newcomer to a particular place or sphere of activity."]}	A newcomer to a place or activity.
+91	@original	{"stem":"Come in handy","options":["Be that type of person who loves to work with his hands.","Turn out to be useful.","Always be ready to help strangers in need.","Be always prepared for any kind of hardship."]}	Prove useful when needed.
+92	@original	{"options":["Even bad memories become memorable.","The past will return to haunt you unless you completely forget.","Forget past offences or causes of conflict and be reconciled.","Your past deeds will never leave you."]}	Forget earlier quarrels and reconcile.
+93	@original	{}	Feel relief when a feared outcome is avoided or a problem ends.
+94	@original	{"stem":"A lot on your plate","options":["A greedy person will collect more food than he can eat.","A hungry person will devour food if presented with it.","To have a large number of problems to deal with.","To be an expert in multitasking."]}	Have many responsibilities or problems to handle.
+95	@original	{"stem":"Come to terms with something","options":["To become friends with your opponents.","Accept that you are a loser even though you have potential.","Become unnecessarily depressed.","To gradually accept a sad situation."]}	Gradually accept a difficult or unpleasant reality.
+96	@original	{}	Feel somewhat ill.
+97	@original	{}	Not functioning properly.
+98	@original	{}	Someone or something one is particularly glad to see.
+99	@original	{}	A person who is emotionally distant or unfriendly.
+100	@original	{}	Make an exceptional effort to help or accommodate someone.

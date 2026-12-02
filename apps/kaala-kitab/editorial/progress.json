@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 5127,
-  "pendingEntries": 15262,
-  "correctedEntries": 4131,
-  "reconstructedQuestions": 4728,
-  "preservedEntries": 172,
-  "repairedEntries": 123,
-  "verifiedDistractors": 15069,
+  "completedEntries": 9227,
+  "pendingEntries": 11162,
+  "correctedEntries": 8038,
+  "reconstructedQuestions": 8343,
+  "preservedEntries": 260,
+  "repairedEntries": 415,
+  "verifiedDistractors": 27054,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 12024,
+  "authoredDistractors": 22869,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 104,
-  "legacyExcludedPendingReview": 999,
+  "quarantinedEntries": 209,
+  "legacyExcludedPendingReview": 616,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -104,10 +104,10 @@
     {
       "id": "B3-EXAM",
       "total": 626,
-      "completed": 620,
+      "completed": 626,
       "quarantined": 5,
-      "pending": 6,
-      "percentage": 99.04,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
       "eligibleSourceRows": 621,
       "uniqueFullScopeQuestions": 621,
@@ -116,86 +116,86 @@
     {
       "id": "B3-PRACTICE",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
+      "completed": 200,
+      "quarantined": 13,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 146,
-      "uniqueFullScopeQuestions": 146,
-      "automatedFlags": 60
+      "eligibleSourceRows": 187,
+      "uniqueFullScopeQuestions": 187,
+      "automatedFlags": 0
     },
     {
       "id": "C1",
       "total": 604,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 604,
-      "percentage": 0,
+      "completed": 604,
+      "quarantined": 3,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 597,
-      "uniqueFullScopeQuestions": 597,
-      "automatedFlags": 7
+      "eligibleSourceRows": 601,
+      "uniqueFullScopeQuestions": 601,
+      "automatedFlags": 0
     },
     {
       "id": "C2",
       "total": 1339,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 1339,
-      "percentage": 0,
+      "completed": 1339,
+      "quarantined": 16,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 1274,
-      "uniqueFullScopeQuestions": 1274,
-      "automatedFlags": 84
+      "eligibleSourceRows": 1323,
+      "uniqueFullScopeQuestions": 1323,
+      "automatedFlags": 0
     },
     {
       "id": "C3",
       "total": 100,
-      "completed": 0,
+      "completed": 100,
       "quarantined": 0,
-      "pending": 100,
-      "percentage": 0,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 99,
-      "uniqueFullScopeQuestions": 99,
-      "automatedFlags": 61
+      "eligibleSourceRows": 100,
+      "uniqueFullScopeQuestions": 100,
+      "automatedFlags": 0
     },
     {
       "id": "C4",
       "total": 581,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 581,
-      "percentage": 0,
+      "completed": 581,
+      "quarantined": 11,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 518,
-      "uniqueFullScopeQuestions": 506,
-      "automatedFlags": 63
+      "eligibleSourceRows": 570,
+      "uniqueFullScopeQuestions": 570,
+      "automatedFlags": 0
     },
     {
       "id": "C5",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
+      "completed": 200,
+      "quarantined": 7,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 121,
-      "uniqueFullScopeQuestions": 121,
-      "automatedFlags": 79
+      "eligibleSourceRows": 193,
+      "uniqueFullScopeQuestions": 193,
+      "automatedFlags": 0
     },
     {
       "id": "C6",
       "total": 1267,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 1267,
-      "percentage": 0,
+      "completed": 1070,
+      "quarantined": 55,
+      "pending": 197,
+      "percentage": 84.45,
       "reused": 0,
-      "eligibleSourceRows": 1133,
-      "uniqueFullScopeQuestions": 1133,
-      "automatedFlags": 171
+      "eligibleSourceRows": 1192,
+      "uniqueFullScopeQuestions": 1192,
+      "automatedFlags": 28
     },
     {
       "id": "C7",
@@ -931,353 +931,353 @@
       "id": "B3-EXAM-0601-0626",
       "from": 601,
       "to": 626,
-      "status": "partial",
-      "completed": 20,
-      "contentCommit": "dfaa6db45bf00e985cb49b5a4814592d8f99b8fb"
+      "status": "validated",
+      "completed": 26,
+      "contentCommit": "9069e786b356de49bda736975d45e65165ce9bf9"
     },
     {
       "id": "B3-PRACTICE-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "0c6321e742cdc110e14d0caf8d6b21d3f3b18923"
     },
     {
       "id": "B3-PRACTICE-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "c501db3e90fdc330cb8467b2b820c12dff669"
     },
     {
       "id": "C1-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "119239c2d005981c1407dd393f3feff01a5ff244"
     },
     {
       "id": "C1-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b41a0c4cf3af0d366e1c708af44890c48c70d9df"
     },
     {
       "id": "C1-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "0807a3925dc45a952fc7ac11c704fae86f7fc255"
     },
     {
       "id": "C1-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "2e8c3cc0b22e755d04503859609092e132685c96"
     },
     {
       "id": "C1-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "a055b425e5309414d1e8ef2b91b870b7fa655b00"
     },
     {
       "id": "C1-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "478d79da657486e784b03e241de32395c40cd5b7"
     },
     {
       "id": "C1-0601-0604",
       "from": 601,
       "to": 604,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 4,
+      "contentCommit": "6faf9b69fc176929217d0401b84a7bad425a191c"
     },
     {
       "id": "C2-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "5c5c1c5a91884cadb566e8e7c7775005608f4dd7"
     },
     {
       "id": "C2-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "778da421e472b029d1c1b93f10251529760420c8"
     },
     {
       "id": "C2-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "6ac09bc3e333540b3f278f066198216bf94df0ce"
     },
     {
       "id": "C2-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "e20bb899f74a577d8a93e9508ea428d1026be514"
     },
     {
       "id": "C2-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "f241424982d0d0613b39230fcfb7c6c7bbe54dd8"
     },
     {
       "id": "C2-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "e6c30bbe737667f0f20c034c073fba159d85e1ce"
     },
     {
       "id": "C2-0601-0700",
       "from": 601,
       "to": 700,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "78b0919f7cf76598f95091fdaa73a7b67160ae49"
     },
     {
       "id": "C2-0701-0800",
       "from": 701,
       "to": 800,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "8e9cf95132ee3b63c8d123ec0da65eaccb5b4dc3"
     },
     {
       "id": "C2-0801-0900",
       "from": 801,
       "to": 900,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "c500b1a87eadcf151e8d81ba3aadb0275c220332"
     },
     {
       "id": "C2-0901-1000",
       "from": 901,
       "to": 1000,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "96d97689fbfb81d1abde42907683d1645cec41d3"
     },
     {
       "id": "C2-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C2-1101-1200",
       "from": 1101,
       "to": 1200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C2-1201-1300",
       "from": 1201,
       "to": 1300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C2-1301-1339",
       "from": 1301,
       "to": 1339,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 39,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C3-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C4-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C4-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C4-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "071867620dbec926fbaf5897072ba169a1312860"
     },
     {
       "id": "C4-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C4-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C4-0501-0581",
       "from": 501,
       "to": 581,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 81,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C5-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C5-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0601-0700",
       "from": 601,
       "to": 700,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0701-0800",
       "from": 701,
       "to": 800,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0801-0900",
       "from": 801,
       "to": 900,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-0901-1000",
       "from": 901,
       "to": 1000,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "partial",
+      "completed": 70,
+      "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-1101-1200",
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "B3-EXAM-0501-0600",
-  "nextPendingBatch": "B3-EXAM-0601-0626"
+  "lastCompletedCheckpoint": "C6-0901-1000",
+  "nextPendingBatch": "C6-1001-1100"
 }
