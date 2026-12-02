@@ -414,13 +414,6 @@ export const cellWallTables = [
   },
   {
     "title": "LPS, teichoic acids, porins and mycolic acids",
-    "figure": [
-      "Model of the Mycobacterial Cell Envelope.png",
-      "Charles L. Dulberger, Eric J. Rubin and Cara C. Boutte (2019)",
-      "CC BY 4.0",
-      "https://creativecommons.org/licenses/by/4.0/",
-      "Published molecular illustration of the mycobacterial envelope. Distinguish the plasma membrane, peptidoglycan–arabinogalactan core and mycolate-rich outer membrane."
-    ],
     "headers": [
       "Structure",
       "Typical location",
@@ -430,67 +423,70 @@ export const cellWallTables = [
     "rows": [
       [
         "Lipid A",
-        "Gram-negative outer membrane",
-        "Acylated glucosamine-based anchor; canonical endotoxin activity",
-        "Recognized through TLR4–MD-2 in mammals; structure varies."
+        "Lipid A is embedded in the outer leaflet of the Gram-negative outer membrane.",
+        "Its lipid chains anchor lipopolysaccharide (LPS), leaving the attached sugars facing outward.",
+        "Lipid A is the membrane anchor. The distal O antigen is a carbohydrate extension, not another membrane lipid."
       ],
       [
         "LPS core",
-        "Between lipid A and O antigen",
-        "Often includes Kdo and heptose residues",
-        "Core and O antigen are chemically distinct."
+        "The core oligosaccharide sits between the lipid anchor and the distal O antigen.",
+        "Its relatively short sugar segment connects lipid A to the extended polysaccharide when that extension is present.",
+        "The core is distinct from the repeating O antigen; a short LPS structure can still include both lipid A and core."
       ],
       [
         "O antigen",
-        "Surface-distal LPS polysaccharide",
-        "Repeating sugar units; serotype variation",
-        "O antigen may be absent in rough LPS or LOS."
+        "When present, it extends outwards from the LPS core at the cell surface.",
+        "It consists of repeating sugar units and forms the outermost portion of a full-length LPS molecule.",
+        "Do not assume every LPS has O antigen. Shorter forms lack the extended repeat chain."
       ],
       [
         "Porins",
-        "Gram-negative outer membrane",
-        "β-barrel channels for selected small solutes",
-        "Loss or altered selectivity can decrease entry."
+        "Classical Gram-negative porins span the outer membrane rather than the peptidoglycan layer.",
+        "Many porins are barrel-shaped proteins with an aqueous path for selected small solutes.",
+        "A porin is a transport channel, not the molecule that tethers the outer membrane to the wall."
       ],
       [
-        "Braun lipoprotein",
-        "Outer membrane–peptidoglycan interface of E. coli and relatives",
-        "Anchors outer membrane to wall",
-        "Not universal across all Gram-negative bacteria."
+        "Outer membrane anchoring",
+        "Some Gram-negative envelopes contain lipoprotein tethers between the outer membrane and peptidoglycan.",
+        "A tether physically couples these layers without forming an outward-facing sugar extension or a channel.",
+        "Braun lipoprotein is one example, not a universal component of every Gram-negative bacterium."
       ],
       [
         "Wall teichoic acid",
-        "Typical Gram-positive wall",
-        "Anionic polymer attached to peptidoglycan",
-        "Different attachment from lipoteichoic acid."
+        "In typical Gram-positive walls, this polymer is attached to peptidoglycan.",
+        "A phosphate-rich polymer projects through the wall and contributes to its surface chemistry.",
+        "Its attachment is to the wall itself. The membrane-lipid anchor belongs to lipoteichoic acid."
       ],
       [
         "Lipoteichoic acid",
-        "Typical Gram-positive plasma membrane",
-        "Lipid-anchored anionic polymer extending into wall",
-        "No lipid A or O antigen."
+        "Its lipid anchor lies in the cytoplasmic membrane of many Gram-positive bacteria.",
+        "The attached phosphate-rich polymer extends from the membrane toward the wall exterior.",
+        "The word lipid in the name does not make it LPS; the two molecules have different architectures."
       ],
       [
         "Mycolic acids",
-        "Mycobacterial mycomembrane",
-        "Long-chain fatty acids; linked in part to arabinogalactan",
-        "Acid-fast staining and low permeability; not ordinary LPS."
+        "Mycolic acids contribute to the outer mycomembrane of typical mycobacterial envelopes.",
+        "These very long-chain fatty acids form a lipid-rich exterior associated with the underlying wall core.",
+        "An acid-fast envelope has a mycolate-rich outer layer, not the conventional LPS-bearing outer membrane."
       ],
       [
         "Arabinogalactan",
-        "Mycobacterial wall core",
-        "Links peptidoglycan to mycolates",
-        "Ethambutol disrupts arabinan synthesis; isoniazid targets mycolate synthesis after activation."
+        "Arabinogalactan lies between peptidoglycan and the mycolate-rich outer layer.",
+        "This carbohydrate polymer links the peptidoglycan layer to part of the outer lipid-rich structure.",
+        "Arabinogalactan is a wall polymer, whereas mycolic acids are lipids. Their positions and chemistry are distinct."
       ]
     ],
-    "pyq": [
+    "takeaway": "Identify the role before the name: lipid A anchors LPS, a porin forms a channel, teichoic acids differ in attachment, and arabinogalactan connects wall to mycolates.",
+    "reading": [
       [
-        "December 2024 · Shift 1 · Part C · Q115",
-        "Question includes altered bacterial surface molecules and innate recognition, including Helicobacter LPS.",
-        "csir-2024-december-shift-1"
+        "LPS and wall teichoic acids: structural overview",
+        "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells"
+      ],
+      [
+        "Mycolic acid and arabinogalactan: envelope architecture (PubMed)",
+        "https://pubmed.ncbi.nlm.nih.gov/31267927/"
       ]
-    ],
-    "takeaway": "Differentiate recognition, permeability and structural anchoring. LPS, LTA and mycolates are not interchangeable."
+    ]
   },
   {
     "title": "Capsules, slime layers, S-layers and biofilms",
