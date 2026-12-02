@@ -28,7 +28,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 2227	@quarantine	The extracted text combines unrelated fragments. Confirm the printed headword.
 2228	Matriarchy	Identify the correctly spelled word for this meaning: a social system in which women hold primary authority.	Matriarcky	Matriarky	Matriarchey	Correct spelling: Matriarchy. Meaning: a social system in which women hold primary authority.
 2229	Matrix	Identify the correctly spelled word for this meaning: a rectangular arrangement of numbers or other elements.	Mattrix	Matricks	Matrixx	Correct spelling: Matrix. Meaning: a rectangular arrangement of numbers or other elements.
-2230	@quarantine	The source includes an unexplained trademark-like character. Confirm the original spelling.
+2230	Matte	Choose the standard spelling for this meaning: having a surface that does not reflect light with a glossy finish.	Mattte	Mattee	Maatte	The standard spelling is Matte. It means having a surface that does not reflect light with a glossy finish.
 2231	Mattress	Identify the correctly spelled word for this meaning: a padded support on which a person sleeps.	Matress	Mattres	Mattresss	Correct spelling: Mattress. Meaning: a padded support on which a person sleeps.
 2232	Mature	Identify the correctly spelled word for this meaning: fully developed physically or mentally.	Mateur	Maturre	Matture	Correct spelling: Mature. Meaning: fully developed physically or mentally.
 2233	@quarantine	The source word is an isolated fragment, not a reliably identifiable vocabulary entry.
@@ -52,7 +52,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 2251	Melancholy	Identify the correctly spelled word for this meaning: a feeling of thoughtful sadness.	Melancoly	Mellancholy	Melancholly	Correct spelling: Melancholy. Meaning: a feeling of thoughtful sadness.
 2252	Mellifluence	Identify the correctly spelled word for this meaning: a sweet or smooth flow of sound.	Melifluence	Mellifluance	Melliffluence	Correct spelling: Mellifluence. Meaning: a sweet or smooth flow of sound.
 2253	Melodious	Identify the correctly spelled word for this meaning: pleasant and musical in sound.	Melodius	Melodiouss	Mellodious	Correct spelling: Melodious. Meaning: pleasant and musical in sound.
-2254	@quarantine	The entry combines an unexplained fragment with a possible headword. Confirm against the original.
+2254	Melodrama	Choose the standard spelling for this meaning: a story or play featuring exaggerated emotion and sensational events.	Melodramma	Mellodrama	Melodarma	The standard spelling is Melodrama. It means a story or play featuring exaggerated emotion and sensational events.
 2255	Melody	Identify the correctly spelled word for this meaning: a sequence of musical notes forming a tune.	Meloddy	Mellody	Melodiee	Correct spelling: Melody. Meaning: a sequence of musical notes forming a tune.
 2256	Membrane	Identify the correctly spelled word for this meaning: a thin layer that covers or separates structures.	Membranne	Membraen	Membbrane	Correct spelling: Membrane. Meaning: a thin layer that covers or separates structures.
 2257	Memento	Identify the correctly spelled word for this meaning: an object kept as a reminder of an event or person.	Momento	Memmento	Mementto	Correct spelling: Memento. Meaning: an object kept as a reminder of an event or person.
@@ -64,14 +64,14 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 2263	Mentor	Identify the correctly spelled word for this meaning: an experienced adviser or guide.	Mentorr	Menntor	Mentur	Correct spelling: Mentor. Meaning: an experienced adviser or guide.
 2264	Mercenary	Identify the correctly spelled word for this meaning: motivated chiefly by financial reward.	Mercennary	Mercenaryy	Mercenarry	Correct spelling: Mercenary. Meaning: motivated chiefly by financial reward.
 2265	Meritocratic	Identify the correctly spelled word for this meaning: based on advancement through ability and achievement.	Meritocrratic	Meritocrattic	Merritocratic	Correct spelling: Meritocratic. Meaning: based on advancement through ability and achievement.
-2266	@quarantine	A split source headword requires verification before restoration.
+2266	Meritorious	Choose the standard spelling for this meaning: deserving recognition or reward for good work.	Meritoreous	Meritorius	Merritorious	The standard spelling is Meritorious. It means deserving recognition or reward for good work.
 2267	@quarantine	Multiple corrupted source fragments make the intended word uncertain.
 2268	@quarantine	The isolated name-like source fragment cannot reliably be established as the intended vocabulary word.
 2269	@quarantine	An isolated fragment may be a rare word or damaged OCR. The printed entry is required.
 2270	Metallic	Identify the correctly spelled word for this meaning: relating to or resembling metal.	Metalic	Metalllick	Metalllic	Correct spelling: Metallic. Meaning: relating to or resembling metal.
 2271	@quarantine	The extracted text is an incomplete fragment. Confirm against the printed source.
-2272	@quarantine	A colon and space split the source headword. Confirm its intended form.
-2273	@quarantine	A space interrupts the source headword. Verify the printed form before restoration.
+2272	Metaphor	Choose the standard spelling for this meaning: a figure of speech describing one thing as another without an explicit comparison word.	Metafor	Metaphorr	Metapohor	The standard spelling is Metaphor. It means a figure of speech describing one thing as another without an explicit comparison word.
+2273	Metaphysics	Choose the standard spelling for this meaning: the branch of philosophy concerned with fundamental questions about reality and existence.	Metaphisics	Metaphyiscs	Metaphysicks	The standard spelling is Metaphysics. It means the branch of philosophy concerned with fundamental questions about reality and existence.
 2274	Meticulous	Identify the correctly spelled word for this meaning: showing great attention to detail.	Meticullous	Meticulus	Meticculous	Correct spelling: Meticulous. Meaning: showing great attention to detail.
 2275	Midday	Identify the correctly spelled word for this meaning: the middle of the day.	Miday	Middai	Middday	Correct spelling: Midday. Meaning: the middle of the day.
 2276	Midget	Identify the correctly spelled word for this meaning: an unusually small version of an object.	Middget	Midgget	Midgett	Correct spelling: Midget. Meaning: an unusually small version of an object.
