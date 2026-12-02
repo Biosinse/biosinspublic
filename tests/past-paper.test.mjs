@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
-import {csir2026,validatePaper,paperAssets} from '../data/past-papers.mjs';
+import {csir2026,validatePaper,paperAssets,originalPaper} from '../data/past-papers.mjs';
 import {choose,counts,summarise,sanitise} from '../js/past-paper-model.mjs';
 const p=csir2026,base='/exams/csir-net/life-sciences/previous-year-papers/2026/';
 test('original paper contains every question and artwork with stable option IDs',()=>{
@@ -56,4 +56,20 @@ test('CSIR archive keeps cycles, shifts and legacy paper routes distinct',()=>{
  assert.equal((map.get(canonical+'view/').content.match(/data-question-number="/g)||[]).length,145);
  assert.match(map.get(canonical+'view/').content,/csir-life-sciences-2026-june-shift-1/);
  for(const page of pages.filter(x=>x.path.startsWith(root))) assert.equal(pages.filter(x=>x.path===page.path).length,1,page.path);
+});
+
+test('historical booklet variants and regional paper routes are catalogued without playable placeholders',()=>{
+ const map=new Map(makePages().map(x=>[x.path,x])), root=base.replace('2026/','');
+ for(const y of [2015,2016,2017,2018,2019])for(const cycle of (y===2019?['june']:['june','december']))for(const code of ['a','b','c']){
+  const path=root+y+'/'+cycle+'/set-'+code+'/';
+  assert.ok(map.has(path),path);assert.match(map.get(path).content,/Awaiting original paper import/);assert.ok(!map.has(path+'attend/'));
+ }
+ assert.ok(map.has(root+'2013/december/guwahati/'));
+ assert.ok(map.has(root+'2025/june/shift-1/'));
+ assert.ok(map.has(root+'2025/december/shift-1/'));
+ assert.match(map.get(base+'december/').title,/Life Sciences and Biotechnology/);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'june','shift-1'),p);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'december','shift-2'),null);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'june','shift-2'),null);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'june'),null);
 });
