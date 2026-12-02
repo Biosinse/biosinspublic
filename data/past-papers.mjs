@@ -7,6 +7,15 @@ const bytes=Buffer.from(encoded,'base64');
 if(createHash('sha256').update(bytes).digest('hex')!=='a11a76f0f827d9497698c1cb47364c3fc1c5f7b1314b5cb67f08e2e45daa7631')throw Error('CSIR 2026 source integrity mismatch');
 const imported=JSON.parse(bytes.toString('utf8'));
 const prefix='/assets/papers/csir-2026/';
+// Reviewed native transcriptions keyed by original question number. Keep the current
+// public paper unchanged until every question is transcribed and figures are separated.
+const nativeDraft=JSON.parse(readFileSync(new URL('native-transcription.json',base),'utf8'));
+for(const [n,q] of Object.entries(nativeDraft)){
+ if(!imported.some(item=>String(item.n)===n)||typeof q.stem!=='string'||!q.stem.trim()||!Array.isArray(q.optionText)||q.optionText.length!==4||q.optionText.some(o=>typeof o!=='string'||!o.trim()))throw Error('Invalid CSIR native transcription: '+n);
+}
+export const csir2026NativeProgress=Object.freeze({completed:Object.keys(nativeDraft).length,total:imported.length});
+// Figure-bearing rows will require an independently reviewed figure-only asset before release.
+
 export const csir2026={
  id:'csir-life-sciences-2026-june-shift-1',exam:'Joint CSIR–UGC NET',subject:'Life Sciences',year:2026,session:'June 2026',date:'17 July 2026',shift:'Shift 1 · 9 AM–12 PM',duration:180,maxMarks:200,
  source:'Original June 2026 response-sheet question artwork supplied for BioSins; candidate data excluded.',
