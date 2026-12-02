@@ -55,15 +55,15 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
  assert.ok(byPath.get(section).content.includes(sub));
  assert.equal(cellWallTables.length,9);
  assert.equal(cellWallTables.reduce((sum,t)=>sum+t.rows.length,0),81);
- assert.equal(new Set(cellWallTables.filter(t=>t.figure).map(t=>t.figure[0])).size,1);
+ assert.equal(new Set(cellWallTables.filter(t=>t.figure).map(t=>t.figure[0])).size,0);
  cellWallTables.forEach((t,i)=>{
   const url=sub+'table-'+pad(i+1)+'/';
   assert.ok(byPath.get(sub).content.includes(url));
   const html=byPath.get(url).content;
   assert.match(html,/loading="lazy"/);
-  if(i<=7){
+  if(i<=8){
    assert.match(html,/hy-original-figure hy-blended-plate/);
-   const plate=['cell-organization','gram-envelopes','cell-coverings','peptidoglycan-crosslinks','peptidoglycan-assembly','bacterial-surface-components','surface-coats-and-matrix','plant-wall-layers'][i];
+   const plate=['cell-organization','gram-envelopes','cell-coverings','peptidoglycan-crosslinks','peptidoglycan-assembly','bacterial-surface-components','surface-coats-and-matrix','plant-wall-layers','wall-loss-and-plasmolysis'][i];
    assert.ok(html.includes('class="hy-figure-media hy-enlarge-figure" href="/assets/csir/unit02/original/'+plate+'-biosins.svg" target="_blank"'));
    assert.match(html,/Tap to enlarge/);
    assert.doesNotMatch(html,/hy-published-figure|hy-brand-underlay/);
@@ -106,7 +106,7 @@ test('all high-yield pages load the isolated reader stylesheet and script; every
  assert.match(section,/Open tables/);assert.match(section,/class="hy-btn hy-btn-primary"/);
 });
 
-test('Unit 02 all 38 official concept groups have working illustrated table pages and preserve unchanged approved A1 plates',()=>{
+test('Unit 02 all 38 official concept groups have working illustrated table pages and preserve other approved plates',()=>{
  const unit=tableUnitUrl(1), subsections=new Set();
  for(const [letter,,topics] of unit02Sections)for(let i=0;i<topics.length;i++){
   const code=letter+(i+1);subsections.add(code);

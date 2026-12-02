@@ -648,15 +648,8 @@ export const cellWallTables = [
   },
   {
     "title": "Protoplasts, spheroplasts, L-forms and wall-less cells",
-    "figure": [
-      "Plasmolysed Plant Cell.jpg",
-      "Nicholas.H.Hale",
-      "CC BY-SA 4.0",
-      "https://creativecommons.org/licenses/by-sa/4.0/",
-      "Actual micrograph of plasmolysis: a retracted protoplast inside a retained wall. Contrast this with enzymatic removal of the wall."
-    ],
     "headers": [
-      "State / treatment",
+      "State or feature",
       "What remains",
       "Expected behavior",
       "Exam distinction"
@@ -664,81 +657,76 @@ export const cellWallTables = [
     "rows": [
       [
         "Bacterial protoplast",
-        "Cytoplasmic membrane and contents after essentially complete wall removal",
-        "Osmotically fragile in hypotonic medium",
-        "Classically prepared from Gram-positive cells."
+        "The cytoplasmic membrane and cellular contents remain, but there is essentially no rigid cell wall.",
+        "Without the original mechanical support, shape depends much more on the membrane and its surroundings.",
+        "Protoplast refers to nearly complete wall absence, not merely a rounded cell or a less prominent wall."
       ],
       [
         "Spheroplast",
-        "Partial wall and/or outer-envelope material remains",
-        "Often rounded and osmotically sensitive",
-        "Classically associated with Gram-negative cells; terminology varies."
+        "A rounded, wall-deficient cell may retain some wall material or other outer-envelope structures.",
+        "The usual rigid shape is reduced, but the retained envelope distinguishes this state from complete wall loss.",
+        "Spheroplast and protoplast are not exact synonyms; check what envelope structures still remain."
       ],
       [
         "L-form",
-        "Wall-deficient bacterial state capable of proliferation under suitable conditions",
-        "Can arise during inhibition of wall synthesis; some revert",
-        "Not equivalent to naturally wall-less Mycoplasma."
+        "An L-form is a wall-deficient state of a normally walled bacterial lineage.",
+        "Some L-forms can proliferate without a normal rigid wall. Reversion to a walled state varies.",
+        "The defining distinction is a wall-deficient bacterial state with capacity for proliferation, not just the appearance of one cell."
       ],
       [
-        "Mycoplasma",
-        "Naturally lacks peptidoglycan; many require membrane sterols",
-        "Pleomorphic; intrinsically insensitive to drugs targeting absent wall synthesis",
-        "Not a virus, and not an induced protoplast."
+        "Naturally wall-less bacteria",
+        "Naturally wall-less bacteria, including mycoplasmas, retain a cytoplasmic membrane but lack peptidoglycan walls.",
+        "Without a rigid wall they can show variable shapes, rather than one shape constrained by the wall.",
+        "Natural wall absence is a property of the lineage, not a derived L-form or an isolated protoplast."
       ],
       [
         "Plant protoplast",
-        "Plasma membrane and cellular contents; wall enzymatically removed",
-        "Spherical in suitable osmotic stabilizer; may regenerate a wall",
-        "Cellulase + pectinase commonly used."
+        "The plasma membrane encloses plant cellular material, including the vacuole and cytoplasm, but no cell wall surrounds it.",
+        "Without a rigid outer wall the cell body is often rounded in schematic views.",
+        "A wall-free plant protoplast is different from a shrunken cell body still enclosed by its original wall."
       ],
       [
         "Plasmolysis",
-        "Intact cell wall with retracted protoplast",
-        "Hypertonic external medium draws water out",
-        "Wall remains; plasma membrane can remain attached at Hechtian strands."
+        "The plant cell wall remains while the membrane-bound contents shrink away from it.",
+        "Net water loss reduces cell volume and separates much of the plasma membrane from the rigid outline.",
+        "Look for an intact outer wall plus an inward membrane boundary. The gap does not mean the cell wall was lost."
       ],
       [
         "Deplasmolysis",
-        "Wall retained; protoplast re-expands on return to suitable medium",
-        "Water enters if gradient favors entry",
-        "Reversibility depends on cell viability."
+        "The retained wall surrounds a previously retracted protoplast that can expand again.",
+        "If there is net water uptake and the cell remains viable, its membrane-bound contents can approach the wall again.",
+        "Reversal changes the volume of the protoplast, not whether the wall is present."
       ],
       [
-        "Hypotonic challenge",
-        "Wall-free cell expands as water enters",
-        "May lyse unless osmotic conditions protect it",
-        "Compare with turgid intact plant cells."
+        "Mechanical support",
+        "A rigid wall constrains expansion; a wall-free cell lacks that external load-bearing boundary.",
+        "Water entry can increase volume. A walled plant cell can develop turgor as the wall resists further expansion.",
+        "Roundness or swelling alone does not identify a cell state. Check both the outer wall and the inner membrane boundary."
       ],
       [
-        "Osmotic protection control",
-        "Isotonic or osmotically stabilizing medium after wall removal",
-        "Distinguishes wall-loss phenotype from nonspecific lysis",
-        "Use an untreated control and assess wall removal independently."
+        "Reading a comparison image",
+        "A cell’s outline can represent a rigid wall, a plasma membrane, or a residual envelope layer.",
+        "Where both boundaries are visible, their relative positions distinguish structural loss from simple volume change.",
+        "Do not equate a pale gap with wall loss or a spherical outline with complete loss of the envelope."
       ]
     ],
     "pyq": [
       [
-        "December 2018 · Set A · Part C · Q138",
-        "Protoplast isolation matches pectinase and cellulase.",
-        "csir-2018-december-set-a"
-      ],
-      [
         "December 2024 · Shift 1 · Part C · Q110",
-        "Hypertonic treatment retracts protoplasts; patches of plasma membrane can remain attached to the wall.",
+        "A retracted plant protoplast can remain locally attached to its intact wall.",
         "csir-2024-december-shift-1"
       ]
     ],
-    "takeaway": "A plasmolysed cell still has its wall; an isolated protoplast does not. L-forms can proliferate without the normal wall under suitable conditions.",
-    "publishedFigures": [
-      {
-        "file": "Phase contrast image of L-form bacteria-Mark Leaver Newcastle University.jpeg",
-        "author": "The Red Lexicon, Wikimedia Commons (2007)",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "caption": "Phase-contrast image of wall-deficient L-forms derived from Bacillus subtilis. Compare the variable cell shapes with normally walled bacteria.",
-        "source": "https://commons.wikimedia.org/wiki/File:Phase_contrast_image_of_L-form_bacteria-Mark_Leaver_Newcastle_University.jpeg"
-      }
+    "takeaway": "Read boundaries before shape. Plasmolysis leaves the wall intact; a protoplast lacks a rigid wall; a spheroplast retains part of its outer envelope; an L-form describes a wall-deficient state of a normally walled bacterium.",
+    "reading": [
+      [
+        "Osmosis, turgor and plasmolysis",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ],
+      [
+        "Bacterial L-forms: definitions and morphology (PubMed)",
+        "https://pubmed.ncbi.nlm.nih.gov/19426852/"
+      ]
     ]
   }
 ];
