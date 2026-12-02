@@ -662,9 +662,7 @@
         "8024374935",
         "8024374936"
       ],
-      "correctSourceOptionIds": [
-        "8024374934"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 45,
@@ -1323,9 +1321,7 @@
         "8024375111",
         "8024375112"
       ],
-      "correctSourceOptionIds": [
-        "8024375111"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 89,
@@ -2026,9 +2022,7 @@
         "8024375299",
         "8024375300"
       ],
-      "correctSourceOptionIds": [
-        "8024375297"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 136,
