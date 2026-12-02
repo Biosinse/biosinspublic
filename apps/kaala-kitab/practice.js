@@ -352,12 +352,12 @@ function visibleLeaves() {
 }
 function renderBuilder() {
   const view=document.getElementById('view-builder');
-  view.innerHTML=`<h2>Create a mock test</h2>
-    <div class="builder-layout"><section class="topic-panel"><div class="panel-heading"><h3>Study topics</h3>
+  view.innerHTML=`<div class="builder-intro"><div><span class="eyebrow">SSC ENGLISH · PRACTICE STUDIO</span><h2>Create a mock test</h2><p>Choose what you have studied. Build a test around your own pace and goals.</p></div><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div>
+    <div class="builder-layout"><section class="topic-panel"><div class="panel-heading"><h3><span class="step-index">01</span> Study topics</h3>
     <button class="text-action" type="button" id="clearSelBtn">Clear selection</button></div>
     <label class="search-field"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
     <input type="search" id="leafSearch" aria-label="Search topics" placeholder="Search topics or subsection codes" value="${esc(builderSearch)}"></label>
-    <div class="tree-tools"><button class="text-action" type="button" id="selAllBtn">Select matching topics</button></div><div id="treeWrap"></div>
+    <div class="tree-tools"><span class="small muted">Choose one or more subsections</span><button class="text-action" type="button" id="selAllBtn">Select matching topics</button></div><div id="treeWrap"></div>
     </section><aside class="builder-settings"><section id="configCard"></section><section id="summaryCard"></section></aside></div>`;
   view.querySelector('#leafSearch').oninput=e=>{builderSearch=e.target.value;renderTree();};
   view.querySelector('#selAllBtn').onclick=()=>{for(const l of visibleLeaves())state.selected.add(l.id);renderTree();renderSummary();};
@@ -374,7 +374,7 @@ function rangeEditor(leaf) {
     return `<label>${label}<select data-cfg="${key}" data-leaf="${id}"><option value="ALL">All</option>${values.map(v=>`<option value="${esc(v)}" ${String(cfg[key])===v?'selected':''}>${esc(v)}</option>`).join('')}</select></label>`;
   }
   const presets=[[1,50],[1,100],[101,200],[301,500]].filter(([,end])=>end<=meta.max);
-  return `<div class="leafcfg" id="cfg-${id}"><div class="cfgrow">${number('from','From',1)}${number('to','Through',meta.max)}</div>
+  return `<div class="leafcfg" id="cfg-${id}"><p class="range-hint">Study range · inclusive book numbers</p><div class="cfgrow range-fields">${number('from','From',1)}${number('to','Through',meta.max)}</div>
     <div class="presets">${presets.map(([a,b])=>`<button type="button" data-range="${a},${b}" data-leaf="${id}">${a}–${b}</button>`).join('')}
     <button type="button" data-range="," data-leaf="${id}">Full range</button></div>
     <div class="cfgrow">${select('exam','Exam',meta.exams)}${select('panel','Panel',meta.panels)}${select('set','Practice set',meta.sets)}${meta.freq?number('minFreq','Minimum repetitions',1):''}</div></div>`;
@@ -446,22 +446,36 @@ function renderConfig() {
   function group(name,title,options,value){
     return `<fieldset><legend>${title}</legend><div class="segments">${options.map(([key,label])=>`<label><input type="radio" name="${name}" value="${key}" ${key===value?'checked':''}><span>${label}</span></label>`).join('')}</div></fieldset>`;
   }
-  el.innerHTML='<h3>Test settings</h3>'+
+  el.innerHTML='<h3><span class="step-index">02</span> Test settings</h3>'+
     group('mode','Question source',[['drills','Vocabulary'],['original','Book practice sets']],state.mode)+
-    (state.mode==='drills' ? '<label class="custom-field">Alphabet practice<select id="initialLetter"><option value="">All letters</option>'+
+    (state.mode==='drills' ? '<section class="alphabet-panel" aria-labelledby="alphabet-heading"><div class="alphabet-heading"><h4 id="alphabet-heading">Alphabet-wise practice</h4><span class="letter-selection" id="letterSelection">'+(state.initialLetter?'Letter '+esc(state.initialLetter):'A–Z')+'</span></div><p class="small muted">Limit the selected topics to words beginning with a letter.</p><div class="alphabet-grid" role="group" aria-label="Choose starting letter">'+
+      [['','All'],...Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ',letter=>[letter,letter])].map(([value,label])=>'<button type="button" class="letter-key" data-letter="'+value+'" aria-pressed="'+(value===state.initialLetter)+'">'+label+'</button>').join('')+
+      '</div><label class="custom-field letter-jump">Alphabet practice<select id="initialLetter"><option value="">All letters</option>'+
       Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ',letter=>'<option value="'+letter+'" '+(letter===state.initialLetter?'selected':'')+'>'+letter+'</option>').join('')+
-      '</select></label>' : '')+
+      '</select></label></section>' : '')+
     group('countMode','Questions',[...[10,20,25,50,100,200].map(n=>['preset-'+n,n]),['all','All'],['custom','Custom']],state.countMode)+
     (state.countMode==='custom'?'<label class="custom-field">Number of questions<input id="customCount" type="number" inputmode="numeric" min="1" step="1" value="'+esc(state.count||'')+'"></label>':'')+
     group('order','Question order',[['source','Source order'],['shuffled','Random order']],state.order)+
     (state.mode==='drills'?'<details class="advanced"><summary>Answer options</summary><label><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'>Use only words from my selected range</label><p class="small muted">Narrow ranges can use typed recall.</p></details>':'');
+  function selectLetter(letter) {
+    state.initialLetter=letter;
+    const dropdown=el.querySelector('#initialLetter');
+    if(dropdown)dropdown.value=letter;
+    el.querySelectorAll('[data-letter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.letter===letter)));
+    const badge=el.querySelector('#letterSelection');
+    if(badge)badge.textContent=letter?'Letter '+letter:'A–Z';
+    for(const leaf of visibleLeaves()) updateLeafCount(leaf);
+  }
+  el.onclick=e=>{
+    const button=e.target.closest('button[data-letter]');
+    if(button){selectLetter(button.dataset.letter);renderSummary();}
+  };
   el.onchange=e=>{
     const r=e.target;
     if(r.name==='mode'){
       selections[state.mode]=state.selected;state.mode=r.value;state.selected=selections[state.mode];renderTree();renderConfig();
     }else if(r.id==='initialLetter'){
-      state.initialLetter=r.value;
-      for(const leaf of visibleLeaves()) updateLeafCount(leaf);
+      selectLetter(r.value);
     }else if(r.name==='order')state.order=r.value;
     else if(r.name==='countMode'){
       state.countMode=r.value;if(r.value.startsWith('preset-'))state.count=Number(r.value.slice(7));
@@ -481,7 +495,7 @@ function renderSummary(){
   const single=state.selected.size===1?leafById([...state.selected][0]):null;
   const replay=state.mode==='original' && single && perLeafCfg(single.id).set!=='ALL' && total>0;
   const issue=!selected.length?'Select a topic to start.':!total?(letter?'No '+letter+' entries match your selected topics and range.':'No eligible questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
-  el.innerHTML=`<h3>Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · Letter '+esc(letter):''}</p>
+  el.innerHTML=`<h3><span class="step-index">03</span> Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · Letter '+esc(letter):''}</p>
     <dl class="summary-metrics"><div><dt>Available</dt><dd>${total.toLocaleString('en-IN')}</dd></div>
     <div><dt>Questions</dt><dd>${valid?count:'—'}</dd></div><div><dt>Duration</dt><dd>${valid?fmtClock(count*20):'—'}</dd></div></dl>
     ${mixed.length?`<details class="advanced"><summary>Question distribution</summary><ul>${mixed.map(a=>'<li>'+esc(a.leaf.code)+' · '+a.take+' of '+a.count+'</li>').join('')}</ul></details>`:''}
@@ -544,7 +558,7 @@ async function renderExam(){
   const att=state.current;
   if(new Date(att.deadline).getTime()<=Date.now() && att.status==='in-progress'){ await submitAttempt(); return; }
   stopTimer();
-  el.innerHTML='<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between"><div><div class="exam-eyebrow">SSC ENGLISH</div><h2 style="margin:0">Mock test</h2><div class="exam-count">'+att.questions.length+' questions</div></div><div style="text-align:right"><div class="timer" id="timerEl">'+fmtClock(timeLeftSec(att))+'</div><div class="muted small" id="progressEl"></div></div></div><div class="examgrid"><div><div class="card" id="qCard"></div><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn secondary" id="prevBtn" type="button">Previous</button><button class="btn" id="nextBtn" type="button">Next</button><button class="btn secondary" id="clearBtn" type="button">Clear response</button><button class="btn secondary" id="markBtn" type="button">Mark for review</button><button class="btn" id="finishBtn" type="button" style="margin-left:auto">Submit test</button></div></div><div class="card"><h3 style="margin-top:0">Question palette</h3><div class="status-key"><span><i class="key-icon answered">✓</i>Answered</span><span><i class="key-icon skipped">○</i>Visited</span><span><i class="key-icon unseen">·</i>Not visited</span><span><i class="key-icon marked">⚑</i>Marked</span><span><i class="key-icon">✓ ⚑</i>Answered and marked</span></div><div class="palette" id="paletteEl"></div><button class="btn secondary small" id="saveExitBtn" type="button">Save &amp; exit</button></div></div><dialog id="finishModal" aria-labelledby="finish-heading"><h3 id="finish-heading">Submit this test?</h3><div id="finishSummary"></div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn" id="confirmFinish" type="button">Submit</button><button class="btn secondary" id="cancelFinish" type="button">Keep answering</button></div></dialog>';
+  el.innerHTML='<div class="exam-header"><div><div class="exam-eyebrow">SSC ENGLISH</div><h2 style="margin:0">Mock test</h2><div class="exam-count">'+att.questions.length+' questions</div></div><div class="exam-clock"><span class="small muted">Time remaining</span><div class="timer" id="timerEl">'+fmtClock(timeLeftSec(att))+'</div><div class="muted small" id="progressEl"></div><progress id="answerProgress" value="0" max="'+att.questions.length+'" aria-label="Answered questions"></progress></div></div><div class="examgrid"><div><div class="card" id="qCard"></div><div class="exam-actions"><button class="btn secondary" id="prevBtn" type="button">Previous</button><button class="btn" id="nextBtn" type="button">Next</button><button class="btn secondary" id="clearBtn" type="button">Clear response</button><button class="btn secondary" id="markBtn" type="button">Mark for review</button><button class="btn" id="finishBtn" type="button">Submit test</button></div></div><div class="card palette-card"><h3 style="margin-top:0">Question palette</h3><div class="status-key"><span><i class="key-icon answered">✓</i>Answered</span><span><i class="key-icon skipped">○</i>Visited</span><span><i class="key-icon unseen">·</i>Not visited</span><span><i class="key-icon marked">⚑</i>Marked</span><span><i class="key-icon">✓ ⚑</i>Answered and marked</span></div><div class="palette" id="paletteEl"></div><button class="btn secondary small" id="saveExitBtn" type="button">Save &amp; exit</button></div></div><dialog id="finishModal" aria-labelledby="finish-heading"><h3 id="finish-heading">Submit this test?</h3><div id="finishSummary"></div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn" id="confirmFinish" type="button">Submit</button><button class="btn secondary" id="cancelFinish" type="button">Keep answering</button></div></dialog>';
   document.getElementById('prevBtn').addEventListener('click',()=>{ goTo(state.current.currentIndex-1); });
   document.getElementById('nextBtn').addEventListener('click',()=>{ goTo(state.current.currentIndex+1); });
   document.getElementById('clearBtn').addEventListener('click',()=>{ clearCurrent(); });
@@ -568,6 +582,7 @@ function updateProgress(){
   const att=state.current; if(!att) return; const el=document.getElementById('progressEl'); if(!el) return;
   const answered=Object.values(att.answers).filter(a=>a.selected!=null || (a.text||'').trim()!=='').length;
   const marked=Object.values(att.answers).filter(a=>a.marked).length;
+  const progress=document.getElementById('answerProgress');if(progress)progress.value=answered;
   el.textContent='Answered '+answered+' / '+att.questions.length+' \u2022 Marked '+marked+' \u2022 Q '+(att.currentIndex+1)+' of '+att.questions.length;
 
 }
