@@ -1,7 +1,8 @@
+import {nativeQuestion,attendPaper} from '../components/past-paper.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
-import {csir2026,validatePaper,paperAssets} from '../data/past-papers.mjs';
+import {csir2026,validatePaper,paperAssets,originalPaper,csir2025Sources} from '../data/past-papers.mjs';
 import {choose,counts,summarise,sanitise} from '../js/past-paper-model.mjs';
 const p=csir2026,base='/exams/csir-net/life-sciences/previous-year-papers/2026/';
 test('original paper contains every question and artwork with stable option IDs',()=>{
@@ -11,7 +12,7 @@ test('original paper contains every question and artwork with stable option IDs'
  assert.equal(p.questions.length,145);
  assert.equal(p.questions[0].id,'458908856');
  assert.deepEqual(p.questions[0].options,['4589083421','4589083422','4589083423','4589083424']);
- const a=paperAssets();assert.equal(a.length,145);
+ const a=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2026/'));assert.equal(a.length,145);
  assert.equal(new Set(a.map(x=>x.path)).size,145);
  for(const x of a){assert.match(x.path,/\.jpg$/);assert.equal(x.bytes[0],255);assert.equal(x.bytes[1],216);}
  assert.equal(p.answerKeyType,'biosins-independent');assert.equal(Object.keys(p.answerKey).length,145);assert.equal(Object.values(p.answerKey).filter(x=>x==='excluded').length,5);
@@ -43,6 +44,59 @@ test('invalid local attempts are rejected and valid answers retained without per
  assert.equal(sanitise(p,{id:'wrong'}),null);
  const q=p.questions[0];const state=sanitise(p,{id:p.id,started:10,deadline:1000,index:0,answers:{[q.id]:q.options[1],fake:'bad'},flags:[q.id,'fake']});
  assert.deepEqual(state.answers,{[q.id]:q.options[1]});assert.deepEqual(state.flags,[q.id]);
+});
+
+test('CSIR archive keeps cycles, shifts and legacy paper routes distinct',()=>{
+ const pages=makePages(), map=new Map(pages.map(x=>[x.path,x]));
+ const root=base.replace('2026/',''), canonical=base+'june/shift-1/';
+ for(const route of [canonical,canonical+'view/',canonical+'attend/',base+'view/',base+'attend/',base+'december/shift-2/',root+'2024/december/shift-1/',root+'2024/december/shift-2/',root+'2023/december-2022-june-2023/shift-1/',root+'2023/december-2022-june-2023/shift-2/',root+'2019/december/2019-12-27-assam-meghalaya/',root+'2011/june/paper/']) assert.ok(map.has(route),route);
+ assert.match(map.get(root+'2022/').content,/2023\/december-2022-june-2023\//);
+ assert.match(map.get(base+'december/shift-2/').content,/Upcoming examination/);
+ assert.ok(!map.has(base+'december/shift-2/attend/'));
+ assert.ok(!map.has(root+'2024/december/shift-1/attend/'));
+ assert.equal((map.get(canonical+'view/').content.match(/data-question-number="/g)||[]).length,145);
+ assert.match(map.get(canonical+'view/').content,/csir-life-sciences-2026-june-shift-1/);
+ for(const page of pages.filter(x=>x.path.startsWith(root))) assert.equal(pages.filter(x=>x.path===page.path).length,1,page.path);
+});
+
+test('historical booklet variants and regional paper routes are catalogued without playable placeholders',()=>{
+ const map=new Map(makePages().map(x=>[x.path,x])), root=base.replace('2026/','');
+ for(const y of [2015,2016,2017,2018,2019])for(const cycle of (y===2019?['june']:['june','december']))for(const code of ['a','b','c']){
+  const path=root+y+'/'+cycle+'/set-'+code+'/';
+  assert.ok(map.has(path),path);assert.match(map.get(path).content,/Awaiting original paper import/);assert.ok(!map.has(path+'attend/'));
+ }
+ assert.ok(map.has(root+'2013/december/guwahati/'));
+ assert.ok(map.has(root+'2025/june/shift-1/'));
+ assert.ok(map.has(root+'2025/december/shift-1/'));
+ assert.match(map.get(base+'december/').title,/Life Sciences and Biotechnology/);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'june','shift-1'),p);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'december','shift-2'),null);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'june','shift-2'),null);
+ assert.equal(originalPaper('csir-net','life-sciences',2026,'june'),null);
+});
+
+test('2025 sessions have separate source metadata, independent routes and no fake questions',()=>{
+ const map=new Map(makePages().map(x=>[x.path,x]));
+ assert.deepEqual(csir2025Sources.map(x=>x.cycle),['december','june']);
+ for(const meta of csir2025Sources){
+  const route=base.replace('2026/','2025/')+meta.cycle+'/shift-1/';
+  const imported=originalPaper('csir-net','life-sciences',2025,meta.cycle,'shift-1');
+  assert.ok(map.has(route));
+  if(imported){assert.equal(imported.questions.length,145);assert.ok(validatePaper(imported));assert.ok(map.has(route+'attend/'));assert.ok(map.has(route+'view/'));}
+  else{assert.match(map.get(route).content,/Awaiting original paper import/);assert.ok(!map.has(route+'attend/'));}
+ }
+ assert.equal(originalPaper('csir-net','life-sciences',2025,'june','shift-2'),null);
+});
+
+test('native questions are searchable text with escaped scientific symbols and no screenshot requirement',()=>{
+ const q={n:1,id:'test',part:'A',options:['1','2','3','4'],stem:'If x < 2, choose the correct value.\nα + β = 3.',optionText:['1','2','3','4']};
+ const html=nativeQuestion(q);
+ assert.match(html,/α \+ β = 3/);
+ assert.ok(!html.includes('x < 2'));
+ assert.equal((html.match(/<li>/g)||[]).length,4);
+ assert.doesNotMatch(html,/<img\b/);
+ assert.match(attendPaper(p,base),/data-question-body/);
+ assert.doesNotMatch(nativeQuestion({...q,stem:'<script>bad()</script>'}),/<script>/);
 });
 
 test('independent key credits alternatives, excludes defective questions and applies negative marking',()=>{
