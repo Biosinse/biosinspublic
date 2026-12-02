@@ -3,7 +3,7 @@ import {escape,pageIntro,icon} from './ui.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
 const opts=['1','2','3','4'];
 const safe=s=>escape(s);
-const sourceNote=p=>'<aside class="paper-provenance"><strong>Original question source</strong><p>'+safe(p.source)+'</p><p>'+ (p.answerKeyType==='biosins-independent'?'Independently solved BioSins answer key, not the official NTA key. Scores are estimates. Questions with no defensible option are excluded; defensible alternatives are accepted.':p.answerKey?'Official answer key verified.':'Final answer key not yet imported. You can attempt the full paper, but marks and accuracy are unavailable until the key is verified.')+'</p><a href="'+safe(p.keySource)+'" target="_blank" rel="noopener noreferrer">NTA answer-key portal ↗</a></aside>';
+const sourceNote=p=>'<aside class="paper-provenance"><strong>Original question source</strong><p>'+safe(p.source)+'</p><p>'+ (p.answerKeyType==='biosins-independent'?'Independently solved BioSins answer key, not the official NTA key. Scores are estimates. Questions with no defensible option are excluded; defensible alternatives are accepted.':p.answerKeyType==='official-source-copy'?'Scoring follows the final answer key printed in the supplied source paper; alternatives and dropped items are preserved.':p.answerKey?'Official answer key verified.':'Final answer key not yet imported. You can attempt the full paper, but marks and accuracy are unavailable until the key is verified.')+'</p><a href="'+safe(p.keySource)+'" target="_blank" rel="noopener noreferrer">NTA answer-key portal ↗</a></aside>';
 const stats=p=>'<div class="paper-stats"><div><strong>'+p.questions.length+'</strong><span>Questions</span></div><div><strong>'+p.duration+' min</strong><span>Duration</span></div><div><strong>'+p.maxMarks+'</strong><span>Maximum marks</span></div><div><strong>'+p.parts.reduce((s,x)=>s+x.limit,0)+'</strong><span>Attempt limit</span></div></div>';
 const scheme=p=>'<div class="paper-scheme"><table><thead><tr><th>Part</th><th>Questions</th><th>Attempt</th><th>Correct</th><th>Wrong</th></tr></thead><tbody>'+p.parts.map(x=>'<tr><th>'+safe(x.id)+' · '+safe(x.name)+'</th><td>'+x.count+'</td><td>'+x.limit+'</td><td>+'+x.positive+'</td><td>−'+x.negative+'</td></tr>').join('')+'</tbody></table></div>';
 const tile=(href,title,desc,symbol)=>'<a class="directory-card" href="'+safe(href)+'">'+scientificIcon(symbol)+'<h3>'+safe(title)+'</h3><p>'+safe(desc)+'</p><span class="text-link">Open '+icon('arrow')+'</span></a>';
@@ -14,8 +14,21 @@ const readingTools=()=>'<div class="paper-reading-tools" aria-label="Reading aid
 const partNav=(p,view)=>'<nav class="paper-parts" aria-label="Paper sections">'+p.parts.map(x=>view?'<a href="#part-'+x.id+'">Part '+x.id+' <small>'+x.count+' questions</small></a>':'<button type="button" data-part="'+x.id+'">Part '+x.id+' <small>'+x.limit+' attempts</small></button>').join('')+'</nav>';
 const fig=(q,lazy=true)=>'<div class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="Original question '+q.n+' including the options. Use reading zoom to enlarge." '+(lazy?'loading="lazy" ':'')+'decoding="async"></div>';
 // Escape all transcribed text. Figures are separate assets, not question screenshots.
+const nativeFigure=q=>q.image?'<figure class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="'+safe(q.figureAlt)+'" loading="lazy" decoding="async"></figure>':'';
+const isTable=block=>block.split('\n').length>1&&block.split('\n').every(line=>line.trim().startsWith('|')&&line.trim().endsWith('|'));
+function nativeStem(q){
+ const blocks=q.stem.split(/\n\s*\n/),embedded=blocks.includes('[[figure]]'),structured=embedded||blocks.some(isTable);
+ if(!structured)return '<p class="paper-stem">'+safe(q.stem)+'</p>'+nativeFigure(q);
+ const body=blocks.map(block=>{
+  if(block==='[[figure]]')return nativeFigure(q);
+  if(!isTable(block))return '<p>'+safe(block)+'</p>';
+  const rows=block.split('\n').map(line=>line.trim().slice(1,-1).split('|').map(x=>x.trim()));
+  return '<div class="paper-table-scroll" tabindex="0"><table class="paper-data-table"><thead><tr>'+rows[0].map(x=>'<th scope="col">'+safe(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(1).map(row=>'<tr>'+row.map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ }).join('');
+ return '<div class="paper-stem paper-structured-stem">'+body+'</div>'+(embedded?'':nativeFigure(q));
+}
 export function nativeQuestion(q){
- return '<div class="paper-native"><p class="paper-stem">'+safe(q.stem)+'</p>'+(q.image?'<figure class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="'+safe(q.figureAlt)+'" loading="lazy"></figure>':'')+'<ol class="paper-native-options">'+q.optionText.map((o,i)=>{const f=q.optionFigures?.[i];return '<li>'+safe(o)+(f?'<img src="'+safe(f.image)+'" width="'+f.width+'" height="'+f.height+'" alt="'+safe(f.figureAlt)+'" loading="lazy">':'')+'</li>';}).join('')+'</ol></div>';
+ return '<div class="paper-native">'+nativeStem(q)+'<ol class="paper-native-options">'+q.optionText.map((o,i)=>{const f=q.optionFigures?.[i];return '<li>'+safe(o)+(f?'<img src="'+safe(f.image)+'" width="'+f.width+'" height="'+f.height+'" alt="'+safe(f.figureAlt)+'" loading="lazy">':'')+'</li>';}).join('')+'</ol></div>';
 }
 const questionBody=q=>q.stem?nativeQuestion(q):fig(q);
 export function viewPaper(p,root){
