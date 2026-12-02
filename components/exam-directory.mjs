@@ -1,0 +1,47 @@
+
+import {examDirectory,groups,yearSlots} from '../data/exam-directory.mjs';
+import {pageIntro,escape,icon,button} from './ui.mjs';
+import {ecologyRoot} from '../data/ecology.mjs';
+const root=e=>'/exams/'+e.slug+'/';
+const paperRoot=(e,p)=>root(e)+p.slug+'/';
+const unitRoot=(e,p,i)=>paperRoot(e,p)+'unit-'+String(i+1).padStart(2,'0')+'/';
+const base=[['Competitive Exams','/exams/']];
+const source=(url,label='Official syllabus / examination source')=>url?'<p class="directory-source"><a href="'+escape(url)+'" target="_blank" rel="noopener noreferrer">'+escape(label)+' ↗</a></p>':'';
+const wrap=(title,description,crumbs,body)=>'<div class="container exam-directory">'+pageIntro({eyebrow:'BioSins / Exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>';
+const card=(url,title,meta,copy,symbol='book')=>'<a class="directory-card" href="'+escape(url)+'"><span class="directory-icon">'+icon(symbol)+'</span><span class="eyebrow">'+escape(meta)+'</span><h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p><span class="text-link">Open '+icon('arrow')+'</span></a>';
+const grid=cards=>'<div class="directory-grid">'+cards.join('')+'</div>';
+export function directoryLanding(){return groups.map(([key,label])=>'<section class="directory-group"><h2>'+escape(label)+'</h2>'+grid(examDirectory.filter(e=>e.group===key).map(e=>card(e.existing||root(e),e.name,e.cycle||'Exam pathway',e.papers.length+' subject or paper pathways','flask')))+'</section>').join('');}
+const actions=(url,unit=false)=>grid([card(url+'study/','Study','Learn','Detailed lessons and concept explanations.','book'),card(url+'quick-revision/','Quick Revision','Review','Concise revision material.','spark'),card(url+'previous-year-papers/','Previous Year Papers','Practise',unit?'Unit-tagged questions by year; full papers are on the subject dashboard.':'Complete examination papers by year.','download')]);
+const yearGrid=(url)=>grid(yearSlots.map(y=>card(url+y+'/',String(y),'Archive year','Check paper availability.','download')));
+const yearNote=(e,unit=false)=>'<div class="directory-notice"><strong>Archive status</strong><p>Year cards are navigation slots. No paper is claimed as hosted or verified until an individual paper and its session have been checked.'+(unit?' Unit-tagged questions have not been extracted.':'')+'</p></div>'+source(e.archive||e.source,e.archive?'Official paper archive (choose year and paper)':'Official examination source');
+const pending=(type)=>'<div class="directory-notice"><strong>'+escape(type)+' content in preparation</strong><p>This page is organised for future verified BioSins material. No completed lesson, revision sheet or previous-year paper is claimed.</p></div>';
+export function makeDirectoryPages(){
+const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>pages.push({path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page',styles:['/css/exam-directory.css'],indexable});
+for(const e of examDirectory){
+ if(e.existing)continue;
+ const er=root(e), ec=[...base,[e.name,er]];
+ add(er,e.name,'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book'))),true);
+ for(const p of e.papers){
+ const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
+ const intro='Unit cards are BioSins topic groupings for navigation; refer to the official syllabus for exact scope and numbering.';
+ add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr)+'<h2 class="directory-heading">Units and topics</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i),u,'Study unit '+String(i+1).padStart(2,'0'),'Study, quick revision and previous-year questions.'))),true);
+ for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
+ add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label))));
+ }
+ const archive=pr+'previous-year-papers/';
+ add(archive,p.name+' · Previous Year Papers','Browse by examination year.',[...pc,['Previous Year Papers']],yearNote(e)+yearGrid(archive));
+ for(const y of yearSlots)add(archive+y+'/',p.name+' · '+y,'Question paper and answer key availability.',[...pc,['Previous Year Papers',archive],[String(y)]],yearNote(e));
+ for(const [i,u] of p.units.entries()){
+ const ur=unitRoot(e,p,i),uc=[...pc,[u,ur]];
+ const existing=e.slug==='csir-net'&&i===9?'<p>'+button('Open existing Ecology notes',ecologyRoot)+'</p>':'';
+ add(ur,u,'Choose how to prepare this topic.',[...pc,[u]],actions(ur,true)+existing);
+ add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],existing||pending('Study'));
+ add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
+ const ua=ur+'previous-year-papers/';
+ add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+yearGrid(ua)+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
+ for(const y of yearSlots)add(ua+y+'/',u+' · '+y,'Unit-specific question availability.',[...uc,['Previous Year Papers',ua],[String(y)]],yearNote(e,true)+'<p>'+button('Full paper archive for '+y,archive+y+'/','outline')+'</p>');
+ }
+ }
+}
+return pages;
+}
