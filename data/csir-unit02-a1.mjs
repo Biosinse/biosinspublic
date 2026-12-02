@@ -239,7 +239,25 @@ export const cellWallTables = [
         "Collagen is ECM, not cell wall."
       ]
     ],
-    "takeaway": "NAG occurs in both chitin and peptidoglycan. NAM and peptide crosslinks distinguish bacterial peptidoglycan."
+    "takeaway": "NAG occurs in both chitin and peptidoglycan. NAM and peptide crosslinks distinguish bacterial peptidoglycan.",
+    "publishedFigures": [
+      {
+        "file": "Fmicb-05-00624-g001.jpg",
+        "author": "Andreas Klingl (Frontiers in Microbiology, 2014)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "Published comparative illustration of diverse archaeal wall architectures; the table contrasts these with bacterial and eukaryotic walls.",
+        "source": "https://commons.wikimedia.org/wiki/File:Fmicb-05-00624-g001.jpg"
+      },
+      {
+        "src": "https://www.frontiersin.org/files/Articles/492056/fmicb-10-02993-HTML/image_m/fmicb-10-02993-g001.jpg",
+        "author": "Garcia-Rubio, de Oliveira, Rivera & Trevijano-Contador, Frontiers in Microbiology (2020), Figure 1",
+        "source": "https://doi.org/10.3389/fmicb.2019.02993",
+        "caption": "Compare the yeast and hyphal walls of Candida: identify the chitin and glucan scaffold and the outer mannan-rich layer. These compositions vary with morphology and fungal species.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
   },
   {
     "title": "Peptidoglycan chemistry and cross-linking",
@@ -321,6 +339,14 @@ export const cellWallTables = [
     ],
     "takeaway": "Glycosyltransferases extend glycan chains; transpeptidases join peptide stems; hydrolases remodel existing wall.",
     "publishedFigures": [
+      {
+        "src": "https://www.mdpi.com/molecules/molecules-27-06440/article_deploy/html/images/molecules-27-06440-g007.png",
+        "author": "Ji, Li, Wang, Piao & Zhou, Molecules (2022), Figure 7",
+        "source": "https://doi.org/10.3390/molecules27196440",
+        "caption": "Staphylococcus aureus peptidoglycan: trace the alternating GlcNAc–MurNAc chains and the lysine-containing peptide stems with interpeptide bridges. Contrast this with direct cross-links in many Gram-negative bacteria.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
       {
         "file": "Peptidoglycan en.svg",
         "author": "Yikrazuul",
@@ -519,7 +545,25 @@ export const cellWallTables = [
         "csir-2024-december-shift-1"
       ]
     ],
-    "takeaway": "Differentiate recognition, permeability and structural anchoring. LPS, LTA and mycolates are not interchangeable."
+    "takeaway": "Differentiate recognition, permeability and structural anchoring. LPS, LTA and mycolates are not interchangeable.",
+    "publishedFigures": [
+      {
+        "file": "Model of the Mycobacterial Cell Envelope.png",
+        "author": "Charles L. Dulberger, Eric J. Rubin and Cara C. Boutte (2019)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "Published molecular illustration of the mycobacterial envelope. Distinguish the plasma membrane, peptidoglycan–arabinogalactan core and mycolate-rich outer membrane.",
+        "source": "https://commons.wikimedia.org/wiki/File:Model_of_the_Mycobacterial_Cell_Envelope.png"
+      },
+      {
+        "src": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371%2Fjournal.pbio.2004935.g001",
+        "author": "Samuel I. Miller and Nina R. Salama, PLOS Biology (2018), Figure 1; figure assistance Erik Petersen",
+        "source": "https://doi.org/10.1371/journal.pbio.2004935",
+        "caption": "A Gram-negative envelope with the asymmetric LPS-rich outer membrane, peptidoglycan, Braun lipoprotein and membrane-spanning protein complexes. Compare its structural organization with the mycolate-rich envelope above.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
   },
   {
     "title": "Capsules, slime layers, S-layers and biofilms",
@@ -689,7 +733,25 @@ export const cellWallTables = [
         "csir-2023-december-shift-1"
       ]
     ],
-    "takeaway": "Cellulose supplies tensile strength; pectin contributes adhesion and hydration; lignin is phenolic reinforcement."
+    "takeaway": "Cellulose supplies tensile strength; pectin contributes adhesion and hydration; lignin is phenolic reinforcement.",
+    "publishedFigures": [
+      {
+        "file": "Structure and composition of the primary and secondary cell wall of plants.jpg",
+        "author": "Christophe Loix, Michiel Huybrechts, Jaco Vangronsveld, Marijke Gielen, Els Keunen and Ann Cuypers (2017)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "Published cross-section contrasting primary and secondary walls and their polymer architecture.",
+        "source": "https://commons.wikimedia.org/wiki/File:Structure_and_composition_of_the_primary_and_secondary_cell_wall_of_plants.jpg"
+      },
+      {
+        "src": "https://www.frontiersin.org/files/Articles/138209/xml-images/fpls-06-00288-g0001.webp",
+        "author": "Nakano, Yamaguchi, Endo, Rejab & Ohtani, Frontiers in Plant Science (2015), Figure 1",
+        "source": "https://doi.org/10.3389/fpls.2015.00288",
+        "caption": "Compare primary and secondary wall organization with the associated tissue micrograph. Locate the cellulose synthase complex, microfibrils, matrix polysaccharides and secondary wall lignification.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
   },
   {
     "title": "Protoplasts, spheroplasts, L-forms and wall-less cells",
@@ -776,6 +838,14 @@ export const cellWallTables = [
     ],
     "takeaway": "A plasmolysed cell still has its wall; an isolated protoplast does not. L-forms can proliferate without the normal wall under suitable conditions.",
     "publishedFigures": [
+      {
+        "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs13765-024-00870-1/MediaObjects/13765_2024_870_Fig1_HTML.png",
+        "author": "Yang, Kim, Lee & Koo, Applied Biological Chemistry (2024), Figure 1",
+        "source": "https://doi.org/10.1186/s13765-024-00870-1",
+        "caption": "Experimental workflow for isolating plant protoplasts. Identify enzymatic wall removal, osmotic stabilization, filtration and the resulting wall-free cells. Compare with plasmolysis, where the wall remains.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
       {
         "file": "Phase contrast image of L-form bacteria-Mark Leaver Newcastle University.jpeg",
         "author": "The Red Lexicon, Wikimedia Commons (2007)",
