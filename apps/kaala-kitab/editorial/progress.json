@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 16098,
-  "pendingEntries": 4291,
-  "correctedEntries": 14432,
+  "completedEntries": 16198,
+  "pendingEntries": 4191,
+  "correctedEntries": 14455,
   "reconstructedQuestions": 14678,
-  "preservedEntries": 337,
-  "repairedEntries": 474,
-  "verifiedDistractors": 46467,
+  "preservedEntries": 406,
+  "repairedEntries": 497,
+  "verifiedDistractors": 46743,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
   "authoredDistractors": 41874,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 609,
-  "legacyExcludedPendingReview": 305,
+  "quarantinedEntries": 617,
+  "legacyExcludedPendingReview": 283,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -272,14 +272,14 @@
     {
       "id": "D4",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
+      "completed": 100,
+      "quarantined": 8,
+      "pending": 100,
+      "percentage": 50,
       "reused": 0,
-      "eligibleSourceRows": 169,
-      "uniqueFullScopeQuestions": 169,
-      "automatedFlags": 31
+      "eligibleSourceRows": 183,
+      "uniqueFullScopeQuestions": 183,
+      "automatedFlags": 9
     },
     {
       "id": "E",
@@ -1843,8 +1843,8 @@
       "id": "D4-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "D3-1801-1850",
-  "nextPendingBatch": "D4-0001-0100"
+  "lastCompletedCheckpoint": "D4-0001-0100",
+  "nextPendingBatch": "D4-0101-0200"
 }
