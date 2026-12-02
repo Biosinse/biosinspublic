@@ -27,17 +27,25 @@ export const csir2025Sources=Object.freeze([
  {cycle:'december',session:'December 2025',date:'18 December 2025',keySource:'https://csirnet.nta.nic.in/document/final-answer-key-for-joint-csir-ugc-net-dec-2025/'},
  {cycle:'june',session:'June 2025',date:'28 July 2025',keySource:'https://csirnet.nta.ac.in/images/FINAL_KEY_CSIR_JUNE_2025.pdf'}
 ]);
+// Uploaded archive source catalog. These entries do not become playable without
+// complete, integrity-checked image chunks and an explicit review approval.
+export const historicalSourceSlots=Object.freeze([
+ ...[1,2].map(shift=>({year:2024,cycle:'december',session:'December 2024',date:'1 March 2025',shift})),
+ ...[1,2].map(shift=>({year:2024,cycle:'june',session:'June 2024',date:'26 July 2024',shift})),
+ ...[1,2].map(shift=>({year:2023,cycle:'december-2022-june-2023',session:'December 2022 – June 2023 (merged cycle)',date:'6 June 2023',shift}))
+].map(m=>Object.freeze({...m,entry:'shift-'+m.shift,folder:'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
-for(const meta of csir2025Sources){
- const folder=new URL('./papers/csir-2025-'+meta.cycle+'/',import.meta.url);
+for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shift-1',folder:'csir-2025-'+m.cycle})),...historicalSourceSlots]){
+ const folder=new URL('./papers/'+meta.folder+'/',import.meta.url);
  let manifest;
  try{manifest=JSON.parse(readFileSync(new URL('manifest.json',folder),'utf8'));}catch(err){if(err.code==='ENOENT')continue;throw err;}
+ if(meta.year!==2025&&manifest.reviewStatus!=='approved')continue;
  if(!Number.isInteger(manifest.chunks)||manifest.chunks<1||manifest.chunks>1000||!/^[a-f0-9]{64}$/.test(manifest.sha256)||typeof manifest.source!=='string'||!manifest.source.trim())throw Error('Invalid 2025 paper manifest: '+meta.cycle);
  const data=Buffer.from(Array.from({length:manifest.chunks},(_,i)=>readFileSync(new URL('chunk-'+String(i+1).padStart(2,'0')+'.txt',folder),'utf8')).join(''),'base64');
  if(createHash('sha256').update(data).digest('hex')!==manifest.sha256)throw Error('2025 source integrity mismatch: '+meta.cycle);
  const rows=JSON.parse(data.toString('utf8'));
  if(!Array.isArray(rows)||rows.length!==145)throw Error('Incomplete 2025 paper: '+meta.cycle);
- const assetPrefix='/assets/papers/csir-2025-'+meta.cycle+'/';
+ const assetPrefix='/assets/papers/'+meta.folder+'/';
  // Match June 2026: one complete, original question image per question.
  const questions=rows.map(({n,id,part,options,explanation,width,height,image})=>{
   if(typeof id!=='string'||!id.trim()||!Array.isArray(options)||options.some(o=>typeof o!=='string'||!o.trim())||typeof image!=='string'||!image.length)throw Error('Invalid question image or ID: '+meta.cycle+' '+n);
@@ -46,9 +54,9 @@ for(const meta of csir2025Sources){
   extraAssets.push({path:asset,bytes});
   return {n,id,part,options,image:asset,width,height,...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
  });
- const paper={id:'csir-life-sciences-2025-'+meta.cycle+'-shift-1',exam:csir2026.exam,subject:csir2026.subject,year:2025,session:meta.session,date:meta.date,shift:'Shift 1 · 9 AM–12 PM',duration:180,maxMarks:200,source:manifest.source,keySource:meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
+ const paper={id:'csir-life-sciences-'+meta.year+'-'+meta.cycle+'-'+meta.entry,exam:csir2026.exam,subject:csir2026.subject,year:meta.year,session:meta.session,date:meta.date,shift:meta.shift===1?'Shift 1 · 9 AM–12 PM':'Shift 2 · 3 PM–6 PM',duration:180,maxMarks:200,source:manifest.source,keySource:meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
  validatePaper(paper);
- paperRegistry.set('csir-net/life-sciences/2025/'+meta.cycle+'/shift-1',paper);
+ paperRegistry.set('csir-net/life-sciences/'+meta.year+'/'+meta.cycle+'/'+meta.entry,paper);
 }
 export function originalPaper(exam,paper,year,cycle,entry){
  const prefix=exam+'/'+paper+'/'+year+'/';
