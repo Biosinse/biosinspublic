@@ -1202,9 +1202,7 @@
         "1879805919",
         "1879805920"
       ],
-      "correctSourceOptionIds": [
-        "1879805918"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 81,
@@ -1397,9 +1395,7 @@
         "1879805971",
         "1879805972"
       ],
-      "correctSourceOptionIds": [
-        "1879805970"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 94,
@@ -1532,9 +1528,7 @@
         "1879806007",
         "1879806008"
       ],
-      "correctSourceOptionIds": [
-        "1879806008"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 103,
