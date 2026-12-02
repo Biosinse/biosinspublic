@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
-import {examSymbol,paperSymbol,scientificSymbol,scientificIcon,papers} from '../components/scientific-icons.mjs';
+import {examSymbol,paperSymbol,scientificSymbol,scientificIcon,papers,exams,unitSymbol} from '../components/scientific-icons.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
 import {readFileSync} from 'node:fs';
 const pages=new Map(makePages().map(p=>[p.path,p]));
@@ -11,7 +11,7 @@ test('subject icons are meaningful and visually distinct',()=>{
  assert.equal(scientificSymbol('Cell communication and cell signaling'),'signal');
  assert.equal(scientificSymbol('Genetics and inheritance'),'genome');
  assert.equal(scientificSymbol('Animal physiology'),'pulse');
- assert.ok(new Set(examDirectory.map(e=>examSymbol(e.slug))).size>=12);
+ assert.equal(new Set(examDirectory.map(e=>examSymbol(e.slug))).size,examDirectory.length);
  for(const e of examDirectory){
   const symbol=examSymbol(e.slug);assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
  }
@@ -33,4 +33,36 @@ test('every paper is explicitly mapped and different papers in each exam use dis
   const symbols=exam.papers.map(p=>{assert.ok(Object.hasOwn(papers,p.slug),exam.slug+'/'+p.slug);const symbol=paperSymbol(p.slug,p.name);assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));return symbol;});
   assert.equal(new Set(symbols).size,symbols.length,exam.slug+' has repeated paper icons');
  }
+});
+
+test('every examination has its own valid SVG motif and every unit renders a topic symbol',()=>{
+ const landing=pages.get('/exams/').content;
+ for(const exam of examDirectory){
+  assert.ok(Object.hasOwn(exams,exam.slug),exam.slug);
+  assert.match(landing,new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
+  for(const paper of exam.papers){
+   const root='/exams/'+exam.slug+'/'+paper.slug+'/';
+   for(const u of paper.units){
+    const symbol=unitSymbol(u,paper);
+    assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
+    assert.match(pages.get(root).content,new RegExp('data-science-icon="'+symbol+'"'));
+    assert.match(pages.get(root+'study/').content,new RegExp('data-science-icon="'+symbol+'"'));
+    assert.match(pages.get(root+'quick-revision/').content,new RegExp('data-science-icon="'+symbol+'"'));
+   }
+  }
+ }
+ assert.equal(scientificSymbol('Cell membrane'),'membrane');
+ assert.equal(scientificSymbol('Immunology'),'antibody');
+ assert.equal(scientificSymbol('Biomolecules and metabolism'),'enzyme');
+ assert.equal(scientificSymbol('Electrochemistry'),'battery');
+ assert.equal(scientificSymbol('Biochemical engineering and industrial biotechnology'),'factory');
+ assert.equal(scientificSymbol('Haematology'),'blood');
+ assert.equal(scientificSymbol('System physiology – plant'),'root');
+});
+test('premium card styling respects motion and keyboard accessibility',()=>{
+ const css=readFileSync(new URL('../css/exam-directory.css',import.meta.url),'utf8');
+ assert.match(css,/font-weight:750/);
+ assert.match(css,/width:60px;height:60px/);
+ assert.match(css,/focus-visible/);
+ assert.match(css,/prefers-reduced-motion:reduce/);
 });
