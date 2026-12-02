@@ -5,16 +5,16 @@
   "totalSourceEntries": 20389,
   "completedEntries": 20389,
   "pendingEntries": 0,
-  "correctedEntries": 18429,
-  "reconstructedQuestions": 18634,
+  "correctedEntries": 18454,
+  "reconstructedQuestions": 18659,
   "preservedEntries": 495,
   "repairedEntries": 515,
-  "verifiedDistractors": 58932,
+  "verifiedDistractors": 59007,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 53742,
+  "authoredDistractors": 53817,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 745,
+  "quarantinedEntries": 720,
   "legacyExcludedPendingReview": 0,
   "workstreams": {
     "editorialReconstruction": "in_progress",
@@ -33,36 +33,36 @@
       "id": "A1",
       "total": 1638,
       "completed": 1638,
-      "quarantined": 24,
+      "quarantined": 16,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 1614,
-      "uniqueFullScopeQuestions": 1614,
+      "eligibleSourceRows": 1622,
+      "uniqueFullScopeQuestions": 1622,
       "automatedFlags": 0
     },
     {
       "id": "A2",
       "total": 200,
       "completed": 200,
-      "quarantined": 4,
+      "quarantined": 1,
       "pending": 0,
       "percentage": 100,
       "reused": 193,
-      "eligibleSourceRows": 196,
-      "uniqueFullScopeQuestions": 196,
+      "eligibleSourceRows": 199,
+      "uniqueFullScopeQuestions": 199,
       "automatedFlags": 0
     },
     {
       "id": "A3",
       "total": 589,
       "completed": 589,
-      "quarantined": 46,
+      "quarantined": 32,
       "pending": 0,
       "percentage": 100,
       "reused": 526,
-      "eligibleSourceRows": 543,
-      "uniqueFullScopeQuestions": 433,
+      "eligibleSourceRows": 557,
+      "uniqueFullScopeQuestions": 447,
       "automatedFlags": 0
     },
     {
@@ -557,7 +557,7 @@
       "to": 600,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "4392923b2850237c26cfc87b80328b6d0a5ab5e7"
+      "contentCommit": "a17c87b93a1d70d832d69aaafbdd2b2cfdd845fb"
     },
     {
       "id": "A1-0601-0700",
@@ -573,7 +573,7 @@
       "to": 800,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "7e90b04f475f66398920b014d20e6d8c857ad4fa"
+      "contentCommit": "76374b04f42a30d4b3090fad9dbc2870f62e31a3"
     },
     {
       "id": "A1-0801-0900",
@@ -613,7 +613,7 @@
       "to": 1300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "263e6659e17cf7ca63d54be07c789f1cfdc91773"
+      "contentCommit": "df6e886eff2e01086a2cb0fb3f98881ba4f82412"
     },
     {
       "id": "A1-1301-1400",
@@ -621,7 +621,7 @@
       "to": 1400,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "263e6659e17cf7ca63d54be07c789f1cfdc91773"
+      "contentCommit": "e513367682ed1122ff83f7efb10a51112a1307bd"
     },
     {
       "id": "A1-1401-1500",
@@ -637,7 +637,7 @@
       "to": 1600,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "e78bf89876b55961a61336cb558de43f767fdfff"
+      "contentCommit": "bcc2c72ce39a12521de28a3d1fd6fbf482a8dd24"
     },
     {
       "id": "A1-1601-1638",
@@ -653,7 +653,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "951adf159b841680b5eae74b608584fc8a97819d"
     },
     {
       "id": "A2-0101-0200",
@@ -661,7 +661,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "3ea9caac852ee0b08bea9826b53836ab32dc76b9"
     },
     {
       "id": "A3-0001-0100",
@@ -669,7 +669,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "f6325887940e249ec6aa89d4258252230f0ca83e"
     },
     {
       "id": "A3-0101-0200",
@@ -677,7 +677,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "5f6508789036595c5ce8a3610632829ab57d7780"
     },
     {
       "id": "A3-0201-0300",
@@ -685,7 +685,7 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "08b85f0238be53d95559e5b1daceada8a21dfe0e"
     },
     {
       "id": "A3-0301-0400",
@@ -701,7 +701,7 @@
       "to": 500,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "e86b1305caaf985bb4c136966de63dba9945c1d5"
     },
     {
       "id": "A3-0501-0589",
@@ -709,7 +709,7 @@
       "to": 589,
       "status": "validated",
       "completed": 89,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "e7101f2052fc4179f2ff0a4f413e2f96e05614fd"
     },
     {
       "id": "A4-0001-0100",
