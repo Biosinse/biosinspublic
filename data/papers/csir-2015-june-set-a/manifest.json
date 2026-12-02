@@ -1,0 +1,448 @@
+{
+  "format": "native-v2",
+  "reviewStatus": "approved",
+  "figurePolicy": "original-crops-only",
+  "nativeBlobSha": "b4f3a6058b54087426b14c62b81f184f883ca294",
+  "keySource": "https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20190715154136219lifekey_June2015.pdf#page=1",
+  "source": "Official CSIR-HRDG printed bilingual Life Sciences Booklet A (H), held 21 June 2015. English questions, printed option positions 1–4, and bounded original figures are preserved. The final key for this exact bilingual booklet is used, including attempted-only credit for Q128. Unavailable numbered positions cannot be attempted or scored.",
+  "answerKeyType": "official-source-copy",
+  "answerKey": {
+    "set-a-q001": [
+      "2"
+    ],
+    "set-a-q002": [
+      "4"
+    ],
+    "set-a-q003": [
+      "2"
+    ],
+    "set-a-q004": [
+      "4"
+    ],
+    "set-a-q005": [
+      "2"
+    ],
+    "set-a-q006": [
+      "4"
+    ],
+    "set-a-q007": [
+      "2"
+    ],
+    "set-a-q008": [
+      "1"
+    ],
+    "set-a-q009": [
+      "4"
+    ],
+    "set-a-q010": [
+      "1"
+    ],
+    "set-a-q011": [
+      "4"
+    ],
+    "set-a-q012": [
+      "2"
+    ],
+    "set-a-q013": [
+      "1"
+    ],
+    "set-a-q014": [
+      "4"
+    ],
+    "set-a-q015": [
+      "1"
+    ],
+    "set-a-q016": [
+      "4"
+    ],
+    "set-a-q017": [
+      "3"
+    ],
+    "set-a-q018": [
+      "1"
+    ],
+    "set-a-q019": [
+      "2"
+    ],
+    "set-a-q020": [
+      "3"
+    ],
+    "set-a-q021": [
+      "4"
+    ],
+    "set-a-q022": [
+      "3"
+    ],
+    "set-a-q023": [
+      "2"
+    ],
+    "set-a-q024": [
+      "4"
+    ],
+    "set-a-q025": [
+      "2"
+    ],
+    "set-a-q026": [
+      "2"
+    ],
+    "set-a-q027": [
+      "4"
+    ],
+    "set-a-q028": [
+      "4"
+    ],
+    "set-a-q029": [
+      "2"
+    ],
+    "set-a-q030": [
+      "2"
+    ],
+    "set-a-q031": [
+      "4"
+    ],
+    "set-a-q032": [
+      "3"
+    ],
+    "set-a-q033": [
+      "3"
+    ],
+    "set-a-q034": [
+      "2"
+    ],
+    "set-a-q035": [
+      "4"
+    ],
+    "set-a-q036": [
+      "1"
+    ],
+    "set-a-q037": [
+      "3"
+    ],
+    "set-a-q038": [
+      "1"
+    ],
+    "set-a-q039": [
+      "4"
+    ],
+    "set-a-q040": [
+      "1"
+    ],
+    "set-a-q041": [
+      "1"
+    ],
+    "set-a-q042": [
+      "2"
+    ],
+    "set-a-q043": [
+      "2"
+    ],
+    "set-a-q044": [
+      "1"
+    ],
+    "set-a-q045": [
+      "1"
+    ],
+    "set-a-q046": [
+      "2"
+    ],
+    "set-a-q047": [
+      "3"
+    ],
+    "set-a-q048": [
+      "2"
+    ],
+    "set-a-q049": [
+      "3"
+    ],
+    "set-a-q050": [
+      "1"
+    ],
+    "set-a-q051": [
+      "3"
+    ],
+    "set-a-q052": [
+      "2"
+    ],
+    "set-a-q053": [
+      "2"
+    ],
+    "set-a-q054": [
+      "1",
+      "3"
+    ],
+    "set-a-q055": [
+      "1",
+      "4"
+    ],
+    "set-a-q056": [
+      "1"
+    ],
+    "set-a-q057": [
+      "1",
+      "4"
+    ],
+    "set-a-q058": [
+      "3"
+    ],
+    "set-a-q059": [
+      "1"
+    ],
+    "set-a-q060": [
+      "1"
+    ],
+    "set-a-q061": [
+      "3"
+    ],
+    "set-a-q062": [
+      "2"
+    ],
+    "set-a-q063": [
+      "2"
+    ],
+    "set-a-q064": [
+      "1"
+    ],
+    "set-a-q065": [
+      "4"
+    ],
+    "set-a-q066": [
+      "3"
+    ],
+    "set-a-q067": [
+      "1"
+    ],
+    "set-a-q068": [
+      "4"
+    ],
+    "set-a-q069": [
+      "3"
+    ],
+    "set-a-q070": [
+      "4"
+    ],
+    "set-a-q071": [
+      "2"
+    ],
+    "set-a-q072": [
+      "4"
+    ],
+    "set-a-q073": [
+      "3"
+    ],
+    "set-a-q074": [
+      "3"
+    ],
+    "set-a-q075": [
+      "2"
+    ],
+    "set-a-q076": [
+      "1"
+    ],
+    "set-a-q077": [
+      "2"
+    ],
+    "set-a-q078": [
+      "2"
+    ],
+    "set-a-q079": [
+      "3"
+    ],
+    "set-a-q080": [
+      "2"
+    ],
+    "set-a-q081": [
+      "4"
+    ],
+    "set-a-q082": [
+      "1"
+    ],
+    "set-a-q083": [
+      "2"
+    ],
+    "set-a-q084": [
+      "3"
+    ],
+    "set-a-q085": [
+      "4"
+    ],
+    "set-a-q086": [
+      "3"
+    ],
+    "set-a-q087": "excluded",
+    "set-a-q088": [
+      "4"
+    ],
+    "set-a-q089": [
+      "2"
+    ],
+    "set-a-q090": [
+      "2"
+    ],
+    "set-a-q091": [
+      "2"
+    ],
+    "set-a-q092": [
+      "2"
+    ],
+    "set-a-q093": [
+      "4"
+    ],
+    "set-a-q094": [
+      "3"
+    ],
+    "set-a-q095": [
+      "1"
+    ],
+    "set-a-q096": [
+      "2"
+    ],
+    "set-a-q097": [
+      "3"
+    ],
+    "set-a-q098": [
+      "1"
+    ],
+    "set-a-q099": [
+      "4"
+    ],
+    "set-a-q100": [
+      "4"
+    ],
+    "set-a-q101": [
+      "2"
+    ],
+    "set-a-q102": [
+      "3"
+    ],
+    "set-a-q103": [
+      "3"
+    ],
+    "set-a-q104": [
+      "3"
+    ],
+    "set-a-q105": [
+      "4"
+    ],
+    "set-a-q106": [
+      "3"
+    ],
+    "set-a-q107": [
+      "3"
+    ],
+    "set-a-q108": [
+      "1"
+    ],
+    "set-a-q109": [
+      "3"
+    ],
+    "set-a-q110": [
+      "1"
+    ],
+    "set-a-q111": [
+      "4"
+    ],
+    "set-a-q112": [
+      "4"
+    ],
+    "set-a-q113": [
+      "4"
+    ],
+    "set-a-q114": [
+      "2"
+    ],
+    "set-a-q115": [
+      "1"
+    ],
+    "set-a-q116": [
+      "1"
+    ],
+    "set-a-q117": [
+      "1"
+    ],
+    "set-a-q118": [
+      "3"
+    ],
+    "set-a-q119": [
+      "1"
+    ],
+    "set-a-q120": [
+      "1"
+    ],
+    "set-a-q121": [
+      "4"
+    ],
+    "set-a-q122": [
+      "1"
+    ],
+    "set-a-q123": [
+      "1"
+    ],
+    "set-a-q124": [
+      "1"
+    ],
+    "set-a-q125": [
+      "3"
+    ],
+    "set-a-q126": [
+      "2"
+    ],
+    "set-a-q127": [
+      "1"
+    ],
+    "set-a-q128": "dropped",
+    "set-a-q129": [
+      "1"
+    ],
+    "set-a-q130": [
+      "3"
+    ],
+    "set-a-q131": [
+      "3"
+    ],
+    "set-a-q132": [
+      "3"
+    ],
+    "set-a-q133": [
+      "1"
+    ],
+    "set-a-q134": [
+      "3"
+    ],
+    "set-a-q135": [
+      "4"
+    ],
+    "set-a-q136": "excluded",
+    "set-a-q137": [
+      "2"
+    ],
+    "set-a-q138": [
+      "3"
+    ],
+    "set-a-q139": [
+      "2"
+    ],
+    "set-a-q140": [
+      "3"
+    ],
+    "set-a-q141": [
+      "3"
+    ],
+    "set-a-q142": [
+      "1"
+    ],
+    "set-a-q143": [
+      "4"
+    ],
+    "set-a-q144": [
+      "4"
+    ],
+    "set-a-q145": [
+      "2"
+    ]
+  },
+  "answerNotes": {
+    "set-a-q128": "CSIR-HRDG awarded full marks to candidates who attempted this question.",
+    "set-a-q087": "Question not available for attempts or scoring.",
+    "set-a-q136": "Question not available for attempts or scoring."
+  }
+}
