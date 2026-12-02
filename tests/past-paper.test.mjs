@@ -69,7 +69,7 @@ test('historical booklet variants and regional paper routes are catalogued witho
  for(const y of [2015,2016,2017,2018,2019])for(const cycle of (y===2019?['june']:['june','december']))for(const code of ['a','b','c']){
   const path=root+y+'/'+cycle+'/set-'+code+'/';
   assert.ok(map.has(path),path);
-  if(code==='a'&&(y===2019&&cycle==='june'||y===2018&&cycle==='december')){
+  if((code==='a'&&y===2019&&cycle==='june')||(['a','b'].includes(code)&&y===2018&&cycle==='december')){
    assert.ok(map.has(path+'attend/'));assert.ok(map.has(path+'view/'));
   }else{
    assert.match(map.get(path).content,/Awaiting original paper import/);assert.ok(!map.has(path+'attend/'));
