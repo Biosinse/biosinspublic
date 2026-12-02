@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 3027,
-  "pendingEntries": 17362,
-  "correctedEntries": 2049,
-  "reconstructedQuestions": 2645,
+  "completedEntries": 3127,
+  "pendingEntries": 17262,
+  "correctedEntries": 2146,
+  "reconstructedQuestions": 2743,
   "preservedEntries": 172,
   "repairedEntries": 123,
-  "verifiedDistractors": 8820,
-  "reusedEntries": 719,
-  "reusedDistractorMappings": 2157,
-  "authoredDistractors": 5778,
+  "verifiedDistractors": 9114,
+  "reusedEntries": 720,
+  "reusedDistractorMappings": 2160,
+  "authoredDistractors": 6069,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 87,
-  "legacyExcludedPendingReview": 1034,
+  "quarantinedEntries": 89,
+  "legacyExcludedPendingReview": 1033,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -80,14 +80,14 @@
     {
       "id": "B1",
       "total": 1580,
-      "completed": 300,
-      "quarantined": 8,
-      "pending": 1280,
-      "percentage": 18.99,
-      "reused": 0,
-      "eligibleSourceRows": 1553,
-      "uniqueFullScopeQuestions": 1553,
-      "automatedFlags": 296
+      "completed": 400,
+      "quarantined": 10,
+      "pending": 1180,
+      "percentage": 25.32,
+      "reused": 1,
+      "eligibleSourceRows": 1552,
+      "uniqueFullScopeQuestions": 1551,
+      "automatedFlags": 276
     },
     {
       "id": "B2",
@@ -757,14 +757,14 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "847ea95386b617d482b6ebb6c58ab7ec027b724a"
     },
     {
       "id": "B1-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "B1-0201-0300",
-  "nextPendingBatch": "B1-0301-0400"
+  "lastCompletedCheckpoint": "B1-0301-0400",
+  "nextPendingBatch": "B1-0401-0500"
 }

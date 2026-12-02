@@ -68,9 +68,12 @@ export async function compileEnglishBank() {
         const refLeaf = bank.leaves.find(candidate => candidate.id === refId);
         const refRow = refLeaf?.rows[Number(refPos) - 1];
         const prior = bank.reviews[refId]?.[refPos];
-        if (!leaf.kind.startsWith('ows') || !refLeaf?.kind.startsWith('ows') || !refRow || !prior || prior.quarantine ||
-            senseNorm(row[6]) !== senseNorm(refRow[6]) || senseNorm(row[6]) !== senseNorm(prior.answer)) {
-          throw new Error('Reuse must reference an earlier reviewed matching OWS headword: ' + where);
+        const ows = leaf.kind.startsWith('ows') && refLeaf?.kind.startsWith('ows');
+        const idiom = leaf.kind.startsWith('idiom') && refLeaf?.kind.startsWith('idiom');
+        if (!refRow || !prior || prior.quarantine || !(ows || idiom) ||
+            (ows && (senseNorm(row[6]) !== senseNorm(refRow[6]) || senseNorm(row[6]) !== senseNorm(prior.answer))) ||
+            (idiom && senseNorm(row[6]) !== senseNorm(prior.stem))) {
+          throw new Error('Reuse must match the reviewed expression and task: ' + where);
         }
         if (basis === 'exact' && senseNorm(row[7]) !== senseNorm(refRow[7])) throw new Error('Exact reuse definition mismatch: ' + where);
         reviewed[pos] = { ...prior, reusedFrom: refId + ':' + refPos, reuseBasis: basis };
