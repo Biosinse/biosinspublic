@@ -741,7 +741,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "bf3a205c1ea7fddd4b688e858ea761570293e9c5"
     },
     {
       "id": "B1-0101-0200",

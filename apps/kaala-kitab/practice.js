@@ -120,8 +120,8 @@ function usablePool(leaf,rows){
   if(isPracticeKind(leaf.kind)||leaf.kind==='spell'||leaf.kind==='spell_exam'||canRecall(leaf)) return rows;
   const candidateRows=state.studiedOnly?rows:leaf.rows.filter(r=>rowEligible(leaf,r));
   const distinct=new Set(candidateRows.map(r=>norm(canonicalAnswer(leaf,r))));
-  if(distinct.size<4)return [];
-  return rows.filter(r=>{const al=alternativesSet(leaf,r);let n=0;for(const x of distinct){if(!al.has(x)&&++n>=3)return true;}return false;});
+  if(distinct.size<4)return rows.filter(row=>reviewFor(leaf,row));
+  return rows.filter(r=>{if(reviewFor(leaf,r))return true;const al=alternativesSet(leaf,r);let n=0;for(const x of distinct){if(!al.has(x)&&++n>=3)return true;}return false;});
 }
 
 function filteredPool(leaf, mode){
@@ -508,7 +508,6 @@ async function startTest(isReplay){
   else { built=buildQuestions(); }
   if(!built.questions.length){ alert('No questions could be built: '+(built.warnings.join(' ')||'Empty scope.')); return; }
   if(built.questions.length!==built.requested){alert('The requested question count could not be generated. Adjust the range or count.');return;}
-  if(built.warnings.length) { const msg='Warnings:\n'+built.warnings.join('\n')+'\n\nStart anyway?'; if(!confirm(msg)) return; }
   if(!await allowNewAttempt())return;
   const now=new Date(); const durationSec=built.questions.length*20;
   const att={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:state.mode, order:isReplay?'source':state.order, studiedOnly:state.studiedOnly, scope:{leafIds:[...state.selected], perLeaf:JSON.parse(JSON.stringify(state.perLeaf)), requested:built.requested, capacity:built.total, allocation:built.allocation.map(a=>({leafId:a.leaf.id, count:a.count, take:a.take}))}, seed:built.seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:built.questions, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:null };

@@ -58,7 +58,8 @@ def lifecycle(browser, width, height):
     page.locator('[data-toggle-cfg="A1"]').click()
     page.locator('[data-range="301,500"]').click()
     choose(page,"countMode","all")
-    assert page.locator(".summary-metrics dd").all_inner_texts() == ["200","200","01:06:40"]
+    # Two quarantined source positions (468 and 485) fall in this inclusive range.
+    expect(page.locator(".summary-metrics dd")).to_have_text(["198","198","01:06:00"])
     no_overflow(page)
     choose(page,"mode","original")
     choose(page,"mode","drills")
@@ -137,6 +138,7 @@ def every_subsection(browser):
     """Use a fresh browser profile per subsection and drive the real test builder."""
     leaves=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())["leaves"]
     for leaf in leaves:
+        print("Checking subsection",leaf["id"],flush=True)
         ctx=browser.new_context(viewport={"width":390,"height":844})
         ctx.route("https://practice.test/**",serve)
         page=open_page(ctx)
