@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 19971,
-  "pendingEntries": 418,
-  "correctedEntries": 18028,
-  "reconstructedQuestions": 18233,
+  "completedEntries": 20389,
+  "pendingEntries": 0,
+  "correctedEntries": 18429,
+  "reconstructedQuestions": 18634,
   "preservedEntries": 495,
   "repairedEntries": 515,
-  "verifiedDistractors": 57729,
+  "verifiedDistractors": 58932,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 52539,
+  "authoredDistractors": 53742,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 728,
-  "legacyExcludedPendingReview": 2,
+  "quarantinedEntries": 745,
+  "legacyExcludedPendingReview": 0,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -464,14 +464,14 @@
     {
       "id": "F-xiv",
       "total": 418,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 418,
-      "percentage": 0,
+      "completed": 418,
+      "quarantined": 17,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 416,
-      "uniqueFullScopeQuestions": 416,
-      "automatedFlags": 2
+      "eligibleSourceRows": 401,
+      "uniqueFullScopeQuestions": 401,
+      "automatedFlags": 0
     },
     {
       "id": "F-xv",
@@ -2179,40 +2179,40 @@
       "id": "F-xiv-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "F-xiv-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "F-xiv-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "F-xiv-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "F-xiv-0401-0418",
       "from": 401,
       "to": 418,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 18,
       "contentCommit": null
     },
     {
@@ -2273,5 +2273,5 @@
     }
   ],
   "lastCompletedCheckpoint": "G-0301-0309",
-  "nextPendingBatch": "F-xiv-0001-0100"
+  "nextPendingBatch": null
 }
