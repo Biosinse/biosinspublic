@@ -1412,9 +1412,7 @@
         "3",
         "4"
       ],
-      "correctSourceOptionIds": [
-        "2"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 95,
@@ -1877,9 +1875,7 @@
         "3",
         "4"
       ],
-      "correctSourceOptionIds": [
-        "4"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 126,

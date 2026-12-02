@@ -37,11 +37,8 @@ test('December 2018 Booklet A preserves all 145 native questions, original diagr
  }
  const pages=new Map(makePages().map(p=>[p.path,p]));
  assert.ok(pages.has(root+'attend/'));
- for(const set of ['set-c']){
-  const other=root.replace('set-a',set);
-  assert.match(pages.get(other).content,/Awaiting original paper import/);
-  assert.ok(!pages.has(other+'attend/'));
- }
+ const c=root.replace('set-a','set-c');
+ assert.ok(pages.has(c+'attend/'));assert.ok(pages.has(c+'view/'));
  const html=pages.get(root+'view/').content;
  assert.equal((html.match(/data-question-number="/g)||[]).length,145);
  assert.equal((html.match(/\/assets\/papers\/csir-2018-december-set-a\/figure-[^"]+\.png/g)||[]).length,paths.size);
