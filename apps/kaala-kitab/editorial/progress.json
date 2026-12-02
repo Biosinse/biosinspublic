@@ -1653,7 +1653,7 @@
       "to": 3600,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "7e942fdce8f4cc5b02da1bd5147254eb3a1ce912"
     },
     {
       "id": "D1-3601-3700",
@@ -1661,7 +1661,7 @@
       "to": 3700,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "7e942fdce8f4cc5b02da1bd5147254eb3a1ce912"
     },
     {
       "id": "D1-3701-3749",
