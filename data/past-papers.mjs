@@ -1,3 +1,4 @@
+import {editorialOptions,editorialNotes} from './papers/csir-2026/editorial-solutions.mjs';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 const base=new URL('./papers/csir-2026/',import.meta.url);
@@ -13,7 +14,9 @@ export const csir2026={
  schemeSource:'https://csirhrdg.res.in/Home/Index/1/InPage/37/26',
  parts:[{id:'A',name:'General Aptitude',count:20,limit:15,positive:2,negative:0.5},{id:'B',name:'Life Sciences',count:50,limit:35,positive:2,negative:0.5},{id:'C',name:'Analytical Life Sciences',count:75,limit:25,positive:4,negative:1}],
  // Use a verified map of question ID → correct option ID(s), or "dropped", when supplied.
- answerKey:null,
+ answerKey:Object.fromEntries(imported.map(q=>{const choice=editorialOptions[q.n-1];if(choice===undefined)throw Error('Missing editorial answer '+q.n);return [q.id,choice===null?'excluded':(Array.isArray(choice)?choice:[choice]).map(n=>q.options[n-1])];})),
+ answerKeyType:'biosins-independent',
+ answerNotes:Object.fromEntries(imported.filter(q=>editorialNotes[q.n]).map(q=>[q.id,editorialNotes[q.n]])),
  questions:imported.map(({n,id,part,options,width,height})=>({n,id,part,options,width,height,image:prefix+String(n).padStart(3,'0')+'.jpg'}))
 };
 export function originalPaper(exam,paper,year){return exam==='csir-net'&&paper==='life-sciences'&&year===2026?csir2026:null;}
@@ -28,7 +31,7 @@ export function validatePaper(paper){
  }
  for(const p of paper.parts){if(paper.questions.filter(q=>q.part===p.id).length!==p.count)throw Error('Incorrect part count');}
  if(paper.parts.reduce((s,p)=>s+p.limit*p.positive,0)!==paper.maxMarks)throw Error('Incorrect maximum marks');
- if(paper.answerKey)for(const q of paper.questions){const key=paper.answerKey[q.id];if(key!=='dropped'&&(!Array.isArray(key)||!key.length||!key.every(x=>q.options.includes(x))))throw Error('Missing or invalid key: '+q.id);}
+ if(paper.answerKey)for(const q of paper.questions){const key=paper.answerKey[q.id];if(key!=='dropped'&&key!=='excluded'&&(!Array.isArray(key)||!key.length||!key.every(x=>q.options.includes(x))))throw Error('Missing or invalid key: '+q.id);}
  return true;
 }
 validatePaper(csir2026);
