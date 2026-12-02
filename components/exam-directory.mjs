@@ -54,7 +54,9 @@ const lsCycles=y=>lsHistorical[y]||['december','june'].map((m,i)=>{
  if(y===2013&&m==='december')return lsCycle(m,label,date,[{slug:'paper',label:'Main examination · printed paper',status:'pending',kind:'printed'},{slug:'guwahati',label:'Guwahati · additional paper',date:'Guwahati examination date to verify',status:'pending',kind:'regional'}]);
  return lsCycle(m,label,date,[{slug:'paper',label:'Printed paper · booklet codes to verify',status:'pending',kind:'printed'}]);
 });
-const lsYearGrid=url=>grid(lsYears.map(y=>card(url+y+'/',String(y),y===2026?'Original paper available':'Historical archive',lsCycles(y).map(c=>c.label).join(' · ')+(y===2022?' · merged December cycle linked':'') ,'calendar')));
+const lsImported=(year,cycle,entry)=>originalPaper('csir-net','life-sciences',year,cycle,entry);
+const lsEntries=y=>lsCycles(y).map(c=>({...c,entries:c.entries.map(x=>({...x,status:lsImported(y,c.slug,x.slug)?'ready':x.status==='scheduled'?'scheduled':'pending'}))}));
+const lsYearGrid=url=>grid(lsYears.map(y=>{const cycles=lsEntries(y);return card(url+y+'/',String(y),cycles.some(c=>c.entries.some(x=>x.status==='ready'))?'Original paper available':'Historical archive',cycles.map(c=>c.label).join(' · ')+(y===2022?' · merged December cycle linked':'') ,'calendar');}));
 const lsNotice='<div class="directory-notice"><strong>Session and shift archive</strong><p>Years follow the official examination cycle, not the calendar date on which the exam took place. Distinct shifts, merged cycles and regional re-examinations are listed separately. Printed booklet codes A, B and C are variants of an examination, not additional shifts. Additional booklet codes require source verification. Pending entries are not yet playable; no duplicate or invented papers are created.</p></div>';
 
 export function directoryLanding(){return groups.map(([key,label])=>'<section class="directory-group"><h2>'+escape(label)+'</h2>'+grid(examDirectory.filter(e=>e.group===key).map(e=>card(e.existing||root(e),e.name,e.cycle||'Exam pathway',e.papers.length+' subject or paper pathways',examSymbol(e.slug))))+'</section>').join('');}
@@ -81,7 +83,7 @@ for(const e of examDirectory){
  if(lsArchive(e,p)){
  add(archive,p.name+' · Previous Year Papers','Browse by examination year, cycle, date and shift.',[...pc,['Previous Year Papers']],lsNotice+lsYearGrid(archive)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
  for(const y of lsYears){
- const yr=archive+y+'/',yc=[...pc,['Previous Year Papers',archive],[String(y),yr]],cycles=lsCycles(y);
+ const yr=archive+y+'/',yc=[...pc,['Previous Year Papers',archive],[String(y),yr]],cycles=lsEntries(y);
  add(yr,p.name+' · '+y,'Choose the official examination cycle.',[...pc,['Previous Year Papers',archive],[String(y)]],lsNotice+grid(cycles.map(c=>card(yr+c.slug+'/',c.label,c.entries.some(x=>x.status==='ready')?'Original paper available':c.entries.every(x=>x.status==='scheduled')?'Upcoming examination':'Archive cycle',c.date+' · '+c.entries.length+' paper entr'+(c.entries.length===1?'y':'ies')+(c.entries.some(x=>x.status==='ready')?' · Attend Mock or View Paper':''),'calendar')))+(y===2022?'<h2 class="directory-heading">Merged examination cycle</h2>'+grid([card(archive+'2023/december-2022-june-2023/','December 2022 – June 2023','Merged cycle','6 June 2023 · Shift 1 and Shift 2','calendar')]):''));
  for(const c of cycles){
  const cr=yr+c.slug+'/',cc=[...yc,[c.label,cr]];
