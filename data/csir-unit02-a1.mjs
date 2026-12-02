@@ -554,13 +554,6 @@ export const cellWallTables = [
   },
   {
     "title": "Primary and secondary plant cell walls",
-    "figure": [
-      "Structure and composition of the primary and secondary cell wall of plants.jpg",
-      "Christophe Loix, Michiel Huybrechts, Jaco Vangronsveld, Marijke Gielen, Els Keunen and Ann Cuypers (2017)",
-      "CC BY 4.0",
-      "https://creativecommons.org/licenses/by/4.0/",
-      "Published cross-section contrasting primary and secondary walls and their polymer architecture."
-    ],
     "headers": [
       "Component / region",
       "Composition",
@@ -570,69 +563,69 @@ export const cellWallTables = [
     "rows": [
       [
         "Middle lamella",
-        "Pectin-rich material between adjacent primary walls",
-        "Cell–cell adhesion; calcium crosslinking of pectins",
-        "Not a plasma membrane."
+        "It is rich in pectic polysaccharides, which can form ionic associations with calcium.",
+        "It lies between the adjacent primary walls and helps neighboring cells adhere.",
+        "The middle lamella is the shared interface between the walls, not a membrane enclosing either cell."
       ],
       [
         "Primary wall",
-        "Cellulose, matrix polysaccharides and pectins; proteins",
-        "Extensible wall formed during cell growth",
-        "Growing cells retain wall while expanding."
+        "Cellulose microfibrils are embedded in a hydrated matrix of hemicelluloses, pectins and wall proteins.",
+        "The primary wall forms as a cell grows and can extend without losing its structural role.",
+        "An extending cell need not lose its wall. The primary wall combines mechanical support with extensibility."
       ],
       [
         "Secondary wall",
-        "Cellulose and hemicellulose; often lignin",
-        "Deposited inward of primary wall after or during cessation of expansion",
-        "Not every secondary wall is equally lignified."
+        "It often contains abundant cellulose and hemicelluloses; many, but not all, secondary walls are lignified.",
+        "It is deposited on the inner side of the primary wall, generally as expansion slows or ceases.",
+        "Inward means nearer the plasma membrane, not between two cells. A secondary wall adds layers; it does not replace the primary wall."
       ],
       [
         "Cellulose",
-        "β(1→4)-glucan chains assembled into microfibrils",
-        "Tensile reinforcement; cellulose synthase complexes at plasma membrane",
-        "Not α-glucan starch."
+        "Chains of β(1→4)-linked glucose associate into load-bearing microfibrils.",
+        "The microfibrils reinforce both primary and many secondary walls and resist tensile stress.",
+        "Cellulose and starch both contain glucose, but starch has α linkages rather than cellulose’s β(1→4) linkage."
       ],
       [
         "Hemicelluloses",
-        "Xyloglucans, xylans, mannans and related glycans",
-        "Interact with cellulose and matrix",
-        "Composition differs across cell types and plant lineages."
+        "These include xylans, xyloglucans, mannans and other polysaccharides, depending on wall type.",
+        "They interact with the cellulose-rich framework and contribute to matrix mechanical properties.",
+        "Hemicellulose is a family of wall polysaccharides, not one polymer with a universal monomer or function."
       ],
       [
         "Pectins",
-        "Galacturonic acid-rich polysaccharides; RG-I, RG-II, homogalacturonan",
-        "Hydration, porosity and adhesion",
-        "Boron crosslinks RG-II; calcium can crosslink de-esterified homogalacturonan."
+        "Pectins are rich in galacturonic acid and include homogalacturonan and rhamnogalacturonans.",
+        "Their hydrated matrix contributes to porosity and adhesion, especially in primary walls and the middle lamella.",
+        "Calcium can bridge suitable homogalacturonan regions; borate cross-links rhamnogalacturonan II (RG-II). These examples are not interchangeable."
       ],
       [
         "Lignin",
-        "Phenylpropanoid-derived phenolic polymer",
-        "Mechanical stiffness and reduced permeability in many secondary walls",
-        "Not a carbohydrate."
+        "Lignin is a phenolic polymer rather than a polysaccharide.",
+        "It reinforces many secondary walls and contributes to the stiffness of water-conducting or supporting tissues.",
+        "Lignification is not universal across secondary walls. Do not confuse phenolic reinforcement with cellulose microfibrils."
       ],
       [
         "Expansins",
-        "Wall-loosening proteins",
-        "Promote wall creep without directly hydrolyzing polysaccharide",
-        "Acid-growth model links apoplastic pH to expansion."
+        "Expansins are wall-loosening proteins associated with extensible primary walls.",
+        "They can increase wall creep, or gradual extension under load, in an appropriate wall environment.",
+        "Wall loosening need not mean direct hydrolysis of polysaccharides. Expansins are not cellulose-degrading enzymes."
       ],
       [
         "Cortical microtubules",
-        "Cytoskeletal tracks near plasma membrane",
-        "Can guide cellulose synthase trajectories",
-        "Perturbation can alter microfibril orientation and anisotropic expansion."
+        "These cytoskeletal polymers lie on the cytoplasmic side near the plasma membrane.",
+        "They can influence the paths of cellulose synthase complexes and thereby the direction of new microfibrils.",
+        "Microtubules do not become cellulose. They help relate wall architecture to direction-dependent growth."
       ],
       [
         "Plasmodesmata",
-        "Membrane-lined channels traversing wall",
-        "Symplastic communication; callose regulates aperture",
-        "Wall itself does not form an open cytoplasmic continuum."
+        "Plasmodesmata are membrane-lined channels through walls separating neighboring plant cells.",
+        "They provide routes for movement through the symplast, the interconnected cytoplasm of plant tissue.",
+        "The wall itself is not a cytoplasmic continuum. The connection is through discrete channels traversing it."
       ]
     ],
     "pyq": [
       [
         "June 2020 · Shift 1 · Part B · Q43",
-        "Boron associates with wall polysaccharides; modern structural example is RG-II borate crosslinks.",
+        "Boron associates with wall polysaccharides; a structural example is an RG-II borate cross-link.",
         "csir-2020-june-shift-1"
       ],
       [
@@ -641,7 +634,17 @@ export const cellWallTables = [
         "csir-2023-december-shift-1"
       ]
     ],
-    "takeaway": "Cellulose supplies tensile strength; pectin contributes adhesion and hydration; lignin is phenolic reinforcement."
+    "takeaway": "Follow the layers from the shared middle lamella toward each cell: primary wall, then any secondary wall, then the plasma membrane. Composition helps explain why the layers have different mechanical roles.",
+    "reading": [
+      [
+        "Plant primary-wall composition and structural roles",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7256069/"
+      ],
+      [
+        "Comparative cell walls and the middle lamella",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223506/"
+      ]
+    ]
   },
   {
     "title": "Protoplasts, spheroplasts, L-forms and wall-less cells",
