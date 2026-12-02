@@ -568,6 +568,15 @@ function resumeActive(){ if(document.visibilityState==='visible' && state.curren
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden'){pauseActive(); if(state.current?.status==='in-progress')saveInProgress(state.current);} else resumeActive(); });
 window.addEventListener('pagehide',()=>{pauseActive();if(state.current?.status==='in-progress')saveInProgress(state.current);});
 function timeLeftSec(att){ return Math.max(0, Math.ceil((new Date(att.deadline).getTime()-Date.now())/1000)); }
+function updateTimerAppearance(att){
+  const left=timeLeftSec(att),t=document.getElementById('timerEl'),clock=t?.closest('.exam-clock');
+  if(t)t.textContent=fmtClock(left);
+  if(clock){
+    clock.classList.toggle('time-warning',left<=Math.min(60,Math.ceil(att.durationSec*.25)));
+    clock.classList.toggle('time-critical',left<=Math.min(15,Math.ceil(att.durationSec*.1)));
+  }
+  return left;
+}
 async function renderExam(){
   const el=document.getElementById('view-exam');
   if(state.current?.status!=='in-progress'){ const prog=await loadInProgress(); if(location.hash!=='#/exam')return; if(prog?.status==='in-progress'){state.current=prog;recallState={};} else {state.current=null;location.hash='#/builder';return;} }
@@ -583,7 +592,8 @@ async function renderExam(){
   document.getElementById('saveExitBtn').addEventListener('click',()=>{ if(attemptAction)return;pauseActive();stopTimer();location.hash='#/builder'; });
   document.getElementById('cancelFinish').addEventListener('click',()=>{ document.getElementById('finishModal').close(); });
   document.getElementById('confirmFinish').addEventListener('click',async()=>{ document.getElementById('finishModal').close(); await submitAttempt(); });
-  examTimer=setInterval(()=>{ const t=document.getElementById('timerEl'); if(t) t.textContent=fmtClock(timeLeftSec(state.current)); if(timeLeftSec(state.current)<=0){ submitAttempt(); } },500);
+  updateTimerAppearance(att);
+  examTimer=setInterval(()=>{ if(state.current&&updateTimerAppearance(state.current)<=0)submitAttempt(); },500);
   // mark visited for current
   const q=att.questions[att.currentIndex]; if(q) att.answers[q.qid].visited=true;
   resumeActive(); renderQuestion(); renderPalette(); updateProgress();
@@ -706,6 +716,30 @@ function repeatedMistakes(att,history){
   }
   return new Set(att.questions.filter(q=>outcomeFor(att,q)==='wrong' && earlier.has(mistakeKey(q))).map(q=>q.qid));
 }
+function motionAllowed(){return !window.matchMedia('(prefers-reduced-motion: reduce)').matches;}
+function animateResultCounters(root){
+  if(!motionAllowed())return;
+  for(const node of root.querySelectorAll('.kpi .big')){
+    const final=node.textContent,match=final.match(/^(-?\d+(?:\.\d+)?)(.*)$/);
+    if(!match)continue;
+    const target=Number(match[1]),suffix=match[2],digits=match[1].includes('.')?match[1].split('.')[1].length:0;
+    const visual=document.createElement('span');visual.setAttribute('aria-hidden','true');
+    node.setAttribute('aria-label',final);node.replaceChildren(visual);
+    const start=performance.now();
+    function step(now){
+      if(!visual.isConnected)return;
+      const f=Math.min(1,(now-start)/420);
+      visual.textContent=f===1?final:(target*(1-Math.pow(1-f,3))).toFixed(digits)+suffix;
+      if(f<1&&motionAllowed())requestAnimationFrame(step);else visual.textContent=final;
+    }
+    visual.textContent=final;requestAnimationFrame(step);
+  }
+}
+function showLoading(view){
+  const el=document.getElementById('view-'+view);
+  if(!el)return;
+  el.innerHTML='<p class="muted loading-status" role="status">Loading saved results…</p><div class="loading-skeleton" aria-hidden="true"><span></span><span></span><span></span></div>';
+}
 async function renderResults(id){
   const el=document.getElementById('view-results'); const att=await getAttempt(id);
   if(!att){ el.innerHTML='<p class="muted">Result not found.</p>'; return; }
@@ -714,7 +748,7 @@ async function renderResults(id){
   const s=scoreAttempt(att);
   const fmtPct=v=>v==null?' \u2014 ':v.toFixed(1)+'%';
   const fmtSec=v=>v==null?' \u2014 ':v.toFixed(1)+' sec';
-  el.innerHTML='<h2>Test analysis</h2><p class="muted">'+new Date(att.submittedAt||att.createdAt).toLocaleString()+' \u2022 '+esc(att.mode)+letterSuffix(att.scope)+' \u2022 '+att.questions.length+' questions · '+(att.saved===false?'Not saved — download a backup':'Saved on this device')+'</p>'+
+  el.innerHTML='<h2>Test analysis</h2><p class="muted">'+new Date(att.submittedAt||att.createdAt).toLocaleString()+' \u2022 '+esc(att.mode)+letterSuffix(att.scope)+' \u2022 '+att.questions.length+' questions · '+(att.saved===false?'Not saved — download a backup':'<span class="saved-indicator">'+studioIcon('submit')+' Saved on this device</span>')+'</p>'+
   '<div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div><div class="muted">Penalty: '+(s.wrong*0.5).toFixed(1)+' marks</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div><div class="muted">Attempted '+s.attempted+' of '+s.total+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+fmtPct(s.accuracy)+'</div><div class="muted">n = '+s.attempted+' attempted</div></div><div class="card"><div class="muted">Attempt rate</div><div class="big">'+fmtPct(s.coverage)+'</div><div class="muted">Total elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+fmtSec(s.avgActive)+'</div></div></div>'+
   '<div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print"><button class="btn" id="printBtn" type="button">Print / Save as PDF</button><button class="btn secondary" id="dlBtn" type="button">Download backup (JSON)</button><button class="btn secondary" id="retryWrongBtn" type="button">Retry mistakes ('+s.wrong+')</button><button class="btn secondary" id="retrySkipBtn" type="button">Retry skipped ('+s.skipped+')</button><a class="btn secondary" href="#/builder">New mock</a><a class="btn secondary" href="#/myresults">Test history</a></div>'+
   '<div id="chartsWrap"></div><div id="subTableWrap"></div><div id="reviewWrap"></div>';
@@ -722,7 +756,7 @@ async function renderResults(id){
   document.getElementById('dlBtn').addEventListener('click',()=>{ downloadBackup(att); });
   document.getElementById('retryWrongBtn').addEventListener('click',()=>{ retryAttempt(att,'wrong'); });
   document.getElementById('retrySkipBtn').addEventListener('click',()=>{ retryAttempt(att,'skipped'); });
-  renderCharts(att,s); renderSubTable(att,s); renderReview(att,s);
+  renderCharts(att,s); renderSubTable(att,s); renderReview(att,s); animateResultCounters(el);
 }
 function downloadBackup(att){
   const blob=new Blob([JSON.stringify(att,null,2)],{type:'application/json'}); const url=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download='biosins-vocabulary-result-'+att.id+'.json'; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
@@ -735,7 +769,7 @@ function renderCharts(att,s){
  const groups=groupByLeaf(att), colors={correct:'#23845b',wrong:'#c84b4b',skipped:'#bdc7d5'};
  const p=(n)=>s.total?100*n/s.total:0;
  const counts=[['correct','Correct',s.correct],['wrong','Incorrect',s.wrong],['skipped','Skipped',s.skipped]];
- const go=(filter,sub=null,idx=null)=>{state.resultsFilter=filter;state.resultsSub=sub;renderReview(att,s,idx);document.getElementById('reviewWrap').scrollIntoView({block:'start',behavior:'smooth'});};
+ const go=(filter,sub=null,idx=null)=>{state.resultsFilter=filter;state.resultsSub=sub;renderReview(att,s,idx);document.getElementById('reviewWrap').scrollIntoView({block:'start',behavior:motionAllowed()?'smooth':'auto'});};
  const stacked=groups.map(g=>{const n={correct:0,wrong:0,skipped:0};for(const q of g.qs)n[outcomeFor(att,q)]++;return '<div style="margin:14px 0"><div class="small"><strong>'+esc(g.leafTitle)+'</strong></div><div class="bar" style="margin:7px 0">'+Object.keys(n).map(k=>n[k]?'<button type="button" style="width:'+100*n[k]/g.qs.length+'%;background:'+colors[k]+'" data-segment="'+k+'" data-sub="'+esc(g.leafId)+'" aria-label="'+k+' '+n[k]+'" title="'+k+' '+n[k]+'"></button>':'').join('')+'</div><div class="muted">'+n.correct+' correct · '+n.wrong+' incorrect · '+n.skipped+' skipped</div></div>';}).join('');
  const maxPace=Math.max(40,...att.questions.map(q=>(att.answers[q.qid].activeMs||0)/1000));
  const pace=att.questions.map((q,i)=>{const sec=(att.answers[q.qid].activeMs||0)/1000,o=outcomeFor(att,q);return '<button type="button" class="pbar '+o+'" style="background:'+colors[o]+';height:'+Math.max(4,sec/maxPace*130)+'px" data-pace="'+i+'" title="Q'+(i+1)+' · '+sec.toFixed(1)+' s · '+o+'" aria-label="Question '+(i+1)+', '+sec.toFixed(1)+' seconds, '+o+'"></button>';}).join('');
@@ -942,7 +976,10 @@ function renderImport(){
 }
 // ---------- Router / init ----------
 function showView(name){
-  for(const v of ['builder','exam','results','myresults','import','print']) document.getElementById('view-'+v).classList.toggle('hidden', v!==name);
+  for(const v of ['builder','exam','results','myresults','import','print']){
+    const el=document.getElementById('view-'+v);
+    el.classList.toggle('hidden',v!==name);el.classList.toggle('studio-enter',v===name&&['builder','results','myresults'].includes(name));
+  }
   document.querySelectorAll('#mainnav a').forEach(a=>{ a.classList.toggle('active', a.dataset.nav===name || (name==='results'&&a.dataset.nav==='myresults') || (name==='print'&&a.dataset.nav==='myresults')); });
 }
 async function resumeSavedTest(){
@@ -970,12 +1007,30 @@ async function route(){
   await updateResumeBtn();
   if(version!==routeVersion||h!==(location.hash||'#/builder'))return;
   if(h==='#/exam'){ showView('exam'); await renderExam(); }
-  else if(h.startsWith('#/results/')){ showView('results'); await renderResults(h.split('/')[2]); }
+  else if(h.startsWith('#/results/')){ showView('results'); showLoading('results'); await renderResults(h.split('/')[2]); }
   else if(h.startsWith('#/print/')){ showView('print'); await renderPrint(h.split('/')[2]); }
-  else if(h.startsWith('#/myresults')){ showView('myresults'); await renderMyResults(); }
+  else if(h.startsWith('#/myresults')){ showView('myresults'); showLoading('myresults'); await renderMyResults(); }
   else if(h.startsWith('#/import')){ showView('import'); renderImport(); }
   else { showView('builder'); renderBuilder(); }
 }
+// Delegated, optional visual feedback. Never intercept the control's native click.
+document.addEventListener('pointermove',e=>{
+  if(e.pointerType!=='mouse'||!motionAllowed())return;
+  const button=e.target.closest('#view-builder .start:not(:disabled)');if(!button)return;
+  const rect=button.getBoundingClientRect();
+  button.style.setProperty('--spot-x',(e.clientX-rect.left)+'px');
+  button.style.setProperty('--spot-y',(e.clientY-rect.top)+'px');
+},{passive:true});
+document.addEventListener('pointerdown',e=>{
+  if(!motionAllowed()||e.button!==0)return;
+  const button=e.target.closest('#view-builder .letter-key,#view-builder .start,#view-builder .presets button');
+  if(!button||button.disabled)return;
+  const rect=button.getBoundingClientRect(),size=2*Math.hypot(rect.width,rect.height);
+  const ripple=document.createElement('span');ripple.className='studio-ripple';ripple.setAttribute('aria-hidden','true');
+  ripple.style.cssText='width:'+size+'px;height:'+size+'px;left:'+(e.clientX-rect.left-size/2)+'px;top:'+(e.clientY-rect.top-size/2)+'px';
+  button.querySelector('.studio-ripple')?.remove();button.append(ripple);
+  ripple.addEventListener('animationend',()=>ripple.remove(),{once:true});setTimeout(()=>ripple.remove(),600);
+},{passive:true});
 window.addEventListener('hashchange', route);
 (async function init(){
   try{ await Promise.race([idbOpen(), new Promise(r=>setTimeout(()=>r(false), 1500))]); }catch(e){}

@@ -175,6 +175,28 @@ def lifecycle(browser, width, height):
     ctx.close()
 
 
+def reduced_motion_feedback(browser):
+    ctx=browser.new_context(viewport={"width":390,"height":844},reduced_motion="reduce")
+    ctx.route("https://practice.test/**",serve)
+    page=open_page(ctx)
+    key=page.locator('[data-letter="A"]')
+    key.click()
+    expect(key).to_have_attribute("aria-pressed","true")
+    assert key.evaluate("(el) => getComputedStyle(el).transitionDuration") == "0s"
+    assert page.locator(".studio-ripple").count()==0
+    page.locator('[data-letter="B"]').click()
+    expect(page.locator("#letterSelection")).to_have_text("Letters A, B")
+    choose(page,"countMode","custom")
+    page.locator("#customCount").fill("1")
+    page.locator("#startBtn").click()
+    expect(page.locator("#qCard")).to_be_visible()
+    finish(page)
+    expect(page.locator(".saved-indicator")).to_be_visible()
+    assert page.locator(".donut").evaluate("(el) => getComputedStyle(el).animationName") == "none"
+    no_overflow(page)
+    ctx.close()
+
+
 def every_subsection(browser):
     """Use a fresh browser profile per subsection and drive the real test builder."""
     leaves=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())["leaves"]
@@ -209,6 +231,7 @@ if __name__ == "__main__":
         for size in [(390,844),(844,390),(1280,800)]:
             lifecycle(browser,*size)
             print("Passed lifecycle",size,flush=True)
+        reduced_motion_feedback(browser)
         every_subsection(browser)
         browser.close()
     assert not ERRORS,ERRORS

@@ -288,3 +288,90 @@ thead {background:#f0f3eb}
  .exam-actions .btn {padding:.65rem .4rem}
 }
 @media print {.studio-art,.studio-icon {display:none}}
+
+/* Studio motion system: decorative only; native inputs, timing and focus remain intact. */
+:root {--motion-fast:160ms;--motion-ease:cubic-bezier(.2,.75,.25,1);--motion-glow:0 0 0 3px #5d946629,0 5px 18px #3469491c;--motion-edge:#87a988}
+header {background:var(--paper)}
+@supports (backdrop-filter:blur(10px)) {
+ header {background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px) saturate(125%)}
+}
+#mainnav a {position:relative;box-shadow:none}
+#mainnav a::after {content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--forest);border-radius:2px;transform:scaleX(0);transform-origin:center}
+#mainnav a.active::after,#mainnav a:focus-visible::after {transform:scaleX(1)}
+.topic-group,.leafrow,.letter-key,.segments span,.presets button,.filterbar button,.btn,.opt,.pal,.heat button,.summary-metrics>div,#view-results .card,#myList .card {transition:background-color var(--motion-fast),border-color var(--motion-fast),box-shadow var(--motion-fast),color var(--motion-fast),transform var(--motion-fast) var(--motion-ease)}
+.leafrow:has([data-leaf-check]:checked) {background:linear-gradient(110deg,#eff5e8,#f7faf4);border-left-color:#5c8c61;box-shadow:inset 0 0 0 1px #a1ba963d}
+.letter-key[aria-pressed=true],.segments input:checked+span {box-shadow:0 0 0 2px #7ba77b44,0 3px 9px #244b3424}
+.letter-key {position:relative;isolation:isolate}
+.letter-key[aria-pressed=true]:not([data-letter=""])::after {content:"";position:absolute;right:4px;top:4px;width:5px;height:5px;border:solid #e3f8df;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.opt.selected {box-shadow:0 0 0 2px #729d7229}
+.pal.current {box-shadow:0 0 0 3px #7ca17d25}
+.exam-clock {border-radius:.7rem;padding:.3rem .45rem;transition:background-color var(--motion-fast),box-shadow var(--motion-fast)}
+.exam-clock.time-warning {background:#fcf2e6;box-shadow:inset 0 0 0 1px #d9b282,0 0 13px #ba80331c}
+.exam-clock.time-warning .timer {color:#8b4b23}
+.exam-clock.time-critical {background:#f9e8e5;box-shadow:inset 0 0 0 1px #d7a59d}
+.exam-clock.time-critical .timer {color:#933f36}
+.saved-indicator {display:inline-flex;gap:.3rem;align-items:center;color:var(--success);font-weight:600}
+.saved-indicator .studio-icon {width:16px;height:16px}
+.loading-status {max-width:32rem}
+.loading-skeleton {display:grid;gap:.7rem;margin:1rem 0;pointer-events:none}
+.loading-skeleton span {height:1.2rem;border-radius:.5rem;background:#e4ebe0}
+.loading-skeleton span:nth-child(2) {width:72%}
+.loading-skeleton span:nth-child(3) {height:5rem}
+.studio-ripple {position:absolute;z-index:0;border-radius:50%;background:currentColor;opacity:.16;pointer-events:none;transform:scale(0);animation:studio-ripple .48s ease-out forwards}
+@keyframes studio-ripple {to {transform:scale(1);opacity:0}}
+@media(hover:hover) and (pointer:fine) {
+ #mainnav a:hover::after {transform:scaleX(1)}
+ .topic-group:hover,.summary-metrics>div:hover,#view-results .card:hover,#myList .card:hover {border-color:var(--motion-edge);box-shadow:var(--motion-glow)}
+ .leafrow:hover {background:#f0f5ec;box-shadow:inset 0 0 0 1px #a1ba9666}
+ .letter-key:hover,.segments label:hover span,.presets button:hover,.filterbar button:hover {border-color:var(--motion-edge);box-shadow:var(--motion-glow)}
+ .letter-key[aria-pressed=true]:hover,.segments input:checked+span:hover {background:#285c47;color:#fff}
+ .btn:not(:disabled):hover {box-shadow:var(--motion-glow)}
+ .opt:hover,.pal:hover,.heat button:hover {border-color:#6b976e;box-shadow:0 0 0 2px #72a07626}
+ #view-builder .topic-group:hover,#view-builder .letter-key:hover,#view-builder .presets button:hover,#view-builder .btn:not(:disabled):hover {transform:translateY(-2px)}
+ #view-builder .letter-key:hover {transform:translateY(-1px) scale(1.035)}
+ #view-builder .topic-group:hover .topic-icon {transform:translateY(-1px) rotate(-4deg)}
+ #view-builder .start:hover {background:radial-gradient(ellipse at var(--spot-x,50%) var(--spot-y,50%),#ffffff30,transparent 70%),#28513f}
+ #view-builder .start:hover::before {transform:translateX(130%) skewX(-20deg)}
+ .result-legend button:hover {background:var(--accent-soft);border-radius:.5rem}
+}
+#view-builder .start,#view-builder .presets button,#view-builder .letter-key {position:relative;overflow:hidden;isolation:isolate}
+#view-builder .start::before {content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,#ffffff26 50%,transparent 70%);transform:translateX(-130%) skewX(-20deg);transition:transform .65s var(--motion-ease);pointer-events:none}
+#view-builder .btn:not(:disabled):active,#view-builder .letter-key:active,#view-builder .presets button:active,.segments label:active span {transform:scale(.97)}
+@keyframes studio-appear {from {opacity:.65;transform:translateY(5px)}to {opacity:1;transform:none}}
+@keyframes studio-detail {from {opacity:.45;transform:translateY(-4px)}to {opacity:1;transform:none}}
+@keyframes studio-chart {from {transform:scaleX(.05);opacity:.6}to {transform:scaleX(1);opacity:1}}
+@keyframes studio-pace {from {transform:scaleY(.05)}to {transform:scaleY(1)}}
+@keyframes studio-ring {from {opacity:.35;transform:scale(.95) rotate(-12deg)}to {opacity:1;transform:none}}
+@keyframes studio-skeleton {from {background-position:200% 0}to {background-position:-100% 0}}
+@keyframes studio-check {from {opacity:0;transform:scale(.6)}to {opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:no-preference) {
+ #mainnav a::after,.topic-icon,.topic-group>summary::after,.advanced>summary::after {transition:transform .22s var(--motion-ease)}
+ .studio-enter .builder-intro,.studio-enter .topic-panel,.studio-enter #configCard,.studio-enter #summaryCard,.studio-enter .kpi,.studio-enter .analysis-grid,.studio-enter #myList {animation:studio-appear .28s var(--motion-ease) both}
+ .studio-enter #configCard {animation-delay:40ms}.studio-enter #summaryCard {animation-delay:80ms}
+ .studio-enter .topic-group {animation:studio-appear .22s var(--motion-ease) both}
+ .studio-enter .topic-group:nth-child(2) {animation-delay:35ms}.studio-enter .topic-group:nth-child(3) {animation-delay:70ms}.studio-enter .topic-group:nth-child(n+4) {animation-delay:100ms}
+ .studio-enter .kpi .card:nth-child(2) {animation:studio-appear .3s 35ms var(--motion-ease) both}
+ .studio-enter .kpi .card:nth-child(3) {animation:studio-appear .3s 70ms var(--motion-ease) both}
+ .studio-enter .kpi .card:nth-child(4) {animation:studio-appear .3s 105ms var(--motion-ease) both}
+ .topic-group[open]>:not(summary),.advanced[open]>:not(summary),.leafcfg {animation:studio-detail .18s var(--motion-ease)}
+ @supports (interpolate-size:allow-keywords) {
+  .topic-group,.advanced {interpolate-size:allow-keywords}
+  .topic-group::details-content,.advanced::details-content {height:0;overflow:clip;opacity:0;transition:height .22s var(--motion-ease),opacity .16s,content-visibility .22s allow-discrete}
+  .topic-group[open]::details-content,.advanced[open]::details-content {height:auto;opacity:1}
+ }
+ .donut {animation:studio-ring .48s var(--motion-ease) both}
+ .bar>button,.bar>div,.negative-track i {transform-origin:left;animation:studio-chart .42s var(--motion-ease) both}
+ .pbar {transform-origin:bottom;animation:studio-pace .42s var(--motion-ease) both}
+ .saved-indicator .studio-icon {animation:studio-check .22s var(--motion-ease) both}
+ .loading-skeleton span {background:linear-gradient(100deg,#e4ebe0 25%,#f5f8f2 50%,#e4ebe0 75%);background-size:250% 100%;animation:studio-skeleton 1.6s linear infinite}
+}
+@media(prefers-reduced-motion:reduce) {
+ #view-builder *,#view-results *,#view-myresults *,#view-exam *,#mainnav *,#mainnav a::after {animation:none!important;transition:none!important;transform:none}
+ #mainnav a::after {opacity:0}#mainnav a.active::after,#mainnav a:focus-visible::after {opacity:1}
+ #view-builder .start::before,.studio-ripple {display:none!important}
+ .letter-key[aria-pressed=true]::after {transform:rotate(45deg)}
+}
+@media print {
+ .studio-ripple,.loading-skeleton {display:none!important}
+ * {animation:none!important;transition:none!important;box-shadow:none!important}
+}
