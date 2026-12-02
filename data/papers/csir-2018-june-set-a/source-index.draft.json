@@ -1155,9 +1155,7 @@
         "3",
         "4"
       ],
-      "correctSourceOptionIds": [
-        "4"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 78,
