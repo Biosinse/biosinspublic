@@ -2,7 +2,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 1	@quarantine	The source target dated and answer overwhelmed are incompatible. The intended headword may have been truncated.
 2	Eager	Select the synonym of ENTHUSIASTIC in the following sentence: The enthusiastic volunteers arrived before the scheduled meeting.	Reluctant	Indifferent	Apprehensive	Enthusiastic means eager in this context. The spaced headword is repaired. The original answer is missing, so this is a reconstructed synonym item rather than an authenticated exam key.
 3	Persistence	Select the synonym of PERSEVERANCE in the following sentence: Her perseverance enabled her to overcome repeated disappointments.	Impatience	Complacency	Hesitation	perseverance means persistence in this context.
-4	Rectify	Select the synonym of AMEND in the following sentence: The administrators agreed to amend the defective record.	Retain	Verify	Publish	Amend means rectify in this context. The visibly damaged headword is restored as amend.
+4	Rectify	Select the synonym of AMEND in the following sentence: The administrators agreed to amend the incorrect record.	Verify	Publish	Retain	Amend means correct or improve a text. The damaged headword has been restored as amend.
 5	Hinder	Select the synonym of IMPEDE in the following sentence: Unfavourable weather could impede the progress of the expedition.	Accelerate	Facilitate	Coordinate	impede means hinder in this context.
 6	Lively	Select the synonym of VIVACIOUS in the following sentence: The vivacious presenter engaged the entire audience.	Subdued	Reserved	Lethargic	vivacious means lively in this context.
 7	Clemency	Select the synonym of MERCY in the following sentence: The prisoner appealed to the governor for mercy.	Justice	Severity	Retribution	Mercy means clemency in this context.
@@ -36,14 +36,14 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 35	Rage	Select the synonym of ANGER in the following sentence: The unfair dismissal provoked anger among the workers.	Grief	Fear	Delight	Anger means rage in this context.
 36	Pinnacle	Select the synonym of APEX in the following sentence: Winning the award marked the apex of her professional career.	Decline	Beginning	Interruption	Apex means pinnacle in this context.
 37	Duped	Select the synonym of HOODWINKED in the following sentence: The customer was hoodwinked into buying a worthless imitation.	Advised	Protected	Warned	Hoodwinked means duped in this context.
-38	Pervade	Select the synonym of PERMEATE in the following sentence: The smell of fresh bread began to permeate the entire house.	Escape	Dissipate	Subside	Permeate means pervade in this context.
+38	Pervade	Select the synonym of PERMEATE in the following sentence: The smell of fresh bread began to permeate the entire house.	Escape	Dissipate	Subside	Permeate means spread through or pervade the whole of something.
 39	Response	Select the synonym of ANSWER in the following sentence: The chairman awaited an answer to his written inquiry.	Question	Request	Instruction	Answer means response in this context.
 40	Irreversible	Select the synonym of IRREVOCABLE in the following sentence: The committee's irrevocable decision could not be withdrawn.	Provisional	Conditional	Tentative	Irrevocable means irreversible in this context.
 41	Base	Select the synonym of IGNOBLE in the following sentence: The historian criticised the minister's ignoble motives.	Honourable	Prudent	Altruistic	Ignoble means base in this context.
 42	Appeal	Select the synonym of REQUEST in the following sentence: The villagers submitted a request for emergency assistance.	Demand	Complaint	Directive	Request means appeal in this context.
 43	Deceit	Select the synonym of GUILE in the following sentence: The fraudster relied on guile rather than physical force.	Candour	Courage	Charity	Guile means deceit in this context.
 44	Miry	Select the synonym of MUDDY in the following sentence: The hikers had difficulty crossing the muddy field.	Arid	Dusty	Rocky	Muddy means miry in this context.
-45	Graphic	Select the synonym of VIVID in the following sentence: The witness gave a vivid description of the accident.	Vague	Obscure	Fragmentary	Vivid means graphic in this context.
+45	Graphic	Select the synonym of VIVID in the following sentence: The witness gave a vivid description of the accident.	Detailed	Factual	Fragmentary	Vivid describes a strikingly clear or graphic description that produces strong mental images.
 46	Fruitless	Select the synonym of FUTILE in the following sentence: The rescue team abandoned the futile search after exhausting every lead.	Productive	Promising	Effective	Futile means fruitless in this context. The merged source fields are separated into their apparent headword and answer.
 47	@quarantine	The truncated headword Mer cannot be reliably identified from the answer gloomy alone.
 48	Remote	Select the synonym of DISTANT in the following sentence: The astronomer observed a distant galaxy through the telescope.	Nearby	Adjacent	Local	Distant means remote in this context. The merged headword and answer in the source are separated.
@@ -77,7 +77,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 76	Conceit	Select the synonym of VANITY in the following sentence: His vanity made him unwilling to acknowledge his mistakes.	Modesty	Humility	Discretion	Vanity means conceit in this context.
 77	Declare	Select the synonym of PROFESS in the following sentence: The candidates profess their commitment to public service.	Conceal	Deny	Question	Profess means declare in this context.
 78	Alleviate	Select the synonym of ALLAY in the following sentence: The minister's assurances helped to allay the public's concerns.	Aggravate	Intensify	Exacerbate	Allay means alleviate in this context.
-79	Picturesque	Select the synonym of QUAINT in the following sentence: The tourists admired the quaint cottages along the narrow street.	Modern	Industrial	Commonplace	Quaint means picturesque in this context.
+79	Old-fashioned	Select the synonym of QUAINT in the following sentence: The tourists admired the quaint cottages along the narrow street.	Modern	Industrial	Commonplace	Quaint often describes something attractively unusual or old-fashioned.
 80	Bulwark	Select the synonym of RAMPART in the following sentence: The soldiers positioned themselves behind the stone rampart.	Trench	Passage	Courtyard	Rampart means bulwark in this context.
 81	Combative	Select the synonym of PUGNACIOUS in the following sentence: The pugnacious debater tried to provoke his opponents.	Conciliatory	Docile	Pacifist	Pugnacious means combative in this context.
 82	Peculiar	Select the synonym of ECCENTRIC in the following sentence: The scientist's eccentric manner attracted the curiosity of his colleagues.	Conventional	Ordinary	Predictable	Eccentric means peculiar in this context.
@@ -88,7 +88,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 87	Healthful	Select the synonym of SALUBRIOUS in the following sentence: The doctor advised her to spend time in a salubrious environment.	Toxic	Oppressive	Unwholesome	Salubrious means healthful in this context.
 88	Courage	Select the synonym of BOLDNESS in the following sentence: The firefighter's boldness impressed the other rescuers.	Caution	Cowardice	Hesitation	Boldness means courage in this context.
 89	Jesting	Select the synonym of BANTER in the following sentence: Friendly banter between the colleagues lightened the tense atmosphere.	Quarrelling	Lecturing	Complaining	Banter means jesting in this context.
-90	Unadorned	Select the synonym of AUSTERE in the following sentence: The austere room contained only a wooden chair and a small desk.	Ornate	Lavish	Sumptuous	Austere means unadorned in this context.
+90	Stern	Select the synonym of AUSTERE in the following sentence: The austere headmaster enforced the school regulations without exception.	Dignified	Reserved	Indulgent	Austere describes a severe or stern manner in this context.
 91	Crafty	Select the synonym of CUNNING in the following sentence: The cunning merchant deceived several unsuspecting customers.	Guileless	Forthright	Naive	Cunning means crafty in this context.
 92	Ample	Select the synonym of ABUNDANT in the following sentence: The region has abundant natural resources for industrial development.	Limited	Marginal	Meagre	Abundant means ample in this context.
 93	Perplexity	Select the synonym of BAFFLEMENT in the following sentence: The students stared at the unfamiliar equation in bafflement.	Certainty	Confidence	Comprehension	Bafflement means perplexity in this context.

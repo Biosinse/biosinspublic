@@ -1,7 +1,7 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
 101	Abhor	Select the synonym of LOATHE in the following sentence: Many residents loathe the smell of industrial waste.	Admire	Tolerate	Relish	Loathe means abhor in this context.
 102	Hazardous	Select the synonym of PERILOUS in the following sentence: The climbers abandoned their ascent because the icy route was perilous.	Accessible	Reliable	Secure	Perilous means hazardous in this context.
-103	Fortuity	Select the synonym of SERENDIPITY in the following sentence: It was pure serendipity that the scientist discovered the new compound while investigating another problem.	Design	Calculation	Planning	Serendipity means fortuity in this context.
+103	Fortunate chance	Select the synonym of SERENDIPITY in the following sentence: It was pure serendipity that the scientist discovered the new compound while investigating another problem.	Deliberate design	Careful calculation	Systematic planning	Serendipity refers to a beneficial occurrence or discovery made by chance.
 104	Optimism	Select the synonym of SANGUINITY in the following sentence: Her sanguinity encouraged the team despite the unfavourable forecast.	Apprehension	Pessimism	Cynicism	Sanguinity means optimism in this context.
 105	Spent	Select the synonym of EXPENDED in the following sentence: The expedition had expended most of its supplies before reaching the camp.	Conserved	Stockpiled	Replenished	Expended means spent in this context.
 106	Used	Select the synonym of EXPENDED in the following sentence: The agency expended considerable resources on the unsuccessful campaign.	Accumulated	Reserved	Recovered	Expended means used in this context.
@@ -10,10 +10,10 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 109	Unoccupied	Select the synonym of VACANT in the following sentence: The vacant office was advertised for rent.	Abandoned	Furnished	Reserved	Vacant means unoccupied in this context.
 110	Spread	Select the synonym of DISSEMINATE in the following sentence: The volunteers helped to disseminate information about preventive healthcare.	Conceal	Condense	Restrict	Disseminate means spread in this context.
 111	Rapture	Select the synonym of ECSTASY in the following sentence: The fans were in ecstasy when their team scored the decisive goal.	Relief	Anxiety	Sorrow	Ecstasy means rapture in this context.
-112	Alarm	Select the synonym of STARTLE in the following sentence: The sudden explosion may startle the animals in the enclosure.	Pacify	Distract	Soothe	Startle means alarm in this context.
+112	Surprise	Select the synonym of STARTLE in the following sentence: The sudden explosion may startle the animals in the enclosure.	Distract	Warn	Soothe	To startle is to surprise someone suddenly, often causing alarm.
 113	Gratifying	Select the synonym of PLEASING in the following sentence: The committee received a pleasing response to its appeal.	Disappointing	Perplexing	Distressing	Pleasing means gratifying in this context.
 114	Obstruct	Select the synonym of STYMIE in the following sentence: Repeated delays threatened to stymie the ambitious construction project.	Accelerate	Facilitate	Coordinate	Stymie means obstruct in this context.
-115	Absurd	Select the synonym of ILLOGICAL in the following sentence: The argument was illogical because its conclusion contradicted its premises.	Coherent	Plausible	Reasonable	Illogical means absurd in this context.
+115	Irrational	Select the synonym of ILLOGICAL in the following sentence: The argument was illogical because its conclusion contradicted its premises.	Improbable	Incomplete	Coherent	Illogical means not in accordance with reason or valid logic.
 116	Survey	Select the synonym of RECONNOITRE in the following sentence: The advance party was sent to reconnoitre the unfamiliar terrain.	Occupy	Fortify	Abandon	Reconnoitre means survey in this context.
 117	Revoke	Select the synonym of RESCIND in the following sentence: The authorities decided to rescind the earlier permission.	Renew	Extend	Confirm	Rescind means revoke in this context.
 118	Lavishness	Select the synonym of OPULENCE in the following sentence: The opulence of the palace astonished the visitors.	Austerity	Simplicity	Poverty	Opulence means lavishness in this context.
@@ -62,7 +62,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 161	Spirited	Select the synonym of VIVACIOUS in the following sentence: The vivacious participant entertained the other guests with amusing stories.	Listless	Withdrawn	Sullen	Vivacious means spirited in this context.
 162	Fool	Select the synonym of IMBECILE in the following sentence: The character is portrayed as an imbecile who repeatedly makes foolish decisions.	Scholar	Genius	Expert	Imbecile means fool in this context.
 163	Deadly	Select the synonym of FATAL in the following sentence: Failure to follow the instructions could have fatal consequences.	Minor	Temporary	Remediable	Fatal means deadly in this context.
-164	Unsharp	Select the synonym of BLUNT in the following sentence: The carpenter replaced the blunt blade before starting work.	Keen	Honed	Pointed	Blunt means unsharp in this context.
+164	Dull	Select the synonym of BLUNT in the following sentence: The carpenter replaced the blunt blade before starting work.	Chipped	Rusty	Honed	A blunt blade lacks a sharp cutting edge.
 165	Investigate	Select the synonym of PROBE in the following sentence: The committee was established to probe the allegations of misconduct.	Conceal	Dismiss	Endorse	Probe means investigate in this context.
 166	Secret	Select the synonym of CLANDESTINE in the following sentence: The officers uncovered a clandestine meeting between the suspects.	Public	Official	Transparent	Clandestine means secret in this context.
 167	Adorn	Select the synonym of GARNISH in the following sentence: The chef decided to garnish the soup with chopped parsley.	Strain	Simmer	Blend	Garnish means adorn in this context.
@@ -86,7 +86,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 185	Blossom	Select the synonym of BLOOM in the following sentence: The first bloom of spring appeared on the almond tree.	Bud	Root	Stem	Bloom means blossom in this context.
 186	Graphic	Select the synonym of VIVID in the following sentence: The writer's vivid account brought the distant expedition to life.	Vague	Obscure	Fragmentary	Vivid means graphic in this context.
 187	Seized	Select the synonym of CONFISCATED in the following sentence: The customs officers confiscated the illegally imported goods.	Returned	Released	Distributed	Confiscated means seized in this context.
-188	Quench	Select the synonym of SATIATE in the following sentence: A glass of cold water helped to satiate his intense thirst.	Increase	Stimulate	Aggravate	Satiate means quench in this context.
+188	Satisfy	Select the synonym of SATIATE in the following sentence: The generous meal was enough to satiate even the hungry travellers.	Stimulate	Suppress	Prolong	Satiate means satisfy an appetite or desire completely.
 189	Cooperate	Select the synonym of COLLABORATE in the following sentence: The scientists agreed to collaborate on the international research project.	Compete	Disagree	Withdraw	Collaborate means cooperate in this context. Collude implies secret and often improper cooperation. The reconstructed context uses the neutral sense.
 190	Refined	Select the synonym of POLISHED in the following sentence: The diplomat's polished manners impressed the foreign delegates.	Crude	Awkward	Rude	Polished means refined in this context.
 191	Slender	Select the synonym of SLIM in the following sentence: The slim volume fitted easily into her handbag.	Thick	Bulky	Broad	Slim means slender in this context.

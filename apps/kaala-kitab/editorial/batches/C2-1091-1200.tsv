@@ -1,7 +1,7 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
 1091	Outcome	Select the synonym of RESULT in the following sentence: The result of the trial surprised the investigators.	Procedure	Motive	Prediction	Result means outcome in this context.
 1092	Revival	Select the synonym of RESURGENCE in the following sentence: The resurgence of interest in classical music encouraged the orchestra.	Decline	Interruption	Restriction	Resurgence means revival in this context.
-1093	Avenge	Select the synonym of RETALIATE in the following sentence: They threatened to retaliate against the attack.	Reconcile	Appease	Abstain	Retaliate means avenge in this context. Here retaliate means take revenge in response to an injury.
+1093	Counterattack	Select the synonym of RETALIATE in the following sentence: The defenders threatened to retaliate if the enemy launched another assault.	Reconcile	Appease	Withdraw	Retaliate means to respond to an attack with a counterattack, not merely to react.
 1094	Counterattacked	Select the synonym of RETALIATED in the following sentence: The army retaliated after its frontier posts were attacked.	Retreated	Surrendered	Negotiated	Retaliated means counterattacked in this context.
 1095	Reserve	Select the synonym of RETICENCE in the following sentence: Her reticence made it difficult to discover her opinion.	Candour	Eloquence	Boastfulness	Reticence means reserve in this context. The stray letters in the source headword have been removed.
 1096	Reply	Select the synonym of RETORT in the following sentence: His sharp retort ended the argument.	Inquiry	Accusation	Confession	Retort means reply in this context.
@@ -34,11 +34,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 1123	Hurried	Select the synonym of RUSHED in the following sentence: The rushed preparations resulted in several mistakes.	Deliberate	Leisurely	Meticulous	Rushed means hurried in this context.
 1124	Narrative	Select the synonym of SAGA in the following sentence: The saga recounts the adventures of a migrating family.	Inventory	Dialogue	Instruction	Saga means narrative in this context.
 1125	Lewd	Select the synonym of SALACIOUS in the following sentence: The editor removed the salacious remarks from the article.	Tactful	Solemn	Innocent	Salacious means lewd in this context.
-1126	Healthful	Select the synonym of SALUBRIOUS in the following sentence: The physician recommended a salubrious mountain climate.	Sultry	Hazardous	Stifling	Salubrious means healthful in this context.
+1126	Healthful	Select the synonym of SALUBRIOUS in the following sentence: The physician recommended a salubrious mountain climate.	Scenic	Temperate	Stifling	Salubrious means conducive to health, not merely pleasant or temperate.
 1127	Rescue	Select the synonym of SALVAGE in the following sentence: The crew tried to salvage valuable cargo from the wreck.	Abandon	Submerge	Damage	Salvage means rescue in this context.
 1128	Approval	Select the synonym of SANCTION in the following sentence: The building work proceeded with official sanction.	Objection	Prohibition	Penalty	Sanction means approval in this context.
 1129	Optimism	Select the synonym of SANGUINITY in the following sentence: Her sanguinity persisted despite repeated setbacks.	Despondency	Scepticism	Apprehension	Sanguinity means optimism in this context.
-1130	Caustic	Select the synonym of SARCASTIC in the following sentence: His sarcastic remark mocked the speaker's proposal.	Diplomatic	Reverent	Apologetic	Sarcastic means caustic in this context.
+1130	Caustic	Select the synonym of SARCASTIC in the following sentence: His sarcastic remark mocked the speaker's proposal.	Critical	Sceptical	Apologetic	Sarcastic describes a cutting, mocking remark, rather than criticism in general.
 1131	Satisfy	Select the synonym of SATIATE in the following sentence: A substantial meal was enough to satiate their hunger.	Stimulate	Aggravate	Prolong	Satiate means satisfy in this context.
 1132	Contentment	Select the synonym of SATISFACTION in the following sentence: She felt satisfaction after completing the difficult task.	Disquiet	Resentment	Regret	Satisfaction means contentment in this context.
 1133	Please	Select the synonym of SATISFY in the following sentence: The revised arrangement should satisfy most customers.	Perplex	Disappoint	Offend	Satisfy means please in this context.
@@ -64,7 +64,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 1153	Choice	Select the synonym of SELECTION in the following sentence: Her selection of a specialist proved wise.	Rejection	Obligation	Assignment	Selection means choice in this context.
 1154	Feeling	Select the synonym of SENTIMENT in the following sentence: The poem expresses a sentiment of deep affection.	Principle	Argument	Prediction	Sentiment means feeling in this context.
 1155	Secluded	Select the synonym of SEQUESTERED in the following sentence: The monks lived in a sequestered valley.	Crowded	Accessible	Central	sequestered means secluded in this context.
-1156	Lucky discovery	Select the synonym of SERENDIPITY in the following sentence: Finding the lost manuscript by serendipity delighted the historian.	Careful planning	Calculated risk	Systematic search	Serendipity means lucky discovery in this context.
+1156	Fortuitous discovery	Select the synonym of SERENDIPITY in the following sentence: The lost manuscript was found by pure serendipity.	Planned discovery	Deliberate experiment	Calculated risk	Serendipity is the occurrence of a valuable discovery by chance.
 1157	Earnest	Select the synonym of SERIOUS in the following sentence: He made a serious attempt to resolve the disagreement.	Casual	Frivolous	Reluctant	Serious means earnest in this context.
 1158	Seriousness	Select the synonym of SEVERITY in the following sentence: The doctors assessed the severity of the infection.	Duration	Frequency	Origin	Severity means seriousness in this context.
 1159	Fake	Select the synonym of SHAM in the following sentence: The inquiry revealed that the charitable organisation was a sham.	Success	Reform	Tradition	Sham means fake in this context.
@@ -89,7 +89,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 1178	Stain	Select the synonym of SMUDGE in the following sentence: A dark smudge appeared on the freshly painted wall.	Crack	Dent	Hole	Smudge means stain in this context.
 1179	Unsteady	Select the synonym of SHAKY in the following sentence: The shaky ladder made the climber nervous.	Stable	Rigid	Secure	Shaky means unsteady in this context. Sinuous means winding and is not a synonym of shaky. This reconstructed item corrects the source answer.
 1180	Nap	Select the synonym of SNOOZE in the following sentence: The traveller took a brief snooze before departure.	Stroll	Restlessness	Conversation	Snooze means nap in this context.
-1181	Only	Select the synonym of SOLE in the following sentence: She was the sole witness to the incident.	Main	First	Previous	Sole means only in this context.
+1181	Only	Select the synonym of SOLE in the following sentence: She was the sole witness to the incident.	Principal	First	Previous	Sole means the only one, not merely the most important one.
 1182	Serious	Select the synonym of SOLEMN in the following sentence: The solemn atmosphere reflected the gravity of the ceremony.	Playful	Festive	Casual	Solemn means serious in this context. The OCR-damaged answer is restored to the clearly recoverable sense.
 1183	Firm	Select the synonym of SOLID in the following sentence: The engineer checked that the foundation was solid.	Flexible	Hollow	Fragile	Solid means firm in this context.
 1184	Lone	Select the synonym of SOLITARY in the following sentence: A solitary tree stood in the middle of the field.	Clustered	Numerous	Adjacent	Solitary means lone in this context.
