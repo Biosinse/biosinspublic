@@ -22,7 +22,7 @@ test('exam, subject and unit cards render science icons rather than generic book
  assert.match(neet,/data-science-icon="animal"/);
  assert.doesNotMatch(neet,/data-science-icon="book"/);
  const gate=pages.get('/exams/gate-xl/').content;
- for(const symbol of ['plant','animal','microbe','molecule','food'])assert.match(gate,new RegExp('data-science-icon="'+symbol+'"'));
+ for(const symbol of ['plant','animal','microbe','molecule','chem','foodtech'])assert.match(gate,new RegExp('data-science-icon="'+symbol+'"'));
  assert.match(pages.get('/exams/gate-xl/zoology/').content,/data-science-icon="pulse"/);
  const css=readFileSync(new URL('../css/exam-directory.css',import.meta.url),'utf8');
  assert.match(css,/\.directory-card h3\{font:700/);
