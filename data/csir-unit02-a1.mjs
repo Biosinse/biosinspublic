@@ -71,7 +71,25 @@ export const cellWallTables = [
         "Size ranges overlap; giant bacteria and tiny eukaryotes exist."
       ]
     ],
-    "takeaway": "A nucleus, not a size threshold or cell wall, is the defining contrast. Archaeal information processing often resembles eukaryotic systems."
+    "takeaway": "A nucleus, not a size threshold or cell wall, is the defining contrast. Archaeal information processing often resembles eukaryotic systems.",
+    "publishedFigures": [
+      {
+        "file": "Prokaryote cell.svg",
+        "author": "Ali Zifan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": "Bacterial cell architecture: nucleoid, ribosomes and cell envelope. This is a representative bacterium, not an archaeal cell.",
+        "source": "https://commons.wikimedia.org/wiki/File:Prokaryote_cell.svg"
+      },
+      {
+        "file": "Animal cell NIH.jpg",
+        "author": "National Institutes of Health (NIH)",
+        "license": "Public domain (US)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "Animal cell cross-section: compare the nucleus and membrane-bound organelles with the bacterial cell.",
+        "source": "https://commons.wikimedia.org/wiki/File:Animal_cell_NIH.jpg"
+      }
+    ]
   },
   {
     "title": "Gram-positive versus Gram-negative cell envelopes",
@@ -144,7 +162,17 @@ export const cellWallTables = [
         "Gram reaction is not identical to evolutionary classification."
       ]
     ],
-    "takeaway": "Predict susceptibility from envelope access and the drug's actual target, not Gram category alone."
+    "takeaway": "Predict susceptibility from envelope access and the drug's actual target, not Gram category alone.",
+    "publishedFigures": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cell_wall_composition_of_Gram-positive_and_Gram-negative_bacteria.jpg/960px-Cell_wall_composition_of_Gram-positive_and_Gram-negative_bacteria.jpg",
+        "author": "Malihe Mehdizadeh Allaf and Hassan Peerhossaini, Microorganisms (2022), Fig. 1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "Compare thick peptidoglycan in a typical Gram-positive envelope with thin peptidoglycan and the outer membrane of a typical Gram-negative envelope.",
+        "source": "https://doi.org/10.3390/microorganisms10040696"
+      }
+    ]
   },
   {
     "title": "Cell wall composition across domains and kingdoms",
@@ -291,7 +319,25 @@ export const cellWallTables = [
         "csir-2019-december-main"
       ]
     ],
-    "takeaway": "Glycosyltransferases extend glycan chains; transpeptidases join peptide stems; hydrolases remodel existing wall."
+    "takeaway": "Glycosyltransferases extend glycan chains; transpeptidases join peptide stems; hydrolases remodel existing wall.",
+    "publishedFigures": [
+      {
+        "file": "Peptidoglycan en.svg",
+        "author": "Yikrazuul",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "Chemical structure of alternating GlcNAc and MurNAc residues with peptide substituents. Follow the β(1→4) backbone and the peptide linkage to MurNAc.",
+        "source": "https://commons.wikimedia.org/wiki/File:Peptidoglycan_en.svg"
+      },
+      {
+        "file": "Peptidoglycan-simple.png",
+        "author": "Bradleyhintze",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "caption": "A simplified spatial model of the peptidoglycan mesh; use the chemical structure above for residue-level detail.",
+        "source": "https://commons.wikimedia.org/wiki/File:Peptidoglycan-simple.png"
+      }
+    ]
   },
   {
     "title": "Peptidoglycan biosynthesis and antibiotic targets",
@@ -383,7 +429,17 @@ export const cellWallTables = [
         "csir-2019-december-main"
       ]
     ],
-    "takeaway": "Separate cytoplasmic precursor synthesis, membrane lipid intermediates and external polymer assembly to identify drug targets."
+    "takeaway": "Separate cytoplasmic precursor synthesis, membrane lipid intermediates and external polymer assembly to identify drug targets.",
+    "publishedFigures": [
+      {
+        "src": "https://mdpi-res.com/pharmaceutics/pharmaceutics-18-00106/article_deploy/html/images/pharmaceutics-18-00106-g001-550.jpg",
+        "author": "Bharat Kumar Reddy Sanapalli, Christopher R. Jones and Vidyasrilekha Sanapalli, Pharmaceutics (2026), Fig. 1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "Published pathway showing cytoplasmic, membrane-associated and extracellular steps in wall biosynthesis, with representative inhibitor targets. The source article provides a larger view.",
+        "source": "https://www.mdpi.com/1999-4923/18/1/106#fig_body_display_pharmaceutics-18-00106-f001"
+      }
+    ]
   },
   {
     "title": "LPS, teichoic acids, porins and mycolic acids",
@@ -524,7 +580,25 @@ export const cellWallTables = [
         "Compare isogenic strains; control growth and other envelope changes."
       ]
     ],
-    "takeaway": "Capsule, slime and biofilm are related extracellular structures but have different organization; S-layers are proteinaceous arrays."
+    "takeaway": "Capsule, slime and biofilm are related extracellular structures but have different organization; S-layers are proteinaceous arrays.",
+    "publishedFigures": [
+      {
+        "file": "Biofilm.jpg",
+        "author": "D. Davis, in D. Monroe, PLOS Biology (2007)",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "caption": "Five stages of biofilm development paired with microscopy of Pseudomonas aeruginosa: attachment, maturation and dispersion.",
+        "source": "https://doi.org/10.1371/journal.pbio.0050307"
+      },
+      {
+        "src": "https://wwwn.cdc.gov/phil/PHIL_Images/2263/2263_lores.jpg",
+        "author": "CDC / Janice Haney Carr, PHIL 2263 (2002)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "Scanning electron micrograph of a mixed aquatic biofilm grown on steel for one week. Note surface attachment and cell aggregation; scale bar 20 µm.",
+        "source": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2263"
+      }
+    ]
   },
   {
     "title": "Primary and secondary plant cell walls",
@@ -700,6 +774,16 @@ export const cellWallTables = [
         "csir-2024-december-shift-1"
       ]
     ],
-    "takeaway": "A plasmolysed cell still has its wall; an isolated protoplast does not. L-forms can proliferate without the normal wall under suitable conditions."
+    "takeaway": "A plasmolysed cell still has its wall; an isolated protoplast does not. L-forms can proliferate without the normal wall under suitable conditions.",
+    "publishedFigures": [
+      {
+        "file": "Phase contrast image of L-form bacteria-Mark Leaver Newcastle University.jpeg",
+        "author": "The Red Lexicon, Wikimedia Commons (2007)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "Phase-contrast image of wall-deficient L-forms derived from Bacillus subtilis. Compare the variable cell shapes with normally walled bacteria.",
+        "source": "https://commons.wikimedia.org/wiki/File:Phase_contrast_image_of_L-form_bacteria-Mark_Leaver_Newcastle_University.jpeg"
+      }
+    ]
   }
 ];

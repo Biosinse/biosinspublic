@@ -18,11 +18,20 @@ const sectionPath=(root,letter)=>root+'section-'+letter.toLowerCase()+'/';
 const a1Path=root=>sectionPath(root,'A')+'subsection-a1/';
 const tablePath=(root,i)=>a1Path(root)+'table-'+pad(i+1)+'/';
 const anchor=(url,label)=>'<a href="'+escape(url)+'">'+escape(label)+'</a>';
-function scientificFigure([file,author,license,licenseUrl,caption]){
- const path=encodeURIComponent(file.replaceAll(' ','_'));
- const full=sourceRoot+path;
- const src=imgRoot+path+'?width=640';
- return '<figure class="hy-science-figure"><a class="hy-figure-media" href="'+escape(full)+'" target="_blank" rel="noopener noreferrer" aria-label="View original scientific figure"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><span class="hy-kicker">'+icon('cell')+' Scientific illustration</span><strong>Visual anchor</strong><p>'+escape(caption)+'</p>'+revisionButton(full,'View full figure',{external:true})+'<details class="hy-credits"><summary>Image attribution</summary><p>'+escape(author)+' · '+anchor(licenseUrl,license)+' · resized display</p></details></figcaption></figure>';
+function scientificFigure(figure){
+ const legacy=Array.isArray(figure);
+ const [file,author,license,licenseUrl,caption]=legacy?figure:[figure.file,figure.author,figure.license,figure.licenseUrl,figure.caption];
+ const path=file?encodeURIComponent(file.replaceAll(' ','_')):'';
+ const full=legacy?sourceRoot+path:figure.source;
+ const src=legacy?imgRoot+path+'?width=640':figure.src||imgRoot+path+'?width=960';
+ const filePage=path?sourceRoot+path:full;
+ return '<figure class="hy-science-figure hy-published-figure"><a class="hy-figure-media" href="'+escape(filePage)+'" target="_blank" rel="noopener noreferrer" aria-label="Open scientific figure source"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><p>'+escape(caption)+'</p><p class="hy-image-credit"><strong>Image credit:</strong> '+escape(author)+' · '+anchor(licenseUrl,license)+' · unmodified image, resized display</p><div class="hy-resource-buttons">'+revisionButton(full,'Original source',{external:true})+(filePage!==full?revisionButton(filePage,'Full-size figure',{external:true}):'')+'</div></figcaption></figure>';
+}
+function tableFigures(t){
+ const figures=t.publishedFigures||[t.figure];
+ // Preserve useful complementary figures for experimental and surface-structure comparisons.
+ if(t.title.startsWith('Capsules,')||t.title.startsWith('Protoplasts,'))return [t.figure,...figures].map(scientificFigure).join('');
+ return figures.map(scientificFigure).join('');
 }
 function renderDetailedTable(t){return revisionTable(t.title,t.headers,t.rows,{detailed:true});}
 function pyqPanel(t){
@@ -44,7 +53,7 @@ export function addUnit02Pages({root,uc,addPage,card,grid}){
   cellWallTables.forEach((t,i)=>{
    const navigation={previous:i>0?{href:tablePath(root,i-1),label:'Previous table'}:null,section:{href:a1,label:'All A1 tables'},next:i+1<cellWallTables.length?{href:tablePath(root,i+1),label:'Next table'}:{href:url,label:'Section A roadmap'},position:i+1,total:cellWallTables.length};
    const nav=revisionNavigation(navigation);
-   const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · A1.'+pad(i+1)+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+scientificFigure(t.figure)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology',{external:true})+revisionButton('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e',{external:true})+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+nav;
+   const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · A1.'+pad(i+1)+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+tableFigures(t)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology',{external:true})+revisionButton('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e',{external:true})+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+nav;
    addPage(tablePath(root,i),t.title,'Illustrated concept comparison and examination distinctions.',[...ac,[t.title]],body);
   });
  });

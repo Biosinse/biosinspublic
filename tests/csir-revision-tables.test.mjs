@@ -59,10 +59,12 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
   const url=sub+'table-'+pad(i+1)+'/';
   assert.ok(byPath.get(sub).content.includes(url));
   const html=byPath.get(url).content;
-  assert.match(html,/<figure class="hy-science-figure">/);
+  assert.match(html,/<figure class="hy-science-figure hy-published-figure">/);
   assert.match(html,/loading="lazy"/);
-  assert.match(html,/width=640/);
-  assert.ok(html.includes(t.figure[3]));
+  const sources=t.publishedFigures||[];
+  for(const f of sources){assert.ok(html.includes(f.licenseUrl));assert.ok(html.includes(f.source));assert.ok(html.includes(f.author));}
+  if(!sources.length)assert.ok(html.includes(t.figure[3]));
+  assert.match(html,/Image credit:/);
   assert.match(html,/<table class="hy-table">/);
   assert.equal((html.match(/<th scope="col">/g)||[]).length,t.headers.length);
   assert.equal((html.match(/<th scope="row">/g)||[]).length,t.rows.length);
