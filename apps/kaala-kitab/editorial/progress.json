@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 17905,
-  "pendingEntries": 2484,
-  "correctedEntries": 15986,
-  "reconstructedQuestions": 16191,
+  "completedEntries": 18082,
+  "pendingEntries": 2307,
+  "correctedEntries": 16162,
+  "reconstructedQuestions": 16367,
   "preservedEntries": 495,
   "repairedEntries": 515,
-  "verifiedDistractors": 51603,
+  "verifiedDistractors": 52131,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 46413,
+  "authoredDistractors": 46941,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 704,
-  "legacyExcludedPendingReview": 168,
+  "quarantinedEntries": 705,
+  "legacyExcludedPendingReview": 166,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -284,14 +284,14 @@
     {
       "id": "E",
       "total": 1077,
-      "completed": 900,
-      "quarantined": 7,
-      "pending": 177,
-      "percentage": 83.57,
+      "completed": 1077,
+      "quarantined": 8,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 1068,
-      "uniqueFullScopeQuestions": 1068,
-      "automatedFlags": 2
+      "eligibleSourceRows": 1069,
+      "uniqueFullScopeQuestions": 1069,
+      "automatedFlags": 0
     },
     {
       "id": "F-i",
@@ -1931,16 +1931,16 @@
       "id": "E-0901-1000",
       "from": 901,
       "to": 1000,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "E-1001-1077",
       "from": 1001,
       "to": 1077,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 77,
       "contentCommit": null
     },
     {
@@ -2273,5 +2273,5 @@
     }
   ],
   "lastCompletedCheckpoint": "G-0101-0200",
-  "nextPendingBatch": "E-0901-1000"
+  "nextPendingBatch": "F-ii-0001-0100"
 }
