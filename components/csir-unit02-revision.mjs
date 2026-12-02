@@ -30,7 +30,7 @@ const sources = {
 };
 const localA1 = {
  0:{src:'/assets/csir/unit02/original/cell-organization-biosins.svg',caption:'Compare the unenclosed nucleoid in a representative bacterium with DNA enclosed by a nuclear envelope in an animal cell. Both contain ribosomes. The illustration is not to scale.',width:1000,height:598,blended:true},
- 1:['02','Side-by-side Gram-positive and Gram-negative envelopes showing the locations of their membranes and cell-wall layers.'],
+ 1:{src:'/assets/csir/unit02/original/gram-envelopes-biosins.svg',caption:'In the typical Gram-positive envelope, thick peptidoglycan sits outside one cytoplasmic membrane. In the typical Gram-negative envelope, thin peptidoglycan sits in the periplasm between two membranes; LPS faces out from the outer membrane. Schematic, not to scale.',width:1000,height:620,blended:true},
  2:['03','Five representative cellular coverings: bacterial, archaeal, fungal, plant and animal.'],
  5:['06','Cross-sections comparing an LPS outer membrane, a teichoic-acid wall and a mycolic-acid-rich envelope.'],
  6:['07','Capsule, diffuse slime layer, S-layer and a mature surface-associated biofilm.']
