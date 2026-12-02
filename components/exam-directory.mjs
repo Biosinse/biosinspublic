@@ -1,4 +1,4 @@
-import {scientificIcon,scientificSymbol,examSymbol,paperSymbol} from './scientific-icons.mjs';
+import {scientificIcon,scientificSymbol,examSymbol,paperSymbol,unitSymbol} from './scientific-icons.mjs';
 import {upesscRoot,zoologyUnits,unitUrl} from '../data/upessc.mjs';
 
 import {examDirectory,groups,yearSlots} from '../data/exam-directory.mjs';
@@ -26,9 +26,9 @@ for(const e of examDirectory){
  for(const p of e.papers){
  const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
  const intro='Unit cards are BioSins topic groupings for navigation; refer to the official syllabus for exact scope and numbering.';
- add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr)+'<h2 class="directory-heading">Units and topics</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i),u,'Study unit '+String(i+1).padStart(2,'0'),'Study, quick revision and previous-year questions.'))),e.slug==='csir-net'||e.slug==='upessc');
+ add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr)+'<h2 class="directory-heading">Units and topics</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i),u,'Study unit '+String(i+1).padStart(2,'0'),'Study, quick revision and previous-year questions.',unitSymbol(u,p)))),e.slug==='csir-net'||e.slug==='upessc');
  for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
- add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label))));
+ add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
  }
  const archive=pr+'previous-year-papers/';
  add(archive,p.name+' · Previous Year Papers','Browse by examination year.',[...pc,['Previous Year Papers']],yearNote(e)+yearGrid(archive));
