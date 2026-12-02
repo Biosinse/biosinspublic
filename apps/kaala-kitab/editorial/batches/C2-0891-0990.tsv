@@ -22,7 +22,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 911	Pierce	Select the synonym of PERFORATE in this context: perforate the sheet.	Seal	Cover	Repair	Perforate means pierce in this context.
 912	Dangers	Select the synonym of PERILS in this context: perils of the expedition.	Safeguards	Advantages	Protections	Perils means dangers in this context.
 913	Recurrent	Select the synonym of PERIODIC in this context: periodic inspections.	Isolated	Unique	Continuous	Periodic means recurrent in this context.
-914	Lying under oath	Select the synonym of PERJURY in this context: commit perjury in court.	Giving evidence	Making an appeal	Confessing guilt	Perjury means lying under oath in this context.
+914	Lying under oath	Select the synonym of PERJURY in this context: commit perjury in court.	Giving truthful evidence	Making an appeal	Confessing guilt	Perjury means lying under oath in this context.
 915	Lively	Select the synonym of PERKY in this context: a perky presenter.	Listless	Sullen	Sluggish	Perky means lively in this context.
 916	Penetrate	Select the synonym of PERMEATE in this context: water can permeate the material.	Repel	Evaporate	Withdraw	Permeate means penetrate in this context.
 917	Prolong	Select the synonym of PERPETUATE in this context: perpetuate an unjust system.	Abolish	Terminate	Eradicate	Perpetuate means prolong in this context.
@@ -36,7 +36,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 925	Relevant	Select the synonym of PERTINENT in this context: a pertinent question.	Irrelevant	Extraneous	Unrelated	Pertinent means relevant in this context.
 926	Scrutinise	Select the synonym of PERUSE in this context: peruse the contract carefully.	Overlook	Ignore	Disregard	Peruse means scrutinise in this context.
 927	Contrary	Select the synonym of PERVERSE in this context: a perverse refusal to cooperate.	Reasonable	Compliant	Agreeable	Perverse means contrary in this context.
-928	Despondent	Select the synonym of PESSIMISTIC in this context: a pessimistic outlook.	Optimistic	Hopeful	Confident	Pessimistic means despondent in this context.
+928	Unhopeful	Select the synonym of PESSIMISTIC in this context: a pessimistic outlook.	Optimistic	Hopeful	Confident	Pessimistic means unhopeful in this context.
 929	Annoy	Select the synonym of PESTER in this context: pester someone with requests.	Comfort	Reassure	Assist	Pester means annoy in this context.
 930	Appeal	Select the synonym of PETITION in this context: submit a petition to the council.	Verdict	Directive	Decree	Petition means appeal in this context.
 931	Fossilise	Select the synonym of PETRIFY in this context: petrify organic matter.	Liquefy	Dissolve	Soften	Petrify means fossilise in this context.
@@ -85,7 +85,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 974	Prophylactic	Select the synonym of PREVENTIVE in this context: preventive treatment.	Curative	Remedial	Palliative	Preventive means prophylactic in this context.
 975	Tenet	Select the synonym of PRINCIPLE in this context: a fundamental principle.	Exception	Deviation	Anomaly	Principle means tenet in this context.
 976	Precedence	Select the synonym of PRIORITY in this context: give priority to urgent cases.	Delay	Postponement	Neglect	Priority means precedence in this context.
-977	Initiative-taking	Select the synonym of PROACTIVE in this context: a proactive approach.	Reactive	Passive	Indifferent	Proactive means initiative-taking in this context.
+977	Anticipatory	Select the synonym of PROACTIVE in this context: a proactive approach to potential problems.	Reactive	Passive	Indifferent	Proactive means anticipatory in this context.
 978	Investigate	Select the synonym of PROBE in this context: probe a suspicious transaction.	Ignore	Overlook	Disregard	Probe means investigate in this context.
 979	Obtain	Select the synonym of PROCURE in this context: procure essential supplies.	Dispose	Discard	Surrender	Procure means obtain in this context.
 980	Wasteful	Select the synonym of PRODIGAL in this context: a prodigal spender.	Frugal	Thrifty	Economical	Prodigal means wasteful in this context.
