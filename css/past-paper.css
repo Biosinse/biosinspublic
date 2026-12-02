@@ -85,3 +85,16 @@
 @layer responsive {.paper-solution{margin-top:16px;border:1px solid #d7e4d0;border-radius:12px;background:#f3f7ee;padding:12px 16px;color:#284b39}.paper-solution summary{cursor:pointer;font-weight:700;min-height:28px}.paper-solution p{font-size:14px;line-height:1.65;margin-top:10px}.paper-solution p:first-of-type{font-weight:750}}
 
 @layer responsive {.paper-option-figure,.paper-native-options li img{display:block;max-width:100%;height:auto;margin:8px 0 0}.paper-app .paper-question-art img[src$='.svg']{max-width:100%;height:auto}}
+
+/* Native source tables retain values and columns, with narrow-screen horizontal scrolling. */
+.paper-structured-stem > p{margin:0 0 1em;white-space:pre-wrap}
+.paper-structured-stem > p:last-child{margin-bottom:0}
+.paper-table-scroll{max-width:100%;overflow-x:auto;margin:1em 0;overscroll-behavior-inline:contain;border:1px solid var(--border,#d5d9dd);border-radius:10px}
+.paper-data-table{width:100%;border-collapse:collapse;min-width:300px;white-space:normal;font-size:.92em;line-height:1.55}
+.paper-data-table th,.paper-data-table td{text-align:left;vertical-align:top;padding:.65em .8em;border-bottom:1px solid var(--border,#d5d9dd);border-right:1px solid var(--border,#d5d9dd)}
+.paper-data-table th{font-weight:650;background:rgba(110,125,135,.12)}
+.paper-data-table th:last-child,.paper-data-table td:last-child{border-right:0}
+.paper-data-table tbody tr:last-child td{border-bottom:0}
+.paper-data-table tbody tr:nth-child(even){background:rgba(110,125,135,.045)}
+.paper-structured-stem .paper-question-art{margin:1em 0}
+.paper-option-figure{display:block;max-width:100%;height:auto;margin:.6em 0}
