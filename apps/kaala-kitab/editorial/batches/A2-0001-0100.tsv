@@ -10,7 +10,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 9	@reuse	A1:797	exact
 10	@reuse	A1:1075	exact
 11	@reuse	A1:252	exact
-12	@quarantine	The extracted Iegible conflicts with the intended sense of illegible. Verify the printed headword.
+12	Illegible	Describes a note whose handwriting is too unclear for its recipient to read.	Indelible	Eligible	Imperceptible	Illegible refers to writing that cannot be read. Eligible means qualified to take part.
 13	@reuse	A1:815	exact
 14	@reuse	A1:1564	exact
 15	@reuse	A1:55	exact
@@ -41,7 +41,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 40	@reuse	A1:751	exact
 41	@reuse	A1:752	sense-reviewed
 42	@reuse	A1:912	sense-reviewed
-43	@quarantine	OCR contamination surrounds Mint in the extracted headword. Verify the printed source.
+43	Mint	An establishment authorised to manufacture official coins.	Foundry	Treasury	Depository	A mint produces coins. A treasury administers public funds and a foundry casts metal objects.
 44	@reuse	A1:1047	sense-reviewed
 45	@reuse	A1:1078	sense-reviewed
 46	@reuse	A1:1084	exact

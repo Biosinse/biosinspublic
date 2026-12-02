@@ -39,7 +39,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 138	@reuse	A1:771	sense-reviewed
 139	@reuse	A1:1205	sense-reviewed
 140	Synonym	A word having the same or nearly the same meaning as another word.	Antonym	Homonym	Hyponym	A synonym has similar meaning.
-141	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+141	Haul	The quantity of fish caught in a single fishing operation.	Shoal	Fleet	Quota	A haul is the amount caught in one operation. A shoal is a group of fish swimming together.
 142	@reuse	A1:388	sense-reviewed
 143	@reuse	A1:126	sense-reviewed
 144	@reuse	A1:910	sense-reviewed
@@ -96,6 +96,6 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 195	@reuse	A1:550	exact
 196	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
 197	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-198	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-199	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+198	Bohemian	A person who adopts an unconventional lifestyle, often associated with artistic pursuits.	Conformist	Bureaucrat	Puritan	A bohemian lives unconventionally. A conformist follows established social expectations.
+199	Philistine	In its figurative sense, a person who is indifferent or hostile to artistic and intellectual culture.	Aesthete	Connoisseur	Patron	A philistine is someone regarded as lacking appreciation for culture. An aesthete values beauty and art.
 200	@reuse	A1:26	exact
