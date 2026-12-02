@@ -1413,7 +1413,7 @@
       "to": 600,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5df4392e174e0018f38f6c94cfb6145f9c073e42"
     },
     {
       "id": "D1-0601-0700",
@@ -1421,7 +1421,7 @@
       "to": 700,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5df4392e174e0018f38f6c94cfb6145f9c073e42"
     },
     {
       "id": "D1-0701-0800",
@@ -1429,7 +1429,7 @@
       "to": 800,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5df4392e174e0018f38f6c94cfb6145f9c073e42"
     },
     {
       "id": "D1-0801-0900",
