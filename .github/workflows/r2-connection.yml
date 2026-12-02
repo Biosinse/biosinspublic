@@ -58,8 +58,11 @@ jobs:
           cmp "$tmp/original.txt" "$tmp/download.txt"
           echo "PASS: object read and exact byte comparison"
           aws_r2 delete-object --bucket "$bucket" --key "$key" >/dev/null
-          count="$(aws_r2 list-objects-v2 --bucket "$bucket" --prefix "$key" --query KeyCount --output text)"
-          [[ "$count" == 0 ]]
+          remaining="$(aws_r2 list-objects-v2 --bucket "$bucket" --prefix "$key" --output json)"
+          if ! printf '%s' "$remaining" | python3 -c 'import json,sys; d=json.load(sys.stdin); sys.exit(0 if isinstance(d,dict) and not d.get("Contents") and not d.get("IsTruncated",False) else 1)'; then
+            echo "::error::Temporary object still listed after deletion."
+            exit 1
+          fi
           uploaded=0
           echo "PASS: object deletion verified"
           printf '### Cloudflare R2 connection verified\n\nBucket: biosins-media\n\nList, upload, read, byte comparison and cleanup passed.\n' >> "$GITHUB_STEP_SUMMARY"
