@@ -1,0 +1,1892 @@
+{
+  "status": "draft-not-publishable",
+  "source": "User supplied June 2024 Shift 1 (26 July 2024 09:00–12:00), 193 pages",
+  "sourceSha256": "edda2b7b147e464acf10cd4f9b23580174fdb29d7bd41bdd5ad30d0de79220c2",
+  "rows": [
+    {
+      "n": 1,
+      "id": "703501",
+      "part": "A",
+      "page": 4,
+      "sourceBox": [
+        33.374,
+        164.25,
+        444.976,
+        290.239
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 2,
+      "id": "703512",
+      "part": "A",
+      "page": 5,
+      "sourceBox": [
+        33.374,
+        66.765,
+        444.976,
+        263.445
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 3,
+      "id": "703517",
+      "part": "A",
+      "page": 5,
+      "sourceBox": [
+        33.374,
+        626.02,
+        443.836,
+        729.776
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 4,
+      "id": "703519",
+      "part": "A",
+      "page": 6,
+      "sourceBox": [
+        33.374,
+        433.901,
+        441.556,
+        562.171
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 5,
+      "id": "703508",
+      "part": "A",
+      "page": 7,
+      "sourceBox": [
+        33.374,
+        487.489,
+        444.976,
+        588.395
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 6,
+      "id": "703510",
+      "part": "A",
+      "page": 8,
+      "sourceBox": [
+        33.374,
+        434.471,
+        403.36,
+        542.788
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 7,
+      "id": "703504",
+      "part": "A",
+      "page": 9,
+      "sourceBox": [
+        33.374,
+        447.013,
+        447.257,
+        563.311
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 8,
+      "id": "703507",
+      "part": "A",
+      "page": 10,
+      "sourceBox": [
+        33.374,
+        454.994,
+        440.415,
+        578.703
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 9,
+      "id": "703502",
+      "part": "A",
+      "page": 11,
+      "sourceBox": [
+        33.374,
+        483.499,
+        446.686,
+        620.889
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 10,
+      "id": "703515",
+      "part": "A",
+      "page": 12,
+      "sourceBox": [
+        33.374,
+        504.022,
+        443.836,
+        630.581
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 11,
+      "id": "703509",
+      "part": "A",
+      "page": 13,
+      "sourceBox": [
+        32,
+        479,
+        560,
+        613
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 12,
+      "id": "703514",
+      "part": "A",
+      "page": 14,
+      "sourceBox": [
+        33.374,
+        66.765,
+        444.976,
+        195.035
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 13,
+      "id": "703518",
+      "part": "A",
+      "page": 15,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 14,
+      "id": "703516",
+      "part": "A",
+      "page": 17,
+      "sourceBox": [
+        33.374,
+        26.859,
+        442.696,
+        313.613
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 15,
+      "id": "703511",
+      "part": "A",
+      "page": 18,
+      "sourceBox": [
+        33.374,
+        66.765,
+        432.434,
+        170.521
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 16,
+      "id": "703513",
+      "part": "A",
+      "page": 18,
+      "sourceBox": [
+        33.374,
+        433.331,
+        446.686,
+        743.458
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 17,
+      "id": "703506",
+      "part": "A",
+      "page": 19,
+      "sourceBox": [
+        33.374,
+        486.919,
+        444.406,
+        592.385
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 18,
+      "id": "703520",
+      "part": "A",
+      "page": 20,
+      "sourceBox": [
+        33.374,
+        425.92,
+        434.145,
+        552.479
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 19,
+      "id": "703503",
+      "part": "A",
+      "page": 22,
+      "sourceBox": [
+        33.374,
+        26.859,
+        449.537,
+        327.295
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 20,
+      "id": "703505",
+      "part": "A",
+      "page": 23,
+      "sourceBox": [
+        33.374,
+        97.55,
+        450.107,
+        210.997
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 21,
+      "id": "703552",
+      "part": "B",
+      "page": 23,
+      "sourceBox": [
+        33.374,
+        503.452,
+        523.648,
+        632.861
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 22,
+      "id": "703558",
+      "part": "B",
+      "page": 24,
+      "sourceBox": [
+        33.374,
+        525.115,
+        511.106,
+        635.142
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 23,
+      "id": "703546",
+      "part": "B",
+      "page": 25,
+      "sourceBox": [
+        33.374,
+        461.835,
+        523.648,
+        586.114
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 24,
+      "id": "703530",
+      "part": "B",
+      "page": 26,
+      "sourceBox": [
+        33.374,
+        537.087,
+        505.405,
+        706.973
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 25,
+      "id": "703535",
+      "part": "B",
+      "page": 28,
+      "sourceBox": [
+        33.374,
+        66.765,
+        521.368,
+        260.594
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 26,
+      "id": "703548",
+      "part": "B",
+      "page": 28,
+      "sourceBox": [
+        33.374,
+        640.842,
+        427.874,
+        726.355
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 27,
+      "id": "703555",
+      "part": "B",
+      "page": 29,
+      "sourceBox": [
+        33.374,
+        422.499,
+        523.648,
+        555.9
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 28,
+      "id": "703561",
+      "part": "B",
+      "page": 30,
+      "sourceBox": [
+        33.374,
+        501.172,
+        427.874,
+        604.928
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 29,
+      "id": "703543",
+      "part": "B",
+      "page": 31,
+      "sourceBox": [
+        33.374,
+        444.163,
+        523.648,
+        564.451
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 30,
+      "id": "703542",
+      "part": "B",
+      "page": 32,
+      "sourceBox": [
+        33.374,
+        470.387,
+        498.564,
+        587.255
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 31,
+      "id": "703566",
+      "part": "B",
+      "page": 34,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 32,
+      "id": "703563",
+      "part": "B",
+      "page": 36,
+      "sourceBox": [
+        33.374,
+        66.765,
+        521.938,
+        216.698
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 33,
+      "id": "703539",
+      "part": "B",
+      "page": 36,
+      "sourceBox": [
+        33.374,
+        594.095,
+        523.078,
+        714.954
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 34,
+      "id": "703565",
+      "part": "B",
+      "page": 37,
+      "sourceBox": [
+        33.374,
+        488.63,
+        522.508,
+        746.879
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 35,
+      "id": "703534",
+      "part": "B",
+      "page": 39,
+      "sourceBox": [
+        33.374,
+        66.766,
+        519.087,
+        207.578
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 36,
+      "id": "703526",
+      "part": "B",
+      "page": 39,
+      "sourceBox": [
+        33.374,
+        531.387,
+        290.483,
+        645.404
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 37,
+      "id": "703564",
+      "part": "B",
+      "page": 40,
+      "sourceBox": [
+        33.374,
+        464.116,
+        524.218,
+        598.657
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 38,
+      "id": "703532",
+      "part": "B",
+      "page": 41,
+      "sourceBox": [
+        33.374,
+        513.143,
+        525.358,
+        651.674
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 39,
+      "id": "703569",
+      "part": "B",
+      "page": 42,
+      "sourceBox": [
+        33.374,
+        534.807,
+        520.798,
+        736.048
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 40,
+      "id": "703549",
+      "part": "B",
+      "page": 44,
+      "sourceBox": [
+        33.374,
+        66.765,
+        521.938,
+        216.127
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 41,
+      "id": "703523",
+      "part": "B",
+      "page": 45,
+      "sourceBox": [
+        33.374,
+        26.86,
+        523.648,
+        358.65
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 42,
+      "id": "703529",
+      "part": "B",
+      "page": 46,
+      "sourceBox": [
+        33.374,
+        147.718,
+        523.078,
+        273.137
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 43,
+      "id": "703544",
+      "part": "B",
+      "page": 46,
+      "sourceBox": [
+        33.374,
+        582.695,
+        523.648,
+        707.544
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 44,
+      "id": "703560",
+      "part": "B",
+      "page": 47,
+      "sourceBox": [
+        33.374,
+        474.947,
+        497.994,
+        578.133
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 45,
+      "id": "703538",
+      "part": "B",
+      "page": 48,
+      "sourceBox": [
+        33.374,
+        478.368,
+        521.368,
+        626.02
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 46,
+      "id": "703541",
+      "part": "B",
+      "page": 49,
+      "sourceBox": [
+        33.374,
+        567.873,
+        443.266,
+        687.591
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 47,
+      "id": "703551",
+      "part": "B",
+      "page": 50,
+      "sourceBox": [
+        33.374,
+        492.05,
+        511.106,
+        615.189
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 48,
+      "id": "703556",
+      "part": "B",
+      "page": 51,
+      "sourceBox": [
+        33.374,
+        481.79,
+        488.873,
+        587.826
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 49,
+      "id": "703562",
+      "part": "B",
+      "page": 52,
+      "sourceBox": [
+        33.374,
+        456.136,
+        503.695,
+        594.667
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 50,
+      "id": "703524",
+      "part": "B",
+      "page": 53,
+      "sourceBox": [
+        33.374,
+        523.976,
+        523.078,
+        710.964
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 51,
+      "id": "703521",
+      "part": "B",
+      "page": 55,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 52,
+      "id": "703536",
+      "part": "B",
+      "page": 57,
+      "sourceBox": [
+        33.374,
+        66.765,
+        521.938,
+        249.193
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 53,
+      "id": "703567",
+      "part": "B",
+      "page": 58,
+      "sourceBox": [
+        33.374,
+        66.765,
+        520.798,
+        184.203
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 54,
+      "id": "703528",
+      "part": "B",
+      "page": 58,
+      "sourceBox": [
+        33.374,
+        489.199,
+        517.947,
+        608.917
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 55,
+      "id": "703531",
+      "part": "B",
+      "page": 59,
+      "sourceBox": [
+        33.374,
+        499.461,
+        520.228,
+        624.31
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 56,
+      "id": "703568",
+      "part": "B",
+      "page": 60,
+      "sourceBox": [
+        33.374,
+        496.041,
+        521.368,
+        616.33
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 57,
+      "id": "703533",
+      "part": "B",
+      "page": 61,
+      "sourceBox": [
+        33.374,
+        495.471,
+        505.975,
+        626.021
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 58,
+      "id": "703537",
+      "part": "B",
+      "page": 63,
+      "sourceBox": [
+        33.374,
+        26.859,
+        535.62,
+        340.977
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 59,
+      "id": "703557",
+      "part": "B",
+      "page": 64,
+      "sourceBox": [
+        33.374,
+        100.4,
+        482.602,
+        222.969
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 60,
+      "id": "703547",
+      "part": "B",
+      "page": 64,
+      "sourceBox": [
+        33.374,
+        516.564,
+        525.358,
+        698.991
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 61,
+      "id": "703570",
+      "part": "B",
+      "page": 66,
+      "sourceBox": [
+        33.374,
+        66.767,
+        522.508,
+        219.55
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 62,
+      "id": "703553",
+      "part": "B",
+      "page": 66,
+      "sourceBox": [
+        33.374,
+        563.312,
+        520.798,
+        687.591
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 63,
+      "id": "703545",
+      "part": "B",
+      "page": 67,
+      "sourceBox": [
+        33.374,
+        497.181,
+        488.873,
+        607.208
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 64,
+      "id": "703554",
+      "part": "B",
+      "page": 68,
+      "sourceBox": [
+        33.374,
+        437.323,
+        523.648,
+        584.406
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 65,
+      "id": "703527",
+      "part": "B",
+      "page": 69,
+      "sourceBox": [
+        33.374,
+        569.583,
+        516.807,
+        696.142
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 66,
+      "id": "703525",
+      "part": "B",
+      "page": 70,
+      "sourceBox": [
+        33.374,
+        507.444,
+        523.078,
+        631.152
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 67,
+      "id": "703550",
+      "part": "B",
+      "page": 71,
+      "sourceBox": [
+        33.374,
+        498.892,
+        527.069,
+        691.011
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 68,
+      "id": "703540",
+      "part": "B",
+      "page": 73,
+      "sourceBox": [
+        33.374,
+        66.766,
+        504.835,
+        182.493
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 69,
+      "id": "703559",
+      "part": "B",
+      "page": 73,
+      "sourceBox": [
+        33.374,
+        483.499,
+        522.508,
+        607.208
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 70,
+      "id": "703522",
+      "part": "B",
+      "page": 74,
+      "sourceBox": [
+        33.374,
+        482.358,
+        524.218,
+        606.067
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 71,
+      "id": "703640",
+      "part": "C",
+      "page": 75,
+      "sourceBox": [
+        33.374,
+        509.721,
+        528.209,
+        742.317
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 72,
+      "id": "703632",
+      "part": "C",
+      "page": 77,
+      "sourceBox": [
+        33.374,
+        66.765,
+        519.658,
+        212.707
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 73,
+      "id": "703577",
+      "part": "C",
+      "page": 78,
+      "sourceBox": [
+        33.374,
+        26.862,
+        525.928,
+        299.363
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 74,
+      "id": "703608",
+      "part": "C",
+      "page": 79,
+      "sourceBox": [
+        33.374,
+        87.291,
+        523.078,
+        423.642
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 75,
+      "id": "703575",
+      "part": "C",
+      "page": 81,
+      "sourceBox": [
+        33.374,
+        26.86,
+        525.358,
+        300.501
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 76,
+      "id": "703629",
+      "part": "C",
+      "page": 82,
+      "sourceBox": [
+        33.374,
+        59.926,
+        522.508,
+        406.539
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 77,
+      "id": "703603",
+      "part": "C",
+      "page": 84,
+      "sourceBox": [
+        33.374,
+        26.861,
+        524.218,
+        312.475
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 78,
+      "id": "703639",
+      "part": "C",
+      "page": 85,
+      "sourceBox": [
+        33.374,
+        86.72,
+        529.919,
+        494.332
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 79,
+      "id": "703586",
+      "part": "C",
+      "page": 87,
+      "sourceBox": [
+        33.374,
+        26.86,
+        524.788,
+        352.949
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 80,
+      "id": "703631",
+      "part": "C",
+      "page": 88,
+      "sourceBox": [
+        33.374,
+        134.608,
+        507.686,
+        362.073
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 81,
+      "id": "703601",
+      "part": "C",
+      "page": 90,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 82,
+      "id": "703584",
+      "part": "C",
+      "page": 92,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 83,
+      "id": "703574",
+      "part": "C",
+      "page": 94,
+      "sourceBox": [
+        33.374,
+        145.44,
+        525.358,
+        266.868
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 84,
+      "id": "703590",
+      "part": "C",
+      "page": 95,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 85,
+      "id": "703644",
+      "part": "C",
+      "page": 97,
+      "sourceBox": [
+        33.374,
+        26.861,
+        524.218,
+        342.119
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 86,
+      "id": "703595",
+      "part": "C",
+      "page": 98,
+      "sourceBox": [
+        33.374,
+        146.01,
+        524.788,
+        687.022
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 87,
+      "id": "703604",
+      "part": "C",
+      "page": 100,
+      "sourceBox": [
+        33.374,
+        124.346,
+        501.985,
+        417.37
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 88,
+      "id": "703611",
+      "part": "C",
+      "page": 102,
+      "sourceBox": [
+        33.374,
+        66.765,
+        523.648,
+        314.753
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 89,
+      "id": "703585",
+      "part": "C",
+      "page": 103,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 90,
+      "id": "703599",
+      "part": "C",
+      "page": 105,
+      "sourceBox": [
+        33.374,
+        72.468,
+        524.218,
+        335.848
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 91,
+      "id": "703600",
+      "part": "C",
+      "page": 106,
+      "sourceBox": [
+        33.374,
+        59.927,
+        524.218,
+        453.857
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 92,
+      "id": "703625",
+      "part": "C",
+      "page": 107,
+      "sourceBox": [
+        33.374,
+        591.245,
+        522.508,
+        721.225
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 93,
+      "id": "703581",
+      "part": "C",
+      "page": 108,
+      "sourceBox": [
+        33.374,
+        501.171,
+        501.415,
+        728.066
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 94,
+      "id": "703612",
+      "part": "C",
+      "page": 110,
+      "sourceBox": [
+        33.374,
+        26.86,
+        528.779,
+        313.613
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 95,
+      "id": "703598",
+      "part": "C",
+      "page": 111,
+      "sourceBox": [
+        33.374,
+        146.008,
+        523.648,
+        659.086
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 96,
+      "id": "703645",
+      "part": "C",
+      "page": 113,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 97,
+      "id": "703642",
+      "part": "C",
+      "page": 115,
+      "sourceBox": [
+        33.374,
+        66.766,
+        522.508,
+        275.418
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 98,
+      "id": "703589",
+      "part": "C",
+      "page": 116,
+      "sourceBox": [
+        33.374,
+        66.767,
+        526.499,
+        321.026
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 99,
+      "id": "703613",
+      "part": "C",
+      "page": 117,
+      "sourceBox": [
+        33.374,
+        38.263,
+        527.639,
+        336.418
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 100,
+      "id": "703606",
+      "part": "C",
+      "page": 118,
+      "sourceBox": [
+        33.374,
+        121.495,
+        545.311,
+        462.977
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 101,
+      "id": "703626",
+      "part": "C",
+      "page": 120,
+      "sourceBox": [
+        33.374,
+        66.768,
+        511.106,
+        315.326
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 102,
+      "id": "703571",
+      "part": "C",
+      "page": 121,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 103,
+      "id": "703635",
+      "part": "C",
+      "page": 123,
+      "sourceBox": [
+        33.374,
+        66.767,
+        519.658,
+        293.661
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 104,
+      "id": "703634",
+      "part": "C",
+      "page": 124,
+      "sourceBox": [
+        33.374,
+        26.86,
+        523.078,
+        311.334
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 105,
+      "id": "703636",
+      "part": "C",
+      "page": 125,
+      "sourceBox": [
+        33.374,
+        66.765,
+        520.228,
+        310.192
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 106,
+      "id": "703592",
+      "part": "C",
+      "page": 126,
+      "sourceBox": [
+        33.374,
+        62.205,
+        524.788,
+        430.481
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 107,
+      "id": "703580",
+      "part": "C",
+      "page": 128,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 108,
+      "id": "703578",
+      "part": "C",
+      "page": 130,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 109,
+      "id": "703622",
+      "part": "C",
+      "page": 132,
+      "sourceBox": [
+        33.374,
+        66.763,
+        520.798,
+        222.967
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 110,
+      "id": "703594",
+      "part": "C",
+      "page": 133,
+      "sourceBox": [
+        33.374,
+        26.862,
+        524.788,
+        295.943
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 111,
+      "id": "703633",
+      "part": "C",
+      "page": 134,
+      "sourceBox": [
+        33.374,
+        97.555,
+        523.648,
+        342.692
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 112,
+      "id": "703579",
+      "part": "C",
+      "page": 135,
+      "sourceBox": [
+        33.374,
+        66.763,
+        510.536,
+        322.162
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 113,
+      "id": "703614",
+      "part": "C",
+      "page": 136,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 114,
+      "id": "703593",
+      "part": "C",
+      "page": 138,
+      "sourceBox": [
+        33.374,
+        99.834,
+        524.788,
+        408.821
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 115,
+      "id": "703621",
+      "part": "C",
+      "page": 139,
+      "sourceBox": [
+        33.374,
+        615.759,
+        520.798,
+        737.187
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 116,
+      "id": "703588",
+      "part": "C",
+      "page": 140,
+      "sourceBox": [
+        33.374,
+        474.949,
+        524.788,
+        701.273
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 117,
+      "id": "703618",
+      "part": "C",
+      "page": 143,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 118,
+      "id": "703573",
+      "part": "C",
+      "page": 144,
+      "sourceBox": [
+        33.374,
+        449.864,
+        525.358,
+        582.694
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 119,
+      "id": "703624",
+      "part": "C",
+      "page": 146,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 120,
+      "id": "703627",
+      "part": "C",
+      "page": 148,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 121,
+      "id": "703602",
+      "part": "C",
+      "page": 150,
+      "sourceBox": [
+        33.374,
+        66.765,
+        524.218,
+        281.118
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 122,
+      "id": "703605",
+      "part": "C",
+      "page": 151,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 123,
+      "id": "703607",
+      "part": "C",
+      "page": 152,
+      "sourceBox": [
+        33.374,
+        169.384,
+        524.788,
+        500.035
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 124,
+      "id": "703641",
+      "part": "C",
+      "page": 154,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 125,
+      "id": "703610",
+      "part": "C",
+      "page": 156,
+      "sourceBox": [
+        33.374,
+        66.771,
+        523.078,
+        285.684
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 126,
+      "id": "703587",
+      "part": "C",
+      "page": 157,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 127,
+      "id": "703591",
+      "part": "C",
+      "page": 159,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 128,
+      "id": "703596",
+      "part": "C",
+      "page": 161,
+      "sourceBox": [
+        33.374,
+        97.555,
+        524.788,
+        328.44
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 129,
+      "id": "703630",
+      "part": "C",
+      "page": 162,
+      "sourceBox": [
+        33.374,
+        59.929,
+        522.508,
+        421.364
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 130,
+      "id": "703628",
+      "part": "C",
+      "page": 164,
+      "sourceBox": [
+        33.374,
+        66.765,
+        522.508,
+        241.781
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 131,
+      "id": "703609",
+      "part": "C",
+      "page": 165,
+      "sourceBox": [
+        33.374,
+        26.862,
+        525.358,
+        322.737
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 132,
+      "id": "703615",
+      "part": "C",
+      "page": 166,
+      "sourceBox": [
+        33.374,
+        67.908,
+        525.358,
+        388.867
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 133,
+      "id": "703619",
+      "part": "C",
+      "page": 168,
+      "sourceBox": [
+        33.374,
+        26.863,
+        523.078,
+        316.468
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 134,
+      "id": "703643",
+      "part": "C",
+      "page": 169,
+      "sourceBox": [
+        33.374,
+        59.923,
+        560.134,
+        462.974
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 135,
+      "id": "703637",
+      "part": "C",
+      "page": 171,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 136,
+      "id": "703576",
+      "part": "C",
+      "page": 173,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 137,
+      "id": "703583",
+      "part": "C",
+      "page": 175,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 138,
+      "id": "703597",
+      "part": "C",
+      "page": 177,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 139,
+      "id": "703638",
+      "part": "C",
+      "page": 179,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 140,
+      "id": "703617",
+      "part": "C",
+      "page": 181,
+      "sourceBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "fullPageScan": true
+    },
+    {
+      "n": 141,
+      "id": "703616",
+      "part": "C",
+      "page": 183,
+      "sourceBox": [
+        33.374,
+        66.77,
+        523.078,
+        234.945
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 142,
+      "id": "703572",
+      "part": "C",
+      "page": 184,
+      "sourceBox": [
+        33.374,
+        66.767,
+        525.358,
+        282.26
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 143,
+      "id": "703582",
+      "part": "C",
+      "page": 185,
+      "sourceBox": [
+        33.374,
+        66.765,
+        520.228,
+        311.332
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 144,
+      "id": "703620",
+      "part": "C",
+      "page": 186,
+      "sourceBox": [
+        33.374,
+        59.927,
+        499.134,
+        372.905
+      ],
+      "fullPageScan": false
+    },
+    {
+      "n": 145,
+      "id": "703623",
+      "part": "C",
+      "page": 187,
+      "sourceBox": [
+        33.374,
+        145.442,
+        511.676,
+        465.26
+      ],
+      "fullPageScan": false
+    }
+  ]
+}
