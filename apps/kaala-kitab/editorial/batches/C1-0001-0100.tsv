@@ -11,7 +11,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 10	Wise	In the following sentence, select the synonym of PRUDENT: It was prudent to seek advice before signing the agreement.	Hasty	Credulous	Reckless	In this context, prudent means wise.
 11	Friendly	In the following sentence, select the synonym of CORDIAL: The two delegations maintained cordial relations.	Formal	Hostile	Indifferent	In this context, cordial means friendly.
 12	Scholarly	In the following sentence, select the synonym of ERUDITE: The erudite historian cited numerous ancient manuscripts.	Verbose	Imaginative	Inexperienced	In this context, erudite means scholarly.
-13	Authentic	In the following sentence, select the synonym of GENUINE: The expert confirmed that the document was genuine.	Imitation	Obsolete	Concealed	In this context, genuine means authentic.
+13	Authentic	In the following sentence, select the synonym of GENUINE: The expert confirmed that the document was genuine.	Counterfeit	Obsolete	Concealed	In this context, genuine means authentic rather than counterfeit.
 14	Rude	In the following sentence, select the synonym of INSOLENT: The clerk's insolent reply offended the visitor.	Assertive	Reserved	Polite	In this context, insolent means rude.
 15	Lessen	In the following sentence, select the synonym of MITIGATE: The new measures should mitigate the impact of the drought.	Conceal	Prolong	Intensify	In this context, mitigate means lessen.
 16	Convince	In the following sentence, select the synonym of PERSUADE: She tried to persuade the panel to reconsider its decision.	Compel	Deceive	Dissuade	In this context, persuade means convince.
@@ -56,7 +56,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 55	Keen	In the following sentence, select the synonym of EAGER: The students were eager to explore the laboratory.	Willing	Reluctant	Apathetic	In this context, eager means keen.
 56	Mysterious	In the following sentence, select the synonym of ENIGMATIC: The enigmatic inscription puzzled the archaeologists.	Intricate	Obvious	Ordinary	In this context, enigmatic means mysterious.
 57	Overstate	In the following sentence, select the synonym of EXAGGERATE: The reporter tended to exaggerate the importance of minor incidents.	Clarify	Understate	Verify	In this context, exaggerate means overstate.
-58	Particular	In the following sentence, select the synonym of FASTIDIOUS: The fastidious diner rejected even dishes with minor imperfections.	Careless	Flexible	Indifferent	In this context, fastidious means particular.
+58	Particular	In the following sentence, select the synonym of FASTIDIOUS: The fastidious diner rejected even dishes with minor imperfections.	Careless	Flexible	Indifferent	Fastidious means very particular about details and standards.
 59	Fatal	In the following sentence, select the synonym of LETHAL: Exposure to a lethal dose can cause death.	Severe	Incurable	Harmless	In this context, lethal means fatal.
 60	Commonplace	In the following sentence, select the synonym of MUNDANE: The diary recorded mundane activities rather than remarkable events.	Exceptional	Extraordinary	Novel	In this context, mundane means commonplace.
 61	Hinder	In the following sentence, select the synonym of OBSTRUCT: The fallen trees obstructed the progress of the rescue workers.	Observe	Facilitate	Accelerate	In this context, obstruct means hinder.
