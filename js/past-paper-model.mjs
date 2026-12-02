@@ -8,14 +8,14 @@ export function choose(paper,answers,q,index){
  answers[q.id]=q.options[index];return true;
 }
 export function summarise(paper,answers){
- const parts=paper.parts.map(p=>({...p,attempted:0,correct:0,wrong:0,skipped:0,score:0}));
+ const parts=paper.parts.map(p=>({...p,attempted:0,correct:0,wrong:0,skipped:0,excluded:0,score:0}));
  for(const q of paper.questions){const p=parts.find(p=>p.id===q.part);const selected=answers[q.id];
   if(!q.options.includes(selected)){p.skipped++;continue;}p.attempted++;
   if(!paper.answerKey)continue;
-  const key=paper.answerKey[q.id];if(key==='dropped'){p.score+=p.positive;continue;}
+  const key=paper.answerKey[q.id];if(key==='excluded'){p.excluded++;continue;}if(key==='dropped'){p.score+=p.positive;continue;}
   if(key.includes(selected)){p.correct++;p.score+=p.positive;}else{p.wrong++;p.score-=p.negative;}
  }
- return {parts,attempted:parts.reduce((n,p)=>n+p.attempted,0),skipped:parts.reduce((n,p)=>n+p.skipped,0),score:paper.answerKey?parts.reduce((n,p)=>n+p.score,0):null};
+ return {parts,attempted:parts.reduce((n,p)=>n+p.attempted,0),skipped:parts.reduce((n,p)=>n+p.skipped,0),excluded:parts.reduce((n,p)=>n+p.excluded,0),correct:parts.reduce((n,p)=>n+p.correct,0),wrong:parts.reduce((n,p)=>n+p.wrong,0),score:paper.answerKey?parts.reduce((n,p)=>n+p.score,0):null};
 }
 export function sanitise(paper,raw){
  if(!raw||raw.id!==paper.id||!Number.isFinite(raw.deadline)||!Number.isFinite(raw.started)||!Number.isInteger(raw.index)||raw.index<0||raw.index>=paper.questions.length)return null;
