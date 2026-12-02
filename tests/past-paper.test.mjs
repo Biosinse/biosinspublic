@@ -1,3 +1,4 @@
+import {nativeQuestion,attendPaper} from '../components/past-paper.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
@@ -85,4 +86,15 @@ test('2025 sessions have separate source metadata, independent routes and no fak
   else{assert.match(map.get(route).content,/Awaiting original paper import/);assert.ok(!map.has(route+'attend/'));}
  }
  assert.equal(originalPaper('csir-net','life-sciences',2025,'june','shift-2'),null);
+});
+
+test('native questions are searchable text with escaped scientific symbols and no screenshot requirement',()=>{
+ const q={n:1,id:'test',part:'A',options:['1','2','3','4'],stem:'If x < 2, choose the correct value.\nα + β = 3.',optionText:['1','2','3','4']};
+ const html=nativeQuestion(q);
+ assert.match(html,/α \+ β = 3/);
+ assert.ok(!html.includes('x < 2'));
+ assert.equal((html.match(/<li>/g)||[]).length,4);
+ assert.doesNotMatch(html,/<img\b/);
+ assert.match(attendPaper(p,base),/data-question-body/);
+ assert.doesNotMatch(nativeQuestion({...q,stem:'<script>bad()</script>'}),/<script>/);
 });
