@@ -319,85 +319,78 @@ export const cellWallTables = [
   },
   {
     "title": "Peptidoglycan biosynthesis and antibiotic targets",
-    "figure": [
-      "Cell wall synthesis.png",
-      "Bradleyhintze",
-      "CC0 1.0",
-      "https://creativecommons.org/publicdomain/zero/1.0/",
-      "A diagram of bacterial wall assembly; follow precursor synthesis, membrane transport and incorporation into wall."
-    ],
     "headers": [
       "Step / location",
-      "Enzyme or substrate",
+      "Component or target",
       "Product / function",
-      "Inhibitor or exam distinction"
+      "Exam distinction"
     ],
     "rows": [
       [
-        "Cytoplasm",
-        "MurA then MurB",
-        "UDP-NAG converted toward UDP-NAM",
-        "Fosfomycin inhibits MurA."
+        "Cytoplasmic sugar preparation",
+        "Cytoplasmic enzymes build activated sugar precursors before wall assembly.",
+        "The precursor sugars supply the NAG and NAM units that alternate in the mature glycan chain.",
+        "Soluble precursor production happens inside the cell even though the finished wall lies outside the membrane."
       ],
       [
-        "Cytoplasm",
-        "MurC, MurD, MurE, MurF",
-        "Sequential addition of stem residues to UDP-NAM",
-        "ATP-dependent ligases; MurF adds D-Ala–D-Ala."
+        "Cytoplasmic stem assembly",
+        "A short peptide stem is built on the activated NAM precursor.",
+        "The sugar-peptide building block provides both wall carbohydrate and a future cross-linking site.",
+        "The peptide belongs to NAM. NAG contributes to the carbohydrate backbone but does not carry the usual stem."
       ],
       [
-        "Cytoplasm",
-        "Alanine racemase; D-Ala–D-Ala ligase",
-        "D-Ala and D-Ala–D-Ala precursor",
-        "D-cycloserine inhibits these enzymes."
+        "Attachment to a lipid carrier",
+        "At the cytoplasmic face, the NAM-peptide unit becomes attached to a membrane lipid carrier.",
+        "This first lipid-linked intermediate is called Lipid I.",
+        "The name describes a precursor carried by a membrane lipid, not a new lipid-made layer of cell wall."
       ],
       [
-        "Inner membrane, cytoplasmic face",
-        "MraY and undecaprenyl phosphate (C55-P)",
-        "Lipid I",
-        "Transfers phospho-MurNAc-pentapeptide onto lipid carrier."
+        "Formation of Lipid II",
+        "The second sugar, NAG, is added to the carrier-linked NAM-peptide intermediate.",
+        "Lipid II contains a disaccharide with a peptide stem attached to a lipid carrier.",
+        "Lipid I carries NAM-peptide; Lipid II additionally carries NAG. Both still use the carrier."
       ],
       [
-        "Inner membrane, cytoplasmic face",
-        "MurG",
-        "Lipid II, with added NAG",
-        "Lipid II contains disaccharide plus peptide on lipid carrier."
+        "Across the plasma membrane",
+        "A membrane transporter exposes the head group of Lipid II to the outer face.",
+        "The glycan-peptide building block becomes accessible to wall-assembly enzymes on that side.",
+        "This is movement between membrane leaflets, not secretion in a membrane-bound vesicle."
       ],
       [
-        "Membrane translocation",
-        "MurJ in many bacteria",
-        "Lipid II moved to outer face",
-        "Not the same as vesicular trafficking in eukaryotes."
-      ],
-      [
-        "Extracytoplasmic assembly",
-        "SEDS proteins and/or class A PBPs",
         "Glycan polymerization",
-        "Polymerization and peptide crosslinking are distinct functions."
+        "Glycan-polymerizing enzymes incorporate the disaccharide units into carbohydrate strands.",
+        "The growing chain extends through glycosidic linkages between its sugars.",
+        "Extending one glycan chain is not the same reaction as connecting peptide stems on two chains."
       ],
       [
-        "Extracytoplasmic assembly",
-        "D,D-transpeptidase PBPs",
-        "Peptide crosslinks",
-        "β-lactams acylate target PBPs."
+        "Peptide cross-linking",
+        "Transpeptidases join peptide stems on neighboring glycan strands.",
+        "The peptide connections stabilize the growing wall as a mesh.",
+        "β-lactams act on susceptible penicillin-binding transpeptidases; they do not directly sever glycan strands."
       ],
       [
-        "Extracytoplasmic assembly",
-        "D-Ala–D-Ala motif of lipid II",
-        "Binding site for glycopeptide",
-        "Vancomycin binds substrate; D-Ala–D-Lac reduces binding."
+        "Glycopeptide target",
+        "Vancomycin binds a peptide motif on susceptible wall precursors.",
+        "Binding obstructs the normal incorporation of accessible building blocks into the wall.",
+        "This is substrate binding rather than direct inactivation of a penicillin-binding enzyme."
       ],
       [
-        "Carrier recycling",
-        "Undecaprenyl pyrophosphate dephosphorylation and recycling",
-        "Regenerates lipid carrier",
-        "Bacitracin binds carrier pyrophosphate and impedes recycling."
+        "Lipid carrier reuse",
+        "Once the building block is transferred, the membrane carrier returns to a usable form.",
+        "Carrier reuse sustains delivery of successive wall precursors.",
+        "Bacitracin interferes with carrier recycling, not with direct linking of peptide stems."
       ],
       [
         "Wall remodeling",
-        "Autolysins and other hydrolases",
-        "Insertion space and daughter-cell separation",
-        "Unbalanced synthesis/hydrolysis can cause loss of integrity."
+        "Controlled wall hydrolases cut selected bonds in the existing mesh.",
+        "Localized remodeling allows expansion and division while preserving overall wall structure.",
+        "Hydrolysis and synthesis are coordinated. A hydrolase cleaves a bond; it does not build a new cross-link."
+      ],
+      [
+        "Overall sequence",
+        "Soluble precursors form inside, carrier-linked units cross the membrane, and polymer assembly follows outside.",
+        "The order separates precursor production, membrane transfer, and formation of the finished wall.",
+        "For drug questions, ask whether the target is a precursor, a carrier, or an enzyme that assembles wall."
       ]
     ],
     "pyq": [
@@ -407,16 +400,16 @@ export const cellWallTables = [
         "csir-2019-december-main"
       ]
     ],
-    "takeaway": "Separate cytoplasmic precursor synthesis, membrane lipid intermediates and external polymer assembly to identify drug targets.",
-    "publishedFigures": [
-      {
-        "src": "https://mdpi-res.com/pharmaceutics/pharmaceutics-18-00106/article_deploy/html/images/pharmaceutics-18-00106-g001-550.jpg",
-        "author": "Bharat Kumar Reddy Sanapalli, Christopher R. Jones and Vidyasrilekha Sanapalli, Pharmaceutics (2026), Fig. 1",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "caption": "Published pathway showing cytoplasmic, membrane-associated and extracellular steps in wall biosynthesis, with representative inhibitor targets. The source article provides a larger view.",
-        "source": "https://www.mdpi.com/1999-4923/18/1/106#fig_body_display_pharmaceutics-18-00106-f001"
-      }
+    "takeaway": "Map the target to the stage and side of the membrane first. Then distinguish adding sugars, joining peptide stems, and reusing the carrier.",
+    "reading": [
+      [
+        "Peptidoglycan precursor transfer and polymerization: overview (PubMed)",
+        "https://pubmed.ncbi.nlm.nih.gov/35274942/"
+      ],
+      [
+        "Cell-wall synthesis inhibitors: broad mechanisms",
+        "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs"
+      ]
     ]
   },
   {
