@@ -142,6 +142,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.match(a4,/class="hy-figure-media hy-enlarge-figure" href="[^"]*passive-transport-tonicity-biosins\.svg" target="_blank"/);
  assert.doesNotMatch(a4,/hy-brand-underlay|hy-published-figure/);
  assert.ok(unit02Extended.A4[0].rows.some(row=>row[0]==='Isotonic surroundings'));
+ const a5=byPath.get(unit+'section-a/subsection-a5/table-01/').content;
+ assert.match(a5,/hy-original-figure hy-blended-plate/);
+ assert.match(a5,/class="hy-figure-media hy-enlarge-figure" href="[^"]*active-transport-pumps-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(a5,/hy-brand-underlay|hy-published-figure/);
+ assert.ok(unit02Extended.A5[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const b6=byPath.get(unit+'section-b/subsection-b6/table-01/').content;
  assert.match(b6,/hy-brand-underlay/);assert.match(b6,/hy-original-figure/);
 });
