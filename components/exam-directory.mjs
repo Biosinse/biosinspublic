@@ -36,7 +36,7 @@ for(const e of examDirectory){
  add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
  }
  const archive=pr+'previous-year-papers/';
- add(archive,p.name+' · Previous Year Papers','Browse by examination year.',[...pc,['Previous Year Papers']],(originalPaper(e.slug,p.slug,2026)?'<p class="directory-notice">June 2026 is available as a full original-paper reader and timed mock. Official scoring awaits the final answer key. Other years are awaiting import.</p>':yearNote(e))+yearGrid(archive,e,p)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
+ add(archive,p.name+' · Previous Year Papers','Browse by examination year.',[...pc,['Previous Year Papers']],(originalPaper(e.slug,p.slug,2026)?'<p class="directory-notice">June 2026 is available as a full original-paper reader and timed mock. Estimated scoring uses independently solved BioSins answers. Other years are awaiting import.</p>':yearNote(e))+yearGrid(archive,e,p)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
  for(const y of yearSlots){
  const py=originalPaper(e.slug,p.slug,y),yr=archive+y+'/';
  if(py){
