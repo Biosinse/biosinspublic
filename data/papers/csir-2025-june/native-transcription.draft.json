@@ -1,0 +1,271 @@
+{
+  "status": "draft-not-publishable",
+  "completed": 22,
+  "rows": {
+    "1": {
+      "stem": "If a map is placed in such a manner that east becomes southeast, then what will northeast become?",
+      "optionText": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "provisionalAnswer": 2
+    },
+    "2": {
+      "stem": "In a box there are 4 white balls and 6 black balls. A ball is drawn at random. If it is white, it is put back along with two more white balls in the box. If it is black, it is put back in the box and then two black balls are thrown out of the box. Now a ball is drawn again at random from the box. Then, what is the probability that it is black?",
+      "optionText": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/5"
+      ],
+      "provisionalAnswer": 1
+    },
+    "3": {
+      "stem": "∛0.99 is closest to",
+      "optionText": [
+        "0.33",
+        "0.14",
+        "0.99",
+        "0.45"
+      ],
+      "provisionalAnswer": 3
+    },
+    "4": {
+      "stem": "A pilgrim starts walking for a journey of 115 km. On the first day he covers 7 km, the next day 9 km, and likewise keeps adding 2 km everyday till he reaches 15 km per day which he maintains for the rest of the journey. How many days in all will he take to complete the journey?",
+      "optionText": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "provisionalAnswer": 3
+    },
+    "5": {
+      "stem": "The population of a town over the years 2000-2007 is shown in the given figure.\nIt can be inferred that during 2000-2007,",
+      "optionText": [
+        "the population increased linearly",
+        "the rate of increase of the population increased linearly",
+        "the rate of increase of the rate of increase of the population increased linearly",
+        "the population increased exponentially"
+      ],
+      "provisionalAnswer": 2,
+      "figureCrop": {
+        "kind": "original-crop",
+        "box": [
+          115,
+          75,
+          605,
+          450
+        ],
+        "sourceSize": [
+          764,
+          670
+        ],
+        "page": 4,
+        "alt": "Population of a town versus year, 2000–2007"
+      }
+    },
+    "6": {
+      "stem": "“Amit is a businessman, so he must be rich”. From which of the following statements does the implication follow?",
+      "optionText": [
+        "Only businessmen are rich",
+        "If one is not a businessman, he cannot be rich",
+        "All businessmen are rich",
+        "Some businessmen are rich"
+      ],
+      "provisionalAnswer": 3
+    },
+    "7": {
+      "stem": "If there is rainfall in a village, flowers will bloom. If flowers bloom, celebrations will definitely take place. Flowers did not bloom. Which of the following is certain?",
+      "optionText": [
+        "Celebrations took place",
+        "Celebrations did not take place",
+        "It did not rain",
+        "It rained too much"
+      ],
+      "provisionalAnswer": 3
+    },
+    "8": {
+      "stem": "If any 9 papers are drawn from a both side printed book, the sum of their page numbers can NEVER be ______.",
+      "optionText": [
+        "9 × (9 + 1)/2",
+        "divisible by 3",
+        "179",
+        "171"
+      ],
+      "provisionalAnswer": 1
+    },
+    "9": {
+      "stem": "An empty plastic mug floats in a bucket of water. When a solid iron ball is kept in the mug it doesn’t sink. When the ball is put in the water it sinks. Compared to when the ball is in water, the water level in the bucket when the ball is in the mug is",
+      "optionText": [
+        "the same",
+        "higher",
+        "lower",
+        "higher or lower depending on the surface area of the ball."
+      ],
+      "provisionalAnswer": 2
+    },
+    "10": {
+      "stem": "A 2 cm wide wooden strip is to be fixed on a photo of 40 cm × 30 cm size all along its four sides. What is the minimum length of the wooden strip required?",
+      "optionText": [
+        "124 cm",
+        "128 cm",
+        "132 cm",
+        "140 cm"
+      ],
+      "provisionalAnswer": 3
+    },
+    "11": {
+      "stem": "A man on a cycle is travelling on a terrain whose height (h) vs distance (d) can be described by a function 10 d⁴ − 5d² in a certain unit (h can be negative). Starting at d = 0, the cycle will have the maximum velocity without pedaling at:",
+      "optionText": [
+        "d = 1/2",
+        "d = 2",
+        "d = 1",
+        "d = √2"
+      ],
+      "provisionalAnswer": 1
+    },
+    "12": {
+      "stem": "MAN is to CROWD is as TREE is to ______",
+      "optionText": [
+        "FOREST",
+        "FRUIT",
+        "BRANCH",
+        "ROOT"
+      ],
+      "provisionalAnswer": 1
+    },
+    "13": {
+      "stem": "Average age of 20 students of a class is 10 years. Average age of these students together with their five teachers is 14. The age of Ramesh Sir, one of their five teachers, is exactly the same as the average age of all their five teachers. The sum of the ages (in years) of all the students and Ramesh Sir is",
+      "optionText": [
+        "214",
+        "224",
+        "230",
+        "241"
+      ],
+      "provisionalAnswer": 3
+    },
+    "14": {
+      "stem": "The sixth largest three-digit odd number among those with all digits distinct is",
+      "optionText": [
+        "989",
+        "987",
+        "973",
+        "971"
+      ],
+      "provisionalAnswer": 3
+    },
+    "15": {
+      "stem": "A block of marble 5 m × 4 m × 2 m in size is cut into rectangular tiles of 1 m × 0.5 m size having thickness of 10 cm. Assuming 10% wastage in cutting, how many tiles will be made?",
+      "optionText": [
+        "240",
+        "360",
+        "480",
+        "720"
+      ],
+      "provisionalAnswer": 4
+    },
+    "16": {
+      "stem": "Which of the following is true?",
+      "optionText": [
+        "π^(π^π) < e^(e^e) < 3^(3^3)",
+        "π^(π^π) < 3^(3^3) < e^(e^e)",
+        "3^(3^3) < e^(e^e) < π^(π^π)",
+        "e^(e^e) < 3^(3^3) < π^(π^π)"
+      ],
+      "provisionalAnswer": 4
+    },
+    "17": {
+      "stem": "What is the remainder when 2023²⁰²⁴ + 2025²⁰²⁴ is divided by 2024?",
+      "optionText": [
+        "0",
+        "2",
+        "223",
+        "2023"
+      ],
+      "provisionalAnswer": 2
+    },
+    "18": {
+      "stem": "On a spherical balloon of 10 cm radius, a circular colour patch has an area of 25 cm². If the balloon is uniformly expanded to a sphere of 50 cm radius, the area of the colour patch in cm² would be",
+      "optionText": [
+        "125",
+        "625",
+        "50",
+        "500"
+      ],
+      "provisionalAnswer": 2
+    },
+    "19": {
+      "stem": "A fresh water tap fills a fish tank in 40 minutes. The same tank is filled by a salt water tap in 120 minutes. If both the taps are open, how many minutes will it take to fill the tank?",
+      "optionText": [
+        "45 minutes",
+        "30 minutes",
+        "25 minutes",
+        "20 minutes"
+      ],
+      "provisionalAnswer": 2
+    },
+    "20": {
+      "stem": "The areas (in km²) under forests in four countries A, B, C and D for the years 2014 and 2024 are shown in the given bar chart:\nThe minimum percentage of deforestation during 2014-2024 was in country",
+      "optionText": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "provisionalAnswer": 4,
+      "figureCrop": {
+        "kind": "original-crop",
+        "box": [
+          42,
+          78,
+          666,
+          422
+        ],
+        "sourceSize": [
+          762,
+          616
+        ],
+        "page": 14,
+        "alt": "Forest area in countries A–D in 2014 and 2024"
+      }
+    },
+    "21": {
+      "stem": "Which one of the following biofuels is classified as a first-generation biofuel?",
+      "optionText": [
+        "Cellulosic ethanol",
+        "Bio-ethanol",
+        "Lignin-based biofuels",
+        "Algal biofuels"
+      ],
+      "provisionalAnswer": 2
+    },
+    "22": {
+      "stem": "A transcript of a gene is shown below, with lines showing introns and rectangles showing exons. A mutation from ‘T’ at the 6th nucleotide position to ‘A’ in the 1st exon of the transcript is isolated.\nWhich one of the following options accurately describes the outcome of this mutation?",
+      "optionText": [
+        "Gain of function",
+        "Loss of function",
+        "No change",
+        "Formation of an altered protein"
+      ],
+      "provisionalAnswer": 2,
+      "figureCrop": {
+        "kind": "original-crop",
+        "box": [
+          65,
+          135,
+          805,
+          305
+        ],
+        "sourceSize": [
+          852,
+          512
+        ],
+        "page": 16,
+        "alt": "Exon and intron schematic, wildtype ATGTATCGA and mutant ATGTAACGA"
+      }
+    }
+  }
+}
