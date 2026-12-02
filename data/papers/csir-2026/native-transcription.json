@@ -1,0 +1,119 @@
+{
+  "1": {
+    "stem": "From the following statement decide which of the arguments is a ‘strong’ argument and which is a ‘weak’ argument.\nStatement I : Should taxes on colour television be increased further?\nArgument I : Yes. Colour television is a luxury item and only rich people buy it.\nArgument II : No. Televisions are bought by the poor too.",
+    "optionText": [
+      "If only argument (I) is strong",
+      "If only argument (II) is strong",
+      "If neither (I) nor (II) is strong",
+      "If both (I) and (II) is strong"
+    ]
+  },
+  "2": {
+    "stem": "In an election between 2 candidates, Baljit gets 60% of the total valid votes. If the total votes were 15,000, what is the number of valid votes that the other candidate Vicky gets if 10% of the total votes were declared invalid?",
+    "optionText": [
+      "5000",
+      "5400",
+      "5500",
+      "5800"
+    ]
+  },
+  "3": {
+    "stem": "Consider the following conditions for two numbers\n(A) their sum is 24\n(B) the sum of 7 times of one number and 5 times of other number is 146.\nFind the bigger number from the two.",
+    "optionText": [
+      "10",
+      "11",
+      "14",
+      "13"
+    ]
+  },
+  "5": {
+    "stem": "A circular dart board consist of three lines passing through the centre such that the circular region is divided into six equal parts. If the area of the circular board is 144π square cm then find the perimeter of the any one region.",
+    "optionText": [
+      "4(π + 4)",
+      "4(π + 6)",
+      "4(π + 3)",
+      "4(π + 2)"
+    ]
+  },
+  "7": {
+    "stem": "Which of the following options does not correctly match with given statement?\n\nFor body moving in a circular path it is observed that a larger force is needed if:",
+    "optionText": [
+      "the speed v of the body is increased",
+      "the radius r of the circle is decreased",
+      "the mass m of the body is increased",
+      "the mass m of the body is decreased"
+    ]
+  },
+  "8": {
+    "stem": "Read the information given below:\n(i) In a family of six persons A, B, C, D, E and F, there are two married couples\n(ii) D is grandmother of A and mother of B\n(iii) C is wife of B and mother of F\n(iv) F is the granddaughter of E\nWho among the following is one of the couples",
+    "optionText": [
+      "C, D",
+      "D, E",
+      "E, B",
+      "A, C"
+    ]
+  },
+  "10": {
+    "stem": "Mohan gave 25% of certain amount to Ram. From the money received Ram spent 20% on fee payment, and 35% on buying books. After the expenses, he is left with Rs. 2700/-. How much money Mohan had?",
+    "optionText": [
+      "Rs. 16,000",
+      "Rs. 20,000",
+      "Rs. 24,000",
+      "Rs. 30,000"
+    ]
+  },
+  "11": {
+    "stem": "Find the number which when added to the terms of 3:5 gives the new ratio as 5:6?",
+    "optionText": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  "12": {
+    "stem": "I am standing at the centre of a circular field. I go down south to the edge of the field and then turning left I walk along the boundary of the field equal to three-eighths of its circumference of field. Then I turn west and go across to the opposite point on the boundary. In which direction am I from the starting point.",
+    "optionText": [
+      "North-West",
+      "South-West",
+      "North",
+      "West"
+    ]
+  },
+  "13": {
+    "stem": "In a coded language BLOOD is coded as 15, LOGICAL is coded as 21 DIRECTION is coded as 27 then which will be the code of REMEMBERING",
+    "optionText": [
+      "36",
+      "33",
+      "30",
+      "39"
+    ]
+  },
+  "15": {
+    "stem": "Five persons A, B, C, D and E are travelling to five different places viz., Hyderabad, Bangalore, Dehradun, Delhi and Pune using different mode of transport viz., Bike, Bus, Car, Flight and Train, not necessarily in the same order. A is not travelling to Pune and is going by flight. D is not travelling to Hyderabad and is going by Bike. B is going to Bangalore. C is going to Delhi by Car. One who is going to Dehradun is going by Bus. Which of the following combination is correct?",
+    "optionText": [
+      "B – Bangalore – Car",
+      "E – Dehradun – Bus",
+      "D – Pune – Train",
+      "A – Dehradun – Flight"
+    ]
+  },
+  "17": {
+    "stem": "Identify the wrong term in the following series.\n\nALARM, LARMA, ARMAL, RAMLA, MALAR",
+    "optionText": [
+      "LARMA",
+      "ARMAL",
+      "RAMLA",
+      "MALAR"
+    ]
+  },
+  "18": {
+    "stem": "Four friends are wearing digital clocks. They have set a timer for drinking water. The timers have been set by them to ring after 30 minute, 1 hour, 1.5 hour and 1 hour 45 minute respectively. If their timer rang together at 12:00 noon. Find out the time when will they ring together again",
+    "optionText": [
+      "6:00 am",
+      "3:00 am",
+      "9:00 am",
+      "10:00 am"
+    ]
+  }
+}
