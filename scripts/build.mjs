@@ -1,6 +1,7 @@
 import {mkdir,rm,writeFile,copyFile,cp,readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {compileEnglishBank} from './english-editorial.mjs';
 import {makePages} from '../components/pages.mjs';
 import {shell} from '../components/ui.mjs';
 import {catalog,levels,exams,categories} from '../data/catalog.mjs';
@@ -13,11 +14,14 @@ const pages=makePages();
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin}));}
 // Publish the self-contained mock application at its existing English Practice route.
 const mockSource=await readFile(path.join(root,'apps/kaala-kitab/index.html'),'utf8');
-const mockBank=JSON.parse(mockSource.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1]);
-if(!mockBank.leaves?.length||!mockBank.leaves.every(leaf=>Array.isArray(leaf.rows)))throw new Error('Invalid Kaala Kitab question bank');
+const mockBank=await compileEnglishBank();
 const mockRoute=path.join(out,'exams/english-practice');
 await mkdir(mockRoute,{recursive:true});
+for(const asset of ['practice.js','practice.css']){
+  await copyFile(path.join(root,'apps/kaala-kitab',asset),path.join(mockRoute,asset));
+}
 const mockPage=mockSource
+  .replace('{{BANK}}',()=>JSON.stringify(mockBank).replaceAll('<','\\u003c'))
   .replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>')
   .replace('<main>','<main id="main">')
   .replace('</head>',`<meta name="robots" content="index, follow"><link rel="canonical" href="${origin}/exams/english-practice/"></head>`);

@@ -45,7 +45,7 @@ add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude 
 for(const e of exams)if(e.slug!=='upessc')add('/exams/'+e.slug+'/',e.name,e.description,'exams',examPathway(e),'',e.slug==='csir-net'?{styles:['/css/ecology.css']}:{});
 pages.push(...makeUpesscPages());
 pages.push(...makeEcologyPages());
-for(const e of examSupport){if(e.slug==='english-practice'){add('/exams/english-practice/','The Kaala Kitab — SSC English Mock Tests','Timed vocabulary mock tests and performance analysis.','exams','','',{indexable:true});}else add('/exams/'+e.slug+'/',e.name,'A dedicated '+e.label.toLowerCase()+' pathway, currently in preparation.','exams',supportPathway(e));}
+for(const e of examSupport){if(e.slug==='english-practice'){add('/exams/english-practice/','BioSins | English Vocabulary Practice','Timed vocabulary mock tests and performance analysis.','exams','','',{indexable:true});}else add('/exams/'+e.slug+'/',e.name,'A dedicated '+e.label.toLowerCase()+' pathway, currently in preparation.','exams',supportPathway(e));}
 add(examNotePath,'Membrane structure: focused revision','A concise membrane review with original practice questions.','exams',examRevision());
 add('/explore/','Explore','Follow your curiosity into Biology.','explore',exploreLanding());
 for(const c of categories)add('/explore/'+c.slug+'/',c.name,c.description,'explore',categoryPage(c));
