@@ -189,3 +189,40 @@ test('December 2024 Shift 2 has all native questions, source-only figures, corre
  assert.doesNotMatch(page.content,/<(?:iframe|embed|object)\b|csir-2024-december-shift-2\/\d{3}\.jpg|Chosen Option|Application No/i);
  assert.equal((page.content.match(/\/assets\/papers\/csir-2024-december-shift-2\/figure-[^"]+\.png/g)||[]).length,35);
 });
+
+test('June 2024 Shift 1 has native questions, exact original figures and official final scoring',()=>{
+ const p=originalPaper('csir-net','life-sciences',2024,'june','shift-1');
+ assert.ok(p);assert.ok(validatePaper(p));assert.equal(p.questions.length,145);
+ assert.deepEqual(p.parts.map(x=>x.count),[20,50,75]);assert.deepEqual(p.parts.map(x=>x.limit),[15,35,25]);
+ assert.deepEqual(p.questions.map(q=>Number(q.id)).sort((a,b)=>a-b),Array.from({length:145},(_,i)=>703501+i));
+ assert.equal(p.questions.reduce((sum,q)=>sum+q.optionText.length,0),580);
+ const assets=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2024-june-shift-1/'));
+ assert.equal(assets.length,36);assert.equal(new Set(assets.map(x=>x.path)).size,36);
+ const paths=new Set(assets.map(x=>x.path));
+ for(const q of p.questions){assert.ok(q.stem.trim());assert.equal(q.optionText.length,4);assert.equal(new Set(q.optionText).size,4);assert.ok(q.optionText.every(o=>o.trim()));assert.match(q.optionIdStatus,/Original option IDs not printed/);assert.doesNotMatch(q.stem+' '+q.optionText.join(' '),/https?:\/\/|Save & Print|Application No|Chosen Option/i);if(q.stem.includes('[[figure]]'))assert.ok(q.image);if(q.image)assert.ok(paths.has(q.image));for(const f of q.optionFigures??[])if(f)assert.ok(paths.has(f.image));}
+ for(const a of assets){assert.match(a.path,/figure-\d+(?:-option-\d+)?\.png$/);assert.deepEqual([...a.bytes.subarray(0,8)],[137,80,78,71,13,10,26,10]);}
+ for(const n of [91,104,127])assert.equal(p.questions[n-1].optionFigures.length,4);
+ assert.equal(p.answerKeyType,'official-source-copy');assert.equal(Object.keys(p.answerKey).length,145);
+ assert.match(p.keySource,/Notice_20240911185103\.pdf#page=5$/);
+ const q=p.questions.find(q=>q.id==='703630');assert.deepEqual(p.answerKey[q.id],[q.options[0],q.options[1]]);
+ for(const i of [0,1])assert.equal(summarise(p,{[q.id]:q.options[i]}).correct,1);
+ assert.equal(summarise(p,{[q.id]:q.options[2]}).score,-1);
+ const perfect={};
+ for(const part of p.parts){
+  for(const item of p.questions.filter(x=>x.part===part.id).slice(0,part.limit)){
+   assert.equal(choose(p,perfect,item,item.options.indexOf(p.answerKey[item.id][0])),true);
+  }
+ }
+ const result=summarise(p,perfect);
+ assert.equal(result.attempted,75);assert.equal(result.correct,75);assert.equal(result.score,200);
+ const other=originalPaper('csir-net','life-sciences',2024,'december','shift-2');
+ assert.notEqual(p.id,other.id);
+ assert.equal(sanitise(other,{id:p.id,started:10,deadline:1000,index:0,answers:perfect,flags:[]}),null);
+ const map=new Map(makePages().map(x=>[x.path,x])),root='/exams/csir-net/life-sciences/previous-year-papers/2024/june/shift-1/';
+ const page=map.get(root+'view/');assert.ok(page);assert.ok(map.has(root+'attend/'));
+ assert.equal((page.content.match(/data-question-number="/g)||[]).length,145);
+ assert.equal((page.content.match(/class="paper-native-options"/g)||[]).length,145);
+ assert.match(page.content,/paper-data-table/);assert.doesNotMatch(page.content,/\[\[figure\]\]/);
+ assert.doesNotMatch(page.content,/<(?:iframe|embed|object)\b|csir-2024-june-shift-1\/\d{3}\.jpg|Chosen Option|Application No/i);
+ assert.equal((page.content.match(/\/assets\/papers\/csir-2024-june-shift-1\/figure-[^"]+\.png/g)||[]).length,36);
+});

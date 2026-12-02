@@ -112,7 +112,7 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
   }
   return q;
  });
- const paper={id:'csir-life-sciences-'+meta.year+'-'+meta.cycle+'-'+meta.entry,exam:csir2026.exam,subject:csir2026.subject,year:meta.year,session:meta.session,date:meta.date,shift:meta.shift===1?'Shift 1 · 9 AM–12 PM':'Shift 2 · 3 PM–6 PM',duration:180,maxMarks:200,source:manifest.source,keySource:meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
+ const paper={id:'csir-life-sciences-'+meta.year+'-'+meta.cycle+'-'+meta.entry,exam:csir2026.exam,subject:csir2026.subject,year:meta.year,session:meta.session,date:meta.date,shift:meta.shift===1?'Shift 1 · 9 AM–12 PM':'Shift 2 · 3 PM–6 PM',duration:180,maxMarks:200,source:manifest.source,keySource:manifest.keySource??meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
  validatePaper(paper);
  extraAssets.push(...pendingAssets);
  paperRegistry.set('csir-net/life-sciences/'+meta.year+'/'+meta.cycle+'/'+meta.entry,paper);
