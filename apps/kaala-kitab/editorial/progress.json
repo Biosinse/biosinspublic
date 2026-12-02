@@ -1381,7 +1381,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "8171775f300a9b361c46a395f05a67e553776b5d"
     },
     {
       "id": "D1-0201-0300",
@@ -1389,7 +1389,7 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "8171775f300a9b361c46a395f05a67e553776b5d"
     },
     {
       "id": "D1-0301-0400",
