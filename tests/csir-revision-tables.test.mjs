@@ -72,3 +72,24 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
   for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
  });
 });
+
+test('all high-yield pages load the isolated reader stylesheet and script; every table has full reading controls',()=>{
+ const libraryPages=pages.filter(p=>p.path.startsWith(tableLibraryRoot));
+ for(const p of libraryPages){
+  assert.match(p.bodyClass,/hy-library-page/);
+  assert.ok(p.styles.includes('/css/revision-reader-v2.css'));
+  assert.ok(p.scripts.includes('/js/revision-reader-v2.js'));
+  if(!p.content.includes('<table class="hy-table">'))continue;
+  assert.match(p.content,/hy-table-panel/);
+  assert.match(p.content,/data-hy-view="cards"/);
+  assert.match(p.content,/data-hy-view="table"/);
+  assert.match(p.content,/hy-cell-label/);
+  assert.match(p.content,/hy-nav-top/);
+  assert.match(p.content,/hy-nav-bottom/);
+  assert.match(p.content,/class="hy-btn hy-btn-primary"/);
+  assert.match(p.content,/<progress value="/);
+ }
+ const section=byPath.get(tableUnitUrl(1)+'section-a/').content;
+ assert.match(section,/hy-ready/);assert.match(section,/hy-pending/);
+ assert.match(section,/Open tables/);assert.match(section,/class="hy-btn hy-btn-primary"/);
+});
