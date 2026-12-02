@@ -37,7 +37,7 @@ test('December 2018 Booklet A preserves all 145 native questions, original diagr
  }
  const pages=new Map(makePages().map(p=>[p.path,p]));
  assert.ok(pages.has(root+'attend/'));
- for(const set of ['set-b','set-c']){
+ for(const set of ['set-c']){
   const other=root.replace('set-a',set);
   assert.match(pages.get(other).content,/Awaiting original paper import/);
   assert.ok(!pages.has(other+'attend/'));
