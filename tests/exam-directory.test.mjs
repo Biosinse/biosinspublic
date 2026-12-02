@@ -11,11 +11,11 @@ test('all exam groups and routes exist without duplicate URLs',()=>{
   assert.ok(byPath.has(base),base);
   for(const p of e.papers){
    const pr=base+p.slug+'/';
-   for(const section of ['','study/','quick-revision/','previous-year-papers/'])assert.ok(byPath.has(pr+section),pr+section);
+   for(const section of ['','study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(byPath.has(pr+section),pr+section);
    for(const year of yearSlots)assert.ok(byPath.has(pr+'previous-year-papers/'+year+'/'));
    for(let i=0;i<p.units.length;i++){
     const u=pr+'unit-'+String(i+1).padStart(2,'0')+'/';
-    for(const section of ['','study/','quick-revision/','previous-year-papers/'])assert.ok(byPath.has(u+section),u+section);
+    for(const section of ['','study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(byPath.has(u+section),u+section);
     for(const year of yearSlots)assert.ok(byPath.has(u+'previous-year-papers/'+year+'/'));
    }
   }
@@ -30,4 +30,22 @@ test('archive placeholders are not described as published papers',()=>{
  const page=byPath.get('/exams/gate-xl/zoology/previous-year-papers/2026/');
  assert.match(page.content,/No paper is claimed/);
  assert.equal(page.indexable,false);
+});
+
+test('every subject dashboard offers exactly four modes and no duplicate unit grid',()=>{
+ for(const e of examDirectory)for(const p of e.papers){
+  const root='/exams/'+e.slug+'/'+p.slug+'/';
+  const html=byPath.get(root).content;
+  assert.equal((html.match(/class="directory-card"/g)||[]).length,4,root);
+  assert.doesNotMatch(html,/Units and topics/);
+  for(const route of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+root+route+'"'));
+  assert.match(byPath.get(root+'practice/').content,/data-biology-practice/);
+ }
+});
+test('KSET is a separate teaching eligibility pathway from KCET',()=>{
+ const kcet=examDirectory.find(e=>e.slug==='kcet'),kset=examDirectory.find(e=>e.slug==='kset');
+ assert.equal(kcet.group,'ug');assert.equal(kset.group,'teaching');
+ assert.equal(kset.papers.find(p=>p.slug==='life-sciences').units.length,13);
+ assert.match(byPath.get('/exams/kset/').content,/Paper II · 28/);
+ assert.match(byPath.get('/exams/kcet/').content,/UGCET Biology/);
 });
