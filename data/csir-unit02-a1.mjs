@@ -490,13 +490,6 @@ export const cellWallTables = [
   },
   {
     "title": "Capsules, slime layers, S-layers and biofilms",
-    "figure": [
-      "Bacterial mucoid diagram.png",
-      "Y tambe",
-      "CC BY-SA 2.5",
-      "https://creativecommons.org/licenses/by-sa/2.5/",
-      "Compare an organized capsule, diffuse slime layer and community biofilm matrix."
-    ],
     "headers": [
       "Structure",
       "Composition / organization",
@@ -506,65 +499,57 @@ export const cellWallTables = [
     "rows": [
       [
         "Capsule",
-        "Organized, firmly associated glycocalyx; often polysaccharide",
-        "Adhesion, protection against desiccation and phagocytosis in some species",
-        "Bacillus anthracis capsule is poly-D-glutamate, not polysaccharide."
+        "A capsule is an organized extracellular layer closely associated with an individual cell. Many contain polysaccharides, but composition varies.",
+        "It creates a distinct interface between the cell envelope and the surroundings.",
+        "Look for an organized, well-defined coating around one cell; a capsule is not necessarily a sugar-only structure."
       ],
       [
         "Slime layer",
-        "Diffuse, loosely attached extracellular polymer",
-        "Surface attachment and moisture retention",
-        "Less sharply bounded than a capsule."
+        "A slime layer is a diffuse extracellular coating whose material is less firmly associated with the cell.",
+        "The loose material forms a less sharply bounded interface with the surrounding environment.",
+        "Capsules and slime layers can both be glycocalyces. Their degree of organization and attachment distinguishes them."
       ],
       [
         "S-layer",
-        "Ordered crystalline protein or glycoprotein array",
-        "Surface protection, shape and molecular sieving",
-        "Can be principal wall structure of archaea."
+        "An S-layer is a regularly ordered lattice of protein or glycoprotein subunits on the surface.",
+        "The repeated subunits form a distinct, organized outer envelope layer.",
+        "A periodic S-layer is not an amorphous glycocalyx. In many archaea it is a major structural surface covering."
       ],
       [
         "Biofilm matrix",
-        "Extracellular polysaccharides, proteins, extracellular DNA and other material",
-        "Community architecture and environmental tolerance",
-        "Biofilm is a community state, not synonymous with capsule."
+        "A microbial community can be embedded in extracellular matrix containing polysaccharides, proteins and extracellular DNA.",
+        "The shared matrix occupies spaces between cells and provides community-scale structural support.",
+        "A capsule surrounds an individual cell; biofilm matrix is shared across a community and can contain several cell types."
       ],
       [
-        "Fimbriae / pili",
-        "Proteinaceous appendages",
-        "Adhesion; certain pili mediate conjugation or motility",
-        "Not glycocalyx polymers."
+        "Fimbriae and pili",
+        "Fimbriae and pili are individual protein filaments projecting from the cell surface.",
+        "Some of these surface appendages participate in physical attachment; their functions vary by type.",
+        "Filaments are discrete appendages. They are not a continuous surface coat, a lattice sheet, or an extracellular matrix."
       ],
       [
-        "Negative staining",
-        "Contrast around unstained capsule",
-        "Visualizes clear halo in suitable preparations",
-        "Halo is not automatically a membrane or endospore."
+        "Interpreting a surface halo",
+        "An image can show a lighter zone surrounding a cell with a clear boundary.",
+        "The halo marks a difference in visual contrast between the cell and its surroundings.",
+        "A halo alone does not identify the chemical material or prove that the boundary is a membrane."
       ],
       [
-        "Capsule-loss phenotype",
-        "May reduce resistance to phagocytosis or attachment depending on strain",
-        "Tests capsule-dependent function",
-        "Compare isogenic strains; control growth and other envelope changes."
+        "Scale of organization",
+        "A capsule and an S-layer represent individual-cell coverings; biofilm matrix surrounds groups of cells.",
+        "Single-cell layers and shared matrix can coexist without being the same structure.",
+        "First identify whether the feature surrounds one cell or spans many. Then distinguish a regular lattice from a diffuse polymer layer."
       ]
     ],
-    "takeaway": "Capsule, slime and biofilm are related extracellular structures but have different organization; S-layers are proteinaceous arrays.",
-    "publishedFigures": [
-      {
-        "file": "Biofilm.jpg",
-        "author": "D. Davis, in D. Monroe, PLOS Biology (2007)",
-        "license": "CC BY 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
-        "caption": "Five stages of biofilm development paired with microscopy of Pseudomonas aeruginosa: attachment, maturation and dispersion.",
-        "source": "https://doi.org/10.1371/journal.pbio.0050307"
-      },
-      {
-        "src": "https://wwwn.cdc.gov/phil/PHIL_Images/2263/2263_lores.jpg",
-        "author": "CDC / Janice Haney Carr, PHIL 2263 (2002)",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "caption": "Scanning electron micrograph of a mixed aquatic biofilm grown on steel for one week. Note surface attachment and cell aggregation; scale bar 20 µm.",
-        "source": "https://wwwn.cdc.gov/phil/Details.aspx?pid=2263"
-      }
+    "takeaway": "Sort features by scale and architecture: an organized capsule, diffuse slime, ordered S-layer, discrete filaments, or a shared multi-cell matrix.",
+    "reading": [
+      [
+        "Glycocalyces and S-layers: general structures",
+        "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells"
+      ],
+      [
+        "S-layers and archaeal envelope diversity",
+        "https://doi.org/10.3389/fmicb.2014.00624"
+      ]
     ]
   },
   {
