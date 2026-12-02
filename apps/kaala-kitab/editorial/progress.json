@@ -1645,7 +1645,7 @@
       "to": 3500,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "d9a2fac01e41f055d55f90802e3b1376cc6f527a"
     },
     {
       "id": "D1-3501-3600",
