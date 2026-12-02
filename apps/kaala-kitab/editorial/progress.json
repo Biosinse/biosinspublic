@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 10099,
-  "pendingEntries": 10290,
-  "correctedEntries": 8726,
+  "completedEntries": 10299,
+  "pendingEntries": 10090,
+  "correctedEntries": 8785,
   "reconstructedQuestions": 9031,
-  "preservedEntries": 260,
-  "repairedEntries": 415,
-  "verifiedDistractors": 29118,
+  "preservedEntries": 337,
+  "repairedEntries": 474,
+  "verifiedDistractors": 29526,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
   "authoredDistractors": 24933,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 393,
-  "legacyExcludedPendingReview": 520,
+  "quarantinedEntries": 457,
+  "legacyExcludedPendingReview": 432,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -224,14 +224,14 @@
     {
       "id": "C9",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
+      "completed": 200,
+      "quarantined": 64,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 112,
-      "uniqueFullScopeQuestions": 112,
-      "automatedFlags": 88
+      "eligibleSourceRows": 136,
+      "uniqueFullScopeQuestions": 136,
+      "automatedFlags": 0
     },
     {
       "id": "D1",
@@ -1355,16 +1355,16 @@
       "id": "C9-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C9-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "C8-0501-0575",
-  "nextPendingBatch": "C9-0001-0100"
+  "lastCompletedCheckpoint": "C9-0101-0200",
+  "nextPendingBatch": "D1-0001-0100"
 }
