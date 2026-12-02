@@ -63,9 +63,9 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 62	@original	{}	The incorrectly spelt option is literecy. Its standard spelling is literacy.
 63	@original	{}	receipt is the correctly spelt option in this set.
 64	@original	{}	The incorrectly spelt option is assesment. Its standard spelling is assessment.
-65	@quarantine	Choose and the historical spelling chuse both occur in English. The original question does not specify modern usage.
+65	@original	{"stem":"Select the correctly spelt word in modern standard English."}	Choose is the modern standard spelling. Chuse is an obsolete historical spelling.
 66	@original	{}	The incorrectly spelt option is accelarate. Its standard spelling is accelerate.
-67	@quarantine	Gaiety and gayety are both accepted English spellings.
+67	@original	{"stem":"Select the standard British English spelling of the noun meaning cheerfulness."}	Gaiety is the standard British spelling. Gayety is an accepted variant chiefly in American English.
 68	@original	{}	stagnation is the correctly spelt option in this set.
 69	@original	{}	genuine is the correctly spelt option in this set.
 70	@original	{}	The incorrectly spelt option is missionery. Its standard spelling is missionary.
@@ -86,7 +86,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 85	@original	{}	refrigerator is the correctly spelt option in this set.
 86	@original	{}	renaissance is the correctly spelt option in this set.
 87	@original	{"stem":"Select the wrongly spelt word.","options":["noticable","negligible","neighbouring","nuisance"]}	The incorrectly spelt option is noticable. Its standard spelling is noticeable.
-88	@quarantine	Calendar and calender are both valid English words with different meanings.
+88	@original	{"stem":"Select the correctly spelt word for a chart showing the days, weeks and months of a year."}	Calendar means a system or chart of dates. Calender is a distinct word for a machine that smooths or presses material.
 89	@original	{"stem":"Select the wrongly spelt word.","options":["amelirate","zealot","penetrate","stain"]}	The incorrectly spelt option is amelirate. Its standard spelling is ameliorate.
 90	@original	{"stem":"Select the wrongly spelt word.","options":["whether","weathere","whither","wither"]}	The incorrectly spelt option is weathere. Its standard spelling is weather.
 91	@quarantine	All four forms are damaged by OCR, including the keyed option, so the exact original choices cannot be established.
