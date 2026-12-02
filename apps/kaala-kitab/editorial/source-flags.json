@@ -1,0 +1,7684 @@
+{
+  "A1": [
+    [
+      117,
+      "Check OCR or alternative senses"
+    ],
+    [
+      124,
+      "Check OCR or alternative senses"
+    ],
+    [
+      130,
+      "Check OCR or alternative senses"
+    ],
+    [
+      141,
+      "Check OCR or alternative senses"
+    ],
+    [
+      148,
+      "Check OCR or alternative senses"
+    ],
+    [
+      196,
+      "Check OCR or alternative senses"
+    ],
+    [
+      199,
+      "Check OCR or alternative senses"
+    ],
+    [
+      204,
+      "Check OCR or alternative senses"
+    ],
+    [
+      214,
+      "Check OCR or alternative senses"
+    ],
+    [
+      220,
+      "Check OCR or alternative senses"
+    ],
+    [
+      221,
+      "Check OCR or alternative senses"
+    ],
+    [
+      236,
+      "Check OCR or alternative senses"
+    ],
+    [
+      244,
+      "Check OCR or alternative senses"
+    ],
+    [
+      338,
+      "Check OCR or alternative senses"
+    ],
+    [
+      350,
+      "Check OCR or alternative senses"
+    ],
+    [
+      352,
+      "Check OCR or alternative senses"
+    ],
+    [
+      364,
+      "Check OCR or alternative senses"
+    ],
+    [
+      389,
+      "Check OCR or alternative senses"
+    ],
+    [
+      488,
+      "Check OCR or alternative senses"
+    ],
+    [
+      512,
+      "Check OCR or alternative senses"
+    ],
+    [
+      551,
+      "ambiguous OCR (digit in headword)"
+    ],
+    [
+      552,
+      "Legacy exclusion or editorial hold"
+    ],
+    [
+      553,
+      "Legacy exclusion or editorial hold"
+    ],
+    [
+      554,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      556,
+      "Legacy exclusion or editorial hold"
+    ],
+    [
+      577,
+      "Check OCR or alternative senses"
+    ],
+    [
+      668,
+      "Check OCR or alternative senses"
+    ],
+    [
+      674,
+      "Check OCR or alternative senses"
+    ],
+    [
+      710,
+      "Check OCR or alternative senses"
+    ],
+    [
+      751,
+      "Check OCR or alternative senses"
+    ],
+    [
+      754,
+      "Check OCR or alternative senses"
+    ],
+    [
+      762,
+      "Legacy exclusion or editorial hold"
+    ],
+    [
+      765,
+      "Legacy exclusion or editorial hold"
+    ],
+    [
+      766,
+      "Legacy exclusion or editorial hold"
+    ],
+    [
+      771,
+      "Check OCR or alternative senses"
+    ],
+    [
+      779,
+      "Check OCR or alternative senses"
+    ],
+    [
+      781,
+      "Check OCR or alternative senses"
+    ],
+    [
+      796,
+      "ambiguous OCR (headword)"
+    ],
+    [
+      797,
+      "Check OCR or alternative senses"
+    ],
+    [
+      803,
+      "Check OCR or alternative senses"
+    ],
+    [
+      812,
+      "Check OCR or alternative senses"
+    ],
+    [
+      920,
+      "Check OCR or alternative senses"
+    ],
+    [
+      944,
+      "Check OCR or alternative senses"
+    ],
+    [
+      956,
+      "Check OCR or alternative senses"
+    ],
+    [
+      966,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1025,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1032,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1048,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1085,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1166,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1300,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1336,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1340,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1354,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1386,
+      "Check trailing number in context"
+    ],
+    [
+      1392,
+      "Check trailing number in context"
+    ],
+    [
+      1394,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1535,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1536,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1564,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1595,
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "A2": [
+    [
+      2,
+      "Check OCR or alternative senses"
+    ],
+    [
+      5,
+      "Check OCR or alternative senses"
+    ],
+    [
+      9,
+      "Check OCR or alternative senses"
+    ],
+    [
+      14,
+      "Check OCR or alternative senses"
+    ],
+    [
+      16,
+      "Check OCR or alternative senses"
+    ],
+    [
+      20,
+      "Check OCR or alternative senses"
+    ],
+    [
+      22,
+      "Check OCR or alternative senses"
+    ],
+    [
+      28,
+      "Check OCR or alternative senses"
+    ],
+    [
+      30,
+      "Check OCR or alternative senses"
+    ],
+    [
+      31,
+      "Check OCR or alternative senses"
+    ],
+    [
+      40,
+      "Check OCR or alternative senses"
+    ],
+    [
+      42,
+      "Check trailing number in context"
+    ],
+    [
+      43,
+      "ambiguous OCR (digit in headword)"
+    ],
+    [
+      44,
+      "Check trailing number in context"
+    ],
+    [
+      47,
+      "Check OCR or alternative senses"
+    ],
+    [
+      57,
+      "Check OCR or alternative senses"
+    ],
+    [
+      58,
+      "Check OCR or alternative senses"
+    ],
+    [
+      66,
+      "Check OCR or alternative senses"
+    ],
+    [
+      79,
+      "Check OCR or alternative senses"
+    ],
+    [
+      84,
+      "Check OCR or alternative senses"
+    ],
+    [
+      88,
+      "Check OCR or alternative senses"
+    ],
+    [
+      89,
+      "Check OCR or alternative senses"
+    ],
+    [
+      121,
+      "Check OCR or alternative senses"
+    ],
+    [
+      127,
+      "merged / ambiguous headword"
+    ],
+    [
+      128,
+      "merged rows (double PoS)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      131,
+      "Check OCR or alternative senses"
+    ],
+    [
+      132,
+      "Check OCR or alternative senses"
+    ],
+    [
+      135,
+      "Check OCR or alternative senses"
+    ],
+    [
+      153,
+      "Check OCR or alternative senses"
+    ],
+    [
+      181,
+      "Check OCR or alternative senses"
+    ],
+    [
+      189,
+      "Check OCR or alternative senses"
+    ],
+    [
+      191,
+      "Check OCR or alternative senses"
+    ],
+    [
+      193,
+      "Check OCR or alternative senses"
+    ],
+    [
+      196,
+      "Check OCR or alternative senses"
+    ],
+    [
+      199,
+      "Check OCR or alternative senses"
+    ],
+    [
+      200,
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "A3": [
+    [
+      21,
+      "ambiguous OCR"
+    ],
+    [
+      23,
+      "ambiguous OCR"
+    ],
+    [
+      26,
+      "merged headword"
+    ],
+    [
+      192,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      208,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      229,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      231,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      249,
+      "ambiguous OCR"
+    ],
+    [
+      250,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      252,
+      "ambiguous OCR"
+    ],
+    [
+      254,
+      "ambiguous OCR"
+    ],
+    [
+      272,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      288,
+      "Check OCR or alternative senses"
+    ],
+    [
+      307,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      347,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      496,
+      "merged headword"
+    ],
+    [
+      581,
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "A4": [
+    [
+      4,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      5,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      13,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      14,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      24,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      25,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      31,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      32,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      51,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      56,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      62,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      63,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      68,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      69,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      76,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      86,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      87,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      96,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      108,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      119,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      123,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      126,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      137,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      161,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      162,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      163,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      165,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      169,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      172,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      173,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      181,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      182,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      196,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      203,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      204,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      205,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      206,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      208,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      211,
+      "Check OCR or alternative senses"
+    ],
+    [
+      215,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      216,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      217,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      218,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      219,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      229,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      235,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      236,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      238,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      240,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      260,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      268,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      269,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      279,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      286,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      287,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      288,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      289,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      290,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      298,
+      "missing options (embedded options / OCR split)"
+    ]
+  ],
+  "B1": [
+    [
+      7,
+      "Check OCR or alternative senses"
+    ],
+    [
+      8,
+      "Check OCR or alternative senses"
+    ],
+    [
+      10,
+      "Check OCR or alternative senses"
+    ],
+    [
+      12,
+      "Check OCR or alternative senses"
+    ],
+    [
+      14,
+      "Check OCR or alternative senses"
+    ],
+    [
+      17,
+      "Check OCR or alternative senses"
+    ],
+    [
+      19,
+      "Check OCR or alternative senses"
+    ],
+    [
+      27,
+      "Check OCR or alternative senses"
+    ],
+    [
+      29,
+      "Check OCR or alternative senses"
+    ],
+    [
+      35,
+      "Check OCR or alternative senses"
+    ],
+    [
+      40,
+      "Check OCR or alternative senses"
+    ],
+    [
+      43,
+      "Check OCR or alternative senses"
+    ],
+    [
+      45,
+      "Check OCR or alternative senses"
+    ],
+    [
+      51,
+      "Check OCR or alternative senses"
+    ],
+    [
+      52,
+      "Check OCR or alternative senses"
+    ],
+    [
+      53,
+      "Check OCR or alternative senses"
+    ],
+    [
+      56,
+      "Check OCR or alternative senses"
+    ],
+    [
+      57,
+      "Check OCR or alternative senses"
+    ],
+    [
+      58,
+      "Check OCR or alternative senses"
+    ],
+    [
+      60,
+      "Check OCR or alternative senses"
+    ],
+    [
+      66,
+      "Check OCR or alternative senses"
+    ],
+    [
+      67,
+      "Check OCR or alternative senses"
+    ],
+    [
+      69,
+      "Check OCR or alternative senses"
+    ],
+    [
+      73,
+      "Check OCR or alternative senses"
+    ],
+    [
+      83,
+      "Check OCR or alternative senses"
+    ],
+    [
+      88,
+      "Check OCR or alternative senses"
+    ],
+    [
+      89,
+      "Check OCR or alternative senses"
+    ],
+    [
+      90,
+      "Check OCR or alternative senses"
+    ],
+    [
+      94,
+      "Check OCR or alternative senses"
+    ],
+    [
+      96,
+      "Check OCR or alternative senses"
+    ],
+    [
+      100,
+      "Check OCR or alternative senses"
+    ],
+    [
+      104,
+      "Check OCR or alternative senses"
+    ],
+    [
+      107,
+      "Check OCR or alternative senses"
+    ],
+    [
+      109,
+      "Check OCR or alternative senses"
+    ],
+    [
+      110,
+      "Check OCR or alternative senses"
+    ],
+    [
+      112,
+      "Check OCR or alternative senses"
+    ],
+    [
+      113,
+      "Check OCR or alternative senses"
+    ],
+    [
+      115,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      116,
+      "Check OCR or alternative senses"
+    ],
+    [
+      118,
+      "Check OCR or alternative senses"
+    ],
+    [
+      125,
+      "Check OCR or alternative senses"
+    ],
+    [
+      133,
+      "Check OCR or alternative senses"
+    ],
+    [
+      136,
+      "Check OCR or alternative senses"
+    ],
+    [
+      149,
+      "Check OCR or alternative senses"
+    ],
+    [
+      151,
+      "Check OCR or alternative senses"
+    ],
+    [
+      156,
+      "Check OCR or alternative senses"
+    ],
+    [
+      157,
+      "Check OCR or alternative senses"
+    ],
+    [
+      164,
+      "Check OCR or alternative senses"
+    ],
+    [
+      166,
+      "Check OCR or alternative senses"
+    ],
+    [
+      176,
+      "Check OCR or alternative senses"
+    ],
+    [
+      177,
+      "Check OCR or alternative senses"
+    ],
+    [
+      180,
+      "Check OCR or alternative senses"
+    ],
+    [
+      183,
+      "Check OCR or alternative senses"
+    ],
+    [
+      185,
+      "Check OCR or alternative senses"
+    ],
+    [
+      191,
+      "Check OCR or alternative senses"
+    ],
+    [
+      192,
+      "Check OCR or alternative senses"
+    ],
+    [
+      203,
+      "Check OCR or alternative senses"
+    ],
+    [
+      205,
+      "Check OCR or alternative senses"
+    ],
+    [
+      208,
+      "Check OCR or alternative senses"
+    ],
+    [
+      212,
+      "Check OCR or alternative senses"
+    ],
+    [
+      216,
+      "Check OCR or alternative senses"
+    ],
+    [
+      229,
+      "Check OCR or alternative senses"
+    ],
+    [
+      231,
+      "Check OCR or alternative senses"
+    ],
+    [
+      240,
+      "Check OCR or alternative senses"
+    ],
+    [
+      242,
+      "Check OCR or alternative senses"
+    ],
+    [
+      249,
+      "Check OCR or alternative senses"
+    ],
+    [
+      251,
+      "Check OCR or alternative senses"
+    ],
+    [
+      253,
+      "Check OCR or alternative senses"
+    ],
+    [
+      255,
+      "Check OCR or alternative senses"
+    ],
+    [
+      256,
+      "Check OCR or alternative senses"
+    ],
+    [
+      264,
+      "Check OCR or alternative senses"
+    ],
+    [
+      267,
+      "Check OCR or alternative senses"
+    ],
+    [
+      278,
+      "Check OCR or alternative senses"
+    ],
+    [
+      279,
+      "Check OCR or alternative senses"
+    ],
+    [
+      280,
+      "Check OCR or alternative senses"
+    ],
+    [
+      281,
+      "Check OCR or alternative senses"
+    ],
+    [
+      285,
+      "Check OCR or alternative senses"
+    ],
+    [
+      289,
+      "Check OCR or alternative senses"
+    ],
+    [
+      300,
+      "Check OCR or alternative senses"
+    ],
+    [
+      301,
+      "Check OCR or alternative senses"
+    ],
+    [
+      302,
+      "Check OCR or alternative senses"
+    ],
+    [
+      311,
+      "Check OCR or alternative senses"
+    ],
+    [
+      321,
+      "Check OCR or alternative senses"
+    ],
+    [
+      324,
+      "Check OCR or alternative senses"
+    ],
+    [
+      331,
+      "Check OCR or alternative senses"
+    ],
+    [
+      334,
+      "Check OCR or alternative senses"
+    ],
+    [
+      335,
+      "Check OCR or alternative senses"
+    ],
+    [
+      336,
+      "Check OCR or alternative senses"
+    ],
+    [
+      338,
+      "Check OCR or alternative senses"
+    ],
+    [
+      341,
+      "Check OCR or alternative senses"
+    ],
+    [
+      346,
+      "Check OCR or alternative senses"
+    ],
+    [
+      354,
+      "Check OCR or alternative senses"
+    ],
+    [
+      364,
+      "Check OCR or alternative senses"
+    ],
+    [
+      366,
+      "ambiguous OCR (digit in idiom)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      368,
+      "Check OCR or alternative senses"
+    ],
+    [
+      382,
+      "Check OCR or alternative senses"
+    ],
+    [
+      383,
+      "Check OCR or alternative senses"
+    ],
+    [
+      395,
+      "Check OCR or alternative senses"
+    ],
+    [
+      399,
+      "Check OCR or alternative senses"
+    ],
+    [
+      403,
+      "Check OCR or alternative senses"
+    ],
+    [
+      405,
+      "Check OCR or alternative senses"
+    ],
+    [
+      406,
+      "Check OCR or alternative senses"
+    ],
+    [
+      413,
+      "Check OCR or alternative senses"
+    ],
+    [
+      415,
+      "Check OCR or alternative senses"
+    ],
+    [
+      420,
+      "Check OCR or alternative senses"
+    ],
+    [
+      421,
+      "Check OCR or alternative senses"
+    ],
+    [
+      429,
+      "Check OCR or alternative senses"
+    ],
+    [
+      434,
+      "Check OCR or alternative senses"
+    ],
+    [
+      435,
+      "Check OCR or alternative senses"
+    ],
+    [
+      436,
+      "Check OCR or alternative senses"
+    ],
+    [
+      438,
+      "Check OCR or alternative senses"
+    ],
+    [
+      442,
+      "Check OCR or alternative senses"
+    ],
+    [
+      443,
+      "Check OCR or alternative senses"
+    ],
+    [
+      450,
+      "Check OCR or alternative senses"
+    ],
+    [
+      451,
+      "Check OCR or alternative senses"
+    ],
+    [
+      452,
+      "Check OCR or alternative senses"
+    ],
+    [
+      460,
+      "Check OCR or alternative senses"
+    ],
+    [
+      462,
+      "Check OCR or alternative senses"
+    ],
+    [
+      478,
+      "Check OCR or alternative senses"
+    ],
+    [
+      480,
+      "Check OCR or alternative senses"
+    ],
+    [
+      481,
+      "Check OCR or alternative senses"
+    ],
+    [
+      482,
+      "Check OCR or alternative senses"
+    ],
+    [
+      487,
+      "Check OCR or alternative senses"
+    ],
+    [
+      490,
+      "Check OCR or alternative senses"
+    ],
+    [
+      507,
+      "Check OCR or alternative senses"
+    ],
+    [
+      512,
+      "Check OCR or alternative senses"
+    ],
+    [
+      514,
+      "Check OCR or alternative senses"
+    ],
+    [
+      517,
+      "Check OCR or alternative senses"
+    ],
+    [
+      519,
+      "Check OCR or alternative senses"
+    ],
+    [
+      520,
+      "Check OCR or alternative senses"
+    ],
+    [
+      522,
+      "Check OCR or alternative senses"
+    ],
+    [
+      524,
+      "Check OCR or alternative senses"
+    ],
+    [
+      527,
+      "Check OCR or alternative senses"
+    ],
+    [
+      528,
+      "Check OCR or alternative senses"
+    ],
+    [
+      552,
+      "Check OCR or alternative senses"
+    ],
+    [
+      557,
+      "Check OCR or alternative senses"
+    ],
+    [
+      559,
+      "Check OCR or alternative senses"
+    ],
+    [
+      569,
+      "Check OCR or alternative senses"
+    ],
+    [
+      590,
+      "Check OCR or alternative senses"
+    ],
+    [
+      593,
+      "Check OCR or alternative senses"
+    ],
+    [
+      603,
+      "Check OCR or alternative senses"
+    ],
+    [
+      607,
+      "Check OCR or alternative senses"
+    ],
+    [
+      609,
+      "Check OCR or alternative senses"
+    ],
+    [
+      610,
+      "Check OCR or alternative senses"
+    ],
+    [
+      611,
+      "Check OCR or alternative senses"
+    ],
+    [
+      613,
+      "Check OCR or alternative senses"
+    ],
+    [
+      617,
+      "Check OCR or alternative senses"
+    ],
+    [
+      622,
+      "Check OCR or alternative senses"
+    ],
+    [
+      626,
+      "Check OCR or alternative senses"
+    ],
+    [
+      639,
+      "Check OCR or alternative senses"
+    ],
+    [
+      641,
+      "Check OCR or alternative senses"
+    ],
+    [
+      643,
+      "Check OCR or alternative senses"
+    ],
+    [
+      644,
+      "Check OCR or alternative senses"
+    ],
+    [
+      656,
+      "Check OCR or alternative senses"
+    ],
+    [
+      664,
+      "Check OCR or alternative senses"
+    ],
+    [
+      669,
+      "Check OCR or alternative senses"
+    ],
+    [
+      674,
+      "Check OCR or alternative senses"
+    ],
+    [
+      676,
+      "Check OCR or alternative senses"
+    ],
+    [
+      681,
+      "Check OCR or alternative senses"
+    ],
+    [
+      682,
+      "Check OCR or alternative senses"
+    ],
+    [
+      686,
+      "Check OCR or alternative senses"
+    ],
+    [
+      694,
+      "Check OCR or alternative senses"
+    ],
+    [
+      696,
+      "Check OCR or alternative senses"
+    ],
+    [
+      699,
+      "Check OCR or alternative senses"
+    ],
+    [
+      701,
+      "Check OCR or alternative senses"
+    ],
+    [
+      715,
+      "Check OCR or alternative senses"
+    ],
+    [
+      719,
+      "Check OCR or alternative senses"
+    ],
+    [
+      720,
+      "Check OCR or alternative senses"
+    ],
+    [
+      723,
+      "Check OCR or alternative senses"
+    ],
+    [
+      729,
+      "Check OCR or alternative senses"
+    ],
+    [
+      730,
+      "Check OCR or alternative senses"
+    ],
+    [
+      743,
+      "Check OCR or alternative senses"
+    ],
+    [
+      744,
+      "Check OCR or alternative senses"
+    ],
+    [
+      746,
+      "Check OCR or alternative senses"
+    ],
+    [
+      747,
+      "Check OCR or alternative senses"
+    ],
+    [
+      753,
+      "Check OCR or alternative senses"
+    ],
+    [
+      757,
+      "Check OCR or alternative senses"
+    ],
+    [
+      760,
+      "Check OCR or alternative senses"
+    ],
+    [
+      769,
+      "Check OCR or alternative senses"
+    ],
+    [
+      772,
+      "Check OCR or alternative senses"
+    ],
+    [
+      778,
+      "Check OCR or alternative senses"
+    ],
+    [
+      787,
+      "Check OCR or alternative senses"
+    ],
+    [
+      788,
+      "Check OCR or alternative senses"
+    ],
+    [
+      790,
+      "Check OCR or alternative senses"
+    ],
+    [
+      793,
+      "Check OCR or alternative senses"
+    ],
+    [
+      808,
+      "Check OCR or alternative senses"
+    ],
+    [
+      812,
+      "Check OCR or alternative senses"
+    ],
+    [
+      818,
+      "Check OCR or alternative senses"
+    ],
+    [
+      820,
+      "Check OCR or alternative senses"
+    ],
+    [
+      825,
+      "Check OCR or alternative senses"
+    ],
+    [
+      839,
+      "Check OCR or alternative senses"
+    ],
+    [
+      843,
+      "Check OCR or alternative senses"
+    ],
+    [
+      844,
+      "Check OCR or alternative senses"
+    ],
+    [
+      847,
+      "Check OCR or alternative senses"
+    ],
+    [
+      849,
+      "Check OCR or alternative senses"
+    ],
+    [
+      857,
+      "Check OCR or alternative senses"
+    ],
+    [
+      860,
+      "Check OCR or alternative senses"
+    ],
+    [
+      868,
+      "Check OCR or alternative senses"
+    ],
+    [
+      875,
+      "Check OCR or alternative senses"
+    ],
+    [
+      884,
+      "Check OCR or alternative senses"
+    ],
+    [
+      889,
+      "Check OCR or alternative senses"
+    ],
+    [
+      905,
+      "Check OCR or alternative senses"
+    ],
+    [
+      906,
+      "Check OCR or alternative senses"
+    ],
+    [
+      909,
+      "Check OCR or alternative senses"
+    ],
+    [
+      910,
+      "Check OCR or alternative senses"
+    ],
+    [
+      915,
+      "Check OCR or alternative senses"
+    ],
+    [
+      919,
+      "Check OCR or alternative senses"
+    ],
+    [
+      930,
+      "Check OCR or alternative senses"
+    ],
+    [
+      941,
+      "Check OCR or alternative senses"
+    ],
+    [
+      943,
+      "Check OCR or alternative senses"
+    ],
+    [
+      946,
+      "Check OCR or alternative senses"
+    ],
+    [
+      950,
+      "Check OCR or alternative senses"
+    ],
+    [
+      951,
+      "Check OCR or alternative senses"
+    ],
+    [
+      962,
+      "Check OCR or alternative senses"
+    ],
+    [
+      967,
+      "Check OCR or alternative senses"
+    ],
+    [
+      969,
+      "Check OCR or alternative senses"
+    ],
+    [
+      983,
+      "Check OCR or alternative senses"
+    ],
+    [
+      985,
+      "Check OCR or alternative senses"
+    ],
+    [
+      997,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1003,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1004,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1019,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1025,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1030,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1033,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1037,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1048,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1049,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1059,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1063,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1064,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1065,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1071,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1072,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1074,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1075,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1082,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1089,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1091,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1094,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1111,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1113,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1118,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1123,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1125,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1127,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1137,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1139,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1141,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1144,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1145,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1146,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1147,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1148,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      1149,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1150,
+      "ambiguous OCR (digit in idiom)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      1151,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1156,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1160,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1170,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1174,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1175,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1176,
+      "ambiguous OCR (digit in idiom)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      1177,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1178,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1179,
+      "ambiguous OCR (digit in idiom)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      1180,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1181,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1182,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1183,
+      "ambiguous OCR (digit in idiom)"
+    ],
+    [
+      1188,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1191,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1194,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1197,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1207,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1208,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1212,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1215,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1220,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1222,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1230,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1239,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1245,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1246,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1247,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1250,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1259,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1262,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1263,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1265,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1266,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1277,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1279,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1280,
+      "Check trailing number in context"
+    ],
+    [
+      1284,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1287,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1288,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1295,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1298,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1299,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1305,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1306,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1313,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1314,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1317,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1336,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1337,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1338,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1342,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1344,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1345,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1349,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1350,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1353,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1354,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1356,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1360,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1362,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1363,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1368,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1375,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1379,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1381,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1385,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1387,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1388,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1390,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1392,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1399,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1405,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1407,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1408,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1411,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1412,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1416,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1418,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1426,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1430,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1435,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1441,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1450,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1451,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1452,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1454,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1457,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1459,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1466,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1468,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1470,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1471,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1473,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1474,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1475,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1476,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1477,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1481,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1482,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1483,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1484,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1510,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1512,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1513,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1515,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1516,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1522,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1524,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1527,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1535,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1536,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1540,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1549,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1559,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1567,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1570,
+      "Check OCR or alternative senses"
+    ],
+    [
+      1577,
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "B2": [
+    [
+      1,
+      "Check OCR or alternative senses"
+    ],
+    [
+      2,
+      "Check OCR or alternative senses"
+    ],
+    [
+      4,
+      "Check OCR or alternative senses"
+    ],
+    [
+      5,
+      "Check OCR or alternative senses"
+    ],
+    [
+      6,
+      "Check OCR or alternative senses"
+    ],
+    [
+      7,
+      "Check OCR or alternative senses"
+    ],
+    [
+      8,
+      "Check OCR or alternative senses"
+    ],
+    [
+      9,
+      "Check OCR or alternative senses"
+    ],
+    [
+      10,
+      "Check OCR or alternative senses"
+    ],
+    [
+      11,
+      "Check OCR or alternative senses"
+    ],
+    [
+      12,
+      "Check OCR or alternative senses"
+    ],
+    [
+      13,
+      "Check OCR or alternative senses"
+    ],
+    [
+      14,
+      "Check OCR or alternative senses"
+    ],
+    [
+      15,
+      "Check OCR or alternative senses"
+    ],
+    [
+      16,
+      "Check OCR or alternative senses"
+    ],
+    [
+      17,
+      "Check OCR or alternative senses"
+    ],
+    [
+      18,
+      "Check OCR or alternative senses"
+    ],
+    [
+      19,
+      "Check OCR or alternative senses"
+    ],
+    [
+      20,
+      "Check OCR or alternative senses"
+    ],
+    [
+      21,
+      "Check OCR or alternative senses"
+    ],
+    [
+      22,
+      "Check OCR or alternative senses"
+    ],
+    [
+      24,
+      "Check OCR or alternative senses"
+    ],
+    [
+      25,
+      "Check OCR or alternative senses"
+    ],
+    [
+      26,
+      "Check OCR or alternative senses"
+    ],
+    [
+      27,
+      "Check OCR or alternative senses"
+    ],
+    [
+      28,
+      "Check OCR or alternative senses"
+    ],
+    [
+      29,
+      "Check OCR or alternative senses"
+    ],
+    [
+      30,
+      "Check OCR or alternative senses"
+    ],
+    [
+      33,
+      "Check OCR or alternative senses"
+    ],
+    [
+      34,
+      "Check OCR or alternative senses"
+    ],
+    [
+      35,
+      "Check OCR or alternative senses"
+    ],
+    [
+      36,
+      "Check OCR or alternative senses"
+    ],
+    [
+      37,
+      "Check OCR or alternative senses"
+    ],
+    [
+      38,
+      "Check OCR or alternative senses"
+    ],
+    [
+      40,
+      "Check OCR or alternative senses"
+    ],
+    [
+      41,
+      "Check OCR or alternative senses"
+    ],
+    [
+      42,
+      "Check OCR or alternative senses"
+    ],
+    [
+      43,
+      "Check OCR or alternative senses"
+    ],
+    [
+      44,
+      "Check OCR or alternative senses"
+    ],
+    [
+      45,
+      "Check OCR or alternative senses"
+    ],
+    [
+      46,
+      "Check OCR or alternative senses"
+    ],
+    [
+      47,
+      "Check OCR or alternative senses"
+    ],
+    [
+      48,
+      "Check OCR or alternative senses"
+    ],
+    [
+      49,
+      "Check OCR or alternative senses"
+    ],
+    [
+      50,
+      "Check OCR or alternative senses"
+    ],
+    [
+      51,
+      "Check OCR or alternative senses"
+    ],
+    [
+      52,
+      "Check OCR or alternative senses"
+    ],
+    [
+      54,
+      "Check OCR or alternative senses"
+    ],
+    [
+      55,
+      "Check OCR or alternative senses"
+    ],
+    [
+      57,
+      "Check OCR or alternative senses"
+    ],
+    [
+      60,
+      "Check OCR or alternative senses"
+    ],
+    [
+      61,
+      "Check OCR or alternative senses"
+    ],
+    [
+      62,
+      "Check OCR or alternative senses"
+    ],
+    [
+      63,
+      "Check OCR or alternative senses"
+    ],
+    [
+      66,
+      "Check OCR or alternative senses"
+    ],
+    [
+      67,
+      "Check OCR or alternative senses"
+    ],
+    [
+      70,
+      "Check OCR or alternative senses"
+    ],
+    [
+      71,
+      "Check OCR or alternative senses"
+    ],
+    [
+      72,
+      "Check OCR or alternative senses"
+    ],
+    [
+      73,
+      "Check OCR or alternative senses"
+    ],
+    [
+      74,
+      "Check OCR or alternative senses"
+    ],
+    [
+      76,
+      "Check OCR or alternative senses"
+    ],
+    [
+      77,
+      "Check OCR or alternative senses"
+    ],
+    [
+      78,
+      "Check OCR or alternative senses"
+    ],
+    [
+      79,
+      "Check OCR or alternative senses"
+    ],
+    [
+      80,
+      "Check OCR or alternative senses"
+    ],
+    [
+      81,
+      "Check OCR or alternative senses"
+    ],
+    [
+      82,
+      "Check OCR or alternative senses"
+    ],
+    [
+      83,
+      "Check OCR or alternative senses"
+    ],
+    [
+      84,
+      "Check OCR or alternative senses"
+    ],
+    [
+      85,
+      "Check OCR or alternative senses"
+    ],
+    [
+      86,
+      "Check OCR or alternative senses"
+    ],
+    [
+      88,
+      "Check OCR or alternative senses"
+    ],
+    [
+      90,
+      "Check OCR or alternative senses"
+    ],
+    [
+      92,
+      "Check OCR or alternative senses"
+    ],
+    [
+      93,
+      "Check OCR or alternative senses"
+    ],
+    [
+      95,
+      "Check OCR or alternative senses"
+    ],
+    [
+      96,
+      "Check OCR or alternative senses"
+    ],
+    [
+      98,
+      "Check OCR or alternative senses"
+    ],
+    [
+      99,
+      "Check OCR or alternative senses"
+    ],
+    [
+      100,
+      "Check OCR or alternative senses"
+    ],
+    [
+      101,
+      "Check OCR or alternative senses"
+    ],
+    [
+      102,
+      "Check OCR or alternative senses"
+    ],
+    [
+      105,
+      "Check OCR or alternative senses"
+    ],
+    [
+      106,
+      "Check OCR or alternative senses"
+    ],
+    [
+      108,
+      "Check OCR or alternative senses"
+    ],
+    [
+      111,
+      "Check OCR or alternative senses"
+    ],
+    [
+      112,
+      "Check OCR or alternative senses"
+    ],
+    [
+      113,
+      "Check OCR or alternative senses"
+    ],
+    [
+      115,
+      "Check OCR or alternative senses"
+    ],
+    [
+      116,
+      "Check OCR or alternative senses"
+    ],
+    [
+      117,
+      "Check OCR or alternative senses"
+    ],
+    [
+      118,
+      "Check OCR or alternative senses"
+    ],
+    [
+      119,
+      "Check OCR or alternative senses"
+    ],
+    [
+      121,
+      "Check OCR or alternative senses"
+    ],
+    [
+      122,
+      "Check OCR or alternative senses"
+    ],
+    [
+      124,
+      "Check OCR or alternative senses"
+    ],
+    [
+      125,
+      "Check OCR or alternative senses"
+    ],
+    [
+      126,
+      "Check OCR or alternative senses"
+    ],
+    [
+      127,
+      "Check OCR or alternative senses"
+    ],
+    [
+      129,
+      "Check OCR or alternative senses"
+    ],
+    [
+      131,
+      "Check OCR or alternative senses"
+    ],
+    [
+      132,
+      "Check OCR or alternative senses"
+    ],
+    [
+      134,
+      "Check OCR or alternative senses"
+    ],
+    [
+      135,
+      "Check OCR or alternative senses"
+    ],
+    [
+      137,
+      "Check OCR or alternative senses"
+    ],
+    [
+      138,
+      "Check OCR or alternative senses"
+    ],
+    [
+      139,
+      "Check OCR or alternative senses"
+    ],
+    [
+      140,
+      "Check OCR or alternative senses"
+    ],
+    [
+      143,
+      "Check OCR or alternative senses"
+    ],
+    [
+      144,
+      "Check OCR or alternative senses"
+    ],
+    [
+      145,
+      "Check OCR or alternative senses"
+    ],
+    [
+      147,
+      "Check OCR or alternative senses"
+    ],
+    [
+      148,
+      "Check OCR or alternative senses"
+    ],
+    [
+      149,
+      "Check OCR or alternative senses"
+    ],
+    [
+      150,
+      "Check OCR or alternative senses"
+    ],
+    [
+      151,
+      "Check OCR or alternative senses"
+    ],
+    [
+      153,
+      "Check OCR or alternative senses"
+    ],
+    [
+      154,
+      "Check OCR or alternative senses"
+    ],
+    [
+      155,
+      "Check OCR or alternative senses"
+    ],
+    [
+      157,
+      "Check OCR or alternative senses"
+    ],
+    [
+      158,
+      "Check OCR or alternative senses"
+    ],
+    [
+      159,
+      "Check OCR or alternative senses"
+    ],
+    [
+      160,
+      "Check OCR or alternative senses"
+    ],
+    [
+      161,
+      "Check OCR or alternative senses"
+    ],
+    [
+      162,
+      "Check OCR or alternative senses"
+    ],
+    [
+      164,
+      "Check OCR or alternative senses"
+    ],
+    [
+      166,
+      "Check OCR or alternative senses"
+    ],
+    [
+      167,
+      "Check OCR or alternative senses"
+    ],
+    [
+      168,
+      "Check OCR or alternative senses"
+    ],
+    [
+      169,
+      "Check OCR or alternative senses"
+    ],
+    [
+      170,
+      "Check OCR or alternative senses"
+    ],
+    [
+      172,
+      "Check OCR or alternative senses"
+    ],
+    [
+      173,
+      "Check OCR or alternative senses"
+    ],
+    [
+      174,
+      "Check OCR or alternative senses"
+    ],
+    [
+      175,
+      "Check OCR or alternative senses"
+    ],
+    [
+      176,
+      "Check OCR or alternative senses"
+    ],
+    [
+      178,
+      "Check OCR or alternative senses"
+    ],
+    [
+      179,
+      "Check OCR or alternative senses"
+    ],
+    [
+      180,
+      "Check OCR or alternative senses"
+    ],
+    [
+      182,
+      "Check OCR or alternative senses"
+    ],
+    [
+      183,
+      "Check OCR or alternative senses"
+    ],
+    [
+      184,
+      "Check OCR or alternative senses"
+    ],
+    [
+      185,
+      "Check OCR or alternative senses"
+    ],
+    [
+      187,
+      "Check OCR or alternative senses"
+    ],
+    [
+      189,
+      "Check OCR or alternative senses"
+    ],
+    [
+      191,
+      "Check OCR or alternative senses"
+    ],
+    [
+      192,
+      "Check OCR or alternative senses"
+    ],
+    [
+      193,
+      "Check OCR or alternative senses"
+    ],
+    [
+      195,
+      "Check OCR or alternative senses"
+    ],
+    [
+      196,
+      "Check OCR or alternative senses"
+    ],
+    [
+      197,
+      "Check OCR or alternative senses"
+    ],
+    [
+      198,
+      "Check OCR or alternative senses"
+    ],
+    [
+      200,
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "B3-EXAM": [
+    [
+      60,
+      "ambiguous OCR"
+    ],
+    [
+      111,
+      "ambiguous OCR"
+    ],
+    [
+      142,
+      "ambiguous OCR"
+    ],
+    [
+      143,
+      "ambiguous OCR"
+    ],
+    [
+      144,
+      "ambiguous OCR"
+    ],
+    [
+      145,
+      "ambiguous OCR"
+    ],
+    [
+      146,
+      "ambiguous OCR"
+    ],
+    [
+      147,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      148,
+      "ambiguous OCR"
+    ],
+    [
+      149,
+      "ambiguous OCR"
+    ],
+    [
+      150,
+      "ambiguous OCR"
+    ],
+    [
+      151,
+      "ambiguous OCR"
+    ],
+    [
+      175,
+      "ambiguous OCR"
+    ],
+    [
+      191,
+      "Check OCR or alternative senses"
+    ],
+    [
+      251,
+      "Check OCR or alternative senses"
+    ],
+    [
+      440,
+      "Check OCR or alternative senses"
+    ],
+    [
+      443,
+      "Check OCR or alternative senses"
+    ],
+    [
+      513,
+      "Check OCR or alternative senses"
+    ],
+    [
+      519,
+      "ambiguous OCR"
+    ],
+    [
+      538,
+      "ambiguous OCR"
+    ],
+    [
+      548,
+      "ambiguous OCR"
+    ],
+    [
+      560,
+      "Check OCR or alternative senses"
+    ],
+    [
+      595,
+      "Check trailing number in context"
+    ]
+  ],
+  "B3-PRACTICE": [
+    [
+      1,
+      "ambiguous OCR (garbage in stem)"
+    ],
+    [
+      6,
+      "ambiguous OCR (garbage in stem)"
+    ],
+    [
+      11,
+      "missing options (embedded options / OCR split)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      12,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      13,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      14,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      18,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      19,
+      "missing options (embedded options / OCR split)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      31,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      32,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      34,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      35,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      39,
+      "Check OCR or alternative senses"
+    ],
+    [
+      41,
+      "ambiguous OCR (garbage in stem)"
+    ],
+    [
+      69,
+      "Check OCR or alternative senses"
+    ],
+    [
+      71,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      72,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      73,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      74,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      75,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      88,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      91,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      94,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      95,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      111,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      112,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      113,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      114,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      115,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      117,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      118,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      132,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      135,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      139,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      140,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      141,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      142,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      151,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      152,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      153,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      155,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      156,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      157,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      158,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      161,
+      "Check OCR or alternative senses"
+    ],
+    [
+      164,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      167,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      169,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      179,
+      "Check OCR or alternative senses"
+    ],
+    [
+      181,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      185,
+      "missing options (embedded options / OCR split)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      186,
+      "Check OCR or alternative senses"
+    ],
+    [
+      187,
+      "Check OCR or alternative senses"
+    ],
+    [
+      191,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      192,
+      "missing options (embedded options / OCR split)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      193,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      194,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      195,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      196,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      197,
+      "missing options (embedded options / OCR split)"
+    ]
+  ],
+  "C1": [
+    [
+      147,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      185,
+      "ambiguous/missing synonym"
+    ],
+    [
+      285,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      402,
+      "ambiguous/missing synonym"
+    ],
+    [
+      483,
+      "ambiguous/missing synonym"
+    ],
+    [
+      558,
+      "ambiguous/missing synonym"
+    ],
+    [
+      563,
+      "ambiguous OCR (word)"
+    ]
+  ],
+  "C2": [
+    [
+      23,
+      "ambiguous/missing synonym"
+    ],
+    [
+      40,
+      "ambiguous/missing synonym"
+    ],
+    [
+      53,
+      "ambiguous OCR (word)"
+    ],
+    [
+      155,
+      "ambiguous OCR (word)"
+    ],
+    [
+      156,
+      "ambiguous OCR (word)"
+    ],
+    [
+      172,
+      "ambiguous/missing synonym"
+    ],
+    [
+      194,
+      "ambiguous/missing synonym"
+    ],
+    [
+      197,
+      "ambiguous OCR (word)"
+    ],
+    [
+      202,
+      "ambiguous/missing synonym"
+    ],
+    [
+      212,
+      "ambiguous/missing synonym"
+    ],
+    [
+      233,
+      "ambiguous/missing synonym"
+    ],
+    [
+      246,
+      "ambiguous/missing synonym"
+    ],
+    [
+      257,
+      "ambiguous/missing synonym"
+    ],
+    [
+      264,
+      "ambiguous/missing synonym"
+    ],
+    [
+      276,
+      "Check trailing number in context"
+    ],
+    [
+      285,
+      "Check trailing number in context"
+    ],
+    [
+      287,
+      "Check trailing number in context"
+    ],
+    [
+      293,
+      "Check trailing number in context"
+    ],
+    [
+      294,
+      "ambiguous/missing synonym"
+    ],
+    [
+      299,
+      "Check trailing number in context"
+    ],
+    [
+      357,
+      "Check trailing number in context"
+    ],
+    [
+      385,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      390,
+      "ambiguous OCR (word)"
+    ],
+    [
+      391,
+      "ambiguous/missing synonym"
+    ],
+    [
+      433,
+      "ambiguous OCR (word)"
+    ],
+    [
+      462,
+      "ambiguous/missing synonym"
+    ],
+    [
+      463,
+      "ambiguous/missing synonym"
+    ],
+    [
+      528,
+      "Check trailing number in context"
+    ],
+    [
+      571,
+      "ambiguous/missing synonym"
+    ],
+    [
+      590,
+      "ambiguous/missing synonym"
+    ],
+    [
+      595,
+      "ambiguous OCR (word)"
+    ],
+    [
+      627,
+      "ambiguous OCR (word)"
+    ],
+    [
+      654,
+      "ambiguous/missing synonym"
+    ],
+    [
+      669,
+      "ambiguous/missing synonym"
+    ],
+    [
+      672,
+      "ambiguous OCR (word)"
+    ],
+    [
+      709,
+      "Check trailing number in context"
+    ],
+    [
+      723,
+      "ambiguous OCR (word)"
+    ],
+    [
+      734,
+      "ambiguous OCR (word)"
+    ],
+    [
+      749,
+      "ambiguous OCR (word)"
+    ],
+    [
+      750,
+      "ambiguous OCR (word)"
+    ],
+    [
+      751,
+      "ambiguous OCR (word)"
+    ],
+    [
+      756,
+      "ambiguous OCR (word)"
+    ],
+    [
+      767,
+      "ambiguous/missing synonym"
+    ],
+    [
+      783,
+      "ambiguous OCR (word)"
+    ],
+    [
+      785,
+      "ambiguous/missing synonym"
+    ],
+    [
+      786,
+      "ambiguous OCR (word)"
+    ],
+    [
+      823,
+      "ambiguous/missing synonym"
+    ],
+    [
+      827,
+      "ambiguous OCR (word)"
+    ],
+    [
+      866,
+      "ambiguous OCR (word)"
+    ],
+    [
+      875,
+      "ambiguous/missing synonym"
+    ],
+    [
+      904,
+      "ambiguous/missing synonym"
+    ],
+    [
+      941,
+      "ambiguous/missing synonym"
+    ],
+    [
+      979,
+      "ambiguous/missing synonym"
+    ],
+    [
+      983,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1002,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1055,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1056,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1062,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1063,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1068,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1095,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1099,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1182,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1190,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1205,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1219,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1221,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1222,
+      "Check trailing number in context"
+    ],
+    [
+      1224,
+      "Check trailing number in context"
+    ],
+    [
+      1230,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1233,
+      "Check trailing number in context"
+    ],
+    [
+      1234,
+      "Check trailing number in context"
+    ],
+    [
+      1236,
+      "Check trailing number in context"
+    ],
+    [
+      1238,
+      "Check trailing number in context"
+    ],
+    [
+      1241,
+      "Check trailing number in context"
+    ],
+    [
+      1250,
+      "Check trailing number in context"
+    ],
+    [
+      1251,
+      "Check trailing number in context"
+    ],
+    [
+      1254,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1257,
+      "ambiguous OCR (word)"
+    ],
+    [
+      1271,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1282,
+      "ambiguous/missing synonym"
+    ],
+    [
+      1304,
+      "Check trailing number in context"
+    ],
+    [
+      1312,
+      "Check trailing number in context"
+    ],
+    [
+      1337,
+      "ambiguous/missing synonym"
+    ]
+  ],
+  "C3": [
+    [
+      1,
+      "Check trailing number in context"
+    ],
+    [
+      4,
+      "Check trailing number in context"
+    ],
+    [
+      5,
+      "Check trailing number in context"
+    ],
+    [
+      7,
+      "Check trailing number in context"
+    ],
+    [
+      8,
+      "Check trailing number in context"
+    ],
+    [
+      9,
+      "Check trailing number in context"
+    ],
+    [
+      10,
+      "Check trailing number in context"
+    ],
+    [
+      11,
+      "Check trailing number in context"
+    ],
+    [
+      12,
+      "Check trailing number in context"
+    ],
+    [
+      13,
+      "Check trailing number in context"
+    ],
+    [
+      14,
+      "Check trailing number in context"
+    ],
+    [
+      15,
+      "Check trailing number in context"
+    ],
+    [
+      16,
+      "Check trailing number in context"
+    ],
+    [
+      17,
+      "Check trailing number in context"
+    ],
+    [
+      19,
+      "Check trailing number in context"
+    ],
+    [
+      20,
+      "Check trailing number in context"
+    ],
+    [
+      21,
+      "Check trailing number in context"
+    ],
+    [
+      24,
+      "Check trailing number in context"
+    ],
+    [
+      37,
+      "ambiguous/missing synonym"
+    ],
+    [
+      40,
+      "Check trailing number in context"
+    ],
+    [
+      42,
+      "Check trailing number in context"
+    ],
+    [
+      43,
+      "Check trailing number in context"
+    ],
+    [
+      44,
+      "Check trailing number in context"
+    ],
+    [
+      45,
+      "Check trailing number in context"
+    ],
+    [
+      46,
+      "Check trailing number in context"
+    ],
+    [
+      47,
+      "Check trailing number in context"
+    ],
+    [
+      48,
+      "Check trailing number in context"
+    ],
+    [
+      49,
+      "Check trailing number in context"
+    ],
+    [
+      50,
+      "Check trailing number in context"
+    ],
+    [
+      51,
+      "Check trailing number in context"
+    ],
+    [
+      52,
+      "Check trailing number in context"
+    ],
+    [
+      53,
+      "Check trailing number in context"
+    ],
+    [
+      54,
+      "Check trailing number in context"
+    ],
+    [
+      56,
+      "Check trailing number in context"
+    ],
+    [
+      57,
+      "Check trailing number in context"
+    ],
+    [
+      58,
+      "Check trailing number in context"
+    ],
+    [
+      59,
+      "Check trailing number in context"
+    ],
+    [
+      60,
+      "Check trailing number in context"
+    ],
+    [
+      61,
+      "Check trailing number in context"
+    ],
+    [
+      62,
+      "Check trailing number in context"
+    ],
+    [
+      63,
+      "Check trailing number in context"
+    ],
+    [
+      64,
+      "Check trailing number in context"
+    ],
+    [
+      65,
+      "Check trailing number in context"
+    ],
+    [
+      66,
+      "Check trailing number in context"
+    ],
+    [
+      67,
+      "Check trailing number in context"
+    ],
+    [
+      68,
+      "Check trailing number in context"
+    ],
+    [
+      69,
+      "Check trailing number in context"
+    ],
+    [
+      70,
+      "Check trailing number in context"
+    ],
+    [
+      71,
+      "Check trailing number in context"
+    ],
+    [
+      72,
+      "Check trailing number in context"
+    ],
+    [
+      73,
+      "Check trailing number in context"
+    ],
+    [
+      74,
+      "Check trailing number in context"
+    ],
+    [
+      75,
+      "Check trailing number in context"
+    ],
+    [
+      76,
+      "Check trailing number in context"
+    ],
+    [
+      77,
+      "Check trailing number in context"
+    ],
+    [
+      92,
+      "Check trailing number in context"
+    ],
+    [
+      94,
+      "Check trailing number in context"
+    ],
+    [
+      96,
+      "Check trailing number in context"
+    ],
+    [
+      97,
+      "Check trailing number in context"
+    ],
+    [
+      98,
+      "Check trailing number in context"
+    ],
+    [
+      99,
+      "Check trailing number in context"
+    ]
+  ],
+  "C4": [
+    [
+      2,
+      "missing field"
+    ],
+    [
+      7,
+      "unreadable"
+    ],
+    [
+      8,
+      "unreadable"
+    ],
+    [
+      9,
+      "unreadable"
+    ],
+    [
+      10,
+      "unreadable"
+    ],
+    [
+      11,
+      "ambiguous/missing synonym"
+    ],
+    [
+      12,
+      "ambiguous/missing synonym"
+    ],
+    [
+      13,
+      "ambiguous/missing synonym"
+    ],
+    [
+      27,
+      "missing field"
+    ],
+    [
+      28,
+      "unreadable"
+    ],
+    [
+      30,
+      "unreadable"
+    ],
+    [
+      31,
+      "unreadable"
+    ],
+    [
+      33,
+      "unreadable"
+    ],
+    [
+      34,
+      "unreadable"
+    ],
+    [
+      35,
+      "unreadable"
+    ],
+    [
+      36,
+      "unreadable"
+    ],
+    [
+      37,
+      "unreadable"
+    ],
+    [
+      38,
+      "unreadable"
+    ],
+    [
+      41,
+      "unreadable"
+    ],
+    [
+      46,
+      "missing field"
+    ],
+    [
+      48,
+      "missing field"
+    ],
+    [
+      49,
+      "unreadable"
+    ],
+    [
+      58,
+      "unreadable"
+    ],
+    [
+      59,
+      "unreadable"
+    ],
+    [
+      126,
+      "unreadable"
+    ],
+    [
+      133,
+      "unreadable"
+    ],
+    [
+      151,
+      "unreadable"
+    ],
+    [
+      198,
+      "missing field"
+    ],
+    [
+      207,
+      "unreadable"
+    ],
+    [
+      208,
+      "unreadable"
+    ],
+    [
+      211,
+      "unreadable"
+    ],
+    [
+      215,
+      "unreadable"
+    ],
+    [
+      251,
+      "unreadable"
+    ],
+    [
+      295,
+      "ambiguous/missing synonym"
+    ],
+    [
+      297,
+      "unreadable"
+    ],
+    [
+      298,
+      "unreadable"
+    ],
+    [
+      397,
+      "missing field"
+    ],
+    [
+      399,
+      "unreadable"
+    ],
+    [
+      400,
+      "unreadable"
+    ],
+    [
+      402,
+      "unreadable"
+    ],
+    [
+      430,
+      "unreadable"
+    ],
+    [
+      431,
+      "unreadable"
+    ],
+    [
+      432,
+      "unreadable"
+    ],
+    [
+      433,
+      "unreadable"
+    ],
+    [
+      434,
+      "unreadable"
+    ],
+    [
+      442,
+      "unreadable"
+    ],
+    [
+      445,
+      "ambiguous/missing synonym"
+    ],
+    [
+      446,
+      "missing field"
+    ],
+    [
+      450,
+      "missing field"
+    ],
+    [
+      454,
+      "missing field"
+    ],
+    [
+      455,
+      "unreadable"
+    ],
+    [
+      479,
+      "unreadable"
+    ],
+    [
+      480,
+      "unreadable"
+    ],
+    [
+      481,
+      "unreadable"
+    ],
+    [
+      483,
+      "unreadable"
+    ],
+    [
+      486,
+      "missing field"
+    ],
+    [
+      489,
+      "missing field"
+    ],
+    [
+      504,
+      "unreadable"
+    ],
+    [
+      506,
+      "unreadable"
+    ],
+    [
+      527,
+      "ambiguous/missing synonym"
+    ],
+    [
+      531,
+      "ambiguous/missing synonym"
+    ],
+    [
+      535,
+      "ambiguous/missing synonym"
+    ],
+    [
+      565,
+      "unreadable"
+    ]
+  ],
+  "C5": [
+    [
+      1,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      2,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      3,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      4,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      9,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      10,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      11,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      13,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      15,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      17,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      18,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      20,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      21,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      29,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      30,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      31,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      41,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      42,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      43,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      44,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      48,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      49,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      50,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      55,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      56,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      61,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      62,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      67,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      68,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      71,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      76,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      77,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      79,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      81,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      82,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      83,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      84,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      86,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      88,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      89,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      90,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      94,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      97,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      100,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      102,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      108,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      121,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      122,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      123,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      124,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      130,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      131,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      132,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      133,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      134,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      135,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      136,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      138,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      141,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      144,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      146,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      161,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      162,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      163,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      164,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      165,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      166,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      167,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      169,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      170,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      179,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      180,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      181,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      182,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      184,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      187,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      191,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      192,
+      "ambiguous OCR (stem)"
+    ],
+    [
+      193,
+      "ambiguous OCR (stem space / merged)"
+    ]
+  ],
+  "C6": [
+    [
+      5,
+      "Check trailing number in context"
+    ],
+    [
+      9,
+      "Check trailing number in context"
+    ],
+    [
+      10,
+      "Check trailing number in context"
+    ],
+    [
+      11,
+      "Check trailing number in context"
+    ],
+    [
+      12,
+      "ambiguous/missing antonym"
+    ],
+    [
+      13,
+      "ambiguous/missing antonym"
+    ],
+    [
+      14,
+      "ambiguous/missing antonym"
+    ],
+    [
+      16,
+      "Check trailing number in context"
+    ],
+    [
+      18,
+      "ambiguous/missing antonym"
+    ],
+    [
+      19,
+      "Check trailing number in context"
+    ],
+    [
+      20,
+      "Check trailing number in context"
+    ],
+    [
+      21,
+      "ambiguous/missing antonym"
+    ],
+    [
+      22,
+      "Check trailing number in context"
+    ],
+    [
+      24,
+      "Check trailing number in context"
+    ],
+    [
+      26,
+      "Check trailing number in context"
+    ],
+    [
+      31,
+      "ambiguous/missing antonym"
+    ],
+    [
+      33,
+      "ambiguous/missing antonym"
+    ],
+    [
+      48,
+      "ambiguous/missing antonym"
+    ],
+    [
+      52,
+      "ambiguous/missing antonym"
+    ],
+    [
+      55,
+      "ambiguous/missing antonym"
+    ],
+    [
+      57,
+      "ambiguous/missing antonym"
+    ],
+    [
+      80,
+      "ambiguous OCR (word)"
+    ],
+    [
+      106,
+      "ambiguous/missing antonym"
+    ],
+    [
+      131,
+      "ambiguous/missing antonym"
+    ],
+    [
+      155,
+      "ambiguous/missing antonym"
+    ],
+    [
+      170,
+      "Check trailing number in context"
+    ],
+    [
+      176,
+      "Check trailing number in context"
+    ],
+    [
+      181,
+      "ambiguous/missing antonym"
+    ],
+    [
+      183,
+      "ambiguous/missing antonym"
+    ],
+    [
+      189,
+      "ambiguous/missing antonym"
+    ],
+    [
+      195,
+      "ambiguous/missing antonym"
+    ],
+    [
+      196,
+      "ambiguous/missing antonym"
+    ],
+    [
+      219,
+      "ambiguous/missing antonym"
+    ],
+    [
+      241,
+      "Check trailing number in context"
+    ],
+    [
+      250,
+      "ambiguous/missing antonym"
+    ],
+    [
+      257,
+      "Check trailing number in context"
+    ],
+    [
+      275,
+      "ambiguous/missing antonym"
+    ],
+    [
+      278,
+      "ambiguous/missing antonym"
+    ],
+    [
+      290,
+      "ambiguous/missing antonym"
+    ],
+    [
+      296,
+      "ambiguous/missing antonym"
+    ],
+    [
+      319,
+      "missing field"
+    ],
+    [
+      320,
+      "missing field"
+    ],
+    [
+      326,
+      "ambiguous/missing antonym"
+    ],
+    [
+      327,
+      "ambiguous/missing antonym"
+    ],
+    [
+      329,
+      "ambiguous/missing antonym"
+    ],
+    [
+      338,
+      "ambiguous/missing antonym"
+    ],
+    [
+      343,
+      "ambiguous/missing antonym"
+    ],
+    [
+      346,
+      "ambiguous/missing antonym"
+    ],
+    [
+      350,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      351,
+      "ambiguous/missing antonym"
+    ],
+    [
+      354,
+      "ambiguous/missing antonym"
+    ],
+    [
+      376,
+      "ambiguous/missing antonym"
+    ],
+    [
+      382,
+      "ambiguous/missing antonym"
+    ],
+    [
+      388,
+      "ambiguous/missing antonym"
+    ],
+    [
+      400,
+      "ambiguous/missing antonym"
+    ],
+    [
+      408,
+      "ambiguous/missing antonym"
+    ],
+    [
+      409,
+      "ambiguous/missing antonym"
+    ],
+    [
+      432,
+      "ambiguous/missing antonym"
+    ],
+    [
+      433,
+      "ambiguous/missing antonym"
+    ],
+    [
+      444,
+      "ambiguous/missing antonym"
+    ],
+    [
+      464,
+      "ambiguous/missing antonym"
+    ],
+    [
+      471,
+      "ambiguous/missing antonym"
+    ],
+    [
+      472,
+      "ambiguous/missing antonym"
+    ],
+    [
+      493,
+      "ambiguous/missing antonym"
+    ],
+    [
+      494,
+      "ambiguous/missing antonym"
+    ],
+    [
+      502,
+      "ambiguous/missing antonym"
+    ],
+    [
+      509,
+      "ambiguous OCR (word)"
+    ],
+    [
+      512,
+      "missing field"
+    ],
+    [
+      514,
+      "missing field"
+    ],
+    [
+      520,
+      "ambiguous/missing antonym"
+    ],
+    [
+      526,
+      "ambiguous/missing antonym"
+    ],
+    [
+      530,
+      "ambiguous/missing antonym"
+    ],
+    [
+      534,
+      "ambiguous/missing antonym"
+    ],
+    [
+      536,
+      "ambiguous/missing antonym"
+    ],
+    [
+      541,
+      "ambiguous/missing antonym"
+    ],
+    [
+      558,
+      "ambiguous/missing antonym"
+    ],
+    [
+      559,
+      "Check trailing number in context"
+    ],
+    [
+      560,
+      "Check trailing number in context"
+    ],
+    [
+      565,
+      "ambiguous OCR"
+    ],
+    [
+      567,
+      "Check trailing number in context"
+    ],
+    [
+      573,
+      "ambiguous OCR (word)"
+    ],
+    [
+      585,
+      "ambiguous/missing antonym"
+    ],
+    [
+      589,
+      "ambiguous/missing antonym"
+    ],
+    [
+      593,
+      "ambiguous/missing antonym"
+    ],
+    [
+      594,
+      "ambiguous/missing antonym"
+    ],
+    [
+      602,
+      "ambiguous/missing antonym"
+    ],
+    [
+      603,
+      "ambiguous/missing antonym"
+    ],
+    [
+      604,
+      "ambiguous/missing antonym"
+    ],
+    [
+      637,
+      "Check trailing number in context"
+    ],
+    [
+      638,
+      "Check trailing number in context"
+    ],
+    [
+      641,
+      "ambiguous/missing antonym"
+    ],
+    [
+      642,
+      "Check trailing number in context"
+    ],
+    [
+      644,
+      "Check trailing number in context"
+    ],
+    [
+      648,
+      "ambiguous OCR (word)"
+    ],
+    [
+      656,
+      "ambiguous/missing antonym"
+    ],
+    [
+      660,
+      "ambiguous/missing antonym"
+    ],
+    [
+      667,
+      "ambiguous/missing antonym"
+    ],
+    [
+      693,
+      "Check trailing number in context"
+    ],
+    [
+      696,
+      "Check trailing number in context"
+    ],
+    [
+      699,
+      "ambiguous/missing antonym"
+    ],
+    [
+      703,
+      "Check trailing number in context"
+    ],
+    [
+      708,
+      "ambiguous/missing antonym"
+    ],
+    [
+      712,
+      "Check trailing number in context"
+    ],
+    [
+      714,
+      "Check trailing number in context"
+    ],
+    [
+      715,
+      "ambiguous OCR (word)"
+    ],
+    [
+      740,
+      "ambiguous/missing antonym"
+    ],
+    [
+      741,
+      "ambiguous/missing antonym"
+    ],
+    [
+      744,
+      "ambiguous/missing antonym"
+    ],
+    [
+      745,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      750,
+      "ambiguous/missing antonym"
+    ],
+    [
+      754,
+      "ambiguous/missing antonym"
+    ],
+    [
+      774,
+      "ambiguous/missing antonym"
+    ],
+    [
+      794,
+      "ambiguous/missing antonym"
+    ],
+    [
+      795,
+      "ambiguous/missing antonym"
+    ],
+    [
+      799,
+      "ambiguous/missing antonym"
+    ],
+    [
+      814,
+      "ambiguous/missing antonym"
+    ],
+    [
+      816,
+      "ambiguous OCR"
+    ],
+    [
+      821,
+      "ambiguous/missing antonym"
+    ],
+    [
+      868,
+      "ambiguous/missing antonym"
+    ],
+    [
+      875,
+      "ambiguous/missing antonym"
+    ],
+    [
+      881,
+      "ambiguous OCR (word)"
+    ],
+    [
+      883,
+      "Check trailing number in context"
+    ],
+    [
+      888,
+      "Check trailing number in context"
+    ],
+    [
+      902,
+      "ambiguous/missing antonym"
+    ],
+    [
+      927,
+      "ambiguous/missing antonym"
+    ],
+    [
+      937,
+      "ambiguous/missing antonym"
+    ],
+    [
+      954,
+      "ambiguous/missing antonym"
+    ],
+    [
+      959,
+      "ambiguous/missing antonym"
+    ],
+    [
+      972,
+      "ambiguous/missing antonym"
+    ],
+    [
+      981,
+      "missing field"
+    ],
+    [
+      990,
+      "ambiguous OCR (word)"
+    ],
+    [
+      997,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1001,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1016,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1017,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1023,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1030,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1031,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1039,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1044,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1056,
+      "Check trailing number in context"
+    ],
+    [
+      1060,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1063,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1079,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1094,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1126,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1137,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1144,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1156,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1167,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1180,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1193,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1196,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1197,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1212,
+      "Check trailing number in context"
+    ],
+    [
+      1218,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1219,
+      "Check trailing number in context"
+    ],
+    [
+      1226,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1234,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1239,
+      "Check trailing number in context"
+    ],
+    [
+      1244,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1250,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1254,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1256,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1257,
+      "Check trailing number in context"
+    ],
+    [
+      1258,
+      "Check trailing number in context"
+    ],
+    [
+      1260,
+      "Check trailing number in context"
+    ],
+    [
+      1262,
+      "ambiguous/missing antonym"
+    ],
+    [
+      1264,
+      "Check trailing number in context"
+    ],
+    [
+      1265,
+      "Check trailing number in context"
+    ],
+    [
+      1266,
+      "ambiguous/missing antonym"
+    ]
+  ],
+  "C7": [
+    [
+      85,
+      "ambiguous/missing antonym"
+    ],
+    [
+      100,
+      "Check trailing number in context"
+    ]
+  ],
+  "C8": [
+    [
+      21,
+      "ambiguous/missing antonym"
+    ],
+    [
+      22,
+      "ambiguous/missing antonym"
+    ],
+    [
+      29,
+      "ambiguous/missing antonym"
+    ],
+    [
+      30,
+      "ambiguous/missing antonym"
+    ],
+    [
+      44,
+      "ambiguous/missing antonym"
+    ],
+    [
+      45,
+      "ambiguous/missing antonym"
+    ],
+    [
+      46,
+      "ambiguous/missing antonym"
+    ],
+    [
+      50,
+      "Check trailing number in context"
+    ],
+    [
+      63,
+      "unreadable"
+    ],
+    [
+      64,
+      "ambiguous/missing antonym"
+    ],
+    [
+      86,
+      "unreadable"
+    ],
+    [
+      89,
+      "unreadable"
+    ],
+    [
+      94,
+      "unreadable"
+    ],
+    [
+      95,
+      "unreadable"
+    ],
+    [
+      98,
+      "missing field"
+    ],
+    [
+      106,
+      "unreadable"
+    ],
+    [
+      107,
+      "unreadable"
+    ],
+    [
+      108,
+      "unreadable"
+    ],
+    [
+      113,
+      "unreadable"
+    ],
+    [
+      116,
+      "unreadable"
+    ],
+    [
+      117,
+      "unreadable"
+    ],
+    [
+      138,
+      "unreadable"
+    ],
+    [
+      140,
+      "unreadable"
+    ],
+    [
+      148,
+      "unreadable"
+    ],
+    [
+      149,
+      "unreadable"
+    ],
+    [
+      151,
+      "ambiguous/missing antonym"
+    ],
+    [
+      152,
+      "ambiguous/missing antonym"
+    ],
+    [
+      153,
+      "ambiguous/missing antonym"
+    ],
+    [
+      154,
+      "missing field"
+    ],
+    [
+      161,
+      "unreadable"
+    ],
+    [
+      164,
+      "unreadable"
+    ],
+    [
+      165,
+      "missing field"
+    ],
+    [
+      166,
+      "unreadable"
+    ],
+    [
+      192,
+      "ambiguous/missing antonym"
+    ],
+    [
+      194,
+      "unreadable"
+    ],
+    [
+      246,
+      "missing field"
+    ],
+    [
+      300,
+      "missing field"
+    ],
+    [
+      301,
+      "missing field"
+    ],
+    [
+      302,
+      "unreadable"
+    ],
+    [
+      303,
+      "ambiguous/missing antonym"
+    ],
+    [
+      305,
+      "unreadable"
+    ],
+    [
+      309,
+      "unreadable"
+    ],
+    [
+      311,
+      "unreadable"
+    ],
+    [
+      330,
+      "unreadable"
+    ],
+    [
+      331,
+      "missing field"
+    ],
+    [
+      335,
+      "missing field"
+    ],
+    [
+      336,
+      "missing field"
+    ],
+    [
+      338,
+      "missing field"
+    ],
+    [
+      339,
+      "missing field"
+    ],
+    [
+      355,
+      "unreadable"
+    ],
+    [
+      358,
+      "unreadable"
+    ],
+    [
+      361,
+      "unreadable"
+    ],
+    [
+      392,
+      "unreadable"
+    ],
+    [
+      394,
+      "unreadable"
+    ],
+    [
+      395,
+      "unreadable"
+    ],
+    [
+      447,
+      "ambiguous/missing antonym"
+    ],
+    [
+      464,
+      "ambiguous/missing antonym"
+    ],
+    [
+      491,
+      "ambiguous/missing antonym"
+    ],
+    [
+      492,
+      "missing field"
+    ],
+    [
+      493,
+      "missing field"
+    ],
+    [
+      494,
+      "missing field"
+    ],
+    [
+      498,
+      "unreadable"
+    ],
+    [
+      499,
+      "unreadable"
+    ],
+    [
+      502,
+      "Check trailing number in context"
+    ],
+    [
+      504,
+      "unreadable"
+    ],
+    [
+      519,
+      "unreadable"
+    ],
+    [
+      520,
+      "unreadable"
+    ],
+    [
+      521,
+      "unreadable"
+    ],
+    [
+      524,
+      "unreadable"
+    ],
+    [
+      534,
+      "missing field"
+    ],
+    [
+      546,
+      "unreadable"
+    ],
+    [
+      552,
+      "unreadable"
+    ],
+    [
+      553,
+      "unreadable"
+    ],
+    [
+      557,
+      "unreadable"
+    ],
+    [
+      563,
+      "unreadable"
+    ],
+    [
+      564,
+      "unreadable"
+    ],
+    [
+      572,
+      "unreadable"
+    ]
+  ],
+  "C9": [
+    [
+      11,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      12,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      21,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      22,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      23,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      24,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      25,
+      "ambiguous OCR (option contains space / merged stem)"
+    ],
+    [
+      27,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      28,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      29,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      30,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      31,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      32,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      33,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      34,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      35,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      36,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      37,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      38,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      39,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      52,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      61,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      62,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      63,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      64,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      65,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      67,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      69,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      70,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      71,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      74,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      75,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      77,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      79,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      80,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      91,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      94,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      98,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      101,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      102,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      103,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      104,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      106,
+      "duplicate options"
+    ],
+    [
+      108,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      110,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      111,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      112,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      113,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      114,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      115,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      116,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      117,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      120,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      121,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      130,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      131,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      141,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      142,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      143,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      144,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      145,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      146,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      147,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      149,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      150,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      156,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      159,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      160,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      161,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      162,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      165,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      176,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      181,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      182,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      183,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      184,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      185,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      186,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      190,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      191,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      192,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      193,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      194,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      195,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      196,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      197,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      198,
+      "ambiguous OCR (stem space / merged)"
+    ],
+    [
+      200,
+      "ambiguous OCR (stem space / merged)"
+    ]
+  ],
+  "D1": [
+    [
+      54,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      561,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      562,
+      "ambiguous OCR"
+    ],
+    [
+      565,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      566,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      569,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      798,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1411,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      1412,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1414,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1416,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1418,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      1427,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1429,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      1459,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1460,
+      "too short"
+    ],
+    [
+      1531,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      2072,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      2224,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      2226,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      2227,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      2230,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      2234,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      2236,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2254,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2259,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      2260,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2266,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2267,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2272,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2273,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2986,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2988,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      2989,
+      "ambiguous OCR (multiple tokens merged)",
+      "Check trailing number in context"
+    ],
+    [
+      2991,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      2992,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2993,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2994,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2995,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2998,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      2999,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      3000,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3276,
+      "header fragment"
+    ],
+    [
+      3387,
+      "ambiguous OCR (parenthesis)"
+    ],
+    [
+      3388,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      3389,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      3390,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3393,
+      "missing spelling"
+    ],
+    [
+      3400,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      3435,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      3438,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3443,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      3444,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3454,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3472,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      3473,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3475,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      3477,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3479,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      3483,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3484,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      3485,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3486,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      3731,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      3749,
+      "ambiguous OCR (multiple tokens merged)"
+    ]
+  ],
+  "D2": [
+    [
+      200,
+      "ambiguous OCR (parenthesis)",
+      "Check trailing number in context"
+    ]
+  ],
+  "D3": [
+    [
+      101,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      105,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      107,
+      "ambiguous OCR (q without u)"
+    ],
+    [
+      111,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      175,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      176,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      178,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      180,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      183,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      186,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      188,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      239,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      280,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      305,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      431,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      436,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      455,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      456,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      457,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      458,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      461,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      463,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      550,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      551,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      611,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      741,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      742,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      764,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      766,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      803,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      804,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      827,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      828,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      832,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      834,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      847,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      921,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1017,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1018,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      1021,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1022,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1024,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1025,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1035,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1048,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      1050,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1239,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1302,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1303,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1306,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1330,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1490,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1536,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1540,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1575,
+      "ambiguous OCR (multiple tokens merged)"
+    ],
+    [
+      1607,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1613,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1792,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1799,
+      "ambiguous OCR (two tokens merged)"
+    ],
+    [
+      1815,
+      "ambiguous OCR (punctuation/digit)"
+    ],
+    [
+      1833,
+      "ambiguous OCR (two tokens merged)"
+    ]
+  ],
+  "D4": [
+    [
+      10,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      18,
+      "ambiguous OCR (option space)"
+    ],
+    [
+      19,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      24,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      41,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      42,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      43,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      44,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      45,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      46,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      49,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      50,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      71,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      80,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      81,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      82,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      83,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      84,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      87,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      89,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      90,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      91,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      118,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      121,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      139,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      143,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      149,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      151,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      154,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      169,
+      "missing options (embedded options / OCR split)"
+    ],
+    [
+      192,
+      "missing options (embedded options / OCR split)"
+    ]
+  ],
+  "E": [
+    [
+      59,
+      "Check trailing number in context"
+    ],
+    [
+      97,
+      "ambiguous OCR (vocabulary)"
+    ],
+    [
+      112,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      113,
+      "merged vocabulary (space)"
+    ],
+    [
+      141,
+      "merged vocabulary (space)"
+    ],
+    [
+      204,
+      "Check OCR or alternative senses"
+    ],
+    [
+      218,
+      "Check OCR or alternative senses"
+    ],
+    [
+      322,
+      "ambiguous/missing meaning"
+    ],
+    [
+      336,
+      "ambiguous/missing meaning"
+    ],
+    [
+      626,
+      "Check OCR or alternative senses"
+    ],
+    [
+      642,
+      "ambiguous/missing meaning"
+    ],
+    [
+      644,
+      "ambiguous/missing meaning"
+    ],
+    [
+      647,
+      "ambiguous/missing meaning"
+    ],
+    [
+      684,
+      "ambiguous/missing meaning"
+    ],
+    [
+      790,
+      "ambiguous/missing meaning"
+    ],
+    [
+      792,
+      "merged vocabulary (space)"
+    ],
+    [
+      927,
+      "ambiguous/missing meaning"
+    ],
+    [
+      1046,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "F-i": [
+    [
+      24,
+      "ambiguous OCR"
+    ],
+    [
+      64,
+      "homonym pair expected"
+    ],
+    [
+      66,
+      "ambiguous OCR"
+    ],
+    [
+      67,
+      "ambiguous OCR"
+    ],
+    [
+      74,
+      "ambiguous OCR",
+      "Check OCR or alternative senses"
+    ],
+    [
+      75,
+      "ambiguous OCR"
+    ],
+    [
+      77,
+      "ambiguous OCR"
+    ],
+    [
+      78,
+      "homonym pair expected"
+    ],
+    [
+      79,
+      "ambiguous OCR"
+    ],
+    [
+      80,
+      "homonym pair expected"
+    ],
+    [
+      81,
+      "ambiguous OCR"
+    ],
+    [
+      82,
+      "homonym pair expected"
+    ]
+  ],
+  "F-DELHI": [],
+  "F-ii": [
+    [
+      3,
+      "Check OCR or alternative senses"
+    ],
+    [
+      15,
+      "Check OCR or alternative senses"
+    ],
+    [
+      27,
+      "Check OCR or alternative senses"
+    ],
+    [
+      31,
+      "Check OCR or alternative senses"
+    ],
+    [
+      35,
+      "Check OCR or alternative senses"
+    ],
+    [
+      66,
+      "Check OCR or alternative senses"
+    ],
+    [
+      84,
+      "Check OCR or alternative senses"
+    ],
+    [
+      107,
+      "Check OCR or alternative senses"
+    ],
+    [
+      132,
+      "Check OCR or alternative senses"
+    ],
+    [
+      141,
+      "Check OCR or alternative senses"
+    ],
+    [
+      161,
+      "Check OCR or alternative senses"
+    ],
+    [
+      179,
+      "Check OCR or alternative senses"
+    ],
+    [
+      190,
+      "Check OCR or alternative senses"
+    ],
+    [
+      205,
+      "phrasal verb expected"
+    ],
+    [
+      237,
+      "phrasal verb expected"
+    ],
+    [
+      243,
+      "Check OCR or alternative senses"
+    ],
+    [
+      244,
+      "Check OCR or alternative senses"
+    ],
+    [
+      252,
+      "Check trailing number in context"
+    ],
+    [
+      306,
+      "Check OCR or alternative senses"
+    ],
+    [
+      317,
+      "Check OCR or alternative senses"
+    ],
+    [
+      319,
+      "Check OCR or alternative senses"
+    ],
+    [
+      344,
+      "Check OCR or alternative senses"
+    ],
+    [
+      347,
+      "Check trailing number in context"
+    ],
+    [
+      384,
+      "phrasal verb expected"
+    ],
+    [
+      404,
+      "Check OCR or alternative senses"
+    ],
+    [
+      421,
+      "Check OCR or alternative senses"
+    ],
+    [
+      451,
+      "Check OCR or alternative senses"
+    ],
+    [
+      470,
+      "Check OCR or alternative senses"
+    ]
+  ],
+  "F-iii": [
+    [
+      4,
+      "merged word (space)"
+    ],
+    [
+      24,
+      "merged word (space)"
+    ],
+    [
+      25,
+      "merged word (space)"
+    ],
+    [
+      34,
+      "merged word (space)"
+    ],
+    [
+      42,
+      "merged word (space)"
+    ],
+    [
+      43,
+      "merged word (space)"
+    ],
+    [
+      56,
+      "merged word (space)"
+    ],
+    [
+      57,
+      "merged word (space)"
+    ],
+    [
+      74,
+      "merged word (space)"
+    ],
+    [
+      77,
+      "merged word (space)"
+    ],
+    [
+      82,
+      "merged word (space)"
+    ],
+    [
+      86,
+      "merged word (space)"
+    ],
+    [
+      113,
+      "merged word (space)"
+    ],
+    [
+      114,
+      "merged word (space)"
+    ],
+    [
+      119,
+      "merged word (space)"
+    ],
+    [
+      137,
+      "merged word (space)"
+    ],
+    [
+      144,
+      "merged word (space)"
+    ],
+    [
+      147,
+      "merged word (space)"
+    ],
+    [
+      159,
+      "merged word (space)"
+    ],
+    [
+      178,
+      "Check trailing number in context"
+    ],
+    [
+      198,
+      "merged word (space)"
+    ]
+  ],
+  "F-iv": [
+    [
+      43,
+      "merged word (space)"
+    ],
+    [
+      44,
+      "ambiguous OCR (word)"
+    ]
+  ],
+  "F-v": [
+    [
+      3,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      23,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      25,
+      "merged word (space)"
+    ],
+    [
+      36,
+      "merged word (space)"
+    ],
+    [
+      38,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      39,
+      "merged word (space)"
+    ]
+  ],
+  "F-vi": [
+    [
+      45,
+      "merged word (space)"
+    ],
+    [
+      46,
+      "merged word (space)"
+    ],
+    [
+      47,
+      "merged word (space)"
+    ],
+    [
+      48,
+      "merged word (space)"
+    ],
+    [
+      49,
+      "merged word (space)"
+    ],
+    [
+      50,
+      "merged word (space)"
+    ],
+    [
+      51,
+      "merged word (space)"
+    ],
+    [
+      52,
+      "merged word (space)"
+    ],
+    [
+      53,
+      "merged word (space)"
+    ],
+    [
+      54,
+      "merged word (space)"
+    ],
+    [
+      55,
+      "merged word (space)"
+    ],
+    [
+      56,
+      "merged word (space)"
+    ],
+    [
+      57,
+      "merged word (space)"
+    ],
+    [
+      58,
+      "merged word (space)"
+    ],
+    [
+      59,
+      "merged word (space)"
+    ],
+    [
+      60,
+      "merged word (space)"
+    ],
+    [
+      61,
+      "merged word (space)"
+    ],
+    [
+      62,
+      "merged word (space)"
+    ],
+    [
+      63,
+      "merged word (space)"
+    ],
+    [
+      64,
+      "merged word (space)"
+    ],
+    [
+      65,
+      "merged word (space)"
+    ],
+    [
+      66,
+      "merged word (space)"
+    ],
+    [
+      67,
+      "merged word (space)"
+    ],
+    [
+      68,
+      "merged word (space)"
+    ],
+    [
+      69,
+      "merged word (space)"
+    ],
+    [
+      70,
+      "merged word (space)"
+    ],
+    [
+      71,
+      "merged word (space)"
+    ],
+    [
+      72,
+      "merged word (space)"
+    ],
+    [
+      73,
+      "merged word (space)"
+    ],
+    [
+      74,
+      "merged word (space)"
+    ],
+    [
+      75,
+      "merged word (space)"
+    ],
+    [
+      76,
+      "merged word (space)"
+    ],
+    [
+      77,
+      "merged word (space)"
+    ],
+    [
+      78,
+      "merged word (space)"
+    ],
+    [
+      79,
+      "merged word (space)"
+    ],
+    [
+      80,
+      "merged word (space)"
+    ],
+    [
+      81,
+      "merged word (space)"
+    ],
+    [
+      82,
+      "merged word (space)"
+    ],
+    [
+      83,
+      "merged word (space)"
+    ],
+    [
+      84,
+      "merged word (space)"
+    ]
+  ],
+  "F-vii": [],
+  "F-viii": [],
+  "F-ix": [
+    [
+      18,
+      "ambiguous OCR (word)"
+    ],
+    [
+      28,
+      "merged word (space)"
+    ],
+    [
+      39,
+      "merged word (space)"
+    ],
+    [
+      47,
+      "merged word (space)"
+    ],
+    [
+      53,
+      "merged word (space)"
+    ],
+    [
+      58,
+      "merged word (space)"
+    ]
+  ],
+  "F-x": [
+    [
+      83,
+      "merged word (space)"
+    ],
+    [
+      86,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      318,
+      "ambiguous OCR (word)"
+    ],
+    [
+      437,
+      "merged word (space)"
+    ],
+    [
+      438,
+      "merged word (space)"
+    ],
+    [
+      439,
+      "merged word (space)"
+    ],
+    [
+      440,
+      "merged word (space)"
+    ],
+    [
+      441,
+      "merged word (space)"
+    ],
+    [
+      442,
+      "merged word (space)"
+    ],
+    [
+      443,
+      "merged word (space)"
+    ],
+    [
+      444,
+      "merged word (space)"
+    ],
+    [
+      445,
+      "merged word (space)"
+    ],
+    [
+      446,
+      "merged word (space)"
+    ],
+    [
+      447,
+      "merged word (space)"
+    ],
+    [
+      448,
+      "merged word (space)"
+    ],
+    [
+      449,
+      "merged word (space)"
+    ],
+    [
+      450,
+      "merged word (space)"
+    ],
+    [
+      451,
+      "merged word (space)"
+    ],
+    [
+      452,
+      "merged word (space)"
+    ],
+    [
+      453,
+      "merged word (space)"
+    ],
+    [
+      454,
+      "merged word (space)"
+    ],
+    [
+      455,
+      "merged word (space)"
+    ],
+    [
+      456,
+      "merged word (space)"
+    ],
+    [
+      457,
+      "merged word (space)"
+    ],
+    [
+      458,
+      "merged word (space)"
+    ],
+    [
+      459,
+      "merged word (space)"
+    ],
+    [
+      460,
+      "merged word (space)"
+    ],
+    [
+      461,
+      "merged word (space)"
+    ],
+    [
+      462,
+      "merged word (space)"
+    ],
+    [
+      463,
+      "merged word (space)"
+    ],
+    [
+      464,
+      "merged word (space)"
+    ],
+    [
+      465,
+      "merged word (space)"
+    ],
+    [
+      466,
+      "merged word (space)"
+    ],
+    [
+      467,
+      "merged word (space)"
+    ],
+    [
+      468,
+      "merged word (space)"
+    ],
+    [
+      469,
+      "merged word (space)"
+    ],
+    [
+      470,
+      "merged word (space)"
+    ],
+    [
+      471,
+      "merged word (space)"
+    ],
+    [
+      472,
+      "merged word (space)"
+    ],
+    [
+      473,
+      "merged word (space)"
+    ],
+    [
+      474,
+      "merged word (space)"
+    ],
+    [
+      475,
+      "merged word (space)"
+    ],
+    [
+      476,
+      "merged word (space)"
+    ],
+    [
+      477,
+      "merged word (space)"
+    ],
+    [
+      478,
+      "merged word (space)"
+    ],
+    [
+      479,
+      "merged word (space)"
+    ],
+    [
+      480,
+      "merged word (space)"
+    ]
+  ],
+  "F-xi": [],
+  "F-xii": [],
+  "F-xiii": [
+    [
+      45,
+      "merged word (space)"
+    ],
+    [
+      47,
+      "merged word (space)"
+    ]
+  ],
+  "F-xiv": [
+    [
+      84,
+      "merged word (space)"
+    ],
+    [
+      325,
+      "merged word (space)"
+    ]
+  ],
+  "F-xv": [],
+  "F-xvi": [
+    [
+      6,
+      "ambiguous OCR"
+    ],
+    [
+      8,
+      "ambiguous OCR"
+    ],
+    [
+      9,
+      "ambiguous OCR"
+    ],
+    [
+      66,
+      "ambiguous OCR"
+    ],
+    [
+      82,
+      "ambiguous OCR"
+    ],
+    [
+      84,
+      "ambiguous OCR"
+    ],
+    [
+      103,
+      "ambiguous OCR"
+    ],
+    [
+      143,
+      "ambiguous OCR"
+    ],
+    [
+      149,
+      "ambiguous OCR"
+    ]
+  ],
+  "G": [
+    [
+      2,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      4,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      5,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      10,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      13,
+      "too short"
+    ],
+    [
+      17,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      21,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      22,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      23,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      25,
+      "ambiguous OCR (root)"
+    ],
+    [
+      26,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      31,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      32,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      42,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      43,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      47,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      55,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      56,
+      "ambiguous OCR (root)"
+    ],
+    [
+      57,
+      "ambiguous OCR (root)"
+    ],
+    [
+      62,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      67,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      70,
+      "ambiguous OCR (root)"
+    ],
+    [
+      72,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      73,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      75,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      84,
+      "header fragment"
+    ],
+    [
+      85,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      86,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      95,
+      "too short"
+    ],
+    [
+      96,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      99,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      100,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      103,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      107,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      110,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      112,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      113,
+      "ambiguous OCR (root)"
+    ],
+    [
+      114,
+      "ambiguous OCR (root)"
+    ],
+    [
+      117,
+      "ambiguous OCR (root)"
+    ],
+    [
+      121,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      125,
+      "header fragment",
+      "Check trailing number in context"
+    ],
+    [
+      126,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      127,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      130,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      132,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      135,
+      "too short"
+    ],
+    [
+      142,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      147,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      155,
+      "header fragment"
+    ],
+    [
+      156,
+      "ambiguous OCR (root)"
+    ],
+    [
+      161,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      163,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      164,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      165,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      166,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      167,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      168,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      169,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      170,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      178,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      186,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      192,
+      "too short"
+    ],
+    [
+      193,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      194,
+      "ambiguous OCR (root)"
+    ],
+    [
+      203,
+      "header fragment"
+    ],
+    [
+      204,
+      "ambiguous OCR (root)",
+      "Check trailing number in context"
+    ],
+    [
+      207,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      208,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      212,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      213,
+      "ambiguous OCR (root)",
+      "Check trailing number in context"
+    ],
+    [
+      214,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      215,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      217,
+      "ambiguous OCR (root)"
+    ],
+    [
+      219,
+      "ambiguous OCR (root)"
+    ],
+    [
+      221,
+      "ambiguous OCR (root)"
+    ],
+    [
+      225,
+      "header fragment"
+    ],
+    [
+      227,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      228,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      229,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      230,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      232,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      236,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      237,
+      "too short"
+    ],
+    [
+      239,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      240,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      241,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      243,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      244,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      245,
+      "ambiguous OCR (root)"
+    ],
+    [
+      250,
+      "header fragment"
+    ],
+    [
+      252,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      254,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      256,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      259,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      261,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      262,
+      "header fragment"
+    ],
+    [
+      264,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      267,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      277,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      279,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      282,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      284,
+      "ambiguous OCR (root)",
+      "Check OCR or alternative senses"
+    ],
+    [
+      291,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      292,
+      "ambiguous OCR (digit in meaning)"
+    ],
+    [
+      299,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      302,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      303,
+      "unreadable",
+      "Check OCR or alternative senses"
+    ],
+    [
+      305,
+      "ambiguous OCR (non-ASCII meaning)"
+    ],
+    [
+      306,
+      "ambiguous OCR (root)"
+    ],
+    [
+      308,
+      "ambiguous OCR (digit in meaning)",
+      "Check trailing number in context"
+    ],
+    [
+      309,
+      "ambiguous OCR (root)"
+    ]
+  ]
+}

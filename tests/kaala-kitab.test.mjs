@@ -2,13 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {Script} from 'node:vm';
+const script=await readFile('apps/kaala-kitab/practice.js','utf8');
 const route='/exams/english-practice/';
 test('Kaala Kitab is published with the full source bank and executable scripts',async()=>{
   const source=await readFile('apps/kaala-kitab/index.html','utf8');
   const html=await readFile('dist'+route+'index.html','utf8');
   const canonical=html.match(/<link rel="canonical" href="([^"]+)">/)[1];
   assert.equal(new URL(canonical).pathname,route);
-  assert.equal(html,source.replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>').replace('<main>','<main id="main">').replace('</head>','<meta name="robots" content="index, follow"><link rel="canonical" href="'+canonical+'"></head>'));
+  assert.ok(source.includes('{{BANK}}'));
+  assert.equal(await readFile('dist'+route+'practice.js','utf8'),script);
+  assert.equal(await readFile('dist'+route+'practice.css','utf8'),await readFile('apps/kaala-kitab/practice.css','utf8'));
+  assert.ok(html.includes('src="./practice.js"'));
+  new Script(script);
   assert.match(html,/<main id="main">/);
   assert.match(html,/<meta name="viewport"/);
   assert.match(html,/<html lang="en" data-theme=/);
@@ -23,9 +28,9 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
 });
 
 test('A1 serials 301–500 generate 200 unique, valid four-option questions',async()=>{
-  const html=await readFile('apps/kaala-kitab/index.html','utf8');
+  const html=await readFile('dist'+route+'index.html','utf8');
   const bank=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
-  const logic=html.match(/<script>([\s\S]*?)<\/script>/)[1].split('const LS_KEYS=')[0];
+  const logic=script.split('const LS_KEYS=')[0];
   const run=new Function('document',logic+
     "state.perLeaf.A1={from:301,to:500,minFreq:null,exam:'ALL',panel:'ALL',set:'ALL'};state.countMode='all';return {pool:combinedPool(),built:buildQuestions()};");
   const {pool,built}=run({getElementById:()=>({textContent:bank})});
@@ -48,9 +53,9 @@ test('A1 serials 301–500 generate 200 unique, valid four-option questions',asy
 });
 
 test('fresh tests, resume, submission and retries have independent attempt lifecycles',async()=>{
-  const html=await readFile('apps/kaala-kitab/index.html','utf8');
+  const html=await readFile('dist'+route+'index.html','utf8');
   const bank=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
-  const logic=html.match(/<script>([\s\S]*?)<\/script>/)[1].split("window.addEventListener('hashchange', route);")[0];
+  const logic=script.split("window.addEventListener('hashchange', route);")[0];
   const storage=new Map(), location={hash:'#/builder'}, alerts=[];
   let decision=true, id=0;
   const doc={getElementById:()=>({textContent:bank}),addEventListener(){},visibilityState:'visible'};
@@ -99,4 +104,42 @@ test('fresh tests, resume, submission and retries have independent attempt lifec
   assert.notEqual(a.state.current.id,other.id);
   assert.ok((await a.loadAttempts()).some(x=>x.id===fresh.id));
   assert.deepEqual(alerts,[]);
+});
+
+test('every reviewed row produces its authored choices, explanation and exact source locator',async()=>{
+  const html=await readFile('dist'+route+'index.html','utf8');
+  const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions};')({
+    getElementById:()=>({textContent:json})
+  });
+  engine.state.countMode='all';
+  engine.state.order='source';
+  for(const [id,records] of Object.entries(engine.state.bank.reviews)){
+    engine.state.selected=new Set([id]);
+    const questions=engine.buildQuestions().questions;
+    const byPosition=new Map(questions.map(q=>[q.pos,q]));
+    for(const [position,review] of Object.entries(records)){
+      const q=byPosition.get(Number(position));
+      assert.ok(q,id+':'+position);
+      assert.equal(q.origin,'authored-practice');
+      assert.equal(q.options[q.correctIndex],review.answer);
+      assert.deepEqual(new Set(q.options),new Set([review.answer,...review.distractors]));
+      assert.equal(q.explanation,review.explanation);
+      assert.ok(q.prompt.endsWith(review.stem));
+    }
+  }
+  engine.state.selected=new Set(['A1']);
+  engine.state.perLeaf.A1={from:60,to:60};
+  assert.equal(engine.buildQuestions().questions[0].answerText,'Ambidextrous');
+  engine.state.studiedOnly=true;
+  assert.equal(engine.buildQuestions().questions[0].type,'recall');
+  for(const bounds of [{from:-1,to:5},{from:4,to:2},{from:0.5,to:6}]){
+    engine.state.perLeaf.A1=bounds;
+    assert.equal(engine.buildQuestions().total,0);
+  }
+});
+
+test('editorial checkpoint agrees with the full source and served question engine',async()=>{
+  const {execFileSync}=await import('node:child_process');
+  execFileSync(process.execPath,['scripts/english-audit.mjs','--check']);
 });

@@ -1,0 +1,51 @@
+import { readFile, readdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+
+export const editorial = new URL('../apps/kaala-kitab/editorial/', import.meta.url);
+export const sourceDigest = '9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8';
+const normalise = text => text.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+
+export async function compileEnglishBank() {
+  const raw = await readFile(new URL('source-bank.json', editorial));
+  if (createHash('sha256').update(raw).digest('hex') !== sourceDigest) {
+    throw new Error('Source changed. Reconcile source positions and existing reviews before building.');
+  }
+  const bank = JSON.parse(raw);
+  const ids = new Set();
+  for (const leaf of bank.leaves) {
+    if (ids.has(leaf.id)) throw new Error('Duplicate subsection ' + leaf.id);
+    ids.add(leaf.id);
+    leaf.rows.forEach((row, index) => {
+      if (row[0] !== index + 1) throw new Error('Unstable source position in ' + leaf.id);
+    });
+  }
+  bank.reviews = {};
+  const batches = new URL('batches/', editorial);
+  const stems = new Set();
+  for (const file of (await readdir(batches)).sort()) {
+    const match = /^([\w-]+)-(\d{4})-(\d{4})\.tsv$/.exec(file);
+    if (!match) throw new Error('Invalid batch filename ' + file);
+    const [, id, start, end] = match;
+    const leaf = bank.leaves.find(candidate => candidate.id === id);
+    const lines = (await readFile(new URL(file, batches), 'utf8')).trimEnd().split(/\r?\n/);
+    if (lines.shift() !== 'position\tanswer\tstem\tdistractor1\tdistractor2\tdistractor3\texplanation') throw new Error('Invalid columns ' + file);
+    if (!leaf || lines.length !== +end - +start + 1) throw new Error('Incomplete batch ' + file);
+    const reviewed = bank.reviews[id] ??= {};
+    for (const [offset, line] of lines.entries()) {
+      const fields = line.split('\t');
+      const [pos, answer, stem, d1, d2, d3, explanation] = fields;
+      const row = leaf.rows[Number(pos) - 1];
+      const where = file + ' at ' + pos;
+      if (!row || Number(pos) !== +start + offset || reviewed[pos]) throw new Error('Source coverage conflict: ' + where);
+      if (fields.length !== 7 || fields.some(v => !v || v !== v.trim())) throw new Error('Incomplete field: ' + where);
+      const options = [answer, d1, d2, d3];
+      if (new Set(options.map(normalise)).size !== 4) throw new Error('Duplicate options: ' + where);
+      if (/\b(?:ina|toa|abouta)\b|[\u0900-\u097f]|\/\/|\[(?:unreadable|unlocated)|PDF\s*\d|\s[;,:.]|[;:]$/.test(fields.slice(1).join('\n'))) throw new Error('Editorial artefact: ' + where);
+      const key = normalise(stem);
+      if (stems.has(key)) throw new Error('Duplicate reviewed stem: ' + where);
+      stems.add(key);
+      reviewed[pos] = { answer, stem, distractors: options.slice(1), explanation };
+    }
+  }
+  return bank;
+}
