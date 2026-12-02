@@ -115,3 +115,15 @@
 .hy-library-page .hy-published-figure .hy-image-credit{font-size:12px;line-height:1.55;color:#4e665d;margin:8px 0 12px}
 .hy-library-page .hy-published-figure .hy-image-credit a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.hy-library-page .hy-published-figure{padding:12px}.hy-library-page .hy-published-figure .hy-figure-media img{max-height:340px}}
+
+/* Original scientific plates have no web-layer watermark; the approved art contains its own discreet background mark. */
+.hy-original-figure .hy-figure-media{display:grid;place-items:center;background:#fff;padding:clamp(.4rem,1.7vw,1.2rem);overflow:hidden;}
+.hy-original-figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;}
+.hy-supplementary{margin-block:.75rem 1.25rem;}
+.hy-supplementary summary{cursor:pointer;}
+.hy-supplementary > .hy-science-figure{margin-block:.85rem;}
+.hy-original-figure .hy-figure-media{isolation:isolate;position:relative}
+.hy-original-figure .hy-brand-underlay{position:absolute;z-index:0;inset-block-start:clamp(.6rem,1.6vw,1.15rem);inset-inline-end:clamp(.65rem,1.8vw,1.35rem);color:#24594e;opacity:.72;pointer-events:none}
+.hy-original-figure .hy-brand-underlay .brand{font-size:clamp(.78rem,1.3vw,1rem);gap:.22rem;line-height:1}
+.hy-original-figure .hy-brand-underlay .brand svg{inline-size:1rem;block-size:1.3rem}
+.hy-original-figure .hy-figure-media>img{position:relative;z-index:1}

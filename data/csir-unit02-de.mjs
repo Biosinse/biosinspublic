@@ -1,0 +1,150 @@
+// Original BioSins editorial content. Sources and media attribution are distinct.
+const table = (title, headers, rows, takeaway, figure) => ({title, headers, rows, takeaway, ...(figure ? {figure} : {})});
+const commons = (file,author,license,licenseUrl,caption) => ({file,author,license,licenseUrl,caption,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replaceAll(' ','_'))});
+const bysa3='https://creativecommons.org/licenses/by-sa/3.0/';
+const bysa4='https://creativecommons.org/licenses/by-sa/4.0/';
+export const unit02DE = {
+ D1: [table('Cell-cycle phases, ploidy and DNA content',['State','Events and readout','Exam distinction'],[
+  ['G₀','Quiescent cells remain metabolically active but are outside the proliferating cycle.','Many can re-enter; quiescence is distinct from terminal differentiation or senescence.'],
+  ['G₁','Growth and preparation for DNA replication; a typical diploid cell is 2n, 2C.','A 2C peak includes both G₀ and G₁ unless another marker distinguishes them.'],
+  ['S','DNA content increases from 2C to 4C as chromosomes replicate.','A replicated chromosome has two sister chromatids but is still one chromosome before separation.'],
+  ['G₂','The diploid cell has 2n chromosomes, 4C DNA, and prepares for division.','Neither DNA replication nor an increase in ploidy defines G₂.'],
+  ['Mitosis','Duplicated chromosomes are apportioned into two daughter nuclei.','During anaphase separated sister chromatids count as individual chromosomes; each future nucleus receives 2n.'],
+  ['Cytokinesis','The cytoplasm partitions; each normal daughter returns to 2n, 2C.','Nuclear division can occur without cytokinesis, producing a multinucleate cell.'],
+  ['Endoreduplication','Repeated DNA replication without intervening mitosis can increase nuclear DNA content.','High DNA content alone does not identify a cell as mitotic.']
+ ],'Track chromosome sets (n) and DNA mass (C) separately; replication doubles C, not the number of homologous sets.',commons('The Cell Cycle.svg','George Weller','CC BY-SA 3.0',bysa3,'Phase order of an illustrative cell cycle. Relative phase lengths vary by cell type.'))],
+ D2: [table('Cyclin–CDK control and checkpoint logic',['Control','Effect','Predict the consequence'],[
+  ['Cyclin D–CDK4/6','In a typical mammalian cell, mitogenic inputs promote Cyclin D and phosphorylation of RB.','Active RB restrains E2F-dependent expression; release of repression favours entry into S phase.'],
+  ['Cyclin E–CDK2 and Cyclin A–CDK2','Cyclin E-associated activity drives the G₁/S transition; Cyclin A-associated activity supports S phase.','Cyclin abundance and kinase activity are different measurements; inhibitors and phosphorylation also matter.'],
+  ['Cyclin B–CDK1','Drives entry into mitosis. Wee1 adds inhibitory phosphorylation and Cdc25 removes it.','Blocking Cdc25 can delay mitotic entry even when Cyclin B has accumulated.'],
+  ['p53 and p21','One DNA-damage response can increase p53-dependent p21 expression and suppress cyclin–CDK activity.','Arrest creates an opportunity for repair; damage need not lead immediately to apoptosis.'],
+  ['Replication licensing','Replication origins are licensed before S phase; the cell prevents renewed licensing during S phase and after.','Once-per-cycle replication depends on separating licensing from origin activation.'],
+  ['Spindle assembly checkpoint','Unattached kinetochores signal against APC/C–CDC20 activity.','The checkpoint delays anaphase rather than repairing attachments directly.'],
+  ['APC/C and separase','APC/C-dependent securin destruction frees separase; separase cleaves cohesin to allow separation.','APC/C is a ubiquitin ligase, not the protease that cleaves cohesin; Cyclin B destruction helps mitotic exit.']
+ ],'To predict arrest, identify the immediate downstream transition that the disrupted regulator normally permits.')],
+ D3: [table('Mitosis: structural landmarks and segregation',['Stage or structure','What changes','Exam distinction'],[
+  ['Prophase','Chromatin condenses and the spindle begins to assemble.','In a typical open mitosis, the nuclear envelope has not yet fully disassembled.'],
+  ['Prometaphase','Nuclear-envelope breakdown allows spindle microtubules to contact kinetochores.','A centromere is a chromosomal region; a kinetochore is the protein assembly built there.'],
+  ['Metaphase','Sister kinetochores generally attach to opposite spindle poles; chromosomes align near the equator.','Alignment is an outcome; properly attached kinetochores are central to checkpoint silencing.'],
+  ['Anaphase A','Chromosomes move toward spindle poles as kinetochore fibres shorten.','Poleward chromosome movement is distinct from separation of the poles.'],
+  ['Anaphase B','Spindle poles move farther apart.','Interpolar sliding and cortical forces can contribute; the relative roles vary by cell type.'],
+  ['Telophase','Chromosomes decondense and daughter nuclei re-form in open mitosis.','Reassembly of nuclei is not the same as cleavage of cytoplasm.'],
+  ['Cytokinesis','Animal cells commonly constrict an actomyosin ring; plant cells assemble a cell plate guided by the phragmoplast.','Animal cleavage generally progresses inward; a plant cell plate expands outward.']
+ ],'Distinguish attachment, alignment, chromatid separation and spindle elongation; different defects interrupt different steps.')],
+ D4: [table('Meiosis I versus meiosis II',['Event','Meiosis I','Meiosis II or exam contrast'],[
+  ['Before division','One premeiotic S phase produces a diploid 2n, 4C cell.','No second S phase precedes meiosis II.'],
+  ['Prophase','Homologs pair; synapsis and recombination occur during prophase I.','Homolog synapsis is not a normal feature of prophase II.'],
+  ['Prophase I substages','Leptotene: axes form; zygotene: synapsis begins; pachytene: homologs are fully synapsed.','Diplotene: synaptonemal complex disassembles and chiasmata become apparent; diakinesis: further condensation.'],
+  ['Metaphase orientation','Sister kinetochores generally co-orient while homologous chromosomes face opposite poles.','Sister kinetochores face opposite poles in meiosis II.'],
+  ['Anaphase separation','Homologs separate; arm cohesin is released while centromeric cohesion is protected.','Centromeric cohesion is released and sister chromatids separate in meiosis II.'],
+  ['Products','Each product is haploid in sets, n, but has 2C DNA.','Each final nucleus is normally n, 1C; asymmetrical cytokinesis can yield oocytes and polar bodies.'],
+  ['Nondisjunction','A homolog pair goes to one pole; all four products are abnormal for that chromosome in the simple model.','If only one meiosis II spindle is affected, two normal and two abnormal products generally result.'],
+  ['Sources of variation','Independent orientation of homolog pairs and recombination between nonsister chromatids.','Crossing over changes linked allele combinations, not ploidy.']
+ ],'Meiosis I is reductional because homolog sets separate; meiosis II is equational because sister chromatids separate.')],
+ D5: [table('Reading cell-cycle experiments',['Readout','What an observation supports','What it cannot establish alone'],[
+  ['DNA-content histogram','A typical diploid population shows a 2C peak, intermediate S-phase signal and a 4C peak.','2C does not distinguish G₀ from G₁; 4C does not distinguish G₂ from M.'],
+  ['EdU or BrdU pulse','Label marks nuclei synthesizing DNA during the pulse; pulse–chase can follow the labelled cohort.','A labelled cell is not necessarily still in S phase later; DNA repair synthesis can complicate the readout.'],
+  ['Phospho-histone H3','Useful for identifying cells undergoing mitotic chromosome condensation in many assays.','Signal can begin in late G₂ and disappear before division finishes; interpret with morphology and time course.'],
+  ['FUCCI reporter','A phase reporter separates broad cell-cycle states in living cells over time.','Reporter colour depends on the system and protein turnover; it is not a direct DNA-content measurement.'],
+  ['Doublets in flow cytometry','Two 2C cells recorded together can produce an apparent 4C event.','Check singlet gating before inferring a larger G₂/M population.'],
+  ['Sub-G₁ signal','DNA fragmentation can yield a population below the G₁ peak.','Debris can give similar signals, and not all apoptotic cells form a clear sub-G₁ peak.'],
+  ['Population snapshots','An increased fraction in one phase is compatible with longer residence in that phase.','Changed entry rate, death or sampling can also change proportions; use time-resolved evidence.']
+ ],'Pair a state marker with an independent readout: DNA content plus mitotic marker, or a replication pulse plus a time course.')],
+ D6: [table('Intrinsic and extrinsic apoptosis',['Feature','Mechanism','Readout or distinction'],[
+  ['Intrinsic initiation','Cell-internal stress changes the balance of pro- and anti-apoptotic BCL-2 family activity.','BAX/BAK promote mitochondrial outer membrane permeabilization (MOMP); BCL-2-family survival proteins oppose it.'],
+  ['Cytochrome c and apoptosome','Released cytochrome c participates in forming the APAF1 apoptosome.','Caspase-9 is the classical initiator downstream of the apoptosome.'],
+  ['Extrinsic initiation','Death receptor signalling can recruit adaptor proteins and procaspase-8.','Caspase-8 is an initiator; some contexts amplify the signal through cleavage of BID and MOMP.'],
+  ['Execution','Both arms often activate executioner caspases such as caspase-3 and -7.','Substrate cleavage contributes to condensation, membrane blebbing and fragmentation.'],
+  ['Cell clearance','Phosphatidylserine exposure can signal engulfment by neighbouring cells or phagocytes.','Engulfment often limits leakage; uncleared apoptotic cells may eventually lose membrane integrity.'],
+  ['Annexin V and impermeant dyes','Annexin V binding with dye exclusion is compatible with early apoptosis.','Neither Annexin V nor a membrane dye alone proves mechanism; interpret with time course, caspases and morphology.'],
+  ['DNA fragmentation','Fragmentation or TUNEL signal can accompany apoptosis.','Other damage and death processes can also produce DNA breaks.']
+ ],'Separate initiation, execution and clearance. A single downstream stain cannot identify the initiating pathway.')],
+ D7: [table('Necrotic morphology and regulated death',['Mode or observation','Core feature','Do not confuse with'],[
+  ['Accidental cell death','Severe physical or chemical injury can cause rapid failure that is not governed by a specific regulated programme.','Necrotic morphology need not imply accidental death; several regulated pathways also end in membrane rupture.'],
+  ['Necroptosis','A regulated death involving RIPK3 and activation of MLKL, which disrupts membrane integrity.','RIPK1 involvement is context-dependent. Swelling alone is not enough to identify necroptosis.'],
+  ['Ferroptosis','Regulated death driven by iron-dependent phospholipid peroxidation.','Lipid oxidation is central; neither total ROS nor iron detection alone is diagnostic.'],
+  ['Pyroptosis','Gasdermin pores can drive lytic death, often with inflammatory signalling.','Caspase use and upstream signals vary; a pore-forming executor, not just inflammation, distinguishes the mode.'],
+  ['Apoptosis','Typically features shrinkage, chromatin condensation and early preservation of the plasma membrane.','Late membrane rupture after failed clearance does not retroactively make the initiating mechanism necroptosis.'],
+  ['Membrane permeabilization','An impermeant dye entering a cell is evidence of lost barrier function.','A common endpoint shared across modes; time course and molecular dependence are needed to classify them.']
+ ],'Classify death using causal pathway evidence with morphology and timing, not the appearance of a single terminal snapshot.')],
+ D8: [table('Autophagy pathways and flux interpretation',['Feature','Core process','Exam distinction'],[
+  ['Macroautophagy','A phagophore grows around cytoplasmic cargo and closes to form a double-membrane autophagosome.','An autophagosome is distinct from an autolysosome formed after lysosomal fusion.'],
+  ['Delivery and recycling','Autophagosomal cargo is delivered to the lysosome for degradation and reuse of building blocks.','Cargo sequestration alone is not successful clearance.'],
+  ['Microautophagy','A lysosomal or vacuolar membrane directly takes up cytoplasmic material in representative forms.','It does not require a separate double-membrane autophagosome.'],
+  ['Chaperone-mediated autophagy','Selected soluble proteins are recognised by a chaperone and translocated through LAMP2A at the lysosome.','Canonical substrates are delivered individually rather than enclosed in bulk vesicles.'],
+  ['Mitophagy','Selective autophagy removes mitochondria.','Mitophagy is a cargo-selective process, not a synonym for all autophagy.'],
+  ['LC3-II or puncta','More autophagosome-associated LC3 may reflect formation or failed turnover.','A static increase does not distinguish higher flux from a downstream block.'],
+  ['SQSTM1/p62 and paired measures','Cargo receptor turnover can help interpret degradation alongside LC3 and lysosomal readouts.','p62 abundance can also change through expression; concordant measurements are stronger than a single marker.'],
+  ['Survival versus death','Autophagy often helps maintain homeostasis during stress.','Autophagy-dependent cell death requires evidence that autophagic machinery contributes causally to death.']
+ ],'Flux measures passage through the entire pathway, from sequestration through degradation. An accumulating intermediate can mean slower clearance.')],
+ E1: [table('Microbial growth, nutrition and energetic labels',['Concept','What the label describes','Exam distinction'],[
+  ['Growth','Population growth often means an increase in cell number; biomass is a separate measure.','An enlarging cell or clump may increase biomass without increasing the measured count.'],
+  ['Phototroph / chemotroph','Energy comes principally from light or from chemical reactions, respectively.','Energy source does not by itself identify the carbon source.'],
+  ['Lithotroph / organotroph','Electrons are donated principally by inorganic or organic compounds, respectively.','Classify electron donor separately from energy and carbon source.'],
+  ['Autotroph / heterotroph','Autotrophs use inorganic carbon such as CO₂ as their main carbon source; heterotrophs acquire organic carbon.','Autotrophy is not synonymous with photosynthesis.'],
+  ['Respiration and fermentation','Respiration uses an electron transport chain with a terminal electron acceptor; fermentation balances redox without a respiratory acceptor.','Anaerobic respiration and fermentation are not equivalent.'],
+  ['Facultative anaerobe','Can grow with or without oxygen using suitable metabolic options.','Unlike an aerotolerant anaerobe, a facultative anaerobe can use oxygen for respiration when available.'],
+  ['Nutritional requirements','Macronutrients are needed in larger amounts than micronutrients; growth factors are required organic compounds the organism cannot make sufficiently.','A compound may be essential even when required only in small quantities.']
+ ],'Decode nutritional terms using three independent questions: where do energy, electrons and carbon come from?')],
+ E2: [table('Growth curves, doubling time and measurement',['Concept','Calculation or pattern','Interpretation trap'],[
+  ['Lag','Population number may change little during adaptation.','Lag is not necessarily metabolic inactivity.'],
+  ['Exponential','Under the simple model, N(t) = N₀e^(μt) and doubling time g = ln(2)/μ.','Fit μ using the slope of ln(N) versus time only over the exponential interval.'],
+  ['Doubling arithmetic','If a hypothetical population rises from 100 to 800, it undergoes log₂(8) = 3 doublings.','A tenfold increase is approximately 3.32 doublings, not ten generations.'],
+  ['Stationary','Net population growth approaches zero in the textbook batch curve.','Births and deaths may still occur; a flat curve is not evidence of inactivity.'],
+  ['Decline','Measured viable count falls.','Not every cell loses culturability simultaneously; total biomass can decline on a different schedule.'],
+  ['Optical density','Turbidity is a proxy for light scattering and, over a calibrated range, biomass.','Clumps, dead cells and changing cell size can affect the signal; OD is not a direct viable count.'],
+  ['Colony-forming units','Estimates units capable of forming colonies under the observation conditions.','A clump may form one colony and some viable cells may not form colonies under the chosen conditions.']
+ ],'Read the axis label first: population size, log count, turbidity and viable counts answer different questions.')],
+ E3: [table('Bacterial division and alternatives',['Event or model','Conceptual role','Exam distinction'],[
+  ['Binary fission','Chromosome duplication, segregation and septation produce two descendants in the common model.','Binary fission does not involve a mitotic spindle or eukaryotic mitosis.'],
+  ['FtsZ','A GTPase related to tubulin, commonly assembles near the future septum.','The Z ring helps organise division; it does not duplicate DNA.'],
+  ['Divisome','A coordinated set of proteins builds and remodels the division site.','Division machinery and elongation machinery can be distinct but must be coordinated.'],
+  ['Min positioning','In a well-studied model, Min proteins restrict divisome assembly near the poles.','This is one solution for selecting midcell, not a universal mechanism in all bacteria.'],
+  ['Nucleoid occlusion','Chromosome-associated systems can discourage division across unsegregated DNA.','Not the same system as Min and not a replacement for chromosome segregation.'],
+  ['Septation and separation','A septum partitions daughter compartments; wall remodelling can then separate them.','Incomplete separation may produce chains even though division occurred.'],
+  ['Across domains','Some bacteria do not use the standard fission pattern; diverse archaea use FtsZ- or ESCRT-related division machinery.','Do not infer one universal division apparatus from a single model organism.']
+ ],'Distinguish positioning the division site, building a septum and physically separating daughter cells.')],
+ E4: [table('Microbial stress responses: interpret the evidence',['Stress or state','General cellular response','Exam distinction'],[
+  ['Heat stress','Chaperones and proteolytic systems help manage destabilised and misfolded proteins.','Chaperones do not change the primary sequence of a damaged protein.'],
+  ['Osmotic upshift','Water initially tends to leave the cell; solute balance can be adjusted during adaptation.','An immediate physical effect and a later regulatory response are different stages.'],
+  ['Oxidative stress','Detoxification and repair respond to oxidants and to molecular damage.','Superoxide, hydrogen peroxide and hydroxyl radicals are distinct oxidants, not interchangeable names.'],
+  ['Acid or alkaline stress','Cells can adjust transport and metabolism to preserve intracellular pH homeostasis.','External pH and cytoplasmic pH are not generally equal.'],
+  ['Nutrient limitation','Gene expression and metabolism can shift from rapid growth toward maintenance and resource conservation.','Reduced growth rate does not by itself establish loss of viability.'],
+  ['Physiological adaptation','An existing genotype can change its temporary state after exposure.','A reversible response does not establish stable heritable resistance.'],
+  ['Interpretation','Stable differences across descendants and immediate changes after exposure answer different questions.','One survival measurement cannot distinguish selection of variants from transient adaptation.']
+ ],'Decide whether the observed change is immediate regulation, reversible state change or inherited change before assigning a mechanism.')],
+ E5: [table('Antimicrobial resistance: terminology, evidence and prevention',['Concept','Core meaning','Common misinterpretation'],[
+  ['Resistance','Reduced susceptibility judged against the relevant interpretive framework for a drug and organism.','A clinical susceptibility category cannot be assigned from a raw number without a valid breakpoint and context.'],
+  ['Intrinsic versus acquired','Intrinsic resistance is a characteristic of the background organism; acquired resistance differs from its typical baseline.','“Acquired” does not by itself reveal whether mutation or transfer accounts for the change.'],
+  ['MIC and breakpoint','MIC is the lowest tested concentration that prevents visible growth under defined conditions; the breakpoint interprets the result.','MIC is not a direct measure of killing, and breakpoints are not one universal number.'],
+  ['Tolerance','A population can survive antimicrobial exposure longer without necessarily showing a higher MIC.','Slower killing does not automatically mean a new resistance category.'],
+  ['Persistence','A subpopulation survives longer in a reversible or phenotypic state in many experimental settings.','Survivors are not proof of a resistant genotype; population heterogeneity matters.'],
+  ['Selection','Antimicrobial exposure can favour organisms already different in susceptibility.','Selection does not imply every surviving cell acquired the same mutation in response to need.'],
+  ['Prevention and surveillance','Infection prevention, stewardship and comparable reporting reduce avoidable exposure and track trends.','A shift in reported rates can also reflect changed sampling or interpretive rules.']
+ ],'Interpret the behaviour being measured: growth inhibition, survival during exposure, or a category assigned using a breakpoint.')]
+};
+export const unit02DESources = {
+ D6:[['Cell-death nomenclature consensus','https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/']],
+ D7:[['Cell-death nomenclature consensus','https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/']],
+ D8:[['Autophagy assay consensus guidelines','https://pmc.ncbi.nlm.nih.gov/articles/PMC7996087/']],
+ E5:[['CDC reference antimicrobial susceptibility testing data','https://www.cdc.gov/healthcare-associated-infections/php/lab-resources/reference-ast-data.html']]
+};
+
+// Media assets remain unmodified, with author and licence credited separately.
+const ccby4='https://creativecommons.org/licenses/by/4.0/';
+const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
+const figureBySubsection={
+ D2:commons('Role of CDK4, cyklin D, Rb and E2F in cell cycle regulation.jpg','Rachel Conyers, Sophie Young and David M. Thomas','CC BY 3.0','https://creativecommons.org/licenses/by/3.0/','Cyclin D–CDK4 activity affects RB–E2F control at the G₁/S transition.'),
+ D3:commons('Mitosis Stages.svg','Ali Zifan; spelling correction by Cmglee','CC BY-SA 4.0',bysa4,'Chromosome, spindle and nuclear changes across the stages of open mitosis.'),
+ D4:commons('Meiosis Stages.svg','Ali Zifan','CC BY-SA 4.0',bysa4,'The first division separates homologs; the second separates sister chromatids.'),
+ D5:commons('Nicoletti assay 2.png','Shinryuu','Public domain',publicDomain,'DNA-content histogram showing an apoptotic sub-G₁ fraction alongside the cycling population. Here the printed 2n and 4n labels refer to DNA content, not ploidy.'),
+ D6:{...commons('Schematic illustration of extrinsic and intrinsic pathways of apoptosis.webp','Lei Zhong, Yueshan Li, Liang Xiong and Wenjing Wang','CC BY 4.0',ccby4,'Intrinsic and death-receptor routes to executioner caspases; this overview is broader than a single tissue.'),source:'https://doi.org/10.1038/s41392-021-00572-w'},
+ D7:commons('Structural changes of cells undergoing necrosis or apoptosis.png','National Institute on Alcohol Abuse and Alcoholism (NIAAA)','Public domain',publicDomain,'Classic morphological comparison of apoptotic shrinkage with necrotic swelling. The image does not classify specific regulated necrotic pathways.'),
+ D8:{...commons('Autophagy diagram PLoS Biology.jpg','Gábor Juhász and Thomas P. Neufeld; original images by Ryan Scott and Noboru Mizushima','CC BY 2.5','https://creativecommons.org/licenses/by/2.5/','The schematic and electron micrographs connect phagophore enclosure with double-membrane autophagosomes.'),source:'https://doi.org/10.1371/journal.pbio.0040036'},
+ E1:{...commons('Plphys v161 3 1334 f2C.jpg','Anindita Bandyopadhyay, Thanura Elvitigala, Michelle Liberton and Himadri B. Pakrasi','CC BY 4.0',ccby4,'Published cyanobacterial micrograph: thylakoids illustrate a light-energy system and carboxysomes illustrate compartments supporting CO₂ fixation.'),source:'https://doi.org/10.1104/pp.112.208231'},
+ E2:commons('Bacterial growth en.svg','M. Komorniczak','CC BY-SA 3.0',bysa3,'Conceptual batch growth curve showing lag, exponential, stationary and decline phases.'),
+ E3:commons('Binary Fission 2.svg','Ecoddington14','CC BY-SA 3.0',bysa3,'Illustrated sequence of chromosome duplication, partitioning and division in a representative bacterium.'),
+ E4:{...commons('Chaperonin 1AON.png','Thomas Splettstoesser','CC BY-SA 3.0',bysa3,'Structure of the GroEL–GroES folding complex, illustrating one type of cellular defence against protein misfolding.'),source:'https://www.rcsb.org/structure/1AON'},
+ E5:commons('Antibiotic Resistance Spread.jpg','Centers for Disease Control and Prevention (CDC)','U.S. public domain',publicDomain,'CDC overview of how resistance can spread and why infection prevention and responsible antimicrobial use matter.')
+};
+for (const [subsection,figure] of Object.entries(figureBySubsection)) unit02DE[subsection][0].figure=figure;

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
 import {revisionTables} from '../data/csir-revision-tables.mjs';
 import {cellWallTables} from '../data/csir-unit02-a1.mjs';
+import {unit02Extended} from '../data/csir-unit02-extended.mjs';
 import {unit02Sections} from '../components/csir-unit02-revision.mjs';
 import {tableLibraryRoot,tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
@@ -12,7 +13,7 @@ test('revision library is scoped to CSIR and linked from Quick Revision',()=>{
  assert.ok(byPath.get(root+'quick-revision/').content.includes(tableLibraryRoot));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
- assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,114);
+ assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,114+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
  assert.equal(byPath.size,pages.length);
 });
 test('all unit, section, and subsection routes contain real native tables and valid links',()=>{
@@ -92,6 +93,38 @@ test('all high-yield pages load the isolated reader stylesheet and script; every
   assert.match(p.content,/<progress value="/);
  }
  const section=byPath.get(tableUnitUrl(1)+'section-a/').content;
- assert.match(section,/hy-ready/);assert.match(section,/hy-pending/);
+ assert.match(section,/hy-ready/);assert.doesNotMatch(section,/hy-pending/);
  assert.match(section,/Open tables/);assert.match(section,/class="hy-btn hy-btn-primary"/);
+});
+
+test('Unit 02 all 38 official concept groups have working illustrated table pages and retain the five approved A1 plates',()=>{
+ const unit=tableUnitUrl(1), subsections=new Set();
+ for(const [letter,,topics] of unit02Sections)for(let i=0;i<topics.length;i++){
+  const code=letter+(i+1);subsections.add(code);
+  const tableSet=code==='A1'?cellWallTables:unit02Extended[code];
+  assert.ok(tableSet?.length,code);
+  const section=unit+'section-'+letter.toLowerCase()+'/', sub=section+'subsection-'+code.toLowerCase()+'/';
+  assert.ok(byPath.get(section).content.includes(sub),code);
+  assert.doesNotMatch(byPath.get(section).content,/hy-pending/);
+  assert.ok(byPath.has(sub));
+  tableSet.forEach((t,j)=>{
+    assert.ok(t.rows.length>=4);
+    assert.ok(t.rows.every(r=>r.length===t.headers.length&&r.every(c=>typeof c==='string'&&c.trim())));
+    const route=sub+'table-'+pad(j+1)+'/', html=byPath.get(route)?.content;
+    assert.ok(html,route);assert.match(html,/<figure class="hy-science-figure/);
+    assert.match(html,/Exam takeaway/);
+    for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
+  });
+ }
+ assert.equal(subsections.size,38);
+ assert.equal(Object.keys(unit02Extended).length,37);
+ for(const n of [1,2,3,6,7]){
+  const html=byPath.get(unit+'section-a/subsection-a1/table-'+pad(n)+'/').content;
+  assert.ok(html.includes('/assets/csir/unit02/a1/table-'+pad(n)+'.webp'));
+  assert.match(html,/Published reference figures and credits/);
+ }
+ for(const sub of ['section-a/subsection-a2','section-b/subsection-b6']){
+  const html=byPath.get(unit+sub+'/table-01/').content;
+  assert.match(html,/hy-brand-underlay/);assert.match(html,/hy-original-figure/);
+ }
 });

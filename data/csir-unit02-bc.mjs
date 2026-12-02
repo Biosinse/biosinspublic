@@ -1,0 +1,178 @@
+// BioSins original revision comparisons for organelles, cytoskeleton and chromosomes.
+const t=(title, rows, takeaway, figure)=>({title,headers:['Concept','Core mechanism or organization','Exam distinction'],rows,takeaway,...(figure?{figure}:{})});
+const em=['Endomembrane system diagram en.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain','https://commons.wikimedia.org/wiki/File:Endomembrane_system_diagram_en.svg#Licensing','The rough and smooth ER, Golgi, nuclear envelope and transport vesicles in spatial context.'];
+const mi=['Mitochondrion (borderless version)-en.svg','Kelvinsong','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Outer and inner membranes, cristae, intermembrane space and matrix.'];
+const nu=['Nucleosome structure.png','Richard Wheeler (Zephyris)','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','Assembly of the nucleosome core and its associated DNA.'];
+export const unit02BC={
+ B1:[t('Compare cellular compartments',[
+ ['Nucleus','Double envelope and pores; contains most cellular DNA','The nucleolus lacks a bounding membrane.'],
+ ['ER and Golgi','Single-membrane endomembrane compartments','ER synthesizes and folds cargo; Golgi processes and sorts it.'],
+ ['Endosome and lysosome','Sorting and degradative compartments, respectively','An early endosome is not the terminal digestive compartment.'],
+ ['Mitochondria and plastids','Double envelopes; retain reduced genomes and ribosomes','Most of their proteins are nevertheless nuclear encoded.'],
+ ['Peroxisome','Single membrane; oxidative metabolism; no resident genome','Not a lysosome or a classical vesicular secretory compartment.'],
+ ['Ribosome and cytoskeleton','No bounding lipid membrane','Free and ER-bound cytosolic ribosomes are not separate classes.']
+ ],'Classify by membrane boundary, genetic autonomy and route of cargo entry.')],
+ B2:[t('Nuclear envelope, pores and nucleolus',[
+ ['Envelope','Outer membrane is continuous with ER; perinuclear space with ER lumen','The two nuclear membranes join around nuclear pores.'],
+ ['Nuclear pores','Gate traffic; small molecules can diffuse, large cargo often uses receptors','Transport can occur with cargo proteins folded.'],
+ ['NLS and importin','Target nuclear proteins for import','NLS commonly remains part of the mature protein.'],
+ ['Ran gradient','Ran-GTP enriched in nucleus gives transport directionality','Nuclear Ran-GTP releases import cargo but stabilizes a typical export complex.'],
+ ['Nuclear lamina','Lamins support inner envelope and organize chromosome regions','Lamins are intermediate-filament proteins.'],
+ ['Nucleolus','rRNA processing and ribosomal subunit assembly','Most rRNA is Pol I; typical mammalian 5S rRNA is Pol III outside the nucleolus.']
+ ],'Import cargo dissociates where a typical export complex assembles.')],
+ B3:[t('Rough ER, smooth ER and quality control',[
+ ['Rough ER','Surface ribosomes synthesize many secreted and membrane proteins','A signal sequence recruits SRP; ribosomes are not permanently specialized.'],
+ ['Smooth ER','Lipid synthesis, detoxification and calcium storage in specialized tissue','Sarcoplasmic reticulum is smooth ER specialized for calcium handling.'],
+ ['Lumen','An oxidizing environment favors disulfide bonds','Cytosol is generally more reducing.'],
+ ['N-linked glycosylation','Many suitable Asn sequons receive a preassembled oligosaccharide in ER','Later remodeling does not mean glycosylation starts in Golgi.'],
+ ['Quality control','ERAD directs many persistently misfolded proteins toward degradation','The unfolded protein response adjusts folding capacity, rather than itself degrading cargo.']
+ ],'Rough and smooth ER are connected domains, not separately sealed organelles.',em)],
+ B4:[t('Golgi polarity and cargo sorting',[
+ ['Cis face','Receives ER cargo','Cis is entry; trans is exit.'],
+ ['Medial cisternae','Compartmentalized enzymes remodel many N-linked glycans','Ordering reflects enzyme localization.'],
+ ['Trans Golgi network','Sorts cargo among routes','Constitutive secretion differs from stimulus-triggered release.'],
+ ['Mannose 6-phosphate','Routes many newly synthesized soluble lysosomal hydrolases','Sorting receptor and enzyme are distinct cargoes.'],
+ ['ER retrieval','KDEL can retrieve many soluble ER residents','Retrieval is not a secretion signal.'],
+ ['Cisternal maturation','Cisternae mature while resident enzymes can recycle backward','Forward cargo and backward enzyme traffic are compatible.']
+ ],'Track cargo movement separately from the direction of enzyme recycling.',em)],
+ B5:[t('Endosomal maturation and lysosomal routes',[
+ ['Early endosome','Receives endocytic cargo and begins sorting','Acidification can dissociate receptor from ligand; their fates can diverge.'],
+ ['Recycling endosome','Returns selected membrane cargo to the surface','Recycling is not degradation.'],
+ ['Late endosome','Further acidifies and can contain intraluminal vesicles','Selected cargo buds away from cytosol into the endosome lumen.'],
+ ['Lysosome','V-ATPase maintains acidic conditions for hydrolases','Lysosomal hydrolysis differs from cytosolic proteasomal degradation.'],
+ ['Autophagosome','Double-membrane carrier delivers selected cytoplasmic material','A carrier is not the final degradative compartment.']
+ ],'Do not infer receptor fate solely from ligand fate.',em)],
+ B6:[t('Mitochondrial compartments and energetics',[
+ ['Outer membrane','Porins allow passage of many small solutes','More permeable than inner membrane.'],
+ ['Inner membrane and cristae','Host respiratory chain and ATP synthase','Complexes I, III, IV pump protons in the canonical mammalian chain; II does not.'],
+ ['Intermembrane space','Receives protons during respiration','Protons return toward matrix through ATP synthase.'],
+ ['Matrix','Contains most TCA-cycle enzymes and nucleoids','Succinate dehydrogenase is membrane-associated complex II.'],
+ ['Protein import','Most mitochondrial proteins are nuclear encoded','The organelle genome does not specify its entire proteome.'],
+ ['Uncoupling','Proton-gradient energy is dissipated apart from ATP synthesis','Electron flow may continue as ATP yield falls.']
+ ],'Track which side accumulates protons and their return route.',mi)],
+ B7:[t('Peroxisomal metabolism and import',[
+ ['Peroxide handling','Oxidases may make peroxide; catalase decomposes it','Lysosomes use acidic hydrolases, not catalase as their defining activity.'],
+ ['Fatty-acid shortening','Mammalian peroxisomes shorten very-long-chain substrates','First oxidation step is not coupled to the mitochondrial respiratory chain.'],
+ ['Matrix import','Targeting signals direct some proteins that can enter already folded','Unfolding is not universally required as in many mitochondrial import pathways.'],
+ ['Biogenesis','Growth/division and, in some cases, ER membrane contribution','No resident genome supplies their enzymes.'],
+ ['Glyoxysome','Specialized peroxisome in plants; contributes to lipid-to-sugar conversion','Glyoxylate cycle bypasses the two CO₂-releasing TCA steps.']
+ ],'Peroxide metabolism and very-long-chain fatty-acid shortening are key clues.')],
+ B8:[t('Chloroplast topology and plastid identities',[
+ ['Envelope','Two membranes surround stroma','The thylakoid is a distinct third membrane system.'],
+ ['Thylakoid membrane','Photosystems and ATP synthase reside here','Protons accumulate in lumen; ATP is produced on stromal side.'],
+ ['Stroma','Calvin–Benson cycle and genetic machinery','Carbon fixation is not in the thylakoid lumen.'],
+ ['Grana and lamellae','Stacked and connecting thylakoid regions','Complexes need not be distributed uniformly.'],
+ ['Chromoplast','Accumulates carotenoid pigments','Pigmentation does not imply carbon fixation.'],
+ ['Amyloplast','Stores starch; some serve as statoliths','A plastid type, not a vacuole.']
+ ],'Separate envelope, stroma and thylakoid lumen before tracing a pathway.')],
+ B9:[t('Vacuoles and specialized compartments',[
+ ['Plant central vacuole','Turgor, storage, ion and pH balance','Its membrane is the tonoplast.'],
+ ['Lytic vacuole','Acidic macromolecule degradation','Analogous to lysosomes in function, not every vacuole is lytic.'],
+ ['Protein storage vacuole','Stores reserves in tissues such as seeds','Storage and degradation are distinct dominant fates.'],
+ ['Contractile vacuole','Collects and expels water in many freshwater protists','Osmoregulation rather than digestion.'],
+ ['Food vacuole','Contains ingested material for digestion','Different origin and cargo than a contractile vacuole.'],
+ ['Glycosome','Peroxisome-related compartment of kinetoplastids concentrating glycolytic enzymes','Metabolic organelle, not a storage vacuole.']
+ ],'Identify a specialized compartment by the function of its cargo.')],
+ B10:[t('Actin assembly and cell mechanics',[
+ ['Polarity','Barbed (+) and pointed (−) ends','Defined by subunit orientation, not cell movement direction.'],
+ ['Treadmilling','Growth at one end balances loss at the other under appropriate conditions','Constant length does not imply stationary subunits.'],
+ ['Arp2/3','Nucleates branches','Common in branched protrusive networks.'],
+ ['Formins','Often elongate unbranched filaments','Mechanical role differs from branching.'],
+ ['Myosin','Actin-based motors mediate transport or force','Most move barbed-ward; myosin VI is an exception.'],
+ ['Cortex and ring','Actomyosin shapes cortex and constricts animal cleavage furrows','Plant cytokinesis builds a cell plate.']
+ ],'Resolve filament polarity, turnover and motor direction separately.')],
+ B11:[t('Microtubules, motors and axonemes',[
+ ['Microtubule wall','Usually 13 α/β-tubulin protofilaments in cytoplasmic microtubules','Exchangeable GTP is on β-tubulin.'],
+ ['Dynamic instability','Switches between growth and shortening at individual ends','Catastrophe is growth-to-shrinkage; rescue is the reverse.'],
+ ['Nucleation','γ-tubulin complexes nucleate microtubules','Many centrosomal minus ends are anchored.'],
+ ['Motors','Kinesin-1 typically goes plusward; cytoplasmic dynein minusward','Not every kinesin behaves like kinesin-1.'],
+ ['Motile axoneme','Typically nine peripheral doublets and central pair','Dynein sliding becomes bending via structural coupling.'],
+ ['Primary cilium and basal body','Typical primary cilium 9+0; basal body nine triplets','Nodal 9+0 cilia are a motile exception.']
+ ],'The basal-body cross section is not the axoneme cross section.')],
+ B12:[t('Compare the three cytoskeletal systems',[
+ ['Actin','Polar ∼7 nm filament; cortex and contraction','Myosin track; ATP-actin assembly.'],
+ ['Intermediate filaments','Nonpolar ∼10 nm ropes; tensile strength','Not tracks for kinesin or myosin.'],
+ ['Microtubules','Polar ∼25 nm tubes; spindle, transport, cilia','Tracks for kinesin and dynein; tubulin uses GTP.'],
+ ['Keratins and vimentin','Common in many epithelia and mesenchymal cells, respectively','Intermediate-filament identity varies across tissues.'],
+ ['Lamins','Support inner nuclear envelope','Distinct from cytoplasmic keratin.'],
+ ['Junction anchoring','Desmosomes link intermediate filaments; adherens junctions link actin','Name a junction by its intracellular linkage, not by its appearance alone.']
+ ],'Match the track or linkage to the phenotype before selecting a mechanism.')],
+ C1:[t('Read a gene map without mixing landmarks',[
+ ['Promoter versus +1','Promoter recruits transcription machinery; +1 marks RNA initiation','The transcription start need not be the start codon.'],
+ ['UTRs','Transcribed regions on either side of the coding sequence','Untranslated does not mean untranscribed.'],
+ ['Exons and introns','Exons remain in mature RNA; introns are generally removed by splicing','Exons may be translated, untranslated or a mixture.'],
+ ['Enhancer','Can affect target promoter at a distance','Nearest gene is not necessarily the target.'],
+ ['Gene architecture','Many bacterial operons make polycistronic RNA','A transcription unit need not encode just one protein.'],
+ ['Genome size','Includes both coding and noncoding DNA','Size alone does not imply higher complexity or gene count.']
+ ],'Trace the transcript boundaries, coding sequence and mature RNA independently.')],
+ C2:[t('Unique, tandem and interspersed DNA',[
+ ['Unique or low-copy','One or few copies per haploid genome','Not all low-copy DNA encodes proteins.'],
+ ['Microsatellites','Short tandemly repeated units','Repeat-number changes can alter allele length.'],
+ ['Minisatellites and satellites','Tandem arrays, sometimes long blocks','A repeat sequence alone is not universal evidence of centromere function.'],
+ ['Interspersed repeats','Related copies dispersed in the genome','Many derive from mobile elements.'],
+ ['Segmental duplications','Related extended genomic blocks at multiple loci','Not simply adjacent iterations of a short motif.'],
+ ['DNA reassociation','Abundant sequences generally reassociate earlier under comparable conditions','A fast Cot component indicates abundance rather than one specific sequence.']
+ ],'Tandem and interspersed describe arrangement, not biological function.')],
+ C3:[t('Nucleosomes and chromatin states',[
+ ['Core particle','About 147 bp DNA around an octamer of H2A, H2B, H3, H4','H1 is not part of the histone core octamer.'],
+ ['Linker and H1','H1 associates near DNA entry and exit; linker length varies','Repeat length exceeds core-wrapped DNA length.'],
+ ['Acetylation','Can reduce lysine positive charge and recruit reader proteins','Accessibility does not prove a gene is actively transcribed.'],
+ ['Methylation','Depends on residue, context and degree','H3K4me3 often associates with active promoters; H3K9me3 with constitutive heterochromatin.'],
+ ['Heterochromatin','Constitutive states persist at characteristic regions; facultative states vary','Inactive X is a common facultative example.'],
+ ['Remodeling','ATP-dependent complexes reposition or evict nucleosomes','A change in placement does not require covalent histone modification.']
+ ],'A single chromatin mark is not a universal on/off switch.',nu)],
+ C4:[t('Functional landmarks of a chromosome',[
+ ['Centromere','Chromosomal region supporting kinetochore assembly','The kinetochore is the protein structure that contacts spindle microtubules.'],
+ ['Sister chromatids','Replicated molecules physically joined by cohesion','Sisters are not the two parental homologs.'],
+ ['Telomere','Protects linear chromosome ends','A physiological chromosome end is not handled like an ordinary DNA break.'],
+ ['Origins','Sites where replication initiates','Many eukaryotic chromosomes use multiple origins.'],
+ ['Arm names','p is short; q is long','Arm labels do not define DNA strand orientation.'],
+ ['Centromere position','Metacentric, submetacentric and acrocentric positions change relative arm length','Shape alone does not reveal exact sequence or transcriptional activity.']
+ ],'Count chromosomes by centromeres and distinguish attachment machinery from chromosome DNA.')],
+ C5:[t('Transposable element classes and effects',[
+ ['Class I','RNA intermediate copied back into DNA','Often leaves donor copy in place.'],
+ ['LTR elements','Long terminal repeats around retroelement','LTRs are not terminal inverted repeats.'],
+ ['LINEs and SINEs','Some LINEs encode machinery; SINEs rely on factors supplied in trans','Many individual copies of either class are inactive.'],
+ ['Class II','DNA intermediate; many move using transposase','Cut-and-paste is common, not universal.'],
+ ['Target-site duplication','Short direct repeats may flank an insertion','They are host flanks, distinct from element terminal repeats.'],
+ ['Genomic consequences','Insertions can alter gene function or regulation, and similar copies can recombine','Not all repeats remain mobile.']
+ ],'Identify the intermediate and the terminal structure separately.')]
+};
+
+// Individually attributed supporting media; never branded as BioSins originals.
+const p='https://creativecommons.org/publicdomain/mark/1.0/';
+const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
+const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
+const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
+const visuals={
+ B1:['Animal cell structure en.svg',lady,'Public domain',p,'Animal cell compartments in spatial context. Contrast the membrane boundaries of the pictured organelles.'],
+ B2:['Diagram human cell nucleus.svg',lady,'Public domain',p,'The nucleus, including its envelope, pores and nucleolus.'],
+ B4:['Golgi apparatus (borderless version)-en.svg',kelvin,'CC BY 3.0',by('3.0'),'Stacked cisternae and vesicular compartments of a Golgi apparatus.'],
+ B5:['XBio illustration – Lysosome.png','explorebiology','CC BY 4.0',by('4.0'),'Lysosomal degradation in the wider cellular environment.'],
+ B7:['Peroxisome.svg','Agateller (original); Qef (vector)','Public domain',p,'A peroxisome and its internal matrix enclosed by one membrane.'],
+ B8:['Chloroplast (borderless version)-en.svg',kelvin,'CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Chloroplast envelope, stroma, grana and thylakoids.'],
+ B9:['Plant cell structure-en.svg',lady,'Public domain',p,'A plant central vacuole in its cellular context.'],
+ B10:['Cytoskeleton - Actine filament -- Smart-Servier.png','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'The structure of an actin filament.'],
+ B11:['Microtubule structure.png','Thomas Splettstoesser','CC BY-SA 4.0',sa('4.0'),'Tubulin subunits assembled into a hollow microtubule.'],
+ B12:['Cytoskeleton - Actine filament Microtubule Intermediate filament -- Smart-Servier.jpg','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'Actin, intermediate filaments and microtubules compared.'],
+ C1:['Gene structure eukaryote 2 annotated.svg','Thomas Shafee','CC BY 4.0',by('4.0'),'Gene landmarks and the relationship between DNA and RNA.'],
+ C2:['Tandem and interspersed repeat schematic.png','Raspberry Neuron','CC BY-SA 4.0',sa('4.0'),'Tandem repeat copies contrasted with dispersed copies.'],
+ C4:['Chromosome.svg','Magnus Manske, Dietzel65 and Tryphon','CC BY-SA 3.0',sa('3.0'),'Sister chromatids, chromosome arms and the centromere.'],
+ C5:['Transposable elements (2).png','Arvid Ågren and Andrew G. Clark','CC BY 2.5',by('2.5'),'Conceptual comparison of RNA-intermediate and DNA-intermediate mobility.']
+};
+for(const [code,figure] of Object.entries(visuals))unit02BC[code][0].figure=figure;
+const connections={
+ B2:['June 2024 Shift 1 · Q73','Ran-dependent directionality at nuclear pores','csir-2024-june-shift-1'],
+ B3:['December 2024 Shift 2 · Q109','Secretory-protein targeting and ER-dependent processing','csir-2024-december-shift-2'],
+ B5:['December 2024 Shift 2 · Q110','Ligand and receptor sorting in early endosomes','csir-2024-december-shift-2'],
+ B6:['December 2017 Booklet A · Q75','Separate electron transport, gradient dissipation and ATP synthase','csir-2017-december-set-a'],
+ B7:['December 2023 Shift 1 · Q74','Use marker enzymes to identify organelle fractions','csir-2023-december-shift-1'],
+ B8:['December 2024 Shift 2 · Q98','Link chloroplast positioning to illumination','csir-2024-december-shift-2'],
+ B10:['June 2024 Shift 2 · Q109','Myosin lever-arm structure and motility','csir-2024-june-shift-2'],
+ B11:['December 2018 Booklet A · Q80','Microtubule elongation rates and catastrophe','csir-2018-december-set-a'],
+ C2:['June 2020 Shift 2 · Q26','Relate a Cot component to repeat abundance','csir-2020-june-shift-2'],
+ C3:['June 2024 Shift 1 · Q36','Distinguish nucleosome remodeling from histone modification','csir-2024-june-shift-1'],
+ C4:['June 2023 Shift 1 · Q84','Protective roles of chromosome ends','csir-2023-december-2022-june-2023-shift-1'],
+ C5:['June 2022 Shift 2 · Q118','Compare classes of retroelements','csir-2022-june-shift-2']
+};
+for(const [code,row] of Object.entries(connections))unit02BC[code][0].pyq=[row];
