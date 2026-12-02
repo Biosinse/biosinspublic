@@ -71,7 +71,8 @@ export const historicalSourceSlots=Object.freeze([
  {year:2018,cycle:'june',session:'June 2018',date:'17 June 2018',shift:1,entry:'set-b',folder:'csir-2018-june-set-b',shiftLabel:'Booklet B · bilingual edition'},
  {year:2018,cycle:'june',session:'June 2018',date:'17 June 2018',shift:1,entry:'set-c',folder:'csir-2018-june-set-c',shiftLabel:'Booklet C · bilingual edition'},
  {year:2017,cycle:'december',session:'December 2017',date:'17 December 2017',shift:1,entry:'set-a',folder:'csir-2017-december-set-a',shiftLabel:'Booklet A · bilingual edition'},
- {year:2017,cycle:'december',session:'December 2017',date:'17 December 2017',shift:1,entry:'set-b',folder:'csir-2017-december-set-b',shiftLabel:'Booklet B · bilingual edition'}
+ {year:2017,cycle:'december',session:'December 2017',date:'17 December 2017',shift:1,entry:'set-b',folder:'csir-2017-december-set-b',shiftLabel:'Booklet B · bilingual edition'},
+ {year:2017,cycle:'december',session:'December 2017',date:'17 December 2017',shift:1,entry:'set-c',folder:'csir-2017-december-set-c',shiftLabel:'Booklet C · bilingual edition'}
 ].map(m=>Object.freeze({...m,entry:m.entry??'shift-'+m.shift,folder:m.folder??'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
 for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shift-1',folder:'csir-2025-'+m.cycle})),...historicalSourceSlots]){
@@ -117,8 +118,10 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
    else if(f.kind==='original-crop-stacked'&&manifest.format==='native-v2'&&Array.isArray(f.pieces)&&f.pieces.length===2){
     const pieces=f.pieces.map(dimensions);
     const [above,below]=f.pieces;
-    const follows=below.page===above.page+1||below.page===above.page&&below.box[1]>=above.box[3];
-    if(!follows||pieces[0][0]!==pieces[1][0]||(below.page===above.page&&below.box[0]!==above.box[0]))throw Error('Mismatched ordered crops: '+n+suffix);
+    const sameColumn=below.box[0]===above.box[0]&&below.box[1]>=above.box[3];
+    const nextColumn=below.box[0]>=above.box[2];
+    const follows=below.page===above.page+1||below.page===above.page&&(sameColumn||nextColumn);
+    if(!follows||pieces[0][0]!==pieces[1][0])throw Error('Mismatched ordered crops: '+n+suffix);
     expected=[pieces[0][0],pieces[0][1]+pieces[1][1]];
    }else throw Error('Unreviewed source crop kind: '+n+suffix);
    let bytes;
