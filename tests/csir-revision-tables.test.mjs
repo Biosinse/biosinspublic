@@ -55,15 +55,15 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
  assert.ok(byPath.get(section).content.includes(sub));
  assert.equal(cellWallTables.length,9);
  assert.equal(cellWallTables.reduce((sum,t)=>sum+t.rows.length,0),81);
- assert.equal(new Set(cellWallTables.filter(t=>t.figure).map(t=>t.figure[0])).size,7);
+ assert.equal(new Set(cellWallTables.filter(t=>t.figure).map(t=>t.figure[0])).size,6);
  cellWallTables.forEach((t,i)=>{
   const url=sub+'table-'+pad(i+1)+'/';
   assert.ok(byPath.get(sub).content.includes(url));
   const html=byPath.get(url).content;
   assert.match(html,/loading="lazy"/);
-  if(i===0||i===1){
+  if(i<=2){
    assert.match(html,/hy-original-figure hy-blended-plate/);
-   const plate=i===0?'cell-organization':'gram-envelopes';
+   const plate=['cell-organization','gram-envelopes','cell-coverings'][i];
    assert.ok(html.includes('class="hy-figure-media hy-enlarge-figure" href="/assets/csir/unit02/original/'+plate+'-biosins.svg" target="_blank"'));
    assert.match(html,/Tap to enlarge/);
    assert.doesNotMatch(html,/hy-published-figure|hy-brand-underlay/);
@@ -127,7 +127,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  }
  assert.equal(subsections.size,38);
  assert.equal(Object.keys(unit02Extended).length,37);
- for(const n of [3,6,7]){
+ for(const n of [6,7]){
   const html=byPath.get(unit+'section-a/subsection-a1/table-'+pad(n)+'/').content;
   assert.ok(html.includes('/assets/csir/unit02/a1/table-'+pad(n)+'.webp'));
   assert.match(html,/Published reference figures and credits/);
