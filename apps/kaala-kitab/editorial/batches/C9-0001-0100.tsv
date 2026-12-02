@@ -1,22 +1,22 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
 1	@original	{}	Hide is the closest printed contrast to exhume, which means bring something buried out of the ground.
-2	@quarantine	Lucky describes good fortune, not the direct opposite of baneful, meaning harmful.
+2	@original	{"stem":"Baneful, as in a baneful influence on public health","options":["Harmful","Detrimental","Disastrous","Beneficial"]}	Adapted practice item with revised context and choices. Baneful means harmful or destructive. Beneficial means producing a good effect.
 3	@original	{}	Sorrowful contrasts with jubilant, which means extremely joyful.
 4	@quarantine	A solution may resolve a predicament but is not its lexical opposite.
 5	@original	{}	Plain contrasts with the ornate, elaborate style denoted by baroque.
 6	@original	{}	Farsighted contrasts with myopic, whether the reference is literal eyesight or foresight.
 7	@original	{}	Reasonable contrasts with preposterous, which means utterly absurd.
-8	@quarantine	Conquer is not the opposite of forgo, which means do without or relinquish.
+8	@original	{"stem":"Forgo, as in forgo an opportunity to attend the course","options":["Forfeit","Relinquish","Accept","Pass up"]}	Adapted practice item with revised context and choices. To forgo an opportunity is to go without it or give it up. Accepting the opportunity expresses the opposite.
 9	@original	{}	Young contrasts with anile, an adjective associated with old age or senility.
 10	@original	{}	Surrender reverses the seizure of power or possession expressed by usurp.
 11	@quarantine	Authentic does not generally oppose virtual; the original context is missing.
 12	@original	{"stem":"Rustic","options":["Homely","Simple","Urban","Plain"]}	Urban contrasts with rustic in its countryside-related sense.
 13	@original	{}	Fertile contrasts with barren in the sense of land that cannot produce crops.
-14	@quarantine	Hinder is transitive and flourish is normally intransitive; the printed key does not establish a precise antonym.
-15	@quarantine	Sorrow may follow failure but is not a direct opposite of triumph, meaning victory or great success.
+14	@original	{"stem":"Flourish, as in a small business beginning to flourish","options":["Prosper","Decline","Thrive","Develop"]}	Adapted practice item with revised context and choices. Flourish means grow or prosper. Decline means become less successful or diminish.
+15	@original	{"stem":"Triumph, as in a team's triumph in the final","options":["Victory","Success","Achievement","Defeat"]}	Adapted practice item with revised context and choices. Triumph is a great victory or success. Defeat is failure to win.
 16	@original	{}	Complex contrasts with elementary when referring to difficulty or level of knowledge.
 17	@original	{}	Clumsy contrasts with proficient in a skill or practical task.
-18	@quarantine	Lowly is not a precise opposite of divine, which means relating to a god or heaven.
+18	@original	{"stem":"Divine, as in a divine realm beyond the ordinary human world","options":["Sacred","Earthly","Celestial","Heavenly"]}	Adapted practice item with revised context and choices. Divine relates to a deity or the heavenly realm. Earthly denotes the terrestrial or worldly realm.
 19	@original	{}	Rudeness is the opposite of courtesy, which denotes polite conduct.
 20	@quarantine	Actual is an adjective whereas the given estimate and assessment are nouns; the printed pair lacks a matching form.
 21	@original	{"stem":"Perpetual","options":["Continual","Ceaseless","Enduring","Transitory"]}	Transitory lasts briefly, whereas perpetual continues indefinitely.
@@ -24,7 +24,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 23	@quarantine	Comply does not oppose evince, which means show or demonstrate.
 24	@original	{"stem":"Exquisite","options":["Elaborate","Consummate","Sensitive","Rough"]}	Rough contrasts with exquisite in the sense of finely crafted or refined.
 25	@original	{"options":["Cross","Bad-tempered","Irritable","Pleasant"]}	Pleasant contrasts with grumpy, meaning irritable or bad-tempered.
-26	@quarantine	Timid is not a precise antonym of officious, meaning excessively eager to offer unsolicited help.
+26	@original	{"stem":"Officious, as in an officious official who intrudes into matters outside his duties","options":["Unobtrusive","Intrusive","Overbearing","Meddlesome"]}	Adapted practice item with revised context and choices. Officious means excessively eager to interfere or offer unsolicited help. Unobtrusive describes someone who does not intrude.
 27	@original	{"stem":"Digress","options":["Stray","Stay","Deviate","Drift"]}	Stay contrasts with digress when referring to remaining on a subject.
 28	@original	{"stem":"Arraign","options":["Accuse","Charge","Indict","Free"]}	Free contrasts with arraign, which means formally bring someone before a court on a charge.
 29	@original	{"stem":"Florid","options":["Busy","Plain","Flowery","Pretentious"]}	Plain contrasts with florid when referring to an excessively ornate style.
@@ -44,11 +44,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 43	@original	{}	Easy-going contrasts with punctilious in the sense of being relaxed about rules and formal details.
 44	@quarantine	Frankness is not a direct antonym of stratagem, which denotes a plan or ruse.
 45	@original	{}	Harmony contrasts with antithesis in the sense of opposition or contrast between ideas.
-46	@quarantine	Benevolence is unrelated to the specific sexual meaning of lechery.
+46	@original	{"stem":"Lechery","options":["Lust","Licentiousness","Debauchery","Chastity"]}	Adapted practice item with revised context and choices. Lechery means excessive sexual desire or indulgence. Chastity denotes sexual restraint or abstinence.
 47	@original	{}	Neglectful contrasts with assiduous, meaning consistently diligent.
 48	@original	{}	Reserved contrasts with voluble, which describes someone who speaks readily and at length.
-49	@quarantine	Corrupt is too broad to establish a reliable opposite of chaste without the original context.
-50	@quarantine	Suppression is a noun and clamorous is an adjective; the key does not match grammatical form.
+49	@original	{"stem":"Chaste, as in chaste language free of vulgarity","options":["Decorous","Modest","Indecent","Restrained"]}	Adapted practice item with revised context and choices. Chaste in this sense means pure or restrained in expression. Indecent language violates standards of propriety.
+50	@original	{"stem":"Clamorous, as in a clamorous crowd outside a building","options":["Noisy","Vociferous","Loud","Quiet"]}	Adapted practice item with revised context and choices. Clamorous means making a loud and persistent noise. Quiet is the contrasting adjective.
 51	@original	{"stem":"Minuscule"}	Gigantic contrasts with minuscule, meaning extremely small.
 52	@original	{"stem":"Perpetrate"}	Prevent contrasts with perpetrate in the sense of stopping a harmful act rather than committing it.
 53	@original	{}	Lengthy contrasts with succinct, meaning briefly and clearly expressed.
@@ -70,7 +70,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 69	@quarantine	The keyed third option is damaged beyond reliable reconstruction.
 70	@original	{"stem":"Dainty","options":["Clumsy","Attractive","Light","Rare"]}	Clumsy contrasts with dainty in the sense of delicate or graceful movement.
 71	@quarantine	The third and fourth options contain uncertain OCR fragments.
-72	@quarantine	Compress is not a precise antonym of exaggerate, which means overstate rather than physically enlarge.
+72	@original	{"stem":"Exaggerate, as in exaggerate the damage caused by the storm","options":["Heighten","Amplify","Understate","Overstate"]}	Adapted practice item with revised context and choices. To exaggerate is to represent something as greater than it is. To understate is to represent it as less than it is.
 73	@original	{}	Delayed contrasts with instant, meaning occurring immediately.
 74	@original	{"stem":"Reserved","options":["Placid","Communicative","Quiet","Modest"]}	Communicative contrasts with reserved, which describes reluctance to express feelings or thoughts openly.
 75	@original	{"stem":"Hasty","options":["Sudden","Cautious","Reckless","Urgent"]}	Cautious contrasts with hasty, meaning acting with excessive speed or insufficient consideration.
@@ -90,7 +90,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 89	@original	{}	Reputable contrasts with sordid when describing moral character or conduct.
 90	@quarantine	Detestable does not reliably oppose disarming, which means removing suspicion or hostility; Silk is also an implausible OCR option.
 91	@quarantine	Handbook is a synonym of manual, not an antonym.
-92	@quarantine	Both clean and pure can oppose sordid in different senses, so the printed key is not uniquely defensible.
+92	@original	{"stem":"Sordid, as in a sordid room with filthy floors and walls","options":["Dirty","Squalid","Clean","Grimy"]}	Adapted practice item with revised context and choices. Sordid in its physical sense means dirty or squalid. Clean is the opposite in this context.
 93	@original	{"options":["Sensitive","Sentimental","Selfish","Sensible"]}	Sensible contrasts with absurd, meaning unreasonable or ridiculous.
 94	@original	{"stem":"Accept","options":["Reject","Acquire","Obtain","Release"]}	Reject contrasts with accept in the sense of receiving or agreeing to something offered.
 95	@original	{}	Convict contrasts with acquit in the context of a court's verdict.
