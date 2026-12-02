@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 14048,
-  "pendingEntries": 6341,
-  "correctedEntries": 12437,
-  "reconstructedQuestions": 12683,
+  "completedEntries": 14248,
+  "pendingEntries": 6141,
+  "correctedEntries": 12636,
+  "reconstructedQuestions": 12882,
   "preservedEntries": 337,
   "repairedEntries": 474,
-  "verifiedDistractors": 40482,
+  "verifiedDistractors": 41079,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 35889,
+  "authoredDistractors": 36486,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 554,
-  "legacyExcludedPendingReview": 367,
+  "quarantinedEntries": 555,
+  "legacyExcludedPendingReview": 366,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -248,14 +248,14 @@
     {
       "id": "D2",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
+      "completed": 200,
+      "quarantined": 1,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
       "eligibleSourceRows": 199,
       "uniqueFullScopeQuestions": 199,
-      "automatedFlags": 1
+      "automatedFlags": 0
     },
     {
       "id": "D3",
@@ -1675,16 +1675,16 @@
       "id": "D2-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "D2-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "D1-3701-3749",
-  "nextPendingBatch": "D2-0001-0100"
+  "lastCompletedCheckpoint": "D2-0101-0200",
+  "nextPendingBatch": "D3-0001-0100"
 }
