@@ -1949,7 +1949,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "2b680918c5bb3c0cae3beadcb441b38a87015eb8"
     },
     {
       "id": "F-i-0101-0112",
@@ -1957,7 +1957,7 @@
       "to": 112,
       "status": "validated",
       "completed": 12,
-      "contentCommit": null
+      "contentCommit": "2b680918c5bb3c0cae3beadcb441b38a87015eb8"
     },
     {
       "id": "F-DELHI-0001-0017",
@@ -1965,7 +1965,7 @@
       "to": 17,
       "status": "validated",
       "completed": 17,
-      "contentCommit": null
+      "contentCommit": "2b680918c5bb3c0cae3beadcb441b38a87015eb8"
     },
     {
       "id": "F-ii-0001-0100",
