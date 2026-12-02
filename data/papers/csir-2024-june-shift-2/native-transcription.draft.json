@@ -1,0 +1,4271 @@
+{
+  "status": "draft-not-publishable",
+  "completed": 145,
+  "outstanding": "Release manifest, figure files and regression validation.",
+  "rows": [
+    {
+      "n": 1,
+      "id": "703002",
+      "part": "A",
+      "stem": "If liars always lie and truthful persons never, and in a group of 10 persons everyone calls all others liars, then the number of liars among the 10 is",
+      "optionText": [
+        "10",
+        "9",
+        "5",
+        "1"
+      ],
+      "options": [
+        "703002-local-1",
+        "703002-local-2",
+        "703002-local-3",
+        "703002-local-4"
+      ],
+      "sourceRegion": {
+        "page": 4,
+        "box": [
+          32.076,
+          156.712,
+          567.29,
+          291.861
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 2,
+      "id": "703006",
+      "part": "A",
+      "stem": "A chess board contains 64 squares of 5 cm size, in 8 rows and 8 columns, alternately black and white. What is the total length of edges (in m) between the squares in the chessboard?",
+      "optionText": [
+        "2.8",
+        "3.2",
+        "5.6",
+        "6.4"
+      ],
+      "options": [
+        "703006-local-1",
+        "703006-local-2",
+        "703006-local-3",
+        "703006-local-4"
+      ],
+      "sourceRegion": {
+        "page": 4,
+        "box": [
+          32.076,
+          570.237,
+          579.674,
+          714.001
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 3,
+      "id": "703019",
+      "part": "A",
+      "stem": "In a family of two males and three females, A is the daughter of B and sister of C. E is the spouse of B and mother of D. C is not the brother of D. Which of the following statements is NOT correct?",
+      "optionText": [
+        "E is the mother of A",
+        "D is the sister of C",
+        "C is the daughter of B",
+        "A is the sister of D"
+      ],
+      "options": [
+        "703019-local-1",
+        "703019-local-2",
+        "703019-local-3",
+        "703019-local-4"
+      ],
+      "sourceRegion": {
+        "page": 5,
+        "box": [
+          32.076,
+          486.778,
+          558.136,
+          643.465
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 4,
+      "id": "703005",
+      "part": "A",
+      "stem": "The difference between a three-digit number (with non-repeating digits) and the same number in the reverse order is always divisible by",
+      "optionText": [
+        "33",
+        "22",
+        "13",
+        "31"
+      ],
+      "options": [
+        "703005-local-1",
+        "703005-local-2",
+        "703005-local-3",
+        "703005-local-4"
+      ],
+      "sourceRegion": {
+        "page": 6,
+        "box": [
+          32.076,
+          508.316,
+          561.905,
+          641.311
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 5,
+      "id": "703017",
+      "part": "A",
+      "stem": "A car is moving along a bend in a road. The bend forms a large quarter circle. If the distance between the left and right wheels of the car is 2 m, then the difference between the distances travelled by the inner wheels and the outer wheels (in m) as it traverses the bend is",
+      "optionText": [
+        "0",
+        "2",
+        "π",
+        "2π"
+      ],
+      "options": [
+        "703017-local-1",
+        "703017-local-2",
+        "703017-local-3",
+        "703017-local-4"
+      ],
+      "sourceRegion": {
+        "page": 7,
+        "box": [
+          32.076,
+          476.009,
+          578.058,
+          641.311
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 6,
+      "id": "703003",
+      "part": "A",
+      "stem": "The speed of a car travelling with variable acceleration along a straight line is shown in the figure.\n\n[[figure]]\n\nIf a₁, a₂, a₃ are the accelerations at times t₁, t₂, t₃, respectively, then",
+      "optionText": [
+        "a₁ = a₂ = a₃",
+        "a₁ > a₃ > a₂",
+        "a₂ > a₃ > a₁",
+        "a₃ > a₂ > a₁"
+      ],
+      "options": [
+        "703003-local-1",
+        "703003-local-2",
+        "703003-local-3",
+        "703003-local-4"
+      ],
+      "sourceRegion": {
+        "page": 9,
+        "box": [
+          32.076,
+          26.947,
+          546.829,
+          364.013
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Graph of the car’s speed over time"
+    },
+    {
+      "n": 7,
+      "id": "703004",
+      "part": "A",
+      "stem": "The following graph shows the mortality risk of a disease with respect to parameters A and B.\n\n[[figure]]\n\nWhich of the following combinations of parameters is associated with the lowest mortality risk?",
+      "optionText": [
+        "The lowest value of A - B",
+        "The lowest value of B - A",
+        "The lowest values of both A and B",
+        "The highest values of both A and B"
+      ],
+      "options": [
+        "703004-local-1",
+        "703004-local-2",
+        "703004-local-3",
+        "703004-local-4"
+      ],
+      "sourceRegion": {
+        "page": 10,
+        "box": [
+          32.076,
+          128.713,
+          520.983,
+          514.777
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Graph of mortality risk with parameters A and B"
+    },
+    {
+      "n": 8,
+      "id": "703010",
+      "part": "A",
+      "stem": "The cost of 2 mangoes, 1 coconut and 2 bananas is Rs 71, while the cost of 5 mangoes, 3 coconuts and 4 bananas is Rs 182. What is the cost of 1 mango and 1 coconut?",
+      "optionText": [
+        "It cannot be calculated",
+        "Rs 40",
+        "Rs 47",
+        "Rs 53"
+      ],
+      "options": [
+        "703010-local-1",
+        "703010-local-2",
+        "703010-local-3",
+        "703010-local-4"
+      ],
+      "sourceRegion": {
+        "page": 11,
+        "box": [
+          32.076,
+          572.929,
+          548.444,
+          718.309
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 9,
+      "id": "703013",
+      "part": "A",
+      "stem": "Three comparable brands of 1 litre cans of a liquid detergent are available in a shop with different offers as shown in the table.\n\n| Brand | List price (in Rs per can) | Offer |\n| A | 320 | 1/3rd extra |\n| B | 332 | 1 free for 3 |\n| C | 300 | 20% discount |\n\nIf 4 litres of detergent is to be purchased, then the best choice (based on unit price) would be",
+      "optionText": [
+        "A or B",
+        "A or C",
+        "B or C",
+        "B"
+      ],
+      "options": [
+        "703013-local-1",
+        "703013-local-2",
+        "703013-local-3",
+        "703013-local-4"
+      ],
+      "sourceRegion": {
+        "page": 13,
+        "box": [
+          32.076,
+          64.638,
+          553.828,
+          340.86
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 10,
+      "id": "703020",
+      "part": "A",
+      "stem": "The largest integer between 1 and 10⁵ when written in words that does not contain the letter 'N' or 'n' in its name is",
+      "optionText": [
+        "88",
+        "100000",
+        "88888",
+        "8"
+      ],
+      "options": [
+        "703020-local-1",
+        "703020-local-2",
+        "703020-local-3",
+        "703020-local-4"
+      ],
+      "sourceRegion": {
+        "page": 14,
+        "box": [
+          32.076,
+          64.638,
+          530.137,
+          196.556
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 11,
+      "id": "703015",
+      "part": "A",
+      "stem": "Human females have two X chromosomes, each of which can be passed on to their son or daughter with equal probability. Human males have one X chromosome which is passed on to their daughters and one Y chromosome which is passed on to their sons. Assuming equal numbers of males and females in a population, if an X chromosome is randomly sampled from the population, what is the probability that it was inherited from a female of the previous generation?",
+      "optionText": [
+        "1/3",
+        "1/4",
+        "2/3",
+        "3/4"
+      ],
+      "options": [
+        "703015-local-1",
+        "703015-local-2",
+        "703015-local-3",
+        "703015-local-4"
+      ],
+      "sourceRegion": {
+        "page": 14,
+        "box": [
+          32.076,
+          469.009,
+          566.751,
+          687.079
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 12,
+      "id": "703009",
+      "part": "A",
+      "stem": "The graph shows the distribution of lifespan (in years) for individuals from species 1 and species 2.\n\n[[figure]]\n\nIf μ and σ represent mean and standard deviation of the lifespan, respectively, then, which of the following statements is true?",
+      "optionText": [
+        "μ₁ > μ₂; σ₁ > σ₂",
+        "μ₁ = μ₂; σ₁ = σ₂",
+        "μ₁ = μ₂; σ₁ > σ₂",
+        "μ₁ = μ₂; σ₁ < σ₂"
+      ],
+      "options": [
+        "703009-local-1",
+        "703009-local-2",
+        "703009-local-3",
+        "703009-local-4"
+      ],
+      "sourceRegion": {
+        "page": 16,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Distributions of lifespan for individuals from species 1 and species 2"
+    },
+    {
+      "n": 13,
+      "id": "703018",
+      "part": "A",
+      "stem": "Two rings made of metals A and B with ring A having a larger diameter, are placed concentrically leaving an annular gap. The thermal expansion coefficients of the two metals are Cₐ and Cᵦ. Identify the correct statement(s) from the following.\n\nA. The gap will decrease if Cₐ < Cᵦ.\nB. The gap will remain the same if Cₐ = Cᵦ.\nC. The gap will increase if Cₐ < Cᵦ.",
+      "optionText": [
+        "Only A",
+        "A and B",
+        "Only C",
+        "B and C"
+      ],
+      "options": [
+        "703018-local-1",
+        "703018-local-2",
+        "703018-local-3",
+        "703018-local-4"
+      ],
+      "sourceRegion": {
+        "page": 18,
+        "box": [
+          32.076,
+          64.638,
+          565.674,
+          283.246
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 14,
+      "id": "703011",
+      "part": "A",
+      "stem": "How many integers can divide 1184 leaving a remainder of 29?",
+      "optionText": [
+        "8",
+        "5",
+        "7",
+        "9"
+      ],
+      "options": [
+        "703011-local-1",
+        "703011-local-2",
+        "703011-local-3",
+        "703011-local-4"
+      ],
+      "sourceRegion": {
+        "page": 19,
+        "box": [
+          32.076,
+          64.638,
+          455.832,
+          177.711
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 15,
+      "id": "703014",
+      "part": "A",
+      "stem": "A pen, pencil and an eraser together cost Rs. 21. The pen costs as much more than the pencil as the pencil does than the eraser. How much does the pencil cost?",
+      "optionText": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "options": [
+        "703014-local-1",
+        "703014-local-2",
+        "703014-local-3",
+        "703014-local-4"
+      ],
+      "sourceRegion": {
+        "page": 19,
+        "box": [
+          32.076,
+          435.626,
+          558.674,
+          562.699
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 16,
+      "id": "703012",
+      "part": "A",
+      "stem": "In a class, boys secure 69% marks on the average while girls secure 72% marks on the average. If the average marks of the entire class is 70% which of the following statements is valid?",
+      "optionText": [
+        "The total number of students in the class is two times the number of girls.",
+        "The total number of students in the class is three times the number of boys.",
+        "The boys are two times the number of girls.",
+        "The girls are two times the number of boys."
+      ],
+      "options": [
+        "703012-local-1",
+        "703012-local-2",
+        "703012-local-3",
+        "703012-local-4"
+      ],
+      "sourceRegion": {
+        "page": 20,
+        "box": [
+          32.076,
+          466.855,
+          553.828,
+          629.465
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 17,
+      "id": "703016",
+      "part": "A",
+      "stem": "A cardboard sheet of size 60 cm x 60 cm is used to make hollow cubes having sides of 5 cm. What is the maximum number of cubes that can be made?",
+      "optionText": [
+        "24",
+        "36",
+        "72",
+        "144"
+      ],
+      "options": [
+        "703016-local-1",
+        "703016-local-2",
+        "703016-local-3",
+        "703016-local-4"
+      ],
+      "sourceRegion": {
+        "page": 21,
+        "box": [
+          32.076,
+          517.469,
+          555.444,
+          632.696
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 18,
+      "id": "703001",
+      "part": "A",
+      "stem": "If Pencils are Erasers, some Erasers are Sharpeners, some Erasers are Crayons, no Crayons are Sharpeners but some Crayons are Pencils then in the given Venn diagram, which of the following is represented by the shaded area?\n\n[[figure]]",
+      "optionText": [
+        "Pencils and Sharpeners but not Erasers and Crayons",
+        "Pencils and Erasers but not Sharpeners and Crayons",
+        "Pencils, Erasers, and Sharpeners but not Crayons",
+        "Pencils, Erasers and Crayons but not Sharpeners"
+      ],
+      "options": [
+        "703001-local-1",
+        "703001-local-2",
+        "703001-local-3",
+        "703001-local-4"
+      ],
+      "sourceRegion": {
+        "page": 22,
+        "box": [
+          32.076,
+          442.087,
+          568.367,
+          751.692
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Overlapping pencil, eraser, sharpener and crayon sets with one region shaded"
+    },
+    {
+      "n": 19,
+      "id": "703007",
+      "part": "A",
+      "stem": "A ball of moulding clay, whose radius is a, is remoulded into a cube. What is the approximate length of the side of the largest cube that can be so made?",
+      "optionText": [
+        "0.8a",
+        "1.2a",
+        "1.6a",
+        "2a"
+      ],
+      "options": [
+        "703007-local-1",
+        "703007-local-2",
+        "703007-local-3",
+        "703007-local-4"
+      ],
+      "sourceRegion": {
+        "page": 23,
+        "box": [
+          32.076,
+          486.778,
+          540.367,
+          619.774
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 20,
+      "id": "703008",
+      "part": "A",
+      "stem": "The following spider diagram shows the marks obtained (out of 10) by three students in five tests.\n\n[[figure]]\n\nWhich one of the following is INCORRECT?",
+      "optionText": [
+        "A scored more than C in total",
+        "B scored the highest in total",
+        "A never scored 10 marks in a test",
+        "In Test 5, the combined marks of A and C are equal to the marks of B."
+      ],
+      "options": [
+        "703008-local-1",
+        "703008-local-2",
+        "703008-local-3",
+        "703008-local-4"
+      ],
+      "sourceRegion": {
+        "page": 25,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Spider diagram of three students’ marks across five tests"
+    },
+    {
+      "n": 21,
+      "id": "703047",
+      "part": "B",
+      "stem": "Which one of the following is considered as a renal hormone?",
+      "optionText": [
+        "Megalin",
+        "Cubilin",
+        "Renalase",
+        "Uroguanylin"
+      ],
+      "options": [
+        "703047-local-1",
+        "703047-local-2",
+        "703047-local-3",
+        "703047-local-4"
+      ],
+      "sourceRegion": {
+        "page": 26,
+        "box": [
+          32.076,
+          611.158,
+          332.528,
+          696.771
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 22,
+      "id": "703041",
+      "part": "B",
+      "stem": "Which of following is a likely consequence of a loss of function mutation in the gene encoding the enzyme phenylalanine ammonia-lyase (PAL) in coffee plants?",
+      "optionText": [
+        "Increased levels of caffeine.",
+        "Decreased lignins in cell walls.",
+        "Increased lignins in cell walls.",
+        "Decreased levels of caffeine."
+      ],
+      "options": [
+        "703041-local-1",
+        "703041-local-2",
+        "703041-local-3",
+        "703041-local-4"
+      ],
+      "sourceRegion": {
+        "page": 27,
+        "box": [
+          32.076,
+          315.553,
+          411.679,
+          424.857
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 23,
+      "id": "703059",
+      "part": "B",
+      "stem": "Greenhouse Gas emissions are considered the primary driver of global warming through their influence on the radiative forcing of the atmosphere. This radiative forcing occurs because",
+      "optionText": [
+        "longwave radiation emitted by the earth's surface is absorbed and scattered.",
+        "shortwave radiation received from the sun is absorbed and scattered.",
+        "shortwave radiation emitted by the earth's surface is absorbed and scattered.",
+        "longwave radiation arriving from the sun is selectively transmitted."
+      ],
+      "options": [
+        "703059-local-1",
+        "703059-local-2",
+        "703059-local-3",
+        "703059-local-4"
+      ],
+      "sourceRegion": {
+        "page": 28,
+        "box": [
+          32.076,
+          64.638,
+          417.602,
+          200.326
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 24,
+      "id": "703025",
+      "part": "B",
+      "stem": "In which one of the following, the proton motive force generated in mitochondrial electron transport is NOT used?",
+      "optionText": [
+        "Transport of ATP into the cytosol from mitochondrial matrix.",
+        "Transport of ADP from the cytosol into the mitochondrial matrix.",
+        "Transport of phosphate ions from the cytosol into the mitochondrial matrix.",
+        "Transport of NADH from the cytosol into the mitochondrial matrix."
+      ],
+      "options": [
+        "703025-local-1",
+        "703025-local-2",
+        "703025-local-3",
+        "703025-local-4"
+      ],
+      "sourceRegion": {
+        "page": 28,
+        "box": [
+          32.076,
+          505.623,
+          418.679,
+          600.928
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 25,
+      "id": "703033",
+      "part": "B",
+      "stem": "In the thymus of a normal mouse, positive selection of T cells is based on recognition of which of the following?",
+      "optionText": [
+        "foreign antigens in association with self-MHC molecules.",
+        "self-antigens in association with foreign-MHC molecules.",
+        "self-antigens in association with self-MHC molecules.",
+        "foreign antigens in association with TLR ligands."
+      ],
+      "options": [
+        "703033-local-1",
+        "703033-local-2",
+        "703033-local-3",
+        "703033-local-4"
+      ],
+      "sourceRegion": {
+        "page": 29,
+        "box": [
+          32.076,
+          427.011,
+          389.603,
+          519.085
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 26,
+      "id": "703052",
+      "part": "B",
+      "stem": "The proponents of sustainable development argue for a switch to a predominantly plant-based diet, in order to reduce the human footprint of food production. The statements given below present some of the arguments put forward by them.\nA. Animal-based diets involve greater thermodynamic energy loss.\nB. The production of animal-based foods involves high carbon burn-off.\nC. Animal tissues have high C:N ratios.\nD. Animal tissues have high water content. Select the option that constitutes the basis of their argument.",
+      "optionText": [
+        "A and B",
+        "A and C",
+        "B and C",
+        "B and D"
+      ],
+      "options": [
+        "703052-local-1",
+        "703052-local-2",
+        "703052-local-3",
+        "703052-local-4"
+      ],
+      "sourceRegion": {
+        "page": 30,
+        "box": [
+          32.076,
+          64.637,
+          418.141,
+          267.092
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 27,
+      "id": "703057",
+      "part": "B",
+      "stem": "Ian Pavlov conducted experiments to demonstrate that a dog that associates the sound of a bell with food, would salivate on hearing the bell even when the food was not presented. This is an example of",
+      "optionText": [
+        "Operant conditioning.",
+        "Classical conditioning.",
+        "Sensitization.",
+        "Habituation."
+      ],
+      "options": [
+        "703057-local-1",
+        "703057-local-2",
+        "703057-local-3",
+        "703057-local-4"
+      ],
+      "sourceRegion": {
+        "page": 31,
+        "box": [
+          32.076,
+          64.638,
+          417.602,
+          167.481
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 28,
+      "id": "703053",
+      "part": "B",
+      "stem": "Which one of the following organisms is NOT paedomorphic?",
+      "optionText": [
+        "Oikopleura",
+        "Branchiostoma",
+        "Ambystoma",
+        "Triturus"
+      ],
+      "options": [
+        "703053-local-1",
+        "703053-local-2",
+        "703053-local-3",
+        "703053-local-4"
+      ],
+      "sourceRegion": {
+        "page": 31,
+        "box": [
+          32.076,
+          474.394,
+          330.913,
+          554.622
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 29,
+      "id": "703026",
+      "part": "B",
+      "stem": "Which one of the statements about bacterial operons is INCORRECT?",
+      "optionText": [
+        "Operons can encode multiple proteins with linked biological activity.",
+        "An operon expresses multiple proteins from a single mRNA.",
+        "mRNA transcript of an operon has only one Shine Dalgarno sequence upstream of the first open reading frame.",
+        "Operon expression is often tightly regulated."
+      ],
+      "options": [
+        "703026-local-1",
+        "703026-local-2",
+        "703026-local-3",
+        "703026-local-4"
+      ],
+      "sourceRegion": {
+        "page": 32,
+        "box": [
+          32.076,
+          64.638,
+          403.064,
+          160.481
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 30,
+      "id": "703054",
+      "part": "B",
+      "stem": "Which one of the following is most commonly used for barcoding-based identification of animal species?",
+      "optionText": [
+        "Cytochrome oxidase I",
+        "Microsatellites",
+        "28S",
+        "MatK"
+      ],
+      "options": [
+        "703054-local-1",
+        "703054-local-2",
+        "703054-local-3",
+        "703054-local-4"
+      ],
+      "sourceRegion": {
+        "page": 32,
+        "box": [
+          32.076,
+          429.703,
+          419.217,
+          521.777
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 31,
+      "id": "703036",
+      "part": "B",
+      "stem": "Which one of the following statements best describes an acrosomal reaction?",
+      "optionText": [
+        "It is a repulsive interaction between the sperm and the egg.",
+        "It involves digestion of the acrosome by the sperm when it encounters an egg.",
+        "It leads to digestion of the zona pellucida.",
+        "It is the fusion of the sperm and egg plasma membranes."
+      ],
+      "options": [
+        "703036-local-1",
+        "703036-local-2",
+        "703036-local-3",
+        "703036-local-4"
+      ],
+      "sourceRegion": {
+        "page": 33,
+        "box": [
+          32.076,
+          64.638,
+          418.679,
+          159.404
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 32,
+      "id": "703049",
+      "part": "B",
+      "stem": "A Drosophila stock that is heterozygous null for a unique nuclear target gene was sib-mated. The target gene is essential for the development of Drosophila. The embryos from the cross were analyzed and the following results were obtained:\n• PCR analysis of the genomic DNA isolated from embryos showed that 25% of the embryos did not have the target gene.\n• Northern analysis of the RNA isolated from the above embryos showed the presence of transcript corresponding to the target gene.\n• No lethality was observed in the progeny. Which one of the following options can best explain the above observations?",
+      "optionText": [
+        "Transcripts of the target gene are paternally contributed.",
+        "Transcripts of the target gene are maternally contributed.",
+        "The transcripts are observed due to mitochondrial inheritance.",
+        "The transcripts are being detected from yeast that larvae eat."
+      ],
+      "options": [
+        "703049-local-1",
+        "703049-local-2",
+        "703049-local-3",
+        "703049-local-4"
+      ],
+      "sourceRegion": {
+        "page": 33,
+        "box": [
+          32.076,
+          442.087,
+          420.294,
+          628.927
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 33,
+      "id": "703024",
+      "part": "B",
+      "stem": "Which one of the following compounds can serve as a direct acceptor of an additional amino group derived from amino acid catabolism?",
+      "optionText": [
+        "Fumarate",
+        "Glutamine",
+        "α-ketoglutarate",
+        "Asparagine"
+      ],
+      "options": [
+        "703024-local-1",
+        "703024-local-2",
+        "703024-local-3",
+        "703024-local-4"
+      ],
+      "sourceRegion": {
+        "page": 35,
+        "box": [
+          32.076,
+          64.639,
+          402.526,
+          159.405
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 34,
+      "id": "703060",
+      "part": "B",
+      "stem": "The Burgess Shale in the Canadian Rocky Mountains is known for its Cambrian fossils. This site is abundant in which one of the following fossil assemblages?",
+      "optionText": [
+        "Arthropods",
+        "Dinosaurs",
+        "Woody plants",
+        "Fishes"
+      ],
+      "options": [
+        "703060-local-1",
+        "703060-local-2",
+        "703060-local-3",
+        "703060-local-4"
+      ],
+      "sourceRegion": {
+        "page": 35,
+        "box": [
+          32.076,
+          427.55,
+          419.217,
+          519.086
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 35,
+      "id": "703029",
+      "part": "B",
+      "stem": "Topoisomerase activity was measured in terms of change in the linking number of DNA in the presence of Camptothecin (inhibitor of Topoisomerase I) or Etoposide (inhibitor of Topoisomerase II). Which one of the following is the correct expected outcome?",
+      "optionText": [
+        "In the presence of Camptothecin, Topoisomerase I will lead to change in the linking number by ±2.",
+        "In the presence of Etoposide, Topoisomerase I will lead to change in the linking number by ±2.",
+        "In the presence of Camptothecin, Topoisomerase II will lead to change in the linking number by ±2.",
+        "In the presence of Etoposide, Topoisomerase II will lead to change in the linking number by ±2."
+      ],
+      "options": [
+        "703029-local-1",
+        "703029-local-2",
+        "703029-local-3",
+        "703029-local-4"
+      ],
+      "sourceRegion": {
+        "page": 36,
+        "box": [
+          32.076,
+          64.638,
+          418.141,
+          231.017
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 36,
+      "id": "703056",
+      "part": "B",
+      "stem": "Which of the following biogeographic realms are divided by the Wallace Line?",
+      "optionText": [
+        "Indomalaya and Neotropical",
+        "Indomalaya and Australasia",
+        "Nearctic and Palearctic",
+        "Palearctic and Afrotropical"
+      ],
+      "options": [
+        "703056-local-1",
+        "703056-local-2",
+        "703056-local-3",
+        "703056-local-4"
+      ],
+      "sourceRegion": {
+        "page": 36,
+        "box": [
+          32.076,
+          605.235,
+          409.525,
+          685.464
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 37,
+      "id": "703042",
+      "part": "B",
+      "stem": "Which one of the following statements regarding the invasion of blast fungus, Magnaporthe oryzae in rice is INCORRECT?",
+      "optionText": [
+        "A biotrophic interfacial complex is formed.",
+        "Fungal effector proteins are translocated into the host cell cytoplasm.",
+        "Appressorium is produced to invade the plant.",
+        "Haustorium is mostly formed to extract nutrients from the host."
+      ],
+      "options": [
+        "703042-local-1",
+        "703042-local-2",
+        "703042-local-3",
+        "703042-local-4"
+      ],
+      "sourceRegion": {
+        "page": 37,
+        "box": [
+          32.076,
+          391.473,
+          408.449,
+          485.163
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 38,
+      "id": "703066",
+      "part": "B",
+      "stem": "The following graphs represent plots for the volume (dotted lines) and bacterial viable cell count curves (solid line) for a fermenter culture.\n\n[[figure]]\n\nWhich one of the following corresponds to the features applicable to a fed- batch mode of fermenter culture?",
+      "optionText": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options": [
+        "703066-local-1",
+        "703066-local-2",
+        "703066-local-3",
+        "703066-local-4"
+      ],
+      "sourceRegion": {
+        "page": 38,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Four graphs of culture volume and viable cell count during fermentation"
+    },
+    {
+      "n": 39,
+      "id": "703031",
+      "part": "B",
+      "stem": "The trp operon can be induced by the addition of indole propionic acid (IPA), which binds to the trp repressor but does not allow the change in conformation. Upon the addition of IPA, what will be the order of the translation of the enzymes encoded by the operon?",
+      "optionText": [
+        "TrpA, TrpB, TrpC, TrpD, TrpE",
+        "TrpE, TrpD, TrpC, TrpB, TrpA",
+        "Only TrpE will be translated",
+        "Only TrpA will be translated"
+      ],
+      "options": [
+        "703031-local-1",
+        "703031-local-2",
+        "703031-local-3",
+        "703031-local-4"
+      ],
+      "sourceRegion": {
+        "page": 39,
+        "box": [
+          32.076,
+          164.249,
+          419.756,
+          287.553
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 40,
+      "id": "703023",
+      "part": "B",
+      "stem": "Which one of the following properties of grooves is a hallmark of the Z-form of DNA?",
+      "optionText": [
+        "Narrow and deep major groove",
+        "Wide and deep major groove",
+        "Narrow and shallow major groove",
+        "Flat major groove"
+      ],
+      "options": [
+        "703023-local-1",
+        "703023-local-2",
+        "703023-local-3",
+        "703023-local-4"
+      ],
+      "sourceRegion": {
+        "page": 39,
+        "box": [
+          32.076,
+          570.774,
+          415.448,
+          661.233
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 41,
+      "id": "703050",
+      "part": "B",
+      "stem": "The pedigree in Panel (i) represents the inheritance pattern of a given trait. The trait is NOT 100% penetrant. Panel (ii) represents PCR amplification profile of each member of the family using a specific primer pair. (M: mother, F: father, C: child)\n\n[[figure]]\n\nWhat is the mode of inheritance of this trait?",
+      "optionText": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "X-linked dominant"
+      ],
+      "options": [
+        "703050-local-1",
+        "703050-local-2",
+        "703050-local-3",
+        "703050-local-4"
+      ],
+      "sourceRegion": {
+        "page": 40,
+        "box": [
+          32.076,
+          401.704,
+          422.448,
+          737.154
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Pedigrees and PCR bands for three families"
+    },
+    {
+      "n": 42,
+      "id": "703067",
+      "part": "B",
+      "stem": "A 160 kDa complex of four protein molecules, consists of a dimer formed by a 25 kDa protein connected by two disulfide bonds, and three other proteins of 10, 30 and 70 kDa, respectively. It was isolated and analyzed on an SDS-PAGE gel without DTT in the gel loading dye. Which one of the following options would represent the SDS-PAGE profile?",
+      "optionText": [
+        "Four bands corresponding to 10, 30, 50 and 70 kDa",
+        "Four bands corresponding to 10, 25, 30 and 70 kDa",
+        "One band corresponding to 160 kDa",
+        "Two bands corresponding to 50 kDa and 110 kDa"
+      ],
+      "options": [
+        "703067-local-1",
+        "703067-local-2",
+        "703067-local-3",
+        "703067-local-4"
+      ],
+      "sourceRegion": {
+        "page": 41,
+        "box": [
+          32.076,
+          533.084,
+          423.525,
+          664.464
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 43,
+      "id": "703068",
+      "part": "B",
+      "stem": "Which one of the following is an example of parametric statistical test?",
+      "optionText": [
+        "Kruskal Wallis test",
+        "Fisher's exact test",
+        "Unpaired t-test",
+        "Wilcoxon signed rank test"
+      ],
+      "options": [
+        "703068-local-1",
+        "703068-local-2",
+        "703068-local-3",
+        "703068-local-4"
+      ],
+      "sourceRegion": {
+        "page": 42,
+        "box": [
+          32.076,
+          514.778,
+          372.911,
+          593.929
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 44,
+      "id": "703034",
+      "part": "B",
+      "stem": "Normal human fibroblasts, cancer cells (that originated in stem cells) and fibroblasts transduced with hTERT (hTERT cells) were passaged for 35 generations. Southern blot analysis was performed using DNA from above cells using radio-labelled probes for telomeric sequences. Which one of the following band patterns would be observed in the autoradiogram?",
+      "optionText": [
+        "7-9 kb bands in fibroblasts, 18-20 kb bands in cancer and hTERT cells.",
+        "18-20 kb bands in fibroblasts, 7-9 kb bands in cancer and hTERT cells.",
+        "7-9 kb bands in fibroblasts and hTERT cells, 18-20 kb bands in cancer cells.",
+        "18-20 kb bands in fibroblasts and hTERT cells, 7-9 kb in cancer cells."
+      ],
+      "options": [
+        "703034-local-1",
+        "703034-local-2",
+        "703034-local-3",
+        "703034-local-4"
+      ],
+      "sourceRegion": {
+        "page": 43,
+        "box": [
+          32.076,
+          375.32,
+          419.217,
+          520.7
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 45,
+      "id": "703069",
+      "part": "B",
+      "stem": "Two students performed an ELISA to determine the amount of anti-Spike antibody in serum of a Covid-19 patient. They used the same ELISA plates, the same reagents for coating, blocking and detection, and the same ELISA reader. Both generated independent standard curves of absorbance vs concentration using the same Spike protein. Student 'A' correctly reported a concentration of 100 µg/ml, but student 'B' reported 450 µg/ml. Which one of the following could most likely explain the wrong result of student 'B'?",
+      "optionText": [
+        "The ELISA plate was not washed properly between coating with antigen and blocking.",
+        "The ELISA plate was not washed properly after addition of sample.",
+        "The slope of the standard curve generated by student B was lower than optimal.",
+        "The negative control showed very little absorbance."
+      ],
+      "options": [
+        "703069-local-1",
+        "703069-local-2",
+        "703069-local-3",
+        "703069-local-4"
+      ],
+      "sourceRegion": {
+        "page": 44,
+        "box": [
+          32.076,
+          565.391,
+          422.448,
+          743.616
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 46,
+      "id": "703043",
+      "part": "B",
+      "stem": "How many molecules of acetyl-CoA condense to produce isopentenyl diphosphate, the precursor for the formation of terpenoids by mevalonate pathway?",
+      "optionText": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "options": [
+        "703043-local-1",
+        "703043-local-2",
+        "703043-local-3",
+        "703043-local-4"
+      ],
+      "sourceRegion": {
+        "page": 45,
+        "box": [
+          32.076,
+          617.619,
+          419.217,
+          723.154
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 47,
+      "id": "703062",
+      "part": "B",
+      "stem": "Which one of the following molecular phylogenetic trees depicts the correct relationship among invertebrates?",
+      "optionText": [
+        "Phylogenetic tree 1",
+        "Phylogenetic tree 2",
+        "Phylogenetic tree 3",
+        "Phylogenetic tree 4"
+      ],
+      "options": [
+        "703062-local-1",
+        "703062-local-2",
+        "703062-local-3",
+        "703062-local-4"
+      ],
+      "sourceRegion": {
+        "page": 46,
+        "box": [
+          32.076,
+          435.088,
+          400.372,
+          637.543
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "optionFiguresRequired": true
+    },
+    {
+      "n": 48,
+      "id": "703063",
+      "part": "B",
+      "stem": "Which one of the statements about homoplasy is NOT true?",
+      "optionText": [
+        "It represents an independent acquisition of traits in unrelated lineages.",
+        "It refers to a character shared by a set of species but not present in their common ancestor.",
+        "It refers to a character state that evolved because of convergent evolution.",
+        "It represents characters that are similar due to parsimony."
+      ],
+      "options": [
+        "703063-local-1",
+        "703063-local-2",
+        "703063-local-3",
+        "703063-local-4"
+      ],
+      "sourceRegion": {
+        "page": 47,
+        "box": [
+          32.076,
+          621.928,
+          417.064,
+          716.695
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 49,
+      "id": "703048",
+      "part": "B",
+      "stem": "Which one of the following statements regarding genetics of quantitative traits in plants is INCORRECT?",
+      "optionText": [
+        "Loci responsible for a quantitative trait can show variations in their individual contributions to the trait.",
+        "Quantitative trait loci (QTL) always have identical effects on a phenotypic trait in different environments.",
+        "Recombinant Inbred Lines (RIL) populations used for QTL mapping are immortal.",
+        "F₂:₃ families can measure both additive and dominant effects at specific QTL."
+      ],
+      "options": [
+        "703048-local-1",
+        "703048-local-2",
+        "703048-local-3",
+        "703048-local-4"
+      ],
+      "sourceRegion": {
+        "page": 48,
+        "box": [
+          32.076,
+          454.471,
+          419.756,
+          598.235
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 50,
+      "id": "703040",
+      "part": "B",
+      "stem": "Which one of the following is the strongest oxidizing agent produced during photosynthesis?",
+      "optionText": [
+        "NADPH",
+        "P680⁺",
+        "Ferredoxin",
+        "P700⁺"
+      ],
+      "options": [
+        "703040-local-1",
+        "703040-local-2",
+        "703040-local-3",
+        "703040-local-4"
+      ],
+      "sourceRegion": {
+        "page": 49,
+        "box": [
+          32.076,
+          545.469,
+          397.141,
+          638.62
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 51,
+      "id": "703055",
+      "part": "B",
+      "stem": "The term gynodioecious species refers to plants with",
+      "optionText": [
+        "female flowers and hermaphrodite flowers on separate individuals.",
+        "female flowers and male flowers on separate individuals.",
+        "female flowers and hermaphrodite flowers on the same individual.",
+        "female flowers and male flowers on the same individual."
+      ],
+      "options": [
+        "703055-local-1",
+        "703055-local-2",
+        "703055-local-3",
+        "703055-local-4"
+      ],
+      "sourceRegion": {
+        "page": 50,
+        "box": [
+          32.076,
+          409.242,
+          380.988,
+          486.778
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 52,
+      "id": "703064",
+      "part": "B",
+      "stem": "The Ti plasmid from Agrobacterium tumefaciens has genes for auxin, cytokinin and opine synthesis while genes for opine catabolism and Vir genes lie outside the T-DNA region. Which one of the following genes are involved in providing carbon source to Agrobacterium in their ecological niche?",
+      "optionText": [
+        "Genes for auxin synthesis only.",
+        "Genes for auxin as well as cytokinin synthesis.",
+        "Genes for opine synthesis and opine catabolism.",
+        "Genes for auxin synthesis as well as opine synthesis."
+      ],
+      "options": [
+        "703064-local-1",
+        "703064-local-2",
+        "703064-local-3",
+        "703064-local-4"
+      ],
+      "sourceRegion": {
+        "page": 51,
+        "box": [
+          32.076,
+          64.639,
+          417.602,
+          182.558
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 53,
+      "id": "703021",
+      "part": "B",
+      "stem": "The pH of water in Lonar lake was found to be 10.5, 10.3, 10.1, 10.4, 10.7, and 10.4 for measurements taken once daily over six days. What would be the average pH of the lake water during this period?",
+      "optionText": [
+        "10.56",
+        "10.26",
+        "10.36",
+        "10.46"
+      ],
+      "options": [
+        "703021-local-1",
+        "703021-local-2",
+        "703021-local-3",
+        "703021-local-4"
+      ],
+      "sourceRegion": {
+        "page": 51,
+        "box": [
+          32.076,
+          481.933,
+          420.294,
+          589.622
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 54,
+      "id": "703022",
+      "part": "B",
+      "stem": "Which one of the following statements regarding the stereoisomers of D-glucose is INCORRECT?",
+      "optionText": [
+        "D-mannose is a C-2 epimer of glucose.",
+        "D-allose is a C-3 epimer of glucose.",
+        "D-galactose is a C-4 epimer of glucose.",
+        "D-talose is a C-5 epimer of glucose."
+      ],
+      "options": [
+        "703022-local-1",
+        "703022-local-2",
+        "703022-local-3",
+        "703022-local-4"
+      ],
+      "sourceRegion": {
+        "page": 52,
+        "box": [
+          32.076,
+          416.242,
+          387.988,
+          511.008
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 55,
+      "id": "703038",
+      "part": "B",
+      "stem": "Which one of the following is NOT an example of programmed cell death in plants?",
+      "optionText": [
+        "Aerenchyma formation in cortical root cells",
+        "Embryonic suspensor cell degeneration",
+        "Tracheary element formation in vasculature",
+        "Casparian strip formation in root endodermis"
+      ],
+      "options": [
+        "703038-local-1",
+        "703038-local-2",
+        "703038-local-3",
+        "703038-local-4"
+      ],
+      "sourceRegion": {
+        "page": 53,
+        "box": [
+          32.076,
+          64.639,
+          396.603,
+          158.328
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 56,
+      "id": "703058",
+      "part": "B",
+      "stem": "Runaway selection was proposed by R. A. Fisher to explain the evolution of extravagant secondary sexual characters. The model is based on the exaggeration of characters in male, and female choice for these exaggerated characters.\n\nWhich one of the following statements is considered an assumption of this model?",
+      "optionText": [
+        "Exaggeration of characters in males, and female choosiness for exaggeration are both heritable.",
+        "Neither exaggeration of characters in males, nor female choosiness for exaggeration are heritable.",
+        "Exaggeration of characters in males is heritable but female choosiness for exaggeration is not heritable.",
+        "Exaggeration of characters in males is not heritable but female choosiness for exaggeration is heritable."
+      ],
+      "options": [
+        "703058-local-1",
+        "703058-local-2",
+        "703058-local-3",
+        "703058-local-4"
+      ],
+      "sourceRegion": {
+        "page": 53,
+        "box": [
+          32.076,
+          406.012,
+          419.217,
+          585.853
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 57,
+      "id": "703051",
+      "part": "B",
+      "stem": "Which one of the following statements is INCORRECT?",
+      "optionText": [
+        "Phage Mu is used to create insertion mutations.",
+        "Phage P1 is a source of Cre-LoxP recombination system.",
+        "Phage M13 has single-stranded circular RNA genome.",
+        "Phage ΦX174 has single-stranded circular DNA genome."
+      ],
+      "options": [
+        "703051-local-1",
+        "703051-local-2",
+        "703051-local-3",
+        "703051-local-4"
+      ],
+      "sourceRegion": {
+        "page": 54,
+        "box": [
+          32.076,
+          635.388,
+          341.143,
+          718.308
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 58,
+      "id": "703037",
+      "part": "B",
+      "stem": "Mutations in a specific mammalian signaling pathway result in early defects observed in the establishment or maintenance of midline structures, such as the notochord and the floor plate. Later defects include the absence of distal limb structures, ventral cell types within the neural tube, spinal column and most of the ribs and cyclopia. Mutations in which one of the following signaling pathways is the most reported cause for these congenital defects?",
+      "optionText": [
+        "Sonic Hedgehog",
+        "Wingless",
+        "Notch",
+        "Epidermal Growth Factor"
+      ],
+      "options": [
+        "703037-local-1",
+        "703037-local-2",
+        "703037-local-3",
+        "703037-local-4"
+      ],
+      "sourceRegion": {
+        "page": 55,
+        "box": [
+          32.076,
+          397.396,
+          419.756,
+          541.699
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 59,
+      "id": "703027",
+      "part": "B",
+      "stem": "Mitotic cyclin increases gradually through the G2 phase of the cell cycle but the activity of mitotic CDK1 increases suddenly at the onset of M phase. This is because",
+      "optionText": [
+        "active CDK1 subunit is synthesized in M phase.",
+        "mitotic cyclin is sequestered in the cytosol.",
+        "activation of CDK1 requires post-translational modifications.",
+        "the inhibitor of CDK1 is degraded in the M phase."
+      ],
+      "options": [
+        "703027-local-1",
+        "703027-local-2",
+        "703027-local-3",
+        "703027-local-4"
+      ],
+      "sourceRegion": {
+        "page": 56,
+        "box": [
+          32.076,
+          526.624,
+          417.064,
+          633.774
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 60,
+      "id": "703061",
+      "part": "B",
+      "stem": "Natural selection can maintain genetic polymorphisms. Which one of the following CAN NOT contribute to the maintenance of polymorphisms?",
+      "optionText": [
+        "When the direction of selective forces is different in different environments",
+        "When heterozygotes have superior fitness over homozygotes",
+        "When gradients of selective forces favour different morphs",
+        "When frequency-dependent selection confers an advantage to a morph which is common"
+      ],
+      "options": [
+        "703061-local-1",
+        "703061-local-2",
+        "703061-local-3",
+        "703061-local-4"
+      ],
+      "sourceRegion": {
+        "page": 57,
+        "box": [
+          32.076,
+          452.855,
+          417.602,
+          551.929
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 61,
+      "id": "703070",
+      "part": "B",
+      "stem": "Which one of the following statements is correct with respect to 95% confidence interval of the estimated mean from a set of observations?",
+      "optionText": [
+        "They are limits between which, in the long run, 95% of observations fall.",
+        "They are a way of measuring the precision of the estimate of the mean.",
+        "They are limits within which, the sample mean falls with probability 0.95.",
+        "They are a way of measuring the variability of a set of observations."
+      ],
+      "options": [
+        "703070-local-1",
+        "703070-local-2",
+        "703070-local-3",
+        "703070-local-4"
+      ],
+      "sourceRegion": {
+        "page": 58,
+        "box": [
+          32.076,
+          426.473,
+          418.679,
+          518.009
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 62,
+      "id": "703030",
+      "part": "B",
+      "stem": "A yeast strain has accumulated a mutation that makes it grow slowly. Investigation reveals that ribosomal RNA levels have dropped drastically in this strain. Which RNA polymerase is likely to be mutated in this strain?",
+      "optionText": [
+        "RNA Pol I",
+        "RNA Pol II",
+        "RNA Pol III",
+        "RNA Pol IV"
+      ],
+      "options": [
+        "703030-local-1",
+        "703030-local-2",
+        "703030-local-3",
+        "703030-local-4"
+      ],
+      "sourceRegion": {
+        "page": 59,
+        "box": [
+          32.076,
+          64.639,
+          421.91,
+          172.327
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 63,
+      "id": "703045",
+      "part": "B",
+      "stem": "Which one of the following adrenoceptors decreases cAMP in the post-synaptic target after stimulation with norepinephrine?",
+      "optionText": [
+        "α₁",
+        "α₂",
+        "β₁",
+        "β₂"
+      ],
+      "options": [
+        "703045-local-1",
+        "703045-local-2",
+        "703045-local-3",
+        "703045-local-4"
+      ],
+      "sourceRegion": {
+        "page": 59,
+        "box": [
+          32.076,
+          434.011,
+          418.679,
+          528.777
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 64,
+      "id": "703044",
+      "part": "B",
+      "stem": "Which one of the following hormones is NOT exclusively synthesized from a single location in the body?",
+      "optionText": [
+        "Thyrotropin releasing hormone",
+        "Corticotropin releasing hormone",
+        "Somatostatin",
+        "Somatotropin"
+      ],
+      "options": [
+        "703044-local-1",
+        "703044-local-2",
+        "703044-local-3",
+        "703044-local-4"
+      ],
+      "sourceRegion": {
+        "page": 60,
+        "box": [
+          32.076,
+          64.638,
+          419.217,
+          160.481
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 65,
+      "id": "703039",
+      "part": "B",
+      "stem": "Loss of function mutations in snapdragon (Antirrhinum) genes CYCLOIDEA (CYC) and DICHOTOMA (DICH) will result in the",
+      "optionText": [
+        "conversion of bilaterally symmetric flower to a radially symmetric flower.",
+        "conversion of radially symmetric flower to a bilaterally symmetric flower.",
+        "conversion of bisexual flower to a male flower.",
+        "conversion of bisexual flower to a female flower."
+      ],
+      "options": [
+        "703039-local-1",
+        "703039-local-2",
+        "703039-local-3",
+        "703039-local-4"
+      ],
+      "sourceRegion": {
+        "page": 60,
+        "box": [
+          32.076,
+          428.088,
+          399.833,
+          549.238
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 66,
+      "id": "703028",
+      "part": "B",
+      "stem": "Among the organelles listed below, which one does NOT obtain proteins via vesicular transport?",
+      "optionText": [
+        "Endosomes",
+        "Lysosome",
+        "Mitochondria",
+        "Golgi"
+      ],
+      "options": [
+        "703028-local-1",
+        "703028-local-2",
+        "703028-local-3",
+        "703028-local-4"
+      ],
+      "sourceRegion": {
+        "page": 61,
+        "box": [
+          32.076,
+          451.78,
+          400.91,
+          545.469
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 67,
+      "id": "703035",
+      "part": "B",
+      "stem": "The immune recognition of \"self-molecules\" is important for which of the following events?",
+      "optionText": [
+        "Initiation of B cell activation leading to antibody production.",
+        "Promoting the differentiation of hematopoietic stem cells.",
+        "Recombination of the T cell receptor.",
+        "Activation of natural killer (NK) cells of the innate immune system."
+      ],
+      "options": [
+        "703035-local-1",
+        "703035-local-2",
+        "703035-local-3",
+        "703035-local-4"
+      ],
+      "sourceRegion": {
+        "page": 62,
+        "box": [
+          32.076,
+          424.318,
+          383.142,
+          526.084
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 68,
+      "id": "703046",
+      "part": "B",
+      "stem": "Which one of the following gases diffuses through alveolocapillary membrane in shortest time at the resting condition?",
+      "optionText": [
+        "CO",
+        "O₂",
+        "CO₂",
+        "N₂O"
+      ],
+      "options": [
+        "703046-local-1",
+        "703046-local-2",
+        "703046-local-3",
+        "703046-local-4"
+      ],
+      "sourceRegion": {
+        "page": 63,
+        "box": [
+          32.076,
+          64.637,
+          419.756,
+          158.327
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 69,
+      "id": "703032",
+      "part": "B",
+      "stem": "When E. coli and macrophages are placed in a petri dish with medium, the macrophages internalize the E. coli into cytoplasmic vesicles called phagosomes, which then fuse with lysosomes where the bacteria are killed. If E. coli is replaced by M. tuberculosis in the petri dish, which ONE of the following options will happen after attachment of the bacteria?",
+      "optionText": [
+        "The bacteria will be internalized by pinocytosis.",
+        "The bacteria will be internalized by autophagy.",
+        "The bacteria will prevent the maturation of phagosomes.",
+        "The bacteria will prevent the generation of lysosomes in macrophages."
+      ],
+      "options": [
+        "703032-local-1",
+        "703032-local-2",
+        "703032-local-3",
+        "703032-local-4"
+      ],
+      "sourceRegion": {
+        "page": 63,
+        "box": [
+          32.076,
+          410.318,
+          421.371,
+          536.314
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 70,
+      "id": "703065",
+      "part": "B",
+      "stem": "Which of the following describes 'Empty Forest'?",
+      "optionText": [
+        "Absence of large trees",
+        "Less species diversity due to natural reasons",
+        "Habitat void of large mammals due to anthropogenic impacts",
+        "Loss of habitat"
+      ],
+      "options": [
+        "703065-local-1",
+        "703065-local-2",
+        "703065-local-3",
+        "703065-local-4"
+      ],
+      "sourceRegion": {
+        "page": 64,
+        "box": [
+          32.076,
+          522.855,
+          357.835,
+          604.698
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 71,
+      "id": "703121",
+      "part": "C",
+      "stem": "The statements given below indicate key characteristics of a geographical region.\nA. Contains at least 1500 species of endemic animals\nB. Contains at least 1500 species of endemic vascular plants\nC. Has lost 70% of its original natural vegetation\nD. Has lost 30% of its original natural vegetation Which one of the following combinations represents the correct criteria for declaring an area as a biodiversity hotspot?",
+      "optionText": [
+        "A and C",
+        "B and C",
+        "AandD",
+        "B and D"
+      ],
+      "options": [
+        "703121-local-1",
+        "703121-local-2",
+        "703121-local-3",
+        "703121-local-4"
+      ],
+      "sourceRegion": {
+        "page": 65,
+        "box": [
+          32.076,
+          403.319,
+          391.218,
+          599.851
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 72,
+      "id": "703100",
+      "part": "C",
+      "stem": "According to ABCDE model of flower development, different combinations of MADS box proteins belonging to class A, B, C, D and E bind to each other to form a tetrameric structure referred to as \"floral quartet\" as given below. The floral quartet bind to DNA to activate transcription of the genes needed to specify each floral organ types. AP1 = APETALA 1, AP3 = APETALA 3, PI = PISTILLATA, AG = AGAMOUS\nSTK = SEEDSTICK, SHP = SHATTERPROOF, SEP= SEPALLATA 1/2/3\n\n[[figure]]\n\nWhich one of the following options represents the combination of floral quartets that specify petals and carpel whorl of flower, respectively?",
+      "optionText": [
+        "B and E",
+        "C and D",
+        "A and B",
+        "D and E"
+      ],
+      "options": [
+        "703100-local-1",
+        "703100-local-2",
+        "703100-local-3",
+        "703100-local-4"
+      ],
+      "sourceRegion": {
+        "page": 67,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Five molecular arrangements of the floral quartet"
+    },
+    {
+      "n": 73,
+      "id": "703090",
+      "part": "C",
+      "stem": "The following statements are made about how CD4 T cells provide help to CD8 T cells.\nA. Antigen/MHC-II complexes on CD4 T cells interact with antigen/MHC-I complexes on CD8 cells.\nB. A single dendritic cell (DC) presents antigen on MHC-I and MHC-II at the same time.\nC. CD4 T cells activate DCs which produce chemokines like CCL3 and CCL4 that can specifically attract CD8 T cells to form a CD4-CD8-DC triad.\nD. CD4 T cells help B cells, which differentiate into plasma cells and secrete antibodies that form immune complexes which bind to FcyRs on CD8 T cells. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A and B",
+        "A and C",
+        "B and C",
+        "C and D"
+      ],
+      "options": [
+        "703090-local-1",
+        "703090-local-2",
+        "703090-local-3",
+        "703090-local-4"
+      ],
+      "sourceRegion": {
+        "page": 69,
+        "box": [
+          32.076,
+          26.946,
+          421.371,
+          269.784
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 74,
+      "id": "703099",
+      "part": "C",
+      "stem": "The cadherin catenin complex is extremely important during compaction from a morula to the blastula. Transition of early embryonic cells into a blastula differed depending on the presence or absence of calcium ions. In addition, an investigator blocked the expression of β-catenin using vivo morpholinos to detect its effect simultaneously on compaction. Which one of the following conditions will lead to the most successful transition of the morula into the blastula?",
+      "optionText": [
+        "The blastula will continue to develop even when calcium ions are absent, since p-catenin will get activated automatically by cadherins.",
+        "In the absence of calcium ions, calcium ionophores will assist development even when vivo morpholinos to p-catenin are introduced.",
+        "Presence of calcium ions will enhance development when vivo morpholinos to cadherins have been introduced to the early embryo.",
+        "Presence of calcium ions are essential for activation of cadherin and 13- catenin, so that actin gets mobilized and compaction ensues."
+      ],
+      "options": [
+        "703099-local-1",
+        "703099-local-2",
+        "703099-local-3",
+        "703099-local-4"
+      ],
+      "sourceRegion": {
+        "page": 70,
+        "box": [
+          32.076,
+          64.637,
+          420.294,
+          260.631
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 75,
+      "id": "703145",
+      "part": "C",
+      "stem": "A DNA sequence is given below: 5' - ATGACGATGACGAGACGATGCAGATGATAGCAGTAGCGAATGAC - 3' The following primers were designed to amplify the above sequence:\nA. 5' - TACTGCT - 3'\nB. 5' - CAGTAAG-3'\nC. 5' - ATGACGA - 3'\nD. 5' -GTCATTC-3' E. 5' - TCGTCAT - 3' F. 5' -GAATGAC-3' If we negate the effects of primer length, Tm, %GC and other factors, which one of the following options represents a combination of primers that could amplify the above DNA sequence?",
+      "optionText": [
+        "A and C",
+        "B and D",
+        "E and F",
+        "C and D"
+      ],
+      "options": [
+        "703145-local-1",
+        "703145-local-2",
+        "703145-local-3",
+        "703145-local-4"
+      ],
+      "sourceRegion": {
+        "page": 71,
+        "box": [
+          32.076,
+          64.637,
+          420.294,
+          322.552
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 76,
+      "id": "703107",
+      "part": "C",
+      "stem": "Different phases of a typical nerve fibre action potential are explained in the following statements:\nA. The membrane potential is brought to the threshold potential (firing level) due to the opening of some voltage-gated sodium channels in response to a threshold depolarizing stimulus.\nB. The rapid depolarization after the firing level is caused by opening of more voltage-gated sodium channels and entry of Na+ into the nerve fibre.\nC. The reversal of membrane potential (overshoot) at the peak of action potential occurs as membrane potential moves towards the equilibrium potential of K+.\nD. The peak voltage of action potential does not reach the equilibrium potential of K+ primarily because the increase of K+ conductance is short-lived. Which one of the following options represents the combination of the correct statements?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "C and D",
+        "A and D"
+      ],
+      "options": [
+        "703107-local-1",
+        "703107-local-2",
+        "703107-local-3",
+        "703107-local-4"
+      ],
+      "sourceRegion": {
+        "page": 72,
+        "box": [
+          32.076,
+          36.101,
+          417.064,
+          342.476
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 77,
+      "id": "703123",
+      "part": "C",
+      "stem": "Select the statement that describes Weberian ossicles.",
+      "optionText": [
+        "It is found in catfish and facilitates sound transmission from the swim bladder to the inner ear.",
+        "It is found in sea stars and help them in detecting surface vibrations.",
+        "It is found in anurans and contributes to transmitting sound waves from the eardrum.",
+        "It is found in snakes and contributes to receiving vibrations from the surroundings."
+      ],
+      "options": [
+        "703123-local-1",
+        "703123-local-2",
+        "703123-local-3",
+        "703123-local-4"
+      ],
+      "sourceRegion": {
+        "page": 73,
+        "box": [
+          32.076,
+          70.021,
+          400.91,
+          189.556
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 78,
+      "id": "703136",
+      "part": "C",
+      "stem": "Male mating systems have evolved in response to female mating strategies and ecological factors that determine spatial distribution of females. In the table given below, column A represents different mating systems and column B represents different ecological conditions.\n\n| Column A: Mating system | Column B: Ecological condition |\n| P. Resource defense polygyny | i. Resource is abundant and occurs all over the habitat |\n| Q. Lek mating | ii. Resource is abundant and occurs in clumps |\n| R. Monogamy | iii. Resource is limited and occurrence is unpredictable |\n\nWhich one of the following statements represents all correct combinations for the kind of mating system with the corresponding ecological condition?",
+      "optionText": [
+        "P - i; Q - ii; R - iii",
+        "P - ii; Q - iii; R - i",
+        "P - ii; Q - i; R - iii",
+        "P - iii; Q - i; R - ii"
+      ],
+      "options": [
+        "703136-local-1",
+        "703136-local-2",
+        "703136-local-3",
+        "703136-local-4"
+      ],
+      "sourceRegion": {
+        "page": 74,
+        "box": [
+          32.076,
+          26.946,
+          436.448,
+          323.09
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 79,
+      "id": "703118",
+      "part": "C",
+      "stem": "In a plant species, the following pathways contribute to seed color. The wild type phenotype of seed color is red.\n\n[[figure]]\n\n\n• A recessive mutation of gene A leads to white color pigment.\n• A recessive mutation of gene B leads to a transparent outer layer and the color of the seed is based on the color of the endosperm.\n• The two genes are present on two different chromosomes.\n• Often, a yellow or white colored seed has red spots. Based on the above information, the following statements were made:\nA. The probability of getting red colored seeds from a dihybrid cross involving two heterozygous mutants is 9/16.\nB. The mutation in gene B could have been caused by a transposable element.\nC. A plant producing red seeds would breed true for the seed color. Which one of the following options represents a combination of all correct statements?",
+      "optionText": [
+        "A only",
+        "B only",
+        "A and B",
+        "B and C"
+      ],
+      "options": [
+        "703118-local-1",
+        "703118-local-2",
+        "703118-local-3",
+        "703118-local-4"
+      ],
+      "sourceRegion": {
+        "page": 75,
+        "box": [
+          32.076,
+          83.484,
+          421.371,
+          657.466
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Seed coat and endosperm pigment pathways"
+    },
+    {
+      "n": 80,
+      "id": "703097",
+      "part": "C",
+      "stem": "Fgf8 expression in the anterior developing mouse brain induces anterior identity marker expression (anteriorization). The Fgf8 receptor is uniformly expressed in the brain. Which one of the following experiments best demonstrates this fact?",
+      "optionText": [
+        "Transgenic overexpression of Fgf8 in the posterior of the developing mouse brain causes anteriorization at both ends of the brain.",
+        "Transgenic overexpression of Fgf8 receptor in the posterior of the developing mouse brain causes anteriorization at both ends of the brain.",
+        "Grafting the anterior portion of an Fgf8 null developing mouse brain into the posterior of another developing mouse brain causes the recipient's brain to be anteriorized at both ends.",
+        "Transgenic overexpression of Fgf8 in the posterior of the developing mouse brain results in no anteriorization."
+      ],
+      "options": [
+        "703097-local-1",
+        "703097-local-2",
+        "703097-local-3",
+        "703097-local-4"
+      ],
+      "sourceRegion": {
+        "page": 77,
+        "box": [
+          32.076,
+          64.636,
+          419.217,
+          233.169
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 81,
+      "id": "703106",
+      "part": "C",
+      "stem": "Salicylic acid (SA) regulates hypersensitive response and effector-triggered immunity at the primary infection site and systemic acquired resistance (SAR) in the distal tissues of the plants. Which one of the following statements regarding the functionality of the Non-expressor of PR genes 1 (NPR1) in the distal tissue is correct?",
+      "optionText": [
+        "NPR1 exists as oligomers in the nucleus and activates hypersensitive response.",
+        "NPR1 degrades through its binding to NPR3 and leads to activation of SAR response.",
+        "NPR1 accumulates in the nucleus and leads to activation of SAR response.",
+        "Binding with NPR4 stabilizes NPR1 in the nucleus, which in turn activates the hypersensitive response."
+      ],
+      "options": [
+        "703106-local-1",
+        "703106-local-2",
+        "703106-local-3",
+        "703106-local-4"
+      ],
+      "sourceRegion": {
+        "page": 78,
+        "box": [
+          32.076,
+          64.636,
+          418.141,
+          245.554
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 82,
+      "id": "703083",
+      "part": "C",
+      "stem": "Asynchronous cultures of E. coli were grown in ¹⁴N and then shifted to ¹⁵N medium containing a chemical C (0 minute) and incubated for two generation times (i.e. 40 minutes). Proportion of hybrid DNA (¹⁴N-¹⁵N) was measured at various time-points and results are depicted in the following table.\n\n| Time | 0 minute | 10 minutes | 20 minutes | 30 minutes | 40 minutes |\n| Hybrid DNA | 0% | 40% | 40% | 40% | 40% |\n\nFrom the data, it was concluded that the chemical C inhibits DNA replication. Which one of the following possibilities could be the likely mode of action of chemical C?",
+      "optionText": [
+        "It inhibits the initiation of replication.",
+        "It inhibits the elongation phase of replication.",
+        "It inhibits the termination of replication.",
+        "It competes with dNTPs for incorporation into the newly synthesized DNA"
+      ],
+      "options": [
+        "703083-local-1",
+        "703083-local-2",
+        "703083-local-3",
+        "703083-local-4"
+      ],
+      "sourceRegion": {
+        "page": 79,
+        "box": [
+          32.076,
+          64.637,
+          418.141,
+          297.245
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 83,
+      "id": "703088",
+      "part": "C",
+      "stem": "Protein A binds the mRNA for gene B in HeLa cells. The protein A mediates the formation of mRNA-protein particles (mRNPs). The addition of a chemical C disrupts mRNPs in HeLa cells. The results of the western blot and northern blot analyses are shown below:\n\n[[figure]]\n\nFrom the above experiments, which one of the following statements is true?",
+      "optionText": [
+        "mRNP disruption does not affect the interaction of protein A and transcript B, or the translation of transcript B.",
+        "mRNP disruption inhibits protein A interaction with transcript B but not the translation of transcript B.",
+        "mRNP disruption does not affect the interaction of protein A and transcript B, but affects the translation of transcript B.",
+        "mRNP disruption promotes protein A interaction with transcript B and translation from transcript B."
+      ],
+      "options": [
+        "703088-local-1",
+        "703088-local-2",
+        "703088-local-3",
+        "703088-local-4"
+      ],
+      "sourceRegion": {
+        "page": 80,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Western blots and northern blot for mRNP disruption"
+    },
+    {
+      "n": 84,
+      "id": "703091",
+      "part": "C",
+      "stem": "A receptor tyrosine kinase (RTK) dimerizes and autophosphorylates in presence of a ligand. A researcher prepares three constructs that express either the (A) full-length protein having a kinase domain as well as 3 tyrosine residues, (B) the RTK with a non-functional kinase domain but with the 3 tyrosine residues, and (C) the RTK lacking the 3 tyrosine residues but having a functional kinase domain. She expressed these constructs in cell lines lacking the RTK, either singly or in combinations shown in the figure, breaks open the cell and added the ligand of the RTK in presence of radio-labelled ATP. She immunoprecipitated the RTK and analysed the immunoprecipitates by Coomassie staining as shown in the figure, followed by autoradiography.\n\n[[figure]]\n\nWhich one of the following autoradiograms would the researcher expect?",
+      "optionText": [
+        "Autoradiogram 1",
+        "Autoradiogram 2",
+        "Autoradiogram 3",
+        "Autoradiogram 4"
+      ],
+      "options": [
+        "703091-local-1",
+        "703091-local-2",
+        "703091-local-3",
+        "703091-local-4"
+      ],
+      "sourceRegion": {
+        "page": 82,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Coomassie-stained protein gel for the indicated constructs",
+      "optionFiguresRequired": true
+    },
+    {
+      "n": 85,
+      "id": "703120",
+      "part": "C",
+      "stem": "Given below are mammals and their location in India:\n\n| Mammal | Location |\n| a. Hangul | i. Little Rann of Kutch |\n| b. Golden Langur | ii. Manas National Park |\n| c. Sangai | iii. Dachigam National Park |\n| d. Wild Ass | iv. Keibul Lamjao National Park |\n\nWhich one of the following options represents the correct match between the mammals and their locations?",
+      "optionText": [
+        "a-iv, b-i, c-iii, d-ii",
+        "a-iv, b-iii, c-ii, d-i",
+        "a-iii, b-ii, c-iv, d-i",
+        "a-ii, b-iii, c-iv, d-i"
+      ],
+      "options": [
+        "703120-local-1",
+        "703120-local-2",
+        "703120-local-3",
+        "703120-local-4"
+      ],
+      "sourceRegion": {
+        "page": 84,
+        "box": [
+          32.076,
+          64.636,
+          420.833,
+          303.167
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 86,
+      "id": "703084",
+      "part": "C",
+      "stem": "A uniformly labelled (³²P) single-stranded DNA (ssDNA) was incubated with a homologous double-stranded DNA (dsDNA) in the presence of Rad51 and/or RPA along with ATP or the non-hydrolysable ATPγS to study a three-strand exchange reaction. The reactions were terminated at various time points, DNA were digested with EcoRI followed by electrophoresis and autoradiography. Results are shown in the figure below.\n\n[[figure]]\n\nBased on the above data, which one of the following statements is INCORRECT?",
+      "optionText": [
+        "Rad51 requires ATP hydrolysis for strand exchange reaction.",
+        "Strand exchange does not take place in the absence of RPA.",
+        "The polarity of strand-exchange reaction is in the 3′ to 5′ direction.",
+        "The rate of strand-exchange is 7 kb/hour."
+      ],
+      "options": [
+        "703084-local-1",
+        "703084-local-2",
+        "703084-local-3",
+        "703084-local-4"
+      ],
+      "sourceRegion": {
+        "page": 85,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "DNA strand exchange schematic and autoradiogram"
+    },
+    {
+      "n": 87,
+      "id": "703110",
+      "part": "C",
+      "stem": "The glomerular ultrafiltration coefficient (Kf) can be changed by the mesangial cells producing a decrease in Kf largely due to a reduction in the area available for filtration. The following statements are made about some agents that affect the mesangial cells.\nA. Norepinephrine causes contraction of mesangial cells.\nB. Angiotensin II causes relaxation of mesangial cells.\nC. Histamine causes relaxation of mesangial cells.\nD. Atrial natriuretic factor (ANF) causes relaxation of mesangial cells. Which one of the following options represents combination of all correct statements?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "C and D",
+        "A and D"
+      ],
+      "options": [
+        "703110-local-1",
+        "703110-local-2",
+        "703110-local-3",
+        "703110-local-4"
+      ],
+      "sourceRegion": {
+        "page": 87,
+        "box": [
+          32.076,
+          64.638,
+          418.141,
+          284.862
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 88,
+      "id": "703074",
+      "part": "C",
+      "stem": "The following four DNA oligos are mixed in equimolar concentration, heated to 95°C, and slowly annealed in a microcentrifuge tube. 5' GCG GGA ATT TA 3' S' GCC TAC TCC CGC 3' 5' CGA TGG GTA GGC 3' 5' TAA ATC CAT CG 3' Which of the following secondary structures will predominantly be present?",
+      "optionText": [
+        "Two separate B-forms of double-stranded DNA structures",
+        "Four individual stem-loop DNA structures",
+        "Two separate Z-forms of double-stranded DNA structures",
+        "A four-stranded Holliday junction"
+      ],
+      "options": [
+        "703074-local-1",
+        "703074-local-2",
+        "703074-local-3",
+        "703074-local-4"
+      ],
+      "sourceRegion": {
+        "page": 88,
+        "box": [
+          32.076,
+          64.638,
+          420.833,
+          243.94
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 89,
+      "id": "703075",
+      "part": "C",
+      "stem": "Following are the different critical reaction steps involved in the oxidation of lipids in many organisms.\nA. Reaction of fatty acyl-CoA with carnitine\nB. Thiolysis\nC. Hydrolysis of triacylglycerol by lipase\nD. Activation of fatty acid by conjugating to CoA E. Hydration Choose the correct sequence of reaction steps in ascending order.",
+      "optionText": [
+        "C-0-A-E-B",
+        "C-E-D-A-B",
+        "E-0-A-C-B",
+        "0-E-B-C-A"
+      ],
+      "options": [
+        "703075-local-1",
+        "703075-local-2",
+        "703075-local-3",
+        "703075-local-4"
+      ],
+      "sourceRegion": {
+        "page": 89,
+        "box": [
+          32.076,
+          64.639,
+          398.218,
+          256.325
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 90,
+      "id": "703078",
+      "part": "C",
+      "stem": "Given below are a list of sub-cellular compartments (Column X) and markers (Column Y).\n\n| Column X: Subcellular compartments | Column Y: Markers |\n| A. Endoplasmic reticulum | i. LC3b |\n| B. Golgi apparatus | ii. HSP60 |\n| C. Autophagosome | iii. Protein disulphide isomerase |\n| D. Mitochondria | iv. Mannosidase II |\n\nWhich one of the following options correctly matches the subcellular compartments with their markers?",
+      "optionText": [
+        "A-iii, B-iv, C-i, D-ii",
+        "A-iv, B-iii, C-ii, D-i",
+        "A-iii, B-iv, C-ii, D-i",
+        "A-ii, B-iv, C-i, D-iii"
+      ],
+      "options": [
+        "703078-local-1",
+        "703078-local-2",
+        "703078-local-3",
+        "703078-local-4"
+      ],
+      "sourceRegion": {
+        "page": 90,
+        "box": [
+          32.076,
+          64.638,
+          419.756,
+          289.169
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 91,
+      "id": "703085",
+      "part": "C",
+      "stem": "Single-stranded DNA binding properties of three DNA repair proteins (A, B, and C) were investigated. A biotinylated single-stranded DNA was prepared and incubated with the proteins in different combinations as shown below. This was followed by streptavidin pull-down to enrich ssDNA-bound proteins, which were detected by western blot analyses using specific antibodies.\n\n[[figure]]\n\nWhich one of the following statements is NOT a correct conclusion from the above study?",
+      "optionText": [
+        "Protein A binds to the ssDNA.",
+        "Protein B does not bind to ssDNA.",
+        "Protein C destabilizes the binding of protein A to ssDNA.",
+        "Protein C interacts with protein A but not with protein B."
+      ],
+      "options": [
+        "703085-local-1",
+        "703085-local-2",
+        "703085-local-3",
+        "703085-local-4"
+      ],
+      "sourceRegion": {
+        "page": 91,
+        "box": [
+          32.076,
+          26.946,
+          418.141,
+          352.705
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Western blots for the single-stranded DNA pull-down"
+    },
+    {
+      "n": 92,
+      "id": "703140",
+      "part": "C",
+      "stem": "Given below is a list of regulatory RNAs (Column X) and their modes of action (Column Y).\n\n| Column X: Regulatory RNA | Column Y: Mechanism for control of gene expression |\n| A. Riboswitch | i. Base-pairing with specific mRNAs and controlling their stability and translation. |\n| B. MicroRNA (miRNA) | ii. Change their conformation when bound to small molecules, usually metabolites. |\n| C. Small interfering RNAs (siRNAs) | iii. Complementary base pairing followed by RISC-mediated mRNA cleavage. |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
+      "optionText": [
+        "A-ii, B-i, C-iii",
+        "A-i, B-ii, C-iii",
+        "A-iii, B-i, C-ii",
+        "A-iii, B-ii, C-i"
+      ],
+      "options": [
+        "703140-local-1",
+        "703140-local-2",
+        "703140-local-3",
+        "703140-local-4"
+      ],
+      "sourceRegion": {
+        "page": 92,
+        "box": [
+          32.076,
+          128.711,
+          414.371,
+          421.087
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 93,
+      "id": "703104",
+      "part": "C",
+      "stem": "DELLA proteins are known to interact with phytochrome interacting factors (PIFs) and regulate genes involved in etiolation in Arabidopsis. Following are certain statements regarding the function of DELLAs under dark and light conditions:\nA. In dark, high level of gibberellic acid (GA) helps DELLAs to directly bind to PIFs.\nB. During light, the level of GA goes down and helps DELLA-PIF complex to bind to the promoters of the etiolation responsive genes.\nC. Binding of DELLA proteins to PIFs prevents the transcription of PIF- induced genes, leading to photomorphogenesis.\nD. Skotomorphogenesis is due to the degradation of DELLA proteins and binding of the Plfs to the etiolation responsive genes. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A and C",
+        "B and D",
+        "A and B",
+        "C and D"
+      ],
+      "options": [
+        "703104-local-1",
+        "703104-local-2",
+        "703104-local-3",
+        "703104-local-4"
+      ],
+      "sourceRegion": {
+        "page": 94,
+        "box": [
+          32.076,
+          64.637,
+          416.525,
+          322.552
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 94,
+      "id": "703077",
+      "part": "C",
+      "stem": "Protein phosphatase 2A (PP2A) is a critical regulator of Cdk1 substrates during the cell cycle. The B55 subunit of PP2A influences the substrate selectivity, localization, and regulation of the enzyme. Given below are a few statements about PP2A and its regulation during the M-phase of the cell cycle.\nA. PP2A-B55 activity is high during interphase but inhibited during early mitosis when M-Cdk activity rises.\nB. M-Cdk1 turns off PP2A-B55 via the phosphorylation of an intermediary protein kinase called Greatwall.\nC. M-Cdk1 turns on PP2A-B55 via the phosphorylation of an intermediary protein kinase called Greatwall.\nD. When anaphase is initiated and M-Cdk1 activity declines, PP2A-B55 promotes dephosphorylation of Cdk1 substrates Which one of the following combinations represents all the correct statements?",
+      "optionText": [
+        "A, B, and D",
+        "A, C, and D",
+        "C and D only",
+        "A and B only"
+      ],
+      "options": [
+        "703077-local-1",
+        "703077-local-2",
+        "703077-local-3",
+        "703077-local-4"
+      ],
+      "sourceRegion": {
+        "page": 95,
+        "box": [
+          32.076,
+          62.485,
+          421.91,
+          354.322
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 95,
+      "id": "703139",
+      "part": "C",
+      "stem": "The following statements refer to mechanisms that may confer resistance to antibiotics in bacteria.\nA. Enzymes that can break down the antibiotic.\nB. Efflux systems to pump out the antibiotic.\nC. CRISPR-mediated defence against the antibiotic.\nD. Antitoxins that can sequester the antibiotic. E. Cell wall modification. Which one of the following options represent the combination of all correct statements?",
+      "optionText": [
+        "A, Band E only",
+        "A, B and C only",
+        "A, B, C and D",
+        "A, B, C and E"
+      ],
+      "options": [
+        "703139-local-1",
+        "703139-local-2",
+        "703139-local-3",
+        "703139-local-4"
+      ],
+      "sourceRegion": {
+        "page": 96,
+        "box": [
+          32.076,
+          164.249,
+          399.295,
+          368.858
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 96,
+      "id": "703102",
+      "part": "C",
+      "stem": "The feedback control of the branched amino acid biosynthesis pathway in Arabidopsis is given below. The activity of Acetohydroxyacid Synthase (AHAS) enzyme is feedback inhibited by Leucine and Valine synergistically, whereas Isopropyl malate synthase (IPMS) enzyme activity is inhibited by Leucine only. Feedback resistant mutant lines of AHAS and IPMS genes are ahas2-1ᴰ and ipms1-1ᴰ, respectively.\n\n[[figure]]\n\nThe phenotype of these feedback resistant mutants was analyzed by growing them in the following Murashige and Skoog (MS) medium combinations.\nA. MS medium only\nB. MS medium supplemented with Leu only\nC. MS medium supplemented with Val + Leu\nD. MS medium supplemented with Val only\n\nWhich one of the following statements is correct?",
+      "optionText": [
+        "ahas2-1ᴰ will grow in (C) only, and ipms1-1ᴰ will grow in (B) only.",
+        "ahas2-1ᴰ will grow only in (D) and ipms1-1ᴰ will grow in both (A) and (B).",
+        "ahas2-1ᴰ will grow in both (A) and (C) and ipms1-1ᴰ will grow in both (A) and (B).",
+        "Both ahas2-1ᴰ and ipms1-1ᴰ mutants will grow in (A) only."
+      ],
+      "options": [
+        "703102-local-1",
+        "703102-local-2",
+        "703102-local-3",
+        "703102-local-4"
+      ],
+      "sourceRegion": {
+        "page": 97,
+        "box": [
+          32.076,
+          58.178,
+          420.833,
+          541.701
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Feedback regulation of branched-chain amino acid biosynthesis"
+    },
+    {
+      "n": 97,
+      "id": "703143",
+      "part": "C",
+      "stem": "Different leads used in electrocardiography (Column X) and the electrode placement and connections (Column Y) are listed below:\n\n| Column X: ECG leads | Column Y: Electrode placement and connections |\n| a. Standard limb lead I | i. Left leg positive; right arm negative |\n| b. Standard limb lead II | ii. Left leg positive; left arm negative |\n| c. Standard limb lead III | iii. Right arm positive; left arm and left leg connected together negative |\n| d. Augmented limb lead aVR | iv. Left arm positive; right arm negative |\n\nWhich one of the following options represents the correct match between Column X and Column Y?",
+      "optionText": [
+        "a-i, b-ii, c-iii, d-iv",
+        "a-ii, b-iii, c-iv, d-i",
+        "a-iii, b-iv, c-i, d-ii",
+        "a-iv, b-i, c-ii, d-iii"
+      ],
+      "options": [
+        "703143-local-1",
+        "703143-local-2",
+        "703143-local-3",
+        "703143-local-4"
+      ],
+      "sourceRegion": {
+        "page": 99,
+        "box": [
+          32.076,
+          58.177,
+          418.679,
+          369.398
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 98,
+      "id": "703113",
+      "part": "C",
+      "stem": "Given below are a few statements related to inheritance biology.\nA. Quantitative traits are characterized by discontinuous variations in the phenotype.\nB. Polygenic traits never show a normal distribution of phenotypic variability.\nC. Association mapping captures wider genetic diversity than biparental linkage mapping.\nD. Bulked segregant analysis can be used for mapping of monogenic qualitative traits. Which one of the following options represents a combination of all correct statements?",
+      "optionText": [
+        "A and C",
+        "B and D",
+        "A and B",
+        "C and D"
+      ],
+      "options": [
+        "703113-local-1",
+        "703113-local-2",
+        "703113-local-3",
+        "703113-local-4"
+      ],
+      "sourceRegion": {
+        "page": 100,
+        "box": [
+          32.076,
+          161.556,
+          415.987,
+          398.472
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 99,
+      "id": "703135",
+      "part": "C",
+      "stem": "The mutation rate refers to the frequency at which new mutations arise in the genome of an organism and is typically expressed as: Mutation rate=Number of observed mutations/Total number of opportunities for mutations Which one of the following factors will NOT influence the opportunities for mutations?",
+      "optionText": [
+        "Generation time",
+        "DNA repair efficiency and replication fidelity",
+        "Exposure to mutagens",
+        "Population size"
+      ],
+      "options": [
+        "703135-local-1",
+        "703135-local-2",
+        "703135-local-3",
+        "703135-local-4"
+      ],
+      "sourceRegion": {
+        "page": 102,
+        "box": [
+          32.076,
+          64.638,
+          413.295,
+          233.709
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 100,
+      "id": "703138",
+      "part": "C",
+      "stem": "Following statements were made for the production of cisgenic plants.\nA. In cisgenics, the donor sequence does not necessarily replace the native gene sequence but is added to the recipient species.\nB. Cisgenic plants might contain DNA sequences such as T-DNA borders from the plasmid vector.\nC. Insertion of a cisgene may result in a gene mutation at the site of insertion similar to that of transgenics.\nD. With regard to the species gene pool, cisgenesis does not alter the gene pool of the recipient species. E. Both cisgenesis and transgenesis can use the same DNA transformation methods to introduce the respective gene constructs into the recipient plants. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "B, C and E only",
+        "A and D only",
+        "A, C, D and E only",
+        "A, 8, C, D and E"
+      ],
+      "options": [
+        "703138-local-1",
+        "703138-local-2",
+        "703138-local-3",
+        "703138-local-4"
+      ],
+      "sourceRegion": {
+        "page": 103,
+        "box": [
+          32.076,
+          26.946,
+          414.91,
+          292.399
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 101,
+      "id": "703122",
+      "part": "C",
+      "stem": "The table below represents a list of geographical regions and avian fauna.\n\n| Geographical region | Avian fauna |\n| a. Western Himalayas | i. Rufous babbler |\n| b. Western Ghats | ii. Narcondam hornbill |\n| c. Peninsular India | iii. Red crossbill |\n| d. Andaman-Nicobar Archipelago | iv. Yellow-throated bulbul |\n\nWhich one of the following options represents the combination of all correct matches:",
+      "optionText": [
+        "a-ii, b-iv, c-iii, d-i",
+        "a-i, b-iii, c-ii, d-iv",
+        "a-ii, b-iii, c-iv, d-i",
+        "a-iii, b-i, c-iv, d-ii"
+      ],
+      "options": [
+        "703122-local-1",
+        "703122-local-2",
+        "703122-local-3",
+        "703122-local-4"
+      ],
+      "sourceRegion": {
+        "page": 104,
+        "box": [
+          32.076,
+          64.638,
+          419.756,
+          310.707
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 102,
+      "id": "703126",
+      "part": "C",
+      "stem": "Stable coexistence is possible in a classical two-species Lotka-Volterra competition model when",
+      "optionText": [
+        "intraspecific competition is stronger than interspecific competition.",
+        "intraspecific competition is weaker than interspecific competition.",
+        "inter- and intra-specific competitive effects are balanced.",
+        "interspecific effects are offset by demographic stochasticity."
+      ],
+      "options": [
+        "703126-local-1",
+        "703126-local-2",
+        "703126-local-3",
+        "703126-local-4"
+      ],
+      "sourceRegion": {
+        "page": 105,
+        "box": [
+          32.076,
+          64.638,
+          419.756,
+          158.865
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 103,
+      "id": "703087",
+      "part": "C",
+      "stem": "Eukaryotic transcription factors TF1 and TF2 bind to independent cis regulatory elements (Cis1 and Cis2, respectively) upstream of TATA box and positively regulate gene expression. Histone modifier 1 (HM1) binds to TF1 but not to TF2. In order to determine how genes are regulated by these three factors, an in vitro transcription and translation assay was set up. A packaged DNA containing region from Cis1 to Cis2, along with eukaryotic minimal promoter fused upstream of a luciferase gene, was purified. The luciferase activity, upon addition of a combination of TF1, TF2 and/or HM1, in presence of RNA polymerase and translation mix is plotted below.\n\n[[figure]]\n\nWhich one of the following models best represents the results above?",
+      "optionText": [
+        "TF2 activates luciferase expression independent of TF1 and HM1.",
+        "HM1 activates binding of either of TF1 or TF2 to their cognate Cis elements to activate luciferase expression.",
+        "TF1 binds to Cis1, recruits HM1 to modify DNA allowing TF2 to bind Cis2 to enhance luciferase expression.",
+        "TF2 binds to Cis2, recruits HM1 to modify DNA allowing TF1 to bind Cis1 to activate luciferase expression."
+      ],
+      "options": [
+        "703087-local-1",
+        "703087-local-2",
+        "703087-local-3",
+        "703087-local-4"
+      ],
+      "sourceRegion": {
+        "page": 106,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Luciferase activity bars with the TF1, TF2 and HM1 assay conditions below"
+    },
+    {
+      "n": 104,
+      "id": "703080",
+      "part": "C",
+      "stem": "A region of a eukaryotic chromosome is heavily transcribed by RNA polymerase II. Given below are a few properties of such a chromatin.\nA. DNase I hypersensitivity\nB. High CpG methylation\nC. Occupied by macroH2A\nD. High histone acetylation Choose the option that has all correct properties.",
+      "optionText": [
+        "A and C only",
+        "C and D only",
+        "A, B and D",
+        "A and D only"
+      ],
+      "options": [
+        "703080-local-1",
+        "703080-local-2",
+        "703080-local-3",
+        "703080-local-4"
+      ],
+      "sourceRegion": {
+        "page": 108,
+        "box": [
+          32.076,
+          64.636,
+          419.756,
+          249.861
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 105,
+      "id": "703132",
+      "part": "C",
+      "stem": "The following graphs represent the effect of two environmental conditions (E1 and E2) resulting in two optimal phenotypes (OE1 and OE2) for their respective environmental conditions.\n\n[[figure]]\n\nWhich one of the options represents phenotypic plasticity?",
+      "optionText": [
+        "A only",
+        "B only",
+        "B and C",
+        "A and B"
+      ],
+      "options": [
+        "703132-local-1",
+        "703132-local-2",
+        "703132-local-3",
+        "703132-local-4"
+      ],
+      "sourceRegion": {
+        "page": 109,
+        "box": [
+          32.076,
+          26.948,
+          410.064,
+          319.861
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Three phenotype response graphs across environmental conditions"
+    },
+    {
+      "n": 106,
+      "id": "703131",
+      "part": "C",
+      "stem": "The phylogenetic tree given below shows single nucleotide polymorphisms observed among four individuals of the scorpion species Deccanometrus bengalensis.\n\n[[figure]]\n\nSelect the option that represents the correct combination of ancestral nucleotides at nodes X, Y and Z using the principle of parsimony.",
+      "optionText": [
+        "Y : A, X : A, Z : A",
+        "Y : A, X : A or T, Z : A or T",
+        "Y : A, X : A, Z : A or T",
+        "Y : A or T, X : A or T, Z : A or T"
+      ],
+      "options": [
+        "703131-local-1",
+        "703131-local-2",
+        "703131-local-3",
+        "703131-local-4"
+      ],
+      "sourceRegion": {
+        "page": 110,
+        "box": [
+          32.076,
+          64.639,
+          421.371,
+          331.707
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Scorpion phylogenetic tree with ancestral nodes"
+    },
+    {
+      "n": 107,
+      "id": "703116",
+      "part": "C",
+      "stem": "The figure summarizes the observation following a cross between two haploid strains of Neurospora crassa having alleles A and a, respectively.\n\n[[figure]]\n\nThe following statements were made:\nA. In 'I', segregation of alleles occurred in Anaphase II.\nB. Crossing over between the centromere and the gene occurred in 20% of the meiocytes.\nC. With reference to the two non-recombinant parental chromosomes, there are 6 different ways by which they can orient themselves at the equatorial plate.\nD. The gene is 20 cM away from the centromere. Which one of the following options represents a combination of all correct statements?",
+      "optionText": [
+        "A and B only",
+        "B and C only",
+        "C and D only",
+        "B, C and D"
+      ],
+      "options": [
+        "703116-local-1",
+        "703116-local-2",
+        "703116-local-3",
+        "703116-local-4"
+      ],
+      "sourceRegion": {
+        "page": 111,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Ascus counts and six octad segregation patterns"
+    },
+    {
+      "n": 108,
+      "id": "703098",
+      "part": "C",
+      "stem": "The following experimental manipulations were carried out with Xenopus embryo.\nManipulation X: Exposure to ultra violet radiation leading to the failure of cortical rotation.\nManipulation Y: Gastrulae treated with lithium chloride, an agonist of canonical Wnt signaling. The following statements were made with respect to the above manipulations and genes involved in setting up dorso-ventral polarity in amphibians.\nA. The phenotype obtained due to manipulation X can be rescued by injection of noggin in 1-cell embryo\nB. Chordin mRNA will be enriched in embryos of manipulation X as compared to those of manipulation Y\nC. Injection of cDNA for chordin into ventral blastomeres leads to the induction of a secondary axis.\nD. Experimentally depleting ~-catenin transcripts in 1-cell embryo by antisense oligonucleotides leads to phenotype similar to that obtained from manipulation X. Which one of the following options represents all correct statements?",
+      "optionText": [
+        "A, CandD",
+        "B, C and D",
+        "A and B only",
+        "B and C only"
+      ],
+      "options": [
+        "703098-local-1",
+        "703098-local-2",
+        "703098-local-3",
+        "703098-local-4"
+      ],
+      "sourceRegion": {
+        "page": 113,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 109,
+      "id": "703081",
+      "part": "C",
+      "stem": "To test the lever-arm model of myosin movement, an investigator utilizes recombinant DNA technology to attach myosin head to various length of neck domains. In the schematics shown below (1-4), the y-axis represents the velocity of myosin in µm/sec on the actin filament, and the x-axis shows the recombinant myosins (a-d; shown on the left) that were utilized to calculate the velocity. Considering that all the appropriate conditions were applied to estimate the velocity of recombinant myosin, choose the graph that correctly represents the velocity of recombinant myosin.\n\n[[figure]]",
+      "optionText": [
+        "Myosin velocity graph 1",
+        "Myosin velocity graph 2",
+        "Myosin velocity graph 3",
+        "Myosin velocity graph 4"
+      ],
+      "options": [
+        "703081-local-1",
+        "703081-local-2",
+        "703081-local-3",
+        "703081-local-4"
+      ],
+      "sourceRegion": {
+        "page": 115,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Four original recombinant myosin structures, labelled a–d",
+      "optionFiguresRequired": true
+    },
+    {
+      "n": 110,
+      "id": "703076",
+      "part": "C",
+      "stem": "The surface electrostatic potential map of an 18 kDa protein is shown below. Shades of blue and red on the surface denote positively and negatively charged surfaces, respectively.\n\n[[figure]]\n\nWhich one of the options represents the most likely natural substrate/s for the protein?",
+      "optionText": [
+        "Fatty acids and cellulose",
+        "DNA and RNA",
+        "DNA and cellulose",
+        "Only cellulose"
+      ],
+      "options": [
+        "703076-local-1",
+        "703076-local-2",
+        "703076-local-3",
+        "703076-local-4"
+      ],
+      "sourceRegion": {
+        "page": 117,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Electrostatic potential map of the protein surface"
+    },
+    {
+      "n": 111,
+      "id": "703117",
+      "part": "C",
+      "stem": "Five different strains of Salmonella (1, 2, 3, 4, 5) which can utilize lactose (Lac⁺) as the sole carbon source but cannot synthesize arginine (Arg⁻) are mixed with five other strains (6,7,8,9,10) that cannot utilize lactose (Lac⁻) and can make arginine (Arg⁺). These strains are mixed in all possible combinations and plated on appropriate plates to get Lac⁺ Arg⁺ recombinants. The following results were obtained, where H represents 'high numbers of recombinants', L refers to 'low numbers of recombinants' and 0 represents 'no recombinants'.\n\n| Strain No. | 1 | 2 | 3 | 4 | 5 |\n| 6 | H | 0 | 0 | H | L |\n| 7 | H | 0 | 0 | H | L |\n| 8 | 0 | H | H | 0 | 0 |\n| 9 | 0 | L | L | 0 | 0 |\n| 10 | 0 | H | H | 0 | 0 |\n\nOn the basis of these results, the sex type (either Hfr, F⁺ or F⁻) to each of these strains was assigned.\nA. Strains 2,3,6,7 are F⁻\nB. Strains 2,3,5,6,7,9 are F⁻\nC. Strains 1,4,8,10 are F⁺\nD. Strains 1,4,8, 10 are Hfr Which one of the following options represents a combination of all correct statements?",
+      "optionText": [
+        "A and C",
+        "A and D",
+        "B and C",
+        "B and D"
+      ],
+      "options": [
+        "703117-local-1",
+        "703117-local-2",
+        "703117-local-3",
+        "703117-local-4"
+      ],
+      "sourceRegion": {
+        "page": 119,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 112,
+      "id": "703133",
+      "part": "C",
+      "stem": "Consider a species of group-living bird in which individuals produce alarm calls to alert group members of the presence of a predator. The alarm call confers fitness benefits to the caller as it helps group members (composed of genetic relatives) escape the predator. However, alarm calling also makes the caller more conspicuous to the predator. Individuals of this species in a population have four phenotypes for the loudness of alarm calls they produce in the order P < Q < R < S. The graph below gives the cost and benefit functions for alarm calling behaviour for the four phenotypes. ---- Cost -- Benefit I -·,,. I -- I --- s p Q R Phenotypes Which one of the following phenotype frequencies represents the correct outcome of natural selection?",
+      "optionText": [
+        "Phenotype frequency: P = Q = R < S",
+        "Phenotype frequency: S > R > Q > P",
+        "Phenotype frequency: Q > (P = R) > S",
+        "Phenotype frequency: Q > P = R = S"
+      ],
+      "options": [
+        "703133-local-1",
+        "703133-local-2",
+        "703133-local-3",
+        "703133-local-4"
+      ],
+      "sourceRegion": {
+        "page": 121,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 113,
+      "id": "703072",
+      "part": "C",
+      "stem": "A tree grows at 0.5 meter per day under optimal tropical conditions. Assuming the stem consists entirely of cellulose fibers, how many D-glucose residues must be added per second to reach the above growth rate? The length of D-glucose in cellulose is about 0.45 nm.",
+      "optionText": [
+        "1200-1300 residues",
+        "12800-12900 residues",
+        "120800-120900 residues",
+        "2800-2900 residues"
+      ],
+      "options": [
+        "703072-local-1",
+        "703072-local-2",
+        "703072-local-3",
+        "703072-local-4"
+      ],
+      "sourceRegion": {
+        "page": 122,
+        "box": [
+          32.076,
+          642.387,
+          403.064,
+          754.383
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 114,
+      "id": "703095",
+      "part": "C",
+      "stem": "Wild-type Drosophila have a pair of wings on one segment and a pair of halteres on the adjacent posterior segment. Wild type four-winged insects like dragonflies do not have halteres. Ultrabithorax (Ubx) is a homeobox gene. Ubx mutants of Drosophila have two pairs of wings and no halteres. In relation to Ubx function, the two-winged and four-winged insect species differ based on",
+      "optionText": [
+        "Ubx expression levels in segments that give rise to wings/halteres.",
+        "Ubx regulation at different developmental times in segments that give rise to wings/halteres.",
+        "targets of Ubx in segments that give rise to wings/halteres.",
+        "Ubx copy number and paralog evolution."
+      ],
+      "options": [
+        "703095-local-1",
+        "703095-local-2",
+        "703095-local-3",
+        "703095-local-4"
+      ],
+      "sourceRegion": {
+        "page": 123,
+        "box": [
+          32.076,
+          473.854,
+          419.217,
+          619.234
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 115,
+      "id": "703119",
+      "part": "C",
+      "stem": "The following statements describe possible nomenclature rules for plants and animals.\nA. A plant and an animal cannot bear the same binomial latin name.\nB. The valid name of a taxon is the oldest available name that has been applied to it and which is validly published.\nC. A species may not be removed from a genus once described.\nD. Only a single specimen 'holotype' acts as the primary \"name bearer\" for any species. Select the option that contains all accepted statements about nomenclature rules.",
+      "optionText": [
+        "A and B",
+        "B and D",
+        "C and D",
+        "A and C"
+      ],
+      "options": [
+        "703119-local-1",
+        "703119-local-2",
+        "703119-local-3",
+        "703119-local-4"
+      ],
+      "sourceRegion": {
+        "page": 125,
+        "box": [
+          32.076,
+          64.641,
+          406.295,
+          283.249
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 116,
+      "id": "703114",
+      "part": "C",
+      "stem": "A cross was made between wild type female Drosophila melanogaster and mutant males which are yellow bodied (y) and crossveinless (cv). The two genes are present on the X-chromosome. The F₁ progeny was sib-mated and the observation of F₂ progeny is tabulated below.\n\n| Phenotype | No. of male progeny | No. of female progeny |\n| wild type | 45 | 100 |\n| yellow body and crossveinless | 40 | 0 |\n| yellow body | 6 | 0 |\n| crossveinless | 9 | 0 |\n\nTotal no. of progeny analyzed= 200 With regard to the above analysis, which one of the following statements is correct?",
+      "optionText": [
+        "The genetic distance between the two genes is 7.5 cM.",
+        "If the mapping was done with a 3rd marker which lies between y and cv, the genetic distance is likely to increase, but never decrease.",
+        "If a larger progeny size was analyzed, more double crossovers will be identified leading to decrease in the genetic distance.",
+        "If a reciprocal parental cross was carried out, no recombinants would be observed in the F₂ progeny as there is no crossing over in D. melanogaster males."
+      ],
+      "options": [
+        "703114-local-1",
+        "703114-local-2",
+        "703114-local-3",
+        "703114-local-4"
+      ],
+      "sourceRegion": {
+        "page": 126,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 117,
+      "id": "703144",
+      "part": "C",
+      "stem": "Results of immunoprecipitation (IP) of HA-Yfg are shown below.\n\n[[figure]]\n\nGiven below are options of controls that could be used to confirm that F₁β actually associates with HA-Yfg.\nA. Include a lane where α-HA is not added but Protein A-Sepharose is added\nB. Include a lane where neither α-HA nor Protein A-Sepharose are added\nC. Include a lane where α-HA is added but Protein A-Sepharose is not added\nD. Include a lane where α-Myc is added instead of α-HA before addition of Protein A-Sepharose. Which one of the following options represent(s) the most appropriate control(s)?",
+      "optionText": [
+        "A only",
+        "A and B",
+        "A and D",
+        "C and D"
+      ],
+      "options": [
+        "703144-local-1",
+        "703144-local-2",
+        "703144-local-3",
+        "703144-local-4"
+      ],
+      "sourceRegion": {
+        "page": 128,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Immunoprecipitation blot showing HA-Yfg"
+    },
+    {
+      "n": 118,
+      "id": "703115",
+      "part": "C",
+      "stem": "Mutants of bacteriophage that carry deletions can be used to rapidly locate mutational sites of newly obtained mutants. The mapping is based on whether wild type recombinants can be recovered when the deletion mutant and the novel mutant are brought together. Four independent deletions (1 to 4) of a region were used to map 4 novel mutations (A to D). The deletions (starting from a fixed site) are shown below (the lines denote the region of deletion):\n\n[[figure]]\n\nThe results of mapping are summarized in the table, where '+' denotes the recovery of wild type recombinants and '- ' the inability to do so.\n\n| Deletion | A | B | C | D |\n| 1 | − | + | + | + |\n| 2 | − | + | + | − |\n| 3 | − | − | + | − |\n| 4 | − | − | − | − |\n\nFurther it was observed\n• that out of the 4 novel mutants no revertant was observed for mutant A\n• mutant B and C do not complement each other The following conclusions were made:\nA. Mutation A lies within the region of deletion 1.\nB. Mutations can be ordered as A-D-B-C.\nC. Mutant A could be a deletion.\nD. Mutants B and C are located on 2 independent cistrons. Which one of the following options represents a combination of all correct statements?",
+      "optionText": [
+        "A, B and C",
+        "B, C and D",
+        "A, C and D",
+        "A and B only"
+      ],
+      "options": [
+        "703115-local-1",
+        "703115-local-2",
+        "703115-local-3",
+        "703115-local-4"
+      ],
+      "sourceRegion": {
+        "page": 130,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Four original deletion intervals used in the mapping experiment"
+    },
+    {
+      "n": 119,
+      "id": "703128",
+      "part": "C",
+      "stem": "In a population with density-dependent effects on births and deaths due to intraspecific competition, the net recruitment curve is dome-shaped because",
+      "optionText": [
+        "density-dependence is lowest at intermediate density.",
+        "of undercompensating density-dependence and population size at intermediate density.",
+        "death rates are lowest at low density.",
+        "mortality rates are density-independent at intermediate density."
+      ],
+      "options": [
+        "703128-local-1",
+        "703128-local-2",
+        "703128-local-3",
+        "703128-local-4"
+      ],
+      "sourceRegion": {
+        "page": 132,
+        "box": [
+          32.076,
+          151.327,
+          400.91,
+          259.015
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 120,
+      "id": "703141",
+      "part": "C",
+      "stem": "A researcher wants to stitch two fragments of DNA, \"A\" and \"B\" (shown in the figure below), using PCR. She uses primer pairs \"a\" and \"b\" to amplify DNA \"A\". Thereafter, she mixes equal concentrations of PCR amplified \"A\" and DNA \"B\" to set up a PCR using primers \" a' \" and \"c\".\n\n[[figure]]\n\nThe plus strand sequences of the two DNA fragments are given below (\".... \" stands for any of the four nucleotides):\n\nA: 5'-AGAGAGAGAGAGAGAG.................. GAGAGAGAGAGAGAGAGAGAG - 3'\nB: 5'-AGCTTGCATGCCTGCAGGTCGACT........................... TAGACGATGA- 3'\n\nWhich one of the following options represents the correct sequence of primer \"b\"?",
+      "optionText": [
+        "5'-CTCTCTCTCTCTCTCTCTTCGAACGTACGGACGTCCAGCTGA-3'",
+        "5'-AGTCGACCTGCAGGCATGCAAGCTTCTCTCTCTCTCTCTC-3'",
+        "5'-AGCTTGCATGCCTGCAGGTCGACTCTCTCTCTCTCTCTCTC-3'",
+        "5'-AGTCGACCTGCAGGCATGCAAGCTGAGAGAGAGAGAGAG-3'"
+      ],
+      "options": [
+        "703141-local-1",
+        "703141-local-2",
+        "703141-local-3",
+        "703141-local-4"
+      ],
+      "sourceRegion": {
+        "page": 133,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Original schematic of fragments A and B and primer positions"
+    },
+    {
+      "n": 121,
+      "id": "703137",
+      "part": "C",
+      "stem": "Following statements have been made about vaccines.\nA. Covaxin is a killed cell vaccine and Corbevax is a subunit vaccine.\nB. Oral polio vaccine is given as a live attenuated vaccine to adults and as a killed vaccine to children.\nC. Third generation vaccines against smallpox are based on attenuated Vaccinia virus.\nD. MMR vaccine is given to children to protect them against diphtheria. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A and B only",
+        "A and C only",
+        "A, B, C and D",
+        "B and D only"
+      ],
+      "options": [
+        "703137-local-1",
+        "703137-local-2",
+        "703137-local-3",
+        "703137-local-4"
+      ],
+      "sourceRegion": {
+        "page": 135,
+        "box": [
+          32.076,
+          64.64,
+          412.218,
+          276.249
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 122,
+      "id": "703108",
+      "part": "C",
+      "stem": "Different segments of the renal tubule (Column X) and the sodium transporter in the apical membrane of tubular cells (Column Y) are listed below:\n\n| Column X: Renal tubular segment | Column Y: Apical transporter |\n| a. Proximal tubule | i. Na⁺ channel (ENaC) |\n| b. Collecting duct | ii. Na⁺–K⁺–2Cl⁻ cotransporter |\n| c. Thick ascending limb | iii. Na⁺–Cl⁻ cotransporter |\n| d. Distal convoluted tubule | iv. Na⁺–amino acid cotransporter |\n\nWhich one of the following options represents the correct match between Column X and Column Y?",
+      "optionText": [
+        "a-i, b-ii, c-iii, d-iv",
+        "a-ii, b-iii, c-iv, d-i",
+        "a-iii, b-iv, c-i, d-ii",
+        "a-iv, b-i, c-ii, d-iii"
+      ],
+      "options": [
+        "703108-local-1",
+        "703108-local-2",
+        "703108-local-3",
+        "703108-local-4"
+      ],
+      "sourceRegion": {
+        "page": 136,
+        "box": [
+          32.076,
+          64.639,
+          408.449,
+          287.016
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 123,
+      "id": "703079",
+      "part": "C",
+      "stem": "Isolated mitochondria were either treated with protease or first briefly incubated in hypotonic solution prior to treatment with protease. The reaction was stopped and samples were probed for presence of Mtg2, Porin (at the outer membrane), Cyt c (in the inter-membrane space) and KDH (in the matrix) using western blot analyses.\n\n[[figure]]\n\nBased on the gels above, Mtg2 is localized",
+      "optionText": [
+        "in the outer membrane facing the cytosol.",
+        "in the inter membrane space.",
+        "in the matrix.",
+        "traversing the inner and outer membrane."
+      ],
+      "options": [
+        "703079-local-1",
+        "703079-local-2",
+        "703079-local-3",
+        "703079-local-4"
+      ],
+      "sourceRegion": {
+        "page": 137,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Western blots for the protease protection experiment on mitochondria"
+    },
+    {
+      "n": 124,
+      "id": "703093",
+      "part": "C",
+      "stem": "A cancer cell line obtained from a rat glioma tumour was stained with the nuclear dye Hoechst 33342 and sorted using FACS. About 0.4% of the population stained lightly (LSP), distinct from the densely stained population of cells (DSP). Equal number of cells from these two populations were subcutaneously implanted into a suitable animal model to develop tumours. Following statements are made from this experiment:\nA. The LSP cells will give rise to tumours.\nB. The DSP cells will give rise to tumours.\nC. The LSP cells can give rise to LSP and DSP cells.\nD. The DSP cells can give rise to LSP and DSP cells. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A and D",
+        "A and C",
+        "B and C",
+        "B and D"
+      ],
+      "options": [
+        "703093-local-1",
+        "703093-local-2",
+        "703093-local-3",
+        "703093-local-4"
+      ],
+      "sourceRegion": {
+        "page": 138,
+        "box": [
+          32.076,
+          161.556,
+          418.679,
+          400.086
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 125,
+      "id": "703089",
+      "part": "C",
+      "stem": "Plants perceive effector molecules of a pathogen and mount a series of events that lead to the activation of a defense response. Following statements are made with respect to events that occur within a few minutes of the effector perception.\nA. Transient change in the ion permeability of the plasma membrane.\nB. Efflux of K+ and c1- ions from the cell.\nC. Influx of ca2+ and H+ ions into the cell.\nD. Influx of K+ and c1- ions into the cell and efflux of ca2+ and H+ ions from the cell. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A, B and C",
+        "A and D only",
+        "Band Conly",
+        "A, B and D"
+      ],
+      "options": [
+        "703089-local-1",
+        "703089-local-2",
+        "703089-local-3",
+        "703089-local-4"
+      ],
+      "sourceRegion": {
+        "page": 140,
+        "box": [
+          32.076,
+          64.636,
+          412.756,
+          301.551
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 126,
+      "id": "703096",
+      "part": "C",
+      "stem": "The following statements summarize metamorphosis and regeneration.\nA. Many changes during amphibian metamorphosis are regionally specific. Although the tail epidermis never dies, the head epidermis does.\nB. In neoteny, the juvenile form is slowed down, while the gonads and germ cells mature at their normal rate.\nC. In epimorphosis, tissues never dedifferentiate into a blastema, divide, or re-differentiate into the new structure.\nD. In the regenerating salamander limb, the epidermis forms an apical ectodermal cap. The cells beneath it dedifferentiates to form a blastema. E. In hydras, there appear to be head activation gradients, head inhibition gradients, foot activation gradients, and foot inhibition gradients. Which one of the following options has the correct combination of statements that will lead to normal developmental outcome in organisms?",
+      "optionText": [
+        "A, CandD",
+        "B and D",
+        "A and E",
+        "B and C"
+      ],
+      "options": [
+        "703096-local-1",
+        "703096-local-2",
+        "703096-local-3",
+        "703096-local-4"
+      ],
+      "sourceRegion": {
+        "page": 141,
+        "box": [
+          32.076,
+          26.947,
+          407.372,
+          341.937
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 127,
+      "id": "703125",
+      "part": "C",
+      "stem": "The lines (A to D) in the graphs represent trait relationships that capture the allocations of different tree species to their present reproduction versus present growth, and their offspring number versus offspring size.\n\n[[figure]]\n\nAn isolated patch of forest land with nutrient-rich soils was recently cleared for timber. Which one of the options represents the correct combination of trait relationships that are most likely in the tree species that will invade and thrive in the early stages of secondary succession?",
+      "optionText": [
+        "A and D",
+        "B and D",
+        "A and C",
+        "B and C"
+      ],
+      "options": [
+        "703125-local-1",
+        "703125-local-2",
+        "703125-local-3",
+        "703125-local-4"
+      ],
+      "sourceRegion": {
+        "page": 142,
+        "box": [
+          32.076,
+          115.788,
+          421.91,
+          477.623
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Graphs of reproductive allocation and offspring number–size trade-offs"
+    },
+    {
+      "n": 128,
+      "id": "703124",
+      "part": "C",
+      "stem": "In the table given below, match the national parks with the mountain range in India where they are located.\n\n| National parks | Mountain range |\n| P. Silent Valley | i. Western Ghats |\n| Q. Neora Valley | ii. Eastern Himalayas |\n| R. Valley of Flowers | iii. Western Himalayas |\n| S. Pin Valley | |\n\nWhich one of the following options represents all correct combinations?",
+      "optionText": [
+        "P - i; Q - ii; R - iii; S - iii",
+        "P - ii; Q - iii; R - i; S - ii",
+        "P - ii; Q - iii; R - iii; S - i",
+        "P - iii; Q - i; R - ii; S - i"
+      ],
+      "options": [
+        "703124-local-1",
+        "703124-local-2",
+        "703124-local-3",
+        "703124-local-4"
+      ],
+      "sourceRegion": {
+        "page": 144,
+        "box": [
+          32.076,
+          64.637,
+          404.141,
+          302.63
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 129,
+      "id": "703127",
+      "part": "C",
+      "stem": "The exponential growth equation dN/dt expresses the rate of population growth as the per capita rate of increase, r times population size N. This exponential model of population growth can be modified to produce a model in which population growth is sigmoidal by adding an element that slows growth, as population size approaches carrying capacity, K. If the per capita rate of increase rₘₐₓ is the maximum per capita rate of increase, then select the correct option for the logistic equation for population growth.",
+      "optionText": [
+        "dN/dt = rₘₐₓ (K − N)/K",
+        "dN/dt = rₘₐₓ N(K − N)/K",
+        "dN/dt = rₘₐₓ N/K",
+        "dN/dt = rₘₐₓ K/N"
+      ],
+      "options": [
+        "703127-local-1",
+        "703127-local-2",
+        "703127-local-3",
+        "703127-local-4"
+      ],
+      "sourceRegion": {
+        "page": 145,
+        "box": [
+          32.076,
+          64.64,
+          419.217,
+          298.863
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 130,
+      "id": "703130",
+      "part": "C",
+      "stem": "In a quadrat sample for tree species in a plantation, 20 species were found in almost equal abundance. The Shannon's index of diversity is approximately",
+      "optionText": [
+        "2.0",
+        "3.0",
+        "0.5",
+        "1.0"
+      ],
+      "options": [
+        "703130-local-1",
+        "703130-local-2",
+        "703130-local-3",
+        "703130-local-4"
+      ],
+      "sourceRegion": {
+        "page": 146,
+        "box": [
+          32.076,
+          64.639,
+          405.756,
+          156.713
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 131,
+      "id": "703101",
+      "part": "C",
+      "stem": "Following are certain statements regarding NADP-malic enzyme type of C₄ photosynthesis:\nA. Malate synthesized from oxaloacetate in mesophyll cells is transported to bundle sheath cells.\nB. Pyruvate formed in the bundle sheath cells is transported to mesophyll cells.\nC. Aspartate synthesized from oxaloacetate in mesophyll cells is transported to the bundle sheath cells and again gets converted into oxaloacetate.\nD. Alanine aminotransferase converts pyruvate into alanine in the bundle sheath cells. E. Oxaloacetate is converted into aspartate, by aspartate aminotransferase in the mesophyll cell. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A and B only",
+        "B, C and E",
+        "B and D only",
+        "A, D and E"
+      ],
+      "options": [
+        "703101-local-1",
+        "703101-local-2",
+        "703101-local-3",
+        "703101-local-4"
+      ],
+      "sourceRegion": {
+        "page": 146,
+        "box": [
+          32.076,
+          399.551,
+          414.371,
+          665.543
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 132,
+      "id": "703092",
+      "part": "C",
+      "stem": "The following statements are made regarding formulation of the advanced candidate antimalaria vaccine RTS,S.\nA. It contains heat-killed Plasmodium falciparum sporozoites and Hepatitis B surface antigen.\nB. It contains formalin-inactivated P/asmodium fa/ciparum sporozoites and attenuated poliovirus.\nC. It contains a fusion protein between P/asmodium fa/ciparum CSP C- terminal region and Hepatitis B surface antigen.\nD. It contains a fusion protein between Plasmodium falciparum Merozoite- surface protein and CSP. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A, B and D",
+        "B only",
+        "A and D only",
+        "Conly"
+      ],
+      "options": [
+        "703092-local-1",
+        "703092-local-2",
+        "703092-local-3",
+        "703092-local-4"
+      ],
+      "sourceRegion": {
+        "page": 147,
+        "box": [
+          32.076,
+          492.162,
+          420.833,
+          719.924
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 133,
+      "id": "703109",
+      "part": "C",
+      "stem": "In hot environment, some changes occur in the human body to improve heat tolerance, which is called heat acclimatization. The following suggested statements describe the physiological adjustments during heat acclimatization:\nA. Vasoconstriction starts in skin at a lower body temperature.\nB. Salt concentration in sweat is increased.\nC. The sweat secretion over the skin is more effectively distributed for optimum use of the effective surface area for evaporative cooling.\nD. The sweat glands maintain high output for longer periods. E. The threshold for start of sweating is increased. Which one of the following options represents the combination of the correct statements?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "C and D",
+        "D and E"
+      ],
+      "options": [
+        "703109-local-1",
+        "703109-local-2",
+        "703109-local-3",
+        "703109-local-4"
+      ],
+      "sourceRegion": {
+        "page": 149,
+        "box": [
+          32.076,
+          64.635,
+          417.064,
+          303.705
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 134,
+      "id": "703086",
+      "part": "C",
+      "stem": "Following are a few statements made regarding the lac operon.\nA. The LacZ, LacY and LacA are encoded by a single transcript.\nB. The three proteins are translated as a single precursor and then processed.\nC. In the presence of glucose, lactose can upregulate the operon.\nD. Isopropyl thio β-D-galactoside (IPTG) is a gratuitous inducer. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A, B and D",
+        "A, B and C",
+        "B, C and D",
+        "A and D only"
+      ],
+      "options": [
+        "703086-local-1",
+        "703086-local-2",
+        "703086-local-3",
+        "703086-local-4"
+      ],
+      "sourceRegion": {
+        "page": 150,
+        "box": [
+          32.076,
+          64.637,
+          396.064,
+          256.323
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 135,
+      "id": "703129",
+      "part": "C",
+      "stem": "In the figure below, which of the curves that relate current reproductive effort with future reproductive value are likely to favor semelparous reproduction?\n\n[[figure]]",
+      "optionText": [
+        "Curves A and C",
+        "Curves A and B",
+        "Curves B and D",
+        "Curves C and D"
+      ],
+      "options": [
+        "703129-local-1",
+        "703129-local-2",
+        "703129-local-3",
+        "703129-local-4"
+      ],
+      "sourceRegion": {
+        "page": 151,
+        "box": [
+          32.076,
+          64.637,
+          403.064,
+          329.013
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Curves relating present reproductive effort to future reproductive value"
+    },
+    {
+      "n": 136,
+      "id": "703112",
+      "part": "C",
+      "stem": "Certain statements are made below about hemoglobin.\nA. HbA₁c has glucose attached to the terminal valine in each β chain.\nB. NADH-methemoglobin reductase system in RBC converts methemoglobin to hemoglobin.\nC. O₂ binds to the Fe²⁺ in the heme moiety of hemoglobin to form oxyhemoglobin.\nD. The affinity of hemoglobin for O₂ is much higher than that of its affinity for carbon monoxide. Which one of the following options represents combination of all correct statements?",
+      "optionText": [
+        "A and B",
+        "C and D",
+        "A and C",
+        "B and D"
+      ],
+      "options": [
+        "703112-local-1",
+        "703112-local-2",
+        "703112-local-3",
+        "703112-local-4"
+      ],
+      "sourceRegion": {
+        "page": 152,
+        "box": [
+          32.076,
+          64.638,
+          419.217,
+          282.708
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 137,
+      "id": "703082",
+      "part": "C",
+      "stem": "Match the major cell cycle regulatory proteins in Column (X) and their typical function in Column (Y)\n\n| Column X: Cell-cycle regulatory proteins | Column Y: Typical function |\n| A. Wee1 | (i) Suppresses G₁/S-Cdk and S-Cdk activities after DNA damage |\n| B. p27 | (ii) Phosphorylates inhibitory sites in Cdk |\n| C. p21 | (iii) Activates APC/C in late mitosis and early G₁ phase |\n| D. Cdh1 | (iv) Suppresses G₁/S-Cdk and S-Cdk activities in G₁ phase |\n\nWhich one of the following options represents the correct match between column X and column Y?",
+      "optionText": [
+        "A-(ii), B-(iv), C-(i), D-(iii)",
+        "A-(ii), B-(i), C-(iv), D-(iii)",
+        "A-(iii), B-(iv), C-(i), D-(ii)",
+        "A-(iii), B-(i), C-(iv), D-(ii)"
+      ],
+      "options": [
+        "703082-local-1",
+        "703082-local-2",
+        "703082-local-3",
+        "703082-local-4"
+      ],
+      "sourceRegion": {
+        "page": 153,
+        "box": [
+          32.076,
+          64.635,
+          424.063,
+          329.011
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 138,
+      "id": "703142",
+      "part": "C",
+      "stem": "Given below is a PONDR (Predictor of Natural Disordered Regions) score-plot versus the protein sequence.\n\n[[figure]]\n\nBased on the above figure, which one of the following statements is correct?",
+      "optionText": [
+        "The protein has a folded domain in the middle with N- and C-terminal Flexible tails.",
+        "The protein is overall globular with almost no flexible linkers.",
+        "Both the N- and C-terminal regions are unstructured.",
+        "The protein contains multiple domains connected by flexible linkers."
+      ],
+      "options": [
+        "703142-local-1",
+        "703142-local-2",
+        "703142-local-3",
+        "703142-local-4"
+      ],
+      "sourceRegion": {
+        "page": 154,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "PONDR score plot across protein residues"
+    },
+    {
+      "n": 139,
+      "id": "703105",
+      "part": "C",
+      "stem": "The steady state level of a plant metabolite 'M' is determined by the complex interplay of its biosynthesis, catabolism and transport processes from the source to the sink organ. A researcher tested following molecular and genetic strategies for engineering the metabolite 'M' in the native host plant.\nA. Increasing catalytic efficiency of its rate-limiting biosynthetic enzyme in the source organ.\nB. Increasing catalytic efficiency of the catabolic enzymes in the source organ.\nC. Generating knock-out of the transporter protein in the source organ.\nD. Repression of the catabolic enzymes in the sink organ. Which of the above-mentioned strategies will provide a higher accumulation of the target metabolite 'M' in the sink organ?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "C and D",
+        "A and D"
+      ],
+      "options": [
+        "703105-local-1",
+        "703105-local-2",
+        "703105-local-3",
+        "703105-local-4"
+      ],
+      "sourceRegion": {
+        "page": 156,
+        "box": [
+          32.076,
+          64.641,
+          418.141,
+          292.403
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 140,
+      "id": "703103",
+      "part": "C",
+      "stem": "Given below is the list of F-box proteins of the SCF ubiquitin E3 ligase complex (Column X) and their associated regulatory proteins of phytohormone pathways (Column Y).\n\n| Column X | Column Y |\n| A. TIR1 | i. Degradation of JAZ repressor protein |\n| B. COI1 | ii. Targets the transcription activator EIN3 for degradation |\n| C. SLY1 | iii. Degradation of AUX/IAA repressor protein |\n| D. EBF1 | iv. Degradation of GID1-bound DELLA repressor |\n\nWhich of the following combinations represents the correct match between Column X and Column Y?",
+      "optionText": [
+        "A-i, B-iii, C-ii, D-iv",
+        "A-iii, B-iv, C-i, D-ii",
+        "A-iv, B-i, C-ii, D-iii",
+        "A-iii, B-i, C-iv, D-ii"
+      ],
+      "options": [
+        "703103-local-1",
+        "703103-local-2",
+        "703103-local-3",
+        "703103-local-4"
+      ],
+      "sourceRegion": {
+        "page": 157,
+        "box": [
+          32.076,
+          64.637,
+          417.602,
+          301.014
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 141,
+      "id": "703071",
+      "part": "C",
+      "stem": "A decapeptide composed of MFTGPYCPRW was dissolved in 20 mM HEPES (pH 7.0), 50 mM NaCl, 50 mM Na₂SO₄, 5 mM DTT, and 4 mM EDTA. Which one of the following statements about the peptide in the given buffer conditions is correct?",
+      "optionText": [
+        "The peptide forms a dimer through disulfide bonds.",
+        "The peptide has a net positive charge.",
+        "The peptide has a net negative charge.",
+        "The peptide is neutral."
+      ],
+      "options": [
+        "703071-local-1",
+        "703071-local-2",
+        "703071-local-3",
+        "703071-local-4"
+      ],
+      "sourceRegion": {
+        "page": 158,
+        "box": [
+          32.076,
+          64.642,
+          420.833,
+          180.946
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 142,
+      "id": "703094",
+      "part": "C",
+      "stem": "The following statements are made about the killing of virus-infected respiratory epithelial cells by cytotoxic T cells:\nA. Priming of the T cells has taken place in thymus, lymph node or spleen.\nB. Viral antigens have been presented on infected epithelial cells.\nC. MHC-1 molecules have been presented on infected epithelial cells.\nD. MHC-11 molecules have been presented on infected epithelial cells. Which one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "B and C",
+        "A and C",
+        "B and D",
+        "C and D"
+      ],
+      "options": [
+        "703094-local-1",
+        "703094-local-2",
+        "703094-local-3",
+        "703094-local-4"
+      ],
+      "sourceRegion": {
+        "page": 158,
+        "box": [
+          32.076,
+          449.091,
+          419.756,
+          629.469
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 143,
+      "id": "703134",
+      "part": "C",
+      "stem": "The following tree shows phylogenetic relationships between species A to D.\n\n[[figure]]\n\nWhich of the following molecular mechanisms would be responsible for the phylogenetic relationships shown between species A to D?",
+      "optionText": [
+        "Gene duplication",
+        "Horizontal gene transfer",
+        "Hybridisation",
+        "Genome rearrangement"
+      ],
+      "options": [
+        "703134-local-1",
+        "703134-local-2",
+        "703134-local-3",
+        "703134-local-4"
+      ],
+      "sourceRegion": {
+        "page": 160,
+        "box": [
+          32.076,
+          26.944,
+          401.449,
+          331.164
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Phylogenetic tree with two corresponding sets of species A–D"
+    },
+    {
+      "n": 144,
+      "id": "703073",
+      "part": "C",
+      "stem": "An enzyme has a Kₘ of 1 mM. Addition of different inhibitors changes Kₘ and/or Vₘₐₓ, given as apparent Kₘ and apparent Vₘₐₓ, respectively. Which one of the following inhibitors will result in the lowest rate of enzyme-catalyzed reaction?",
+      "optionText": [
+        "An inhibitor with apparent Kₘ = 5Kₘ",
+        "An inhibitor with apparent Vₘₐₓ = Vₘₐₓ/5",
+        "An inhibitor with apparent Kₘ = 3Kₘ and apparent Vₘₐₓ = Vₘₐₓ/2",
+        "An inhibitor with apparent Kₘ = 2Kₘ and apparent Vₘₐₓ = Vₘₐₓ/3"
+      ],
+      "options": [
+        "703073-local-1",
+        "703073-local-2",
+        "703073-local-3",
+        "703073-local-4"
+      ],
+      "sourceRegion": {
+        "page": 161,
+        "box": [
+          32.076,
+          95.332,
+          422.448,
+          220.789
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 145,
+      "id": "703111",
+      "part": "C",
+      "stem": "Changes in plasma osmolarity and extracellular fluid (ECF) volume affect thirst by separate pathways as given in the following statements.\nA. Hypertonicity leads to osmoreceptor activation giving rise to hypothalamic control of thirst.\nB. Hypertonicity leads to baroreceptor activation giving rise to hypothalamic control of thirst.\nC. Hypovolemia leads to activation of baroreceptor and angiotensin II giving rise to hypothalamic control of thirst.\nD. Hypovolemia leads to osmoreceptor activation giving rise to hypothalamic control of thirst. Which one of the following options represents combination of all correct statements?",
+      "optionText": [
+        "A and C",
+        "B and C",
+        "A and D",
+        "B and D"
+      ],
+      "options": [
+        "703111-local-1",
+        "703111-local-2",
+        "703111-local-3",
+        "703111-local-4"
+      ],
+      "sourceRegion": {
+        "page": 162,
+        "box": [
+          32.076,
+          64.637,
+          418.141,
+          308.552
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    }
+  ]
+}
