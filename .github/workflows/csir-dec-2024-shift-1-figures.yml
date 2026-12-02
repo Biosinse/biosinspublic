@@ -1,0 +1,26 @@
+name: Extract December 2024 Shift 1 source figures
+on:
+  push:
+    branches: ['feature/csir-dec-2024-shift-1-figure-assets']
+    paths: ['.github/workflows/csir-dec-2024-shift-1-figures.yml']
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'PyMuPDF==1.26.7' 'Pillow==12.0.0'
+      - run: |
+          curl --fail --location --retry 2 --max-time 90 --output /tmp/source.pdf 'https://pathfinderacademy.in/assets/downloads/csir-document/csir-net-life-sciences-december-2024-shift-1-question-paper.pdf'
+          python scripts/extract-csir-dec-2024-shift-1.py /tmp/source.pdf
+      - run: |
+          git config user.name "BioSins source import"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/papers/csir-2024-december-shift-1/original-figures
+          git commit -m "Preserve 28 checksum-verified source-only figures"
+          git push origin HEAD:feature/csir-dec-2024-shift-1-figure-assets
