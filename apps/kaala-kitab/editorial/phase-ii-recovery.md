@@ -10,3 +10,16 @@ Baseline: 745 quarantined source entries, 20,389 processed. Recovered: 25; still
 | A4 | None (printed distractor or key issues, source verification needed) | 5 |
 
 All restored rows have a unique new clue, four distinct choices and an explanation distinguishing the answer from competing options. A1, A2 and A3 quarantine records were examined; unresolved records retain their existing reasons. A4 was examined but not changed. B1 early batches were sampled; later sections still require a full second pass. No unresolved records have been counted as recovered. Automated checks must pass before merge.
+
+## Checkpoint 2 — spelling recovery
+
+50 additional entries restored (45 authored spelling questions and 5 adapted original practice questions). Cumulative recovery 75/745; 670 remain quarantined. The source bank and original source locators remain unchanged. The spelling forms were checked in the context of their neighbouring alphabetical entries and/or recognisable extracted headwords; no claim is made that the original PDF was consulted. For D4, questions with intact printed choices and reliable keys were clarified by specifying modern or British usage or contextual meaning. Two defective option sets were explicitly adapted and their explanations identify the changes. Rows with multiple distinct merged targets, missing keys, or incomplete words with several plausible readings remain held.
+
+| Section | Recovered positions | Remaining |
+|---|---|---:|
+| D1 | 469, 569, 798, 850, 1107, 1141, 1173, 1414, 1416, 1418, 1520, 1531, 1789, 1794, 1798, 2072, 2230, 2254, 2266, 2272, 2273, 2988, 2991, 2992, 2993, 3000, 3387, 3390, 3438, 3439, 3441, 3442, 3444, 3445, 3454, 3481 | 61 |
+| D2 | 200 | 0 |
+| D3 | 105, 107, 111, 149, 178, 186, 187, 1239 | 46 |
+| D4 | 65, 67, 88, 133, 194 | 7 |
+
+All D subsections were examined in this checkpoint. Other sections are unchanged. Full regression and browser checks required before release.
