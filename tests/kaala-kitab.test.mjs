@@ -34,7 +34,8 @@ test('A1 serials 301–500 generate every non-quarantined source row with valid 
   const run=new Function('document',logic+
     "state.perLeaf.A1={from:301,to:500,minFreq:null,exam:'ALL',panel:'ALL',set:'ALL'};state.countMode='all';return {pool:combinedPool(),built:buildQuestions()};");
   const {pool,built}=run({getElementById:()=>({textContent:bank})});
-  const expected=Array.from({length:200},(_,i)=>i+301).filter(n=>!JSON.parse(bank).reviews?.A1?.[n]?.quarantine);
+  const reviewed=JSON.parse(bank).reviews?.A1??{};
+  const expected=Array.from({length:200},(_,i)=>i+301).filter(n=>!reviewed[n]?.quarantine);
   assert.equal(pool.total,expected.length);
   assert.equal(built.questions.length,expected.length);
   assert.deepEqual(built.questions.map(q=>Number(q.serial)).sort((a,b)=>a-b),expected);
