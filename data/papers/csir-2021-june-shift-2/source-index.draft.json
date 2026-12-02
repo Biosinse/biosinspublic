@@ -1138,9 +1138,7 @@
         "931",
         "932"
       ],
-      "correctSourceOptionIds": [
-        "932"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 77,
@@ -1438,9 +1436,7 @@
         "987",
         "988"
       ],
-      "correctSourceOptionIds": [
-        "986"
-      ]
+      "correctSourceOptionIds": "excluded"
     },
     {
       "n": 97,
@@ -2169,9 +2165,7 @@
         "887",
         "888"
       ],
-      "correctSourceOptionIds": [
-        "886"
-      ]
+      "correctSourceOptionIds": "excluded"
     }
   ]
 }
