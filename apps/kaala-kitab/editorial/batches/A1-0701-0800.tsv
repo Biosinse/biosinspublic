@@ -60,11 +60,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 759	Idyllic	Extremely peaceful, picturesque and pleasant.	Bleak	Desolate	Harrowing	Idyllic describes idealised tranquillity.
 760	Igloo	A dome-shaped shelter constructed from blocks of compacted snow.	Yurt	Tipi	Bungalow	An igloo is a traditional snow shelter.
 761	Ignore	To deliberately give no attention to someone or something.	Heed	Observe	Acknowledge	Ignoring means withholding attention.
-762	@quarantine	Extracted Iegible conflicts with the definition of illegible. Verify the printed headword before assigning the answer.
+762	Illegible	Describes a handwritten signature so poorly formed that its letters cannot be deciphered.	Indelible	Inaudible	Ineligible	Illegible means impossible or very difficult to read. Indelible means not easily erased.
 763	Illicit	Forbidden by law or established rules.	Lawful	Licensed	Permitted	Illicit means unlawful or prohibited.
 764	Illiterate	A person unable to read or write.	Novice	Amateur	Apprentice	Illiterate as a noun denotes someone unable to read or write.
-765	@quarantine	Extracted Tluminate is likely an OCR error for Illuminate. Verify the printed source before changing the headword.
-766	@quarantine	Extracted Mlustration is likely an OCR error for Illustration. Verify the printed source before changing the headword.
+765	Illuminate	To supply light to a previously dark corridor or room.	Obscure	Insulate	Ventilate	To illuminate is to light up a place. To ventilate is to circulate air through it.
+766	Illustration	A drawing accompanying a textbook passage to clarify the subject it describes.	Annotation	Citation	Appendix	An illustration is a picture or diagram that helps explain a text. An annotation is a written note.
 767	Imaginary	Existing solely in the mind and not in reality.	Actual	Tangible	Authentic	Imaginary things are mentally conceived rather than real.
 768	Imbroglio	A confused and complicated situation involving difficulty or controversy.	Consensus	Resolution	Agreement	An imbroglio is a complicated entanglement.
 769	Imitable	Capable of being copied or reproduced by imitation.	Inimitable	Irreversible	Indivisible	Imitable means capable of imitation.
@@ -94,7 +94,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 793	Incivism	Lack of civic responsibility or public spirit.	Patriotism	Civility	Altruism	Incivism is an uncommon term for lack of civic-mindedness.
 794	Incognito	With one's true identity concealed or under an assumed name.	Publicly	Openly	Conspicuously	Travelling incognito conceals identity.
 795	Incoherent	Lacking logical connection or clear organisation of ideas.	Coherent	Lucid	Systematic	Incoherent expression lacks intelligible connection.
-796	@quarantine	The extracted headword has an internal OCR space. Verify the printed spelling before releasing a corrected entry.
+796	Incomprehensible	Describes a spoken explanation whose meaning the listener cannot understand.	Inconclusive	Inaudible	Inconsistent	Incomprehensible means impossible to understand, whereas inaudible means impossible to hear.
 797	Incorrigible	Impossible to correct or reform despite repeated efforts.	Amenable	Reformable	Pliable	Incorrigible describes persistent resistance to correction.
 798	Incredible	So extraordinary that it is difficult or impossible to believe.	Plausible	Credible	Convincing	Incredible means unbelievable or extraordinary.
 799	Indebted	Under an obligation to another person because of a debt or favour.	Unobligated	Self-sufficient	Autonomous	Indebted means owing a debt or obligation.
