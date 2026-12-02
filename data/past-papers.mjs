@@ -84,7 +84,8 @@ export const historicalSourceSlots=Object.freeze([
  {year:2016,cycle:'june',session:'June 2016',date:'19 June 2016',shift:1,entry:'set-c',folder:'csir-2016-june-set-c',shiftLabel:'Booklet C · bilingual edition'},
  {year:2015,cycle:'december',session:'December 2015',date:'20 December 2015',shift:1,entry:'set-a',folder:'csir-2015-december-set-a',shiftLabel:'Booklet A · bilingual edition'},
  {year:2015,cycle:'december',session:'December 2015',date:'20 December 2015',shift:1,entry:'set-b',folder:'csir-2015-december-set-b',shiftLabel:'Booklet B · bilingual edition'},
- {year:2015,cycle:'december',session:'December 2015',date:'20 December 2015',shift:1,entry:'set-c',folder:'csir-2015-december-set-c',shiftLabel:'Booklet C · bilingual edition'}
+ {year:2015,cycle:'december',session:'December 2015',date:'20 December 2015',shift:1,entry:'set-c',folder:'csir-2015-december-set-c',shiftLabel:'Booklet C · bilingual edition'},
+ {year:2015,cycle:'june',session:'June 2015',date:'21 June 2015',shift:1,entry:'set-a',folder:'csir-2015-june-set-a',shiftLabel:'Booklet A · bilingual edition'}
 ].map(m=>Object.freeze({...m,entry:m.entry??'shift-'+m.shift,folder:m.folder??'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
 for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shift-1',folder:'csir-2025-'+m.cycle})),...historicalSourceSlots]){
