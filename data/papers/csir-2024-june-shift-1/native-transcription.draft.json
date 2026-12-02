@@ -1,0 +1,1352 @@
+{
+  "status": "draft-not-publishable",
+  "completed": 70,
+  "rows": [
+    {
+      "n": 1,
+      "id": "703501",
+      "part": "A",
+      "stem": "In humans, if both parents are of blood group AB, then, there is a 1/4 probability that their offspring will be of blood group A, and 1/2 probability that the offspring will be of blood group AB. If the couple have three children, what is the probability that NONE of the children will be of blood group A or AB?",
+      "optionText": [
+        "1/4",
+        "3/4",
+        "1/64",
+        "63/64"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703501-local-1",
+        "703501-local-2",
+        "703501-local-3",
+        "703501-local-4"
+      ]
+    },
+    {
+      "n": 2,
+      "id": "703512",
+      "part": "A",
+      "stem": "Every element in the central column of the matrix has a simple arithmetic relationship with the pairs on the left and right in the corresponding row.\n\n| 17 | 12 | 1 | 19 | 23 |\n| 23 | 21 | X | 18 | 20 |\n| 24 | 17 | 3 | 32 | 36 |\n| 35 | 28 | 2 | 19 | 24 |\n\nWhat would be the value of X?",
+      "optionText": [
+        "2",
+        "1",
+        "0",
+        "−1"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703512-local-1",
+        "703512-local-2",
+        "703512-local-3",
+        "703512-local-4"
+      ]
+    },
+    {
+      "n": 3,
+      "id": "703517",
+      "part": "A",
+      "stem": "For any four consecutive decimal digits, the largest value of the product of the sum of any two and the sum of the other two is",
+      "optionText": [
+        "an even number and a perfect square",
+        "an even number, but not a perfect square",
+        "an odd number and a perfect square",
+        "an odd number, but not a perfect square"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703517-local-1",
+        "703517-local-2",
+        "703517-local-3",
+        "703517-local-4"
+      ]
+    },
+    {
+      "n": 4,
+      "id": "703519",
+      "part": "A",
+      "stem": "A record player stylus moves along a spiral groove cut on an annular portion of a disc. A record with inner radius 4 cm and outer radius 10 cm of the annulus, turning 100 times plays for 22 minutes. During this time the stylus travels at an average linear speed that is approximately equal to",
+      "optionText": [
+        "100 m/h",
+        "120 m/h",
+        "220 m/h",
+        "440 m/h"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703519-local-1",
+        "703519-local-2",
+        "703519-local-3",
+        "703519-local-4"
+      ]
+    },
+    {
+      "n": 5,
+      "id": "703508",
+      "part": "A",
+      "stem": "Consider the first few consecutive natural numbers. The ratio of the sum of their squares to their sum can NEVER be",
+      "optionText": [
+        "67",
+        "75",
+        "91",
+        "100"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703508-local-1",
+        "703508-local-2",
+        "703508-local-3",
+        "703508-local-4"
+      ]
+    },
+    {
+      "n": 6,
+      "id": "703510",
+      "part": "A",
+      "stem": "If 16x² − 25y² + 7 = 0, x and y being positive numbers, then which of the following may hold?",
+      "optionText": [
+        "4x + 5y + 1 = 0",
+        "4x + 5y + 7 = 0",
+        "4x − 5y + 1 = 0",
+        "4x − 5y − 7 = 0"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703510-local-1",
+        "703510-local-2",
+        "703510-local-3",
+        "703510-local-4"
+      ]
+    },
+    {
+      "n": 7,
+      "id": "703504",
+      "part": "A",
+      "stem": "Among five girls standing side by side, Leela has exactly one girl to her left, Alice is just right of Prerna, and there are at least two girls between Radha and Zarina. The girl in the middle is",
+      "optionText": [
+        "Prerna",
+        "Alice",
+        "Leela",
+        "Zarina"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703504-local-1",
+        "703504-local-2",
+        "703504-local-3",
+        "703504-local-4"
+      ]
+    },
+    {
+      "n": 8,
+      "id": "703507",
+      "part": "A",
+      "stem": "Suppose liars always lie and truthful persons never. In a group of 4 people A, B, C and D, A says, \"We're all liars\", B says, \"Only one of us is a liar\", C says, \"No, exactly two of us are liars\" and D says, \"I'm truthful\". Which among the following is definitely FALSE?",
+      "optionText": [
+        "A is a liar",
+        "B is a liar",
+        "C is a liar",
+        "D is a liar"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703507-local-1",
+        "703507-local-2",
+        "703507-local-3",
+        "703507-local-4"
+      ]
+    },
+    {
+      "n": 9,
+      "id": "703502",
+      "part": "A",
+      "stem": "The growth model for a population is\n\nNₜ = N₀eʳᵗ\n\nwhere Nₜ is the population at time t, N₀ is the initial population and r is the per capita growth rate. How long does it take for the population numbers to double?",
+      "optionText": [
+        "(ln 2)/r",
+        "2/r",
+        "1/(r ln 2)",
+        "1/r"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703502-local-1",
+        "703502-local-2",
+        "703502-local-3",
+        "703502-local-4"
+      ]
+    },
+    {
+      "n": 10,
+      "id": "703515",
+      "part": "A",
+      "stem": "A straight irrigation canal in a plain area has a floor at a depth of 5 m from the surface. The canal is 20 m wide at the surface. The floor of the canal is flat and the embankments have a slope of 45°. When it is completely filled, what will be the volume of water (in m³) in the canal over a length of 100 m?",
+      "optionText": [
+        "6000",
+        "7500",
+        "8000",
+        "9500"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703515-local-1",
+        "703515-local-2",
+        "703515-local-3",
+        "703515-local-4"
+      ]
+    },
+    {
+      "n": 11,
+      "id": "703509",
+      "part": "A",
+      "stem": "If X > Y > 0, then X% of Y is",
+      "optionText": [
+        "equal to Y% of X",
+        "more than Y% of X",
+        "less than Y% of X",
+        "(X + Y)% of (X + Y)"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703509-local-1",
+        "703509-local-2",
+        "703509-local-3",
+        "703509-local-4"
+      ]
+    },
+    {
+      "n": 12,
+      "id": "703514",
+      "part": "A",
+      "stem": "A certain item of raw food contains 35% starch, 25% protein, the rest fibre. The item is cooked by boiling in water, which doubles its weight. Half of the fibre in the food becomes soluble when cooked. If the cooked item weighs 200g, the amount of soluble fibre in it is",
+      "optionText": [
+        "15 g",
+        "30 g",
+        "20 g",
+        "40 g"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703514-local-1",
+        "703514-local-2",
+        "703514-local-3",
+        "703514-local-4"
+      ]
+    },
+    {
+      "n": 13,
+      "id": "703518",
+      "part": "A",
+      "stem": "A ball starts rolling from the edge of the slope at time t = 0 as shown in the diagram.\n\n[[figure]]\n\nReferring to the graphs A, B, C, which of the following statements is correct?",
+      "optionText": [
+        "A depicts motion with friction while C depicts motion without friction",
+        "C depicts motion with friction while A depicts motion without friction",
+        "B depicts motion with friction while A depicts motion without friction",
+        "B depicts motion with friction while C depicts motion without friction"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Slope and three position versus time graphs, requiring two separate original panels",
+      "options": [
+        "703518-local-1",
+        "703518-local-2",
+        "703518-local-3",
+        "703518-local-4"
+      ]
+    },
+    {
+      "n": 14,
+      "id": "703516",
+      "part": "A",
+      "stem": "The graph shows average run rate (runs scored per over) by teams A and B in a twenty overs cricket match.\n\n[[figure]]\n\nSelect the INCORRECT statement.",
+      "optionText": [
+        "Team B scored more runs than team A in the first 10 overs.",
+        "Team A scored more runs than team B in all.",
+        "Team B scored more runs in overs 1-10 than in overs 11-20.",
+        "Team A has a lower overall run rate than team B."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Average run rates of Teams A and B by five-over intervals",
+      "options": [
+        "703516-local-1",
+        "703516-local-2",
+        "703516-local-3",
+        "703516-local-4"
+      ]
+    },
+    {
+      "n": 15,
+      "id": "703511",
+      "part": "A",
+      "stem": "A spherical object of radius 6 cm was melted and cast into a cylindrical bar of radius 3 cm. What would be the length (in cm) of the bar?",
+      "optionText": [
+        "24",
+        "32",
+        "36",
+        "42"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703511-local-1",
+        "703511-local-2",
+        "703511-local-3",
+        "703511-local-4"
+      ]
+    },
+    {
+      "n": 16,
+      "id": "703513",
+      "part": "A",
+      "stem": "The total monthly income of a family is split into expenses on food (F), house rent (H), college fees (C), entertainment (E), miscellaneous items (M), and savings (S), as shown in the pie chart.\n\n[[figure]]\n\nThe family transfers an amount of Rs 1000/- from the head food to the head entertainment, thereby making the expenses on the two heads equal. What is the net expenditure of the family?",
+      "optionText": [
+        "Rs 20,000",
+        "Rs 50,000",
+        "Rs 37,500",
+        "Rs 17,000"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Original family income allocation pie chart",
+      "options": [
+        "703513-local-1",
+        "703513-local-2",
+        "703513-local-3",
+        "703513-local-4"
+      ]
+    },
+    {
+      "n": 17,
+      "id": "703506",
+      "part": "A",
+      "stem": "A 1 m long rod having diameter of 12 mm weighs 880 g. What, approximately, is the density (in g/cm³) of the material of the rod?",
+      "optionText": [
+        "6.2",
+        "6.6",
+        "7.8",
+        "8.8"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703506-local-1",
+        "703506-local-2",
+        "703506-local-3",
+        "703506-local-4"
+      ]
+    },
+    {
+      "n": 18,
+      "id": "703520",
+      "part": "A",
+      "stem": "Choose the option that will make the following statement FALSE:\n\nA CHILD COUNTED THE NUMBER OF APPEARANCES OF THE LETTER T IN THIS SENTENCE, AND REPORTED IT CORRECTLY AS ______.",
+      "optionText": [
+        "TEN",
+        "ELEVEN",
+        "TWELVE",
+        "THIRTEEN"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703520-local-1",
+        "703520-local-2",
+        "703520-local-3",
+        "703520-local-4"
+      ]
+    },
+    {
+      "n": 19,
+      "id": "703503",
+      "part": "A",
+      "stem": "The chart shows forest cover as percentages of total areas of 6 countries over the period 1990-2022 and their land areas (in million km²).\n\n[[figure]]\n\nThe maximum change in forest area in absolute terms among these countries took place in",
+      "optionText": [
+        "Tanzania",
+        "Russian Federation",
+        "India",
+        "China"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Forest cover trends and land area data for six countries",
+      "options": [
+        "703503-local-1",
+        "703503-local-2",
+        "703503-local-3",
+        "703503-local-4"
+      ]
+    },
+    {
+      "n": 20,
+      "id": "703505",
+      "part": "A",
+      "stem": "A group of 54 boys and girls was made to stand in a queue as follows: a boy at the start was followed by a girl, then a boy followed by 2 girls, then a boy followed by 3 girls, and so on. The number of boys in the group was",
+      "optionText": [
+        "8",
+        "9",
+        "10",
+        "27"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703505-local-1",
+        "703505-local-2",
+        "703505-local-3",
+        "703505-local-4"
+      ]
+    },
+    {
+      "n": 21,
+      "id": "703552",
+      "part": "B",
+      "stem": "A plant is NOT watered for seven days (day 1 - day 7). Leaf and root water potential are measured every two hours starting from day 1 till day 7. Which one of the following is LEAST LIKELY to happen?",
+      "optionText": [
+        "Pre-dawn leaf water potential declines over the 7 days.",
+        "Leaf water potential shows a diurnal cycle of highs and lows.",
+        "Root water potential falls below leaf water potential at night.",
+        "Root water potential fluctuates between day and night."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703552-local-1",
+        "703552-local-2",
+        "703552-local-3",
+        "703552-local-4"
+      ]
+    },
+    {
+      "n": 22,
+      "id": "703558",
+      "part": "B",
+      "stem": "Which of these traits is NOT characteristic of r-selected tree species?",
+      "optionText": [
+        "Mortality and reproduction are strongly dependent on population density.",
+        "Tend to occupy habitats that are unpredictable and/or ephemeral.",
+        "Thrive in habitats where resource competition is low.",
+        "Have superior capabilities to colonize new habitats."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703558-local-1",
+        "703558-local-2",
+        "703558-local-3",
+        "703558-local-4"
+      ]
+    },
+    {
+      "n": 23,
+      "id": "703546",
+      "part": "B",
+      "stem": "Which one of the following neurotransmitters is synthesized in synaptic vesicles instead of being transported to the vesicle after its synthesis in the cytoplasm?",
+      "optionText": [
+        "Norepinephrine",
+        "Epinephrine",
+        "Acetylcholine",
+        "Serotonin"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703546-local-1",
+        "703546-local-2",
+        "703546-local-3",
+        "703546-local-4"
+      ]
+    },
+    {
+      "n": 24,
+      "id": "703530",
+      "part": "B",
+      "stem": "Which one of the following statements for the lac operon in E. coli is INCORRECT?",
+      "optionText": [
+        "The lac operon is controlled by both the Lac repressor and the activator protein, CAP.",
+        "The lac operon is highly expressed only when both lactose and glucose are absent.",
+        "The lac operon is highly expressed only when lactose is present and glucose is absent.",
+        "In the presence of lactose, the repressor cannot bind to the operator."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703530-local-1",
+        "703530-local-2",
+        "703530-local-3",
+        "703530-local-4"
+      ]
+    },
+    {
+      "n": 25,
+      "id": "703535",
+      "part": "B",
+      "stem": "Which one of the following statements about the cortical reaction in sea urchins is correct?",
+      "optionText": [
+        "The entry of Ca²⁺ ions into the egg initiates development.",
+        "The exocytosed cortical granules during egg maturation contain the components of the zona pellucida.",
+        "The depolarization of the plasma membrane after sperm entry helps to block polyspermy.",
+        "The release of the cortical granules after sperm entry converts the vitelline membrane into the fertilization membrane which blocks polyspermy."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703535-local-1",
+        "703535-local-2",
+        "703535-local-3",
+        "703535-local-4"
+      ]
+    },
+    {
+      "n": 26,
+      "id": "703548",
+      "part": "B",
+      "stem": "Who experimentally demonstrated \"Mutations occur randomly\"?",
+      "optionText": [
+        "Alfred Hershey and Martha Chase",
+        "Matthew Meselson and Franklin Stahl",
+        "Salvador Luria and Max Delbrück",
+        "François Jacob and Jacques Monod"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703548-local-1",
+        "703548-local-2",
+        "703548-local-3",
+        "703548-local-4"
+      ]
+    },
+    {
+      "n": 27,
+      "id": "703555",
+      "part": "B",
+      "stem": "A community of woody plants is being shaped by environmental filtering. What will be the likely local species pool of this community, if the regional species pool comprises 60 species?",
+      "optionText": [
+        "100",
+        "80",
+        "120",
+        "30"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703555-local-1",
+        "703555-local-2",
+        "703555-local-3",
+        "703555-local-4"
+      ]
+    },
+    {
+      "n": 28,
+      "id": "703561",
+      "part": "B",
+      "stem": "Which one of the following is an example of dishonest signaling?",
+      "optionText": [
+        "Batesian model",
+        "Batesian mimic",
+        "Mullerian model",
+        "Mullerian mimic"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703561-local-1",
+        "703561-local-2",
+        "703561-local-3",
+        "703561-local-4"
+      ]
+    },
+    {
+      "n": 29,
+      "id": "703543",
+      "part": "B",
+      "stem": "How many amino acids are present in calcitonin, a calcium lowering hormone synthesized from C-cells of the human thyroid gland?",
+      "optionText": [
+        "42",
+        "32",
+        "22",
+        "12"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703543-local-1",
+        "703543-local-2",
+        "703543-local-3",
+        "703543-local-4"
+      ]
+    },
+    {
+      "n": 30,
+      "id": "703542",
+      "part": "B",
+      "stem": "Which of the following is LEAST suited for long-distance phloem transport of photo-assimilated carbon in plants?",
+      "optionText": [
+        "Reducing sugars",
+        "Mannitol",
+        "Galactosyl-sucrose oligosaccharides",
+        "Non-reducing sugars"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703542-local-1",
+        "703542-local-2",
+        "703542-local-3",
+        "703542-local-4"
+      ]
+    },
+    {
+      "n": 31,
+      "id": "703566",
+      "part": "B",
+      "stem": "Cell lysate in 1% TX100 was purified over an affinity column to isolate a complex with certain enzymatic activity. The purified enzyme complex was separated on a 10-50% continuous sucrose gradient. Shown below are the UV spectra using an absorbance filter at 280nm or 260nm.\n\n[[figure]]\n\nWhich one of the following combinations of molecules would generate the spectra shown above?",
+      "optionText": [
+        "Protein-Protein",
+        "Protein-RNA",
+        "Protein-Lipid",
+        "Protein-Cholesterol"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Two original absorbance profiles across a sucrose gradient",
+      "options": [
+        "703566-local-1",
+        "703566-local-2",
+        "703566-local-3",
+        "703566-local-4"
+      ]
+    },
+    {
+      "n": 32,
+      "id": "703563",
+      "part": "B",
+      "stem": "A researcher overexpresses the full-length genomic sequence of rice GAPDH gene under a CaMV35S promoter in transgenic rice. Which one of the following options can be used to confirm transgenic lines using PCR?",
+      "optionText": [
+        "Using exon-specific primers of the GAPDH gene.",
+        "Using intron-specific primers of the GAPDH gene.",
+        "Amplification of the promoter region of the GAPDH gene.",
+        "Using CaMV35S promoter-specific forward and GAPDH-specific reverse primer."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703563-local-1",
+        "703563-local-2",
+        "703563-local-3",
+        "703563-local-4"
+      ]
+    },
+    {
+      "n": 33,
+      "id": "703539",
+      "part": "B",
+      "stem": "Which one of the following is a correct combination of four carbon intermediates formed during C4 photosynthesis in plants?",
+      "optionText": [
+        "Malate and Aspartate",
+        "Aspartate and Alanine",
+        "Phosphoenolpyruvate and Oxaloacetate",
+        "Alanine and Pyruvate"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703539-local-1",
+        "703539-local-2",
+        "703539-local-3",
+        "703539-local-4"
+      ]
+    },
+    {
+      "n": 34,
+      "id": "703565",
+      "part": "B",
+      "stem": "It was found that most people who were vaccinated with the ancestral strain of Covid-19 (Wuhan strain) were protected against the Delta variant but not against the Omicron variant. PBMCs (peripheral blood mononuclear cells) and serum were obtained from five successfully vaccinated individuals with good neutralizing antibody titres and cytotoxic (CTL) activity against the Wuhan strain-infected targets. Pooled serum was transferred into unrelated recipient \"A\" and pooled purified T cells were transferred into unrelated recipient \"B\". Which one of the following is likely to be observed?",
+      "optionText": [
+        "\"A\" will be protected against both the ancestral strain and the Delta variant.",
+        "\"B\" will be protected against ancestral strain but not against the Delta variant.",
+        "\"A\" will be protected against infection with the Omicron variant.",
+        "\"A\" will make antibodies against interferon gamma present in the donor serum."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703565-local-1",
+        "703565-local-2",
+        "703565-local-3",
+        "703565-local-4"
+      ]
+    },
+    {
+      "n": 35,
+      "id": "703534",
+      "part": "B",
+      "stem": "Which one of the following statements regarding plasmodesmata in a plant cell is INCORRECT?",
+      "optionText": [
+        "They are specialized cell-to-cell junctions.",
+        "They are open channels that connect the cytosol of adjacent cells.",
+        "The plasma membranes of the adjacent cells extend continuously through each plasmodesma.",
+        "Plasmodesmata are extensions of chloroplast that interconnects the cytosol of the adjacent cells."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703534-local-1",
+        "703534-local-2",
+        "703534-local-3",
+        "703534-local-4"
+      ]
+    },
+    {
+      "n": 36,
+      "id": "703526",
+      "part": "B",
+      "stem": "In eukaryotes, nucleosome remodelers",
+      "optionText": [
+        "methylate histone H3.",
+        "acetylate histone H3 and H4.",
+        "create DNaseI hypersensitive sites.",
+        "degrade histone subunits."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703526-local-1",
+        "703526-local-2",
+        "703526-local-3",
+        "703526-local-4"
+      ]
+    },
+    {
+      "n": 37,
+      "id": "703564",
+      "part": "B",
+      "stem": "A pulse oximeter measures the ratio between oxyhemoglobin and hemoglobin in the pulsating condition on the finger. Which combination of wavelengths can obtain a differential absorption to measure blood oxygen saturation?",
+      "optionText": [
+        "Ultraviolet and Infrared",
+        "Visible and Infrared",
+        "Far-ultraviolet and visible",
+        "Ultraviolet and far-ultraviolet"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703564-local-1",
+        "703564-local-2",
+        "703564-local-3",
+        "703564-local-4"
+      ]
+    },
+    {
+      "n": 38,
+      "id": "703532",
+      "part": "B",
+      "stem": "Which one of the following statements regarding mammalian innate immunity is INCORRECT?",
+      "optionText": [
+        "Pattern recognition receptors (PRRs) are a component of innate immunity.",
+        "Serum complement proteins are part of innate immunity.",
+        "Innate immunity has only a narrow range of specificity.",
+        "The outcome of innate immunity is the rapid recognition and phagocytosis or destruction of the pathogen."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703532-local-1",
+        "703532-local-2",
+        "703532-local-3",
+        "703532-local-4"
+      ]
+    },
+    {
+      "n": 39,
+      "id": "703569",
+      "part": "B",
+      "stem": "A student counts the number of seeds produced by ten different haploid Arabidopsis plants and obtains the following data:\n\n0, 5, 15, 25, 100, 150, 200, 600, 1500, 3000.\n\nWhich one of the following is the best measure of central tendency for summarizing the above data?",
+      "optionText": [
+        "Mean",
+        "Median",
+        "Mode",
+        "Standard deviation"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703569-local-1",
+        "703569-local-2",
+        "703569-local-3",
+        "703569-local-4"
+      ]
+    },
+    {
+      "n": 40,
+      "id": "703549",
+      "part": "B",
+      "stem": "A DNA molecule is completely transcribed into messenger RNA by an RNA polymerase. The base composition of the DNA template strand is G = 24.1%; C = 18.5%; A = 24.6%; T = 32.8%. The base composition of the newly synthesized RNA molecule is:",
+      "optionText": [
+        "G = 24.1%, C = 18.5%, A = 24.6%, U = 32.8%",
+        "G = 24.6%, C = 24.1%, A = 18.5%, U = 32.8%",
+        "G = 18.5%, C = 24.1%, A = 32.8%, U = 24.6%",
+        "G = 32.8%, C = 24.6%, A = 18.5%, U = 24.1%"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703549-local-1",
+        "703549-local-2",
+        "703549-local-3",
+        "703549-local-4"
+      ]
+    },
+    {
+      "n": 41,
+      "id": "703523",
+      "part": "B",
+      "stem": "In the representation of the di-peptide shown below, the superscript '−1' denotes the atom of the previous amino acid while '+1' denotes the atom of the next amino acid.\n\nThe atomic coordinates of how many AND which of the following atoms are required to uniquely define the torsion angles, φ and ψ of the Ramachandran plot?\n\n[[figure]]",
+      "optionText": [
+        "4 atoms; C⁻¹, N, Cα, C for φ; N, Cα, C, N⁺¹ for ψ",
+        "2 atoms; N and Cα for φ; Cα and C for ψ",
+        "4 atoms; H, N, Cα, C for φ; N, Cα, C, O for ψ",
+        "3 atoms; C⁻¹, N, Cα for φ; Cα, C, N⁺¹ for ψ"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Di-peptide atom structure and torsion angle labels",
+      "options": [
+        "703523-local-1",
+        "703523-local-2",
+        "703523-local-3",
+        "703523-local-4"
+      ]
+    },
+    {
+      "n": 42,
+      "id": "703529",
+      "part": "B",
+      "stem": "What is the correct order in which the following proteins are recruited during DNA double strand break repair in prokaryotes?",
+      "optionText": [
+        "RecA, RecBCD, Ssb, DNA Pol III, DNA Ligase",
+        "Ssb, RecA, RecBCD, DNA Pol III, DNA Ligase",
+        "RecBCD, RecA, Ssb, DNA Pol III, DNA Ligase",
+        "RecBCD, Ssb, RecA, DNA Pol III, DNA Ligase"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703529-local-1",
+        "703529-local-2",
+        "703529-local-3",
+        "703529-local-4"
+      ]
+    },
+    {
+      "n": 43,
+      "id": "703544",
+      "part": "B",
+      "stem": "Retinal rod cell cGMP-phosphodiesterase is an enzyme with subunit structure as:",
+      "optionText": [
+        "αβγ",
+        "αβγ₂",
+        "αβ₂γ",
+        "α₂βγ"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703544-local-1",
+        "703544-local-2",
+        "703544-local-3",
+        "703544-local-4"
+      ]
+    },
+    {
+      "n": 44,
+      "id": "703560",
+      "part": "B",
+      "stem": "Which one of the following concepts can explain host-parasite co-evolution?",
+      "optionText": [
+        "Kin selection",
+        "Red Queen hypothesis",
+        "Runaway selection",
+        "Handicap principle"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703560-local-1",
+        "703560-local-2",
+        "703560-local-3",
+        "703560-local-4"
+      ]
+    },
+    {
+      "n": 45,
+      "id": "703538",
+      "part": "B",
+      "stem": "If chimeric mouse embryos were generated using GFP-expressing embryonic stem cells and RFP-expressing induced pluripotent stem cells, which one of the following tissues from any resulting embryos will not express any fluorescent protein?",
+      "optionText": [
+        "Brain",
+        "Heart",
+        "Intestine",
+        "Placenta"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703538-local-1",
+        "703538-local-2",
+        "703538-local-3",
+        "703538-local-4"
+      ]
+    },
+    {
+      "n": 46,
+      "id": "703541",
+      "part": "B",
+      "stem": "Which one of the following correctly describes 'Dark Reversion' of phytochromes?",
+      "optionText": [
+        "Conversion of Pᵣ to Pꜰᵣ",
+        "Conversion of Pꜰᵣ to Pᵣ",
+        "Export of Pꜰᵣ from cytosol to nucleus",
+        "Export of Pᵣ from cytosol to nucleus"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703541-local-1",
+        "703541-local-2",
+        "703541-local-3",
+        "703541-local-4"
+      ]
+    },
+    {
+      "n": 47,
+      "id": "703551",
+      "part": "B",
+      "stem": "For maintaining hydraulic conductance, tree stems appear to trade-off vessel diameter with",
+      "optionText": [
+        "strength of the stem.",
+        "stem length.",
+        "heartwood volume.",
+        "vessel length."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703551-local-1",
+        "703551-local-2",
+        "703551-local-3",
+        "703551-local-4"
+      ]
+    },
+    {
+      "n": 48,
+      "id": "703556",
+      "part": "B",
+      "stem": "Andaman and Nicobar archipelago are part of which biodiversity hotspots?",
+      "optionText": [
+        "Andaman - Indo-Burma; Nicobar - Sundaland",
+        "Andaman - Sundaland; Nicobar - Indo-Burma",
+        "Andaman - Indo-Burma; Nicobar - Indo-Burma",
+        "Andaman - Sundaland; Nicobar - Sundaland"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703556-local-1",
+        "703556-local-2",
+        "703556-local-3",
+        "703556-local-4"
+      ]
+    },
+    {
+      "n": 49,
+      "id": "703562",
+      "part": "B",
+      "stem": "Select the statement that describes guild coevolution, also known as diffuse coevolution.",
+      "optionText": [
+        "One species uses the other as a resource.",
+        "Two species coevolve reciprocally, but only to each other.",
+        "Several species are involved in coevolutionary interactions.",
+        "A species escapes association from a predator and diversifies. Later, a different predator adapts to the host and diversifies."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703562-local-1",
+        "703562-local-2",
+        "703562-local-3",
+        "703562-local-4"
+      ]
+    },
+    {
+      "n": 50,
+      "id": "703524",
+      "part": "B",
+      "stem": "Which one of the following statements regarding the structure of water molecule is correct?",
+      "optionText": [
+        "The oxygen atom in water is in sp³ hybridization, with an H-O-H angle of 109.5°.",
+        "The oxygen atom in water is in sp² hybridization, with an H-O-H angle of 120°.",
+        "The oxygen atom in water is in sp³ hybridization, with an H-O-H angle of 104.5°.",
+        "The oxygen atom in water is in sp² hybridization, with an H-O-H angle of 90°."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703524-local-1",
+        "703524-local-2",
+        "703524-local-3",
+        "703524-local-4"
+      ]
+    },
+    {
+      "n": 51,
+      "id": "703521",
+      "part": "B",
+      "stem": "Given below are Ramachandran plots for four different proteins.\n\n[[figure]]\n\nChoose the correct pair of proteins, both of which are predominantly alpha helical in nature.",
+      "optionText": [
+        "A and B",
+        "A and C",
+        "B and D",
+        "C and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Four original Ramachandran plots",
+      "options": [
+        "703521-local-1",
+        "703521-local-2",
+        "703521-local-3",
+        "703521-local-4"
+      ]
+    },
+    {
+      "n": 52,
+      "id": "703536",
+      "part": "B",
+      "stem": "In Caenorhabditis elegans, blastomere identity occurs both through conditional and autonomous modes of cell specification. Which one of the following options is a correct statement in this regard?",
+      "optionText": [
+        "If the AB and P1 blastomeres are experimentally separated, the AB cell will generate all cells it would normally make.",
+        "When AB divides to form daughter cells, ABp becomes different from ABa through its interaction with the P2 cell.",
+        "The specification of AB cell is determined by the presence of cytoplasmic determinants.",
+        "The P2 cell produces a morphogen for the determination of the ABp cell."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703536-local-1",
+        "703536-local-2",
+        "703536-local-3",
+        "703536-local-4"
+      ]
+    },
+    {
+      "n": 53,
+      "id": "703567",
+      "part": "B",
+      "stem": "Which one of the following options has the correct set of components for assaying reverse transcriptase activity?",
+      "optionText": [
+        "RNA primer, dNTPs, buffer, primase, DNA template",
+        "DNA primer, NTPs, buffer, DNA template",
+        "DNA primer, dNTPs, buffer, RNA template",
+        "RNA primer, NTPs, buffer, RNA template"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703567-local-1",
+        "703567-local-2",
+        "703567-local-3",
+        "703567-local-4"
+      ]
+    },
+    {
+      "n": 54,
+      "id": "703528",
+      "part": "B",
+      "stem": "In eukaryotic cells, DNA replication is restricted to the S phase of the cell cycle because",
+      "optionText": [
+        "DNA polymerase is present only in the S phase of the cell cycle.",
+        "Origin recognition complex (ORC) recognizes origin only in the S phase.",
+        "MCM helicases get activated in the S phase of the cell cycle.",
+        "MCM helicases get activated in the G1 phase of the cell cycle."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703528-local-1",
+        "703528-local-2",
+        "703528-local-3",
+        "703528-local-4"
+      ]
+    },
+    {
+      "n": 55,
+      "id": "703531",
+      "part": "B",
+      "stem": "Which one of the following does NOT occur during ribosome-associated quality control of damaged mRNA?",
+      "optionText": [
+        "mRNA degradation",
+        "Nascent protein degradation",
+        "Disengagement of ribosome from mRNA",
+        "Ribosome-mRNA monosome degradation"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703531-local-1",
+        "703531-local-2",
+        "703531-local-3",
+        "703531-local-4"
+      ]
+    },
+    {
+      "n": 56,
+      "id": "703568",
+      "part": "B",
+      "stem": "In which one of the following stages pontogeniculo-occipital (PGO) spikes are found in human EEG recordings?",
+      "optionText": [
+        "Immediately before and during REM sleep",
+        "Non-REM sleep stage 2",
+        "Awake condition",
+        "Non-REM sleep stage 4"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703568-local-1",
+        "703568-local-2",
+        "703568-local-3",
+        "703568-local-4"
+      ]
+    },
+    {
+      "n": 57,
+      "id": "703533",
+      "part": "B",
+      "stem": "Which one of the following statements correctly explains the function of a GTPase activating protein (GAP) in the regulation of heterotrimeric G proteins in plants?",
+      "optionText": [
+        "It activates Gβ protein.",
+        "It inactivates Gα protein.",
+        "It directly inhibits ligand binding to GPCR.",
+        "It leads to the dissociation of Gα from Gβ/Gγ subunits."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703533-local-1",
+        "703533-local-2",
+        "703533-local-3",
+        "703533-local-4"
+      ]
+    },
+    {
+      "n": 58,
+      "id": "703537",
+      "part": "B",
+      "stem": "The following are sketches of wild-type and mutant (I - III) embryos of Drosophila melanogaster.\n\n[[figure]]\n\nWhich one of the following options represents a correct match between the gene and its loss of function phenotype?",
+      "optionText": [
+        "dorsal: I",
+        "torpedo: III",
+        "gurken: II",
+        "cactus: III"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Wild type and mutant Drosophila embryos I–III",
+      "options": [
+        "703537-local-1",
+        "703537-local-2",
+        "703537-local-3",
+        "703537-local-4"
+      ]
+    },
+    {
+      "n": 59,
+      "id": "703557",
+      "part": "B",
+      "stem": "Select the correct combination of terms from plant breeding systems that represents selfing or promote selfing.",
+      "optionText": [
+        "Autogamy and allogamy",
+        "Cleistogamy and geitonogamy",
+        "Geitonogamy and allogamy",
+        "Autogamy and herkogamy"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703557-local-1",
+        "703557-local-2",
+        "703557-local-3",
+        "703557-local-4"
+      ]
+    },
+    {
+      "n": 60,
+      "id": "703547",
+      "part": "B",
+      "stem": "Which one of the following statements regarding principles of linkage mapping in plants is correct?",
+      "optionText": [
+        "Genetic markers would always show higher recombination frequencies when they are closer to each other than if they are far apart.",
+        "The genetic distance between two markers is a true representation of the physical distance between them.",
+        "An ideal mapping population for a self-pollinating species is generated using polymorphic parents that are inbred lines.",
+        "An F2 mapping population would segregate in a 1:2:1 ratio for a dominant marker."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703547-local-1",
+        "703547-local-2",
+        "703547-local-3",
+        "703547-local-4"
+      ]
+    },
+    {
+      "n": 61,
+      "id": "703570",
+      "part": "B",
+      "stem": "In rate-zonal centrifugation, a mixture is spun just long enough to separate molecules that differ in mass but may be similar in shape and density. Which one of the following options represents the component that is typically used to create a gradient in this technique?",
+      "optionText": [
+        "phospholipids",
+        "sucrose",
+        "KCl",
+        "starch"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703570-local-1",
+        "703570-local-2",
+        "703570-local-3",
+        "703570-local-4"
+      ]
+    },
+    {
+      "n": 62,
+      "id": "703553",
+      "part": "B",
+      "stem": "Which one of the following options includes all plants that are major non-native invaders of aquatic ecosystems in India?",
+      "optionText": [
+        "Parthenium hysterophorus, Pontederia crassipes, Lantana camara",
+        "Salvinia molesta, Prosopis juliflora, Mikania micrantha",
+        "Nelumbo nucifera, Pogostemon erectus, Hygrophila serpyllum",
+        "Pontederia crassipes, Salvinia molesta, Alternanthera philoxeroides"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703553-local-1",
+        "703553-local-2",
+        "703553-local-3",
+        "703553-local-4"
+      ]
+    },
+    {
+      "n": 63,
+      "id": "703545",
+      "part": "B",
+      "stem": "How many times are sound waves amplified in the middle ear of a human?",
+      "optionText": [
+        "16-18",
+        "6-8",
+        "9-12",
+        "2-4"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703545-local-1",
+        "703545-local-2",
+        "703545-local-3",
+        "703545-local-4"
+      ]
+    },
+    {
+      "n": 64,
+      "id": "703554",
+      "part": "B",
+      "stem": "Select the geological time where some of the major events, like an increase in marine diversity, dominance of gymnosperms, diversification of synapsids (including the emergence of first dinosaurs), and first mammal-like forms, occurred.",
+      "optionText": [
+        "Cretaceous",
+        "Jurassic",
+        "Triassic",
+        "Carboniferous"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703554-local-1",
+        "703554-local-2",
+        "703554-local-3",
+        "703554-local-4"
+      ]
+    },
+    {
+      "n": 65,
+      "id": "703527",
+      "part": "B",
+      "stem": "Which one of the following activities is associated with Mitochondria-associated ER membranes (MAM)?",
+      "optionText": [
+        "Protein glycosylation",
+        "ATP synthesis",
+        "Phospholipid metabolism",
+        "Iron-sulphur cluster assembly"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703527-local-1",
+        "703527-local-2",
+        "703527-local-3",
+        "703527-local-4"
+      ]
+    },
+    {
+      "n": 66,
+      "id": "703525",
+      "part": "B",
+      "stem": "In animal cells, typically which organelle is only provided by the sperm to the oocyte following fertilization?",
+      "optionText": [
+        "Nucleolus",
+        "Peroxisomes",
+        "Mitochondria",
+        "Centrioles"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703525-local-1",
+        "703525-local-2",
+        "703525-local-3",
+        "703525-local-4"
+      ]
+    },
+    {
+      "n": 67,
+      "id": "703550",
+      "part": "B",
+      "stem": "Brassica Juncea has bisexual flowers.\n\nA mutation in the mitochondria leads to cytoplasmic male sterility (CMS). CMS can be restored by a restorer of fertility gene (Rf) which is a nuclear gene.\n\nFertility restoration is a dominant phenotype.\n\nA CMS line is crossed to a homozygous Rf line. The obtained F1 progeny is self-pollinated. What percentage of F2 progeny will be male sterile?",
+      "optionText": [
+        "0",
+        "25",
+        "75",
+        "100"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703550-local-1",
+        "703550-local-2",
+        "703550-local-3",
+        "703550-local-4"
+      ]
+    },
+    {
+      "n": 68,
+      "id": "703540",
+      "part": "B",
+      "stem": "Which one of the following represents the predominant source organ during phloem translocation in healthy plants?",
+      "optionText": [
+        "Roots",
+        "Developing fruits",
+        "Immature leaves",
+        "Mature leaves"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703540-local-1",
+        "703540-local-2",
+        "703540-local-3",
+        "703540-local-4"
+      ]
+    },
+    {
+      "n": 69,
+      "id": "703559",
+      "part": "B",
+      "stem": "In 2007, scientists reported the fossil of a deer-like animal in Kashmir, India which is considered the most recent terrestrial ancestor of whales. The name of this fossil is",
+      "optionText": [
+        "Jainosaurus.",
+        "Indohyus.",
+        "Rajasaurus.",
+        "Indosuchus."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703559-local-1",
+        "703559-local-2",
+        "703559-local-3",
+        "703559-local-4"
+      ]
+    },
+    {
+      "n": 70,
+      "id": "703522",
+      "part": "B",
+      "stem": "Which one of the following pairs correctly matches the enzyme with its allosteric activator?",
+      "optionText": [
+        "Phosphofructokinase : Citrate",
+        "Pyruvate dehydrogenase : NADH",
+        "Pyruvate carboxylase : ADP",
+        "Pyruvate kinase : Fructose-1,6-bisphosphate"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703522-local-1",
+        "703522-local-2",
+        "703522-local-3",
+        "703522-local-4"
+      ]
+    }
+  ]
+}
