@@ -1605,7 +1605,7 @@
       "to": 3000,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5350143091dd79116747c85084317753413fe7a8"
     },
     {
       "id": "D1-3001-3100",
@@ -1613,7 +1613,7 @@
       "to": 3100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5350143091dd79116747c85084317753413fe7a8"
     },
     {
       "id": "D1-3101-3200",
