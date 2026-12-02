@@ -158,13 +158,6 @@ export const cellWallTables = [
   },
   {
     "title": "Cell wall composition across domains and kingdoms",
-    "figure": [
-      "Fmicb-05-00624-g001.jpg",
-      "Andreas Klingl (Frontiers in Microbiology, 2014)",
-      "CC BY 4.0",
-      "https://creativecommons.org/licenses/by/4.0/",
-      "Published comparative illustration of diverse archaeal wall architectures; the table contrasts these with bacterial and eukaryotic walls."
-    ],
     "headers": [
       "Group",
       "Structural material",
@@ -174,54 +167,72 @@ export const cellWallTables = [
     "rows": [
       [
         "Bacteria",
-        "Peptidoglycan (murein)",
-        "NAG–NAM β(1→4), peptide crosslinks",
-        "Lysozyme targets the glycan backbone; PBPs crosslink peptides."
+        "Most bacterial walls contain peptidoglycan, also called murein.",
+        "Alternating N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM) form β(1→4) chains; short peptides cross-link those chains.",
+        "NAM plus peptide cross-links distinguishes peptidoglycan from chitin, which also contains NAG."
       ],
       [
-        "Methanogenic archaea (some)",
-        "Pseudomurein",
-        "NAG–N-acetyltalosaminuronic acid β(1→3); L-amino acids",
-        "No NAM or bacterial D-Ala–D-Ala target."
+        "Some methanogenic archaea",
+        "Some methanogens have pseudomurein instead of peptidoglycan.",
+        "NAG alternates with N-acetyltalosaminuronic acid through β(1→3) links. Cross-linking peptides use L-amino acids.",
+        "Pseudomurein replaces NAM and differs in glycosidic linkage. It is not a universal archaeal wall material."
       ],
       [
         "Other archaea",
-        "Protein/glycoprotein S-layer, polysaccharides or no wall",
-        "Species-specific",
-        "Archaeal walls are not all pseudomurein."
+        "Many have protein or glycoprotein surface layers; some have other coverings or no rigid wall.",
+        "An S-layer is a regularly arranged, two-dimensional lattice on the cell surface.",
+        "An S-layer is not peptidoglycan and is not exclusive to archaea. Do not infer wall chemistry from the domain alone."
       ],
       [
         "Fungi",
-        "Chitin, β-glucans and mannoproteins",
-        "Chitin = β(1→4) NAG; glucans commonly β(1→3)/(1→6)",
-        "Echinocandins inhibit β(1→3)-glucan synthesis."
+        "Fungal walls commonly contain chitin, β-glucans and wall proteins, in proportions that vary.",
+        "Chitin contains β(1→4)-linked NAG. Fungal glucans often have β(1→3) backbones with β(1→6) branches.",
+        "Chitin is a NAG polymer without NAM. β-glucans are glucose polymers, not a second name for chitin."
       ],
       [
         "Plants",
-        "Cellulose, hemicellulose, pectin; lignin in many secondary walls",
-        "Cellulose = β(1→4) glucose microfibrils",
-        "Cellulase and pectinase aid protoplast isolation."
+        "Primary walls contain cellulose, hemicelluloses and pectins. Many secondary walls also contain lignin.",
+        "Chains of β(1→4)-linked glucose pack into cellulose microfibrils embedded in the surrounding wall matrix.",
+        "Cellulose and chitin share the β(1→4) linkage pattern but have different monomers: glucose versus NAG."
       ],
       [
         "Oomycetes",
-        "Cellulose and β-glucans common",
-        "Composition varies by lineage",
-        "Fungus-like morphology does not imply fungal chitin-dominant wall."
+        "Cellulose and β-glucans are common, although the wall composition varies.",
+        "Cellulose microfibrils and glucans can contribute to a composite wall; the exact proportions differ by lineage.",
+        "A filamentous, fungus-like body does not imply a true fungal lineage or a chitin-rich wall."
       ],
       [
         "Diatoms",
-        "Silica frustules",
-        "Mineralized wall with organic matrix",
-        "Not a peptidoglycan or cellulose-only wall."
+        "The protective frustule contains biologically deposited silica associated with organic material.",
+        "Two overlapping silica valves, joined by girdle bands, form the characteristic mineralized covering.",
+        "A silica shell is a mineralized covering, not a peptidoglycan or cellulose wall."
       ],
       [
         "Animals",
-        "No cell wall",
-        "Extracellular matrix outside membrane",
-        "Collagen is ECM, not cell wall."
+        "Animal cells lack a rigid cell wall; many are supported by extracellular matrix.",
+        "Collagen and other matrix components lie outside the plasma membrane and are organized at the tissue level.",
+        "Extracellular material is not automatically a cell wall. Collagen-rich matrix supports tissue without enclosing individual cells in walls."
       ]
     ],
-    "takeaway": "NAG occurs in both chitin and peptidoglycan. NAM and peptide crosslinks distinguish bacterial peptidoglycan."
+    "takeaway": "Identify the scaffold first: peptide-linked peptidoglycan, a protein S-layer, a polymer-based eukaryotic wall, mineral silica, or extracellular matrix without a rigid cell wall.",
+    "reading": [
+      [
+        "Prokaryotic wall structures and peptidoglycan",
+        "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells"
+      ],
+      [
+        "Archaeal envelope diversity and S-layers (Klingl)",
+        "https://doi.org/10.3389/fmicb.2014.00624"
+      ],
+      [
+        "Eukaryotic walls and extracellular matrix",
+        "https://openstax.org/books/microbiology/pages/3-4-unique-characteristics-of-eukaryotic-cells"
+      ],
+      [
+        "Fungal cell wall architecture",
+        "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      ]
+    ]
   },
   {
     "title": "Peptidoglycan chemistry and cross-linking",
