@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 6327,
-  "pendingEntries": 14062,
-  "correctedEntries": 5223,
-  "reconstructedQuestions": 5721,
+  "completedEntries": 7027,
+  "pendingEntries": 13362,
+  "correctedEntries": 5915,
+  "reconstructedQuestions": 6413,
   "preservedEntries": 260,
   "repairedEntries": 222,
-  "verifiedDistractors": 18609,
+  "verifiedDistractors": 20685,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 15003,
+  "authoredDistractors": 17079,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 124,
-  "legacyExcludedPendingReview": 921,
+  "quarantinedEntries": 132,
+  "legacyExcludedPendingReview": 886,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -140,14 +140,14 @@
     {
       "id": "C2",
       "total": 1339,
-      "completed": 390,
-      "quarantined": 4,
-      "pending": 949,
-      "percentage": 29.13,
+      "completed": 1090,
+      "quarantined": 12,
+      "pending": 249,
+      "percentage": 81.4,
       "reused": 0,
-      "eligibleSourceRows": 1287,
-      "uniqueFullScopeQuestions": 1287,
-      "automatedFlags": 61
+      "eligibleSourceRows": 1314,
+      "uniqueFullScopeQuestions": 1314,
+      "automatedFlags": 24
     },
     {
       "id": "C3",
@@ -1035,65 +1035,65 @@
       "id": "C2-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "partial",
-      "completed": 90,
-      "contentCommit": "93b3f43b8db722b7babfedc09e4646fd0ce0afba"
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "e20bb899f74a577d8a93e9508ea428d1026be514"
     },
     {
       "id": "C2-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "f241424982d0d0613b39230fcfb7c6c7bbe54dd8"
     },
     {
       "id": "C2-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "e6c30bbe737667f0f20c034c073fba159d85e1ce"
     },
     {
       "id": "C2-0601-0700",
       "from": 601,
       "to": 700,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "78b0919f7cf76598f95091fdaa73a7b67160ae49"
     },
     {
       "id": "C2-0701-0800",
       "from": 701,
       "to": 800,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "8e9cf95132ee3b63c8d123ec0da65eaccb5b4dc3"
     },
     {
       "id": "C2-0801-0900",
       "from": 801,
       "to": 900,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "c500b1a87eadcf151e8d81ba3aadb0275c220332"
     },
     {
       "id": "C2-0901-1000",
       "from": 901,
       "to": 1000,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "validated",
+      "completed": 100,
+      "contentCommit": "96d97689fbfb81d1abde42907683d1645cec41d3"
     },
     {
       "id": "C2-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "pending",
-      "completed": 0,
-      "contentCommit": null
+      "status": "partial",
+      "completed": 90,
+      "contentCommit": "96d97689fbfb81d1abde42907683d1645cec41d3"
     },
     {
       "id": "C2-1101-1200",
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "C2-0201-0300",
-  "nextPendingBatch": "C2-0301-0400"
+  "lastCompletedCheckpoint": "C2-0901-1000",
+  "nextPendingBatch": "C2-1001-1100"
 }
