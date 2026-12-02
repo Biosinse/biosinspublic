@@ -36,14 +36,14 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 3435	@quarantine	The source contains a question mark and an incomplete or ambiguous headword. Verify the printed entry.
 3436	Technology	Identify the correctly spelt word that matches this definition: practical application of scientific knowledge.	Technollogy	Tecnology	Technolloggy	Correct spelling: Technology. Meaning: practical application of scientific knowledge.
 3437	Tedious	Identify the correctly spelt word that matches this definition: too long, slow or dull to sustain interest.	Tedieous	Tediuos	Teddious	Correct spelling: Tedious. Meaning: too long, slow or dull to sustain interest.
-3438	@quarantine	The source contains multiple broken OCR fragments. Confirm the printed word.
-3439	@quarantine	The extracted form getevision is corrupt; the printed source is needed.
+3438	Telepathy	Choose the standard spelling for this meaning: the supposed communication of thoughts without the use of ordinary senses.	Telepathey	Telephathy	Telepathi	The standard spelling is Telepathy. It means the supposed communication of thoughts without the use of ordinary senses.
+3439	Television	Choose the standard spelling for this meaning: the system for transmitting moving pictures and sound for viewing at a distance.	Televission	Televison	Televizion	The standard spelling is Television. It means the system for transmitting moving pictures and sound for viewing at a distance.
 3440	@quarantine	The extracted form rremperamens is corrupt; verify its intended headword and number.
-3441	@quarantine	The extracted form gemperate contains an uncertain initial letter.
-3442	@quarantine	The extracted form memperature is damaged; verify the printed source.
+3441	Temperate	Choose the standard spelling for this meaning: moderate in climate or in the exercise of self-control.	Temperete	Temparate	Temperatte	The standard spelling is Temperate. It means moderate in climate or in the exercise of self-control.
+3442	Temperature	Choose the standard spelling for this meaning: the measured degree of hotness or coldness of a substance.	Temprature	Temparature	Tempereture	The standard spelling is Temperature. It means the measured degree of hotness or coldness of a substance.
 3443	@quarantine	Merged fragments and stray letters prevent reliable reconstruction.
-3444	@quarantine	Unexplained text precedes a possible headword; check the printed source.
-3445	@quarantine	The initial letter of the extracted headword emporary is missing.
+3444	Temple	Choose the standard spelling for this meaning: a building dedicated to religious worship.	Tempple	Temlpe	Temppel	The standard spelling is Temple. It means a building dedicated to religious worship.
+3445	Temporary	Choose the standard spelling for this meaning: intended to last for a limited period rather than permanently.	Temporery	Temprorary	Temporarry	The standard spelling is Temporary. It means intended to last for a limited period rather than permanently.
 3446	Temptation	Identify the correctly spelt word that matches this definition: a strong desire to do something especially when it is unwise.	Temtation	Temptasion	Temptattion	Correct spelling: Temptation. Meaning: a strong desire to do something especially when it is unwise.
 3447	Tendency	Identify the correctly spelt word that matches this definition: an inclination towards a particular action or condition.	Tendancy	Tendensy	Tendenncy	Correct spelling: Tendency. Meaning: an inclination towards a particular action or condition.
 3448	Tender	Identify the correctly spelt word that matches this definition: gentle or easily injured or affected.	Tenderr	Tendder	Tendar	Correct spelling: Tender. Meaning: gentle or easily injured or affected.
@@ -52,7 +52,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 3451	Tenth	Identify the correctly spelt word that matches this definition: occupying position number ten.	Tenthh	Tennth	Tenthth	Correct spelling: Tenth. Meaning: occupying position number ten.
 3452	Tenure	Identify the correctly spelt word that matches this definition: the period for which an office or position is held.	Tenurre	Tennure	Tenuree	Correct spelling: Tenure. Meaning: the period for which an office or position is held.
 3453	Terabyte	Identify the correctly spelt word that matches this definition: a unit of digital information equal to one trillion bytes in decimal usage.	Terrabyte	Terabite	Terabytte	Correct spelling: Terabyte. Meaning: a unit of digital information equal to one trillion bytes in decimal usage.
-3454	@quarantine	An unexplained trailing fragment follows a possible headword. Confirm the original printed entry.
+3454	Terminal	Choose the standard spelling for this meaning: situated at the end of a process or route.	Terminnal	Termnial	Terminel	The standard spelling is Terminal. It means situated at the end of a process or route.
 3455	Terminology	Identify the correctly spelt word that matches this definition: the system of specialised terms used in a subject.	Terminollogy	Termenology	Terminnology	Correct spelling: Terminology. Meaning: the system of specialised terms used in a subject.
 3456	Termite	Identify the correctly spelt word that matches this definition: a social insect that commonly feeds on wood.	Termitte	Termmite	Terrmite	Correct spelling: Termite. Meaning: a social insect that commonly feeds on wood.
 3457	Terrestrial	Identify the correctly spelt word that matches this definition: relating to the earth or living on land.	Terestrial	Terrestrrial	Terresterial	Correct spelling: Terrestrial. Meaning: relating to the earth or living on land.
@@ -79,7 +79,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 3478	Thrive	Identify the correctly spelt word that matches this definition: grow or develop successfully.	Thrivve	Thriive	Thryve	Correct spelling: Thrive. Meaning: grow or develop successfully.
 3479	@quarantine	The source merges two words with stray characters. Confirm the original.
 3480	Throughout	Identify the correctly spelt word that matches this definition: during the whole period or in every part of something.	Througout	Throughhout	Througghout	Correct spelling: Throughout. Meaning: during the whole period or in every part of something.
-3481	@quarantine	The extracted fragment hrust lacks its initial letter. Confirm the printed headword.
+3481	Thrust	Choose the standard spelling for this meaning: to push something suddenly and forcefully in a direction.	Thurst	Thrusst	Thruest	The standard spelling is Thrust. It means to push something suddenly and forcefully in a direction.
 3482	Thunderous	Identify the correctly spelt word that matches this definition: extremely loud like thunder.	Thunderrous	Thunderuos	Thundderous	Correct spelling: Thunderous. Meaning: extremely loud like thunder.
 3483	@quarantine	Multiple fragments and an unexplained mark are merged in the source.
 3484	@quarantine	Source entry is unreadable.
