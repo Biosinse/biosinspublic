@@ -106,6 +106,7 @@ def lifecycle(browser, width, height):
     page.locator("#clearSelBtn").click()
     page.locator("#leafSearch").fill("B1")
     page.locator('[data-leaf-check="B1"]').check()
+    page.get_by_label("Alphabet practice").select_option("B")
     choose(page,"countMode","preset-10")
     page.once("dialog",lambda dialog:dialog.dismiss())
     page.locator("#startBtn").click()
@@ -135,8 +136,16 @@ def lifecycle(browser, width, height):
         page.locator("#dlBtn").click()
     saved = json.loads(Path(dl.value.path()).read_text())
     assert len(saved["questions"])==1 and saved["retryOf"]
+    assert saved["scope"]["initialLetter"]=="B"
+    q=saved["questions"][0]
+    assert q["leafId"]=="B1"
+    source=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())
+    row=next(leaf for leaf in source["leaves"] if leaf["id"]=="B1")["rows"][q["pos"]-1]
+    assert row[6].upper().startswith("B"), row
+
     page.locator('a[data-nav="myresults"]').click()
     expect(page.locator('#myList a')).to_have_count(2)
+    expect(page.locator('#myList')).to_contain_text('Letter B')
     page.locator("#importBackupInput").set_input_files({"name":"result.json","mimeType":"application/json","buffer":json.dumps(saved).encode()})
     expect(page.locator("#myMsg")).to_contain_text("Already saved")
     page.locator('#myList a').first.click()
