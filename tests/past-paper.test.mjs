@@ -112,3 +112,31 @@ test('independent key credits alternatives, excludes defective questions and app
  assert.equal(s.correct,5);assert.equal(s.wrong,1);assert.equal(s.excluded,5);
  assert.equal(s.score,13.5);
 });
+
+test('June 2025 release contains all original question IDs, native options and exact source-crop assets',()=>{
+ const p=originalPaper('csir-net','life-sciences',2025,'june','shift-1');
+ assert.ok(p);assert.ok(validatePaper(p));assert.equal(p.questions.length,145);
+ assert.deepEqual(p.parts.map(x=>x.count),[20,50,75]);
+ assert.equal(new Set(p.questions.map(q=>q.id)).size,145);
+ assert.equal(p.questions.reduce((sum,q)=>sum+q.optionText.length,0),580);
+ assert.equal(p.questions[144].id,'835594732');assert.match(p.questions[144].optionIdStatus,/original option IDs absent/);
+ const assets=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2025-june/'));
+ assert.equal(assets.length,29);assert.equal(new Set(assets.map(x=>x.path)).size,29);
+ const assetPaths=new Set(assets.map(x=>x.path));
+ for(const q of p.questions){assert.ok(q.stem.trim());assert.equal(q.optionText.length,4);assert.ok(q.optionText.every(o=>o.trim()));if(q.stem.includes('[[figure]]'))assert.ok(q.image);if(q.image)assert.ok(assetPaths.has(q.image));for(const f of q.optionFigures??[])if(f)assert.ok(assetPaths.has(f.image));}
+ for(const a of assets){assert.match(a.path,/figure-\d+(?:-option-\d+)?\.png$/);assert.deepEqual([...a.bytes.subarray(0,8)],[137,80,78,71,13,10,26,10]);}
+ assert.equal(p.questions[121].optionFigures.length,4);assert.equal(p.questions[142].optionFigures.length,4);
+ assert.equal(p.answerKeyType,'official-source-copy');assert.equal(Object.keys(p.answerKey).length,145);
+ assert.equal(p.answerKey['835594736'],'dropped');
+ for(const [id,indices] of [['835594714',[3,4]],['835594764',[2,3]]]){
+  const q=p.questions.find(q=>q.id===id);assert.deepEqual(p.answerKey[id],indices.map(i=>q.options[i-1]));
+  for(const i of indices)assert.equal(summarise(p,{[id]:q.options[i-1]}).correct,1);
+ }
+ const map=new Map(makePages().map(x=>[x.path,x])),root='/exams/csir-net/life-sciences/previous-year-papers/2025/june/shift-1/';
+ const page=map.get(root+'view/');assert.ok(page);assert.ok(map.has(root+'attend/'));
+ assert.equal((page.content.match(/data-question-number="/g)||[]).length,145);
+ assert.equal((page.content.match(/class="paper-native-options"/g)||[]).length,145);
+ assert.match(page.content,/paper-data-table/);assert.doesNotMatch(page.content,/\[\[figure\]\]/);
+ assert.doesNotMatch(page.content,/<(?:iframe|embed|object)\b|csir-2025-june\/\d{3}\.jpg|Chosen Option|Application No/i);
+ assert.equal((page.content.match(/\/assets\/papers\/csir-2025-june\/figure-[^"]+\.png/g)||[]).length,29);
+});
