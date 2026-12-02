@@ -24,6 +24,8 @@ function reviewFor(leaf, row) {
   return original && JSON.stringify(original) === JSON.stringify(row) ? review : null;
 }
 function reviewedPrompt(leaf, review) {
+  if (review.stem.includes('_____')) return 'Select the most appropriate option to complete the expression.' + '\n' + review.stem;
+  if (review.answer.includes(' ')) return 'Select the expression that best fits the description.' + '\n' + review.stem;
   const instruction = leaf.kind.startsWith('ows')
     ? 'Select the most appropriate one-word substitution for the given phrase.'
     : 'Select the most appropriate answer.';
@@ -100,7 +102,8 @@ function repairLegacyBank(bank){
   for(const row of leaf.rows)row[7]=cleanQuestionText(row[7],row[5]);return bank;
 }
 function rowEligible(leaf,r){
-  if(reviewFor(leaf,r)) return true;
+  const review=reviewFor(leaf,r);
+  if(review) return !review.quarantine;
   if(qualityHold.has(leaf.id+':'+r[0])) return false;
   if(isPracticeKind(leaf.kind)) return r[8]===1 && Array.isArray(r[6]) && r[6].length===4 && Number.isInteger(r[7]) && r[7]>=0 && r[7]<r[6].length && r[6].every(x=>norm(x)) && new Set(r[6].map(norm)).size===r[6].length && !!norm(r[5]);
   return r[11]===1 && !!norm(r[6]) && !!norm(canonicalAnswer(leaf,r)) && !/\[(?:unreadable|unlocated)/i.test(String(r[6])+' '+String(canonicalAnswer(leaf,r)));
@@ -755,7 +758,7 @@ async function importDocxFile(file, statusEl){
 }
 function renderImport(){
   const el=document.getElementById('view-import');
-  let rowsHtml=state.bank.leaves.map(leaf=>{ const src=leaf.rows.length; const elig=leaf.rows.filter(r=> rowEligible(leaf,r)).length; const excl=src-elig; const reasons={}; for(const r of leaf.rows){ const e=rowEligible(leaf,r); if(!e){ const rs=qualityHold.has(leaf.id+':'+r[0])?'Manual OCR quality hold':(isVocabKind(leaf.kind)?r[12]:r[9])||'Invalid or ambiguous row'; reasons[rs]=(reasons[rs]||0)+1; } } const top=Object.entries(reasons).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>esc(k)+' ('+v+')').join('; '); return '<tr><td>'+esc(leaf.code)+' \u2014 '+esc(leaf.title)+'</td><td>'+src+'</td><td>'+elig+'</td><td>'+excl+'</td><td>'+(top||'\u2014')+'</td></tr>'; }).join('');
+  let rowsHtml=state.bank.leaves.map(leaf=>{ const src=leaf.rows.length; const elig=leaf.rows.filter(r=> rowEligible(leaf,r)).length; const excl=src-elig; const reasons={}; for(const r of leaf.rows){ const e=rowEligible(leaf,r); if(!e){ const rs=reviewFor(leaf,r)?.quarantine || (qualityHold.has(leaf.id+':'+r[0])?'Manual OCR quality hold':(isVocabKind(leaf.kind)?r[12]:r[9])||'Invalid or ambiguous row'); reasons[rs]=(reasons[rs]||0)+1; } } const top=Object.entries(reasons).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>esc(k)+' ('+v+')').join('; '); return '<tr><td>'+esc(leaf.code)+' \u2014 '+esc(leaf.title)+'</td><td>'+src+'</td><td>'+elig+'</td><td>'+excl+'</td><td>'+(top||'\u2014')+'</td></tr>'; }).join('');
   const totalSrc=state.bank.leaves.reduce((a,l)=>a+l.rows.length,0); const totalElig=state.bank.leaves.reduce((a,l)=>a+l.rows.filter(r=>rowEligible(l,r)).length,0);
   el.innerHTML='<h2>Question bank</h2><p class="muted">Import a DOCX to replace the local question bank. OCR-derived entries may contain errors; excluded rows are not scored. The supplied source text is retained.</p><div class="card"><label>Choose the DOCX file<input id="docxInput" type="file" accept=".docx"></label><div id="importStatus" style="margin-top:10px"></div><p class="muted">The file is parsed in this browser. Nothing is uploaded.</p></div><div class="card" style="margin-top:12px"><h3>Question bank audit</h3><p class="muted">Total source '+totalSrc+' \u2022 Eligible '+totalElig+' \u2022 Excluded '+(totalSrc-totalElig)+'. Excluded rows are hidden from tests and drills. Top exclusion reasons are shown per leaf.</p><table><thead><tr><th>Subsection</th><th>Source</th><th>Eligible</th><th>Excluded</th><th>Top exclusion reasons</th></tr></thead><tbody>'+rowsHtml+'</tbody></table></div>';
   document.getElementById('docxInput').addEventListener('change',async(e)=>{ const f=e.target.files[0]; if(!f) return; await importDocxFile(f, document.getElementById('importStatus')); });

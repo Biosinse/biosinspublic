@@ -54,11 +54,13 @@ for (const leaf of engine.state.bank.leaves) {
     if (reasons.length) flags[leaf.id].push([row[0],...reasons]);
   }
   const completed=Object.keys(reviewed).length;
+  const quarantined=Object.values(reviewed).filter(review=>review.quarantine).length;
+  manifest.quarantinedEntries+=quarantined;
   const total=leaf.rows.length;
   manifest.totalSourceEntries+=total;
   manifest.completedEntries+=completed;
-  manifest.legacyExcludedPendingReview+=total-scope.length;
-  manifest.sections.push({id:leaf.id,total,completed,pending:total-completed,percentage:+(100*completed/total).toFixed(2),
+  manifest.legacyExcludedPendingReview+=total-scope.length-quarantined;
+  manifest.sections.push({id:leaf.id,total,completed,quarantined,pending:total-completed,percentage:+(100*completed/total).toFixed(2),
     eligibleSourceRows:scope.length,uniqueFullScopeQuestions:result.total,automatedFlags:flags[leaf.id].length});
   for(let start=1;start<=total;start+=100) {
     const end=Math.min(start+99,total);
@@ -72,8 +74,8 @@ for (const leaf of engine.state.bank.leaves) {
   }
 }
 manifest.pendingEntries=manifest.totalSourceEntries-manifest.completedEntries;
-manifest.reconstructedQuestions=manifest.completedEntries;
-manifest.correctedEntries=manifest.completedEntries; // Each reviewed row has a newly edited stem.
+manifest.reconstructedQuestions=manifest.completedEntries-manifest.quarantinedEntries;
+manifest.correctedEntries=manifest.reconstructedQuestions; // Each reviewed row has a newly edited stem.
 manifest.verifiedDistractors=manifest.reconstructedQuestions*3;
 manifest.lastCompletedCheckpoint=manifest.batches.filter(b=>b.status==='validated').at(-1)?.id??null;
 for(const [file,record] of [['progress.json',manifest],['source-flags.json',flags]]) {

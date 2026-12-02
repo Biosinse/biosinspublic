@@ -37,6 +37,11 @@ export async function compileEnglishBank() {
       const row = leaf.rows[Number(pos) - 1];
       const where = file + ' at ' + pos;
       if (!row || Number(pos) !== +start + offset || reviewed[pos]) throw new Error('Source coverage conflict: ' + where);
+      if (answer === '@quarantine') {
+        if (fields.length !== 3 || !stem.trim()) throw new Error('Missing quarantine explanation: ' + where);
+        reviewed[pos] = { quarantine: stem };
+        continue;
+      }
       if (fields.length !== 7 || fields.some(v => !v || v !== v.trim())) throw new Error('Incomplete field: ' + where);
       const options = [answer, d1, d2, d3];
       if (new Set(options.map(normalise)).size !== 4) throw new Error('Duplicate options: ' + where);

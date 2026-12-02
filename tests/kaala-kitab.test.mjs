@@ -120,6 +120,7 @@ test('every reviewed row produces its authored choices, explanation and exact so
     const byPosition=new Map(questions.map(q=>[q.pos,q]));
     for(const [position,review] of Object.entries(records)){
       const q=byPosition.get(Number(position));
+      if(review.quarantine){assert.equal(q,undefined);continue;}
       assert.ok(q,id+':'+position);
       assert.equal(q.origin,'authored-practice');
       assert.equal(q.options[q.correctIndex],review.answer);
