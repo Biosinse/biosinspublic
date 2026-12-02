@@ -36,3 +36,9 @@ Reviewed all 141 C8 quarantines and restored 100 as newly authored contextual qu
 | 0301–0400 | 19 |
 | 0401–0500 | 12 |
 | 0501–0575 | 13 |
+
+## Checkpoint 4 — C9 adapted antonym practice
+
+Reviewed all 64 C9 holds. Restored 20 practice items with clearly readable targets and original answer indices. The question and option wording is adapted, not an authenticated reproduction of the printed item; every explanation explicitly identifies the adaptation. The original source remains immutable. Remaining C9 holds: 44. Cumulative recovery: 195/745; 550 remain quarantined. Full regression and browser validation required before merge.
+
+Recovered positions: 2, 8, 14, 15, 18, 26, 46, 49, 50, 72, 92, 107, 124, 137, 154, 158, 167, 172, 188, 199.
