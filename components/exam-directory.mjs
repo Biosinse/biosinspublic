@@ -21,11 +21,11 @@ const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>p
 for(const e of examDirectory){
  if(e.existing)continue;
  const er=root(e), ec=[...base,[e.name,er]];
- add(er,e.name,'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?['ug','pg'].map(level=>'<h2 class="directory-heading">CUET '+level.toUpperCase()+'</h2>'+grid(e.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book')))).join(''):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book')))),true);
+ add(er,e.name,'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?['ug','pg'].map(level=>'<h2 class="directory-heading">CUET '+level.toUpperCase()+'</h2>'+grid(e.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book')))).join(''):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book')))),e.slug==='csir-net'||e.slug==='upessc');
  for(const p of e.papers){
  const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
  const intro='Unit cards are BioSins topic groupings for navigation; refer to the official syllabus for exact scope and numbering.';
- add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr)+'<h2 class="directory-heading">Units and topics</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i),u,'Study unit '+String(i+1).padStart(2,'0'),'Study, quick revision and previous-year questions.'))),true);
+ add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr)+'<h2 class="directory-heading">Units and topics</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i),u,'Study unit '+String(i+1).padStart(2,'0'),'Study, quick revision and previous-year questions.'))),e.slug==='csir-net'||e.slug==='upessc');
  for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
  add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label))));
  }
