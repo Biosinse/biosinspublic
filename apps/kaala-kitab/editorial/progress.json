@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 9227,
-  "pendingEntries": 11162,
-  "correctedEntries": 8038,
-  "reconstructedQuestions": 8343,
+  "completedEntries": 9424,
+  "pendingEntries": 10965,
+  "correctedEntries": 8194,
+  "reconstructedQuestions": 8499,
   "preservedEntries": 260,
   "repairedEntries": 415,
-  "verifiedDistractors": 27054,
+  "verifiedDistractors": 27522,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 22869,
+  "authoredDistractors": 23337,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 209,
-  "legacyExcludedPendingReview": 616,
+  "quarantinedEntries": 250,
+  "legacyExcludedPendingReview": 596,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -188,14 +188,14 @@
     {
       "id": "C6",
       "total": 1267,
-      "completed": 1070,
-      "quarantined": 55,
-      "pending": 197,
-      "percentage": 84.45,
+      "completed": 1267,
+      "quarantined": 96,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 1192,
-      "uniqueFullScopeQuestions": 1192,
-      "automatedFlags": 28
+      "eligibleSourceRows": 1171,
+      "uniqueFullScopeQuestions": 1171,
+      "automatedFlags": 0
     },
     {
       "id": "C7",
@@ -1275,24 +1275,24 @@
       "id": "C6-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "partial",
-      "completed": 70,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": "b3fd81a2b2c3f503c626f8f530bdb47a49d60685"
     },
     {
       "id": "C6-1101-1200",
       "from": 1101,
       "to": 1200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C6-1201-1267",
       "from": 1201,
       "to": 1267,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 67,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "C6-0901-1000",
-  "nextPendingBatch": "C6-1001-1100"
+  "lastCompletedCheckpoint": "C6-1201-1267",
+  "nextPendingBatch": "C7-0001-0100"
 }
