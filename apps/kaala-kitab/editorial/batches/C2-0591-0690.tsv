@@ -9,7 +9,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 598	Culpability	Select the synonym of GUILT in this context: establish guilt in court.	Innocence	Acquittal	Exoneration	Guilt means culpability in this context.
 599	Credulity	Select the synonym of GULLIBILITY in this context: gullibility about false claims.	Scepticism	Discernment	Discretion	Gullibility means credulity in this context.
 600	Trite	Select the synonym of HACKNEYED in this context: a hackneyed expression.	Original	Fresh	Innovative	Hackneyed means trite in this context.
-601	Vision	Select the synonym of HALLUCINATION in this context: a visual hallucination.	Observation	Reality	Fact	Hallucination means vision in this context.
+601	Illusory perception	Select the synonym of HALLUCINATION in this context: experience a hallucination.	Verified observation	Accurate recollection	Reasoned deduction	Hallucination means illusory perception in this context.
 602	Hinder	Select the synonym of HAMPER in this context: hamper rescue work.	Assist	Facilitate	Accelerate	Hamper means hinder in this context.
 603	Unfortunate	Select the synonym of HAPLESS in this context: a hapless traveller.	Fortunate	Privileged	Successful	Hapless means unfortunate in this context.
 604	Joy	Select the synonym of HAPPINESS in this context: happiness at the reunion.	Grief	Anguish	Despair	Happiness means joy in this context.
@@ -73,9 +73,9 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 662	Incarceration	Select the synonym of IMPRISONMENT in this context: a term of imprisonment.	Release	Freedom	Acquittal	Imprisonment means incarceration in this context.
 663	Rash	Select the synonym of IMPRUDENT in this context: an imprudent investment.	Cautious	Judicious	Sensible	Imprudent means rash in this context.
 664	Attributes	Select the synonym of IMPUTES in this context: imputes dishonesty to a rival.	Denies	Disproves	Exonerates	Imputes means attributes in this context.
-665	Accidental	Select the synonym of INADVERTENT in this context: an inadvertent omission.	Deliberate	Intentional	Planned	Inadvertent means accidental in this context.
+665	Unintentional	Select the synonym of INADVERTENT in this context: an inadvertent omission.	Deliberate	Intentional	Planned	Inadvertent means unintentional in this context.
 666	Exhaustion	Select the synonym of INANITION in this context: inanition caused by starvation.	Vigour	Energy	Robustness	Inanition means exhaustion in this context.
-667	Inexpressive	Select the synonym of INARTICULATE in this context: an inarticulate response.	Eloquent	Fluent	Articulate	Inarticulate means inexpressive in this context.
+667	Incoherent	Select the synonym of INARTICULATE in this context: an inarticulate response.	Eloquent	Fluent	Articulate	Inarticulate means incoherent in this context.
 668	Infuriated	Select the synonym of INCENSED in this context: incensed by the insult.	Pacified	Soothed	Reassured	Incensed means infuriated in this context.
 669	Continuously	Select the synonym of INCESSANTLY in this context: complain incessantly.	Occasionally	Intermittently	Sporadically	Incessantly means continuously in this context.
 670	Occurrence	Select the synonym of INCIDENT in this context: an unexpected incident.	Intention	Plan	Expectation	Incident means occurrence in this context.
