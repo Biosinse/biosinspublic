@@ -31,57 +31,7 @@
       "Check OCR or alternative senses"
     ]
   ],
-  "F-i": [
-    [
-      24,
-      "ambiguous OCR"
-    ],
-    [
-      64,
-      "homonym pair expected"
-    ],
-    [
-      66,
-      "ambiguous OCR"
-    ],
-    [
-      67,
-      "ambiguous OCR"
-    ],
-    [
-      74,
-      "ambiguous OCR",
-      "Check OCR or alternative senses"
-    ],
-    [
-      75,
-      "ambiguous OCR"
-    ],
-    [
-      77,
-      "ambiguous OCR"
-    ],
-    [
-      78,
-      "homonym pair expected"
-    ],
-    [
-      79,
-      "ambiguous OCR"
-    ],
-    [
-      80,
-      "homonym pair expected"
-    ],
-    [
-      81,
-      "ambiguous OCR"
-    ],
-    [
-      82,
-      "homonym pair expected"
-    ]
-  ],
+  "F-i": [],
   "F-DELHI": [],
   "F-ii": [
     [
