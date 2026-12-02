@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
-import {examSymbol,paperSymbol,scientificSymbol,scientificIcon} from '../components/scientific-icons.mjs';
+import {examSymbol,paperSymbol,scientificSymbol,scientificIcon,papers} from '../components/scientific-icons.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
 import {readFileSync} from 'node:fs';
 const pages=new Map(makePages().map(p=>[p.path,p]));
@@ -26,4 +26,11 @@ test('exam, subject and unit cards render science icons rather than generic book
  assert.match(pages.get('/exams/gate-xl/zoology/').content,/data-science-icon="pulse"/);
  const css=readFileSync(new URL('../css/exam-directory.css',import.meta.url),'utf8');
  assert.match(css,/\.directory-card h3\{font:700/);
+});
+
+test('every paper is explicitly mapped and different papers in each exam use distinct icons',()=>{
+ for(const exam of examDirectory){
+  const symbols=exam.papers.map(p=>{assert.ok(Object.hasOwn(papers,p.slug),exam.slug+'/'+p.slug);const symbol=paperSymbol(p.slug,p.name);assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));return symbol;});
+  assert.equal(new Set(symbols).size,symbols.length,exam.slug+' has repeated paper icons');
+ }
 });
