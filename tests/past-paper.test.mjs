@@ -207,6 +207,17 @@ test('June 2024 Shift 1 has native questions, exact original figures and officia
  const q=p.questions.find(q=>q.id==='703630');assert.deepEqual(p.answerKey[q.id],[q.options[0],q.options[1]]);
  for(const i of [0,1])assert.equal(summarise(p,{[q.id]:q.options[i]}).correct,1);
  assert.equal(summarise(p,{[q.id]:q.options[2]}).score,-1);
+ const perfect={};
+ for(const part of p.parts){
+  for(const item of p.questions.filter(x=>x.part===part.id).slice(0,part.limit)){
+   assert.equal(choose(p,perfect,item,item.options.indexOf(p.answerKey[item.id][0])),true);
+  }
+ }
+ const result=summarise(p,perfect);
+ assert.equal(result.attempted,75);assert.equal(result.correct,75);assert.equal(result.score,200);
+ const other=originalPaper('csir-net','life-sciences',2024,'december','shift-2');
+ assert.notEqual(p.id,other.id);
+ assert.equal(sanitise(other,{id:p.id,started:10,deadline:1000,index:0,answers:perfect,flags:[]}),null);
  const map=new Map(makePages().map(x=>[x.path,x])),root='/exams/csir-net/life-sciences/previous-year-papers/2024/june/shift-1/';
  const page=map.get(root+'view/');assert.ok(page);assert.ok(map.has(root+'attend/'));
  assert.equal((page.content.match(/data-question-number="/g)||[]).length,145);
