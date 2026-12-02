@@ -20,15 +20,6 @@
   "D2": [],
   "D3": [
     [
-      550,
-      "unreadable",
-      "Check OCR or alternative senses"
-    ],
-    [
-      551,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
       611,
       "ambiguous OCR (multiple tokens merged)"
     ],
