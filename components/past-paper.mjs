@@ -15,7 +15,7 @@ const partNav=(p,view)=>'<nav class="paper-parts" aria-label="Paper sections">'+
 const fig=(q,lazy=true)=>'<div class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="Original question '+q.n+' including the options. Use reading zoom to enlarge." '+(lazy?'loading="lazy" ':'')+'decoding="async"></div>';
 // Escape all transcribed text. Figures are separate assets, not question screenshots.
 export function nativeQuestion(q){
- return '<div class="paper-native"><p class="paper-stem">'+safe(q.stem)+'</p>'+(q.image?'<figure class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="'+safe(q.figureAlt)+'" loading="lazy"></figure>':'')+'<ol class="paper-native-options">'+q.optionText.map(o=>'<li>'+safe(o)+'</li>').join('')+'</ol></div>';
+ return '<div class="paper-native"><p class="paper-stem">'+safe(q.stem)+'</p>'+(q.image?'<figure class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="'+safe(q.figureAlt)+'" loading="lazy"></figure>':'')+'<ol class="paper-native-options">'+q.optionText.map((o,i)=>{const f=q.optionFigures?.[i];return '<li>'+safe(o)+(f?'<img src="'+safe(f.image)+'" width="'+f.width+'" height="'+f.height+'" alt="'+safe(f.figureAlt)+'" loading="lazy">':'')+'</li>';}).join('')+'</ol></div>';
 }
 const questionBody=q=>q.stem?nativeQuestion(q):fig(q);
 export function viewPaper(p,root){
