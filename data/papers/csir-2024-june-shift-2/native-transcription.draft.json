@@ -1,0 +1,596 @@
+{
+  "status": "draft-not-publishable",
+  "completed": 20,
+  "rows": [
+    {
+      "n": 1,
+      "id": "703002",
+      "part": "A",
+      "stem": "If liars always lie and truthful persons never, and in a group of 10 persons everyone calls all others liars, then the number of liars among the 10 is",
+      "optionText": [
+        "10",
+        "9",
+        "5",
+        "1"
+      ],
+      "options": [
+        "703002-local-1",
+        "703002-local-2",
+        "703002-local-3",
+        "703002-local-4"
+      ],
+      "sourceRegion": {
+        "page": 4,
+        "box": [
+          32.076,
+          156.712,
+          567.29,
+          291.861
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 2,
+      "id": "703006",
+      "part": "A",
+      "stem": "A chess board contains 64 squares of 5 cm size, in 8 rows and 8 columns, alternately black and white. What is the total length of edges (in m) between the squares in the chessboard?",
+      "optionText": [
+        "2.8",
+        "3.2",
+        "5.6",
+        "6.4"
+      ],
+      "options": [
+        "703006-local-1",
+        "703006-local-2",
+        "703006-local-3",
+        "703006-local-4"
+      ],
+      "sourceRegion": {
+        "page": 4,
+        "box": [
+          32.076,
+          570.237,
+          579.674,
+          714.001
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 3,
+      "id": "703019",
+      "part": "A",
+      "stem": "In a family of two males and three females, A is the daughter of B and sister of C. E is the spouse of B and mother of D. C is not the brother of D. Which of the following statements is NOT correct?",
+      "optionText": [
+        "E is the mother of A",
+        "D is the sister of C",
+        "C is the daughter of B",
+        "A is the sister of D"
+      ],
+      "options": [
+        "703019-local-1",
+        "703019-local-2",
+        "703019-local-3",
+        "703019-local-4"
+      ],
+      "sourceRegion": {
+        "page": 5,
+        "box": [
+          32.076,
+          486.778,
+          558.136,
+          643.465
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 4,
+      "id": "703005",
+      "part": "A",
+      "stem": "The difference between a three-digit number (with non-repeating digits) and the same number in the reverse order is always divisible by",
+      "optionText": [
+        "33",
+        "22",
+        "13",
+        "31"
+      ],
+      "options": [
+        "703005-local-1",
+        "703005-local-2",
+        "703005-local-3",
+        "703005-local-4"
+      ],
+      "sourceRegion": {
+        "page": 6,
+        "box": [
+          32.076,
+          508.316,
+          561.905,
+          641.311
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 5,
+      "id": "703017",
+      "part": "A",
+      "stem": "A car is moving along a bend in a road. The bend forms a large quarter circle. If the distance between the left and right wheels of the car is 2 m, then the difference between the distances travelled by the inner wheels and the outer wheels (in m) as it traverses the bend is",
+      "optionText": [
+        "0",
+        "2",
+        "π",
+        "2π"
+      ],
+      "options": [
+        "703017-local-1",
+        "703017-local-2",
+        "703017-local-3",
+        "703017-local-4"
+      ],
+      "sourceRegion": {
+        "page": 7,
+        "box": [
+          32.076,
+          476.009,
+          578.058,
+          641.311
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 6,
+      "id": "703003",
+      "part": "A",
+      "stem": "The speed of a car travelling with variable acceleration along a straight line is shown in the figure.\n\n[[figure]]\n\nIf a₁, a₂, a₃ are the accelerations at times t₁, t₂, t₃, respectively, then",
+      "optionText": [
+        "a₁ = a₂ = a₃",
+        "a₁ > a₃ > a₂",
+        "a₂ > a₃ > a₁",
+        "a₃ > a₂ > a₁"
+      ],
+      "options": [
+        "703003-local-1",
+        "703003-local-2",
+        "703003-local-3",
+        "703003-local-4"
+      ],
+      "sourceRegion": {
+        "page": 9,
+        "box": [
+          32.076,
+          26.947,
+          546.829,
+          364.013
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Graph of the car’s speed over time"
+    },
+    {
+      "n": 7,
+      "id": "703004",
+      "part": "A",
+      "stem": "The following graph shows the mortality risk of a disease with respect to parameters A and B.\n\n[[figure]]\n\nWhich of the following combinations of parameters is associated with the lowest mortality risk?",
+      "optionText": [
+        "The lowest value of A - B",
+        "The lowest value of B - A",
+        "The lowest values of both A and B",
+        "The highest values of both A and B"
+      ],
+      "options": [
+        "703004-local-1",
+        "703004-local-2",
+        "703004-local-3",
+        "703004-local-4"
+      ],
+      "sourceRegion": {
+        "page": 10,
+        "box": [
+          32.076,
+          128.713,
+          520.983,
+          514.777
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Graph of mortality risk with parameters A and B"
+    },
+    {
+      "n": 8,
+      "id": "703010",
+      "part": "A",
+      "stem": "The cost of 2 mangoes, 1 coconut and 2 bananas is Rs 71, while the cost of 5 mangoes, 3 coconuts and 4 bananas is Rs 182. What is the cost of 1 mango and 1 coconut?",
+      "optionText": [
+        "It cannot be calculated",
+        "Rs 40",
+        "Rs 47",
+        "Rs 53"
+      ],
+      "options": [
+        "703010-local-1",
+        "703010-local-2",
+        "703010-local-3",
+        "703010-local-4"
+      ],
+      "sourceRegion": {
+        "page": 11,
+        "box": [
+          32.076,
+          572.929,
+          548.444,
+          718.309
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 9,
+      "id": "703013",
+      "part": "A",
+      "stem": "Three comparable brands of 1 litre cans of a liquid detergent are available in a shop with different offers as shown in the table.\n\n| Brand | List price (in Rs per can) | Offer |\n| A | 320 | 1/3rd extra |\n| B | 332 | 1 free for 3 |\n| C | 300 | 20% discount |\n\nIf 4 litres of detergent is to be purchased, then the best choice (based on unit price) would be",
+      "optionText": [
+        "A or B",
+        "A or C",
+        "B or C",
+        "B"
+      ],
+      "options": [
+        "703013-local-1",
+        "703013-local-2",
+        "703013-local-3",
+        "703013-local-4"
+      ],
+      "sourceRegion": {
+        "page": 13,
+        "box": [
+          32.076,
+          64.638,
+          553.828,
+          340.86
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 10,
+      "id": "703020",
+      "part": "A",
+      "stem": "The largest integer between 1 and 10⁵ when written in words that does not contain the letter 'N' or 'n' in its name is",
+      "optionText": [
+        "88",
+        "100000",
+        "88888",
+        "8"
+      ],
+      "options": [
+        "703020-local-1",
+        "703020-local-2",
+        "703020-local-3",
+        "703020-local-4"
+      ],
+      "sourceRegion": {
+        "page": 14,
+        "box": [
+          32.076,
+          64.638,
+          530.137,
+          196.556
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 11,
+      "id": "703015",
+      "part": "A",
+      "stem": "Human females have two X chromosomes, each of which can be passed on to their son or daughter with equal probability. Human males have one X chromosome which is passed on to their daughters and one Y chromosome which is passed on to their sons. Assuming equal numbers of males and females in a population, if an X chromosome is randomly sampled from the population, what is the probability that it was inherited from a female of the previous generation?",
+      "optionText": [
+        "1/3",
+        "1/4",
+        "2/3",
+        "3/4"
+      ],
+      "options": [
+        "703015-local-1",
+        "703015-local-2",
+        "703015-local-3",
+        "703015-local-4"
+      ],
+      "sourceRegion": {
+        "page": 14,
+        "box": [
+          32.076,
+          469.009,
+          566.751,
+          687.079
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 12,
+      "id": "703009",
+      "part": "A",
+      "stem": "The graph shows the distribution of lifespan (in years) for individuals from species 1 and species 2.\n\n[[figure]]\n\nIf μ and σ represent mean and standard deviation of the lifespan, respectively, then, which of the following statements is true?",
+      "optionText": [
+        "μ₁ > μ₂; σ₁ > σ₂",
+        "μ₁ = μ₂; σ₁ = σ₂",
+        "μ₁ = μ₂; σ₁ > σ₂",
+        "μ₁ = μ₂; σ₁ < σ₂"
+      ],
+      "options": [
+        "703009-local-1",
+        "703009-local-2",
+        "703009-local-3",
+        "703009-local-4"
+      ],
+      "sourceRegion": {
+        "page": 16,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Distributions of lifespan for individuals from species 1 and species 2"
+    },
+    {
+      "n": 13,
+      "id": "703018",
+      "part": "A",
+      "stem": "Two rings made of metals A and B with ring A having a larger diameter, are placed concentrically leaving an annular gap. The thermal expansion coefficients of the two metals are Cₐ and Cᵦ. Identify the correct statement(s) from the following.\n\nA. The gap will decrease if Cₐ < Cᵦ.\nB. The gap will remain the same if Cₐ = Cᵦ.\nC. The gap will increase if Cₐ < Cᵦ.",
+      "optionText": [
+        "Only A",
+        "A and B",
+        "Only C",
+        "B and C"
+      ],
+      "options": [
+        "703018-local-1",
+        "703018-local-2",
+        "703018-local-3",
+        "703018-local-4"
+      ],
+      "sourceRegion": {
+        "page": 18,
+        "box": [
+          32.076,
+          64.638,
+          565.674,
+          283.246
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 14,
+      "id": "703011",
+      "part": "A",
+      "stem": "How many integers can divide 1184 leaving a remainder of 29?",
+      "optionText": [
+        "8",
+        "5",
+        "7",
+        "9"
+      ],
+      "options": [
+        "703011-local-1",
+        "703011-local-2",
+        "703011-local-3",
+        "703011-local-4"
+      ],
+      "sourceRegion": {
+        "page": 19,
+        "box": [
+          32.076,
+          64.638,
+          455.832,
+          177.711
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 15,
+      "id": "703014",
+      "part": "A",
+      "stem": "A pen, pencil and an eraser together cost Rs. 21. The pen costs as much more than the pencil as the pencil does than the eraser. How much does the pencil cost?",
+      "optionText": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "options": [
+        "703014-local-1",
+        "703014-local-2",
+        "703014-local-3",
+        "703014-local-4"
+      ],
+      "sourceRegion": {
+        "page": 19,
+        "box": [
+          32.076,
+          435.626,
+          558.674,
+          562.699
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 16,
+      "id": "703012",
+      "part": "A",
+      "stem": "In a class, boys secure 69% marks on the average while girls secure 72% marks on the average. If the average marks of the entire class is 70% which of the following statements is valid?",
+      "optionText": [
+        "The total number of students in the class is two times the number of girls.",
+        "The total number of students in the class is three times the number of boys.",
+        "The boys are two times the number of girls.",
+        "The girls are two times the number of boys."
+      ],
+      "options": [
+        "703012-local-1",
+        "703012-local-2",
+        "703012-local-3",
+        "703012-local-4"
+      ],
+      "sourceRegion": {
+        "page": 20,
+        "box": [
+          32.076,
+          466.855,
+          553.828,
+          629.465
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 17,
+      "id": "703016",
+      "part": "A",
+      "stem": "A cardboard sheet of size 60 cm x 60 cm is used to make hollow cubes having sides of 5 cm. What is the maximum number of cubes that can be made?",
+      "optionText": [
+        "24",
+        "36",
+        "72",
+        "144"
+      ],
+      "options": [
+        "703016-local-1",
+        "703016-local-2",
+        "703016-local-3",
+        "703016-local-4"
+      ],
+      "sourceRegion": {
+        "page": 21,
+        "box": [
+          32.076,
+          517.469,
+          555.444,
+          632.696
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 18,
+      "id": "703001",
+      "part": "A",
+      "stem": "If Pencils are Erasers, some Erasers are Sharpeners, some Erasers are Crayons, no Crayons are Sharpeners but some Crayons are Pencils then in the given Venn diagram, which of the following is represented by the shaded area?\n\n[[figure]]",
+      "optionText": [
+        "Pencils and Sharpeners but not Erasers and Crayons",
+        "Pencils and Erasers but not Sharpeners and Crayons",
+        "Pencils, Erasers, and Sharpeners but not Crayons",
+        "Pencils, Erasers and Crayons but not Sharpeners"
+      ],
+      "options": [
+        "703001-local-1",
+        "703001-local-2",
+        "703001-local-3",
+        "703001-local-4"
+      ],
+      "sourceRegion": {
+        "page": 22,
+        "box": [
+          32.076,
+          442.087,
+          568.367,
+          751.692
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Overlapping pencil, eraser, sharpener and crayon sets with one region shaded"
+    },
+    {
+      "n": 19,
+      "id": "703007",
+      "part": "A",
+      "stem": "A ball of moulding clay, whose radius is a, is remoulded into a cube. What is the approximate length of the side of the largest cube that can be so made?",
+      "optionText": [
+        "0.8a",
+        "1.2a",
+        "1.6a",
+        "2a"
+      ],
+      "options": [
+        "703007-local-1",
+        "703007-local-2",
+        "703007-local-3",
+        "703007-local-4"
+      ],
+      "sourceRegion": {
+        "page": 23,
+        "box": [
+          32.076,
+          486.778,
+          540.367,
+          619.774
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 20,
+      "id": "703008",
+      "part": "A",
+      "stem": "The following spider diagram shows the marks obtained (out of 10) by three students in five tests.\n\n[[figure]]\n\nWhich one of the following is INCORRECT?",
+      "optionText": [
+        "A scored more than C in total",
+        "B scored the highest in total",
+        "A never scored 10 marks in a test",
+        "In Test 5, the combined marks of A and C are equal to the marks of B."
+      ],
+      "options": [
+        "703008-local-1",
+        "703008-local-2",
+        "703008-local-3",
+        "703008-local-4"
+      ],
+      "sourceRegion": {
+        "page": 25,
+        "box": [
+          0,
+          1,
+          612,
+          765
+        ],
+        "fullPageScan": true
+      },
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Spider diagram of three students’ marks across five tests"
+    }
+  ]
+}
