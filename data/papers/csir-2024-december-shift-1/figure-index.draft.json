@@ -1,0 +1,481 @@
+{
+  "sourceSha256": "ebb83fa03d3db9be4974fb63e87f9e3cc03b6d02f095d2b695fefef182b50ba2",
+  "assets": [
+    {
+      "n": 1,
+      "option": 1,
+      "page": 2,
+      "xref": 2064,
+      "sourceSize": [
+        797,
+        545
+      ],
+      "box": [
+        35,
+        128,
+        232,
+        324
+      ],
+      "path": "figure-1-option-1.png"
+    },
+    {
+      "n": 1,
+      "option": 2,
+      "page": 2,
+      "xref": 2064,
+      "sourceSize": [
+        797,
+        545
+      ],
+      "box": [
+        280,
+        128,
+        480,
+        324
+      ],
+      "path": "figure-1-option-2.png"
+    },
+    {
+      "n": 1,
+      "option": 3,
+      "page": 2,
+      "xref": 2064,
+      "sourceSize": [
+        797,
+        545
+      ],
+      "box": [
+        39,
+        337,
+        232,
+        538
+      ],
+      "path": "figure-1-option-3.png"
+    },
+    {
+      "n": 1,
+      "option": 4,
+      "page": 2,
+      "xref": 2064,
+      "sourceSize": [
+        797,
+        545
+      ],
+      "box": [
+        280,
+        337,
+        480,
+        540
+      ],
+      "path": "figure-1-option-4.png"
+    },
+    {
+      "n": 5,
+      "option": null,
+      "page": 4,
+      "xref": 2049,
+      "sourceSize": [
+        721,
+        854
+      ],
+      "box": [
+        5,
+        146,
+        680,
+        632
+      ],
+      "path": "figure-5.png"
+    },
+    {
+      "n": 18,
+      "option": null,
+      "page": 10,
+      "xref": 2005,
+      "sourceSize": [
+        867,
+        752
+      ],
+      "box": [
+        0,
+        240,
+        835,
+        530
+      ],
+      "path": "figure-18.png"
+    },
+    {
+      "n": 84,
+      "option": null,
+      "page": 45,
+      "xref": 1765,
+      "sourceSize": [
+        856,
+        846
+      ],
+      "box": [
+        110,
+        210,
+        700,
+        613
+      ],
+      "path": "figure-84.png"
+    },
+    {
+      "n": 87,
+      "option": null,
+      "page": 48,
+      "xref": 1903,
+      "sourceSize": [
+        853,
+        775
+      ],
+      "box": [
+        143,
+        190,
+        665,
+        515
+      ],
+      "path": "figure-87.png"
+    },
+    {
+      "n": 89,
+      "option": null,
+      "page": 50,
+      "xref": 1891,
+      "sourceSize": [
+        802,
+        857
+      ],
+      "box": [
+        200,
+        126,
+        522,
+        475
+      ],
+      "path": "figure-89.png"
+    },
+    {
+      "n": 91,
+      "option": null,
+      "page": 52,
+      "xref": 1721,
+      "sourceSize": [
+        702,
+        827
+      ],
+      "box": [
+        65,
+        110,
+        660,
+        458
+      ],
+      "path": "figure-91.png"
+    },
+    {
+      "n": 97,
+      "option": null,
+      "page": 57,
+      "xref": 1688,
+      "sourceSize": [
+        865,
+        564
+      ],
+      "box": [
+        222,
+        95,
+        515,
+        280
+      ],
+      "path": "figure-97.png"
+    },
+    {
+      "n": 98,
+      "option": null,
+      "page": 58,
+      "xref": 1682,
+      "sourceSize": [
+        870,
+        868
+      ],
+      "box": [
+        70,
+        140,
+        795,
+        294
+      ],
+      "path": "figure-98.png"
+    },
+    {
+      "n": 101,
+      "option": null,
+      "page": 61,
+      "xref": 1664,
+      "sourceSize": [
+        864,
+        804
+      ],
+      "box": [
+        190,
+        106,
+        630,
+        543
+      ],
+      "path": "figure-101.png"
+    },
+    {
+      "n": 103,
+      "option": null,
+      "page": 63,
+      "xref": 1651,
+      "sourceSize": [
+        636,
+        859
+      ],
+      "box": [
+        80,
+        96,
+        515,
+        295
+      ],
+      "path": "figure-103.png"
+    },
+    {
+      "n": 106,
+      "option": null,
+      "page": 66,
+      "xref": 1633,
+      "sourceSize": [
+        864,
+        700
+      ],
+      "box": [
+        5,
+        220,
+        735,
+        454
+      ],
+      "path": "figure-106.png"
+    },
+    {
+      "n": 109,
+      "option": null,
+      "page": 69,
+      "xref": 1615,
+      "sourceSize": [
+        868,
+        828
+      ],
+      "box": [
+        15,
+        87,
+        557,
+        290
+      ],
+      "path": "figure-109.png"
+    },
+    {
+      "n": 111,
+      "option": null,
+      "page": 71,
+      "xref": 1603,
+      "sourceSize": [
+        880,
+        825
+      ],
+      "box": [
+        35,
+        180,
+        815,
+        640
+      ],
+      "path": "figure-111.png"
+    },
+    {
+      "n": 116,
+      "option": null,
+      "page": 75,
+      "xref": 1728,
+      "sourceSize": [
+        700,
+        894
+      ],
+      "box": [
+        20,
+        124,
+        555,
+        745
+      ],
+      "path": "figure-116.png"
+    },
+    {
+      "n": 120,
+      "option": null,
+      "page": 79,
+      "xref": 1539,
+      "sourceSize": [
+        865,
+        710
+      ],
+      "box": [
+        56,
+        60,
+        525,
+        442
+      ],
+      "path": "figure-120.png"
+    },
+    {
+      "n": 128,
+      "option": null,
+      "page": 87,
+      "xref": 1492,
+      "sourceSize": [
+        856,
+        621
+      ],
+      "box": [
+        54,
+        175,
+        713,
+        410
+      ],
+      "path": "figure-128.png"
+    },
+    {
+      "n": 133,
+      "option": null,
+      "page": 92,
+      "xref": 1462,
+      "sourceSize": [
+        758,
+        846
+      ],
+      "box": [
+        32,
+        175,
+        751,
+        440
+      ],
+      "path": "figure-133.png"
+    },
+    {
+      "n": 141,
+      "option": null,
+      "page": 100,
+      "xref": 1575,
+      "sourceSize": [
+        857,
+        785
+      ],
+      "box": [
+        142,
+        154,
+        675,
+        511
+      ],
+      "path": "figure-141.png"
+    },
+    {
+      "n": 144,
+      "option": null,
+      "page": 103,
+      "xref": 1557,
+      "sourceSize": [
+        859,
+        710
+      ],
+      "box": [
+        86,
+        136,
+        705,
+        450
+      ],
+      "path": "figure-144.png"
+    },
+    {
+      "n": 145,
+      "option": null,
+      "page": 104,
+      "xref": 1427,
+      "sourceSize": [
+        784,
+        880
+      ],
+      "box": [
+        66,
+        74,
+        664,
+        654
+      ],
+      "path": "figure-145.png"
+    },
+    {
+      "n": 103,
+      "option": 1,
+      "page": 63,
+      "xref": 1651,
+      "sourceSize": [
+        636,
+        859
+      ],
+      "box": [
+        86,
+        389,
+        239,
+        482
+      ],
+      "path": "figure-103-option-1.png"
+    },
+    {
+      "n": 103,
+      "option": 2,
+      "page": 63,
+      "xref": 1651,
+      "sourceSize": [
+        636,
+        859
+      ],
+      "box": [
+        86,
+        511,
+        239,
+        605
+      ],
+      "path": "figure-103-option-2.png"
+    },
+    {
+      "n": 103,
+      "option": 3,
+      "page": 63,
+      "xref": 1651,
+      "sourceSize": [
+        636,
+        859
+      ],
+      "box": [
+        86,
+        634,
+        239,
+        730
+      ],
+      "path": "figure-103-option-3.png"
+    },
+    {
+      "n": 103,
+      "option": 4,
+      "page": 63,
+      "xref": 1651,
+      "sourceSize": [
+        636,
+        859
+      ],
+      "box": [
+        86,
+        756,
+        239,
+        854
+      ],
+      "path": "figure-103-option-4.png"
+    }
+  ]
+}
