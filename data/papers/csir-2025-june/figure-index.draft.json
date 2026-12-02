@@ -1,0 +1,527 @@
+{
+  "status": "draft-not-publishable",
+  "assets": [
+    {
+      "n": 5,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 4,
+      "box": [
+        115,
+        75,
+        605,
+        450
+      ],
+      "sourceSize": [
+        764,
+        670
+      ],
+      "path": "figure-5.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 20,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 14,
+      "box": [
+        42,
+        78,
+        666,
+        422
+      ],
+      "sourceSize": [
+        762,
+        616
+      ],
+      "path": "figure-20.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 22,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 16,
+      "box": [
+        65,
+        135,
+        805,
+        305
+      ],
+      "sourceSize": [
+        852,
+        512
+      ],
+      "path": "figure-22.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 72,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 48,
+      "box": [
+        284,
+        155,
+        602,
+        608
+      ],
+      "sourceSize": [
+        877,
+        887
+      ],
+      "path": "figure-72.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 74,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 50,
+      "box": [
+        17,
+        171,
+        843,
+        772
+      ],
+      "sourceSize": [
+        860,
+        1004
+      ],
+      "path": "figure-74.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 77,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 53,
+      "box": [
+        12,
+        264,
+        440,
+        611
+      ],
+      "sourceSize": [
+        866,
+        839
+      ],
+      "path": "figure-77.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 86,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 62,
+      "box": [
+        22,
+        259,
+        843,
+        587
+      ],
+      "sourceSize": [
+        873,
+        1087
+      ],
+      "path": "figure-86.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 88,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 64,
+      "box": [
+        9,
+        90,
+        860,
+        328
+      ],
+      "sourceSize": [
+        879,
+        546
+      ],
+      "path": "figure-88.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 96,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 72,
+      "box": [
+        28,
+        138,
+        834,
+        454
+      ],
+      "sourceSize": [
+        860,
+        802
+      ],
+      "path": "figure-96.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 97,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 73,
+      "box": [
+        51,
+        138,
+        717,
+        451
+      ],
+      "sourceSize": [
+        872,
+        973
+      ],
+      "path": "figure-97.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 102,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 78,
+      "box": [
+        9,
+        143,
+        822,
+        459
+      ],
+      "sourceSize": [
+        869,
+        939
+      ],
+      "path": "figure-102.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 109,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 84,
+      "box": [
+        9,
+        150,
+        884,
+        452
+      ],
+      "sourceSize": [
+        885,
+        722
+      ],
+      "path": "figure-109.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 113,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 87,
+      "box": [
+        107,
+        119,
+        704,
+        504
+      ],
+      "sourceSize": [
+        884,
+        960
+      ],
+      "path": "figure-113.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 114,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 89,
+      "box": [
+        8,
+        164,
+        844,
+        654
+      ],
+      "sourceSize": [
+        857,
+        1098
+      ],
+      "path": "figure-114.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 118,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 93,
+      "box": [
+        170,
+        87,
+        542,
+        379
+      ],
+      "sourceSize": [
+        808,
+        614
+      ],
+      "path": "figure-118.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 122,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 96,
+      "box": [
+        52,
+        138,
+        812,
+        248
+      ],
+      "sourceSize": [
+        848,
+        689
+      ],
+      "path": "figure-122.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 125,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 99,
+      "box": [
+        62,
+        165,
+        580,
+        540
+      ],
+      "sourceSize": [
+        873,
+        1034
+      ],
+      "path": "figure-125.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 131,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 105,
+      "box": [
+        94,
+        143,
+        495,
+        392
+      ],
+      "sourceSize": [
+        863,
+        827
+      ],
+      "path": "figure-131.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 133,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 107,
+      "box": [
+        205,
+        196,
+        678,
+        607
+      ],
+      "sourceSize": [
+        855,
+        860
+      ],
+      "path": "figure-133.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 141,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 114,
+      "box": [
+        20,
+        131,
+        483,
+        466
+      ],
+      "sourceSize": [
+        889,
+        672
+      ],
+      "path": "figure-141.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 143,
+      "option": null,
+      "kind": "original-crop",
+      "sourcePage": 116,
+      "box": [
+        17,
+        72,
+        849,
+        393
+      ],
+      "sourceSize": [
+        857,
+        1143
+      ],
+      "path": "figure-143.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 122,
+      "option": 1,
+      "kind": "original-crop",
+      "sourcePage": 96,
+      "box": [
+        117,
+        299,
+        346,
+        479
+      ],
+      "sourceSize": [
+        848,
+        689
+      ],
+      "path": "figure-122-option-1.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 122,
+      "option": 2,
+      "kind": "original-crop",
+      "sourcePage": 96,
+      "box": [
+        508,
+        298,
+        759,
+        481
+      ],
+      "sourceSize": [
+        848,
+        689
+      ],
+      "path": "figure-122-option-2.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 122,
+      "option": 3,
+      "kind": "original-crop",
+      "sourcePage": 96,
+      "box": [
+        56,
+        569,
+        409,
+        667
+      ],
+      "sourceSize": [
+        848,
+        689
+      ],
+      "path": "figure-122-option-3.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 122,
+      "option": 4,
+      "kind": "original-crop",
+      "sourcePage": 96,
+      "box": [
+        464,
+        569,
+        812,
+        667
+      ],
+      "sourceSize": [
+        848,
+        689
+      ],
+      "path": "figure-122-option-4.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 143,
+      "option": 1,
+      "kind": "original-crop",
+      "sourcePage": 116,
+      "box": [
+        203,
+        523,
+        738,
+        652
+      ],
+      "sourceSize": [
+        857,
+        1143
+      ],
+      "path": "figure-143-option-1.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 143,
+      "option": 2,
+      "kind": "original-crop",
+      "sourcePage": 116,
+      "box": [
+        203,
+        683,
+        738,
+        815
+      ],
+      "sourceSize": [
+        857,
+        1143
+      ],
+      "path": "figure-143-option-2.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 143,
+      "option": 3,
+      "kind": "original-crop",
+      "sourcePage": 116,
+      "box": [
+        203,
+        820,
+        738,
+        940
+      ],
+      "sourceSize": [
+        857,
+        1143
+      ],
+      "path": "figure-143-option-3.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    },
+    {
+      "n": 143,
+      "option": 4,
+      "kind": "original-crop",
+      "sourcePage": 116,
+      "box": [
+        203,
+        968,
+        738,
+        1136
+      ],
+      "sourceSize": [
+        857,
+        1143
+      ],
+      "path": "figure-143-option-4.png",
+      "reviewStatus": "draft-crop-coordinates-reviewed"
+    }
+  ]
+}
