@@ -16,7 +16,15 @@ export const csir2026={
  answerKey:null,
  questions:imported.map(({n,id,part,options,width,height})=>({n,id,part,options,width,height,image:prefix+String(n).padStart(3,'0')+'.jpg'}))
 };
-export function originalPaper(exam,paper,year){return exam==='csir-net'&&paper==='life-sciences'&&year===2026?csir2026:null;}
+// Canonical lookup is keyed by exam, subject, cycle year, cycle and individual paper.
+// The old year-only lookup remains compatible only when exactly one imported paper exists.
+const paperRegistry=new Map([['csir-net/life-sciences/2026/june/shift-1',csir2026]]);
+export function originalPaper(exam,paper,year,cycle,entry){
+ const prefix=exam+'/'+paper+'/'+year+'/';
+ if(cycle!=null||entry!=null)return cycle&&entry?paperRegistry.get(prefix+cycle+'/'+entry)||null:null;
+ const matches=[...paperRegistry].filter(([id])=>id.startsWith(prefix));
+ return matches.length===1?matches[0][1]:null;
+}
 export function paperAssets(){return imported.map(q=>({path:prefix+String(q.n).padStart(3,'0')+'.jpg',bytes:Buffer.from(q.image,'base64')}));}
 export function validatePaper(paper){
  if(paper.questions.length!==paper.parts.reduce((s,p)=>s+p.count,0))throw Error('Incorrect paper question total');
