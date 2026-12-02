@@ -132,6 +132,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.match(a2,/class="hy-figure-media hy-enlarge-figure" href="[^"]*fluid-mosaic-bilayer-biosins\.svg" target="_blank"/);
  assert.doesNotMatch(a2,/hy-brand-underlay|hy-published-figure|membrane-architecture\.webp/);
  assert.ok(unit02Extended.A2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ const a3=byPath.get(unit+'section-a/subsection-a3/table-01/').content;
+ assert.match(a3,/hy-original-figure hy-blended-plate/);
+ assert.match(a3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*membrane-protein-topology-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(a3,/hy-brand-underlay|hy-published-figure/);
+ assert.ok(unit02Extended.A3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const b6=byPath.get(unit+'section-b/subsection-b6/table-01/').content;
  assert.match(b6,/hy-brand-underlay/);assert.match(b6,/hy-original-figure/);
 });
