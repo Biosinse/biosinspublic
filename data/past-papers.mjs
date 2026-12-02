@@ -86,8 +86,10 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
  const ids=new Set();
  const questions=rows.map((row,index)=>{
   const {n,id,part,options,stem,optionText,explanation,figure,optionFigures}=row;
-  if(n!==index+1||typeof id!=='string'||!id.trim()||ids.has(id)||!Array.isArray(options)||options.length!==4||options.some(o=>typeof o!=='string'||!o.trim())||new Set(options).size!==4)throw Error('Invalid question IDs: '+meta.cycle+' '+n);
-  if(typeof stem!=='string'||!stem.trim()||!Array.isArray(optionText)||optionText.length!==4||optionText.some(o=>typeof o!=='string'||!o.trim()))throw Error('Missing native text: '+meta.cycle+' '+n);
+  const withheld=row.withheld===true, choiceCount=withheld?0:4;
+  if(withheld&&(figure||optionFigures||explanation||manifest.answerKey?.[id]!=='excluded'))throw Error('Invalid withheld question: '+n);
+  if(n!==index+1||typeof id!=='string'||!id.trim()||ids.has(id)||!Array.isArray(options)||options.length!==choiceCount||options.some(o=>typeof o!=='string'||!o.trim())||new Set(options).size!==choiceCount)throw Error('Invalid question IDs: '+meta.cycle+' '+n);
+  if(typeof stem!=='string'||!stem.trim()||!Array.isArray(optionText)||optionText.length!==choiceCount||optionText.some(o=>typeof o!=='string'||!o.trim()))throw Error('Missing native text: '+meta.cycle+' '+n);
   if(row.image||row.screenshot)throw Error('Full question artwork prohibited: '+meta.cycle+' '+n);
   const expectedPart=n<=20?'A':n<=70?'B':'C';if(part!==expectedPart)throw Error('Unexpected part: '+n);
   ids.add(id);
@@ -116,7 +118,7 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
    if(!width||!height||width>10000||height>10000||width!==expected[0]||height!==expected[1])throw Error('Invalid figure dimensions: '+n+suffix);
    const image=assetPrefix+'figure-'+n+suffix+'.png';pendingAssets.push({path:image,bytes});return {image,width,height,figureAlt:f.alt};
   };
-  const q={n,id,part,options,stem,optionText,...(row.optionIdStatus?{optionIdStatus:row.optionIdStatus}:{}),...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
+  const q={n,id,part,options,stem,optionText,...(withheld?{withheld:true}:{}),...(row.optionIdStatus?{optionIdStatus:row.optionIdStatus}:{}),...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
   if(figure)Object.assign(q,crop(figure,''));
   if(stem.includes('[[figure]]')&&!figure)throw Error('Unresolved figure marker: '+n);
   if(optionFigures!=null){
@@ -142,10 +144,12 @@ export function validatePaper(paper){
  const ids=new Set();
  for(let i=0;i<paper.questions.length;i++){
   const q=paper.questions[i];
-  if(q.n!==i+1||ids.has(q.id)||q.options.length!==4||new Set(q.options).size!==4||!paper.parts.some(p=>p.id===q.part))throw Error('Invalid question metadata: '+q.n);
+  const choiceCount=q.withheld?0:4;
+  if(q.withheld&&(!q.stem||q.optionText?.length!==0||q.image||q.optionFigures||paper.answerKey?.[q.id]!=='excluded'))throw Error('Invalid withheld question metadata: '+q.n);
+  if(q.n!==i+1||ids.has(q.id)||q.options.length!==choiceCount||new Set(q.options).size!==choiceCount||!paper.parts.some(p=>p.id===q.part))throw Error('Invalid question metadata: '+q.n);
   ids.add(q.id);
  }
- for(const p of paper.parts){if(paper.questions.filter(q=>q.part===p.id).length!==p.count)throw Error('Incorrect part count');}
+ for(const p of paper.parts){const qs=paper.questions.filter(q=>q.part===p.id);if(qs.length!==p.count)throw Error('Incorrect part count');if(qs.filter(q=>!q.withheld).length<p.limit)throw Error('Withheld items reduce the effective part maximum');}
  if(paper.parts.reduce((s,p)=>s+p.limit*p.positive,0)!==paper.maxMarks)throw Error('Incorrect maximum marks');
  if(paper.answerKey)for(const q of paper.questions){const key=paper.answerKey[q.id];if(key!=='dropped'&&key!=='excluded'&&(!Array.isArray(key)||!key.length||!key.every(x=>q.options.includes(x))))throw Error('Missing or invalid key: '+q.id);}
  return true;
