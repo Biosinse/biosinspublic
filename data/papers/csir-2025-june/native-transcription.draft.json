@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-publishable",
+  "status": "editorial-pass-completed-awaiting-integration",
   "completed": 145,
   "rows": {
     "1": {
@@ -87,7 +87,7 @@
       "sourceNumber": 3
     },
     "5": {
-      "stem": "The population of a town over the years 2000-2007 is shown in the given figure.\nIt can be inferred that during 2000-2007,",
+      "stem": "The population of a town over the years 2000-2007 is shown in the given figure.\n\n[[figure]]\n\nIt can be inferred that during 2000-2007,",
       "optionText": [
         "the population increased linearly",
         "the rate of increase of the population increased linearly",
@@ -418,7 +418,7 @@
       "sourceNumber": 18
     },
     "20": {
-      "stem": "The areas (in km²) under forests in four countries A, B, C and D for the years 2014 and 2024 are shown in the given bar chart:\nThe minimum percentage of deforestation during 2014-2024 was in country",
+      "stem": "The areas (in km²) under forests in four countries A, B, C and D for the years 2014 and 2024 are shown in the given bar chart:\n\n[[figure]]\n\nThe minimum percentage of deforestation during 2014-2024 was in country",
       "optionText": [
         "A",
         "B",
@@ -476,7 +476,7 @@
       "sourceNumber": 66
     },
     "22": {
-      "stem": "A transcript of a gene is shown below, with lines showing introns and rectangles showing exons. A mutation from ‘T’ at the 6th nucleotide position to ‘A’ in the 1st exon of the transcript is isolated.\nWhich one of the following options accurately describes the outcome of this mutation?",
+      "stem": "A transcript of a gene is shown below, with lines showing introns and rectangles showing exons. A mutation from ‘T’ at the 6th nucleotide position to ‘A’ in the 1st exon of the transcript is isolated.\n\n[[figure]]\n\nWhich one of the following options accurately describes the outcome of this mutation?",
       "optionText": [
         "Gain of function",
         "Loss of function",
@@ -1573,14 +1573,14 @@
       "sourceNumber": 25
     },
     "71": {
-      "stem": "Human prostate cancer cells expressing urokinase Plasminogen Activator (uPA) readily\n metastasize when injected into experimental an imals. A scientist genetically modified\n prostate cancer ce lls and injected them into experimental animals. The possible\n observations are listed below:\n\n A. Overexpressing a mutant version of the uPA protein that does not bind to its\n receptor led to tumour formation but reduced metastasis.\n B. Overexpressing a mutant version of the uPA protein that does not bind to its\n receptor led to enhanced tumour formation as well as metastasis.\n C. Overexpressing a secreted version of the uPA receptor led to tumour formation\n but reduced metastasis.\n D. Overexpressing a secreted version of the uPA receptor reduced tumour\n formation as well as metastasis.\n\n Which of the following options represents the combination of all correct observations?",
+      "stem": "Human prostate cancer cells expressing urokinase Plasminogen Activator (uPA) readily metastasize when injected into experimental animals. A scientist genetically modified prostate cancer cells and injected them into experimental animals. The possible observations are listed below:\n\nA. Overexpressing a mutant version of the uPA protein that does not bind to its receptor led to tumour formation but reduced metastasis.\nB. Overexpressing a mutant version of the uPA protein that does not bind to its receptor led to enhanced tumour formation as well as metastasis.\nC. Overexpressing a secreted version of the uPA receptor led to tumour formation but reduced metastasis.\nD. Overexpressing a secreted version of the uPA receptor reduced tumour formation as well as metastasis.\n\nWhich of the following options represents the combination of all correct observations?",
       "optionText": [
         "A and C",
         "B and D",
         "A and D",
         "B and C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594747",
       "options": [
         "8355942985",
@@ -1594,14 +1594,14 @@
       "sourceNumber": 117
     },
     "72": {
-      "stem": "Shown below is a hypothetical metabolic pathway leading to the production of lignin metabolite, and the three pathway enzymes (X, Y and Z), of which Z is regulated by feedback inhibition.\n\nWhich one of the following strategies will lead to the generation of plants with the highest level of lignin?",
+      "stem": "Shown below is a hypothetical metabolic pathway leading to the production of lignin metabolite, and the three pathway enzymes (X, Y and Z), of which Z is regulated by feedback inhibition.\n\n[[figure]]\n\nWhich one of the following strategies will lead to the generation of plants with the highest level of lignin?",
       "optionText": [
         "Overexpression of the genes expressing enzyme X.",
         "Knockout of the gene expressing enzyme Y.",
         "Overexpression of the genes expressing enzymes X and Z.",
-        "Overexpression of gene expressing enzyme X and knockout of gene expressing\n enzyme Y."
+        "Overexpression of gene expressing enzyme X and knockout of gene expressing enzyme Y."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594760",
       "options": [
         "8355943037",
@@ -1616,14 +1616,14 @@
       "figureRequired": true
     },
     "73": {
-      "stem": "The followi ng statements are related to airway resistance of lungs in healthy humans:\n\n A. The resistance to airflow increases with increasing lung volume.\n B. The major site of ai rway resistance is in the first eight generations of airways.\n C. The smallest ai rways contribute very little to the overall total resistance of the\n bronchial tree.\n D. Breathing a mixture of oxygen-helium instead of oxygen-nitrogen results in a\n decrease of ai rway resistance.\n\n Which one of the following options represents al l correct statements?",
+      "stem": "The following statements are related to airway resistance of lungs in healthy humans:\n\nA. The resistance to airflow increases with increasing lung volume.\nB. The major site of airway resistance is in the first eight generations of airways.\nC. The smallest airways contribute very little to the overall total resistance of the bronchial tree.\nD. Breathing a mixture of oxygen-helium instead of oxygen-nitrogen results in a decrease of airway resistance.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "B and D only",
         "B, C and D",
         "A and B only",
         "A and D only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594763",
       "options": [
         "8355943049",
@@ -1637,14 +1637,14 @@
       "sourceNumber": 77
     },
     "74": {
-      "stem": "A novel DNA-binding protein (P) was tested for its mode of binding with DNA (D), for which a DNase I assay was performed. P was incubated with DNA to form a P-D complex, to which DNase I was added. Assume constant concentration of P, D, and DNase I. The reaction was terminated at increasing time-points (minutes) and resolved on a sequencing-grade polyacrylamide gel.\n\nBased on the results of the DNase I digest, which one of the following options is the correct interpretation?",
+      "stem": "A novel DNA-binding protein (P) was tested for its mode of binding with DNA (D), for which a DNase I assay was performed. P was incubated with DNA to form a P-D complex, to which DNase I was added. Assume constant concentration of P, D, and DNase I. The reaction was terminated at increasing time-points (minutes) and resolved on a sequencing-grade polyacrylamide gel.\n\n[[figure]]\n\nBased on the results of the DNase I digest, which one of the following options is the correct interpretation?",
       "optionText": [
         "P does not bind to D, thereby generating a banding pattern of D.",
-        "P binds to Data specific site, generating a banding pattern of D.",
-        "P binds and exposes multiple sites on D, generating a band ing pattern of D.",
+        "P binds to D at a specific site, generating a banding pattern of D.",
+        "P binds and exposes multiple sites on D, generating a banding pattern of D.",
         "P binds to only the 5' and 3' ends of D, generating a banding pattern of D."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594742",
       "options": [
         "8355942965",
@@ -1659,14 +1659,14 @@
       "figureRequired": true
     },
     "75": {
-      "stem": "The table below presents the energy transfer values for various activities exhibited by\n three herbivores inhabiting a grassland with a net primary productivity (NPP) of 10000\n kJ/m2/year.\n\n Herbivore Activity Energy Value (kJ /m2 /year\n Ingestion Egestion Respiration\n A 4000 2000 1000\n B 6000 3000 1000\n C 8000 6000 1000\n\n\n Based on the information provided, which one of the following options is NOT correct?",
+      "stem": "The table below presents the energy transfer values for various activities exhibited by three herbivores inhabiting a grassland with a net primary productivity (NPP) of 10000 kJ/m²/year.\n\n| Herbivore | Ingestion (kJ/m²/year) | Egestion (kJ/m²/year) | Respiration (kJ/m²/year) |\n| A | 4000 | 2000 | 1000 |\n| B | 6000 | 3000 | 1000 |\n| C | 8000 | 6000 | 1000 |\n\nBased on the information provided, which one of the following options is NOT correct?",
       "optionText": [
         "C has the highest consumption efficiency but the lowest assimilation efficiency.",
-        "B has the highest consumption efficiency, but C has the highest assimilation\n efficiency.",
+        "B has the highest consumption efficiency, but C has the highest assimilation efficiency.",
         "A and B have the highest assimilation efficiencies.",
         "A has the lowest consumption efficiency."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594784",
       "options": [
         "8355943133",
@@ -1680,14 +1680,14 @@
       "sourceNumber": 121
     },
     "76": {
-      "stem": "In early amphibian development, the ectodermal cells with BMP4 activity leads to\n epidermal ectoderm fate. If cells lack BMP4 activity, they take up a fate of neural\n ectoderm. BMP inhibitors like noggin dorsalize the ectodermal cells and give rise to\n neural ectoderm.\n The following statements are made w ith reference to the above:\n A. The default fate of the ectoderm is to become neural tissue.\n B. Noggin mRNA will be depleted in lith ium chloride treated gastrula.\n C. Injection of noggin mRNA into UV-radiated embryos at 1-cell stage rescued\n dorsal development.\n\n\n Which one of the following options represents a combination of all correct statements?",
+      "stem": "In early amphibian development, the ectodermal cells with BMP4 activity leads to epidermal ectoderm fate. If cells lack BMP4 activity, they take up a fate of neural ectoderm. BMP inhibitors like noggin dorsalize the ectodermal cells and give rise to neural ectoderm.\nThe following statements are made with reference to the above:\nA. The default fate of the ectoderm is to become neural tissue.\nB. Noggin mRNA will be depleted in lithium chloride treated gastrula.\nC. Injection of noggin mRNA into UV-radiated embryos at 1-cell stage rescued dorsal development.\n\nWhich one of the following options represents a combination of all correct statements?",
       "optionText": [
         "A only",
         "B only",
         "A and C",
         "B and C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594755",
       "options": [
         "8355943017",
@@ -1701,14 +1701,14 @@
       "sourceNumber": 125
     },
     "77": {
-      "stem": "Panel (I ) represents two alleles of a gene. The cod ing region of the wi ld type alle le (R)\n is 3 Kb long while the mutant allele (r) has a 0.5 Kb insertion. The black box indicates\n insertion in the r allele. Three primers indicated as X, Y and Z were designed to develop\n PCR based DNA markers associated with the gene.\n\n A cross was carried out between lines with the genotypes RR and rr. The F1 progeny\n was selfed. Panel (II ) and (Ill) represent the probable patterns of DNA markers observed\n in the F2 progeny using different primer combinations.\n\n\n\n\n Which one of the followi ng statements is correct?",
+      "stem": "Panel (I ) represents two alleles of a gene. The coding region of the wild type allele (R) is 3 Kb long while the mutant allele (r) has a 0.5 Kb insertion. The black box indicates insertion in the r allele. Three primers indicated as X, Y and Z were designed to develop PCR based DNA markers associated with the gene.\n\nA cross was carried out between lines with the genotypes RR and rr. The F1 progeny was selfed. Panel (II ) and (III) represent the probable patterns of DNA markers observed in the F2 progeny using different primer combinations.\n\n[[figure]]\n\nWhich one of the following statements is correct?",
       "optionText": [
-        "Panel Ill represents the pattern when primers Y and Z are used for amplification.",
+        "Panel III represents the pattern when primers Y and Z are used for amplification.",
         "Panel II is an example of a dominant DNA marker.",
-        "The F2 progeny as represented in Panel II, will have 50% of the progeny showing\n no amplified fragment (lane 1).",
-        "A rare recombination event between the reg ions represented by primers X and\n Y will lead to changes in the amplification patterns observed in Panels II and Ill."
+        "The F2 progeny as represented in Panel II, will have 50% of the progeny showing no amplified fragment (lane 1).",
+        "A rare recombination event between the regions represented by primers X and Y will lead to changes in the amplification patterns observed in Panels II and III."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594771",
       "options": [
         "8355943081",
@@ -1723,14 +1723,14 @@
       "figureRequired": true
     },
     "78": {
-      "stem": "A transformation experiment is performed with two Pneumococcal strains. One stra in is\n resistant to four drugs -A, B, C, and D, whereas the other is sensitive to all the drugs.\n Both strains are mixed and the mixture is plated on media containing various\n combinations of the drugs. The colon ies obtained on these plates are given below:\n\n Drugs added No. of colon ies Drugs added No. of colon ies\n A 1156 CD 786\n B 1148 ABC 30\n C 1161 ABD 42\n D 1139 ACD 630\n AB 46 BCD 36\n AC 640 ABCD 30\n AD 942\n BC 51\n\n Based on the above results, which one of the below options represents the most likely\n order of the drug -resistance genes?",
+      "stem": "A transformation experiment is performed with two Pneumococcal strains. One strain is resistant to four drugs - A, B, C, and D, whereas the other is sensitive to all the drugs. Both strains are mixed and the mixture is plated on media containing various combinations of the drugs. The colonies obtained on these plates are given below:\n\n| Drugs added | No. of colonies | Drugs added | No. of colonies |\n| A | 1156 | CD | 786 |\n| B | 1148 | ABC | 30 |\n| C | 1161 | ABD | 42 |\n| D | 1139 | ACD | 630 |\n| AB | 46 | BCD | 36 |\n| AC | 640 | ABCD | 30 |\n| AD | 942 |  |  |\n| BC | 51 |  |  |\n\nBased on the above results, which one of the below options represents the most likely order of the drug-resistance genes?",
       "optionText": [
         "A-B-C-D",
         "A-C-B-D",
         "A-D-C-B",
         "A-D-B-C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594768",
       "options": [
         "8355943069",
@@ -1744,14 +1744,14 @@
       "sourceNumber": 119
     },
     "79": {
-      "stem": "Match the animal phyla/classes (Column X) with their defin ing set of characteristics\n (Column Y).\n\n Column X Column Y\n A. Phylum i. Bilateral symmetry, pseudocoelomate,\n Platyhelminthes complete digestive tract, often microscopic with\n a corona of cil ia.\n B. Phylum Annelida ii. Radial symmetry (often pentamerous as\n adults), water vascular system, exclusively\n marine, deuterostomes.\n C. Class lnsecta iii. Bilateral symmetry, acoelomate, triploblastic,\n usually with a flattened body and an incomplete\n digestive tract (if present).\n D. Phylum iv. Segmented body (metamerism) with a true\n Ech inodermata coelom, ch itinous chaetae (typically), closed\n circulatory system.\n V. Exoskeleton of ch itin, three main body parts\n (head, thorax, abdomen ), six legs, usually with\n wings in the adult stage.",
+      "stem": "Match the animal phyla/classes (Column X) with their defining set of characteristics (Column Y).\n\n| Column X | Column Y |\n| A. Phylum Platyhelminthes | i. Bilateral symmetry, pseudocoelomate, complete digestive tract, often microscopic with a corona of cilia. |\n| B. Phylum Annelida | ii. Radial symmetry (often pentamerous as adults), water vascular system, exclusively marine, deuterostomes. |\n| C. Class Insecta | iii. Bilateral symmetry, acoelomate, triploblastic, usually with a flattened body and an incomplete digestive tract (if present). |\n| D. Phylum Echinodermata | iv. Segmented body (metamerism) with a true coelom, chitinous chaetae (typically), closed circulatory system. |\n|  | v. Exoskeleton of chitin, three main body parts (head, thorax, abdomen), six legs, usually with wings in the adult stage. |",
       "optionText": [
-        "A-iii, B-iv, C-v, 0 -ii",
-        "A-i, B-iv, C-v, 0 -ii",
+        "A-iii, B-iv, C-v, D -ii",
+        "A-i, B-iv, C-v, D -ii",
         "A-iii, B-i, C-v, D-iv",
-        "A-v, B-ii, C-iii, 0-i"
+        "A-v, B-ii, C-iii, D-i"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594776",
       "options": [
         "8355943101",
@@ -1765,14 +1765,14 @@
       "sourceNumber": 115
     },
     "80": {
-      "stem": "A researcher simultaneously disrupted the activities of \"Ferrochelatase\" and\n \"Ch lorophyllide a oxygenase\" enzymes involved in the biosynthesis of heme and\n ch lorophyll, respectively in Arabidopsis. The researcher made the following pred ictions\n about the outcomes of the above experiments.\n\n A. The synthesis of \"Chlorophyll a\" from \"Chlorophylli de a\" will be inhibited.\n B. The synthesis of \"Chlorophyll b\" will be complete ly inhibited.\n C. The content of \"Heme\" molecule wi ll be higher compared to wi ld-type plants.\n D. The metabolic flux will shift towards the biosynthesis of \"Chlorophyll a\".\n\n\n Wh ich one of the following options represents the combination of all correct outcomes?",
+      "stem": "A researcher simultaneously disrupted the activities of \"Ferrochelatase\" and \"Chlorophyllide a oxygenase\" enzymes involved in the biosynthesis of heme and chlorophyll, respectively in Arabidopsis. The researcher made the following predictions about the outcomes of the above experiments.\n\nA. The synthesis of \"Chlorophyll a\" from \"Chlorophyllide a\" will be inhibited.\nB. The synthesis of \"Chlorophyll b\" will be completely inhibited.\nC. The content of \"Heme\" molecule will be higher compared to wild-type plants.\nD. The metabolic flux will shift towards the biosynthesis of \"Chlorophyll a\".\n\nWhich one of the following options represents the combination of all correct outcomes?",
       "optionText": [
         "A and B",
         "B and C",
         "C and D",
         "B and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594756",
       "options": [
         "8355943021",
@@ -1786,14 +1786,14 @@
       "sourceNumber": 143
     },
     "81": {
-      "stem": "The Red List of the IUCN categorises species (Column X) under multiple threat levels\n (Column Y). Match the following species w ith their IUCN status (as of the latest reports):\n\n Column X Column Y\n A. Jerdon 's Courser (Rhinoptilus bitorquatus ) i. Critically Endangered\n B. Indian Star Tortoise (Geochelone elegans) ii. Endangered\n C. Indian Dwarf Banana (Musa mannii) ii i. Least Concern\n D. Teak (Tectona grandis) iv. Vulnerable",
+      "stem": "The Red List of the IUCN categorises species (Column X) under multiple threat levels (Column Y). Match the following species with their IUCN status (as of the latest reports):\n\n| Column X | Column Y |\n| A. Jerdon's Courser (Rhinoptilus bitorquatus) | i. Critically Endangered |\n| B. Indian Star Tortoise (Geochelone elegans) | ii. Endangered |\n| C. Indian Dwarf Banana (Musa mannii) | iii. Least Concern |\n| D. Teak (Tectona grandis) | iv. Vulnerable |",
       "optionText": [
-        "A-(i), 8-(iv), C-(ii), D-(iii)",
-        "A-(iv), 8-(i), C-(ii), D-(iii)",
-        "A-(iv), 8-(ii ), C-(i), D-(iii)",
-        "A-(i), 8-(iv), C-(i), D-(ii)"
+        "A-(i), B-(iv), C-(ii), D-(iii)",
+        "A-(iv), B-(i), C-(ii), D-(iii)",
+        "A-(iv), B-(ii), C-(i), D-(iii)",
+        "A-(i), B-(iv), C-(i), D-(ii)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594775",
       "options": [
         "8355943097",
@@ -1807,14 +1807,14 @@
       "sourceNumber": 83
     },
     "82": {
-      "stem": "A network of genes regulates vertebrate eye development. The loss or gain offunction\n of select genes are listed in Column X, and the ir effects or phenotypes are listed in\n Column Y.\n\n Column X Column Y\n\n A. Loss of function of Shh i. No eyes\n\n\n B. Elevated levels of Shh in the ii. Disruption of anterior neural tube\n prechordal plate specification\n\n C. Loss of function of Otx2 iii. Defective pigmented retina\n\n\n D. Loss of function of Mitt iv. Failure to split the eye field to form\n bilateral eye fields\n\n\n Which one of the followi ng options represents all correct matches between column X\n and column Y?",
+      "stem": "A network of genes regulates vertebrate eye development. The loss or gain of function of select genes are listed in Column X, and their effects or phenotypes are listed in Column Y.\n\n| Column X | Column Y |\n| A. Loss of function of Shh | i. No eyes |\n| B. Elevated levels of Shh in the prechordal plate | ii. Disruption of anterior neural tube specification |\n| C. Loss of function of Otx2 | iii. Defective pigmented retina |\n| D. Loss of function of Mitf | iv. Failure to split the eye field to form bilateral eye fields |\n\nWhich one of the following options represents all correct matches between column X and column Y?",
       "optionText": [
-        "A- iv, B - i, C - ii, D- iii",
-        "A- ii, B - iii, C - i, D- iv",
-        "A- ii i, B - ii, C - iv, D- i",
-        "A- iv, B - ii, C - i, D- iii"
+        "A-iv, B-i, C-ii, D-iii",
+        "A-ii, B-iii, C-i, D-iv",
+        "A-iii, B-ii, C-iv, D-i",
+        "A-iv, B-ii, C-i, D-iii"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594752",
       "options": [
         "8355943005",
@@ -1828,14 +1828,14 @@
       "sourceNumber": 82
     },
     "83": {
-      "stem": "The primary sequence of a miRNA is given below.\n\n 5' - UAGCUUAUCAGACUGAUGUUGA- 3'\n\n The seed region of miRNA starts from the 2nd position to the 8th position.\n Which one of the fol lowing mRNA sequences would be targeted by the above mi RNA?",
+      "stem": "The primary sequence of a miRNA is given below.\n\n5' - UAGCUUAUCAGACUGAUGUUGA- 3'\n\nThe seed region of miRNA starts from the 2nd position to the 8th position.\nWhich one of the following mRNA sequences would be targeted by the above miRNA?",
       "optionText": [
         "5' - CUCGAGGCAACAUCAGUCUGAUAAGCUAGAGCUC - 3'",
         "5' - CUCGAGUAGCUUAUUAGACUAAUGUUGAGAGCUC - 3'",
         "5' - CUCGAGAUUUGGUAUGCGCGAAUACCAAUCUCGA - 3'",
         "5' - CUCGAGGAGAUUGGUAUUCGCGCAUACCAAAUCU - 3'"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594729",
       "options": [
         "8355942913",
@@ -1849,14 +1849,14 @@
       "sourceNumber": 144
     },
     "84": {
-      "stem": "Given below are four niche-oriented models proposed to explain species-abundance\n distri butions in ecolog ica l com munities.\n A. The dominance-preemption model involves successive species preempting a\n dominant portion (50% or more) of the rema ining niche-space.\n B. In the random fraction model, successive species invade and take over an\n arbitrary portion of the niche space of any species previously present. Here,\n irrespective of their dominance status, all species are subjected to niche division\n with equa l probability.\n C. The MacArthur fraction model assumes that larger niches are more likely to be\n invaded by new species.\n D. The dominance-decay model postulates that the largest niche in an existing\n assemblage is always subject to a subsequent (random ) division.\n Assuming a process of community assembly that involves successive species invading\n and establishing in the community, what wou ld be the correct order of evenness in\n community structure produced by these mechanisms?",
+      "stem": "Given below are four niche-oriented models proposed to explain species-abundance distributions in ecological communities.\nA. The dominance-preemption model involves successive species preempting a dominant portion (50% or more) of the remaining niche-space.\nB. In the random fraction model, successive species invade and take over an arbitrary portion of the niche space of any species previously present. Here, irrespective of their dominance status, all species are subjected to niche division with equal probability.\nC. The MacArthur fraction model assumes that larger niches are more likely to be invaded by new species.\nD. The dominance-decay model postulates that the largest niche in an existing assemblage is always subject to a subsequent (random ) division.\nAssuming a process of community assembly that involves successive species invading and establishing in the community, what would be the correct order of evenness in community structure produced by these mechanisms?",
       "optionText": [
         "A>B>C>D",
         "A<B<C<D",
         "B > C > D >A",
         "D> B >A> C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594782",
       "options": [
         "8355943125",
@@ -1870,14 +1870,14 @@
       "sourceNumber": 127
     },
     "85": {
-      "stem": "Given below are names of techniques (Column X) and their characteristic features\n measured for molecular characterization (Column Y).\n\n Column X Column Y\n A. X-ray crystallography i. Fluorescence\n B NMR spectroscopy ii. Polarization\n C. Raman spectroscopy iii. Diffraction\n D. CD spectroscopy iv. Wave number\n E. Colorimetry V. Chem ica l shift\n vi. Ellipticity\n vii Absorbance\n\n\n Which one of the following options represents all correct matches between Column X\n and Column Y?",
+      "stem": "Given below are names of techniques (Column X) and their characteristic features measured for molecular characterization (Column Y).\n\n| Column X | Column Y |\n| A. X-ray crystallography | i. Fluorescence |\n| B. NMR spectroscopy | ii. Polarization |\n| C. Raman spectroscopy | iii. Diffraction |\n| D. CD spectroscopy | iv. Wave number |\n| E. Colorimetry | v. Chemical shift |\n|  | vi. Ellipticity |\n|  | vii. Absorbance |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
       "optionText": [
-        "A (i ii) B (v) C (iv) D (vi) E (vii)",
-        "A (ii) B (i ii) C (i) D (vii) E (vii)",
-        "A (v) B (iv) C (iii) D (ii) E (i)",
-        "A (iii) B (i) C (ii) D (vi) E (iv)"
+        "A (iii), B (v), C (iv), D (vi), E (vii)",
+        "A (ii), B (iii), C (i), D (vii), E (vii)",
+        "A (v), B (iv), C (iii), D (ii), E (i)",
+        "A (iii), B (i), C (ii), D (vi), E (iv)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594798",
       "options": [
         "8355943189",
@@ -1891,14 +1891,14 @@
       "sourceNumber": 122
     },
     "86": {
-      "stem": "In a successional chronosequence (30 - 400 years ) on a sand dune, Ammophilia dune\n grass dominates the youngest dunes, the pra irie bunch grass Schizachrium dominates\n at 60 years, followed by Pinus species at later stages. Experimental seed additions\n were done to study seedling emerg ence (as a proportion of viable seeds) of all species\n on all the dunes (Panel 1 ). In add ition, the effect of seed predation on seed ling\n emergence (across dune ages) was also tested (Panel 2). The followi ng figure presents\n resu lts on seed ling emergence.\n\n\n\n Panel l Panel 2\n 0.40 0.30 ~ - - - - - - - - - - -~\n ■ Ammophila □ Schizachrium\n 0.35 ■ Seed Predation O No predat ion\n C\n 0 BP. strobus EJ P. reslnostJ I 0.2s\n \"[g_ 0.20\n !\" 0.25\n 0.30\n 0\n a.\n\n ~\n g 0.20\n 8\n j\\: ~ 0.15\n rE 0.15\n ~\n\n\n {\n ~\n ~\n E\n cu 0.10\n _io 0.10 ~\n 9,'\n r;;\n;;\n ~ 0.05 ii@,i l o.o5\n ~,' If;\n 0.00 0.00\n 30 60 150 400\n Ammoptiila Schizachrium P. strobus P. resinosa\n Succ esslona l Age (Years)\n\n\n\n Based on the above, consider the following statements regarding the possible\n interpretation of the results.\n\n A. Late successional species can establish on younger dunes but may be limited\n by seed dispersal.\n B. Seed predation reduces the establ ishment of late successional species on\n younger dunes.\n C. Facilitation has stronger influence than colon ization or seed predation on\n successional change.\n D. Late successional species cannot establ ish on younger dunes because of the\n sandy substrate.\n\n Which combination of the above statements represents valid inference that can be\n drawn purely from the data presented above?",
+      "stem": "In a successional chronosequence (30 - 400 years) on a sand dune, Ammophilia dune grass dominates the youngest dunes, the prairie bunch grass Schizachrium dominates at 60 years, followed by Pinus species at later stages. Experimental seed additions were done to study seedling emergence (as a proportion of viable seeds) of all species on all the dunes (Panel 1). In addition, the effect of seed predation on seedling emergence (across dune ages) was also tested (Panel 2). The following figure presents results on seedling emergence.\n\n[[figure]]\n\nBased on the above, consider the following statements regarding the possible interpretation of the results.\n\nA. Late successional species can establish on younger dunes but may be limited by seed dispersal.\nB. Seed predation reduces the establishment of late successional species on younger dunes.\nC. Facilitation has stronger influence than colonization or seed predation on successional change.\nD. Late successional species cannot establish on younger dunes because of the sandy substrate.\n\nWhich combination of the above statements represents valid inference that can be drawn purely from the data presented above?",
       "optionText": [
         "A and B only",
         "A, B and C",
         "B, C and D",
         "B and C only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594785",
       "options": [
         "8355943137",
@@ -1913,14 +1913,14 @@
       "figureRequired": true
     },
     "87": {
-      "stem": "A 19th century phycologist described a soil dwelling cyanobacterium Nostoc arcus and\n cited three herbarium sheets (X, Y and Z) collected from different deserts, but no\n holotype was designated in that work. In 2024, a taxonom ist intended to stabilize the\n name and hence selected sheet Z as the reference specimen due to the better\n morphological clarity and preservation of the sample.\n\n What nomenclatural task is the taxonomist performing under the ICN?",
+      "stem": "A 19th century phycologist described a soil dwelling cyanobacterium Nostoc arcus and cited three herbarium sheets (X, Y and Z) collected from different deserts, but no holotype was designated in that work. In 2024, a taxonomist intended to stabilize the name and hence selected sheet Z as the reference specimen due to the better morphological clarity and preservation of the sample.\n\nWhat nomenclatural task is the taxonomist performing under the ICN?",
       "optionText": [
         "Designating a neotype because the original material was not sufficient.",
         "Designating a holotype because the best specimen is being chosen.",
         "Designating a lectotype because the original material consisted of syntypes.",
         "Designating an epitype because morphological details are clear."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594774",
       "options": [
         "8355943093",
@@ -1934,14 +1934,14 @@
       "sourceNumber": 136
     },
     "88": {
-      "stem": "Given below are thermal melting curves for proteins A, P, Q and R. The X-axis denotes temperature, while the Y-axis indicates the concentration of unfolded protein.\n\nWhich one of the following options is true regarding comparative thermostability of protein A with respect to P, Q and R?",
+      "stem": "Given below are thermal melting curves for proteins A, P, Q and R. The X-axis denotes temperature, while the Y-axis indicates the concentration of unfolded protein.\n\n[[figure]]\n\nWhich one of the following options is true regarding comparative thermostability of protein A with respect to P, Q and R?",
       "optionText": [
         "A < P; A > Q; A>R",
         "A < P; A > Q; A=R",
         "A ~ P; A < Q; A<R",
         "A~P; A < Q; A>R"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594730",
       "options": [
         "8355942917",
@@ -1956,14 +1956,14 @@
       "figureRequired": true
     },
     "89": {
-      "stem": "The following statements are made regarding leaf development in plants:\n\n\n A. The activity of KNOX1 and ARP are mutually repressive to help establish a\n separate identity for emerging leaf primordium.\n B. PHANTASTICA is required for adaxial cell fate during leaf development.\n C. KANADI genes promote abaxial cell fate during leaf development.\n D. miR166 binds to KANADI mRNA and degrades it on the abaxial side of the leaf\n primordium.\n E. Overexpression of KNOX1 increases leaf complexity and indeterminacy.\n\n Which one of the following options represents all correct statements?",
+      "stem": "The following statements are made regarding leaf development in plants:\n\nA. The activity of KNOX1 and ARP are mutually repressive to help establish a separate identity for emerging leaf primordium.\nB. PHANTASTICA is required for adaxial cell fate during leaf development.\nC. KANADI genes promote abaxial cell fate during leaf development.\nD. miR166 binds to KANADI mRNA and degrades it on the abaxial side of the leaf primordium.\nE. Overexpression of KNOX1 increases leaf complexity and indeterminacy.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "A, B, C and E",
         "A, C, D and E",
         "A, B, C, and D",
         "A, B, D and E"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594754",
       "options": [
         "8355943013",
@@ -1977,14 +1977,14 @@
       "sourceNumber": 105
     },
     "90": {
-      "stem": "The table below lists insect sensory structures (Co lumn X) with their function (Column\n Y).\n\n Column X Column Y\n A Dorsal rim area i Learn ing and memory\n B Mushroom body ii Polarisation vision\n C Antenna! lobe iii Motor control\n D Centra l complex iv Mechanosensation\n\n\n Which one of the followi ng options co rrectly matches column X and column Y?",
+      "stem": "The table below lists insect sensory structures (Column X) with their function (Column Y).\n\n| Column X | Column Y |\n| A. Dorsal rim area | i. Learning and memory |\n| B. Mushroom body | ii. Polarisation vision |\n| C. Antennal lobe | iii. Motor control |\n| D. Central complex | iv. Mechanosensation |\n\nWhich one of the following options correctly matches column X and column Y?",
       "optionText": [
         "A-iii B-iv C-i D-ii",
         "A-i B-iii C-ii D-iv",
         "A-iv B-ii C-iii D-i",
         "A-ii B-i C-iv D-iii"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594787",
       "options": [
         "8355943145",
@@ -1998,14 +1998,14 @@
       "sourceNumber": 126
     },
     "91": {
-      "stem": "Proteins possess a sorting signal known as a nuclear localization signal (NLS ) for their\n import into the nucleus. A few statements are given below on the import of proteins\n destined for the nucleus.\n\n A. The import receptor binds to the nuclear localization signal.\n B. The import receptor contains several low-affinity binding sites for the\n nucleoporins.\n C. The nuclear import receptor-cargo complex is dissociated by RanGDP in the\n nucleus.\n D. The nuclear import receptor-cargo complex binds to RanGTP in the cytosol and\n traverses the nuclear envelope.\n\n\n Wh ich one of the following options has all the correct statements about nuclear protein\n import?",
+      "stem": "Proteins possess a sorting signal known as a nuclear localization signal (NLS ) for their import into the nucleus. A few statements are given below on the import of proteins destined for the nucleus.\n\nA. The import receptor binds to the nuclear localization signal.\nB. The import receptor contains severallow-affinity binding sites for the nucleoporins.\nC. The nuclear import receptor-cargo complex is dissociated by RanGDP in the nucleus.\nD. The nuclear import receptor-cargo complex binds to RanGTP in the cytosol and traverses the nuclear envelope.\n\nWhich one of the following options has all the correct statements about nuclear protein import?",
       "optionText": [
         "A only",
         "A and B",
         "B and C",
         "C and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594733",
       "options": [
         "8355942929",
@@ -2019,14 +2019,14 @@
       "sourceNumber": 104
     },
     "92": {
-      "stem": "Shown in the table are some cultivated crops (Column X) and the chromosomal ploidy\n (Column Y).\n\n\n Column X Column Y\n A. Banana i. Diploid\n B Breadwheat ii. Triploid\n C. Brown mustard iii. Tetraploid\n D. Cau liflower iv. Hexaploid\n E. Sugarcane V. Octaploid\n\n\n Which one of the following options represents all correct matches between Column X\n and Column Y?",
+      "stem": "Shown in the table are some cultivated crops (Column X) and the chromosomal ploidy (Column Y).\n\n| Column X | Column Y |\n| A. Banana | i. Diploid |\n| B. Breadwheat | ii. Triploid |\n| C. Brown mustard | iii. Tetraploid |\n| D. Cauliflower | iv. Hexaploid |\n| E. Sugarcane | v. Octaploid |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
       "optionText": [
         "A (v) B (ii) C (iii ) D (i) E(iv)",
-        "A (i i) B (iv) C (i) D (iii) E(v)",
-        "A (v) B (iii) C (i) D (iv) E(i i)",
+        "A (ii) B (iv) C (i) D (iii) E(v)",
+        "A (v) B (iii) C (i) D (iv) E(ii)",
         "A (ii) B (iv) C (iii ) D (i) E(v)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594796",
       "options": [
         "8355943181",
@@ -2040,14 +2040,14 @@
       "sourceNumber": 141
     },
     "93": {
-      "stem": "The following statements are made about body temperature regulation in humans:\n A. As the skin temperature falls, the hypothalamic set point for sweating\n decreases.\n B. Acclimatization to cold activates the uncoupling protein (UCP) in mitochondria.\n C. Acclimatization to heat decreases aldosterone secretion.\n D. Sodium ion concentration in sweat decreases upon acclimatization to heat.\n E. When the body temperature becomes high, the skin blood vessels undergo\n vasodi lation.\n\n Which one of the following options represents the combination of all correct statements?",
+      "stem": "The following statements are made about body temperature regulation in humans:\nA. As the skin temperature falls, the hypothalamic set point for sweating decreases.\nB. Acclimatization to cold activates the uncoupling protein (UCP) in mitochondria.\nC. Acclimatization to heat decreases aldosterone secretion.\nD. Sodium ion concentration in sweat decreases upon acclimatization to heat.\nE. When the body temperature becomes high, the skin blood vessels undergo vasodilation.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, B, and C",
         "B, D, and E",
         "B and C only",
         "A, D, and E"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594767",
       "options": [
         "8355943065",
@@ -2061,14 +2061,14 @@
       "sourceNumber": 96
     },
     "94": {
-      "stem": "Given below are a few biolog ical lipids (Column X) and their chemical nature (Column\n Y).\n\n Column X Column Y\n a Sphingomyelin i Galactose linked to ceram ide\n b Archaeal membrane lipid ii Ether-linked alkene\n C Non-polar lipids iii Triacylglycerol\n d Plasmalogens iv Phosphocholine head group\n e Cerebrosides V Very long branched cha in fatty acids\n\n\n Which one of the followi ng options correctly matches the lipid to its chem ical nature?",
+      "stem": "Given below are a few biological lipids (Column X) and their chemical nature (Column Y).\n\n| Column X | Column Y |\n| a. Sphingomyelin | i. Galactose linked to ceramide |\n| b. Archaeal membrane lipid | ii. Ether-linked alkene |\n| c. Non-polar lipids | iii. Triacylglycerol |\n| d. Plasmalogens | iv. Phosphocholine head group |\n| e. Cerebrosides | v. Very long branched chain fatty acids |\n\nWhich one of the following options correctly matches the lipid to its chemical nature?",
       "optionText": [
         "a:v; b:iv; c:i; d:iii; e: ii",
         "a:v; b:i; c:iii; d:ii; e: iv",
         "a:iv; b:v; c:iii; d:ii; e: i",
         "a:iv; b:iii; c:ii; d:i; e: V"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594737",
       "options": [
         "8355942945",
@@ -2082,14 +2082,14 @@
       "sourceNumber": 89
     },
     "95": {
-      "stem": "The baroreceptors present in the carotid sinus and aortic arch are stretch receptors that\n provide neural signals to the bra in stem for the maintenance of normal blood pressure.\n The activity of baroreceptors in the regu lation of blood pressure and heart rate are\n proposed in the following statements:\n\n A. The increased baroreceptor discharge due to high blood pressure in the carotid\n sinus and aortic arch stimulates the tonic discharge of sympathetic nerves to\n blood vessels and heart.\n B. A decline in the pulse pressure without a change in mean pressure increases\n the rate of baroreceptor discharge.\n C. Baroreceptors are more sensitive to pulsati le change of blood pressure than to\n constant blood pressure.\n D. The increased baroreceptor discharge excites the vagal innervations to the\n heart.\n\n Which one of the following options represents all correct statements?",
+      "stem": "The baroreceptors present in the carotid sinus and aortic arch are stretch receptors that provide neural signals to the brain stem for the maintenance of normal blood pressure. The activity of baroreceptors in the regulation of blood pressure and heart rate are proposed in the following statements:\n\nA. The increased baroreceptor discharge due to high blood pressure in the carotid sinus and aortic arch stimulates the tonic discharge of sympathetic nerves to blood vessels and heart.\nB. A decline in the pulse pressure without a change in mean pressure increases the rate of baroreceptor discharge.\nC. Baroreceptors are more sensitive to pulsatile change of blood pressure than to constant blood pressure.\nD. The increased baroreceptor discharge excites the vagal innervations to the heart.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
-        "A,B, CandD",
-        "A, C and D on ly",
+        "A, B, C and D",
+        "A, C and D only",
         "C and D only",
         "A and B only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594762",
       "options": [
         "8355943045",
@@ -2103,14 +2103,14 @@
       "sourceNumber": 74
     },
     "96": {
-      "stem": "The figure below is a schematic representation of the replication fork. The different proteins associated with DNA replication are marked by A, B, C, D, E, and F.\n\nWhich one of the following options correctly represents the names of these proteins?",
+      "stem": "The figure below is a schematic representation of the replication fork. The different proteins associated with DNA replication are marked by A, B, C, D, E, and F.\n\n[[figure]]\n\nWhich one of the following options correctly represents the names of these proteins?",
       "optionText": [
-        "A: DNA Helicase; B: DNA Gyrase; C: DNA Primase; D: DNA pol Ill; E: DNA\n pol I; F: DNA Ligase",
-        "A: DNA Gyrase; B: DNA Helicase; C: DNA Primase; D: DNA pol II; E: DNA\n pol I; F: DNA Ligase",
-        "A: DNA Helicase; B: DNA Gyrase; C: DNA Primase; D: DNA pol Ill; E: DNA\n pol II; F: DNA Ligase",
-        "A: DNA Gyrase; B: DNA Helicase; C: DNA Primase; D: DNA pol II; E: DNA\n pol Ill; F: DNA Ligase"
+        "A: DNA Helicase; B: DNA Gyrase; C: DNA Primase; D: DNA pol III; E: DNA pol I; F: DNA Ligase",
+        "A: DNA Gyrase; B: DNA Helicase; C: DNA Primase; D: DNA pol II; E: DNA pol I; F: DNA Ligase",
+        "A: DNA Helicase; B: DNA Gyrase; C: DNA Primase; D: DNA pol III; E: DNA pol II; F: DNA Ligase",
+        "A: DNA Gyrase; B: DNA Helicase; C: DNA Primase; D: DNA pol II; E: DNA pol III; F: DNA Ligase"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594738",
       "options": [
         "8355942949",
@@ -2125,14 +2125,14 @@
       "figureRequired": true
     },
     "97": {
-      "stem": "Two samples were run on a flow cytometer and the data were plotted as histograms A\n and B, as shown below.\n\n\n\n A B\n\n\n\n l\n.!!!.\n l\n.!!!.\n Qi\n 1l '-'\n 0 0\n li:; lii\n J:l\n J:l\n E E\n:::,\n:::,\n z z\n Fluorescence intensity ---+ Fluorescence intensity ---+\n\n\n\n The following statements were made:\n\n\n A. Figure A represents three normal distributions with more variation within groups\n than between groups.\n B. Figure B represents three normal distributions with more variation between\n groups than within groups.\n C. The ANOVA-F test is likely to be statistically significant w hen applied to Figure\n B, but not to Figure A.\n\n\n Which one of the following options represents the combination of all correct statements?",
+      "stem": "Two samples were run on a flow cytometer and the data were plotted as histograms A and B, as shown below.\n\n[[figure]]\n\nThe following statements were made:\n\nA. Figure A represents three normal distributions with more variation within groups than between groups.\nB. Figure B represents three normal distributions with more variation between groups than within groups.\nC. The ANOVA-F test is likely to be statistically significant w hen applied to Figure B, but not to Figure A.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A only",
         "A and B only",
         "B and C only",
         "A, B and C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594792",
       "options": [
         "8355943165",
@@ -2147,14 +2147,14 @@
       "figureRequired": true
     },
     "98": {
-      "stem": "If 10 µg of pure carbonic anhydrase catalyzes the hydration of 0.30 g of CO2 in 1 min at\n 37°C at Vmax, what is the turnover number (kcat) of carbon ic anhydrase (in units of\n min-1)? (Mr of carbonic anhydrase is 30,000)",
+      "stem": "If 10 µg of pure carbonic anhydrase catalyzes the hydration of 0.30 g of CO₂ in 1 min at 37°C at Vₘₐₓ, what is the turnover number (kcat) of carbonic anhydrase (in units of min⁻¹)? (Mr of carbonic anhydrase is 30,000)",
       "optionText": [
-        "3.2 x 103 min-1 to 3.3 x 103 min- 1",
-        "2.0 x 107 min-1 to 2.1 x 10 7 min-1",
-        "0.30 x 107 min- 1 to 0.31 x 107 min- 1",
-        "2.0 x 103 min-1 to 2.1 x 103 min-1"
+        "3.2 × 10³ min⁻¹ to 3.3 × 10³ min⁻¹",
+        "2.0 × 10⁷ min⁻¹ to 2.1 × 10⁷ min⁻¹",
+        "0.30 × 10⁷ min⁻¹ to 0.31 × 10⁷ min⁻¹",
+        "2.0 × 10³ min⁻¹ to 2.1 × 10³ min⁻¹"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594726",
       "options": [
         "8355942901",
@@ -2168,14 +2168,14 @@
       "sourceNumber": 139
     },
     "99": {
-      "stem": "The Satpura Hypothesis suggests that the Satpura Range in central India acted as a\n bridge for the migration of Malayan taxa into pen insular India. However, empirical\n observations do not fully support this hypothesis. Consider the following statements\n made in the context of biogeographic patterns.\n\n\n A. The shared characteristics of some Malayan fauna and that of pen insular India\n is due to convergent evolution in similar environments.\n B. The said flora and fauna originated in the Indian su bcontinent and then\n dispersed to south-east Asia ('out-of-India').\n C. Vicariance biogeog raphy split ancestral popu lations, leading to the\n diversification of species.\n D. Pleistocene glaciation created cond itions for the dispersal of high-altitude\n Himalayan taxa to the Western Ghats.\n Which comb ination of the above statements have been proposed as alternative\n explanations for the Satpura hypothesis?",
+      "stem": "The Satpura Hypothesis suggests that the Satpura Range in central India acted as a bridge for the migration of Malayan taxa into peninsular India. However, empirical observations do not fully support this hypothesis. Consider the following statements made in the context of biogeographic patterns.\n\nA. The shared characteristics of some Malayan fauna and that of peninsular India is due to convergent evolution in similar environments.\nB. The said flora and fauna originated in the Indian subcontinent and then dispersed to south-east Asia ('out-of-India').\nC. Vicariance biogeography split ancestral populations, leading to the diversification of species.\nD. Pleistocene glaciation created conditions for the dispersal of high-altitude Himalayan taxa to the Western Ghats.\nWhich combination of the above statements have been proposed as alternative explanations for the Satpura hypothesis?",
       "optionText": [
         "A, B and C",
         "A, B and D",
         "A and B only",
         "B, C and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594781",
       "options": [
         "8355943121",
@@ -2189,14 +2189,14 @@
       "sourceNumber": 107
     },
     "100": {
-      "stem": "The following statements are made regarding TAL effectors that play an important role\n during bacterial pathogenesis in plants.\n\n A. They are bacterial proteins that are translocated into the host plant cells using\n the type IV secretion system.\n B. They harbour a central DNA-binding reg ion comprising a tandem array of\n nearly identical repeats.\n C. They can act as both virulence factors as well as avirulence factors.\n D. They are only restricted to members of the Xanthomonas species that infect\n rice.\n\n Which one of the followi ng options represents the combination of all correct statements?",
+      "stem": "The following statements are made regarding TAL effectors that play an important role during bacterial pathogenesis in plants.\n\nA. They are bacterial proteins that are translocated into the host plant cells using the type IV secretion system.\nB. They harbour a central DNA-binding region comprising a tandem array of nearly identical repeats.\nC. They can act as both virulence factors as well as avirulence factors.\nD. They are only restricted to members of the Xanthomonas species that infect rice.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and B",
         "B and C",
         "C and D",
         "A and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594744",
       "options": [
         "8355942973",
@@ -2210,14 +2210,14 @@
       "sourceNumber": 140
     },
     "101": {
-      "stem": "Following statements are made regard ing the biosynthesis of phytohormones\n\n A. lndole-3-butyric acid is converted to IM by 13-oxidation in peroxisomes.\n B. The gibberel lin precursor, geranyl geranyl diphosphate is synthesized in the\n plastids.\n C. Cytokinins are synthesized from aden ine nucleotides and dimethylallyl\n diphosphate in the mitochondria.\n D. The oxidative reactions that convert xanthoxin to abscisic acid occur in the\n cytosol.\n E. Cytochrome P450 monooxygenase enzyme fam ily associated with endoplasmic\n reticulum catalyzes most of the reactions in brassinosteroid biosynthesis.\n\n Which one of the following combinations conta ins all correct statements?",
+      "stem": "Following statements are made regarding the biosynthesis of phytohormones\n\nA. Indole-3-butyric acid is converted to IAA by β-oxidation in peroxisomes.\nB. The gibberellin precursor, geranyl geranyl diphosphate is synthesized in the plastids.\nC. Cytokinins are synthesized from adenine nucleotides and dimethylallyl diphosphate in the mitochondria.\nD. The oxidative reactions that convert xanthoxin to abscisic acid occur in the cytosol.\nE. Cytochrome P450 monooxygenase enzyme family associated with endoplasmic reticulum catalyzes most of the reactions in brassinosteroid biosynthesis.\n\nWhich one of the following combinations contains all correct statements?",
       "optionText": [
         "A, C, D and E",
         "A, B, D and E",
         "B, C and D",
         "A, B and E only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594758",
       "options": [
         "8355943029",
@@ -2231,14 +2231,14 @@
       "sourceNumber": 145
     },
     "102": {
-      "stem": "The below pedigree shows the inheritance pattern of gene X. A loss of function mutation\n of the gene leads to a disorder in adults. Further, gene X is imprinted lead ing to its\n inactivation. Individuals w ho carry the mutant allele are marked with a dot, while\n individuals who show the disorder are shaded.\n\n\n\n\n II\n 3 4\n\n\n\n Ill\n 1 2 3 4 5 6 7\n 08\n\n\n The following statements were made:\n\n A. Gene X is maternally imprinted.\n B. Individual 111.6 carries an imprinted allele.\n C. If individuals 111.4 and 111.5 have a child, the probability that it will carry at least\n one mutant allele is 0.75.\n D. If individuals 111.4 and 111.5 have a child, the probability that it will show the\n disorder is 0.75.\n\n Which one of the following options represents al l correct statements?",
+      "stem": "The below pedigree shows the inheritance pattern of gene X. A loss of function mutation of the gene leads to a disorder in adults. Further, gene X is imprinted leading to its inactivation. Individuals who carry the mutant allele are marked with a dot, while individuals who show the disorder are shaded.\n\n[[figure]]\n\nThe following statements were made:\n\nA. Gene X is maternally imprinted.\nB. Individual III.6 carries an imprinted allele.\nC. If individuals III.4 and III.5 have a child, the probability that it will carry at least one mutant allele is 0.75.\nD. If individuals III.4 and III.5 have a child, the probability that it will show the disorder is 0.75.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "A and C",
         "A and D",
         "B and C",
         "B and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594772",
       "options": [
         "8355943085",
@@ -2253,14 +2253,14 @@
       "figureRequired": true
     },
     "103": {
-      "stem": "Given below are a few statements related to genetics and linkage mapping in plants.\n\n A. Near lsogenic Lines are immortal populations.\n B. The physical distance between two polymorphic markers is not linearly related to\n their genetic distance.\n C. QTLs identified for a particular phenotype or tra it of interest always contribute\n equally to the trait value.\n D. Association mapping is performed using unrelated individuals of the same\n popu lation.\n\n Which one of the follow ing options correctly describes the above statements as \"True\"\n or \"False\"?",
+      "stem": "Given below are a few statements related to genetics and linkage mapping in plants.\n\nA. Near Isogenic Lines are immortal populations.\nB. The physical distance between two polymorphic markers is not linearly related to their genetic distance.\nC. QTLs identified for a particular phenotype or trait of interest always contribute equally to the trait value.\nD. Association mapping is performed using unrelated individuals of the same population.\n\nWhich one of the following options correctly describes the above statements as \"True\" or \"False\"?",
       "optionText": [
         "A: True; B: False; C: True; D: False",
         "A: False; B: True; C: False; D: False",
-        "A: True; B: True; C: Fa lse: D: True",
-        "A: False; B: Fa lse; C: True; D: True"
+        "A: True; B: True; C: False: D: True",
+        "A: False; B: False; C: True; D: True"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594773",
       "options": [
         "8355943089",
@@ -2274,14 +2274,14 @@
       "sourceNumber": 111
     },
     "104": {
-      "stem": "The following statements are related to different signaling pathways involved in tetrapod\n limb development.\n A. Shh released by the ZPA inhibits Fgf8 signaling in the AER.\n B. FGFs released by the AER activate Shh expression in the ZPA.\n C. Wnt7a expression in the dorsal ectoderm plays a role in limiting Shh expression\n in the ZPA.\n D. Overactivation of Wnt signaling in the ventral ectoderm causes an overgrowth of\n AER and formation of extra digits.\n\n\n Which one of the following options represent all correct statements?",
+      "stem": "The following statements are related to different signaling pathways involved in tetrapod limb development.\nA. Shh released by the ZPA inhibits Fgf8 signaling in the AER.\nB. FGFs released by the AER activate Shh expression in the ZPA.\nC. Wnt7a expression in the dorsal ectoderm plays a role in limiting Shh expression in the ZPA.\nD. Overactivation of Wnt signaling in the ventral ectoderm causes an overgrowth of AER and formation of extra digits.\n\nWhich one of the following options represent all correct statements?",
       "optionText": [
         "A, B, and C",
         "A and D only",
         "B and D only",
         "B, C, and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594751",
       "options": [
         "8355943001",
@@ -2295,14 +2295,14 @@
       "sourceNumber": 135
     },
     "105": {
-      "stem": "The following statements are made regard ing vesicle formation, transport, and fusion\n in cells expressing a mutant Art protein. This mutant Art protein is constitutively bound\n to GTP but is defective for GTP hydrolysis.\n\n A. COPl-coated vesicles are only formed from the ir normal location.\n B. Art is constitutive ly bound to a membrane.\n C. COPll-coated vesicle fusion with the target membrane is aberrant.\n D. COPl-coated vesicle fusion with the target membrane is disrupted.\n\n\n Which one of the following options represents the combination of all correct statements?",
+      "stem": "The following statements are made regarding vesicle formation, transport, and fusion in cells expressing a mutant Arf protein. This mutant Arf protein is constitutively bound to GTP but is defective for GTP hydrolysis.\n\nA. COPI-coated vesicles are only formed from their normallocation.\nB. Arf is constitutively bound to a membrane.\nC. COPII-coated vesicle fusion with the target membrane is aberrant.\nD. COPI-coated vesicle fusion with the target membrane is disrupted.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
-        "A and B on ly",
+        "A and B only",
         "A, B, and D",
         "B and C only",
         "B and D only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594734",
       "options": [
         "8355942933",
@@ -2316,14 +2316,14 @@
       "sourceNumber": 75
     },
     "106": {
-      "stem": "A canonical Watson-Crick G:C base pair is stabilized by three hydrogen bonds formed\n between a donor (+0.25e) and acceptor (-0.35e) atom located at a distance r = 2.9 A.\n Assume that the dielectric constant 'D' in the DNA core is 4, and in water is 78.5. Wh ich\n one of the following options correctly represents the total difference in electrostatic\n interaction energy fo r all 3 hydrogen bonds when buried in the DNA core versus fu lly\n exposed to solvent?\n (Mod ified Coulomb's constant, k = 1389 kJ/mol ·nm·e-2 )",
+      "stem": "A canonical Watson-Crick G:C base pair is stabilized by three hydrogen bonds formed between a donor (+0.25e) and acceptor (-0.35e) atom located at a distance r = 2.9 Å. Assume that the dielectric constant 'D' in the DNA core is 4, and in water is 78.5. Which one of the following options correctly represents the total difference in electrostatic interaction energy for all 3 hydrogen bonds when buried in the DNA core versus fully exposed to solvent? (Modified Coulomb's constant, k = 1389 kJ/mol ·nm·e⁻² )",
       "optionText": [
         "-298.3 kJ/mol",
         "-104.7 kJ/mol",
         "-99.4 kJ/mol",
         "-5.338 kJ/mol"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594727",
       "options": [
         "8355942905",
@@ -2337,14 +2337,14 @@
       "sourceNumber": 109
     },
     "107": {
-      "stem": "The operation of the photorespiratory (C2) pathway involves cooperative interaction\n among three separate subcellular organelles, namely, chloroplast, mitochondria and\n peroxisomes. Following are certain statements regarding C2 pathway:\n\n A. 2-phosphoglyco late formed in the chloroplast is converted to glycolate by the\n action of phosphoglycolate phosphatase.\n B. Glycolate exits chloroplast by diffusion and enters peroxisome through a\n glyco late transporter.\n C. In the peroxisomes, glycolate reacts with 0 2 and produces glyoxylate and\n H2O2.\n D. On ly serine:glyoxylate aminotransferase is involved in the conversion of\n glyoxylate into serine in a peroxisomal reaction.\n\n\n Which one of the following options correctly marks the above statements as TRUE (T )\n of FALSE (F)?",
+      "stem": "The operation of the photorespiratory (C2) pathway involves cooperative interaction among three separate subcellular organelles, namely, chloroplast, mitochondria and peroxisomes. Following are certain statements regarding C2 pathway:\n\nA. 2-phosphoglycolate formed in the chloroplast is converted to glycolate by the action of phosphoglycolate phosphatase.\nB. Glycolate exits chloroplast by diffusion and enters peroxisome through a glycolate transporter.\nC. In the peroxisomes, glycolate reacts with O₂ and produces glyoxylate and H₂O₂.\nD. Only serine:glyoxylate aminotransferase is involved in the conversion of glyoxylate into serine in a peroxisomal reaction.\n\nWhich one of the following options correctly marks the above statements as TRUE (T ) of FALSE (F)?",
       "optionText": [
-        "A-T, B-T, C-F, 0-T",
-        "A-F, B-T, C-F, 0-T",
-        "A-F, B-T, C-T, 0-T",
-        "A-T, B-F, C-T, 0-F"
+        "A-T, B-T, C-F, D-T",
+        "A-F, B-T, C-F, D-T",
+        "A-F, B-T, C-T, D-T",
+        "A-T, B-F, C-T, D-F"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594757",
       "options": [
         "8355943025",
@@ -2358,14 +2358,14 @@
       "sourceNumber": 76
     },
     "108": {
-      "stem": "In a dioecious plant species, a single gene is responsible for petal colour. A cross\n between a true breeding red female and a true breeding white male gave rise to all red\n male and all white female F1 progeny. However, the reciprocal cross produced all red\n males and all red females.\n\n Which one of the followi ng explains the inheritance of petal colour?",
+      "stem": "In a dioecious plant species, a single gene is responsible for petal colour. A cross between a true breeding red female and a true breeding white male gave rise to all red male and all white female F1 progeny. However, the reciprocal cross produced all red males and all red females.\n\nWhich one of the following explains the inheritance of petal colour?",
       "optionText": [
         "The gene is located in the mitochondrial genome.",
         "Males are homogametic; gene is located on the sex chromosome.",
         "Females are homogametic; gene is located on the sex chromosome.",
         "The gene is located on an autosome."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594769",
       "options": [
         "8355943073",
@@ -2379,14 +2379,14 @@
       "sourceNumber": 85
     },
     "109": {
-      "stem": "A polymerase chain reaction (PCR) with all necessary reagents was carried out to amplify a 200 bp target region of a human Y chromosome. PCR was started with 100 copies of double stranded DNA (ds DNA) as template.\n\nAssuming 100% PCR efficiency, how many copies of the desired 200 bp fragment consisting of ONLY the target region would be produced at the end of the third PCR cycle?",
+      "stem": "A polymerase chain reaction (PCR) with all necessary reagents was carried out to amplify a 200 bp target region of a human Y chromosome. PCR was started with 100 copies of double stranded DNA (ds DNA) as template.\n\n[[figure]]\n\nAssuming 100% PCR efficiency, how many copies of the desired 200 bp fragment consisting of ONLY the target region would be produced at the end of the third PCR cycle?",
       "optionText": [
         "100",
         "200",
         "1000000",
         "0"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594800",
       "options": [
         "8355943197",
@@ -2401,14 +2401,14 @@
       "figureRequired": true
     },
     "110": {
-      "stem": "Given below is the list of molecules that target the nervous system (Column X) and their\n modes of action (Column Y).\n\n Column X Col umn Y\n A Lidoca ine i is composed of two polypeptides:\n one helps to release acetylcholine at\n synapses with muscle cells, faci litating\n entry of a protease into the cytosol of the\n axon terminus.\n 8 Botulinum toxin ii blocks norepinephrine reuptake and\n prolongs the stimulation of postsynaptic\n neurons.\n C Coca ine iii binds to am ino acid residues that line the\n channel pore and prevent the influx of Na+,\n and thus the generation of an action\n potential.\n D Desipramine iv binds to the dopamine transporter and\n inhibits the reuptake of dopamine,\n prolonging the stimulation of postsynaptic\n neurons.\n\n Which one of the following options represents the correct matches between Column X\n and Column Y?",
+      "stem": "Given below is the list of molecules that target the nervous system (Column X) and their modes of action (Column Y).\n\n| Column X | Column Y |\n| A. Lidocaine | i. Is composed of two polypeptides: one helps to release acetylcholine at synapses with muscle cells, facilitating entry of a protease into the cytosol of the axon terminus. |\n| B. Botulinum toxin | ii. Blocks norepinephrine reuptake and prolongs the stimulation of postsynaptic neurons. |\n| C. Cocaine | iii. Binds to amino acid residues that line the channel pore and prevent the influx of Na⁺, and thus the generation of an action potential. |\n| D. Desipramine | iv. Binds to the dopamine transporter and inhibits the reuptake of dopamine, prolonging the stimulation of postsynaptic neurons. |\n\nWhich one of the following options represents the correct matches between Column X and Column Y?",
       "optionText": [
-        "A-ii; 8-i; C-ii; D-iv",
-        "A-iv; 8-ii; C-iii; D-i",
-        "A-iii; 8 -iv; C-i; D-ii",
-        "A-iii; 8 -i; C-iv; D-ii"
+        "A-ii; B-i; C-ii; D-iv",
+        "A-iv; B-ii; C-iii; D-i",
+        "A-iii; B -iv; C-i; D-ii",
+        "A-iii; B -i; C-iv; D-ii"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594746",
       "options": [
         "8355942981",
@@ -2422,14 +2422,14 @@
       "sourceNumber": 88
     },
     "111": {
-      "stem": "The table below lists genes (Column X) and their encoded proteins (Colu mn Y) that play\n an important role in plant response to biotic stress.\n\n Column X Column Y\n A. S/01 i. lsochorismate synthase\n B. S/02 ii. Cytochrome P450 monooxygenase\n C. PA03 iii. ABC transporter\n D. PEN3 iv. MATE transporter\n\n\n Which one of the follow ing options represents the correct match between Column X and\n Column Y?",
+      "stem": "The table below lists genes (Column X) and their encoded proteins (Column Y) that play an important role in plant response to biotic stress.\n\n| Column X | Column Y |\n| A. SID1 | i. Isochorismate synthase |\n| B. SID2 | ii. Cytochrome P450 monooxygenase |\n| C. PAD3 | iii. ABC transporter |\n| D. PEN3 | iv. MATE transporter |\n\nWhich one of the following options represents the correct match between Column X and Column Y?",
       "optionText": [
-        "A-ii, B-i, C-iv, O-i ii",
+        "A-ii, B-i, C-iv, D-iii",
         "A-iii, B-iv, C-ii, D-i",
-        "A-iv, B-i, C-ii, D-i ii",
+        "A-iv, B-i, C-ii, D-iii",
         "A-iv, B-ii, C-iii, D-i"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594761",
       "options": [
         "8355943041",
@@ -2443,14 +2443,14 @@
       "sourceNumber": 80
     },
     "112": {
-      "stem": "As per the 2020 FAO Global Forest Resources Assessment, the climatic domains\n ranked in descending order based on their proportion and distribution of global forest\n area are:",
+      "stem": "As per the 2020 FAO Global Forest Resources Assessment, the climatic domains ranked in descending order based on their proportion and distribution of global forest area are:",
       "optionText": [
         "Tropical, Subtropical, Temperate, Boreal",
-        "Tropical, Borea l, Temperate, Subtropical",
+        "Tropical, Boreal, Temperate, Subtropical",
         "Boreal, Tropical, Subtropical, Temperate",
         "Boreal, Temperate, Subtropical, Tropical"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594777",
       "options": [
         "8355943105",
@@ -2464,14 +2464,14 @@
       "sourceNumber": 78
     },
     "113": {
-      "stem": "Sucrose transport in plant cells follows both active transport and diffusion mechanisms.\n The given figure shows the rate of sucrose uptake by soybean protoplasts as a function\n of the external sucrose concentrations.\n\n\n\n\n w w ~ ® ~\n\n External sucrose concentration (mM)\n\n Based on the given information, a researcher made following interpretations:\n A. Sucrose uptake at low concentration {<1 0 mM ) is facilitated by an energy-\n dependent process.\n B. Sucrose uptake at low concentrations is a carrier-independent process.\n C. At higher concentrations, sucrose enters the cells by diffusion down its\n concentration gradient.\n D. Inhibition of ATP synthesis with metabolic poison can block only the linear\n component.\n Which one of the following options represents the combination of all correct\n interpretations?",
+      "stem": "Sucrose transport in plant cells follows both active transport and diffusion mechanisms. The given figure shows the rate of sucrose uptake by soybean protoplasts as a function of the external sucrose concentrations.\n\n[[figure]]\n\nBased on the given information, a researcher made following interpretations:\nA. Sucrose uptake at low concentration (<10 mM) is facilitated by an energy-dependent process.\nB. Sucrose uptake at low concentrations is a carrier-independent process.\nC. At higher concentrations, sucrose enters the cells by diffusion down its concentration gradient.\nD. Inhibition of ATP synthesis with metabolic poison can block only the linear component.\nWhich one of the following options represents the combination of all correct interpretations?",
       "optionText": [
         "A and B",
         "B and C",
-        "AandC",
+        "A and C",
         "C and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594759",
       "options": [
         "8355943033",
@@ -2486,14 +2486,14 @@
       "figureRequired": true
     },
     "114": {
-      "stem": "The ability to unwi nd RNA substrates I and II by translation regulator 'X' was studied.\n RNA substrates with radiolabeled antisense strand (*) were incubated with purified 'X'\n under the conditions listed below. Subsequently, RNA species were separated by\n polyacrylamide gel electrophoresis (PAG E), followed by autoradiography. The results\n are shown below:\n 5•-................3• 5' 3'\n\n Willi~,.*\n J' Willi *\n J' 5'\n Substrate J Substrate 11\n elF4G - - - + - elF4G - - + -- -\n Prt-X - + + + - Prt-X -\n + + +\n ATP - - + + - ATP - - + + -\n 9s•c - - - -\n + 9s•c - - - -\n +\n 5'\n\n Willi\n 3'\n 3'\n\n\n !i' * --- 5'\n ITJilI]\n 3'\n 3'\n\n\n,,* - - -- Direction of\n migration\n\n\n\n\n --*\n J' 5•\n --- --*\n 3' 1'\n - l\n The following statements are made purely based on the observed gel patterns:\n\n A. X unwinds substrates with a 5' overhang.\n B. Substrates which can be unwound by 'X' need ATP for efficient RNA\n unwinding.\n C. X unwinding activity is enhanced by the presence of elF4G.\n\n\n Which one of the following options represen ts the combination of all correct\n statements?",
+      "stem": "The ability to unwind RNA substrates I and II by translation regulator 'X' was studied. RNA substrates with radiolabeled antisense strand (*) were incubated with purified 'X' under the conditions listed below. Subsequently, RNA species were separated by polyacrylamide gel electrophoresis (PAGE), followed by autoradiography. The results are shown below:\n\n[[figure]]\n\nThe following statements are made purely based on the observed gel patterns:\n\nA. X unwinds substrates with a 5' overhang.\nB. Substrates which can be unwound by 'X' need ATP for efficient RNA unwinding.\nC. X unwinding activity is enhanced by the presence of eIF4G.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and B only",
         "B and C only",
         "A and C only",
         "A, B and C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594740",
       "options": [
         "8355942957",
@@ -2508,14 +2508,14 @@
       "figureRequired": true
     },
     "115": {
-      "stem": "Given below are certain plant diseases and the pathogens responsib le.\n\n Disease PathoQen Type\n A. Panama disease of Banana i. Bacterial\n B. Red ring disease of Coconut ii. Fungal\n C. Malformation of Mango iii. Nematode\n D. Citrus Canker iv. Viral\n\n Wh ich one of the following options correctly matches the disease with its pathogen?",
+      "stem": "Given below are certain plant diseases and the pathogens responsible.\n\n| Disease | Pathogen Type |\n| A. Panama disease of Banana | i. Bacterial |\n| B. Red ring disease of Coconut | ii. Fungal |\n| C. Malformation of Mango | iii. Nematode |\n| D. Citrus Canker | iv. Viral |\n\nWhich one of the following options correctly matches the disease with its pathogen?",
       "optionText": [
-        "A-(iv), B-(iii), C-(i), 0-(ii)",
-        "A-(ii), B-(i), C-(iv), 0-(i)",
-        "A-(ii ), B-(iii), C-(i i), 0-(i)",
-        "A-(iii), B-(iii), C-(i), 0-(iv)"
+        "A-(iv), B-(iii), C-(i), D-(ii)",
+        "A-(ii), B-(i), C-(iv), D-(i)",
+        "A-(ii ), B-(iii), C-(ii), D-(i)",
+        "A-(iii), B-(iii), C-(i), D-(iv)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594778",
       "options": [
         "8355943109",
@@ -2529,14 +2529,14 @@
       "sourceNumber": 116
     },
     "116": {
-      "stem": "A glucose biosensor exh ibits Michaelis-Menten kinetics with a maximum current\n response, lmax = 250 µA, and a Michaelis constant, Km = 5.2 mM. If the glucose\n concentration in a sample is 3.4 mM, what is the current response (I) of the biosensor?",
+      "stem": "A glucose biosensor exhibits Michaelis-Menten kinetics with a maximum current response, Iₘₐₓ = 250 µA, and a Michaelis constant, Kₘ = 5.2 mM. If the glucose concentration in a sample is 3.4 mM, what is the current response (I) of the biosensor?",
       "optionText": [
         "98.83 µA",
         "250 µA",
         "29.06 µA",
         "73.52 µA"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594797",
       "options": [
         "8355943185",
@@ -2550,14 +2550,14 @@
       "sourceNumber": 95
     },
     "117": {
-      "stem": "Following are a few statements regarding mapping popu lations and principles of genetic\n mapping in crop species.\n\n\n A. For self-pollinating species, both F2 and F1 -derived doubled haploids can serve\n as mapping populations.\n B. For cross-poll inating species, F1 population can be used for mapping studies.\n C. Bu lk segregant analysis (BSA) is often used to identify linked markers for\n complex traits with multiple genes and environmental influences.\n D. In crop plants, sets of different breeding lines can be exploited for trait mapping.\n E. Breed ing methods such as single-seed descent and ped igree selection\n promote genetic variability.\n\n\n Which one of the fo llowing options represents the combination of all INCORRECT\n statements?",
+      "stem": "Following are a few statements regarding mapping populations and principles of genetic mapping in crop species.\n\nA. For self-pollinating species, both F2 and F1 -derived doubled haploids can serve as mapping populations.\nB. For cross-pollinating species, F1 population can be used for mapping studies.\nC. Bulk segregant analysis (BSA) is often used to identify linked markers for complex traits with multiple genes and environmental influences.\nD. In crop plants, sets of different breeding lines can be exploited for trait mapping.\nE. Breeding methods such as single-seed descent and pedigree selection promote genetic variability.\n\nWhich one of the following options represents the combination of all INCORRECT statements?",
       "optionText": [
         "A, B and C",
         "B, C and D",
         "C, D and E",
         "C and E only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594794",
       "options": [
         "8355943173",
@@ -2571,14 +2571,14 @@
       "sourceNumber": 137
     },
     "118": {
-      "stem": "The following figure shows the decomposition of selected plant litter constituents.\n\nIn the above, the correct identities of the symbols A, B, C and D are:",
+      "stem": "The following figure shows the decomposition of selected plant litter constituents.\n\n[[figure]]\n\nIn the above, the correct identities of the symbols A, B, C and D are:",
       "optionText": [
         "A-Lignin, B-Phenols, C-Sugars, D-Cellulose",
         "A-Phenols, B-Lignin, C-Cellulose, D-Sugars",
         "A-Cellulose, B-Lignin, C-Sugars, D-Phenols",
         "A-Cellulose, B-Phenols, C-Lignin, D-Sugars"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594780",
       "options": [
         "8355943117",
@@ -2593,14 +2593,14 @@
       "figureRequired": true
     },
     "119": {
-      "stem": "The activity of two promoters (A and B) upstream of a luciferase reporter in response\n to transcription factor TF-X in a cell line was stud ied. Luciferase activity was measured\n in cells fol lowi ng overexpression and RNAi silencing of TF-X and compared to control\n (Native TF-X level). The luciferase enzyme activity is tabu lated below.\n\n Condition pGene A: Luciferase pGene B: Luciferase\n activity activity\n (Arbitrary Units) (Arbitrary Units)\n\n Native TF-X levels 9 2\n\n Overexpression of TF-X 2 9\n\n RNAi-silenced TF-X 2 2\n\n\n Based on the above table, fo ll ow ing statements were made\n\n A. TF-X is needed for basal activity of promoter A.\n B. TF-X is needed for basal activity of promoter B.\n C. TF-X functions both as a positive and negative regulator for promoter A.\n\n\n Which one of the follow ing options represents correct statement(s)?",
+      "stem": "The activity of two promoters (A and B) upstream of a luciferase reporter in response to transcription factor TF-X in a cell line was studied. Luciferase activity was measured in cells following overexpression and RNAi silencing of TF-X and compared to control (Native TF-X level). The luciferase enzyme activity is tabulated below.\n\n| Condition | pGene A: Luciferase activity (Arbitrary Units) | pGene B: Luciferase activity (Arbitrary Units) |\n| Native TF-X levels | 9 | 2 |\n| Overexpression of TF-X | 2 | 9 |\n| RNAi-silenced TF-X | 2 | 2 |\n\nBased on the above table, following statements were made\n\nA. TF-X is needed for basal activity of promoter A.\nB. TF-X is needed for basal activity of promoter B.\nC. TF-X functions both as a positive and negative regulator for promoter A.\n\nWhich one of the following options represents correct statement(s)?",
       "optionText": [
         "A only",
         "B only",
         "A and B",
         "A and C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594741",
       "options": [
         "8355942961",
@@ -2614,14 +2614,14 @@
       "sourceNumber": 81
     },
     "120": {
-      "stem": "Given below is a table listing the names of compounds/products derived from an imals\n or plants (Column X) and their use/appl ication (Column Y).\n\n Column X Column Y\n A. Bacoside i. Chemotheraov for leukaemia and lvmohoma\n B Vincristine ii. Coating for pills and food glazing\n C. Lanolin ii i. Cogn itive enhancer\n D. Shellac iv. Skin creams and moisturizers\n\n Which one of the follow ing options represents all correct matches between Column X\n and Column Y?",
+      "stem": "Given below is a table listing the names of compounds/products derived from animals or plants (Column X) and their use/application (Column Y).\n\n| Column X | Column Y |\n| A. Bacoside | i. Chemotherapy for leukaemia and lymphoma |\n| B. Vincristine | ii. Coating for pills and food glazing |\n| C. Lanolin | iii. Cognitive enhancer |\n| D. Shellac | iv. Skin creams and moisturizers |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
       "optionText": [
         "A (iii) B (i) C (ii ) D (iv)",
         "A (ii) B (iii ) C (iv) D (i)",
-        "A (i) B (iv) C (iii) D (i i)",
+        "A (i) B (iv) C (iii) D (ii)",
         "A (iii) B (i) C (iv) D (ii)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594779",
       "options": [
         "8355943113",
@@ -2635,14 +2635,14 @@
       "sourceNumber": 79
     },
     "121": {
-      "stem": "Which one of the followi ng options correctly represents mass extinction events in\n increasing order of percentage loss of species?",
+      "stem": "Which one of the following options correctly represents mass extinction events in increasing order of percentage loss of species?",
       "optionText": [
-        "Triassic, Devonian, Ordovician, Perm ian",
+        "Triassic, Devonian, Ordovician, Permian",
         "Permian, Triassic, Devonian, Ordovician",
         "Devonian, Triassic, Ordovician, Permian",
         "Permian, Ordovician, Triassic, Devonian"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594791",
       "options": [
         "8355943161",
@@ -2663,7 +2663,7 @@
         "Option 3 diagram",
         "Option 4 diagram"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594753",
       "options": [
         "8355943009",
@@ -2678,14 +2678,14 @@
       "figureRequired": true
     },
     "123": {
-      "stem": "Equal numbers of particles of a mutant viral strain 'A' and the wild-type strain (WT) were\n used to separately infect equal numbers of synchron ized compatible host mammalian\n ce lls. RNA from host mammalian cells were subjected to real-time quantitative PCR to\n analyze levels of the viral gag gene and host beta-tubulin after 24 hrs. C1values for the\n above measurements are listed below.\n\n C1 values of transcript\n Infected with 'A' Infected with 'WT' Uninfected\n a 22 23 36\n beta-tubulin 17 18 17\n By how much have the gag transcripts in 'A'-infected cells changed wi th respect to 'WT'-\n infected cells?",
+      "stem": "Equal numbers of particles of a mutant viral strain 'A' and the wild-type strain (WT) were used to separately infect equal numbers of synchronized compatible host mammalian cells. RNA from host mammalian cells were subjected to real-time quantitative PCR to analyze levels of the viral gag gene and host beta-tubulin after 24 hrs. Cₜ values for the above measurements are listed below.\n\n| Cₜ values of transcript | Infected with 'A' | Infected with 'WT' | Uninfected |\n| gag | 22 | 23 | 36 |\n| beta-tubulin | 17 | 18 | 17 |\n\nBy how much have the gag transcripts in 'A'-infected cells changed with respect to 'WT'-infected cells?",
       "optionText": [
         "Reduced to 1/32 of WT",
         "Reduced to 1/4 of WT",
         "Reduced to 1/2 of WT",
         "No change"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594795",
       "options": [
         "8355943177",
@@ -2699,14 +2699,14 @@
       "sourceNumber": 87
     },
     "124": {
-      "stem": "Gastric juice (pH 1.5) is produced by pumping HCI from blood plasma (pH 7.4) into the\n stomach. Calculate the amount of free energy required for H+ transport to produce one\n litre of gastric juice at 37°C. How many moles of ATP must be hydrolyzed to provide this\n amount of energy? (The free energy change for ATP hydrolysis under cellular conditions\n is about-58 kJ/mol. ) (R = 8.315 J/mol/K)",
+      "stem": "Gastric juice (pH 1.5) is produced by pumping HCl from blood plasma (pH 7.4) into the stomach. Calculate the amount of free energy required for H⁺ transport to produce one litre of gastric juice at 37°C. How many moles of ATP must be hydrolyzed to provide this amount of energy? (The free energy change for ATP hydrolysis under cellular conditions is about-58 kJ/mol. ) (R = 8.315 J/mol/K)",
       "optionText": [
         "34 - 36 kJ/mol and 0.6 - 0.61 mol",
-        "3.4 - 3.6 kJ/mol and 6.0 - 6.1 mol",
+        "3.4 - 3.6 kJ/mol and 6.D - 6.1 mol",
         "22 - 23 kJ/mol and 0.3 - 0.31 mol",
-        "17 - 18 kJ/mol and 3.0 - 3.1 mol"
+        "17 - 18 kJ/mol and 3.D - 3.1 mol"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594728",
       "options": [
         "8355942909",
@@ -2720,14 +2720,14 @@
       "sourceNumber": 72
     },
     "125": {
-      "stem": "Male crickets call at dusk when the light intensity falls below a certa in level. A resea rcher\n kept these insects in the laboratory under two light reg imes: i) constant light condition\n for 24 hours (LL) and ii) 12 hours Light and 12 hours Dark cycle (LO ). The calling activity\n pattern of the crickets in these two regimes across all experimental days is represented\n in the figure below.\n\n\n 12 24\n\n\n\n\n LL\n\n\n Dark\n 12 24\n\n\n\n LO\n\n\n\n\n The statements below represent inferences that one can draw about circad ian control\n of call ing activity in these animals.\n A. Calling activity under LL represents free-running cycle and LD represents\n entrained cycle.\n B. Calling activity under LL represents entrained cycle and LD represents free-\n running cycle.\n C. The ci rcadian control of calling activity is endogenous only.\n D. The ci rcad ian control of calling activity is exogenous only.\n E. The circadian control of calli ng activity has both endogenous and exogenous\n components.\n\n Which one of the following options gives al l correct statements about the inferences we\n can draw from this experiment?",
+      "stem": "Male crickets call at dusk when the light intensity falls below a certain level. A researcher kept these insects in the laboratory under two light regimes: i) constant light condition for 24 hours (LL) and ii) 12 hours Light and 12 hours Dark cycle (LD). The calling activity pattern of the crickets in these two regimes across all experimental days is represented in the figure below.\n\n[[figure]]\n\nThe statements below represent inferences that one can draw about circadian control of calling activity in these animals.\nA. Calling activity under LL represents free-running cycle and LD represents entrained cycle.\nB. Calling activity under LL represents entrained cycle and LD represents free-running cycle.\nC. The circadian control of calling activity is endogenous only.\nD. The circadian control of calling activity is exogenous only.\nE. The circadian control of calli ng activity has both endogenous and exogenous components.\n\nWhich one of the following options gives all correct statements about the inferences we can draw from this experiment?",
       "optionText": [
         "A and C",
         "B and C",
         "B and D",
         "A and E"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594789",
       "options": [
         "8355943153",
@@ -2742,14 +2742,14 @@
       "figureRequired": true
     },
     "126": {
-      "stem": "lzumo and Juno are two proteins that are expressed in sperm and egg, respectively and\n play critical roles in mediating interactions between them. The following experiments\n were carried out with lzumo and Juno:\n A. Sperms from a male mouse, where lzumo has been knocked out, could not\n fertil ize eggs from a normal fema le.\n B. Two independent kidney cell lines were developed, one expressing lzumo and\n the other expressing Juno. If the two cells are mixed, the cells will tend to\n aggregate with each other.\n C. Whole mount immunostaining for lzumo and Juno indicated specific sta ining on\n the sperm and egg, respectively.\n\n Which one of the followi ng options lists experiment(s) that demonstrate(s) interactions\n between lzumo and Juno?",
+      "stem": "Izumo and Juno are two proteins that are expressed in sperm and egg, respectively and play critical roles in mediating interactions between them. The following experiments were carried out with Izumo and Juno:\nA. Sperms from a male mouse, where Izumo has been knocked out, could not fertilize eggs from a normal female.\nB. Two independent kidney cell lines were developed, one expressing Izumo and the other expressing Juno. If the two cells are mixed, the cells will tend to aggregate with each other.\nC. Whole mount immunostaining for Izumo and Juno indicated specific staining on the sperm and egg, respectively.\n\nWhich one of the following options lists experiment(s) that demonstrate(s) interactions between Izumo and Juno?",
       "optionText": [
         "A only",
-        "B on ly",
+        "B only",
         "A and C",
         "C only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594750",
       "options": [
         "8355942997",
@@ -2763,14 +2763,14 @@
       "sourceNumber": 108
     },
     "127": {
-      "stem": "Which one of the followi ng statements best describes the function of magnetite in an imal\n migration?",
+      "stem": "Which one of the following statements best describes the function of magnetite in animal migration?",
       "optionText": [
-        "Magnetite crystals generate electrica l signals that amplify visua l landmarks that\n guide flight.",
+        "Magnetite crystals generate electrical signals that amplify visual landmarks that guide flight.",
         "Magnetite acts as a biological compass.",
-        "Magnetite stores magnetic energy that provides energy for long-distance fl ights.",
-        "Magnetite em its magnetic pu lses to keep the group together."
+        "Magnetite stores magnetic energy that provides energy for long-distance flights.",
+        "Magnetite emits magnetic pulses to keep the group together."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594786",
       "options": [
         "8355943141",
@@ -2784,14 +2784,14 @@
       "sourceNumber": 98
     },
     "128": {
-      "stem": "Caterpillars produce defensive vibrations that travel through plant stems to deter its\n predators. The table below summarises data collected from three plant species,\n including vibration amplitude measured 10 cm from the caterpillar, predator response\n time, and the Young 's modulus of the stem.\n\n Plant Vibration Amplitude Latency to attack Young's modulus\n Species (µm) (sec) (MPa)\n\n IA 112.3 11 3.0 11250 I\n 1B 111.8 112.1 11110 I\n 1c II o.7 11 1.3 1145 I\n Choose the option that correctly provides a mechanistic explanation for the data\n presented in the above table.",
+      "stem": "Caterpillars produce defensive vibrations that travel through plant stems to deter its predators. The table below summarises data collected from three plant species, including vibration amplitude measured 10 cm from the caterpillar, predator response time, and the Young’s modulus of the stem.\n\n| Plant Species | Vibration Amplitude (µm) | Latency to attack (sec) | Young’s modulus (MPa) |\n| A | 2.3 | 3.0 | 250 |\n| B | 1.8 | 2.1 | 110 |\n| C | 0.7 | 1.3 | 45 |\n\nChoose the option that correctly provides a mechanistic explanation for the data presented in the above table.",
       "optionText": [
-        "A is a herbaceous plant and its stem dissipates energy faster compared to B\n and C which are woody plants.",
-        "C is a woody plant, and predators detect vibrations on it more easily compared\n to A and B which are herbaceous plants.",
-        "Predators are more inefficient on herbaceous plant species A and B, and more\n efficient on woody plant species C.",
-        "C is an herbaceous plant and its stem is more likely to transmit vibrations more\n effectively wh en compared to plant species A and B which are woody."
+        "A is a herbaceous plant and its stem dissipates energy faster compared to B and C which are woody plants.",
+        "C is a woody plant, and predators detect vibrations on it more easily compared to A and B which are herbaceous plants.",
+        "Predators are more inefficient on herbaceous plant species A and B, and more efficient on woody plant species C.",
+        "C is an herbaceous plant and its stem is more likely to transmit vibrations more effectively when compared to plant species A and B which are woody."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594788",
       "options": [
         "8355943149",
@@ -2805,14 +2805,14 @@
       "sourceNumber": 133
     },
     "129": {
-      "stem": "The following statements are made about transgenic mice technologies:\n A. Catalytically inactive Cas9 fused to a transcription activator can be used to\n activate specific gene expression.\n B. Using CRISPR/Cas9, a precise gene rep lacement in a target locus can be\n accomplished by non-homologous end joining repair.\n C. Using CRISPR/Cas9, many genes can be targeted at once by expressing many\n guide RNAs in the same cell.\n D. All chimeric mice derived by injecting engineered mouse embryonic stem cells\n into blastocysts will carry the transgene in the germ line.\n E. In the Cre-lox conditional system, the Cre recombinase is inserted into the gene\n to be knocked out.\n\n\n Which one of the following options represents the combination of all correct statements?",
+      "stem": "The following statements are made about transgenic mice technologies:\nA. Catalytically inactive Cas9 fused to a transcription activator can be used to activate specific gene expression.\nB. Using CRISPR/Cas9, a precise gene replacement in a target locus can be accomplished by non-homologous end joining repair.\nC. Using CRISPR/Cas9, many genes can be targeted at once by expressing many guide RNAs in the same cell.\nD. All chimeric mice derived by injecting engineered mouse embryonic stem cells into blastocysts will carry the transgene in the germ line.\nE. In the Cre-lox conditional system, the Cre recombinase is inserted into the gene to be knocked out.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, C, and E",
         "A and C only",
         "B, D, and E",
         "B and D only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594793",
       "options": [
         "8355943169",
@@ -2826,14 +2826,14 @@
       "sourceNumber": 91
     },
     "130": {
-      "stem": "A child injures his toe, w hich then becomes infected with Staphylococcus aureus. The\n fol low ing statements are made about the events th at follow over the course of a week:\n\n A. The pathogen is conveyed to draining lymph nodes by macrophages.\n B. Danger signals are conveyed to high endothel ial venules of draining lymph\n nodes through the fibroblastic reticular condu it system.\n C. Na\"ive B cells and T cells enter draining lymph nodes from high endothel ial\n venu les by a process that is initiated by ICAM-1-mediated rolling.\n D. Na\"ive B cells exit circulation at the site of injury and undergo clonal expansion\n in response to bacteri al LPS.\n\n Which one of the following options represents the combination of all correct statements?",
+      "stem": "A child injures his toe, which then becomes infected with Staphylococcus aureus. The following statements are made about the events that follow over the course of a week:\n\nA. The pathogen is conveyed to draining lymph nodes by macrophages.\nB. Danger signals are conveyed to high endothelial venules of draining lymph nodes through the fibroblastic reticular conduit system.\nC. Naïve B cells and T cells enter draining lymph nodes from high endothelial venules by a process that is initiated by ICAM-1-mediated rolling.\nD. Naïve B cells exit circulation at the site of injury and undergo clonal expansion in response to bacterial LPS.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and B only",
-        "A and C on ly",
+        "A and C only",
         "B and D only",
         "A, C and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594749",
       "options": [
         "8355942993",
@@ -2847,14 +2847,14 @@
       "sourceNumber": 130
     },
     "131": {
-      "stem": "Lab-grown cells of a tumor (Wild type ) expressing a novel cancer antigen, and a variant\n of the same tumor that has lost MHC class I expression, were injected subcutaneously\n into normal mice (dotted line) and into nude mice (sol id line). The growth of the tumors\n in the two mouse stra ins is shown below.\n\n\n X: Wild type tumor Y: MHC-1 loss variant oftwnor\n ··••Nonnalmlce ·· • •Nonnalmlce\n - Nude mice - NuderTice\n.....\n -~..·\n JA\n Time (days) Time(days)\n\n\n The following statements were made based on the results observed:\n\n A. In normal mice, CTLs recogn ize tumor cells in the presence, but not absence,\n of MHC-1.\n B. In nude mice, NK cells recogn ize tumor cells in the absence, but not in the\n presence, of MHC-1.\n C. CTLs and NK cells inhibit each other if MHC-I is present, but not if it is absent.\n D. In mice injected w ith tumors lacking MHC-1, anti bodies generated with the help\n of CD4 cells restrain the growth of the tumor in nude mice.\n\n Which one of the followi ng options represents the comb ination of all correct statements?",
+      "stem": "Lab-grown cells of a tumor (Wild type) expressing a novel cancer antigen, and a variant of the same tumor that has lost MHC class I expression, were injected subcutaneously into normal mice (dotted line) and into nude mice (solid line). The growth of the tumors in the two mouse strains is shown below.\n\n[[figure]]\n\nThe following statements were made based on the results observed:\n\nA. In normal mice, CTLs recognize tumor cells in the presence, but not absence, of MHC-1.\nB. In nude mice, NK cells recognize tumor cells in the absence, but not in the presence, of MHC-1.\nC. CTLs and NK cells inhibit each other if MHC-I is present, but not if it is absent.\nD. In mice injected with tumors lacking MHC-1, antibodies generated with the help of CD4 cells restrain the growth of the tumor in nude mice.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and D",
         "B and C",
         "A and B",
         "A only"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594748",
       "options": [
         "8355942989",
@@ -2869,14 +2869,14 @@
       "figureRequired": true
     },
     "132": {
-      "stem": "Different segments of the renal tubule (Column X) and the sodium transporter in the\n apical membrane of tubular cel ls (Column Y) are given below:\n Column X Column Y\n a. Proximal tubule i. Na+ channel (ENaC)\n b. Collecting duct ii. Na+-K+ -2c1- co-transporter\n C. Th ick ascending limb iii. Na+-c 1- co-transporter\n d. Distal convoluted tubule iv. Na+-amino acid co-transporter\n\n\n Which one of the followi ng options represents the correct match between Column X\n and Column Y?",
+      "stem": "Different segments of the renal tubule (Column X) and the sodium transporter in the apical membrane of tubular cells (Column Y) are given below:\n\n| Column X | Column Y |\n| a. Proximal tubule | i. Na⁺ channel (ENaC) |\n| b. Collecting duct | ii. Na⁺-K⁺-2Cl⁻ co-transporter |\n| c. Thick ascending limb | iii. Na⁺-Cl⁻ co-transporter |\n| d. Distal convoluted tubule | iv. Na⁺-amino acid co-transporter |\n\nWhich one of the following options represents the correct match between Column X and Column Y?",
       "optionText": [
         "a - iv, b - i, c - ii, d - iii",
         "a - ii, b - iv, c - i, d - iii",
         "a - i, b - ii, c - iii, d - iv",
         "a - iii, b - iv, c - i, d - ii"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594766",
       "options": [
         "8355943061",
@@ -2890,14 +2890,14 @@
       "sourceNumber": 106
     },
     "133": {
-      "stem": "The Hawk-Dove game serves as a model for conflict resolution in evolutionary game theory, wherein players 1 and 2 have the option of employing either an aggressive (Hawk) or a peaceful (Dove) strategy. The diverse interaction scenarios and their corresponding payoffs (P, Q, R, S) are presented in the following matrix:\n\nIf V = the value of the resource (the benefit), C = the cost of losing a fight in the above matrix, which one of the following options correctly represents the payoffs?",
+      "stem": "The Hawk-Dove game serves as a model for conflict resolution in evolutionary game theory, wherein players 1 and 2 have the option of employing either an aggressive (Hawk) or a peaceful (Dove) strategy. The diverse interaction scenarios and their corresponding payoffs (P, Q, R, S) are presented in the following matrix:\n\n[[figure]]\n\nIf V = the value of the resource (the benefit), C = the cost of losing a fight in the above matrix, which one of the following options correctly represents the payoffs?",
       "optionText": [
         "P = V, Q = 0, R = (V/2), S = ( V-C)/2",
         "P = ( V-C)/2, Q = V, R = 0, S = ( V/2)",
         "p = V, Q =0, R = ( V-C)/2, S = ( V/2)",
         "P = ( V/2), Q = ( V-C)/2, R= V, S=0"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594790",
       "options": [
         "8355943157",
@@ -2912,14 +2912,14 @@
       "figureRequired": true
     },
     "134": {
-      "stem": "Eukaryotes regulate gene expression via histone modifications. In the table given\n below, the histone modification (column X ), its association with chromatin type (column\n Y), and their impact on gene expression (column Z) is listed.\n\n Histone modification (X) Association with Gene expression (Z)\n chromatin type (Y)\n (A) H4K4me3 (a) highly accessible open (i) ON\n chromatin\n (B) H3K9me3 (b) only facultative (ii ) OFF\n heterochromatin\n (C) H3K9ac (c) both constitutive and\n (D) H3K27me3 facu ltative\n heterochromatin\n\n Which one of the following options correctly matches all terms in the most appropriate\n combination?",
+      "stem": "Eukaryotes regulate gene expression via histone modifications. In the table given below, the histone modification (column X), its association with chromatin type (column Y), and their impact on gene expression (column Z) is listed.\n\n| Histone modification (X) | Association with chromatin type (Y) | Gene expression (Z) |\n| (A) H4K4me3 | (a) highly accessible open chromatin | (i) ON |\n| (B) H3K9me3 | (b) only facultative heterochromatin | (ii) OFF |\n| (C) H3K9ac | (c) both constitutive and facultative heterochromatin |  |\n| (D) H3K27me3 |  |  |\n\nWhich one of the following options correctly matches all terms in the most appropriate combination?",
       "optionText": [
-        "(A)-(a)-(i); (8 )-(c)-(ii); (C)-(a)-(i); (D)-(b)-(i i)",
-        "(A)-(b )-(i); (8 )-(b)-(ii); (C)-(c)-(i); (D)-(a)-(i i)",
-        "(A)-(c)-(ii); (B)-(a)-(i); (C)-(a)-(i); (D)-(c)-(ii )",
+        "(A)-(a)-(i); (B)-(c)-(ii); (C)-(a)-(i); (D)-(b)-(ii)",
+        "(A)-(b)-(i); (B)-(b)-(ii); (C)-(c)-(i); (D)-(a)-(ii)",
+        "(A)-(c)-(ii); (B)-(a)-(i); (C)-(a)-(i); (D)-(c)-(ii)",
         "(A)-(c)-(i); (B)-(a)-(ii); (C)-(a)-(ii); (D)-(b)-(i)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594736",
       "options": [
         "8355942941",
@@ -2931,14 +2931,14 @@
       "sourceNumber": 100
     },
     "135": {
-      "stem": "The following statements are made about the subcellular localization of steroid\n synthesizing enzymes in adrenal cortical cells.\n\n A. 3[3-Hydroxysteroid dehydrogenase is present in mitochondria.\n B. 17a-Hydroxylase is present in the smooth endoplasmic reticulum.\n C. 11 [3-Hydroxylase is present in mitochondria.\n D. 21[3-Hydroxylase is present in smooth endoplasmic reticulum.\n\n Which one of the following options represents both correct statements?",
+      "stem": "The following statements are made about the subcellular localization of steroid synthesizing enzymes in adrenal cortical cells.\n\nA. 3β-Hydroxysteroid dehydrogenase is present in mitochondria.\nB. 17α-Hydroxylase is present in the smooth endoplasmic reticulum.\nC. 11β-Hydroxylase is present in mitochondria.\nD. 21β-Hydroxylase is present in smooth endoplasmic reticulum.\n\nWhich one of the following options represents both correct statements?",
       "optionText": [
         "A and B",
         "B and C",
         "C and D",
-        "AandD"
+        "A and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594764",
       "options": [
         "8355943053",
@@ -2953,14 +2953,14 @@
       "sourceNumber": 123
     },
     "136": {
-      "stem": "An embryo lethal recessive mutation in a plant gene \"R\" located on chromosome 1 was\n rescued by an ectopically integrated GFP-tagged wild type \"R\" transgene (R-comp )\n which is inserted in chromosome 4. When a female homozygous R-comp plant is\n crossed to a male purple-coloured recessive mutant, some of the resultant F1 embryos\n showed chromosome segregation defects. The plants regenerated from these embryos\n were purple and sterile, and found to contain the wild type gene \"R\" but not the R-comp\n transgene. What is the ploidy of the above F1 plants?",
+      "stem": "An embryo lethal recessive mutation in a plant gene \"R\" located on chromosome 1 was rescued by an ectopically integrated GFP-tagged wild type \"R\" transgene (R-comp ) which is inserted in chromosome 4. When a female homozygous R-comp plant is crossed to a male purple-coloured recessive mutant, some of the resultant F1 embryos showed chromosome segregation defects. The plants regenerated from these embryos were purple and sterile, and found to contain the wild type gene \"R\" but not the R-comp transgene. What is the ploidy of the above F1 plants?",
       "optionText": [
         "Triploid",
         "Haploid",
         "Chromosome 4 trisomy",
         "Monosomic diploid"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594770",
       "options": [
         "8355943077",
@@ -2974,14 +2974,14 @@
       "sourceNumber": 71
     },
     "137": {
-      "stem": "The table below describes the effect of various antibiotics on protein translation in\n bacteria.\n\n Column X Column Y\n Antibiotic Mechan ism of action\n A. Erythromycin i. Binds to 23S rRNA in the 50S subun it of the\n ribosome\n B Chloramphenicol ii. Binds to 50S ribosomal subunit and inhibits\n elongation of peptide chain\n C. Tetracycl ine ii i. Binds to 30S ribosomal subun it interfering\n with bindina of am inoacvl tRNA\n D. Streptomycin iv. Binds to 16S rRNA in the 30S subun it of the\n ri bosome\n\n\n Which one of the fol lowing options represents all correct matches between Column X\n and Column Y?",
+      "stem": "The table below describes the effect of various antibiotics on protein translation in bacteria.\n\n| Column X: Antibiotic | Column Y: Mechanism of action |\n| A. Erythromycin | i. Binds to 23S rRNA in the 50S subunit of the ribosome |\n| B. Chloramphenicol | ii. Binds to 50S ribosomal subunit and inhibits elongation of peptide chain |\n| C. Tetracycline | iii. Binds to 30S ribosomal subunit interfering with binding of aminoacyl tRNA |\n| D. Streptomycin | iv. Binds to 16S rRNA in the 30S subunit of the ribosome |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
       "optionText": [
         "A- (i) B - (ii) C - (iii) D - (iv)",
         "A- (i) B - (iii) C - (ii) D - (iv)",
-        "A- (ii i) B - (i) C - (ii) D - (iv)",
+        "A- (iii) B - (i) C - (ii) D - (iv)",
         "A- (ii) B - (iii) C - (iv) D - (i)"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594735",
       "options": [
         "8355942937",
@@ -2995,14 +2995,14 @@
       "sourceNumber": 132
     },
     "138": {
-      "stem": "Which one of the following matrices represents the correct choice regarding the two\n types of errors made in statistical hypothesis testing? Ho = Null hypothesis.\n\n\n\n Fai l to reject H0 Reject H0\n B Fail to reject H0 Reject H0\n A\n Correct decision Type I Error H0 = True Type I Error Correct Decision\n H0 = True (o< Error) (o< Error)\n\n Type 11 Error Correct Decision H0 = False Correct decision Type II Error\n H0 = False\n (f3 Error) (13 Error)\n\n\n\n C Fail to reject H0 Reject Ho D Fa iI to reject H0 Reject H0\n\n Correct decision Type II Error H0 =True Type II Error Correct decision\n Ho = True (13 Error) (13 Error)\n Type I Error Correct Decision H0 = False Correct Decision Type I Error\n H0 = Fa lse (oc Error)\n (o< Error)\n\n\n Choose the correct option.",
+      "stem": "Which one of the following matrices represents the correct choice regarding the two types of errors made in statistical hypothesis testing? H₀ = Null hypothesis.\n\n| A | Fail to reject H₀ | Reject H₀ |\n| H₀ = True | Correct decision | Type I Error (α Error) |\n| H₀ = False | Type II Error (β Error) | Correct decision |\n\n| B | Fail to reject H₀ | Reject H₀ |\n| H₀ = True | Type I Error (α Error) | Correct decision |\n| H₀ = False | Correct decision | Type II Error (β Error) |\n\n| C | Fail to reject H₀ | Reject H₀ |\n| H₀ = True | Correct decision | Type II Error (β Error) |\n| H₀ = False | Type I Error (α Error) | Correct decision |\n\n| D | Fail to reject H₀ | Reject H₀ |\n| H₀ = True | Type II Error (β Error) | Correct decision |\n| H₀ = False | Correct decision | Type I Error (α Error) |\n\nChoose the correct option.",
       "optionText": [
         "B",
         "A",
         "D",
         "C"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594799",
       "options": [
         "8355943193",
@@ -3016,14 +3016,14 @@
       "sourceNumber": 118
     },
     "139": {
-      "stem": "Given below are statements about the action of glucagon in human body:\n\n A. It does not cause glycogenolysis in muscle.\n B. It decreases ketone bodies formation in the liver.\n C. It does not cause lipolysis in the liver.\n D. It inhibits conversion of phosphoenolpyruvate to pyruvate in the liver.\n\n Which one of the following options represents both correct statements?",
+      "stem": "Given below are statements about the action of glucagon in human body:\n\nA. It does not cause glycogenolysis in muscle.\nB. It decreases ketone bodies formation in the liver.\nC. It does not cause lipolysis in the liver.\nD. It inhibits conversion of phosphoenolpyruvate to pyruvate in the liver.\n\nWhich one of the following options represents both correct statements?",
       "optionText": [
         "A and B",
         "B and C",
         "C and D",
         "A and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594765",
       "options": [
         "8355943057",
@@ -3037,14 +3037,14 @@
       "sourceNumber": 101
     },
     "140": {
-      "stem": "A population of Indian wolf shows logistic growth. Let the carrying capacity (K) be 200\n and intrinsic rate of increase, r = 0.05. What is the maximum possible growth rate for\n the population (in terms of individuals per time unit)?",
+      "stem": "A population of Indian wolf shows logistic growth. Let the carrying capacity (K) be 200 and intrinsic rate of increase, r = 0.05. What is the maximum possible growth rate for the population (in terms of individuals per time unit)?",
       "optionText": [
         "2.0",
         "2.5",
         "3.5",
         "5.0"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594783",
       "options": [
         "8355943129",
@@ -3058,14 +3058,14 @@
       "sourceNumber": 86
     },
     "141": {
-      "stem": "Lettuce seed germination is a typical photo-reversible response controlled by phytochrome. Seeds in a petridish were exposed to Red light (R), Far-Red light (FR) or kept in the dark (black bar) according to the schedule in Column X. The effect on seed germination is provided in Column Y.\n\nWhich one of the following combinations represents the correct match between Column X and Column Y?",
+      "stem": "Lettuce seed germination is a typical photo-reversible response controlled by phytochrome. Seeds in a petridish were exposed to Red light (R), Far-Red light (FR) or kept in the dark (black bar) according to the schedule in Column X. The effect on seed germination is provided in Column Y.\n\n[[figure]]\n\nColumn Y:\n(i) stimulates seed germination\n(ii) inhibits seed germination\n\nWhich one of the following combinations represents the correct match between Column X and Column Y?",
       "optionText": [
-        "A-i, B-ii, C-i, 0-ii, E-i",
-        "A-i, B-i, C-i, 0-i, E-ii",
-        "A-i i, B-ii, C-ii, 0-ii, E-i",
-        "A-i i, B-i, C-ii, 0-i, E-ii"
+        "A-i, B-ii, C-i, D-ii, E-i",
+        "A-i, B-i, C-i, D-i, E-ii",
+        "A-ii, B-ii, C-ii, D-ii, E-i",
+        "A-ii, B-i, C-ii, D-i, E-ii"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594745",
       "options": [
         "8355942977",
@@ -3080,14 +3080,14 @@
       "figureRequired": true
     },
     "142": {
-      "stem": "Human lymphocytes were incubated with increasing concentrations of NaCl. Wh ich\n one of the following options represents the correct response of the nucleus and the\n chromatin to increase in salt concentrations?",
+      "stem": "Human lymphocytes were incubated with increasing concentrations of NaCl. Which one of the following options represents the correct response of the nucleus and the chromatin to increase in salt concentrations?",
       "optionText": [
-        "The nucleus bursts at low NaCl concentrations, liberating the chromatin into the\n cytosol.",
-        "At higher salt concentration the heterochromatin gets converted into\n euchromatin and comes out of the nucleus.",
+        "The nucleus bursts at low NaCl concentrations, liberating the chromatin into the cytosol.",
+        "At higher salt concentration the heterochromatin gets converted into euchromatin and comes out of the nucleus.",
         "The nucleus does not burst but the heterochromatin leaches out first.",
         "The nucleus does not burst but the euchromatin leaches out first."
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594739",
       "options": [
         "8355942953",
@@ -3101,14 +3101,14 @@
       "sourceNumber": 142
     },
     "143": {
-      "stem": "Shown below is a Northern blot profile with five independent probes representing the transcript from a single genetic locus.\n\nNote: The thickness of the line denotes band intensity.\n\nBased on the Northern blots, which of the diagrams below best represents the order of genes encoded in the genetic locus? Note: Exon and intron junctions are given only for the transcript from TSS1. For options 2, 3 & 4, the mature transcript from TSS2 retains the intron.",
+      "stem": "Shown below is a Northern blot profile with five independent probes representing the transcript from a single genetic locus.\n\n[[figure]]\n\nBased on the Northern blots, which of the diagrams below best represents the order of genes encoded in the genetic locus? Note: Exon and intron junctions are given only for the transcript from TSS1. For options 2, 3 & 4, the mature transcript from TSS2 retains the intron.",
       "optionText": [
         "Option 1 diagram",
         "Option 2 diagram",
         "Option 3 diagram",
         "Option 4 diagram"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594743",
       "options": [
         "8355942969",
@@ -3123,14 +3123,14 @@
       "figureRequired": true
     },
     "144": {
-      "stem": "An alpha helix formed by 30 residues is stabilized by 25 backbone hydrogen bonds in\n its folded state. Assume that the average energy of a hydrogen bond is ~10 kJ/mol, and\n the disruption in the peptide resonance causes a partial loss of 205 kJ/mol per peptide\n bond. Assume that the folding and unfolding process only changes peptide resonance\n stabil ization partially and the loss of hydrogen bonding upon unfolding (ignore side-\n chain interactions and entropy losses). Which one of the followi ng options represents\n the correct magnitude of the net energetic difference between the folded and unfolded\n state of the helix?",
+      "stem": "An alpha helix formed by 30 residues is stabilized by 25 backbone hydrogen bonds in its folded state. Assume that the average energy of a hydrogen bond is ~10 kJ/mol, and the disruption in the peptide resonance causes a partialloss of 205 kJ/mol per peptide bond. Assume that the folding and unfolding process only changes peptide resonance stabilization partially and the loss of hydrogen bonding upon unfolding (ignore side-chain interactions and entropy losses). Which one of the following options represents the correct magnitude of the net energetic difference between the folded and unfolded state of the helix?",
       "optionText": [
         "6195 kJ/mol",
         "5945 kJ/mol",
         "250 kJ/mol",
         "5695 kJ/mol"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594731",
       "options": [
         "8355942921",
@@ -3151,7 +3151,7 @@
         "A, B, and C only",
         "A, B, C, and D"
       ],
-      "reviewStatus": "source-extracted-needs-manual-proofread",
+      "reviewStatus": "text-editorial-pass-completed",
       "id": "835594732",
       "options": [
         "local-835594732-1",
@@ -3166,5 +3166,5 @@
       "sourceNumber": 73
     }
   },
-  "editorialNote": "Full native text draft; Part C source extraction still contains spacing, mathematical, and matching-table OCR errors requiring visual review; figures must be attached from original source. Printed answer key kept separate from independently solved answers."
+  "editorialNote": "Editorial cleanup of recovered Part C text, corrected mathematical OCR, separated original figures, structured source tables; official key retained separately; targeted source artwork checks completed. Not a second independent line-by-line audit of every question."
 }
