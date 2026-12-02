@@ -26,6 +26,18 @@
       "13"
     ]
   },
+  "4": {
+    "stem": "This graph shows the speed of a car in its journey of 10 hours. Which of the following statements is correct for the journey shown by the graph?",
+    "optionText": [
+      "The average speed of the car is 40 kmph",
+      "Distance covered in 4–6 hrs slot is 80 km",
+      "Distance covered in 6–8 hrs slot is 120 km",
+      "The highest acceleration rate achieved during the journey is 20 kmph"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Speed versus time graph"
+  },
   "5": {
     "stem": "A circular dart board consist of three lines passing through the centre such that the circular region is divided into six equal parts. If the area of the circular board is 144π square cm then find the perimeter of the any one region.",
     "optionText": [
@@ -34,6 +46,18 @@
       "4(π + 3)",
       "4(π + 2)"
     ]
+  },
+  "6": {
+    "stem": "Following given graph is from Boyle’s Law, representing graph of pressure, p vs volume v, of a gas at different temperatures. Identify the correct relationship between T₁,T₂ and T₃.",
+    "optionText": [
+      "T₁ < T₂ < T₃",
+      "T₁ > T₂ > T₃",
+      "T₁ = T₂ = T₃",
+      "T₁ > T₂ < T₃"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Pressure-volume curves labelled T₁, T₂, T₃"
   },
   "7": {
     "stem": "Which of the following options does not correctly match with given statement?\n\nFor body moving in a circular path it is observed that a larger force is needed if:",
@@ -52,6 +76,18 @@
       "E, B",
       "A, C"
     ]
+  },
+  "9": {
+    "stem": "Immigration, Natality, Morality and Emigration changes ‘N’\n\nIn this figure, N is designated to",
+    "optionText": [
+      "Age pyramids",
+      "Population Growth",
+      "Population Density",
+      "Population Interactions"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Diagram showing immigration, natality, mortality and emigration"
   },
   "10": {
     "stem": "Mohan gave 25% of certain amount to Ram. From the money received Ram spent 20% on fee payment, and 35% on buying books. After the expenses, he is left with Rs. 2700/-. How much money Mohan had?",
@@ -89,6 +125,18 @@
       "39"
     ]
   },
+  "14": {
+    "stem": "The above graph shows mid-year prices of some commodities. Which of the following statements is correct based on the above data",
+    "optionText": [
+      "The price increase immediately follow a price decline only twice in this period is for the commodities C",
+      "During this period, commodity D exhibited net overall increase",
+      "During this period, commodity B exhibited net overall decrease",
+      "The number of commodities that experienced a price decline for two or more consecutive years is 2"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Mid-year commodity prices A–E from 2020–2025"
+  },
   "15": {
     "stem": "Five persons A, B, C, D and E are travelling to five different places viz., Hyderabad, Bangalore, Dehradun, Delhi and Pune using different mode of transport viz., Bike, Bus, Car, Flight and Train, not necessarily in the same order. A is not travelling to Pune and is going by flight. D is not travelling to Hyderabad and is going by Bike. B is going to Bangalore. C is going to Delhi by Car. One who is going to Dehradun is going by Bus. Which of the following combination is correct?",
     "optionText": [
@@ -97,6 +145,18 @@
       "D – Pune – Train",
       "A – Dehradun – Flight"
     ]
+  },
+  "16": {
+    "stem": "The chart gives the population of 2 states from 2020 to 2025. For which state and in which year, there is highest rise in population percentage in comparison with the previous year?",
+    "optionText": [
+      "State B – 2022",
+      "State B – 2021",
+      "State A – 2023",
+      "State A – 2024"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Paired population bars for states A and B from 2020 through 2025"
   },
   "17": {
     "stem": "Identify the wrong term in the following series.\n\nALARM, LARMA, ARMAL, RAMLA, MALAR",
@@ -1023,6 +1083,255 @@
       "A and C Only",
       "A, B, and C Only",
       "D Only"
+    ]
+  },
+  "119": {
+    "stem": "Given below are two statements:\nStatement I: To analyze rolling circle replication, Southern blotting is performed under non-denaturing conditions.\nStatement II: UV crosslinking primarily involves pyrimidine nucleotides.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "120": {
+    "stem": "Analyze the sequence below:\nATG AAG TC̲A AAT CGA\nA change in the underlined C to G would result in:",
+    "optionText": [
+      "Silent mutation",
+      "Frame shift mutation",
+      "Non sense mutation",
+      "Missense mutation"
+    ]
+  },
+  "121": {
+    "stem": "The cellulose microfibrils are synthesized by the enzyme cellulose synthase in which part of the plant cell?",
+    "optionText": [
+      "Cytosol",
+      "Endoplasmic reticulum",
+      "Golgi apparatus",
+      "Plasma membrane"
+    ]
+  },
+  "122": {
+    "stem": "Which of the following statement is correct regarding heterodimeric transcription factor NF-κB in resting cells?",
+    "optionText": [
+      "It is composed of p50 and p65 subunits bound to I-κBa in the cytosol.",
+      "It is composed of p50 and p65 subunits bound to I-κBa in the nucleus.",
+      "It is composed of p53 and p65 subunits bound to I-κBa in the cytosol.",
+      "It is composed of p21 and p65 subunits bound to I-κBa in the nucleus."
+    ]
+  },
+  "123": {
+    "stem": "Two populations get geographically separated but during the initial stage of speciation they remain connected through gene flow. Which of the following best describes this mode of speciation?",
+    "optionText": [
+      "Allopatric",
+      "Parapatric",
+      "Polyploid",
+      "Chromosomal speciation"
+    ]
+  },
+  "124": {
+    "stem": "The following statements are related to the regulation of the enzyme nitrate reductase.\nA. Light, carbohydrate levels, and other environmental factors activate the enzymes by dephosphorylation.\nB. Light, carbohydrate levels, and other environmental factors inactivate the enzymes by dephosphorylation.\nC. Darkness and Mg²⁺ inactivate the enzyme by phosphorylation.\nD. Darkness and Mg²⁺ activate the enzyme by dephosphorylation.\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A and C Only",
+      "A and D Only",
+      "B and C Only",
+      "B and D Only"
+    ]
+  },
+  "125": {
+    "stem": "Which of the following is not a targeted therapy routinely used to treat cancer patients?",
+    "optionText": [
+      "Palbociclib",
+      "Imatinib",
+      "Doxorubicin",
+      "Herceptin"
+    ]
+  },
+  "126": {
+    "stem": "Given below are two statements:\nStatement I: Vapour Pressure Deficit (VPD) is the difference between the partial pressure of water vapour at saturation and the actual vapour pressure.\nStatement II: VPD is a measure of moisture relation because evaporation tend to be proportional to VPD rather than to relative humidity.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "127": {
+    "stem": "Which of the following best describes how cDNA library is synthesized from human liver tissue?",
+    "optionText": [
+      "Use of oligo dT primers with reverse transcriptase followed by amplification with random hexamers",
+      "Use of random hexamers with Taq polymerase followed by amplification with oligo dT primers",
+      "Use of oligo dT primers with Taq polymerase and amplification with random hexamers",
+      "Use of random hexamers with reverse transcriptase followed by amplification with oligo dT primers"
+    ]
+  },
+  "128": {
+    "stem": "Match the labels (a-f) with the different components of a bacterial promoter as given below:",
+    "optionText": [
+      "a: translation start site, b: extended −10, c: −10, d: spacer, e: −35, f: UP element",
+      "a: transcription start site, b: extended −10, c: −10, d: spacer, e: −35, f: UP element",
+      "a: translation start site, b: −10, c: extended −10, d: spacer, e: −35, f: UP element",
+      "a: transcription start site, b: −10, c: extended −10, d: spacer, e: −35, f: UP element"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Bacterial promoter schematic labelled a–f"
+  },
+  "129": {
+    "stem": "The activity of which enzyme of C3 pathway will be maximally inhibited when a plant is suddenly brought to dark from light?",
+    "optionText": [
+      "Hexokinase",
+      "Fructose-1,6-bisphosphatase",
+      "Transketolase",
+      "ATP synthase"
+    ]
+  },
+  "130": {
+    "stem": "Local anaesthetics like Procaine and Tetracaine act by:\nA. Blocking the sodium channels\nB. Exciting the sodium channels\nC. Reducing membrane excitability\nD. Increasing the membrane threshold\nChoose the most appropriate answer from the options given below:",
+    "optionText": [
+      "A and B Only",
+      "A, B, and C Only",
+      "A and C Only",
+      "D Only"
+    ]
+  },
+  "131": {
+    "stem": "An enzyme has Kₘ of 16 μM in the absence of a competitive inhibitor and Kₘᵃᵖᵖ of 24 μM in the presence of 6 μM of the inhibitor. Calculate Kᵢ.",
+    "optionText": [
+      "8 μM",
+      "4 μM",
+      "6 μM",
+      "12 μM"
+    ]
+  },
+  "132": {
+    "stem": "Which mass spectrometer should be used for performing MS/MS/MS and MSⁿ experiments?",
+    "optionText": [
+      "Fourier Transform Ion Cyclotron Resonance Spectrometer (FTICR)",
+      "TOF",
+      "qTOF",
+      "TOF-TOF"
+    ]
+  },
+  "133": {
+    "stem": "Tetramethyl silane (TMS) is used as an internal standard in proton NMR studies because:\nA. None of the protons in this compound are identical\nB. TMS is insoluble in most organic liquids\nC. TMS gives a single peak\nD. TMS is inert\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A, B, and C only",
+      "B, C, and D only",
+      "A and C only",
+      "C and D only"
+    ]
+  },
+  "134": {
+    "stem": "The common herbicide, paraquat, kills plants by disrupting:",
+    "optionText": [
+      "Amino acid synthesis",
+      "Carotenoid biosynthesis",
+      "Photosynthetic electron flow",
+      "Fatty acid synthesis"
+    ]
+  },
+  "135": {
+    "stem": "The family of prokaryotes that possess remarkable metabolic flexibility and can use variety of metal electron acceptors such as uranium, neptunium, selenium, tellurite, and vanadate etc. are:",
+    "optionText": [
+      "Shewanellaceae",
+      "Vibrionaceae",
+      "Enterobacteriaceae",
+      "Pasteurellaceae"
+    ]
+  },
+  "136": {
+    "stem": "The fluidity of plasma membrane can be increased by introduction of:",
+    "optionText": [
+      "cis unsaturation in fatty acid chains",
+      "trans unsaturation in fatty acid chains",
+      "longer fatty acid chains",
+      "saturation in fatty acid chains"
+    ]
+  },
+  "137": {
+    "stem": "Match List I with List II\n\nList I\nA. Facilitation model\nB. Initial floristic model\nC. Tolerance model\nD. Inhibition model\n\nList II\nI. Species traits are more important than the prevailing environment\nII. One group of species may secrete allelochemicals to prevent others to come\nIII. A species creates favourable environment for the next to come\nIV. Proposed by Connell and Slatyer\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-III, B-I, C-IV, D-II",
+      "A-II, B-IV, C-I, D-III",
+      "A-I, B-IV, C-II, D-III",
+      "A-IV, B-II, C-III, D-I"
+    ]
+  },
+  "138": {
+    "stem": "Fresh LB medium was inoculated with 4000 bacterial cells. After 12 hours, the cell numbers reached to 256000. Considering that the bacteria exponentially multiply by binary fission, the generation time of bacteria is:",
+    "optionText": [
+      "30 min",
+      "1 hour",
+      "1.5 hours",
+      "2 hours"
+    ]
+  },
+  "139": {
+    "stem": "Which would be the fractional saturation of Myoglobin when the partial pressure of O₂ is 30 torr?",
+    "optionText": [
+      "0.91 – 0.92",
+      "0.84 – 0.85",
+      "0.95 – 0.96",
+      "0.88 – 0.89"
+    ]
+  },
+  "140": {
+    "stem": "Which of the following is INCORRECT regarding the mRNA decay in eukaryotes?",
+    "optionText": [
+      "An exonuclease removes the poly(A) tail of mRNA.",
+      "Decapping enzyme Dcp1/Dcp2 removes 5′ m⁷G cap leaving mRNA with a 5′ monophosphate.",
+      "RNase E binds to 5′ monophosphate of mRNA and cleaves it as an endonuclease.",
+      "A 5′-3′ exonuclease, Xrn1 completely digests 5′-mono phosphorylated mRNA."
+    ]
+  },
+  "141": {
+    "stem": "A researcher ligated a DNA sequence with adaptors and phosphorylated the ends using T4 DNA polynucleotide kinase, as shown:\n\nWhich of the following is the correct product?",
+    "optionText": [
+      "Option 1 diagram",
+      "Option 2 diagram",
+      "Option 3 diagram",
+      "Option 4 diagram"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "DNA sequence and adaptor with labelled ends"
+  },
+  "142": {
+    "stem": "Regular chewing of bubble gum containing sucrose results in tooth decay because",
+    "optionText": [
+      "Sucrose in bubble gum causes a decrease in pH and the acid erodes tooth enamel",
+      "Sucrose in bubble gum causes an increase in pH and alkalinity attacks tooth enamel",
+      "Sucrose in bubble gum causes no change in pH and promotes mechanical damage of tooth enamel",
+      "Sucrose in bubble gum causes no changes in pH and promote thermogenic damage of tooth enamel"
+    ]
+  },
+  "143": {
+    "stem": "Flower color and pollen grain shapes are linked in sweet peas. Purple (F) is dominant to red (f) flower color and long pollen grains (L) are dominant to round pollen grains (l). If the parental genotype is FL/fl, what would be the recombinant genotype in the gametes?",
+    "optionText": [
+      "FL and fl",
+      "Ff and Ll",
+      "Fl and fL",
+      "FF and ll"
+    ]
+  },
+  "144": {
+    "stem": "A female mouse, homozygous for ‘a’ allele of the Igf2 gene, is crossed to a male which is homozygous for ‘b’ allele of this gene. Which of the following statement best describes the most appropriate outcome regarding the expression of Igf2 in the F1 progeny?",
+    "optionText": [
+      "Igf2 locus is maternally imprinted, hence allele ‘b’ will be expressed.",
+      "Igf2 locus is maternally imprinted, hence allele ‘a’ will be expressed.",
+      "Igf2 locus is paternally imprinted, hence allele ‘b’ will be expressed.",
+      "Igf2 locus is paternally imprinted, hence allele ‘a’ will be expressed."
+    ]
+  },
+  "145": {
+    "stem": "Which type of hypersensitivity is elicited in individuals injected intradermally with a filtrate derived from a mycobacterial culture?",
+    "optionText": [
+      "Type 1",
+      "Type 2",
+      "Type 3",
+      "Type 4"
     ]
   }
 }
