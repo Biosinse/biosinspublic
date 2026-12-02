@@ -1,5 +1,21 @@
 // Original scientific line icons; consistent 24-unit grid, no external assets.
 const shapes={
+ flower:'<circle cx="12" cy="9" r="2"/><path d="M12 7c-4-7-9 0-4 3-6 4 0 8 4 2 4 6 10 2 4-2 5-3 0-10-4-3ZM12 12v10m0-4-5-3m5 5 5-3"/>',
+ petri:'<ellipse cx="12" cy="10" rx="10" ry="6"/><path d="M2 10v4c0 8 20 8 20 0v-4M6 9h.01m4 3h.01m5-4h.01m3 4h.01"/>',
+ fingerprint:'<path d="M4 11a8 8 0 0 1 16 0v3M7 15v-4a5 5 0 0 1 10 0v5m-7 4v-9a2 2 0 0 1 4 0v9M4 15v3m3 0v3m10-2 2-2"/>',
+ tube:'<path d="M7 3h10M9 3v14a3 3 0 0 0 6 0V3M9 11h6M10 7h2m-2 7h2"/>',
+ nanoparticle:'<path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5v10"/>',
+ poultry:'<path d="M4 15c-2-5 1-8 5-6 0-4 4-6 7-4 2 1 2 3 1 4l5 2-5 2c0 5-6 8-10 5l-3-3ZM8 19v3m5-3v3M15 8h.01"/>',
+ foodtech:'<path d="M3 4h18v5H3zM5 9v11h14V9M8 15h8M12 12v6M7 2v2m10-2v2"/>',
+ plantlab:'<path d="M4 2h16M7 2v15a5 5 0 0 0 10 0V2M7 13h10M12 13V6m0 3C8 9 9 5 12 6m0 4c4 0 4-4 0-3"/>',
+ circuit:'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v5m6-5v5M9 17v5m6-5v5M2 9h5m-5 6h5m10-6h5m-5 6h5m-11-3h2"/>',
+ cross:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 7h4v3h3v4h-3v3h-4v-3H7v-4h3z"/>',
+ chromosome:'<path d="M7 3c-5 0-4 5 1 9-5 4-6 9-1 9 2 0 4-4 5-6 1 2 3 6 5 6 5 0 4-5-1-9 5-4 6-9 1-9-2 0-4 4-5 6-1-2-3-6-5-6Z"/>',
+ house:'<path d="m2 10 10-8 10 8M5 9v12h14V9M9 21v-7h6v7M8 10h2m4 0h2"/>',
+ chem:'<path d="M12 3 4 8v8l8 5 8-5V8zM7 9l5-3m5 4v5m-5 3-5-3"/>',
+ climate:'<path d="M3 16h15a4 4 0 0 0 0-8 6 6 0 0 0-11-2 5 5 0 0 0-4 10ZM5 20h11M19 20h2"/>',
+ vet:'<path d="M12 21 4 13C-2 6 7 1 12 8c5-7 14-2 8 5zM12 9v7m-3-3h6"/>',
+
  plant:'<path d="M12 22V10M12 15C4 15 2 9 3 4c5 0 9 3 9 8M12 11c0-5 4-8 9-8 1 5-2 11-9 11M5 21h14"/>',
  animal:'<path d="M7 15c1-2 3-4 5-4s4 2 5 4c4 5-1 7-5 5-4 2-9 0-5-5Z"/><ellipse cx="5" cy="9" rx="2" ry="3" transform="rotate(-25 5 9)"/><ellipse cx="10" cy="5" rx="2" ry="3"/><ellipse cx="15" cy="5" rx="2" ry="3"/><ellipse cx="20" cy="9" rx="2" ry="3" transform="rotate(25 20 9)"/>',
  microbe:'<rect x="5" y="3" width="14" height="18" rx="7" transform="rotate(35 12 12)"/><path d="m6 5-2-2m14 16 2 2M3 13l-2 1m20-3 2-1M9 9h.01m6 6h.01M11 14h.01m3-4h.01"/>',
@@ -54,7 +70,7 @@ const rules=[
 ];
 export function scientificSymbol(label){return rules.find(([,pattern])=>pattern.test(label.toLowerCase()))?.[0]||'microscope';}
 export function examSymbol(slug){return exams[slug]||'cap';}
-const papers={'biology':'cell','ug-biology':'cell','biochemistry':'molecule','pg-biochemistry':'molecule','plant-breeding':'genome','pg-plant-biotechnology':'plant','biomedical':'pulse','biomedical-research':'pulse','pg-medical-laboratory':'microscope','pg-integrative-biosciences':'physics','pg-forensic-science':'search','masters':'medicine','life-sciences':'cell','pg-life-sciences':'cell','pg-home-science':'food','ug-home-science':'food'};
+export const papers={"botany":"plant","zoology":"animal","biology":"cell","ug-biology":"cell","ug-agriculture":"farm","ug-environment":"climate","ug-anthropology":"person","ug-home-science":"house","pg-applied-microbiology":"petri","pg-biochemistry":"molecule","pg-bioinformatics":"data","pg-botany":"plant","pg-environmental-science":"ecology","pg-food-science":"foodtech","pg-forensic-science":"fingerprint","pg-horticulture":"flower","pg-life-sciences":"genome","pg-medical-laboratory":"tube","pg-integrative-biosciences":"nanoparticle","pg-pharmacy":"medicine","pg-plant-biotechnology":"plantlab","pg-zoology":"animal","pg-agricultural-science":"farm","pg-agroforestry":"tree","pg-soil-science":"soil","pg-animal-science":"poultry","chemistry":"chem","biochemistry":"molecule","microbiology":"microbe","food-technology":"foodtech","biotechnology":"genome","ecology-evolution":"evolution","biomedical":"circuit","environment":"ecology","life-sciences":"cell","agriculture":"farm","animal":"vet","agricultural-sciences":"farm","animal-sciences":"animal","environmental-sciences":"ecology","anthropology":"person","home-science":"house","biomedical-research":"cross","physiology":"pulse","agricultural-biotechnology":"plantlab","plant-breeding":"chromosome","agricultural-microbiology":"petri","plant-pathology":"shield","pharmacy":"medicine","masters":"medicine"};
 export function paperSymbol(slug,name){return papers[slug]||scientificSymbol(slug.replace(/-/g,' ')+' '+name.replace(/^CUET (UG|PG) · /,''));}
-const hues={plant:'green',farm:'green',tree:'green',ecology:'teal',water:'teal',animal:'amber',insect:'amber',food:'amber',soil:'amber',genome:'violet',molecule:'violet',development:'violet',evolution:'violet',cell:'teal',microbe:'teal',virus:'teal',medicine:'rose',pulse:'rose',person:'rose',shield:'rose',data:'blue',math:'blue',physics:'blue',engineering:'blue',signal:'blue',microscope:'teal',search:'blue',cap:'green',award:'amber',book:'green',spark:'amber',paper:'blue',calendar:'blue',flask:'violet'};
+const hues={flower:'green',petri:'teal',fingerprint:'blue',tube:'rose',nanoparticle:'blue',poultry:'amber',foodtech:'amber',plantlab:'green',circuit:'blue',cross:'rose',chromosome:'violet',house:'amber',chem:'violet',climate:'teal',vet:'rose',plant:'green',farm:'green',tree:'green',ecology:'teal',water:'teal',animal:'amber',insect:'amber',food:'amber',soil:'amber',genome:'violet',molecule:'violet',development:'violet',evolution:'violet',cell:'teal',microbe:'teal',virus:'teal',medicine:'rose',pulse:'rose',person:'rose',shield:'rose',data:'blue',math:'blue',physics:'blue',engineering:'blue',signal:'blue',microscope:'teal',search:'blue',cap:'green',award:'amber',book:'green',spark:'amber',paper:'blue',calendar:'blue',flask:'violet'};
 export function scientificIcon(symbol){const name=Object.hasOwn(shapes,symbol)?symbol:'microscope';return '<span class="directory-icon science-icon tone-'+(hues[name]||'green')+'" data-science-icon="'+name+'" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+shapes[name]+'</svg></span>';}
