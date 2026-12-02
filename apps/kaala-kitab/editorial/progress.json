@@ -1357,7 +1357,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "aab9b59ba59d7a21f33db005ed4e177d7f9f0f66"
     },
     {
       "id": "C9-0101-0200",
@@ -1365,7 +1365,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "aab9b59ba59d7a21f33db005ed4e177d7f9f0f66"
     },
     {
       "id": "D1-0001-0100",
