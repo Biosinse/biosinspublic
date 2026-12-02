@@ -1,3 +1,4 @@
+import {upesscRoot,zoologyUnits,unitUrl} from '../data/upessc.mjs';
 
 import {examDirectory,groups,yearSlots} from '../data/exam-directory.mjs';
 import {pageIntro,escape,icon,button} from './ui.mjs';
@@ -20,7 +21,7 @@ const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>p
 for(const e of examDirectory){
  if(e.existing)continue;
  const er=root(e), ec=[...base,[e.name,er]];
- add(er,e.name,'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book'))),true);
+ add(er,e.name,'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?['ug','pg'].map(level=>'<h2 class="directory-heading">CUET '+level.toUpperCase()+'</h2>'+grid(e.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book')))).join(''):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units','book')))),true);
  for(const p of e.papers){
  const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
  const intro='Unit cards are BioSins topic groupings for navigation; refer to the official syllabus for exact scope and numbering.';
@@ -33,7 +34,8 @@ for(const e of examDirectory){
  for(const y of yearSlots)add(archive+y+'/',p.name+' · '+y,'Question paper and answer key availability.',[...pc,['Previous Year Papers',archive],[String(y)]],yearNote(e));
  for(const [i,u] of p.units.entries()){
  const ur=unitRoot(e,p,i),uc=[...pc,[u,ur]];
- const existing=e.slug==='csir-net'&&i===9?'<p>'+button('Open existing Ecology notes',ecologyRoot)+'</p>':'';
+ let existing=e.slug==='csir-net'&&i===9?'<p>'+button('Open existing Ecology notes',ecologyRoot)+'</p>':'';
+ if(e.slug==='upessc'){const n=String(i+1).padStart(2,'0');const old=zoologyUnits.find(x=>x.number===n);const href=n==='02'?'/exams/upessc/zoology/cell-membrane/':old?unitUrl(old):upesscRoot+'unit-'+n+'/';existing='<p>'+button('Open existing UPESSC unit material',href)+'</p>';}
  add(ur,u,'Choose how to prepare this topic.',[...pc,[u]],actions(ur,true)+existing);
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],existing||pending('Study'));
  add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
