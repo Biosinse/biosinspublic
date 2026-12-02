@@ -17,3 +17,18 @@
 @media(max-width:600px){.directory-card{padding:20px}.directory-group{margin:26px 0 35px}}
 @media(prefers-reduced-motion:reduce){.directory-card{transition:none}}
 }
+@layer responsive {
+.directory-card h3{font:700 clamp(20px,2.3vw,27px)/1.24 var(--sans);letter-spacing:-.025em;color:#183b32;}
+.directory-card .science-icon{width:52px;height:52px;border-radius:14px;border:1px solid currentColor;background:#e8efdf;color:#365f40}
+.directory-card .science-icon svg{width:27px;height:27px}
+.directory-card .tone-green{background:#e7f0df;color:#37613f;border-color:#cedec5}
+.directory-card .tone-teal{background:#e0efeb;color:#236760;border-color:#c4ded6}
+.directory-card .tone-amber{background:#f5ebd8;color:#8a5d23;border-color:#e9d6b5}
+.directory-card .tone-violet{background:#ede8f5;color:#65468a;border-color:#ded3ef}
+.directory-card .tone-rose{background:#f7e6e7;color:#954b56;border-color:#ebcdd0}
+.directory-card .tone-blue{background:#e5edf6;color:#395e8e;border-color:#cdddeb}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.directory-card .science-icon{transition:transform .18s ease,box-shadow .18s ease}
+.directory-card:hover .science-icon{transform:translateY(-2px) scale(1.05);box-shadow:0 4px 14px #183c3214}
+}
+}
