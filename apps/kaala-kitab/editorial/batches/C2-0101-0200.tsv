@@ -15,7 +15,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 114	Surprise	Select the synonym of ASTONISH as used in the expression "astonish the audience with an unexpected revelation".	Impress	Amuse	Delight	In this expression, astonish means surprise.
 115	Wonder	Select the synonym of ASTONISHMENT as used in the expression "stare in astonishment at the sudden disappearance".	Curiosity	Apprehension	Indifference	In this expression, astonishment means wonder.
 116	Shrewd	Select the synonym of ASTUTE as used in the expression "an astute negotiator".	Gullible	Naive	Imprudent	In this expression, astute means shrewd.
-117	Outrage	Select the synonym of ATROCITY as used in the expression "an atrocity committed against civilians".	Misconduct	Negligence	Injustice	In this expression, atrocity means outrage.
+117	Abomination	Select the synonym of ATROCITY as used in the expression "an atrocity committed against civilians".	Misunderstanding	Negligence	Disagreement	An atrocity is an exceptionally cruel or wicked act.
 118	Achieve	Select the synonym of ATTAIN as used in the expression "attain the required standard".	Pursue	Approach	Attempt	In this expression, attain means achieve.
 119	Characteristic	Select the synonym of ATTRIBUTE as used in the expression "patience is a valuable attribute".	Qualification	Reputation	Achievement	In this expression, attribute means characteristic.
 120	Venerable	Select the synonym of AUGUST as used in the expression "an august institution".	Powerful	Prosperous	Popular	In this expression, august means venerable.
@@ -24,7 +24,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 123	Spartan	Select the synonym of AUSTERE as used in the expression "austere living quarters".	Formal	Traditional	Luxurious	In this expression, austere means spartan.
 124	Dictatorial	Select the synonym of AUTOCRATIC as used in the expression "an autocratic regime".	Bureaucratic	Paternal	Consultative	In this expression, autocratic means dictatorial.
 125	Greed	Select the synonym of AVARICE as used in the expression "insatiable avarice".	Ambition	Envy	Frugality	In this expression, avarice means greed.
-126	@quarantine	Avenge means inflict retribution for a wrong. The isolated source synonym Punish does not preserve that relation; use a contextual question after confirming the source sense.
+126	Take revenge for	Select the synonym of AVENGE as used in the expression "avenge a grave injustice".	Offer compensation for	Seek forgiveness for	Accept responsibility for	To avenge a wrong means to inflict retribution for it.
 127	Dislike	Select the synonym of AVERSION as used in the expression "an aversion to dishonesty".	Apprehension	Indifference	Curiosity	In this expression, aversion means dislike.
 128	Prevent	Select the synonym of AVERT as used in the expression "avert a disaster".	Delay	Mitigate	Ignore	In this expression, avert means prevent.
 129	Reverence	Select the synonym of AWE as used in the expression "regard a sacred monument with awe".	Surprise	Curiosity	Anxiety	In this expression, awe means reverence.
@@ -43,7 +43,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 142	Signal	Select the synonym of BECKON as used in the expression "beckon someone to approach".	Dismiss	Ignore	Restrain	In this expression, beckon means signal.
 143	Deceive	Select the synonym of BEGUILE as used in the expression "beguile a trusting customer with false promises".	Persuade	Entertain	Charm	In this expression, beguile means deceive.
 144	Conduct	Select the synonym of BEHAVIOUR as used in the expression "acceptable behaviour in a public place".	Attitude	Temperament	Appearance	In this expression, behaviour means conduct.
-145	@quarantine	The source gloss Necessary is adjectival while Behoove is a verb meaning be appropriate or incumbent upon. Hold until a suitable keyed format is established.
+145	Be incumbent upon	Select the synonym of BEHOOVE as used in the expression "it behooves an official to act impartially".	Be prohibited for	Be immaterial to	Be impossible for	Behoove means be appropriate, necessary or incumbent upon someone.
 146	Conviction	Select the synonym of BELIEF as used in the expression "a deeply held belief".	Suspicion	Doubt	Disbelief	In this expression, belief means conviction.
 147	Aggressive	Select the synonym of BELLIGERENT as used in the expression "a belligerent response".	Passive	Docile	Conciliatory	In this expression, belligerent means aggressive.
 148	Recipients	Select the synonym of BENEFICIARIES as used in the expression "beneficiaries of financial aid".	Applicants	Donors	Sponsors	In this expression, beneficiaries means recipients.
@@ -70,7 +70,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 169	Windfall	Select the synonym of BONANZA as used in the expression "an unexpected financial bonanza".	Salary	Allowance	Dividend	In this expression, bonanza means windfall.
 170	Geniality	Select the synonym of BONHOMIE as used in the expression "the host's infectious bonhomie".	Hostility	Acrimony	Surliness	In this expression, bonhomie means geniality.
 171	Support	Select the synonym of BRACE as used in the expression "brace the unstable wall".	Attach	Align	Decorate	In this expression, brace means support.
-172	@quarantine	Brat is a disparaging noun for an ill-behaved child. The source requires a multiword paraphrase and should be held until the format is checked.
+172	Ill-behaved child	Select the synonym of BRAT as used in the expression "a brat throwing a tantrum".	Inexperienced adult	Shy adolescent	Obedient pupil	Brat is a disparaging term for an ill-behaved or spoiled child.
 173	Violation	Select the synonym of BREACH as used in the expression "a breach of contract".	Disagreement	Amendment	Exception	In this expression, breach means violation.
 174	Advance	Select the synonym of BREAKTHROUGH as used in the expression "a breakthrough in medical research".	Setback	Stagnation	Regression	In this expression, breakthrough means advance.
 175	Windy	Select the synonym of BREEZY as used in the expression "a breezy afternoon".	Cool	Humid	Overcast	In this expression, breezy means windy.
@@ -89,7 +89,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 188	Shrewd	Select the synonym of CANNY as used in the expression "a canny investor".	Gullible	Naive	Imprudent	In this expression, canny means shrewd.
 189	Quarrelsome	Select the synonym of CANTANKEROUS as used in the expression "a cantankerous neighbour".	Agreeable	Amiable	Tractable	In this expression, cantankerous means quarrelsome.
 190	Surrender	Select the synonym of CAPITULATE as used in the expression "capitulate to an invading army".	Retreat	Negotiate	Compromise	In this expression, capitulate means surrender.
-191	Parody	Select the synonym of CARICATURE as used in the expression "a political caricature".	Portrait	Sketch	Illustration	In this expression, caricature means parody.
+191	Exaggeration	Select the synonym of CARICATURE as used in the expression "a political caricature of the minister's prominent features".	Accurate portrait	Neutral summary	Formal description	A caricature exaggerates distinctive features, usually for comic or satirical effect.
 192	Slaughter	Select the synonym of CARNAGE as used in the expression "the carnage caused by the attack".	Rescue	Survival	Recovery	In this expression, carnage means slaughter.
 193	Revel	Select the synonym of CAROUSE as used in the expression "carouse throughout the night".	Fast	Abstain	Work	In this expression, carouse means revel.
 194	Stimulus	Select the synonym of CATALYST as used in the expression "a catalyst for social change".	Outcome	Obstacle	Condition	In this expression, catalyst means stimulus.
