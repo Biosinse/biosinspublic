@@ -27,14 +27,14 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 426	Rapture	Select the synonym of ECSTASY in this context: ecstasy at the victory.	Anguish	Anxiety	Despair	Ecstasy means rapture in this context.
 427	Erase	Select the synonym of EFFACE in this context: efface the inscription.	Preserve	Engrave	Restore	Efface means erase in this context.
 428	Consequence	Select the synonym of EFFECT in this context: the effect of a policy.	Cause	Intention	Method	Effect means consequence in this context.
-429	Productivity	Select the synonym of EFFICIENCY in this context: improve operational efficiency.	Waste	Delay	Inactivity	Efficiency means productivity in this context.
+429	Productiveness	Select the synonym of EFFICIENCY in this context: improve operational efficiency.	Waste	Delay	Inactivity	Efficiency means productiveness in this context.
 430	Image	Select the synonym of EFFIGY in this context: an effigy of the monarch.	Relic	Inscription	Emblem	Effigy means image in this context.
 431	Passed	Select the synonym of ELAPSED in this context: three hours elapsed.	Remained	Approached	Began	Elapsed means passed in this context.
 432	Stretchable	Select the synonym of ELASTIC in this context: an elastic band.	Rigid	Brittle	Inflexible	Elastic means stretchable in this context.
 433	Graceful	Select the synonym of ELEGANT in this context: an elegant dance movement.	Clumsy	Awkward	Ungainly	Elegant means graceful in this context.
-434	Abscond	Select the synonym of ELOPE in this context: elope with a lover.	Remain	Return	Reside	Elope means abscond in this context.
+434	Run away to marry	Select the synonym of ELOPE in this context: elope with a lover.	Obtain parental consent	Remain at home	Arrange a public ceremony	Elope means run away to marry in this context.
 435	Evade	Select the synonym of ELUDE in this context: elude capture.	Surrender	Submit	Confront	Elude means evade in this context.
-436	Evasive	Select the synonym of ELUSIVE in this context: an elusive suspect.	Accessible	Conspicuous	Approachable	Elusive means evasive in this context.
+436	Hard to catch	Select the synonym of ELUSIVE in this context: an elusive suspect.	Easily located	Openly visible	Readily available	Elusive means hard to catch in this context.
 437	Liberate	Select the synonym of EMANCIPATE in this context: emancipate enslaved people.	Enslave	Confine	Subjugate	Emancipate means liberate in this context.
 438	Ban	Select the synonym of EMBARGO in this context: an embargo on imports.	Subsidy	Licence	Exemption	Embargo means ban in this context.
 439	Implant	Select the synonym of EMBED in this context: embed a sensor in concrete.	Extract	Detach	Remove	Embed means implant in this context.
@@ -46,7 +46,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 445	Discharge	Select the synonym of EMIT in this context: emit toxic fumes.	Absorb	Retain	Contain	Emit means discharge in this context.
 446	Stress	Select the synonym of EMPHASIZE in this context: emphasize the central point.	Minimise	Ignore	Suppress	Emphasize means stress in this context.
 447	Forceful	Select the synonym of EMPHATIC in this context: an emphatic denial.	Tentative	Hesitant	Subdued	Emphatic means forceful in this context.
-448	Observational	Select the synonym of EMPIRICAL in this context: empirical evidence.	Speculative	Theoretical	Conjectural	Empirical means observational in this context.
+448	Observation-based	Select the synonym of EMPIRICAL in this context: empirical evidence.	Speculative	Conjectural	Unsupported	Empirical means observation-based in this context.
 449	Vacant	Select the synonym of EMPTY in this context: an empty room.	Occupied	Furnished	Crowded	Empty means vacant in this context.
 450	Intrude	Select the synonym of ENCROACH in this context: encroach on private land.	Withdraw	Retreat	Relinquish	Encroach means intrude in this context.
 451	Imposed	Select the synonym of ENFORCED in this context: the restrictions were enforced.	Waived	Repealed	Relaxed	Enforced means imposed in this context.
