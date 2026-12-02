@@ -23,7 +23,7 @@ test('exam, subject and unit cards render science icons rather than generic book
  assert.doesNotMatch(neet,/data-science-icon="book"/);
  const gate=pages.get('/exams/gate-xl/').content;
  for(const symbol of ['plant','animal','microbe','molecule','chem','foodtech'])assert.match(gate,new RegExp('data-science-icon="'+symbol+'"'));
- assert.match(pages.get('/exams/gate-xl/zoology/').content,/data-science-icon="pulse"/);
+ assert.match(pages.get('/exams/gate-xl/zoology/study/').content,/data-science-icon="pulse"/);
  const css=readFileSync(new URL('../css/exam-directory.css',import.meta.url),'utf8');
  assert.match(css,/\.directory-card h3\{font:700/);
 });
@@ -45,7 +45,7 @@ test('every examination has its own valid SVG motif and every unit renders a top
    for(const u of paper.units){
     const symbol=unitSymbol(u,paper);
     assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
-    assert.match(pages.get(root).content,new RegExp('data-science-icon="'+symbol+'"'));
+    assert.match(pages.get(root+'previous-year-papers/').content,new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'study/').content,new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'quick-revision/').content,new RegExp('data-science-icon="'+symbol+'"'));
    }
