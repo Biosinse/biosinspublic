@@ -1,5 +1,7 @@
 import {cellWallTables} from '../data/csir-unit02-a1.mjs';
-import {escape,icon} from './ui.mjs';
+import {unit02Extended} from '../data/csir-unit02-extended.mjs';
+import {unit02ReferenceCache} from '../data/csir-unit02-reference-cache.mjs';
+import {escape,icon,logo} from './ui.mjs';
 import {revisionButton,revisionNavigation,revisionTable,revisionHeading} from './revision-reader-ui.mjs';
 
 export const unit02Sections=[
@@ -15,23 +17,46 @@ const imgRoot='https://commons.wikimedia.org/wiki/Special:FilePath/';
 const repoRoot='https://github.com/Biosinse/biosinspublic/blob/main/data/papers/';
 const pad=n=>String(n).padStart(2,'0');
 const sectionPath=(root,letter)=>root+'section-'+letter.toLowerCase()+'/';
-const a1Path=root=>sectionPath(root,'A')+'subsection-a1/';
-const tablePath=(root,i)=>a1Path(root)+'table-'+pad(i+1)+'/';
+const topicPath=(root,code)=>sectionPath(root,code[0])+'subsection-'+code.toLowerCase()+'/';
+const tablePath=(root,code,i)=>topicPath(root,code)+'table-'+pad(i+1)+'/';
+const topicTables=code=>code==='A1'?cellWallTables:unit02Extended[code]||[];
+export const countDetailedUnit02Tables=()=>cellWallTables.length+Object.values(unit02Extended).reduce((sum,t)=>sum+t.length,0);
+const sources = {
+ A:['https://openstax.org/books/biology-2e/pages/5-2-passive-transport','OpenStax: membrane transport'],
+ B:['https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax: eukaryotic cells'],
+ C:['https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing','OpenStax: DNA and packaging'],
+ D:['https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle','OpenStax: cell cycle'],
+ E:['https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow','OpenStax: microbial growth']
+};
+const localA1 = {
+ 0:['01','Cross-sections of a eukaryotic cell and a representative bacterium, contrasting the nucleus with the nucleoid.'],
+ 1:['02','Side-by-side Gram-positive and Gram-negative envelopes showing the locations of their membranes and cell-wall layers.'],
+ 2:['03','Five representative cellular coverings: bacterial, archaeal, fungal, plant and animal.'],
+ 5:['06','Cross-sections comparing an LPS outer membrane, a teichoic-acid wall and a mycolic-acid-rich envelope.'],
+ 6:['07','Capsule, diffuse slime layer, S-layer and a mature surface-associated biofilm.']
+};
+function originalFigure({src,caption,width,height,underlay=false}){
+ const sizes=Number.isInteger(width)&&Number.isInteger(height)?' width="'+width+'" height="'+height+'"':'';
+ const brand=underlay?'<span class="hy-brand-underlay" aria-hidden="true">'+logo().replace(/<a class="brand"[^>]*>/,'<span class="brand">').replace('</a>','</span>')+'</span>':'';
+ return '<figure class="hy-science-figure hy-original-figure"><div class="hy-figure-media">'+brand+'<img src="'+escape(src)+'" alt="'+escape(caption)+'"'+sizes+' loading="lazy" decoding="async"></div><figcaption><p>'+escape(caption)+'</p></figcaption></figure>';
+}
 const anchor=(url,label)=>'<a href="'+escape(url)+'">'+escape(label)+'</a>';
-function scientificFigure(figure){
+function scientificFigure(figure,local){
  const legacy=Array.isArray(figure);
  const [file,author,license,licenseUrl,caption]=legacy?figure:[figure.file,figure.author,figure.license,figure.licenseUrl,figure.caption];
  const path=file?encodeURIComponent(file.replaceAll(' ','_')):'';
  const full=legacy?sourceRoot+path:figure.source;
- const src=legacy?imgRoot+path+'?width=640':figure.src||imgRoot+path+'?width=960';
+ const src=local||(legacy?imgRoot+path+'?width=640':figure.src||imgRoot+path+'?width=960');
  const filePage=path?sourceRoot+path:full;
  return '<figure class="hy-science-figure hy-published-figure"><a class="hy-figure-media" href="'+escape(filePage)+'" target="_blank" rel="noopener noreferrer" aria-label="Open scientific figure source"><img src="'+escape(src)+'" alt="'+escape(caption)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><p>'+escape(caption)+'</p><p class="hy-image-credit"><strong>Image credit:</strong> '+escape(author)+' · '+anchor(licenseUrl,license)+' · unmodified image, resized display</p><div class="hy-resource-buttons">'+revisionButton(full,'Original source',{external:true})+(filePage!==full?revisionButton(filePage,'Full-size figure',{external:true}):'')+'</div></figcaption></figure>';
 }
-function tableFigures(t){
- const figures=t.publishedFigures||[t.figure];
- // Preserve useful complementary figures for experimental and surface-structure comparisons.
- if(t.title.startsWith('Capsules,')||t.title.startsWith('Protoplasts,'))return [t.figure,...figures].map(scientificFigure).join('');
- return figures.map(scientificFigure).join('');
+function tableFigures(t,code,i){
+ const item=code==='A1'?localA1[i]:null;
+ const original=item?originalFigure({src:'/assets/csir/unit02/a1/table-'+item[0]+'.webp',caption:item[1]}):t.originalFigure?originalFigure(t.originalFigure):'';
+ const books=t.publishedFigures||t.figures||(t.figure?[t.figure]:[]);
+ const all=(code==='A1'&&t.figure&&(t.title.startsWith('Capsules,')||t.title.startsWith('Protoplasts,')))?[t.figure,...books]:books;
+ const attributed=all.map((f,j)=>scientificFigure(f,j===0?unit02ReferenceCache[code.toLowerCase()+'-'+(i+1)]:null)).join('');
+ return original+(original&&attributed?'<details class="hy-reference hy-supplementary"><summary>'+icon('book')+' Published reference figures and credits</summary>'+attributed+'</details>':attributed);
 }
 function renderDetailedTable(t){return revisionTable(t.title,t.headers,t.rows,{detailed:true});}
 function pyqPanel(t){
@@ -39,22 +64,37 @@ function pyqPanel(t){
  return '<section class="hy-pyq">'+revisionHeading('PYQ connections','question')+t.pyq.map(([label,concept,slug])=>'<article><h3>'+escape(label)+'</h3><p>'+escape(concept)+'</p>'+revisionButton(repoRoot+slug+'/native-questions.json','View source question',{external:true})+'</article>').join('')+'</section>';
 }
 export function unit02Overview({root,card,grid}){
- return '<div class="hy-unit-summary"><span class="eyebrow">Unit 02 · Revised syllabus</span><h2>Cellular organization — illustrated revision library</h2><p>9 detailed tables ready · 38 planned conceptual subsections</p><div class="hy-resource-buttons">'+revisionButton(syllabus,'Official syllabus',{symbol:'book',external:true})+'</div></div>'+grid(unit02Sections.map(([letter,title,topics])=>card(sectionPath(root,letter),title,'Section '+letter,topics.length+' conceptual subsections · '+(letter==='A'?'9 illustrated tables ready':'Expansion pending'),'book')));
+ const ready=unit02Sections.reduce((sum,[l,,topics])=>sum+topics.filter((_,i)=>topicTables(l+(i+1)).length).length,0);
+ const planned=unit02Sections.reduce((sum,[,,topics])=>sum+topics.length,0);
+ return '<div class="hy-unit-summary"><span class="eyebrow">Unit 02 · Revised syllabus</span><h2>Cellular organization</h2><p>'+countDetailedUnit02Tables()+' detailed tables · '+ready+' of '+planned+' conceptual subsections covered</p><div class="hy-resource-buttons">'+revisionButton(syllabus,'Official syllabus',{symbol:'book',external:true})+'</div></div>'+grid(unit02Sections.map(([letter,title,topics])=>{
+  const n=topics.reduce((sum,_,i)=>sum+topicTables(letter+(i+1)).length,0);
+  return card(sectionPath(root,letter),title,'Section '+letter,topics.length+' conceptual subsections · '+(n?n+' tables':'In preparation'),'book');
+ }));
 }
 export function addUnit02Pages({root,uc,addPage,card,grid}){
+ const ordered=unit02Sections.flatMap(([l,,topics])=>topics.map((name,i)=>({code:l+(i+1),name}))).filter(x=>topicTables(x.code).length);
  unit02Sections.forEach(([letter,title,topics])=>{
   const url=sectionPath(root,letter),sc=[...uc,['Section '+letter,url]];
-  const ready=letter==='A';
-  const outline='<section class="hy-outline">'+revisionHeading('Subsection roadmap','branch')+'<p class="hy-outline-intro">Follow the syllabus sequence. Completed material is available to open; planned topics remain clearly marked.</p><ol>'+topics.map((topic,i)=>'<li class="'+(ready&&i===0?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(ready&&i===0?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+letter+(i+1)+'</span><strong>'+escape(topic)+'</strong><span class="hy-topic-status">'+(ready&&i===0?'9 illustrated tables available':'In preparation')+'</span></div>'+(ready&&i===0?revisionButton(a1Path(root),'Open tables',{primary:true}):'<span class="hy-pending-label">Planned</span>')+'</li>').join('')+'</ol></section><div class="hy-nav-buttons">'+revisionButton(root,'All unit sections',{back:true})+'</div>';
+  const outline='<section class="hy-outline">'+revisionHeading('Subsection roadmap','branch')+'<p class="hy-outline-intro">Pick a concept to open its exam-focused comparisons.</p><ol>'+topics.map((topic,i)=>{
+   const code=letter+(i+1),items=topicTables(code),ready=!!items.length;
+   return '<li class="'+(ready?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(ready?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+code+'</span><strong>'+escape(topic)+'</strong><span class="hy-topic-status">'+(ready?items.length+(items.length===1?' table':' tables'):'In preparation')+'</span></div>'+(ready?revisionButton(topicPath(root,code),'Open tables',{primary:true}):'<span class="hy-pending-label">Planned</span>')+'</li>';
+  }).join('')+'</ol></section><div class="hy-nav-buttons">'+revisionButton(root,'All unit sections',{back:true})+'</div>';
   addPage(url,'Section '+letter+' · '+title,'Concept-wise table collection in official syllabus order.',[...uc,['Section '+letter]],outline);
-  if(!ready)return;
-  const a1=a1Path(root),ac=[...sc,['A1 · Cell wall and cellular envelopes',a1]];
-  addPage(a1,'A1 · Cell wall and cellular envelopes','Nine concept-wise, illustrated revision tables.',[...sc,['A1']],'<div class="hy-nav-buttons hy-index-actions">'+revisionButton(url,'All Section A subsections',{back:true})+'</div>'+grid(cellWallTables.map((t,i)=>card(tablePath(root,i),t.title,'A1.'+pad(i+1),t.rows.length+' detailed comparisons · scientific figure','book'))));
-  cellWallTables.forEach((t,i)=>{
-   const navigation={previous:i>0?{href:tablePath(root,i-1),label:'Previous table'}:null,section:{href:a1,label:'All A1 tables'},next:i+1<cellWallTables.length?{href:tablePath(root,i+1),label:'Next table'}:{href:url,label:'Section A roadmap'},position:i+1,total:cellWallTables.length};
-   const nav=revisionNavigation(navigation);
-   const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · A1.'+pad(i+1)+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+tableFigures(t)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton('https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells','OpenStax Microbiology',{external:true})+revisionButton('https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells','OpenStax Biology 2e',{external:true})+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+nav;
-   addPage(tablePath(root,i),t.title,'Illustrated concept comparison and examination distinctions.',[...ac,[t.title]],body);
+  topics.forEach((name,j)=>{
+   const code=letter+(j+1),items=topicTables(code);
+   if(!items.length)return;
+   const sub=topicPath(root,code),ac=[...sc,[code+' · '+name,sub]],ordinal=ordered.findIndex(x=>x.code===code);
+   const prev=ordered[ordinal-1],next=ordered[ordinal+1];
+   addPage(sub,code+' · '+name,items.length+' concept-wise revision '+(items.length===1?'table.':'tables.'),[...sc,[code]],'<div class="hy-nav-buttons hy-index-actions">'+revisionButton(url,'All Section '+letter+' subsections',{back:true})+'</div>'+grid(items.map((t,i)=>card(tablePath(root,code,i),t.title,'Table '+pad(i+1),t.rows.length+' detailed comparisons','book'))));
+   items.forEach((t,i)=>{
+    const firstPrevious=prev?{href:topicPath(root,prev.code),label:'Previous subsection'}:null;
+    const fallbackNext=next?{href:topicPath(root,next.code),label:'Next subsection'}:{href:root,label:'All unit sections'};
+    const navigation={previous:i>0?{href:tablePath(root,code,i-1),label:'Previous table'}:firstPrevious,section:{href:sub,label:'All '+code+' tables'},next:i+1<items.length?{href:tablePath(root,code,i+1),label:'Next table'}:fallbackNext,position:i+1,total:items.length};
+    const [refURL,refLabel]=sources[letter];
+    const reading=(t.reading||[]).filter(x=>Array.isArray(x)&&x.length>=2).map(([label,href])=>revisionButton(href,label,{external:true})).join('');
+    const body='<div class="hy-detail-meta"><span>'+icon('cell')+' Unit 02 · '+code+'</span><span>'+icon('book')+' '+t.rows.length+' comparison rows</span><span>'+icon('spark')+' Parts B &amp; C</span></div>'+revisionNavigation({...navigation,top:true})+tableFigures(t,code,i)+renderDetailedTable(t)+'<aside class="hy-takeaway">'+revisionHeading('Exam takeaway','spark')+'<p>'+escape(t.takeaway)+'</p></aside>'+pyqPanel(t)+'<details class="hy-reference"><summary>'+icon('book')+' Further reading and syllabus</summary><div class="hy-resource-buttons">'+revisionButton(refURL,refLabel,{external:true})+reading+revisionButton(syllabus,'Official syllabus',{external:true})+'</div></details>'+revisionNavigation(navigation);
+    addPage(tablePath(root,code,i),t.title,'Exam-focused concept comparison for '+name+'.',[...ac,[t.title]],body);
+   });
   });
  });
 }

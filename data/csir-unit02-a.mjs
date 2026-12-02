@@ -1,0 +1,131 @@
+// Original BioSins Part B/C review. Image author and terms are from the source file pages.
+const preview = {
+  "Cell membrane detailed diagram en.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Cell_membrane_detailed_diagram_en.svg/960px-Cell_membrane_detailed_diagram_en.svg.png",
+  "Cell membrane drawing-en.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cell_membrane_drawing-en.svg/960px-Cell_membrane_drawing-en.svg.png",
+  "Osmotic pressure on blood cells diagram.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Osmotic_pressure_on_blood_cells_diagram.svg/960px-Osmotic_pressure_on_blood_cells_diagram.svg.png",
+  "Scheme sodium-potassium pump-en.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Scheme_sodium-potassium_pump-en.svg/960px-Scheme_sodium-potassium_pump-en.svg.png",
+  "Ion channels.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Ion_channels.svg/960px-Ion_channels.svg.png",
+  "Rancycle nuclearimport nuclearexport.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Rancycle_nuclearimport_nuclearexport.svg/960px-Rancycle_nuclearimport_nuclearexport.svg.png",
+  "Itrafig2.jpg": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Itrafig2.jpg/960px-Itrafig2.jpg",
+  "Endomembrane system diagram en.svg": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Endomembrane_system_diagram_en.svg/960px-Endomembrane_system_diagram_en.svg.png"
+};
+const commons = (file,author,license,licenseUrl,caption,source) => ({
+  file, author, license, licenseUrl, caption, src:preview[file],
+  source: source || 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replaceAll(' ','_'))
+});
+const pd='https://creativecommons.org/publicdomain/mark/1.0/';
+const sa4='https://creativecommons.org/licenses/by-sa/4.0/';
+const wallDiagram=commons('Cell membrane detailed diagram en.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain',pd,'Identify the two lipid leaflets, the membrane-spanning proteins, and the sugar groups facing the extracellular side.');
+const attachments=commons('Cell membrane drawing-en.svg','William Crochot (Medium69)','CC BY-SA 4.0',sa4,'Three-dimensional membrane cross-section. Compare the span of transmembrane proteins with the shallow association of surface components.');
+const osmosis=commons('Osmotic pressure on blood cells diagram.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain',pd,'Compare net water movement and final red-cell volume in hypertonic, isotonic and hypotonic media.');
+const sodium=commons('Scheme sodium-potassium pump-en.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain',pd,'The sodium–potassium ATPase exchanges three sodium ions for two potassium ions over one cycle.');
+const channels=commons('Ion channels.svg','Boghog','CC BY-SA 4.0',sa4,'A pore can be opened by a ligand or by a change in membrane voltage. The opening cue does not set the direction of ion movement.');
+const ran=commons('Rancycle nuclearimport nuclearexport.svg','Донор','CC BY-SA 4.0',sa4,'Follow where Ran–GTP triggers cargo release during import and where Ran–GTP is part of the export complex.');
+const endo=commons('Itrafig2.jpg','Barth D. Grant and Miyuki Sato, WormBook','CC BY 2.5','https://creativecommons.org/licenses/by/2.5/','Clathrin-mediated budding: the adaptor links a transmembrane cargo receptor to the coat. A coat does not itself determine fusion specificity.');
+const endomembrane=commons('Endomembrane system diagram en.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain',pd,'Follow the secretory route from rough ER through the Golgi to its destinations, while keeping track of which surfaces face the lumen.');
+
+const detail=(title,headers,rows,takeaway,figure,reading=[])=>({title,headers,rows,takeaway,...(figure?{figure}:{}),reading});
+const structure=['Membrane Structure — Molecular Biology of the Cell','https://www.ncbi.nlm.nih.gov/books/NBK21055/'];
+const transport=['Principles of Membrane Transport — Molecular Biology of the Cell','https://www.ncbi.nlm.nih.gov/books/NBK26815/'];
+const electrical=['Ion Channels and the Electrical Properties of Membranes — Molecular Biology of the Cell','https://www.ncbi.nlm.nih.gov/books/NBK26910/'];
+const sorting=['Intracellular Compartments and Protein Sorting — Molecular Biology of the Cell','https://www.ncbi.nlm.nih.gov/books/NBK21053/'];
+const trafficking=['Membrane Transport and Compartmental Diversity — Molecular Biology of the Cell','https://www.ncbi.nlm.nih.gov/books/NBK26859/'];
+
+export const unit02A={
+  A2:[
+    detail('Membrane models, lipid asymmetry and mobility',['Comparison','What the model or feature predicts','Exam distinction'],[
+      ['Davson–Danielli model','Continuous protein coats sandwich the lipid bilayer.','A historical model; it does not accommodate dispersed membrane-spanning proteins.'],
+      ['Fluid mosaic model','Lipids and many proteins move laterally within the membrane, although movement can be restricted.','Fluidity does not make the membrane composition homogeneous or give every component unrestricted motion.'],
+      ['Freeze-fracture','Fracturing between the two leaflets exposes internal membrane faces and intramembrane particles.','Particles on fractured faces support embedded proteins rather than a continuous protein coat.'],
+      ['Lipid leaflet bias','In many mammalian plasma membranes, phosphatidylcholine and sphingomyelin are enriched outside; phosphatidylserine and phosphatidylethanolamine tend inward.','Enrichment is not absolute. Sugar groups of glycolipids face out, equivalent to the luminal face in the secretory pathway.'],
+      ['Flippases, floppases and scramblases','Many P4-ATPases move selected lipids inward; some ABC transporters move lipids outward; scrambling permits bidirectional equilibration.','Scrambling reduces asymmetry rather than maintaining a one-way gradient. Do not infer ATP-driven direction from every lipid-translocating protein.'],
+      ['Fatty-acyl chains','At a fixed temperature, shorter chains and cis double bonds generally reduce packing.','Compare one variable at a time. Trans double bonds pack more like saturated chains than cis double bonds do.'],
+      ['Cholesterol','Limits some chain motions in fluid membranes while disrupting tight packing in colder membranes.','It buffers the temperature dependence of fluidity; the direction of a change is not universal.'],
+      ['Membrane domains','Lipid composition, scaffolds, cytoskeletal barriers and protein complexes can create domains of restricted mobility.','A detergent-resistant fraction alone does not prove that the same domain existed in a living cell.'],
+      ['FRAP (fluorescence recovery after photobleaching)','Unbleached molecules entering the bleached area restore signal. Under suitable conditions, rate estimates mobility and plateau estimates mobile fraction.','Slow recovery and incomplete recovery are different observations. FRAP does not directly measure lipid flip-flop.'],
+    ],'Distinguish two-dimensional lateral movement from crossing the hydrophobic core. Fast lateral diffusion can coexist with long-lasting asymmetry.',wallDiagram,[structure,['Singer and Nicolson, 1972 — fluid mosaic model','https://doi.org/10.1126/science.175.4023.720']]),
+  ],
+  A3:[
+    detail('Membrane protein attachment, orientation and experimental tests',['Protein class or test','Expected observation','Exam distinction'],[
+      ['Integral α-helical proteins','Hydrophobic transmembrane helices contact the bilayer core; proteins can span it one or several times.','Many signaling receptors and transporters span the bilayer. A single pass does not establish signal direction or terminal orientation.'],
+      ['Integral β-barrel proteins','An antiparallel β-sheet closes around a barrel; exposed residues often face lipids or a central pore.','Common in several outer membranes, including mitochondrial and chloroplast outer envelopes; not the default fold of eukaryotic plasma-membrane transporters.'],
+      ['Peripheral proteins','Associate with lipids or integral proteins noncovalently; many are removed by suitable changes in ionic strength or pH.','Extraction by high salt can support peripheral association, but does not establish which leaflet the protein faces.'],
+      ['Cytosolic lipid anchors','Myristoylation, reversible palmitoylation or prenylation can help tether proteins to the cytosolic surface.','A covalent lipid anchor is not a transmembrane helix. Protein interactions can add specificity beyond the lipid itself.'],
+      ['GPI anchors','Typically attach proteins to the noncytosolic face; GPI-linked plasma-membrane proteins face outside.','The ER/Golgi luminal surface becomes the extracellular surface when a vesicle fuses with the plasma membrane.'],
+      ['Protease protection','With an intact membrane, exposed domains can be cleaved while enclosed domains are protected. Adding detergent removes the barrier.','Run a membrane-integrity control: protease protection indicates inaccessibility but does not by itself establish a particular topology.'],
+      ['Glycosylation mapping','N-linked glycans can mark domains that entered the ER lumen, if the site is accessible and modified.','Absence of a glycan does not prove cytosolic location; sites can be inefficiently glycosylated.'],
+      ['Detergent extraction','Detergents can disrupt lipid–protein contacts and solubilize integral proteins in mixed micelles.','A detergent-solubilized integral protein is not equivalent to a native soluble protein.'],
+    ],'Separate three questions: does it span, which membrane face is exposed, and what chemical interaction attaches it?',attachments,[structure]),
+  ],
+  A4:[
+    detail('Passive transport, osmotic pressure and tonicity',['Mechanism or condition','Direction or expected curve','Exam distinction'],[
+      ['Simple diffusion','Net flux follows the concentration difference for neutral molecules; roughly proportional to it when permeability stays constant.','No binding-site saturation in the simple bilayer model. Greater area raises total flux; greater thickness usually lowers it.'],
+      ['Facilitated diffusion: carrier','Alternating access transfers substrate down its electrochemical gradient; finite occupancy can produce saturation.','Saturation does not prove active transport. GLUT transporters can reverse net direction when the gradient reverses.'],
+      ['Facilitated diffusion: channel','An open selective pore permits downhill electrochemical flow, often much faster than carrier turnover.','Gating changes the probability of conduction; the electrochemical gradient governs current direction.'],
+      ['Osmosis','Net water flow reflects a water chemical-potential difference; both solutes and hydrostatic pressure can contribute.','Water moves both ways at equilibrium. The movement that becomes zero is net flux.'],
+      ['Osmolarity versus tonicity','Osmolarity counts all dissolved particles; tonicity predicts sustained cell volume from effectively nonpenetrating solutes.','An isosmotic solution made with a highly permeant solute can be hypotonic for a given cell after equilibration.'],
+      ['Hypertonic medium','An animal cell loses water and shrinks; a plant cell can plasmolyse.','Plasmolysis is detachment of the protoplast from the cell wall, not shrinkage or disintegration of the wall itself.'],
+      ['Hypotonic medium','An animal cell swells and may lyse; a plant cell normally develops turgor as its wall resists expansion.','A wall changes the mechanical outcome, not the initial tendency of water to enter.'],
+      ['Aquaporins','Water channels increase permeability and speed equilibration.','A water channel does not pump water or determine the final equilibrium volume independent of other conditions.'],
+    ],'Start with membrane permeability and timescale. Equal osmolarity does not guarantee equal steady cell volume.',osmosis,[transport,['Passive transport — OpenStax Biology 2e','https://openstax.org/books/biology-2e/pages/5-2-passive-transport']]),
+  ],
+  A5:[
+    detail('Primary pumps and secondary active transport',['Transport protein','Direct energy source and net movement','Exam distinction'],[
+      ['Na⁺/K⁺-ATPase','P-type ATPase; typically exports 3 Na⁺ and imports 2 K⁺ per ATP in animal plasma membranes.','Moves a net positive charge outward. Its large effect on resting voltage is usually indirect, by sustaining ion gradients.'],
+      ['SERCA and PMCA','P-type Ca²⁺ pumps; SERCA returns cytosolic Ca²⁺ to ER/SR, while PMCA expels it across the plasma membrane.','Do not confuse calcium removal with release through an ER/SR channel.'],
+      ['H⁺/K⁺-ATPase','P-type pump couples ATP hydrolysis to H⁺ secretion and K⁺ uptake in gastric parietal cells.','An exchanger can still be a primary active transporter if ATP drives it directly.'],
+      ['V-type H⁺-ATPase','Uses ATP to acidify compartments such as endosomes and lysosomes.','The cytosolic ATPase domain faces the cytosol while protons are delivered to the lumen.'],
+      ['F-type ATP synthase','Normally uses downhill H⁺ flow to make ATP in mitochondria and chloroplasts; some ATP synthases can run in reverse.','GRADIENT → ATP under synthesis conditions; ATP → gradient in the reverse regime. Orientation and conditions matter.'],
+      ['ABC transporters','ATP binding and hydrolysis can power transport, as in several lipid transporters and efflux pumps.','The ABC-family fold does not guarantee pumping: CFTR is an ATP-regulated Cl⁻ channel.'],
+      ['Na⁺–glucose symporter','Entry of Na⁺ down its electrochemical gradient can drive glucose into a cell against its gradient.','Not directly powered by ATP; loss of the Na⁺ gradient disrupts uptake even if the symporter remains intact.'],
+      ['Na⁺/Ca²⁺ exchanger','Na⁺ downhill entry can drive Ca²⁺ extrusion; working direction depends on coupled electrochemical driving forces.','An antiporter can be reversible. Opposite substrate directions do not imply that ATP binds the exchanger.'],
+    ],'Separate direct ATP consumption, gradient coupling and passive conduction. The same transport direction can arise by different mechanisms.',sodium,[transport,['Active transport — OpenStax Biology 2e','https://openstax.org/books/biology-2e/pages/5-3-active-transport']]),
+  ],
+  A6:[
+    detail('Ion channels, Nernst potential and membrane current',['Concept','Interpretation','Exam distinction'],[
+      ['Leak channels','Some channels have appreciable open probability at rest; K⁺ permeability often dominates the resting voltage.','The resting potential is not necessarily equal to Eₖ, and depends on cell type and which channels are open.'],
+      ['Voltage gating','A change in voltage shifts gating-state occupancy, as in many Na⁺ and K⁺ channels.','Voltage dependence of opening and voltage dependence of current through an already open pore are distinct.'],
+      ['Ligand and mechanical gating','Ligand binding or membrane deformation can shift opening probability.','A ligand-gated receptor can itself be a pore; a GPCR instead regulates effectors indirectly.'],
+      ['Nernst potential Eion','At one ion’s equilibrium potential, electrical and concentration forces cancel; Eion = RT/(zF) ln([ion]out/[ion]in) for Vm = Vin − Vout.','No net movement of that ion does not imply equal concentrations. Use the signed valence z, especially for Cl⁻.'],
+      ['Driving force','For an ohmic conductance, Iion = gion(Vm − Eion), taking outward conventional current as positive.','Opening a channel pulls Vm toward its reversal potential. A negative conventional current is not always inward movement of ions: anions carry opposite charge.'],
+      ['Multiple permeant ions','The reversal potential of a nonselective channel reflects combined permeabilities and gradients.','Do not substitute the Nernst potential of one member ion without evidence it dominates.'],
+      ['Resting membrane voltage','Permeability-weighted gradients set the resting voltage in the usual Goldman framework.','If K⁺ dominates, increasing extracellular K⁺ usually depolarizes the cell; the argument assumes no overriding change in other permeabilities.'],
+      ['Channel inactivation','A pore can become unavailable despite a continuing activating signal.','Separate activation, inactivation and deactivation. Persistent depolarization may reduce available voltage-gated Na⁺ channels.'],
+      ['Patch-clamp clue','Unitary current amplitude, opening probability and number of channels can all affect recorded current.','An increase in ensemble current does not by itself distinguish more channels from higher open probability.'],
+    ],'Find the channel’s reversal potential before predicting depolarization, hyperpolarization or ion flux.',channels,[electrical]),
+  ],
+  A7:[
+    detail('Protein addresses: nucleus, ER, mitochondria, plastids and peroxisomes',['Destination','Common signal and delivery route','Exam distinction'],[
+      ['Cytosol','Proteins without an effective targeting signal generally remain where cytosolic translation occurs.','A ribosome is not permanently designated as rough-ER or free; the nascent chain directs many ribosomes to ER.'],
+      ['Nucleus','A classical basic NLS can be recognized by import receptors; the Ran nucleotide-state gradient biases direction.','Nuclear pores can transport folded cargo. Many NLSs remain on their proteins after import.'],
+      ['ER lumen','A hydrophobic signal is often recognized by SRP during synthesis; delivery to Sec61 permits translocation.','Not every ER protein enters cotranslationally, and not every signal peptide is a permanent membrane anchor.'],
+      ['ER membrane','Signal-anchor and stop-transfer sequences, plus contextual residues, influence membrane topology.','A signal-anchor can be both a targeting element and a retained helix; signal cleavage cannot be inferred merely from hydrophobicity.'],
+      ['Mitochondrial matrix','Many matrix precursors bear an N-terminal amphipathic presequence and traverse TOM then TIM23.','Matrix import commonly requires unfolded precursors and inner-membrane potential; not every mitochondrial destination uses TIM23.'],
+      ['Chloroplast stroma','Many nucleus-encoded proteins use transit peptides and TOC/TIC import machinery.','A separate downstream targeting signal or route may be needed to enter a thylakoid compartment.'],
+      ['Peroxisomal matrix','PTS1 is commonly a C-terminal SKL-type signal recognized by Pex5; PTS2 uses a distinct receptor route.','Peroxisomes can import folded proteins. A C-terminal tag may mask a PTS1 signal.'],
+      ['Lysosomal lumen','Many soluble hydrolases acquire mannose-6-phosphate in the Golgi and are captured by M6P receptors.','M6P is a carbohydrate tag, not the initial signal for ER entry. Lysosomal membrane proteins can use different sorting motifs.'],
+      ['ER retrieval','KDEL can retrieve soluble ER residents from later secretory compartments; certain cytosolic C-terminal motifs retrieve ER membrane proteins.','KDEL is a retrieval address, not proof that proteins never exit the ER.'],
+    ],'Ask whether the cargo crosses a membrane, passes through a pore, or travels inside a vesicle; each route predicts different timing and folding constraints.',ran,[sorting]),
+  ],
+  A8:[
+    detail('Vesicle coats, direction and fusion specificity',['Step or coat','What it does','Exam distinction'],[
+      ['COPII','Supports anterograde export from ER exit sites toward ERGIC/Golgi in many eukaryotes.','COPII is the classic outward ER route; distinguish it from COPI-mediated retrieval.'],
+      ['COPI','Supports retrograde recycling from Golgi/ERGIC toward ER and contributes to intra-Golgi transport.','A Golgi resident can be maintained by recycling; do not treat organelle residence as evidence of no movement.'],
+      ['Clathrin','Coats selected budding carriers, including many plasma membrane → endosome and TGN → endosomal routes.','Clathrin does not bind every cargo directly. Adaptors recognize sorting motifs or receptors; AP-2 and AP-1 typically act at different sites.'],
+      ['Scission and coat loss','Dynamin contributes to scission of many clathrin-coated endocytic vesicles. Coats are usually removed before fusion.','Do not assume every vesicle budding pathway uses dynamin or the same energy source.'],
+      ['Rab and tethers','Rab GTPases and their effectors help specify recognition and tethering at a destination.','Rab is not the protein that physically zips the two lipid bilayers together.'],
+      ['SNAREs','Compatible SNARE complexes bring the membranes close enough to promote fusion.','NSF and SNAPs disassemble spent cis-SNARE complexes after fusion so components can be reused.'],
+      ['Membrane topology','Budding and fusion preserve orientation: luminal surfaces remain luminal or become extracellular.','A cytosolic tail cannot become a luminal domain solely by ordinary vesicle budding and fusion.'],
+      ['Secretion','Constitutive delivery occurs continuously; regulated secretion stores selected cargo until a signal triggers release.','Both use trafficking and fusion, but a release signal distinguishes the regulated route.'],
+    ],'Use coat for departure, cargo adaptors for selection, Rab/tethers for docking and SNAREs for fusion.',endo,[trafficking]),
+    detail('Endosomal decisions and recycling versus degradation',['Cargo or route','Likely destination','Exam distinction'],[
+      ['Transferrin cycle','Acidification promotes iron release; apo-transferrin and its receptor recycle, and apo-transferrin dissociates at the surface.','The ligand and receptor can recycle together even though the transported iron has left the complex.'],
+      ['LDL receptor pathway','LDL separates from its receptor after internalization; most receptors recycle while LDL cargo proceeds to degradation.','Receptor uptake does not imply receptor destruction. Cargo and receptor can have different destinations.'],
+      ['M6P receptor cycle','Many lysosomal hydrolases dissociate from receptors in acidified endosomal compartments; receptors recycle toward the TGN.','Hydrolase and receptor need not end up in the same compartment.'],
+      ['Ubiquitinated membrane cargo','ESCRT machinery helps route selected membrane proteins into intraluminal vesicles of multivesicular endosomes.','This buds away from the cytosol, moving cytosolic cargo domains inside intraluminal vesicles.'],
+      ['Early to late endosome','Maturation involves altered Rab identity, more acidic conditions and different sorting capacities.','Early endosomes are major sorting stations. Late endosomes are not simply oversized early endosomes.'],
+      ['Phagocytosis versus pinocytosis','Phagocytosis internalizes large particles; pinocytic routes take up fluid or smaller cargo, selectively or nonselectively.','Both are uptake, but particle size is not the only distinction: local actin reorganization and cargo selection can matter.'],
+      ['Transcytosis','Polarized cells can internalize a cargo at one domain and exocytose it at the other.','This is not leakage between cells through a damaged tight junction.'],
+    ],'Predict ligand release, receptor recycling and cargo degradation separately rather than treating the whole vesicle as one cargo.',endomembrane,[trafficking]),
+  ],
+};
