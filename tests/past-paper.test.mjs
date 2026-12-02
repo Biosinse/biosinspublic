@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
-import {csir2026,validatePaper,paperAssets,originalPaper} from '../data/past-papers.mjs';
+import {csir2026,validatePaper,paperAssets,originalPaper,csir2025Sources} from '../data/past-papers.mjs';
 import {choose,counts,summarise,sanitise} from '../js/past-paper-model.mjs';
 const p=csir2026,base='/exams/csir-net/life-sciences/previous-year-papers/2026/';
 test('original paper contains every question and artwork with stable option IDs',()=>{
@@ -11,7 +11,7 @@ test('original paper contains every question and artwork with stable option IDs'
  assert.equal(p.questions.length,145);
  assert.equal(p.questions[0].id,'458908856');
  assert.deepEqual(p.questions[0].options,['4589083421','4589083422','4589083423','4589083424']);
- const a=paperAssets();assert.equal(a.length,145);
+ const a=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2026/'));assert.equal(a.length,145);
  assert.equal(new Set(a.map(x=>x.path)).size,145);
  for(const x of a){assert.match(x.path,/\.jpg$/);assert.equal(x.bytes[0],255);assert.equal(x.bytes[1],216);}
  assert.equal(p.answerKey,null);
@@ -72,4 +72,17 @@ test('historical booklet variants and regional paper routes are catalogued witho
  assert.equal(originalPaper('csir-net','life-sciences',2026,'december','shift-2'),null);
  assert.equal(originalPaper('csir-net','life-sciences',2026,'june','shift-2'),null);
  assert.equal(originalPaper('csir-net','life-sciences',2026,'june'),null);
+});
+
+test('2025 sessions have separate source metadata, independent routes and no fake questions',()=>{
+ const map=new Map(makePages().map(x=>[x.path,x]));
+ assert.deepEqual(csir2025Sources.map(x=>x.cycle),['december','june']);
+ for(const meta of csir2025Sources){
+  const route=base.replace('2026/','2025/')+meta.cycle+'/shift-1/';
+  const imported=originalPaper('csir-net','life-sciences',2025,meta.cycle,'shift-1');
+  assert.ok(map.has(route));
+  if(imported){assert.equal(imported.questions.length,145);assert.ok(validatePaper(imported));assert.ok(map.has(route+'attend/'));assert.ok(map.has(route+'view/'));}
+  else{assert.match(map.get(route).content,/Awaiting original paper import/);assert.ok(!map.has(route+'attend/'));}
+ }
+ assert.equal(originalPaper('csir-net','life-sciences',2025,'june','shift-2'),null);
 });
