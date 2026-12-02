@@ -28,7 +28,7 @@ function questionBody(item,withOptions=true){
  const root=document.createElement('div');root.className=item.stem?'paper-native':'paper-question-art';
  if(item.stem)appendStem(root,item);
  else if(item.image)root.append(nativeFigure(item));
- if(item.stem&&withOptions){const ol=document.createElement('ol');ol.className='paper-native-options';for(const [i,option] of item.optionText.entries()){const li=document.createElement('li');li.textContent=option;appendOptionFigure(li,item,i);ol.append(li);}root.append(ol);}
+ if(item.stem&&withOptions&&!item.withheld){const ol=document.createElement('ol');ol.className='paper-native-options';for(const [i,option] of item.optionText.entries()){const li=document.createElement('li');li.textContent=option;appendOptionFigure(li,item,i);ol.append(li);}root.append(ol);}
  return root;
 }
 function setupReading(root,key){
@@ -80,16 +80,17 @@ if(exam){
   q('counts').textContent=p.parts.map(x=>'Part '+x.id+' '+count[x.id]+'/'+x.limit).join(' · ');
   q('palette').replaceChildren();
   for(const part of p.parts){const h=document.createElement('h4');h.textContent='Part '+part.id+' · '+count[part.id]+'/'+part.limit;q('palette').append(h);const group=document.createElement('div');group.className='paper-number-grid';
-   for(const item of p.questions.filter(x=>x.part===part.id)){const b=btn(String(item.n),()=>{state.index=item.n-1;save();render();});const answered=!!state.answers[item.id],flagged=state.flags.includes(item.id);b.className='paper-number'+(answered?' answered':'')+(flagged?' flagged':'')+(state.index===item.n-1?' current':'');b.setAttribute('aria-label','Question '+item.n+(answered?', answered':', unanswered')+(flagged?', marked for review':''));if(state.index===item.n-1)b.setAttribute('aria-current','true');group.append(b);}q('palette').append(group);}
+   for(const item of p.questions.filter(x=>x.part===part.id)){const b=btn(String(item.n),()=>{state.index=item.n-1;save();render();});const answered=!!state.answers[item.id],flagged=state.flags.includes(item.id);b.className='paper-number'+(answered?' answered':'')+(flagged?' flagged':'')+(state.index===item.n-1?' current':'');b.setAttribute('aria-label','Question '+item.n+(item.withheld?', withheld':answered?', answered':', unanswered')+(flagged?', marked for review':''));if(state.index===item.n-1)b.setAttribute('aria-current','true');group.append(b);}q('palette').append(group);}
  }
  function render(){
-  const item=p.questions[state.index],part=p.parts.find(x=>x.id===item.part);q('question-title').textContent='Question '+item.n+' · Part '+item.part;q('question-marks').textContent='+'+part.positive+' / −'+part.negative;
+  const item=p.questions[state.index],part=p.parts.find(x=>x.id===item.part);q('question-title').textContent='Question '+item.n+' · Part '+item.part;q('question-marks').textContent=item.withheld?'Withheld · not scored':'+'+part.positive+' / −'+part.negative;
   q('question-body').replaceChildren(questionBody(item,false));
+  show(q('options'),!item.withheld);q('clear').disabled=Boolean(item.withheld);q('flag').disabled=Boolean(item.withheld);
   q('options').classList.toggle('paper-options-native',Boolean(item.stem));
-  for(const b of exam.querySelectorAll('[data-option]')){const i=Number(b.dataset.option);b.textContent=item.stem?(i+1)+'. '+item.optionText[i]:'Option '+(i+1);appendOptionFigure(b,item,i);}
-  for(const b of exam.querySelectorAll('[data-option]'))b.setAttribute('aria-pressed',String(state.answers[item.id]===item.options[Number(b.dataset.option)]));
+  for(const b of exam.querySelectorAll('[data-option]')){const i=Number(b.dataset.option);b.disabled=Boolean(item.withheld);b.textContent=item.stem&&!item.withheld?(i+1)+'. '+item.optionText[i]:'Option '+(i+1);appendOptionFigure(b,item,i);}
+  for(const b of exam.querySelectorAll('[data-option]'))b.setAttribute('aria-pressed',String(!item.withheld&&state.answers[item.id]===item.options[Number(b.dataset.option)]));
   const marked=state.flags.includes(item.id);q('flag').setAttribute('aria-pressed',String(marked));q('flag').textContent=marked?'Marked for review':'Mark for review';
-  q('message').textContent='';q('prev').disabled=state.index===0;q('next').textContent=state.index===p.questions.length-1?'Save answer':'Save & next';
+  q('message').textContent='';q('prev').disabled=state.index===0;q('next').textContent=item.withheld?'Next':state.index===p.questions.length-1?'Save answer':'Save & next';
   for(const b of exam.querySelectorAll('[data-part]'))b.setAttribute('aria-pressed',String(b.dataset.part===item.part));palette();
  }
  function begin(fresh){
@@ -101,21 +102,21 @@ if(exam){
  }
  function result(){
   const s=summarise(p,state.answers);show(q('active'),false);show(q('intro'),false);show(q('results'),true);show(q('review-list'),false);q('review-list').replaceChildren();
-  q('result-summary').textContent=s.attempted+' answered · '+s.skipped+' unanswered · '+Math.round((Math.min(state.finished||Date.now(),state.deadline)-state.started)/60000)+' minutes used'+(s.score===null?' · Official score unavailable: answer key pending.':' · '+(p.answerKeyType==='biosins-independent'?'BioSins estimated score: ':'')+s.score+' / '+p.maxMarks+' marks · '+s.correct+' correct · '+s.wrong+' incorrect · '+s.excluded+' excluded attempts');
+  q('result-summary').textContent=s.attempted+' answered · '+s.skipped+' unanswered'+(s.withheld?' · '+s.withheld+' withheld':'')+' · '+Math.round((Math.min(state.finished||Date.now(),state.deadline)-state.started)/60000)+' minutes used'+(s.score===null?' · Official score unavailable: answer key pending.':' · '+(p.answerKeyType==='biosins-independent'?'BioSins estimated score: ':'')+s.score+' / '+p.maxMarks+' marks · '+s.correct+' correct · '+s.wrong+' incorrect · '+s.excluded+' excluded attempts');
   q('result-parts').replaceChildren();for(const part of s.parts){const line=document.createElement('p');line.textContent='Part '+part.id+': '+part.attempted+' / '+part.limit+' permitted attempts'+(s.score===null?'':' · '+part.score+' marks · '+part.correct+' correct · '+part.wrong+' incorrect · '+part.excluded+' excluded');q('result-parts').append(line);}
   q('results').scrollIntoView({block:'start'});
  }
  q('start').addEventListener('click',()=>begin(true));q('resume').addEventListener('click',()=>begin(false));
- for(const b of exam.querySelectorAll('[data-option]'))b.addEventListener('click',()=>{if(!active)return;const item=p.questions[state.index];if(!choose(p,state.answers,item,Number(b.dataset.option))){q('message').textContent='Attempt limit reached in this part. Clear another answer before choosing this one.';return;}save();render();});
+ for(const b of exam.querySelectorAll('[data-option]'))b.addEventListener('click',()=>{if(!active)return;const item=p.questions[state.index];if(item.withheld)return;if(!choose(p,state.answers,item,Number(b.dataset.option))){q('message').textContent='Attempt limit reached in this part. Clear another answer before choosing this one.';return;}save();render();});
  q('clear').addEventListener('click',()=>{delete state.answers[p.questions[state.index].id];save();render();});
- q('flag').addEventListener('click',()=>{const id=p.questions[state.index].id;state.flags=state.flags.includes(id)?state.flags.filter(x=>x!==id):[...state.flags,id];save();render();});
+ q('flag').addEventListener('click',()=>{const item=p.questions[state.index];if(item.withheld)return;const id=item.id;state.flags=state.flags.includes(id)?state.flags.filter(x=>x!==id):[...state.flags,id];save();render();});
  q('prev').addEventListener('click',()=>{state.index=Math.max(0,state.index-1);save();render();});
  q('next').addEventListener('click',()=>{if(state.index<p.questions.length-1)state.index++;save();render();});
  for(const b of exam.querySelectorAll('[data-part]'))b.addEventListener('click',()=>{state.index=p.questions.findIndex(x=>x.part===b.dataset.part);save();render();});
  q('submit').addEventListener('click',()=>{if(confirm('Submit this examination? Your answers will be locked.'))finish();});
  q('exit').addEventListener('click',()=>{active=false;stop();save();show(q('active'),false);show(q('intro'),true);show(q('resume'),true);});
  q('new').addEventListener('click',()=>{show(q('results'),false);show(q('intro'),true);show(q('resume'),false);});
- q('review-attempt').addEventListener('click',()=>{const list=q('review-list');if(!list.hidden){show(list,false);return;}if(!list.children.length){for(const item of p.questions){const a=document.createElement('article');a.className='paper-question';const h=document.createElement('h3');h.textContent='Question '+item.n+' · '+(state.answers[item.id]?'Option '+(item.options.indexOf(state.answers[item.id])+1):'Unanswered');a.append(h,questionBody(item));if(p.answerKey){const line=document.createElement('p');line.textContent=p.answerKey[item.id]==='excluded'?'Excluded from estimated score':p.answerKey[item.id]==='dropped'?'Dropped question':(p.answerKeyType==='biosins-independent'?'BioSins option: ':'Correct option: ')+p.answerKey[item.id].map(x=>item.options.indexOf(x)+1).join(' / ');a.append(line);if(p.answerNotes?.[item.id]){const note=document.createElement('p');note.textContent=p.answerNotes[item.id];a.append(note);}}if(item.explanation){const explanation=document.createElement('p');explanation.className='paper-stem';explanation.textContent=item.explanation;a.append(explanation);}list.append(a);}}show(list,true);});
+ q('review-attempt').addEventListener('click',()=>{const list=q('review-list');if(!list.hidden){show(list,false);return;}if(!list.children.length){for(const item of p.questions){const a=document.createElement('article');a.className='paper-question';const h=document.createElement('h3');h.textContent='Question '+item.n+' · '+(item.withheld?'Withheld':state.answers[item.id]?'Option '+(item.options.indexOf(state.answers[item.id])+1):'Unanswered');a.append(h,questionBody(item));if(p.answerKey&&!item.withheld){const line=document.createElement('p');line.textContent=p.answerKey[item.id]==='excluded'?'Excluded from estimated score':p.answerKey[item.id]==='dropped'?'Dropped question':(p.answerKeyType==='biosins-independent'?'BioSins option: ':'Correct option: ')+p.answerKey[item.id].map(x=>item.options.indexOf(x)+1).join(' / ');a.append(line);if(p.answerNotes?.[item.id]){const note=document.createElement('p');note.textContent=p.answerNotes[item.id];a.append(note);}}if(item.explanation){const explanation=document.createElement('p');explanation.className='paper-stem';explanation.textContent=item.explanation;a.append(explanation);}list.append(a);}}show(list,true);});
  window.addEventListener('pagehide',()=>{if(active)save();stop();});window.addEventListener('pageshow',e=>{if(e.persisted&&active){stop();clock();if(active)interval=setInterval(clock,500);}});
  if(state?.submitted)result();else if(state){if(state.deadline<=Date.now()){finish();}else show(q('resume'),true);}
 }
