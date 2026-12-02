@@ -23,3 +23,16 @@ All restored rows have a unique new clue, four distinct choices and an explanati
 | D4 | 65, 67, 88, 133, 194 | 7 |
 
 All D subsections were examined in this checkpoint. Other sections are unchanged. Full regression and browser checks required before release.
+
+## Checkpoint 3 — C8 contextual antonyms
+
+Reviewed all 141 C8 quarantines and restored 100 as newly authored contextual questions; 41 remain held. Cumulative recovery 175/745, remaining 570. Where the headword was recognisable but the extracted antonym was missing, wrong or imprecise, the answer was independently chosen for the specified sense, not represented as the original SSC key. Each question has a tailored usage context, three non-antonym distractors, and an explanation of the contrast. Two tentative restorations were deliberately returned to quarantine because a clear opposite could not be justified (243, 462). The immutable source remains unchanged. Section G's 33 holds were also examined: they are table headers, running titles, fragments or duplicated example continuations; none was restored as an independent root. Full regression and browser validation required before merge.
+
+| C8 batch | Recovered |
+|---|---:|
+| 0001–0100 | 20 |
+| 0101–0200 | 21 |
+| 0201–0300 | 15 |
+| 0301–0400 | 19 |
+| 0401–0500 | 12 |
+| 0501–0575 | 13 |
