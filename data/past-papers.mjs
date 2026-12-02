@@ -61,8 +61,9 @@ export const historicalSourceSlots=Object.freeze([
  ...[1,2].map(shift=>({year:2023,cycle:'december-2022-june-2023',session:'December 2022 – June 2023 (merged cycle)',date:'6 June 2023',shift})),
  ...[1,2].map(shift=>({year:2022,cycle:'june',session:'June 2022',date:'17 September 2022',shift})),
  ...[1,2].map(shift=>({year:2021,cycle:'june',session:'June 2021',date:'17 February 2022',shift})),
- ...[1,2].map(shift=>({year:2020,cycle:'june',session:'June 2020',date:'21 November 2020',shift}))
-].map(m=>Object.freeze({...m,entry:'shift-'+m.shift,folder:'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
+ ...[1,2].map(shift=>({year:2020,cycle:'june',session:'June 2020',date:'21 November 2020',shift})),
+ {year:2019,cycle:'december',session:'December 2019',date:'15 December 2019',shift:1,entry:'2019-12-15',folder:'csir-2019-december-main',shiftLabel:'Main examination · Shift 1'}
+].map(m=>Object.freeze({...m,entry:m.entry??'shift-'+m.shift,folder:m.folder??'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
 for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shift-1',folder:'csir-2025-'+m.cycle})),...historicalSourceSlots]){
  const folder=new URL('./papers/'+meta.folder+'/',import.meta.url);
@@ -129,7 +130,7 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
   }
   return q;
  });
- const paper={id:'csir-life-sciences-'+meta.year+'-'+meta.cycle+'-'+meta.entry,exam:csir2026.exam,subject:csir2026.subject,year:meta.year,session:meta.session,date:meta.date,shift:meta.shift===1?'Shift 1 · 9 AM–12 PM':'Shift 2 · 3 PM–6 PM',duration:180,maxMarks:200,source:manifest.source,keySource:manifest.keySource??meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
+ const paper={id:'csir-life-sciences-'+meta.year+'-'+meta.cycle+'-'+meta.entry,exam:csir2026.exam,subject:csir2026.subject,year:meta.year,session:meta.session,date:meta.date,shift:meta.shiftLabel??(meta.shift===1?'Shift 1 · 9 AM–12 PM':'Shift 2 · 3 PM–6 PM'),duration:180,maxMarks:200,source:manifest.source,keySource:manifest.keySource??meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
  validatePaper(paper);
  extraAssets.push(...pendingAssets);
  paperRegistry.set('csir-net/life-sciences/'+meta.year+'/'+meta.cycle+'/'+meta.entry,paper);
