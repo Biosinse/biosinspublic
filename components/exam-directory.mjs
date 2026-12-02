@@ -15,6 +15,50 @@ const source=(url,label='Official syllabus / examination source')=>url?'<p class
 const wrap=(title,description,crumbs,body)=>'<div class="container exam-directory">'+pageIntro({eyebrow:'BioSins / Exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>';
 const card=(url,title,meta,copy,symbol=scientificSymbol(title))=>'<a class="directory-card" href="'+escape(url)+'">'+scientificIcon(symbol)+'<span class="eyebrow">'+escape(meta)+'</span><h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p><span class="text-link">Open '+icon('arrow')+'</span></a>';
 const grid=cards=>'<div class="directory-grid">'+cards.join('')+'</div>';
+
+// CSIR Life Sciences archive: cycle year is not necessarily the examination date.
+// Sources: CSIR-HRDG Question-Answer Keys Archive and NTA examination schedules.
+// https://csirhrdg.res.in/Home/Index/1/Default/3545/81
+// https://pathfinderacademy.in/csir-net-life-sciences-previous-year-question-papers.html
+const lsArchive=(e,p)=>e.slug==='csir-net'&&p.slug==='life-sciences';
+const lsYears=Array.from({length:16},(_,i)=>2026-i);
+const lsCycle=(slug,label,date,entries)=>({slug,label,date,entries});
+const lsShift=(n,status='pending')=>({slug:'shift-'+n,label:'Shift '+n,status,kind:'shift'});
+const lsPair=(slug,label,date)=>lsCycle(slug,label,date,[lsShift(1),lsShift(2)]);
+const lsSingle=(slug,label,date,status='pending')=>lsCycle(slug,label,date,[{slug:'paper',label:'Single paper',status}]);
+// Printed booklet codes are variants, not separate CBT shifts. Confirm actual question equivalence at import.
+const lsBooklets=(slug,label,date)=>lsCycle(slug,label,date,['A','B','C'].map(code=>({slug:'set-'+code.toLowerCase(),label:'Booklet '+code,status:'pending',kind:'booklet'})));
+const lsHistorical={
+ 2026:[lsCycle('december','December 2026 · Life Sciences and Biotechnology','19 December 2026',[lsShift(2,'scheduled')]),lsCycle('june','June 2026','17 July 2026',[lsShift(1,'ready')])],
+ 2025:[lsCycle('december','December 2025','18 December 2025',[lsShift(1)]),lsCycle('june','June 2025','28 July 2025',[lsShift(1)])],
+ 2024:[lsPair('december','December 2024','1 March 2025'),lsPair('june','June 2024','26 July 2024')],
+ 2023:[lsPair('december','December 2023','26 December 2023'),lsPair('december-2022-june-2023','December 2022 – June 2023 (merged cycle)','6 June 2023')],
+ 2022:[lsPair('june','June 2022','17 September 2022')],
+ 2021:[lsPair('june','June 2021','17 February 2022')],
+ 2020:[lsPair('june','June 2020','21 November 2020')],
+ 2019:[lsCycle('december','December 2019','15 December 2019; regional re-exam 27 December 2019',[{slug:'2019-12-15',label:'Main examination · 15 December',status:'pending'},{slug:'2019-12-27-assam-meghalaya',label:'Assam and Meghalaya re-exam · 27 December',status:'pending'}]),lsBooklets('june','June 2019','16 June 2019')]
+};
+const printedDates={
+ 2018:['16 December 2018','17 June 2018'],
+ 2017:['17 December 2017','18 June 2017'],
+ 2016:['18 December 2016','19 June 2016'],
+ 2015:['20 December 2015','21 June 2015'],
+ 2014:['21 December 2014','22 June 2014'],
+ 2013:['22 December 2013','23 June 2013'],
+ 2012:['23 December 2012','17 June 2012'],
+ 2011:['December 2011','19 June 2011']
+};
+const lsCycles=y=>lsHistorical[y]||['december','june'].map((m,i)=>{
+ const label=(m==='june'?'June ':'December ')+y,date=printedDates[y][i];
+ if(y>=2015)return lsBooklets(m,label,date);
+ if(y===2013&&m==='december')return lsCycle(m,label,date,[{slug:'paper',label:'Main examination · printed paper',status:'pending',kind:'printed'},{slug:'guwahati',label:'Guwahati · additional paper',date:'Guwahati examination date to verify',status:'pending',kind:'regional'}]);
+ return lsCycle(m,label,date,[{slug:'paper',label:'Printed paper · booklet codes to verify',status:'pending',kind:'printed'}]);
+});
+const lsImported=(year,cycle,entry)=>originalPaper('csir-net','life-sciences',year,cycle,entry);
+const lsEntries=y=>lsCycles(y).map(c=>({...c,entries:c.entries.map(x=>({...x,status:lsImported(y,c.slug,x.slug)?'ready':x.status==='scheduled'?'scheduled':'pending'}))}));
+const lsYearGrid=url=>grid(lsYears.map(y=>{const cycles=lsEntries(y);return card(url+y+'/',String(y),cycles.some(c=>c.entries.some(x=>x.status==='ready'))?'Original paper available':'Historical archive',cycles.map(c=>c.label).join(' · ')+(y===2022?' · merged December cycle linked':'') ,'calendar');}));
+const lsNotice='<div class="directory-notice"><strong>Session and shift archive</strong><p>Years follow the official examination cycle, not the calendar date on which the exam took place. Distinct shifts, merged cycles and regional re-examinations are listed separately. Printed booklet codes A, B and C are variants of an examination, not additional shifts. Additional booklet codes require source verification. Pending entries are not yet playable; no duplicate or invented papers are created.</p></div>';
+
 export function directoryLanding(){return groups.map(([key,label])=>'<section class="directory-group"><h2>'+escape(label)+'</h2>'+grid(examDirectory.filter(e=>e.group===key).map(e=>card(e.existing||root(e),e.name,e.cycle||'Exam pathway',e.papers.length+' subject or paper pathways',examSymbol(e.slug))))+'</section>').join('');}
 const actions=(url,unit=false)=>'<div class="directory-grid directory-actions">'+[card(url+'study/','Study','Learn','Detailed lessons and concept explanations.','book'),card(url+'quick-revision/','Quick Revision','Review','Concise revision material.','spark'),card(url+'previous-year-papers/','Previous Year Papers','Explore archives',unit?'Unit-tagged questions by year.':'Browse examination papers by year.','paper'),card(url+'practice/','Practice at Your Own Pace','Personalise','Choose units, sections, topics and question count.','practice')].join('')+'</div>';
 const yearGrid=(url,exam,paper)=>grid(yearSlots.map(y=>{const py=exam&&paper?originalPaper(exam.slug,paper.slug,y):null;return card(url+y+'/',String(y),py?'Original paper available':'Archive year',py?py.session+' · '+py.questions.length+' questions · Attend or view':'Check paper availability.','calendar');}));
@@ -36,6 +80,30 @@ for(const e of examDirectory){
  add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
  }
  const archive=pr+'previous-year-papers/';
+ if(lsArchive(e,p)){
+ add(archive,p.name+' · Previous Year Papers','Browse by examination year, cycle, date and shift.',[...pc,['Previous Year Papers']],lsNotice+lsYearGrid(archive)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
+ for(const y of lsYears){
+ const yr=archive+y+'/',yc=[...pc,['Previous Year Papers',archive],[String(y),yr]],cycles=lsEntries(y);
+ add(yr,p.name+' · '+y,'Choose the official examination cycle.',[...pc,['Previous Year Papers',archive],[String(y)]],lsNotice+grid(cycles.map(c=>card(yr+c.slug+'/',c.label,c.entries.some(x=>x.status==='ready')?'Original paper available':c.entries.every(x=>x.status==='scheduled')?'Upcoming examination':'Archive cycle',c.date+' · '+c.entries.length+' paper entr'+(c.entries.length===1?'y':'ies')+(c.entries.some(x=>x.status==='ready')?' · Attend Mock or View Paper':''),'calendar')))+(y===2022?'<h2 class="directory-heading">Merged examination cycle</h2>'+grid([card(archive+'2023/december-2022-june-2023/','December 2022 – June 2023','Merged cycle','6 June 2023 · Shift 1 and Shift 2','calendar')]):''));
+ for(const c of cycles){
+ const cr=yr+c.slug+'/',cc=[...yc,[c.label,cr]];
+ add(cr,p.name+' · '+c.label,'Choose the individual examination paper.',[...yc,[c.label]],grid(c.entries.map(x=>card(cr+x.slug+'/',x.label,x.status==='ready'?'Original paper available':x.status==='scheduled'?'Upcoming':'Awaiting import',x.date||c.date,'paper'))));
+ for(const x of c.entries){
+ const xr=cr+x.slug+'/',xc=[...cc,[x.label,xr]];
+ if(x.status==='ready'){
+ const py=originalPaper(e.slug,p.slug,y,c.slug,x.slug);
+ if(!py)throw Error('Ready CSIR paper has no imported data');
+ add(xr,py.subject+' · '+py.session+' · '+x.label,'Choose Attend Mock or View Paper.',[...cc,[x.label]],paperYearPanel(py,xr));
+ pages.at(-1).styles.push('/css/past-paper.css');pages.push(...makePaperPages(py,xr,xc));
+ // Preserve original reader/mock URLs and the original paper ID used for saved attempts.
+ if(y===2026&&c.slug==='june'&&x.slug==='shift-1')pages.push(...makePaperPages(py,yr,yc));
+ }else{
+ add(xr,p.name+' · '+c.label+' · '+x.label,x.status==='scheduled'?'Scheduled examination; no original paper exists yet.':'Original paper awaiting import.',[...cc,[x.label]],'<div class="directory-notice"><strong>'+escape(x.status==='scheduled'?'Upcoming examination':'Awaiting original paper import')+'</strong><p>'+escape(x.date||c.date)+'. '+(x.status==='scheduled'?'Attend Mock and View Paper will become available only after the exam and source validation.':'Attend Mock and View Paper will become available only after the distinct source paper is imported and checked.')+'</p></div>');
+ }
+ }
+ }
+ }
+ }else{
  add(archive,p.name+' · Previous Year Papers','Browse by examination year.',[...pc,['Previous Year Papers']],(originalPaper(e.slug,p.slug,2026)?'<p class="directory-notice">June 2026 is available as a full original-paper reader and timed mock. Estimated scoring uses independently solved BioSins answers. Other years are awaiting import.</p>':yearNote(e))+yearGrid(archive,e,p)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
  for(const y of yearSlots){
  const py=originalPaper(e.slug,p.slug,y),yr=archive+y+'/';
@@ -44,6 +112,7 @@ for(const e of examDirectory){
   pages.at(-1).styles.push('/css/past-paper.css');
   pages.push(...makePaperPages(py,yr,[...pc,['Previous Year Papers',archive],[String(y),yr]]));
  }else add(yr,p.name+' · '+y,'Question paper and answer key availability.',[...pc,['Previous Year Papers',archive],[String(y)]],yearNote(e));
+ }
  }
  for(const [i,u] of p.units.entries()){
  const ur=unitRoot(e,p,i),uc=[...pc,[u,ur]];
@@ -55,8 +124,8 @@ for(const e of examDirectory){
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],existing||pending('Study'));
  add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
- add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+yearGrid(ua)+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
- for(const y of yearSlots)add(ua+y+'/',u+' · '+y,'Unit-specific question availability.',[...uc,['Previous Year Papers',ua],[String(y)]],yearNote(e,true)+'<p>'+button('Full paper archive for '+y,archive+y+'/','outline')+'</p>');
+ add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+(lsArchive(e,p)?lsYearGrid(ua):yearGrid(ua))+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
+ for(const y of (lsArchive(e,p)?lsYears:yearSlots))add(ua+y+'/',u+' · '+y,'Unit-specific question availability.',[...uc,['Previous Year Papers',ua],[String(y)]],yearNote(e,true)+'<p>'+button('Full paper archive for '+y,archive+y+'/','outline')+'</p>');
  }
  }
 }
