@@ -71,7 +71,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 270	Avoid	In the following sentence, select the synonym of EVADE: The witness attempted to evade the question.	Confront	Accept	Address	In this context, evade means avoid.
 271	Indirect	In the following sentence, select the synonym of EVASIVE: The spokesperson gave an evasive reply to the journalist.	Direct	Candid	Forthright	In this context, evasive means indirect.
 272	Excessive	In the following sentence, select the synonym of EXORBITANT: The company charged an exorbitant fee for the repair.	Moderate	Reasonable	Nominal	In this context, exorbitant means excessive.
-273	Lost	In the following sentence, select the synonym of EXTINCT: The once widespread species is now extinct throughout the world.	Surviving	Thriving	Existing	In this context, extinct means lost.
+273	Nonexistent	In the following sentence, select the synonym of EXTINCT: The once widespread species is now extinct throughout the world.	Surviving	Thriving	Existing	Extinct means no longer existing as a living species.
 274	Jubilation	In the following sentence, select the synonym of EXULTATION: The unexpected victory was greeted with exultation.	Grief	Sorrow	Despair	In this context, exultation means jubilation.
 275	Counterfeit	In the following sentence, select the synonym of FAKE: The collector discovered that the supposedly ancient coin was fake.	Authentic	Genuine	Original	In this context, fake means counterfeit.
 276	Foolish	In the following sentence, select the synonym of FATUOUS: The committee rejected the fatuous suggestion.	Sensible	Prudent	Judicious	In this context, fatuous means foolish.
@@ -89,7 +89,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 288	Sociable	In the following sentence, select the synonym of GREGARIOUS: The gregarious student quickly made friends in the new class.	Solitary	Withdrawn	Reserved	In this context, gregarious means sociable.
 289	Mourn	In the following sentence, select the synonym of GRIEVE: The community gathered to grieve for those it had lost.	Rejoice	Celebrate	Exult	In this context, grieve means mourn.
 290	Credulous	In the following sentence, select the synonym of GULLIBLE: The gullible customer accepted every claim made by the dishonest salesman.	Sceptical	Distrustful	Discerning	In this context, gullible means credulous.
-291	Gaunt	In the following sentence, select the synonym of HAGGARD: The haggard traveller looked thin and exhausted after weeks of hardship.	Plump	Refreshed	Vigorous	In this context, haggard means gaunt.
+291	Exhausted	In the following sentence, select the synonym of HAGGARD: The haggard traveller looked thin and exhausted after weeks of hardship.	Plump	Refreshed	Vigorous	A haggard person looks worn and exhausted, often because of hardship.
 292	Convenient	In the following sentence, select the synonym of HANDY: The compact reference guide proved handy during the journey.	Awkward	Unwieldy	Impractical	In this context, handy means convenient.
 293	Torment	In the following sentence, select the synonym of HARASS: The fraudulent callers continued to harass the elderly resident.	Comfort	Console	Reassure	In this context, harass means torment.
 294	Hurried	In the following sentence, select the synonym of HASTY: The hasty decision was made without reviewing the available evidence.	Measured	Deliberate	Unhurried	In this context, hasty means hurried.
