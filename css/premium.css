@@ -115,3 +115,21 @@ body:not(.note-page) .lede{font-size:17px;line-height:1.75}
 .home-practice-card:hover{transform:none}
 }
 }
+
+@layer responsive {
+@media screen {
+.footer-bottom{flex-wrap:wrap}
+.up-subject-card p,.up-unit-card p,.up-exam-card p{font-size:15px;line-height:1.7}
+.up-mini,.up-note-state{color:#4f6756;font-size:12px}
+.up-note-title{font-size:15px}
+.up-jump a{min-height:44px;display:inline-flex;align-items:center;font-size:13px}
+.up-note-row{min-width:0}
+.up-note-title{overflow-wrap:anywhere}
+}
+@media screen and (max-width:480px){
+.up-note-row{grid-template-columns:36px minmax(0,1fr) 14px;gap:10px}
+.up-note-row .up-note-state{grid-column:2;grid-row:2;white-space:normal}
+.up-note-row .up-chevron{grid-column:3;grid-row:1 / span 2}
+.up-note-adjacent a{max-width:100%}
+}
+}
