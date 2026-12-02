@@ -5,9 +5,9 @@ import {unit02DE} from './csir-unit02-de.mjs';
 export const unit02Extended = {...unit02A,...unit02BC,...unit02DE};
 
 unit02Extended.A2[0].originalFigure={
- src:'/assets/csir/unit02/original/membrane-architecture.webp',
- caption:'Blue heads face water on both sides; lipid tails meet in the hydrophobic core. The purple helix spans the membrane, gold cholesterol sits among tails, and the green glycan faces the extracellular side.',
- width:1440,height:960,underlay:true
+ src:'/assets/csir/unit02/original/fluid-mosaic-bilayer-biosins.svg',
+ caption:'This membrane cutaway shows a fluid mosaic of lipids and individual proteins, with the carbohydrate group facing the extracellular side and cholesterol sitting between lipid tails. Sideways motion does not require a lipid to cross the bilayer. The historical inset shows the older continuous protein-coat proposal.',
+ width:1000,height:775,blended:true
 };
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
