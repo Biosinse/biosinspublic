@@ -87,7 +87,7 @@ test('2025 sessions have separate source metadata, independent routes and no fak
   const route=base.replace('2026/','2025/')+meta.cycle+'/shift-1/';
   const imported=originalPaper('csir-net','life-sciences',2025,meta.cycle,'shift-1');
   assert.ok(map.has(route));
-  if(imported){assert.equal(imported.questions.length,145);assert.ok(validatePaper(imported));assert.ok(map.has(route+'attend/'));assert.ok(map.has(route+'view/'));}
+  if(imported){assert.equal(imported.questions.length,145);assert.ok(validatePaper(imported));assert.ok(map.has(route+'attend/'));assert.ok(map.has(route+'view/'));for(const q of imported.questions){assert.ok(q.stem?.trim());assert.equal(q.optionText?.length,4);assert.ok(q.optionText.every(x=>x.trim()));if(q.image)assert.match(q.image,/\/figure-\d+\.png$/);for(const f of q.optionFigures??[])if(f)assert.match(f.image,/\/figure-\d+-option-\d+\.png$/);}assert.doesNotMatch(map.get(route+'view/').content,/<(?:iframe|embed|object)\b|Original question \d+ including the options/i);}
   else{assert.match(map.get(route).content,/Awaiting original paper import/);assert.ok(!map.has(route+'attend/'));}
  }
  assert.equal(originalPaper('csir-net','life-sciences',2025,'june','shift-2'),null);
