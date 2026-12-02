@@ -1,3 +1,4 @@
+import {zoologySyllabusUnits} from './upessc.mjs';
 
 const ntaUG='https://cuet.nta.nic.in/cuetug-2026-syllabus/';
 const ntaPG='https://exams.nta.nic.in/cuet-pg/syllabus/science/';
@@ -44,6 +45,6 @@ export const examDirectory=[
  e('gpat','GPAT','applied','https://natboard.edu.in/viewnbeexam?exam=gpat',[p('pharmacy','Pharmacy','GPAT',['Pharmaceutics','Pharmacology','Pharmaceutical chemistry','Pharmacognosy','Pharmaceutical analysis','Biochemistry and microbiology'])]),
  e('niper-jee','NIPER JEE','applied','https://www.niper.gov.in/niperjee2026/',[p('masters','Pharmaceutical sciences','Masters',['Pharmaceutics','Pharmacology','Medicinal chemistry','Biochemistry','Biotechnology','Pharmaceutical analysis'])],{cycle:'2026'}),
  e('set-slet','SET / SLET','teaching','',[p('life-sciences','Life Sciences','State-specific',molecular.concat(plants,animals,microbes))],{note:'Each state authority sets its own syllabus and paper archive; no single national SET syllabus is claimed.'}),
- e('upessc','Assistant Professor · UPESSC / UPHESC','teaching','',[p('zoology','Zoology','72',[])],{existing:'/exams/assistant-professor/',note:'Existing subject directory and syllabus pages are preserved.'})
+ e('upessc','Assistant Professor · UPESSC / UPHESC','teaching','',[p('zoology','Zoology','72',zoologySyllabusUnits.map(u=>u.title))],{legacy:'/exams/assistant-professor/',note:'Existing subject directory and syllabus pages are preserved.'})
 ];
 export const yearSlots=[2026,2025,2024,2023,2022,2021];
