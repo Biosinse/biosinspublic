@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 18584,
-  "pendingEntries": 1805,
-  "correctedEntries": 16651,
-  "reconstructedQuestions": 16856,
+  "completedEntries": 18757,
+  "pendingEntries": 1632,
+  "correctedEntries": 16824,
+  "reconstructedQuestions": 17029,
   "preservedEntries": 495,
   "repairedEntries": 515,
-  "verifiedDistractors": 53598,
+  "verifiedDistractors": 54117,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 48408,
+  "authoredDistractors": 48927,
   "failedValidationEntries": 0,
   "quarantinedEntries": 718,
-  "legacyExcludedPendingReview": 112,
+  "legacyExcludedPendingReview": 111,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -320,14 +320,14 @@
     {
       "id": "F-ii",
       "total": 473,
-      "completed": 300,
+      "completed": 473,
       "quarantined": 0,
-      "pending": 173,
-      "percentage": 63.42,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 472,
-      "uniqueFullScopeQuestions": 472,
-      "automatedFlags": 10
+      "eligibleSourceRows": 473,
+      "uniqueFullScopeQuestions": 473,
+      "automatedFlags": 0
     },
     {
       "id": "F-iii",
@@ -1995,16 +1995,16 @@
       "id": "F-ii-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "F-ii-0401-0473",
       "from": 401,
       "to": 473,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 73,
       "contentCommit": null
     },
     {
@@ -2273,5 +2273,5 @@
     }
   ],
   "lastCompletedCheckpoint": "G-0301-0309",
-  "nextPendingBatch": "F-ii-0301-0400"
+  "nextPendingBatch": "F-iii-0001-0100"
 }
