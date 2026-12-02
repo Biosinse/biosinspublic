@@ -57,6 +57,7 @@ export const csir2025Sources=Object.freeze([
 export const historicalSourceSlots=Object.freeze([
  ...[1,2].map(shift=>({year:2024,cycle:'december',session:'December 2024',date:'1 March 2025',shift})),
  ...[1,2].map(shift=>({year:2024,cycle:'june',session:'June 2024',date:'26 July 2024',shift})),
+ ...[1,2].map(shift=>({year:2023,cycle:'december',session:'December 2023',date:'26 December 2023',shift})),
  ...[1,2].map(shift=>({year:2023,cycle:'december-2022-june-2023',session:'December 2022 – June 2023 (merged cycle)',date:'6 June 2023',shift}))
 ].map(m=>Object.freeze({...m,entry:'shift-'+m.shift,folder:'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
