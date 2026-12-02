@@ -115,5 +115,455 @@
       "9:00 am",
       "10:00 am"
     ]
+  },
+  "19": {
+    "stem": "For a certain sum, the simple interest in 2 years at 8% per annum is Rs. 90 more than the simple interest in 1.5 years at the rate of 10% per annum for the same sum. Find the sum.",
+    "optionText": [
+      "Rs. 9,000",
+      "Rs. 9,500",
+      "Rs. 8,000",
+      "Rs. 9,200"
+    ]
+  },
+  "20": {
+    "stem": "A startup Science lab of nine employees pay its employees between 25,000 per month to 75,000 per month. The median salary of the lab is 55,000 per month. The highest earning employee got a device patent in the name of company, to appreciate the achievement she got a 25% hike in her salary. After this hike what would be the new median salary of the company?",
+    "optionText": [
+      "68,750/-",
+      "Median will increase by 25%",
+      "Median will decrease by 25%",
+      "55,000/-"
+    ]
+  },
+  "21": {
+    "stem": "Match List I with List II\n\nList I\nA. Chlamydiae\nB. Chloroflexi\nC. Dictyoglomi\nD. Planctomycetes\n\nList II\nI. Aquatic\nII. Heat resistant\nIII. Intracellular pathogen\nIV. Green non-sulfur\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-III, B-IV, C-II, D-I",
+      "A-III, B-I, C-II, D-IV",
+      "A-IV, B-II, C-III, D-I",
+      "A-II, B-III, C-I, D-IV"
+    ]
+  },
+  "22": {
+    "stem": "Match List I with List II\n\nList I\nA. Excision repair\nB. Translesion repair\nC. Mismatch repair\nD. Recombination repair\n\nList II\nI. UmuCD\nII. UVR genes\nIII. Rec genes\nIV. Mut genes\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-IV, B-III, C-II, D-I",
+      "A-I, B-IV, C-II, D-III",
+      "A-III, B-II, C-I, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ]
+  },
+  "23": {
+    "stem": "Uptake of Na⁺ and Ca²⁺ ions into plant vacuoles from the cytosol are carried out by:",
+    "optionText": [
+      "Proton antiporters",
+      "Ion channels",
+      "Receptor mediated endocytosis",
+      "Vesicular transport"
+    ]
+  },
+  "24": {
+    "stem": "Match List I with List II\n\nList I\nA. Endospore\nB. Flagella\nC. Capsule\nD. DNA\n\nList II\nI. Carbolfuchsin\nII. India ink\nIII. DAPI\nIV. Malachite green\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-IV, B-II, C-I, D-III",
+      "A-II, B-IV, C-I, D-III",
+      "A-IV, B-I, C-II, D-III",
+      "A-II, B-I, C-IV, D-III"
+    ]
+  },
+  "25": {
+    "stem": "Which cells produce the largest amount of Heparin in humans?",
+    "optionText": [
+      "Basophilic mast cells",
+      "Hepatocytes",
+      "Keratinocytes",
+      "Erythrocytes"
+    ]
+  },
+  "26": {
+    "stem": "In B-cell development, the heavy chain locus is always rearranged first. The rearrangement starts with D-J locus followed by V-D-J arrangements. The enzyme involved in the process is:",
+    "optionText": [
+      "Terminal deoxynucleotidyl kinase",
+      "Terminal oxynucleotidyl transferase",
+      "Terminal deoxynucleotidyl transferase",
+      "Deoxynucleotidyl phosphatase"
+    ]
+  },
+  "27": {
+    "stem": "The region of hippocampus in the adult brain where new neurons are formed is________",
+    "optionText": [
+      "Granular layer.",
+      "Subventricular zone.",
+      "Cortex.",
+      "Ventricular zone."
+    ]
+  },
+  "28": {
+    "stem": "Which of the following is an inducible promoter for plant genetic transformation?",
+    "optionText": [
+      "35S promoter of CaMV",
+      "rbcS",
+      "Cab3",
+      "PR1"
+    ]
+  },
+  "29": {
+    "stem": "Which of the following represents a model for floral organ identity?",
+    "optionText": [
+      "ABC model",
+      "NZY model",
+      "Turing model",
+      "Turgor model"
+    ]
+  },
+  "30": {
+    "stem": "A specimen selected by a competent worker from the original materials studied by the author of the species when no holotype was designated or holotype is destroyed / lost is known as:",
+    "optionText": [
+      "Isotype",
+      "Lectotype",
+      "Neotype",
+      "Paratype"
+    ]
+  },
+  "31": {
+    "stem": "Which of the following soil formation process prevails in tropical climate?",
+    "optionText": [
+      "Laterization",
+      "Podzolization",
+      "Gleization",
+      "Salinization"
+    ]
+  },
+  "32": {
+    "stem": "A potent neurotoxin responsible for the death of hundreds of marine birds and sea lions is ______.",
+    "optionText": [
+      "Alginic acid",
+      "Domoic acid",
+      "Silica",
+      "Xanthins"
+    ]
+  },
+  "33": {
+    "stem": "Rh blood group system is used in clinical practice to detect the risk of __________ in new born.",
+    "optionText": [
+      "Diabetes insipidus",
+      "Hemolytic anaemia",
+      "Leukemia",
+      "Thrombosis"
+    ]
+  },
+  "34": {
+    "stem": "A mutation in a gene wherein a mutant allele encoding for a protein impedes the functioning of the protein encoded by the wild type allele is frequently referred as:",
+    "optionText": [
+      "Loss of function",
+      "A mutation causing synthetic lethality",
+      "Dominant negative mutation",
+      "A missense mutation with positional variegation effect"
+    ]
+  },
+  "35": {
+    "stem": "The probability of a hemophilic carrier mother married to non-hemophilic healthy male to bear a hemophilic daughter and a hemophilic son is:",
+    "optionText": [
+      "50% daughter; 0% son",
+      "0% daughter; 100% son",
+      "0% daughter; 50% son",
+      "50% daughter; 50% son"
+    ]
+  },
+  "36": {
+    "stem": "Which of the following represents the ratio between experimentally observed results and theoretically expected results?",
+    "optionText": [
+      "Chi-square value",
+      "F ratio",
+      "Theta value",
+      "Variance ratio"
+    ]
+  },
+  "37": {
+    "stem": "Methylene blue and crystal violet are examples of:",
+    "optionText": [
+      "Basic dyes",
+      "Basic and acidic dyes, respectively",
+      "Acidic and basic dyes, respectively",
+      "Acidic dyes"
+    ]
+  },
+  "38": {
+    "stem": "Two genes A and B on the same chromosome known to be 20 cM apart implies:",
+    "optionText": [
+      "A and B are strongly linked and will always be inherited as a single block",
+      "The distance between A and B is 20 million bases",
+      "The frequency of recombination between A and B is 20% in the given population",
+      "The frequency of double cross over between A and B is 40% in the given population"
+    ]
+  },
+  "39": {
+    "stem": "The “forever chemicals” used in nonstick cookware are:",
+    "optionText": [
+      "Polyethylene",
+      "Polyfluoro alkyl substances",
+      "Glass",
+      "Hexachlorocyclo hexane"
+    ]
+  },
+  "40": {
+    "stem": "Catechol-O-Methyltransferase (COMT) is not involved in breakdown of which of the following neurotransmitters?",
+    "optionText": [
+      "Epinephrine",
+      "Nor-epinephrine",
+      "3,4 dihydroxymandelic acid",
+      "Acetylcholine"
+    ]
+  },
+  "41": {
+    "stem": "Which one of the following statement is INCORRECT according to the Hardy-Weinberg law?",
+    "optionText": [
+      "This law is applied to calculate the genotype frequencies in the next generation from the allele frequencies in the current generation.",
+      "Hardy-Weinberg equilibrium applies only to X-linked loci.",
+      "This law can be used to calculate allele frequencies from the genotype frequencies within a single generation.",
+      "This law does not apply when the two alleles have differential effect on the phenotype."
+    ]
+  },
+  "42": {
+    "stem": "Reverse transcriptase activity is associated with the following natural ribozyme to complete homing:",
+    "optionText": [
+      "Group I introns",
+      "Group II introns",
+      "Hammerhead ribozyme",
+      "Varkud satellite ribozyme"
+    ]
+  },
+  "43": {
+    "stem": "Arrange the following events in chronological order:\nA. Splicing of RNA molecule\nB. Migration of RNA molecule to cytoplasm\nC. Guanyl capping of RNA molecule\nD. Degradation of mRNA molecule\nWhich of the following is correct?",
+    "optionText": [
+      "B-C-A-D",
+      "C-A-B-D",
+      "D-B-C-A",
+      "C-B-A-D"
+    ]
+  },
+  "44": {
+    "stem": "Which of the following is correct about the synthesis of carbohydrates in plants?",
+    "optionText": [
+      "Starch is synthesized in the chloroplast and sucrose is synthesized in the cytosol.",
+      "Sucrose is synthesized in the chloroplast and starch is synthesized in the cytosol.",
+      "Both are synthesized in the chloroplasts.",
+      "Both are synthesized in the cytosol."
+    ]
+  },
+  "45": {
+    "stem": "Which of the following statement is correct with respect to cleavage of the given peptide?\nCys – Ser – Pro – Lys – Gly – Met",
+    "optionText": [
+      "Trypsin will cleave at the N terminus of Gly",
+      "Trypsin will cleave at the C terminus of Gly",
+      "Trypsin will cleave at the N terminus of Lys",
+      "Trypsin will cleave at the C terminus of Lys"
+    ]
+  },
+  "46": {
+    "stem": "Which of the following best describes why some Iguana lizards shifted to marine life on the Galapagos islands?",
+    "optionText": [
+      "Pressure of Iguana overcrowding and competition for food drove some members of the population out of the terrestrial habitat.",
+      "Volcanic eruption wiped away all the terrestrial Iguana species.",
+      "Intense competition with pre-existing mammalian species drove them to the sea.",
+      "The Iguana lizard shifting to marine life is a consequence of modern human predatory activities."
+    ]
+  },
+  "47": {
+    "stem": "Given below are two statements about the success of Mendel’s inheritance experiments with true-breeding pea plant.\nStatement I: He studied complex traits simultaneously with systematic statistical record.\nStatement II: He studied contrasting traits simultaneously with systematic statistical record.\n\nIn the light of the above statements, choose the correct answer from the options given below",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "48": {
+    "stem": "Which RNA virus causes cancer in humans?",
+    "optionText": [
+      "Human Herpes virus",
+      "Human Papilloma virus",
+      "Human T-cell leukemia virus-I",
+      "Epstein-Barr virus"
+    ]
+  },
+  "49": {
+    "stem": "The layer of the shoot apical meristem that gives rise to the vascular bundles during leaf development in dicots is ______.",
+    "optionText": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+    ]
+  },
+  "50": {
+    "stem": "Which of the following characterizes the Dauer stage larvae of C. elegans?",
+    "optionText": [
+      "Feeding and metabolically active",
+      "Feeding and metabolically dormant",
+      "Non-feeding and metabolically active",
+      "Non-feeding and metabolically dormant"
+    ]
+  },
+  "51": {
+    "stem": "Diagnostic test is usually conducted in pregnant women to detect the presence of which of the following parasite, with part of its life cycle in cats, and may cause congenital infections in utero?",
+    "optionText": [
+      "Babesia microti",
+      "Cryptosporidium",
+      "Cyclospora",
+      "Toxoplasma gondii"
+    ]
+  },
+  "52": {
+    "stem": "Which of the following statement is correct for a cell undergoing cell cycle exit in mitosis?",
+    "optionText": [
+      "APC/C ubiquitin ligase is active.",
+      "p21 is active.",
+      "p16 is inactive.",
+      "Wee1 kinase is active."
+    ]
+  },
+  "53": {
+    "stem": "The correct taxonomic ranking is:",
+    "optionText": [
+      "Family, Class, Order, Division, Kingdom",
+      "Family, Class, Division, Kingdom, Order",
+      "Family, Order, Class, Division, Kingdom",
+      "Family, Division, Class, Order, Kingdom"
+    ]
+  },
+  "54": {
+    "stem": "In the case of ecological pyramids:\nA. Pyramid of energy is always upright\nB. Pyramids of biomass and number may be inverted\nC. Pyramid of biomass is always inverted\nD. Pyramid of number is always upright\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A and B Only",
+      "A and C Only",
+      "B and C Only",
+      "A and D Only"
+    ]
+  },
+  "55": {
+    "stem": "Which of the following is/are characteristic feature/(s) of CPSF (cleavage and polyadenylation specificity factor) in the generation of 3′ ends of mRNA?\nA. Recruits poly(A)polymerase\nB. Modifies the 5′ end of a nascent mRNA by adding 7-methyl guanosine cap\nC. Is an endonuclease\nD. Is an exonuclease\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A and D Only",
+      "A and C Only",
+      "B and D Only",
+      "B, C, and D Only"
+    ]
+  },
+  "56": {
+    "stem": "Given below are two statements related to the neutral theory of molecular evolution:\nStatement I: Most newly acquired mutations are neutral.\nStatement II: Genetic drift acts on dominant alleles and leads to evolution.\n\nIn the light the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "57": {
+    "stem": "Which of the following model represents logistic population growth curve?",
+    "optionText": [
+      "Nₜ = N₀λᵗ",
+      "Nₜ = N₀eʳᵗ",
+      "dN/dt = rN(1-N/K)",
+      "ln2/r"
+    ]
+  },
+  "58": {
+    "stem": "Which one of the following is an INCORRECT statement related to eutrophication?",
+    "optionText": [
+      "Cultural eutrophication is greatly accelerating eutrophication of lakes worldwide.",
+      "Planktons are less abundant in eutrophic lakes than oligotrophic and mesotrophic lakes.",
+      "Carp fish are often abundant in eutrophic lakes because they are adapted to live in warm, shallow, turbid, and oxygen poor waters.",
+      "Algal bloom is created when average concentration of soluble inorganic nitrogen exceeds 0.30 ppm and soluble inorganic phosphate content exceeds 0.01 ppm."
+    ]
+  },
+  "59": {
+    "stem": "Which of the following statement is INCORRECT according to Charles Darwin’s theory of Natural Selection?",
+    "optionText": [
+      "Organisms produce a far greater number of progeny than ever survived to adulthood.",
+      "The number of individuals in species remains more or less constant.",
+      "The individuals in a species are not all identical but show variation in heritable characters.",
+      "Parents for the next generation are randomly selected from the current generation."
+    ]
+  },
+  "60": {
+    "stem": "Escherichia coli cells are growing in a tryptophan-limiting condition. Which is correct about leader region of the trp operon?",
+    "optionText": [
+      "Ribosomes are able to synthesize the leader peptide.",
+      "Regions 3 and 4 in the leader sequence form the terminator hairpin.",
+      "Region 2 base pairs with region 3 leaving terminator region of the leader sequence single stranded.",
+      "Regions 1 and 2 base pair and prevent ribosome binding."
+    ]
+  },
+  "61": {
+    "stem": "Human heart develops from:",
+    "optionText": [
+      "Mesoderm on day 18 or 19 post-fertilization",
+      "Ectoderm on day 18 or 19 post-fertilization",
+      "Mesoderm after brain development",
+      "Mesoderm after lung development"
+    ]
+  },
+  "62": {
+    "stem": "ABC transporters are involved in\nA. Flipping phospholipids from one membrane leaflet to other\nB. ATP production\nC. Transport of cholesterol\nD. Transport of Cl⁻ ions\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A, C, and D only",
+      "B only",
+      "B, C, and D only",
+      "B and D only"
+    ]
+  },
+  "63": {
+    "stem": "The specific activity of 1 μg of a pure enzyme catalyzing a reaction at a rate of 0.5 mmol/min under optimum conditions is:",
+    "optionText": [
+      "0.005 U/μg",
+      "0.05 U/μg",
+      "0.5 U/μg",
+      "0.1 U/μg"
+    ]
+  },
+  "64": {
+    "stem": "Given below are two statements:\nStatement I: β-oxidation of fatty acids generates NADPH.\nStatement II: Pentose phosphate pathway generates ATP.\n\nIn the light the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "65": {
+    "stem": "Which of the following statement is correct?",
+    "optionText": [
+      "r-strategic species reproduce profusely with a short vegetative growth period.",
+      "K-strategic species have short vegetative growth period and allocate more energy to reproduction.",
+      "r-strategic species have long vegetative growth period and allocate relatively less energy to reproduction.",
+      "Both r-and K-strategists have long vegetative growth period."
+    ]
+  },
+  "66": {
+    "stem": "Which of the following statement is INCORRECT?",
+    "optionText": [
+      "Sickle cell gene in human confers resistance to Plasmodium falciparum.",
+      "Plasmodium falciparum increases the pH of the infected erythrocyte.",
+      "Plasmodium falciparum favors deoxyhemoglobin formation through Bohr effect.",
+      "Plasmodium falciparum increases the sickling of the erythrocytes."
+    ]
+  },
+  "67": {
+    "stem": "In an E. coli cell, the fractions of various macromolecules are:",
+    "optionText": [
+      "Proteins 23%, Nucleic acids 9%, Lipids 55%",
+      "Proteins 23%, Nucleic acids 55%, Lipids 9%",
+      "Proteins 55%, Nucleic acids 23%, Lipids 9%",
+      "Proteins 55%, Nucleic acids 9%, Lipids 23%"
+    ]
+  },
+  "68": {
+    "stem": "The characteristics of the development of suspensor of plant embryo are:\nA. It develops from the upper cell resulting from the first cell division of the embryo.\nB. It connects the embryo to the embryo sac and the ovule tissue.\nC. It forms part of the root meristem, root initial cells, and root cap.\nD. It is short lived.\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A and B only",
+      "B, C, and D only",
+      "A, B, and C only",
+      "A, B, and D only"
+    ]
   }
 }
