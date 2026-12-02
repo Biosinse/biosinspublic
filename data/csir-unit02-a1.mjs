@@ -74,12 +74,12 @@ export const cellWallTables = [
     "takeaway": "A nucleus, not a size threshold or cell wall, is the defining contrast. Archaeal information processing often resembles eukaryotic systems.",
     "publishedFigures": [
       {
-        "file": "Prokaryote cell.svg",
-        "author": "Ali Zifan",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "caption": "Bacterial cell architecture: nucleoid, ribosomes and cell envelope. This is a representative bacterium, not an archaeal cell.",
-        "source": "https://commons.wikimedia.org/wiki/File:Prokaryote_cell.svg"
+        "src": "https://cdn.rcsb.org/pdb101/goodsell/png-800/escherichia-coli-bacterium.png",
+        "author": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-028",
+        "source": "https://pdb101.rcsb.org/sci-art/goodsell-gallery/escherichia-coli-bacterium",
+        "caption": "Molecular-scale bacterial cross-section: the envelope is green, the nucleoid DNA is yellow, and ribosomes are purple. The original source includes a detailed labeled key covering the flagellar motor, LPS transport, penicillin-binding proteins, secretion and replication.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
       },
       {
         "file": "Animal cell NIH.jpg",
@@ -689,7 +689,25 @@ export const cellWallTables = [
         "csir-2023-december-shift-1"
       ]
     ],
-    "takeaway": "Cellulose supplies tensile strength; pectin contributes adhesion and hydration; lignin is phenolic reinforcement."
+    "takeaway": "Cellulose supplies tensile strength; pectin contributes adhesion and hydration; lignin is phenolic reinforcement.",
+    "publishedFigures": [
+      {
+        "file": "Structure and composition of the primary and secondary cell wall of plants.jpg",
+        "author": "Christophe Loix, Michiel Huybrechts, Jaco Vangronsveld, Marijke Gielen, Els Keunen and Ann Cuypers (2017)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "Published cross-section contrasting primary and secondary walls and their polymer architecture.",
+        "source": "https://commons.wikimedia.org/wiki/File:Structure_and_composition_of_the_primary_and_secondary_cell_wall_of_plants.jpg"
+      },
+      {
+        "src": "https://cdn.rcsb.org/pdb101/goodsell/png-800/cellulose-synthase.png",
+        "author": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-029",
+        "source": "https://pdb101.rcsb.org/sci-art/goodsell-gallery/cellulose-synthase",
+        "caption": "Cellulose synthase complexes in the green membrane extrude pale cellulose strands into a matrix of pectins and xyloglucans; the blue microtubule lies beneath the membrane. The source includes a numbered molecular key and identifies hypothetical aspects of the model.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
   },
   {
     "title": "Protoplasts, spheroplasts, L-forms and wall-less cells",
@@ -776,6 +794,14 @@ export const cellWallTables = [
     ],
     "takeaway": "A plasmolysed cell still has its wall; an isolated protoplast does not. L-forms can proliferate without the normal wall under suitable conditions.",
     "publishedFigures": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/3D_Whole_Cell_%283D-WC%29_model_of_a_Mycoplasma_genitalium_cell_Quadrant_cross-section.jpg/960px-3D_Whole_Cell_%283D-WC%29_model_of_a_Mycoplasma_genitalium_cell_Quadrant_cross-section.jpg",
+        "author": "Image by Martina Maritan, Scripps Research.",
+        "source": "https://ccsb.scripps.edu/gallery/mycoplasma_model/",
+        "caption": "Data-informed 3D whole-cell model of naturally wall-less Mycoplasma genitalium. Note the membrane enclosing DNA, RNA, ribosomes and densely packed proteins, without a peptidoglycan wall. This is a computational model, not a micrograph or an induced L-form.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
       {
         "file": "Phase contrast image of L-form bacteria-Mark Leaver Newcastle University.jpeg",
         "author": "The Red Lexicon, Wikimedia Commons (2007)",
