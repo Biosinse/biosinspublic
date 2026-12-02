@@ -1805,7 +1805,7 @@
       "to": 1500,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "fd13708a06ed2bdfed079d0b448a648db6e7e014"
     },
     {
       "id": "D3-1501-1600",
