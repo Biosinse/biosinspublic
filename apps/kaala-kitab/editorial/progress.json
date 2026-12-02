@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 9824,
-  "pendingEntries": 10565,
-  "correctedEntries": 8521,
-  "reconstructedQuestions": 8826,
+  "completedEntries": 10099,
+  "pendingEntries": 10290,
+  "correctedEntries": 8726,
+  "reconstructedQuestions": 9031,
   "preservedEntries": 260,
   "repairedEntries": 415,
-  "verifiedDistractors": 28503,
+  "verifiedDistractors": 29118,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 24318,
+  "authoredDistractors": 24933,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 323,
-  "legacyExcludedPendingReview": 559,
+  "quarantinedEntries": 393,
+  "legacyExcludedPendingReview": 520,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -212,14 +212,14 @@
     {
       "id": "C8",
       "total": 575,
-      "completed": 300,
-      "quarantined": 71,
-      "pending": 275,
-      "percentage": 52.17,
+      "completed": 575,
+      "quarantined": 141,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 465,
-      "uniqueFullScopeQuestions": 462,
-      "automatedFlags": 40
+      "eligibleSourceRows": 434,
+      "uniqueFullScopeQuestions": 434,
+      "automatedFlags": 0
     },
     {
       "id": "C9",
@@ -1331,24 +1331,24 @@
       "id": "C8-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C8-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "C8-0501-0575",
       "from": 501,
       "to": 575,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 75,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "C8-0201-0300",
-  "nextPendingBatch": "C8-0301-0400"
+  "lastCompletedCheckpoint": "C8-0501-0575",
+  "nextPendingBatch": "C9-0001-0100"
 }
