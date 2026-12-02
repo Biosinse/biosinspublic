@@ -3,13 +3,13 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 1000,
-  "pendingEntries": 19389,
-  "correctedEntries": 985,
-  "reconstructedQuestions": 985,
-  "verifiedDistractors": 2955,
+  "completedEntries": 1200,
+  "pendingEntries": 19189,
+  "correctedEntries": 1182,
+  "reconstructedQuestions": 1182,
+  "verifiedDistractors": 3546,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 15,
+  "quarantinedEntries": 18,
   "legacyExcludedPendingReview": 1111,
   "workstreams": {
     "editorialReconstruction": "in_progress",
@@ -27,13 +27,13 @@
     {
       "id": "A1",
       "total": 1638,
-      "completed": 1000,
-      "quarantined": 15,
-      "pending": 638,
-      "percentage": 61.05,
-      "eligibleSourceRows": 1623,
-      "uniqueFullScopeQuestions": 1623,
-      "automatedFlags": 16
+      "completed": 1200,
+      "quarantined": 18,
+      "pending": 438,
+      "percentage": 73.26,
+      "eligibleSourceRows": 1620,
+      "uniqueFullScopeQuestions": 1620,
+      "automatedFlags": 11
     },
     {
       "id": "A2",
@@ -536,7 +536,7 @@
       "to": 900,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5f140ef6b5844a694f78f2e499dc544a6253d1ce"
     },
     {
       "id": "A1-0901-1000",
@@ -544,22 +544,22 @@
       "to": 1000,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "5f140ef6b5844a694f78f2e499dc544a6253d1ce"
     },
     {
       "id": "A1-1001-1100",
       "from": 1001,
       "to": 1100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A1-1101-1200",
       "from": 1101,
       "to": 1200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2227,6 +2227,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "A1-0901-1000",
-  "nextPendingBatch": "A1-1001-1100"
+  "lastCompletedCheckpoint": "A1-1101-1200",
+  "nextPendingBatch": "A1-1201-1300"
 }
