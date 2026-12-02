@@ -18,47 +18,6 @@
   "C9": [],
   "D1": [
     [
-      1411,
-      "ambiguous OCR (parenthesis)"
-    ],
-    [
-      1412,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      1414,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
-      1416,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
-      1418,
-      "ambiguous OCR (parenthesis)"
-    ],
-    [
-      1427,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      1429,
-      "unreadable",
-      "Check OCR or alternative senses"
-    ],
-    [
-      1459,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
-      1460,
-      "too short"
-    ],
-    [
-      1531,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
       2072,
       "ambiguous OCR (punctuation/digit)"
     ],
