@@ -32,7 +32,16 @@ def asset(n,box,alt,option=None):
     assert 0<=x0<x1<=im.width and 0<=y0<y1<=im.height,(n,im.size,box)
     assert (x1-x0,y1-y0)!=im.size
     name=f"figure-{n}"+(f"-option-{option}" if option else "")+".png"
-    path=out/name;im.crop(box).save(path,format="PNG",optimize=True)
+    path=out/name
+    if n==13 and option is None:
+        # The two original figures straddle a question sentence, already rendered as native text.
+        # Copy only the two scientific panels at their exact source offsets onto the crop canvas.
+        crop=Image.new("RGB",(x1-x0,y1-y0),"white")
+        for top,bottom in [(y0,370),(435,y1)]:
+            crop.paste(im.crop((x0,top,x1,bottom)),(0,top-y0))
+    else:
+        crop=im.crop(box)
+    crop.save(path,format="PNG",optimize=True)
     return dict(kind="original-crop",page=page,box=box,sourceSize=list(im.size),file="original-figures/"+name,blobSha=gitsha(path.read_bytes()),alt=alt)
 # Official NTA final key, 11 September 2024, page 5, 26 July first shift.
 key_columns=[
@@ -58,6 +67,6 @@ for i,q in enumerate(draft):
 assert len(rows)==145 and len(list(out.glob("*.png")))==36
 def jsonbytes(x):return (json.dumps(x,ensure_ascii=False,indent=2)+"\n").encode()
 data=jsonbytes(rows);(base/"native-questions.json").write_bytes(data)
-manifest=dict(format="native-v2",reviewStatus="approved",figurePolicy="original-crops-only",nativeBlobSha=gitsha(data),source="User-supplied June 2024 Shift 1, 26 July 2024; original English question order and IDs. Source PDF checksum verified. Figure-only original artwork; Q107 and Q140 use matching legible English-labelled figures from the bilingual counterpart, Q117 figure from preceding source page. Original option IDs absent; local option identifiers preserve printed order. Targeted editorial proofreading, not a second independent full audit.",keySource="https://www.nta.ac.in/Download/Notice/Notice_20240911185103.pdf#page=5",answerKeyType="official-source-copy",answerKey={r["id"]:[r["options"][j-1] for j in key[r["id"]]] for r in rows},answerNotes={"703630":"NTA final answer key dated 11 September 2024 accepts option 1 or option 2."})
+manifest=dict(format="native-v2",reviewStatus="approved",figurePolicy="original-crops-only",nativeBlobSha=gitsha(data),source="User-supplied June 2024 Shift 1, 26 July 2024; original English question order and IDs. Source PDF checksum verified. Figure-only original artwork; Q107 and Q140 use matching legible English-labelled figures from the bilingual counterpart, Q117 figure from preceding source page. Q13 joins the two original figure panels without the intervening sentence. Original option IDs absent; local option identifiers preserve printed order. Targeted editorial proofreading, not a second independent full audit.",keySource="https://www.nta.ac.in/Download/Notice/Notice_20240911185103.pdf#page=5",answerKeyType="official-source-copy",answerKey={r["id"]:[r["options"][j-1] for j in key[r["id"]]] for r in rows},answerNotes={"703630":"NTA final answer key dated 11 September 2024 accepts option 1 or option 2."})
 (base/"manifest.json").write_bytes(jsonbytes(manifest))
 print("Native questions",len(rows),"options",sum(len(r["optionText"]) for r in rows),"original figure assets",len(list(out.glob("*.png"))),"official key entries",len(key))
