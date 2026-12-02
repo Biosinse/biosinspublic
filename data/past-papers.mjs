@@ -64,12 +64,20 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
  const folder=new URL('./papers/'+meta.folder+'/',import.meta.url);
  let manifest;
  try{manifest=JSON.parse(readFileSync(new URL('manifest.json',folder),'utf8'));}catch(err){if(err.code==='ENOENT')continue;throw err;}
- if(manifest.format!=='native-v1'||manifest.reviewStatus!=='approved'||manifest.figurePolicy!=='original-crops-only')continue;
- if(!Number.isInteger(manifest.chunks)||manifest.chunks<1||manifest.chunks>1000||!/^[a-f0-9]{64}$/.test(manifest.sha256)||typeof manifest.source!=='string'||!manifest.source.trim())throw Error('Invalid 2025 paper manifest: '+meta.cycle);
- const data=Buffer.from(Array.from({length:manifest.chunks},(_,i)=>readFileSync(new URL('chunk-'+String(i+1).padStart(2,'0')+'.txt',folder),'utf8')).join(''),'base64');
- if(createHash('sha256').update(data).digest('hex')!==manifest.sha256)throw Error('2025 source integrity mismatch: '+meta.cycle);
+ if(!['native-v1','native-v2'].includes(manifest.format)||manifest.reviewStatus!=='approved'||manifest.figurePolicy!=='original-crops-only')continue;
+ if(typeof manifest.source!=='string'||!manifest.source.trim())throw Error('Missing original source: '+meta.folder);
+ const gitBlobSha=bytes=>createHash('sha1').update('blob '+bytes.length+'\\0').update(bytes).digest('hex');
+ let data;
+ if(manifest.format==='native-v2'){
+  data=readFileSync(new URL('native-questions.json',folder));
+  if(!/^[a-f0-9]{40}$/.test(manifest.nativeBlobSha)||gitBlobSha(data)!==manifest.nativeBlobSha)throw Error('Native question integrity mismatch: '+meta.folder);
+ }else{
+  if(!Number.isInteger(manifest.chunks)||manifest.chunks<1||manifest.chunks>1000||!/^[a-f0-9]{64}$/.test(manifest.sha256))throw Error('Invalid native chunk manifest: '+meta.folder);
+  data=Buffer.from(Array.from({length:manifest.chunks},(_,i)=>readFileSync(new URL('chunk-'+String(i+1).padStart(2,'0')+'.txt',folder),'utf8')).join(''),'base64');
+  if(createHash('sha256').update(data).digest('hex')!==manifest.sha256)throw Error('Source integrity mismatch: '+meta.folder);
+ }
  const rows=JSON.parse(data.toString('utf8'));
- if(!Array.isArray(rows)||rows.length!==145)throw Error('Incomplete 2025 paper: '+meta.cycle);
+ if(!Array.isArray(rows)||rows.length!==145)throw Error('Incomplete native paper: '+meta.folder);
  const assetPrefix='/assets/papers/'+meta.folder+'/';
  // Native-only imports: every stem and option is selectable. Only reviewed original figure crops are accepted.
  const pendingAssets=[];
@@ -84,14 +92,20 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
   const crop=(f,suffix)=>{
    if(!f||f.kind!=='original-crop'||typeof f.alt!=='string'||!f.alt.trim()||!Number.isInteger(f.page)||f.page<1||!Array.isArray(f.box)||f.box.length!==4||f.box.some(v=>!Number.isFinite(v)||v<0)||f.box[2]<=f.box[0]||f.box[3]<=f.box[1]||!Array.isArray(f.sourceSize)||f.sourceSize.length!==2||f.sourceSize.some(v=>!Number.isFinite(v)||v<=0)||f.box[2]>f.sourceSize[0]||f.box[3]>f.sourceSize[1])throw Error('Missing reviewed source crop metadata: '+n+suffix);
    if(f.box[0]===0&&f.box[1]===0&&f.box[2]===f.sourceSize[0]&&f.box[3]===f.sourceSize[1])throw Error('Whole source image prohibited: '+n+suffix);
-   const bytes=Buffer.from(f.png??'','base64');
+   let bytes;
+   if(manifest.format==='native-v2'){
+    if(f.file!=='original-figures/figure-'+n+suffix+'.png'||!/^[a-f0-9]{40}$/.test(f.blobSha))throw Error('Unsafe figure file reference: '+n+suffix);
+    bytes=readFileSync(new URL(f.file,folder));
+    if(gitBlobSha(bytes)!==f.blobSha)throw Error('Original figure integrity mismatch: '+n+suffix);
+   }else bytes=Buffer.from(f.png??'','base64');
    if(bytes.length<33||!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||bytes.toString('ascii',12,16)!=='IHDR')throw Error('Invalid figure PNG: '+n+suffix);
    const width=bytes.readUInt32BE(16),height=bytes.readUInt32BE(20);
-   if(!width||!height||width>10000||height>10000)throw Error('Invalid figure dimensions: '+n+suffix);
+   if(!width||!height||width>10000||height>10000||width!==f.box[2]-f.box[0]||height!==f.box[3]-f.box[1])throw Error('Invalid figure dimensions: '+n+suffix);
    const image=assetPrefix+'figure-'+n+suffix+'.png';pendingAssets.push({path:image,bytes});return {image,width,height,figureAlt:f.alt};
   };
-  const q={n,id,part,options,stem,optionText,...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
+  const q={n,id,part,options,stem,optionText,...(row.optionIdStatus?{optionIdStatus:row.optionIdStatus}:{}),...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
   if(figure)Object.assign(q,crop(figure,''));
+  if(stem.includes('[[figure]]')&&!figure)throw Error('Unresolved figure marker: '+n);
   if(optionFigures!=null){
    if(!Array.isArray(optionFigures)||optionFigures.length!==4||!optionFigures.some(Boolean))throw Error('Invalid graphical option set: '+n);
    q.optionFigures=optionFigures.map((f,i)=>f?crop(f,'-option-'+(i+1)):null);
