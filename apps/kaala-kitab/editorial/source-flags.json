@@ -20,59 +20,6 @@
   "D2": [],
   "D3": [
     [
-      101,
-      "ambiguous OCR (punctuation/digit)"
-    ],
-    [
-      105,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      107,
-      "ambiguous OCR (q without u)"
-    ],
-    [
-      111,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      175,
-      "unreadable",
-      "Check OCR or alternative senses"
-    ],
-    [
-      176,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      178,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      180,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
-      183,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      186,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      188,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
-      239,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      280,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
       305,
       "ambiguous OCR (two tokens merged)"
     ],
