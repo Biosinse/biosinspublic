@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 4627,
-  "pendingEntries": 15762,
-  "correctedEntries": 3634,
-  "reconstructedQuestions": 4231,
+  "completedEntries": 5127,
+  "pendingEntries": 15262,
+  "correctedEntries": 4131,
+  "reconstructedQuestions": 4728,
   "preservedEntries": 172,
   "repairedEntries": 123,
-  "verifiedDistractors": 13578,
+  "verifiedDistractors": 15069,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 10533,
+  "authoredDistractors": 12024,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 101,
-  "legacyExcludedPendingReview": 1013,
+  "quarantinedEntries": 104,
+  "legacyExcludedPendingReview": 999,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -104,14 +104,14 @@
     {
       "id": "B3-EXAM",
       "total": 626,
-      "completed": 120,
-      "quarantined": 2,
-      "pending": 506,
-      "percentage": 19.17,
+      "completed": 620,
+      "quarantined": 5,
+      "pending": 6,
+      "percentage": 99.04,
       "reused": 0,
-      "eligibleSourceRows": 610,
-      "uniqueFullScopeQuestions": 598,
-      "automatedFlags": 21
+      "eligibleSourceRows": 621,
+      "uniqueFullScopeQuestions": 621,
+      "automatedFlags": 0
     },
     {
       "id": "B3-PRACTICE",
@@ -891,48 +891,48 @@
       "id": "B3-EXAM-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "partial",
-      "completed": 20,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": "3500123401bd7c451219f64da9e107b351f2152a"
     },
     {
       "id": "B3-EXAM-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "B3-EXAM-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "B3-EXAM-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "B3-EXAM-0501-0600",
       "from": 501,
       "to": 600,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "B3-EXAM-0601-0626",
       "from": 601,
       "to": 626,
-      "status": "pending",
-      "completed": 0,
+      "status": "partial",
+      "completed": 20,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "B3-EXAM-0001-0100",
-  "nextPendingBatch": "B3-EXAM-0101-0200"
+  "lastCompletedCheckpoint": "B3-EXAM-0501-0600",
+  "nextPendingBatch": "B3-EXAM-0601-0626"
 }
