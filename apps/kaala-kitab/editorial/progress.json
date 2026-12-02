@@ -2261,7 +2261,7 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "bd2b51004d83a77356b2de6637a137da5146513f"
     },
     {
       "id": "G-0301-0309",
@@ -2269,7 +2269,7 @@
       "to": 309,
       "status": "validated",
       "completed": 9,
-      "contentCommit": null
+      "contentCommit": "bd2b51004d83a77356b2de6637a137da5146513f"
     }
   ],
   "lastCompletedCheckpoint": "G-0301-0309",
