@@ -3,18 +3,18 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 11999,
-  "pendingEntries": 8390,
-  "correctedEntries": 10455,
-  "reconstructedQuestions": 10701,
+  "completedEntries": 12299,
+  "pendingEntries": 8090,
+  "correctedEntries": 10751,
+  "reconstructedQuestions": 10997,
   "preservedEntries": 337,
   "repairedEntries": 474,
-  "verifiedDistractors": 34536,
+  "verifiedDistractors": 35424,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 29943,
+  "authoredDistractors": 30831,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 487,
+  "quarantinedEntries": 491,
   "legacyExcludedPendingReview": 415,
   "workstreams": {
     "editorialReconstruction": "in_progress",
@@ -236,13 +236,13 @@
     {
       "id": "D1",
       "total": 3749,
-      "completed": 1700,
-      "quarantined": 30,
-      "pending": 2049,
-      "percentage": 45.35,
+      "completed": 2000,
+      "quarantined": 34,
+      "pending": 1749,
+      "percentage": 53.35,
       "reused": 0,
-      "eligibleSourceRows": 3671,
-      "uniqueFullScopeQuestions": 3671,
+      "eligibleSourceRows": 3667,
+      "uniqueFullScopeQuestions": 3667,
       "automatedFlags": 48
     },
     {
@@ -1507,24 +1507,24 @@
       "id": "D1-1701-1800",
       "from": 1701,
       "to": 1800,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "D1-1801-1900",
       "from": 1801,
       "to": 1900,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "D1-1901-2000",
       "from": 1901,
       "to": 2000,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "D1-1601-1700",
-  "nextPendingBatch": "D1-1701-1800"
+  "lastCompletedCheckpoint": "D1-1901-2000",
+  "nextPendingBatch": "D1-2001-2100"
 }
