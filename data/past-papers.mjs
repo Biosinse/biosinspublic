@@ -35,10 +35,18 @@ for(const meta of csir2025Sources){
  const rows=JSON.parse(data.toString('utf8'));
  if(!Array.isArray(rows)||rows.length!==145)throw Error('Incomplete 2025 paper: '+meta.cycle);
  const assetPrefix='/assets/papers/csir-2025-'+meta.cycle+'/';
- const questions=rows.map(({n,id,part,options,width,height,image})=>{
-  const asset=assetPrefix+String(n).padStart(3,'0')+'.jpg',bytes=Buffer.from(image,'base64');
-  if(bytes[0]!==255||bytes[1]!==216||!Number.isInteger(width)||width<1||!Number.isInteger(height)||height<1||typeof id!=='string'||!id||!Array.isArray(options)||options.some(o=>typeof o!=='string'||!o))throw Error('Invalid question artwork or ID: '+meta.cycle+' '+n);
-  extraAssets.push({path:asset,bytes});return {n,id,part,options,width,height,image:asset};
+ const questions=rows.map(({n,id,part,options,stem,optionText,explanation,width,height,image,figureAlt})=>{
+  const native=typeof stem==='string'&&stem.trim()&&Array.isArray(optionText)&&optionText.length===4&&optionText.every(o=>typeof o==='string'&&o.trim());
+  if(typeof id!=='string'||!id||!Array.isArray(options)||options.some(o=>typeof o!=='string'||!o)||!native)throw Error('Invalid native question text or ID: '+meta.cycle+' '+n);
+  const q={n,id,part,options,stem,optionText};
+  if(typeof explanation==='string'&&explanation.trim())q.explanation=explanation;
+  // Only standalone figures, never full question screenshots, in the native format.
+  if(image!=null){
+   const asset=assetPrefix+String(n).padStart(3,'0')+'.jpg',bytes=Buffer.from(image,'base64');
+   if(bytes[0]!==255||bytes[1]!==216||!Number.isInteger(width)||width<1||!Number.isInteger(height)||height<1||typeof figureAlt!=='string'||!figureAlt.trim())throw Error('Invalid standalone figure: '+meta.cycle+' '+n);
+   extraAssets.push({path:asset,bytes});Object.assign(q,{image:asset,width,height,figureAlt});
+  }
+  return q;
  });
  const paper={id:'csir-life-sciences-2025-'+meta.cycle+'-shift-1',exam:csir2026.exam,subject:csir2026.subject,year:2025,session:meta.session,date:meta.date,shift:'Shift 1 · 9 AM–12 PM',duration:180,maxMarks:200,source:manifest.source,keySource:meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,questions};
  validatePaper(paper);
