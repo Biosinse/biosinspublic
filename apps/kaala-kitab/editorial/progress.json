@@ -488,7 +488,7 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "ed8e843a8b3e56325ea25a5758d21a35603d9a04"
     },
     {
       "id": "A1-0301-0400",
@@ -496,7 +496,7 @@
       "to": 400,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "d15fb81374970063722d5811fcc4113540d6741c"
     },
     {
       "id": "A1-0401-0500",
