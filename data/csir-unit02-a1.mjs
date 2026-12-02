@@ -236,13 +236,6 @@ export const cellWallTables = [
   },
   {
     "title": "Peptidoglycan chemistry and cross-linking",
-    "figure": [
-      "Mureine.svg",
-      "Mouagip",
-      "public domain",
-      "https://creativecommons.org/publicdomain/mark/1.0/",
-      "Alternating NAG and NAM glycan chains; peptide stems attach to NAM and crosslink adjacent chains."
-    ],
     "headers": [
       "Component or reaction",
       "Molecular detail",
@@ -252,57 +245,57 @@ export const cellWallTables = [
     "rows": [
       [
         "Glycan backbone",
-        "Alternating N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM)",
-        "Provides extended carbohydrate chains",
-        "β(1→4) linkage, not α(1→4)."
+        "N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM) alternate along each chain.",
+        "β(1→4) bonds join adjacent sugars into long glycan strands.",
+        "The backbone consists of carbohydrates linked by glycosidic bonds, not peptides linked by amide bonds."
       ],
       [
         "Peptide attachment",
-        "Stem peptide attached to lactyl group of NAM",
-        "Creates crosslinkable side chains",
-        "Not attached to NAG."
+        "Each stem attaches through the lactyl side group of a NAM residue.",
+        "The lactyl group provides a point of attachment between the backbone and each peptide stem.",
+        "In the standard repeating unit, NAM carries the stem; its neighboring NAG does not."
       ],
       [
         "Typical stem",
-        "L-Ala–D-Glu–meso-DAP or L-Lys–D-Ala–D-Ala",
-        "Nonstandard D-amino acids and variable third residue",
-        "D-Ala is not evidence of ordinary ribosomal protein synthesis."
+        "A common precursor runs L-Ala, D-Glu, meso-DAP or L-Lys, then D-Ala–D-Ala.",
+        "Position 3 differs among wall types, and several residues have D stereochemistry.",
+        "The precursor is a pentapeptide. Mature stems may be shorter after wall assembly."
       ],
       [
-        "Direct crosslink",
-        "Common 4→3 bond between donor D-Ala and acceptor meso-DAP",
-        "Links adjacent glycan chains",
-        "Many Gram-negative species use direct crosslinks; not universal."
+        "Direct 4→3 cross-link",
+        "A donor D-Ala at position 4 can link directly to meso-DAP at position 3 on a neighboring stem.",
+        "The covalent bond ties adjacent glycan strands together through their attached peptides.",
+        "The numbers refer to amino-acid positions within separate stems, not to carbon positions within the sugars."
       ],
       [
         "Interpeptide bridge",
-        "S. aureus commonly uses pentaglycine bridge on L-Lys",
-        "Indirect crosslink",
-        "Not all Gram-positive bacteria use pentaglycine."
+        "Some walls place a short peptide bridge between the donor and acceptor stems.",
+        "A pentaglycine bridge is a well-known example attached through the acceptor’s L-Lys side chain.",
+        "A bridge gives an indirect connection. Not all Gram-positive walls use the same bridge, and some use none."
       ],
       [
         "D,D-transpeptidation",
-        "PBP cleaves terminal D-Ala and joins donor stem to acceptor",
-        "Net release of one D-Ala",
-        "Different from glycan polymerization."
+        "A D,D-transpeptidase can link donor position 4 to acceptor position 3 after removing terminal D-Ala at position 5.",
+        "The finished cross-link retains the fourth donor residue, not the fifth.",
+        "Transpeptidation forms the interstem peptide bond. Glycan polymerization extends the carbohydrate backbone instead."
       ],
       [
         "L,D-transpeptidation",
-        "Forms alternative 3→3 crosslinks in some bacteria",
-        "Can contribute to distinct wall properties",
-        "Not all crosslinking relies on D,D-PBPs."
+        "Some bacteria also use L,D-transpeptidases to make 3→3 cross-links between stems.",
+        "A 3→3 link connects third residues rather than using the fourth donor residue.",
+        "Both pathways link peptide stems; compare which donor position participates before choosing an answer."
       ],
       [
         "Lysozyme",
-        "Hydrolyzes β(1→4) glycosidic link between NAM and NAG",
-        "Weakens glycan backbone",
-        "Does not directly hydrolyze peptide crosslinks."
+        "Lysozyme hydrolyzes a β(1→4) bond in the peptidoglycan sugar backbone between NAM and NAG.",
+        "Breaking glycan strands reduces the continuity and mechanical integrity of the wall.",
+        "Lysozyme targets a glycosidic bond; it does not directly cut the peptide cross-links."
       ],
       [
         "Autolysins",
-        "Endogenous wall hydrolases cut selected bonds",
-        "Remodel wall during elongation and septation",
-        "Growth requires both synthesis and controlled hydrolysis."
+        "Bacterial wall hydrolases cleave selected glycan or peptide bonds, depending on enzyme specificity.",
+        "Controlled cleavage permits wall remodeling during elongation, division and separation of daughter cells.",
+        "Wall growth needs both synthesis and regulated cleavage. Autolysins are not the enzymes that form new cross-links."
       ]
     ],
     "pyq": [
@@ -312,24 +305,16 @@ export const cellWallTables = [
         "csir-2019-december-main"
       ]
     ],
-    "takeaway": "Glycosyltransferases extend glycan chains; transpeptidases join peptide stems; hydrolases remodel existing wall.",
-    "publishedFigures": [
-      {
-        "file": "Peptidoglycan en.svg",
-        "author": "Yikrazuul",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "caption": "Chemical structure of alternating GlcNAc and MurNAc residues with peptide substituents. Follow the β(1→4) backbone and the peptide linkage to MurNAc.",
-        "source": "https://commons.wikimedia.org/wiki/File:Peptidoglycan_en.svg"
-      },
-      {
-        "file": "Peptidoglycan-simple.png",
-        "author": "Bradleyhintze",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "caption": "A simplified spatial model of the peptidoglycan mesh; use the chemical structure above for residue-level detail.",
-        "source": "https://commons.wikimedia.org/wiki/File:Peptidoglycan-simple.png"
-      }
+    "takeaway": "Follow the bond. Glycosyltransferases extend the glycan backbone, transpeptidases join peptide stems, and wall hydrolases cleave specific existing bonds.",
+    "reading": [
+      [
+        "Peptidoglycan structure and cell-wall components",
+        "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells"
+      ],
+      [
+        "Gram-positive wall architecture and peptide bridges (NMR review)",
+        "https://pubmed.ncbi.nlm.nih.gov/24915020/"
+      ]
     ]
   },
   {
