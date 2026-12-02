@@ -3,14 +3,14 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 600,
-  "pendingEntries": 19789,
-  "correctedEntries": 591,
-  "reconstructedQuestions": 591,
-  "verifiedDistractors": 1773,
+  "completedEntries": 800,
+  "pendingEntries": 19589,
+  "correctedEntries": 786,
+  "reconstructedQuestions": 786,
+  "verifiedDistractors": 2358,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 9,
-  "legacyExcludedPendingReview": 1115,
+  "quarantinedEntries": 14,
+  "legacyExcludedPendingReview": 1111,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -27,13 +27,13 @@
     {
       "id": "A1",
       "total": 1638,
-      "completed": 600,
-      "quarantined": 9,
-      "pending": 1038,
-      "percentage": 36.63,
-      "eligibleSourceRows": 1625,
-      "uniqueFullScopeQuestions": 1625,
-      "automatedFlags": 35
+      "completed": 800,
+      "quarantined": 14,
+      "pending": 838,
+      "percentage": 48.84,
+      "eligibleSourceRows": 1624,
+      "uniqueFullScopeQuestions": 1624,
+      "automatedFlags": 22
     },
     {
       "id": "A2",
@@ -512,22 +512,22 @@
       "to": 600,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "4392923b2850237c26cfc87b80328b6d0a5ab5e7"
     },
     {
       "id": "A1-0601-0700",
       "from": 601,
       "to": 700,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A1-0701-0800",
       "from": 701,
       "to": 800,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2227,6 +2227,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "A1-0501-0600",
-  "nextPendingBatch": "A1-0601-0700"
+  "lastCompletedCheckpoint": "A1-0701-0800",
+  "nextPendingBatch": "A1-0801-0900"
 }
