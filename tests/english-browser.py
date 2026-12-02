@@ -59,24 +59,29 @@ def lifecycle(browser, width, height):
     assert page.locator(".topic-icon svg").count() > 0
     assert page.locator(".builder-art svg").get_attribute("aria-hidden") == "true"
     page.locator('[data-toggle-cfg="A1"]').click()
-    alphabet=page.get_by_label("Alphabet practice")
+    alphabet=page.get_by_role("group",name="Choose starting letters")
     page.locator('[data-letter="A"]').click()
-    expect(alphabet).to_have_value("A")
     expect(page.locator('[data-letter="A"]')).to_have_attribute("aria-pressed","true")
     expect(page.locator('#letterSelection')).to_have_text("Letter A")
     page.locator('[data-range="1,100"]').click()
     choose(page,"countMode","all")
     a_count=int(page.locator(".summary-metrics dd").first.inner_text())
     assert 0 < a_count <= 100
-    alphabet.select_option("Z")
+    page.locator('[data-letter="Z"]').click()
+    expect(page.locator('[data-letter="A"]')).to_have_attribute("aria-pressed","true")
+    expect(page.locator('[data-letter="Z"]')).to_have_attribute("aria-pressed","true")
+    expect(page.locator('#letterSelection')).to_have_text("Letters A, Z")
+    assert int(page.locator(".summary-metrics dd").first.inner_text()) == a_count
+    page.locator('[data-letter="A"]').click()
     expect(page.locator('[data-letter="Z"]')).to_have_attribute("aria-pressed","true")
     expect(page.locator('[data-letter="A"]')).to_have_attribute("aria-pressed","false")
     expect(page.locator("#startBtn")).to_be_disabled()
     choose(page,"mode","original")
     expect(alphabet).to_have_count(0)
     choose(page,"mode","drills")
-    expect(alphabet).to_have_value("Z")
-    alphabet.select_option("")
+    expect(page.locator('[data-letter="Z"]')).to_have_attribute("aria-pressed","true")
+    page.locator('[data-letter=""]').click()
+    expect(page.locator('#letterSelection')).to_have_text("A–Z")
     page.locator('[data-range="301,500"]').click()
     choose(page,"countMode","all")
     # Two quarantined source positions (468 and 485) fall in this inclusive range.
@@ -118,7 +123,9 @@ def lifecycle(browser, width, height):
     page.locator("#clearSelBtn").click()
     page.locator("#leafSearch").fill("B1")
     page.locator('[data-leaf-check="B1"]').check()
-    page.get_by_label("Alphabet practice").select_option("B")
+    page.locator('[data-letter="B"]').click()
+    page.locator('[data-letter="C"]').click()
+    expect(page.locator('#letterSelection')).to_have_text("Letters B, C")
     choose(page,"countMode","preset-10")
     page.once("dialog",lambda dialog:dialog.dismiss())
     page.locator("#startBtn").click()
@@ -148,16 +155,16 @@ def lifecycle(browser, width, height):
         page.locator("#dlBtn").click()
     saved = json.loads(Path(dl.value.path()).read_text())
     assert len(saved["questions"])==1 and saved["retryOf"]
-    assert saved["scope"]["initialLetter"]=="B"
+    assert saved["scope"]["initialLetters"]==["B","C"]
     q=saved["questions"][0]
     assert q["leafId"]=="B1"
     source=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())
     row=next(leaf for leaf in source["leaves"] if leaf["id"]=="B1")["rows"][q["pos"]-1]
-    assert row[6].upper().startswith("B"), row
+    assert row[6].upper().startswith(("B","C")), row
 
     page.locator('a[data-nav="myresults"]').click()
     expect(page.locator('#myList a')).to_have_count(2)
-    expect(page.locator('#myList')).to_contain_text('Letter B')
+    expect(page.locator('#myList')).to_contain_text('Letters B, C')
     page.locator("#importBackupInput").set_input_files({"name":"result.json","mimeType":"application/json","buffer":json.dumps(saved).encode()})
     expect(page.locator("#myMsg")).to_contain_text("Already saved")
     page.locator('#myList a').first.click()

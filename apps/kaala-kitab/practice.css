@@ -203,16 +203,15 @@ thead {background:#f0f3eb}
 .range-fields input {font-variant-numeric:tabular-nums;font-size:1rem}
 .presets button {border-radius:999px;padding:.4rem .72rem}
 .alphabet-panel {border:1px solid var(--studio-border);border-radius:.85rem;padding:.85rem;margin:1.1rem 0;background:#f8faf6}
-.alphabet-heading {display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.alphabet-heading {display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .alphabet-heading h4 {font-size:.94rem;font-weight:650;margin:0}
-.letter-selection {font-size:.72rem;font-weight:650;color:var(--forest);background:var(--accent-soft);padding:.28rem .52rem;border-radius:999px;white-space:nowrap}
+.letter-selection {font-size:.72rem;font-weight:650;color:var(--forest);background:var(--accent-soft);padding:.28rem .52rem;border-radius:999px;max-width:100%;overflow-wrap:anywhere}
 .alphabet-panel p {margin:.4rem 0 .7rem;line-height:1.45}
 .alphabet-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:.35rem}
 .letter-key {min-height:44px;min-width:0;background:var(--surface);border:1px solid var(--studio-border);border-radius:.6rem;font-size:.89rem;font-weight:600;color:var(--forest);padding:.3rem;cursor:pointer}
 .letter-key[aria-pressed=true] {background:var(--forest);color:white;border-color:var(--forest)}
 .letter-key:hover:not([aria-pressed=true]) {background:var(--accent-soft)}
-.letter-jump {display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.75rem;font-size:.78rem}
-.letter-jump select {max-width:10rem;flex:1;min-height:44px}
+.letter-key:focus-visible {outline:2px solid var(--forest);outline-offset:2px}
 .segments {gap:.42rem}
 .segments span {border-radius:.65rem}
 #summaryCard {margin:0;background:#f8faf6}

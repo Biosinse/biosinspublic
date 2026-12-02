@@ -1,7 +1,7 @@
 "use strict";
 
 let BANK=null; try{BANK=JSON.parse(document.getElementById('embedded-bank').textContent);}catch(e){BANK={version:1,leaves:[]};}
-let state={bank:BANK, selected:new Set(['A1']), perLeaf:{}, initialLetter:'', mode:'drills', order:'shuffled', countMode:'preset-50', count:50, studiedOnly:false, current:null, resultsFilter:'all', resultsSub:null, sortKey:'leaf', sortDir:1};
+let state={bank:BANK, selected:new Set(['A1']), perLeaf:{}, initialLetters:[], mode:'drills', order:'shuffled', countMode:'preset-50', count:50, studiedOnly:false, current:null, resultsFilter:'all', resultsSub:null, sortKey:'leaf', sortDir:1};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function norm(s){return String(s==null?'':s).normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ');}
 function fmtDur(sec){sec=Math.max(0,Math.round(sec)); const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60; if(h>0) return h+' h '+String(m).padStart(2,'0')+' min '+String(s).padStart(2,'0')+' sec'; return m+' min '+String(s).padStart(2,'0')+' sec';}
@@ -130,6 +130,22 @@ function startsWithBookLetter(leaf,row,letter){
   const first=String(headword ?? '').normalize('NFKD').trimStart().match(/^[\p{P}\p{Z}]*([A-Za-z])/u);
   return first?.[1].toUpperCase()===letter;
 }
+function selectedLetters(scope){
+  const values=Array.isArray(scope?.initialLetters)?scope.initialLetters:[scope?.initialLetter];
+  return [...new Set(values.filter(v=>typeof v==='string'&&/^[A-Z]$/.test(v)))].sort();
+}
+function letterLabel(scope){
+  const letters=selectedLetters(scope);
+  return letters.length===0?'A–Z':letters.length===1?'Letter '+letters[0]:'Letters '+letters.join(', ');
+}
+function letterSuffix(scope){
+  return selectedLetters(scope).length?' · '+esc(letterLabel(scope)):'';
+}
+function toggleBookLetter(letter){
+  const letters=selectedLetters(state);
+  state.initialLetters=letter===''?[]:letters.includes(letter)?letters.filter(v=>v!==letter):[...letters,letter].sort();
+  if(state.initialLetters.length===26)state.initialLetters=[];
+}
 function filteredPool(leaf, mode){
   const cfg=perLeafCfg(leaf.id); const out=[];
   const isVocab=isVocabKind(leaf.kind);
@@ -142,7 +158,7 @@ function filteredPool(leaf, mode){
     const eligible = rowEligible(leaf,row);
     if(!eligible) continue;
     if(isVocab){
-      if(state.initialLetter && !startsWithBookLetter(leaf,row,state.initialLetter)) continue;
+      if(state.initialLetters.length && !state.initialLetters.some(letter=>startsWithBookLetter(leaf,row,letter))) continue;
       const serial=row[1], exam=row[2], panel=row[3], freq=row[9];
       if(cfg.minFreq!=null && cfg.minFreq!==''){
         const mf=Number(cfg.minFreq); if(freq==null || freq<mf) continue;
@@ -454,22 +470,18 @@ function renderConfig() {
   }
   el.innerHTML='<h3><span class="step-index">02</span> Test settings</h3>'+
     group('mode','Question source',[['drills','Vocabulary'],['original','Book practice sets']],state.mode)+
-    (state.mode==='drills' ? '<section class="alphabet-panel" aria-labelledby="alphabet-heading"><div class="alphabet-heading"><h4 id="alphabet-heading">Alphabet-wise practice</h4><span class="letter-selection" id="letterSelection">'+(state.initialLetter?'Letter '+esc(state.initialLetter):'A–Z')+'</span></div><p class="small muted">Limit the selected topics to words beginning with a letter.</p><div class="alphabet-grid" role="group" aria-label="Choose starting letter">'+
-      [['','All'],...Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ',letter=>[letter,letter])].map(([value,label])=>'<button type="button" class="letter-key" data-letter="'+value+'" aria-pressed="'+(value===state.initialLetter)+'">'+label+'</button>').join('')+
-      '</div><label class="custom-field letter-jump">Alphabet practice<select id="initialLetter"><option value="">All letters</option>'+
-      Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ',letter=>'<option value="'+letter+'" '+(letter===state.initialLetter?'selected':'')+'>'+letter+'</option>').join('')+
-      '</select></label></section>' : '')+
+    (state.mode==='drills' ? '<section class="alphabet-panel" aria-labelledby="alphabet-heading"><div class="alphabet-heading"><h4 id="alphabet-heading">Alphabet-wise practice</h4><span class="letter-selection" id="letterSelection">'+esc(letterLabel(state))+'</span></div><p class="small muted">Select one or more starting letters. Tap a selected letter to remove it, or All to reset.</p><div class="alphabet-grid" role="group" aria-label="Choose starting letters">'+
+      [['','All'],...Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ',letter=>[letter,letter])].map(([value,label])=>'<button type="button" class="letter-key" data-letter="'+value+'" aria-pressed="'+(value===''?!state.initialLetters.length:state.initialLetters.includes(value))+'">'+label+'</button>').join('')+
+      '</div></section>' : '')+
     group('countMode','Questions',[...[10,20,25,50,100,200].map(n=>['preset-'+n,n]),['all','All'],['custom','Custom']],state.countMode)+
     (state.countMode==='custom'?'<label class="custom-field">Number of questions<input id="customCount" type="number" inputmode="numeric" min="1" step="1" value="'+esc(state.count||'')+'"></label>':'')+
     group('order','Question order',[['source','Source order'],['shuffled','Random order']],state.order)+
     (state.mode==='drills'?'<details class="advanced"><summary>Answer options</summary><label><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'>Use only words from my selected range</label><p class="small muted">Narrow ranges can use typed recall.</p></details>':'');
   function selectLetter(letter) {
-    state.initialLetter=letter;
-    const dropdown=el.querySelector('#initialLetter');
-    if(dropdown)dropdown.value=letter;
-    el.querySelectorAll('[data-letter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.letter===letter)));
+    toggleBookLetter(letter);
+    el.querySelectorAll('[data-letter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.letter===''?!state.initialLetters.length:state.initialLetters.includes(button.dataset.letter))));
     const badge=el.querySelector('#letterSelection');
-    if(badge)badge.textContent=letter?'Letter '+letter:'A–Z';
+    if(badge)badge.textContent=letterLabel(state);
     for(const leaf of visibleLeaves()) updateLeafCount(leaf);
   }
   el.onclick=e=>{
@@ -480,8 +492,6 @@ function renderConfig() {
     const r=e.target;
     if(r.name==='mode'){
       selections[state.mode]=state.selected;state.mode=r.value;state.selected=selections[state.mode];renderTree();renderConfig();
-    }else if(r.id==='initialLetter'){
-      selectLetter(r.value);
     }else if(r.name==='order')state.order=r.value;
     else if(r.name==='countMode'){
       state.countMode=r.value;if(r.value.startsWith('preset-'))state.count=Number(r.value.slice(7));
@@ -496,12 +506,12 @@ function renderSummary(){
   const count=state.countMode==='all'?total:state.count;
   const valid=Number.isSafeInteger(count) && count>0 && count<=total;
   const selected=[...state.selected].map(id=>leafById(id)?.code).filter(Boolean);
-  const letter=state.mode==='drills' && state.initialLetter;
+  const letter=state.mode==='drills' && state.initialLetters.length ? letterLabel(state) : '';
   const mixed=valid && groups.length>1?allocationFor(count,groups).alloc:[];
   const single=state.selected.size===1?leafById([...state.selected][0]):null;
   const replay=state.mode==='original' && single && perLeafCfg(single.id).set!=='ALL' && total>0;
-  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No '+letter+' entries match your selected topics and range.':'No eligible questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
-  el.innerHTML=`<h3><span class="step-index">03</span> Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · Letter '+esc(letter):''}</p>
+  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No eligible questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
+  el.innerHTML=`<h3><span class="step-index">03</span> Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · '+esc(letter):''}</p>
     <dl class="summary-metrics"><div><dt>Available</dt><dd>${total.toLocaleString('en-IN')}</dd></div>
     <div><dt>Questions</dt><dd>${valid?count:'—'}</dd></div><div><dt>Duration</dt><dd>${valid?fmtClock(count*20):'—'}</dd></div></dl>
     ${mixed.length?`<details class="advanced"><summary>Question distribution</summary><ul>${mixed.map(a=>'<li>'+esc(a.leaf.code)+' · '+a.take+' of '+a.count+'</li>').join('')}</ul></details>`:''}
@@ -544,7 +554,7 @@ async function startTest(isReplay){
   if(built.questions.length!==built.requested){alert('The requested question count could not be generated. Adjust the range or count.');return;}
   if(!await allowNewAttempt())return;
   const now=new Date(); const durationSec=built.questions.length*20;
-  const att={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:state.mode, order:isReplay?'source':state.order, studiedOnly:state.studiedOnly, scope:{initialLetter:state.mode==='drills'?state.initialLetter:'',leafIds:[...state.selected], perLeaf:JSON.parse(JSON.stringify(state.perLeaf)), requested:built.requested, capacity:built.total, allocation:built.allocation.map(a=>({leafId:a.leaf.id, count:a.count, take:a.take}))}, seed:built.seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:built.questions, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:null };
+  const att={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:state.mode, order:isReplay?'source':state.order, studiedOnly:state.studiedOnly, scope:{initialLetters:state.mode==='drills'?[...state.initialLetters]:[],initialLetter:state.mode==='drills'&&state.initialLetters.length===1?state.initialLetters[0]:'',leafIds:[...state.selected], perLeaf:JSON.parse(JSON.stringify(state.perLeaf)), requested:built.requested, capacity:built.total, allocation:built.allocation.map(a=>({leafId:a.leaf.id, count:a.count, take:a.take}))}, seed:built.seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:built.questions, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:null };
   for(const q of built.questions) att.answers[q.qid]={selected:null, text:'', marked:false, activeMs:0, visited:false};
   await beginAttempt(att);
   }finally{attemptAction=false;}
@@ -704,7 +714,7 @@ async function renderResults(id){
   const s=scoreAttempt(att);
   const fmtPct=v=>v==null?' \u2014 ':v.toFixed(1)+'%';
   const fmtSec=v=>v==null?' \u2014 ':v.toFixed(1)+' sec';
-  el.innerHTML='<h2>Test analysis</h2><p class="muted">'+new Date(att.submittedAt||att.createdAt).toLocaleString()+' \u2022 '+esc(att.mode)+(att.scope.initialLetter?' · Letter '+esc(att.scope.initialLetter):'')+' \u2022 '+att.questions.length+' questions · '+(att.saved===false?'Not saved — download a backup':'Saved on this device')+'</p>'+
+  el.innerHTML='<h2>Test analysis</h2><p class="muted">'+new Date(att.submittedAt||att.createdAt).toLocaleString()+' \u2022 '+esc(att.mode)+letterSuffix(att.scope)+' \u2022 '+att.questions.length+' questions · '+(att.saved===false?'Not saved — download a backup':'Saved on this device')+'</p>'+
   '<div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div><div class="muted">Penalty: '+(s.wrong*0.5).toFixed(1)+' marks</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div><div class="muted">Attempted '+s.attempted+' of '+s.total+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+fmtPct(s.accuracy)+'</div><div class="muted">n = '+s.attempted+' attempted</div></div><div class="card"><div class="muted">Attempt rate</div><div class="big">'+fmtPct(s.coverage)+'</div><div class="muted">Total elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+fmtSec(s.avgActive)+'</div></div></div>'+
   '<div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print"><button class="btn" id="printBtn" type="button">Print / Save as PDF</button><button class="btn secondary" id="dlBtn" type="button">Download backup (JSON)</button><button class="btn secondary" id="retryWrongBtn" type="button">Retry mistakes ('+s.wrong+')</button><button class="btn secondary" id="retrySkipBtn" type="button">Retry skipped ('+s.skipped+')</button><a class="btn secondary" href="#/builder">New mock</a><a class="btn secondary" href="#/myresults">Test history</a></div>'+
   '<div id="chartsWrap"></div><div id="subTableWrap"></div><div id="reviewWrap"></div>';
@@ -738,7 +748,7 @@ async function renderHistoryChart(){
   const el=document.getElementById('historyChart'); if(!el) return;
   const arr=await loadAttempts(); const subs=arr.filter(a=>a.status==='submitted').sort((a,b)=>new Date(a.createdAt)-new Date(b.createdAt));
   if(!subs.length){ el.innerHTML='<p class="muted">No saved attempts yet. Finish a test to see history here.</p>'; return; }
-  el.innerHTML='<p class="muted">Scoring +2 / \u22120.5 / 0 \u2022 '+subs.length+' attempt(s). Score (blue or red) and accuracy (gold). Score bars use a signed scale.</p>'+subs.map((a,i)=>{ const ss=scoreAttempt(a); const scorePct=a.questions.length? ss.score/ss.max*100:0; const acc=ss.accuracy==null?0:ss.accuracy; return '<div style="margin:8px 0"><div class="small">'+(i+1)+'. '+new Date(a.createdAt).toLocaleDateString()+' \u2022 '+esc(a.mode)+(a.scope.initialLetter?' · Letter '+esc(a.scope.initialLetter):'')+' \u2022 '+a.questions.length+' Q \u2022 Score '+ss.score.toFixed(1)+' / '+ss.max+'</div><div class="negative-track"><i style="left:'+(scorePct<0?20+scorePct*.8:20)+'%;width:'+Math.abs(scorePct)*.8+'%;background:'+(scorePct<0?'#c84b4b':'var(--accent)')+'"></i></div><div class="bar" style="margin-top:3px"><div style="width:'+acc+'%;background:#f59e0b"></div></div><div class="muted small">Score '+scorePct.toFixed(1)+'% \u2022 Accuracy '+(ss.accuracy==null?' \u2014 ':ss.accuracy.toFixed(1)+'%')+'</div></div>'; }).join('');
+  el.innerHTML='<p class="muted">Scoring +2 / \u22120.5 / 0 \u2022 '+subs.length+' attempt(s). Score (blue or red) and accuracy (gold). Score bars use a signed scale.</p>'+subs.map((a,i)=>{ const ss=scoreAttempt(a); const scorePct=a.questions.length? ss.score/ss.max*100:0; const acc=ss.accuracy==null?0:ss.accuracy; return '<div style="margin:8px 0"><div class="small">'+(i+1)+'. '+new Date(a.createdAt).toLocaleDateString()+' \u2022 '+esc(a.mode)+letterSuffix(a.scope)+' \u2022 '+a.questions.length+' Q \u2022 Score '+ss.score.toFixed(1)+' / '+ss.max+'</div><div class="negative-track"><i style="left:'+(scorePct<0?20+scorePct*.8:20)+'%;width:'+Math.abs(scorePct)*.8+'%;background:'+(scorePct<0?'#c84b4b':'var(--accent)')+'"></i></div><div class="bar" style="margin-top:3px"><div style="width:'+acc+'%;background:#f59e0b"></div></div><div class="muted small">Score '+scorePct.toFixed(1)+'% \u2022 Accuracy '+(ss.accuracy==null?' \u2014 ':ss.accuracy.toFixed(1)+'%')+'</div></div>'; }).join('');
 }
 function renderSubTable(att,s){
   const wrap=document.getElementById('subTableWrap'); if(!wrap) return;
@@ -791,7 +801,7 @@ async function retryAttempt(att, kind, selection){
   const seed=(Date.now()%2147483647)+7; const rand=mulberry(seed);
   const newQs=qs.map((q,i)=>{ const nq=JSON.parse(JSON.stringify(q)); nq.qid='q'+(i+1); if(nq.type==='mcq' && att.mode==='drills'){ nq.options=shuffleArr(nq.options, rand); nq.correctIndex=nq.options.findIndex(o=>norm(o)===norm(nq.answerText)); } return nq; });
   const now=new Date(); const durationSec=newQs.length*20;
-  const natt={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:att.mode, order:att.order, studiedOnly:att.studiedOnly, scope:{initialLetter:att.scope.initialLetter??'',leafIds:[...new Set(newQs.map(q=>q.leafId))], perLeaf:att.scope.perLeaf, requested:newQs.length, capacity:newQs.length, allocation:[]}, seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:newQs, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:att.id };
+  const natt={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:att.mode, order:att.order, studiedOnly:att.studiedOnly, scope:{initialLetters:selectedLetters(att.scope),initialLetter:selectedLetters(att.scope).length===1?selectedLetters(att.scope)[0]:'',leafIds:[...new Set(newQs.map(q=>q.leafId))], perLeaf:att.scope.perLeaf, requested:newQs.length, capacity:newQs.length, allocation:[]}, seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:newQs, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:att.id };
   for(const q of newQs) natt.answers[q.qid]={selected:null, text:'', marked:false, activeMs:0, visited:false};
   await beginAttempt(natt);
   }finally{attemptAction=false;}
@@ -804,7 +814,7 @@ async function renderMyResults(){
   document.getElementById('importBackupInput').addEventListener('change',async(e)=>{ const f=e.target.files[0]; if(!f) return; await importBackupFile(f); });
   const list=document.getElementById('myList');
   if(!subs.length){ list.innerHTML='<section class="history-empty card">'+studioArt.history+'<h3>Your progress starts here</h3><p>No saved results yet. Finish a mock test to see your scores and revision priorities.</p><a class="btn" href="#/builder">Create a mock test</a></section>'; return; }
-  list.innerHTML=subs.map(a=>{ const ss=scoreAttempt(a); return '<div class="card" style="margin:8px 0"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><strong>'+new Date(a.createdAt).toLocaleString()+'</strong><div class="muted small">'+esc(a.mode)+(a.scope.initialLetter?' · Letter '+esc(a.scope.initialLetter):'')+' \u2022 '+a.questions.length+' questions \u2022 Topics: '+esc(a.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</div></div><div>Score <strong>'+ss.score.toFixed(1)+' / '+ss.max+'</strong> \u2022 Accuracy '+(ss.accuracy==null?' \u2014 ':ss.accuracy.toFixed(1)+'%')+' \u2022 Coverage '+ss.coverage.toFixed(1)+'%</div></div><a class="btn secondary small" href="#/results/'+esc(a.id)+'">Open</a></div>'; }).join('');
+  list.innerHTML=subs.map(a=>{ const ss=scoreAttempt(a); return '<div class="card" style="margin:8px 0"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><strong>'+new Date(a.createdAt).toLocaleString()+'</strong><div class="muted small">'+esc(a.mode)+letterSuffix(a.scope)+' \u2022 '+a.questions.length+' questions \u2022 Topics: '+esc(a.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</div></div><div>Score <strong>'+ss.score.toFixed(1)+' / '+ss.max+'</strong> \u2022 Accuracy '+(ss.accuracy==null?' \u2014 ':ss.accuracy.toFixed(1)+'%')+' \u2022 Coverage '+ss.coverage.toFixed(1)+'%</div></div><a class="btn secondary small" href="#/results/'+esc(a.id)+'">Open</a></div>'; }).join('');
 }
 function validateBackup(o){
  if(typeof o.id!=='string'||!/^[-a-zA-Z0-9]{1,100}$/.test(o.id)||o.status!=='submitted'||!o.scope||!Array.isArray(o.scope.leafIds)||!o.questions.length||o.questions.length>30000||!Number.isFinite(Date.parse(o.startedAt))||!Number.isFinite(Date.parse(o.submittedAt)))throw new Error('Invalid attempt metadata.');
@@ -824,7 +834,7 @@ async function importBackupFile(file){
 async function renderPrint(id){
   const el=document.getElementById('view-print'); const att=await getAttempt(id); if(!att){ el.innerHTML='<p>Result not found.</p>'; return; }
   const s=scoreAttempt(att);
-  el.innerHTML='<div class="print-only"><h1>BioSins | English Vocabulary Practice \u2014 Result</h1></div><h2>Result \u2014 '+new Date(att.submittedAt||att.createdAt).toLocaleString()+'</h2><p>'+esc(att.mode)+(att.scope.initialLetter?' · Letter '+esc(att.scope.initialLetter):'')+' \u2022 '+att.questions.length+' questions \u2022 Topics: '+esc(att.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</p><div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+(s.accuracy==null?' \u2014 ':s.accuracy.toFixed(1)+'%')+'</div></div><div class="card"><div class="muted">Coverage</div><div class="big">'+s.coverage.toFixed(1)+'%</div></div></div><p>Elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+(s.avgActive==null?' \u2014 ':s.avgActive.toFixed(1)+' sec')+' \u2022 Scoring +2 / \u22120.5 / 0</p><div class="no-print" style="display:flex;gap:8px"><button class="btn" id="printNowBtn" type="button">Print / Save as PDF</button><a class="btn secondary" href="#/results/'+att.id+'">Back to result</a></div><h3>Subsection breakdown</h3><table><thead><tr><th>Subsection</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Score</th></tr></thead><tbody>'+groupByLeaf(att).map(g=>{ let c=0,w=0,sk=0; for(const q of g.qs){ const o=outcomeFor(att,q); if(o==='correct')c++; else if(o==='wrong')w++; else sk++; } return '<tr><td>'+esc(g.leafCode)+' \u2014 '+esc(g.leafTitle)+'</td><td>'+g.qs.length+'</td><td>'+c+'</td><td>'+w+'</td><td>'+sk+'</td><td>'+(c*2+w*(-0.5)).toFixed(1)+'</td></tr>'; }).join('')+'</tbody></table><h3>Review</h3>'+att.questions.map((q,i)=>{ const o=outcomeFor(att,q); const a=att.answers[q.qid]; const cand=q.type==='mcq'? (a.selected!=null? q.options[a.selected]:'Skipped') : ((a.text||'').trim()?a.text:'Skipped'); const corr=q.type==='mcq'? q.options[q.correctIndex]:q.answerText; return '<div class="review"><div class="loc">'+esc(q.loc)+'</div><p><strong>Q'+(i+1)+' ('+o+')</strong> '+esc(q.prompt)+'</p><p>Your answer: '+esc(String(cand))+' \u2022 Correct: '+esc(String(corr))+' \u2022 Active '+(((a.activeMs||0)/1000).toFixed(1))+' sec</p></div>'; }).join('');
+  el.innerHTML='<div class="print-only"><h1>BioSins | English Vocabulary Practice \u2014 Result</h1></div><h2>Result \u2014 '+new Date(att.submittedAt||att.createdAt).toLocaleString()+'</h2><p>'+esc(att.mode)+letterSuffix(att.scope)+' \u2022 '+att.questions.length+' questions \u2022 Topics: '+esc(att.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</p><div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+(s.accuracy==null?' \u2014 ':s.accuracy.toFixed(1)+'%')+'</div></div><div class="card"><div class="muted">Coverage</div><div class="big">'+s.coverage.toFixed(1)+'%</div></div></div><p>Elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+(s.avgActive==null?' \u2014 ':s.avgActive.toFixed(1)+' sec')+' \u2022 Scoring +2 / \u22120.5 / 0</p><div class="no-print" style="display:flex;gap:8px"><button class="btn" id="printNowBtn" type="button">Print / Save as PDF</button><a class="btn secondary" href="#/results/'+att.id+'">Back to result</a></div><h3>Subsection breakdown</h3><table><thead><tr><th>Subsection</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Score</th></tr></thead><tbody>'+groupByLeaf(att).map(g=>{ let c=0,w=0,sk=0; for(const q of g.qs){ const o=outcomeFor(att,q); if(o==='correct')c++; else if(o==='wrong')w++; else sk++; } return '<tr><td>'+esc(g.leafCode)+' \u2014 '+esc(g.leafTitle)+'</td><td>'+g.qs.length+'</td><td>'+c+'</td><td>'+w+'</td><td>'+sk+'</td><td>'+(c*2+w*(-0.5)).toFixed(1)+'</td></tr>'; }).join('')+'</tbody></table><h3>Review</h3>'+att.questions.map((q,i)=>{ const o=outcomeFor(att,q); const a=att.answers[q.qid]; const cand=q.type==='mcq'? (a.selected!=null? q.options[a.selected]:'Skipped') : ((a.text||'').trim()?a.text:'Skipped'); const corr=q.type==='mcq'? q.options[q.correctIndex]:q.answerText; return '<div class="review"><div class="loc">'+esc(q.loc)+'</div><p><strong>Q'+(i+1)+' ('+o+')</strong> '+esc(q.prompt)+'</p><p>Your answer: '+esc(String(cand))+' \u2022 Correct: '+esc(String(corr))+' \u2022 Active '+(((a.activeMs||0)/1000).toFixed(1))+' sec</p></div>'; }).join('');
   document.getElementById('printNowBtn')?.addEventListener('click',()=>window.print());
 }
 

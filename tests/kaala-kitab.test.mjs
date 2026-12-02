@@ -207,18 +207,34 @@ test('explicit OWS reuse preserves the destination source serial, exam and locat
 test('alphabet practice uses book entries across topics and intersects their source ranges',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
   const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
-  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions};')({
+  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions,toggleBookLetter,selectedLetters,letterLabel};')({
     getElementById:()=>({textContent:json})
   });
-  const {state,buildQuestions}=engine;
-  state.selected=new Set(['A1','B1']); state.countMode='all'; state.order='source'; state.initialLetter='A';
+  const {state,buildQuestions,toggleBookLetter,selectedLetters,letterLabel}=engine;
+  state.selected=new Set(['A1','B1']); state.countMode='all'; state.order='source'; toggleBookLetter('A');
   state.perLeaf={A1:{from:1,to:3},B1:{from:1,to:3}};
   const qs=buildQuestions().questions;
   assert.equal(qs.length,6);
   assert.deepEqual(qs.map(q=>q.pos).sort(),[1,1,2,2,3,3]);
   assert.equal(qs.find(q=>q.leafId==='A1').answerText,'Abate');
   assert.equal(qs.find(q=>q.leafId==='B1').target,'A bad hair day');
-  state.initialLetter='Z'; assert.equal(buildQuestions().total,0);
+  toggleBookLetter('Z');
+  assert.deepEqual(state.initialLetters,['A','Z']);
+  assert.equal(buildQuestions().total,6);
+  assert.equal(letterLabel(state),'Letters A, Z');
+  toggleBookLetter('A'); assert.equal(buildQuestions().total,0);
+  state.selected=new Set(['A1']); state.perLeaf={};
+  toggleBookLetter(''); toggleBookLetter('A');
+  const a=buildQuestions().total;
+  toggleBookLetter('B');
+  const ab=buildQuestions().total;
+  toggleBookLetter('A');
+  const b=buildQuestions().total;
+  assert.ok(a>0&&b>0); assert.equal(ab,a+b);
+  toggleBookLetter(''); assert.ok(buildQuestions().total>ab);
+  assert.deepEqual(selectedLetters({initialLetter:'B'}),['B']);
+  assert.equal(letterLabel({initialLetter:'B'}),'Letter B');
+  state.initialLetters=['Z'];
   state.selected=new Set(['A4']); state.mode='original'; state.perLeaf.A4={set:'1'};
   assert.equal(buildQuestions().questions.length,10);
 });
