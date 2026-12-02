@@ -1541,7 +1541,7 @@
       "to": 2200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "42bf327cc0fff2c08abf45eca814b0a72371f4c7"
     },
     {
       "id": "D1-2201-2300",
@@ -1549,7 +1549,7 @@
       "to": 2300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "42bf327cc0fff2c08abf45eca814b0a72371f4c7"
     },
     {
       "id": "D1-2301-2400",
