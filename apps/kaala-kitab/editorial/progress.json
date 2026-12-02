@@ -1853,7 +1853,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "ddc25029e3cf2656c5c392478d6fd8bd64234dfe"
     },
     {
       "id": "E-0001-0100",
