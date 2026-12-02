@@ -63,7 +63,8 @@ export const historicalSourceSlots=Object.freeze([
  ...[1,2].map(shift=>({year:2021,cycle:'june',session:'June 2021',date:'17 February 2022',shift})),
  ...[1,2].map(shift=>({year:2020,cycle:'june',session:'June 2020',date:'21 November 2020',shift})),
  {year:2019,cycle:'december',session:'December 2019',date:'15 December 2019',shift:1,entry:'2019-12-15',folder:'csir-2019-december-main',shiftLabel:'Main examination · Shift 1'},
- {year:2019,cycle:'june',session:'June 2019',date:'16 June 2019',shift:1,entry:'set-a',folder:'csir-2019-june-set-a',shiftLabel:'Booklet A'}
+ {year:2019,cycle:'june',session:'June 2019',date:'16 June 2019',shift:1,entry:'set-a',folder:'csir-2019-june-set-a',shiftLabel:'Booklet A'},
+ {year:2018,cycle:'december',session:'December 2018',date:'16 December 2018',shift:1,entry:'set-a',folder:'csir-2018-december-set-a',shiftLabel:'Booklet A'}
 ].map(m=>Object.freeze({...m,entry:m.entry??'shift-'+m.shift,folder:m.folder??'csir-'+m.year+'-'+m.cycle+'-shift-'+m.shift,keySource:'https://csirnet.nta.nic.in/'})));
 const extraAssets=[];
 for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shift-1',folder:'csir-2025-'+m.cycle})),...historicalSourceSlots]){
