@@ -1,6 +1,6 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
 101	Repetitive	In the following sentence, select the synonym of MONOTONOUS: The monotonous routine made the employees lose interest.	Varied	Animated	Eventful	In this context, monotonous means repetitive.
-102	Grim	In the following sentence, select the synonym of MORBID: The novel displayed a morbid fascination with death.	Cheerful	Wholesome	Comical	In this context, morbid means grim.
+102	Unwholesome	In the following sentence, select the synonym of MORBID: The novel displayed a morbid fascination with death.	Cheerful	Wholesome	Comical	Morbid describes an unhealthy interest in disturbing subjects such as death.
 103	Unclear	In the following sentence, select the synonym of OBSCURE: Several obscure passages in the old treaty required interpretation.	Explicit	Familiar	Definite	In this context, obscure means unclear.
 104	Threatening	In the following sentence, select the synonym of OMINOUS: The ominous clouds suggested an approaching storm.	Promising	Reassuring	Harmless	In this context, ominous means threatening.
 105	Devout	In the following sentence, select the synonym of PIOUS: The pious monk observed his religious duties faithfully.	Secular	Indifferent	Irreverent	In this context, pious means devout.
@@ -51,7 +51,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 150	Pious	In the following sentence, select the synonym of DEVOUT: The devout worshipper visited the shrine daily.	Secular	Apathetic	Irreligious	In this context, devout means pious.
 151	Unconfident	In the following sentence, select the synonym of DIFFIDENT: The diffident applicant hesitated to describe her achievements.	Assertive	Boastful	Complacent	In this context, diffident means unconfident.
 152	Reduce	In the following sentence, select the synonym of DIMINISH: The new regulations should diminish the risk of accidents.	Increase	Preserve	Intensify	In this context, diminish means reduce.
-153	Argue	In the following sentence, select the synonym of DISPUTE: The two experts continue to dispute the interpretation of the data.	Agree	Comply	Concede	In this context, dispute means argue.
+153	Challenge	In the following sentence, select the synonym of DISPUTE: The two experts continue to dispute the interpretation of the data.	Agree	Comply	Concede	To dispute an interpretation is to challenge or question its validity.
 154	Submissive	In the following sentence, select the synonym of DOCILE: The docile animal followed its trainer's instructions.	Defiant	Rebellious	Aggressive	In this context, docile means submissive.
 155	Attach	In the following sentence, select the synonym of FASTEN: The technician used a bracket to fasten the cable to the wall.	Detach	Loosen	Unfasten	In this context, fasten means attach.
 156	Fierce	In the following sentence, select the synonym of FEROCIOUS: The ferocious storm damaged several coastal buildings.	Gentle	Placid	Timid	In this context, ferocious means fierce.
