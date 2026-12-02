@@ -37,7 +37,7 @@ test('December 2015 Booklet B preserves all 145 native questions, original diagr
  }
  const pages=new Map(makePages().map(p=>[p.path,p]));
  assert.ok(pages.has(root+'attend/'));
- assert.ok(!pages.has(root.replace('set-b','set-c')+'attend/'));
+ assert.ok(pages.has(root.replace('set-b','set-c')+'attend/'));
  assert.ok(pages.has(root.replace('set-b','set-a')+'attend/'));
 
  const html=pages.get(root+'view/').content;
