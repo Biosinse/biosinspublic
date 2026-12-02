@@ -23,7 +23,17 @@ const currentConcept=document.querySelector('[data-concept-id]')?.dataset.concep
 if(currentConcept&&Object.hasOwn(concepts,currentConcept)){learning.recent=currentConcept;try{localStorage.setItem(storageKey,JSON.stringify(learning));}catch{/* Optional recent-state persistence. */}}
 updateProgressControls();
 const menu=$('.menu-toggle'),mobileNav=$('#mobile-nav');
-if(menu&&mobileNav){menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');mobileNav.hidden=!open;});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mobileNav.hidden){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');mobileNav.hidden=true;menu.focus();}});}
+if(menu&&mobileNav){
+ const setMenu=(open,restoreFocus=false)=>{menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');mobileNav.hidden=!open;if(restoreFocus)menu.focus();};
+ const desktop=window.matchMedia('(min-width: 1001px)');
+ menu.addEventListener('click',()=>setMenu(mobileNav.hidden));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mobileNav.hidden){setMenu(false,true);}});
+ document.addEventListener('click',e=>{if(!mobileNav.hidden&&!menu.contains(e.target)&&!mobileNav.contains(e.target))setMenu(false);});
+ mobileNav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+ desktop.addEventListener('change',e=>{if(e.matches)setMenu(false);});
+ window.addEventListener('pageshow',()=>setMenu(false));
+}
+
 const componentCopy={
  lipid:['01','Two sides. One bilayer.','Water-facing heads sit on both surfaces. Water-avoiding tails meet in the middle, creating a selective barrier.'],
  channel:['02','A route through the barrier.','This transmembrane channel spans the bilayer. Its passage allows selected substances to cross; different proteins have different roles.'],
