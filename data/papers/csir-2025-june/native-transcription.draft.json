@@ -1,6 +1,6 @@
 {
   "status": "draft-not-publishable",
-  "completed": 22,
+  "completed": 70,
   "rows": {
     "1": {
       "stem": "If a map is placed in such a manner that east becomes southeast, then what will northeast become?",
@@ -266,6 +266,537 @@
         "page": 16,
         "alt": "Exon and intron schematic, wildtype ATGTATCGA and mutant ATGTAACGA"
       }
+    },
+    "23": {
+      "stem": "In the classical metapopulation model as articulated by Richard Levins (1969, 1970), the metapopulation is considered to be a collection of subpopulations occupying different patches. Which one of the following conditions should be met for a population to be considered as a metapopulation?",
+      "optionText": [
+        "Individual subpopulations should have realistic chances of extinction and recolonization.",
+        "The dynamics of the subpopulations should be dependent on each other.",
+        "Recolonization of a patch after extinction should be mainly through dispersal from the mainland patch.",
+        "Population dynamics in the various patches should be synchronous."
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "24": {
+      "stem": "In a study on honey bee foraging, researchers investigated how dopamine release in the mushroom bodies affects the bee’s ability to learn floral odours associated with a nectar reward. Which of Tinbergen’s Four Questions does this study primarily address?",
+      "optionText": [
+        "What is the evolutionary origin of odour-based learning in hymenopterans?",
+        "How does floral odour learning improve foraging efficiency and reproductive success?",
+        "What mechanism underlies the association between floral odour and reward in bees?",
+        "How does floral odour learning change over the lifespan of a honey bee?"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "25": {
+      "stem": "A 16S rRNA gene-based maximum-likelihood tree of soil isolates shows a long branch at the node connecting a clade of Actinobacteria to a clade of Proteobacteria. Which artefact is most likely to be present here?",
+      "optionText": [
+        "Compositional heterogeneity causing long-branch attraction",
+        "Homoplasy in peptidoglycan cross-link pattern",
+        "Inaccurate rooting due to midpoint placement causing long-branch attraction",
+        "Over-parametrization of the GTR+G model"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "26": {
+      "stem": "Which one of the following is the correct arrangement of amino acid dipeptides in increasing order of the area of allowed regions in the Ramachandran map?",
+      "optionText": [
+        "Gly-Gly < Pro-Pro < Ala-Ala ~ Phe-Phe",
+        "Phe-Phe < Ala-Ala < Pro-Pro ~ Gly-Gly",
+        "Pro-Pro < Phe-Phe ~ Ala-Ala < Gly-Gly",
+        "Ala-Ala < Phe-Phe < Gly-Gly < Pro-Pro"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "27": {
+      "stem": "The levels of which one of the following parameters of blood are measured to check cardiac damage?",
+      "optionText": [
+        "Creatine",
+        "Creatine kinase",
+        "Peroxidase",
+        "Urea"
+      ],
+      "provisionalAnswer": 2,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "28": {
+      "stem": "Which of the following statements indicates the relationship between basal metabolic rate and body size for organisms within a taxonomic group?",
+      "optionText": [
+        "Basal metabolic rate increases linearly with body size",
+        "Weight-specific basal metabolic rate is independent of body size",
+        "Weight-specific basal metabolic rate decreases non-linearly with body size",
+        "Basal metabolic rate increases non-linearly with body size."
+      ],
+      "provisionalAnswer": [
+        3,
+        4
+      ],
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "29": {
+      "stem": "Tomato plants in a subtropical field began to show progressive wilting, interveinal chlorosis, and root rot. The subsequent laboratory analysis indicated coenocytic hyphae along with the presence of thick-walled oospores. Additionally, the disease progressed rapidly in humid conditions. Which one of the following organisms is NOT likely to be responsible for the infection?",
+      "optionText": [
+        "Pythium aphanidermatum",
+        "Phytophthora nicotianae",
+        "Fusarium oxysporum",
+        "Phytophthora infestans"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "30": {
+      "stem": "Which one of the following is NOT a microbe-associated molecular pattern (MAMP) of phytopathogens?",
+      "optionText": [
+        "flg22, a 22 amino-acid peptide",
+        "pep13, a 13 amino-acid peptide",
+        "elf26, a 26 amino-acid peptide",
+        "systemin, an 18 amino-acid peptide"
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "31": {
+      "stem": "Which one of the following features differentiates bacteria from archaea?",
+      "optionText": [
+        "Presence of a cell wall made up of peptidoglycan",
+        "Absence of a nuclear membrane",
+        "Presence of a single circular chromosome",
+        "Presence of multi-cistronic operons"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "32": {
+      "stem": "Which of the following features establishes stromatolites as a source of early evidence for life on earth?",
+      "optionText": [
+        "Fossilized bones that have been deeply embedded in a silica-rich matrix",
+        "Layered accretion structures that have been formed as a result of mineral precipitation",
+        "Biogenic laminated structures that have been influenced by phototrophic microbial mats",
+        "Conical limestone mounds that were created by reduced volcanic geothermal activity"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "33": {
+      "stem": "The Cre-lox system is used to successfully delete a gene specifically in T cells in mice. Which one of the following options is correct?",
+      "optionText": [
+        "Lox P recombination sequences were introduced in tandem at the 5′ end of the gene.",
+        "Lox P recombination sequences were introduced at the 3′ end of the gene.",
+        "Mutant Lox P sites were introduced on either side of the gene and mice were infected with bacteriophage P1 to provide Cre recombinase.",
+        "Mice containing Lox P sites on both 5′ and 3′ ends of the gene were mated with mice that are transgenic for Cre recombinase under control of an inducible promoter."
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "34": {
+      "stem": "The subclasses of terpenes that are generally volatile and often stored in glandular hairs or secretory cavities of leaves and fruits of herb and spice plants are",
+      "optionText": [
+        "monoterpenes and sesquiterpenes",
+        "sesquiterpenes and triterpenes",
+        "diterpenes and triterpenes",
+        "triterpenes and tetraterpenes"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "35": {
+      "stem": "Which one of the following options best represents cholesterol distribution as a percentage of total membrane lipid in a typical animal cell?",
+      "optionText": [
+        "lysosomal membrane > smooth ER > plasma membrane > inner mitochondrial membrane",
+        "smooth ER > plasma membrane > lysosomal membrane > inner mitochondrial membrane",
+        "plasma membrane > lysosomal membrane > smooth ER > inner mitochondrial membrane",
+        "plasma membrane > inner mitochondrial membrane > smooth ER > lysosomal membrane"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "36": {
+      "stem": "Which one of the following does NOT promote aging in humans?",
+      "optionText": [
+        "Increased oxidative stress",
+        "Defects in DNA repair enzymes",
+        "Activation of telomerase",
+        "Reduced biosynthesis of leukotrienes"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "37": {
+      "stem": "Which one of the following molecules is transported into enterocytes from intestinal lumen by GLUT5?",
+      "optionText": [
+        "Glucose",
+        "Galactose",
+        "Fructose",
+        "Lactose"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "38": {
+      "stem": "Why might a plant species evolve cleistogamous flowers in addition to chasmogamous ones?",
+      "optionText": [
+        "To avoid inbreeding depression, a characteristic feature of cleistogamy",
+        "To ensure cross-pollination, a key objective of cleistogamy",
+        "To increase reproductive success in response to uncertainty in pollination",
+        "To enhance the phenomenon of pollinator attraction"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "39": {
+      "stem": "Which one of the following phytopathogenic bacteria is predominantly transmitted through insects?",
+      "optionText": [
+        "Xanthomonas oryzae",
+        "Ralstonia solanacearum",
+        "Xylella fastidiosa",
+        "Pseudomonas syringae"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "40": {
+      "stem": "All of the following are covered by lipid monolayers, EXCEPT",
+      "optionText": [
+        "lipid droplet",
+        "very low-density lipoprotein",
+        "endocytic vesicles",
+        "chylomicrons"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "41": {
+      "stem": "Which of the following chemical modifications of uridine residue occur after transcription of tRNA?",
+      "optionText": [
+        "Ribothymidine and pseudouridine",
+        "Ribothymidine and N3-methyluridine",
+        "N3-methyluridine and pseudouridine",
+        "Pseudouridine and N1-Methylpseudouridine"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "42": {
+      "stem": "Which one of the following proteins is responsible for the permeability of Mg²⁺ through the tight junctions of tubular cells in the thick ascending limb of Henle?",
+      "optionText": [
+        "Claudin - 2",
+        "ZO - 1",
+        "Claudin - 16",
+        "ZO - 3"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "43": {
+      "stem": "Which one of the following datasets (expressed as mean ± SD) is most likely to follow a Gaussian (normal) distribution, considering that the data cannot have any negative values?",
+      "optionText": [
+        "296 ± 190 picomolar concentration of insulin in human blood samples",
+        "58 ± 45 number of a particular species of bacteria in the rhizosphere",
+        "160 ± 20 mg/dL of blood cholesterol concentration in human athletes",
+        "4 ± 8 number of insects caught in a trap from an agricultural field"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "44": {
+      "stem": "Which one of the following statements about glycosaminoglycans (GAGs) is INCORRECT?",
+      "optionText": [
+        "GAGs are distinguished by their sugars, the type of linkage between the sugars, and the number and location of sulphate groups.",
+        "They are one of the most anionic molecules made by animal cells.",
+        "They are branched polysaccharides, usually made up of repeating units of a sulphated amino sugar and a uronic acid.",
+        "Severe loss of GAGs can lead to premature aging."
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "45": {
+      "stem": "The reactions of the urea cycle occur in two different cellular compartments and generate the following intermediates.\nA. Argininosuccinate\nB. Citrulline\nC. Ornithine\nWhich intermediate(s) must be transported across the mitochondrial inner membrane?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "A and C",
+        "A only"
+      ],
+      "provisionalAnswer": 2,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "46": {
+      "stem": "For a given organism, which one of these life history attributes is associated with the broadest range of environmental tolerance?",
+      "optionText": [
+        "Survival",
+        "Growth",
+        "Reproduction",
+        "Fecundity"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "47": {
+      "stem": "According to the Oparin-Haldane hypothesis, which one of the following statements best describes the Earth's early atmosphere?",
+      "optionText": [
+        "Rich in oxygen and nitrogen",
+        "Composed primarily of carbon dioxide and oxygen",
+        "Reducing atmosphere with gases such as methane and ammonia",
+        "Similar to the current atmosphere of Earth"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "48": {
+      "stem": "Ribosomes attach to the endoplasmic reticulum via",
+      "optionText": [
+        "differing surface ribosomal protein composition that allow it to interact with polar headgroups on the ER lipid bilayer.",
+        "5′ UTR of mRNA being translated that directs the localization of the ribosomes to the ER.",
+        "the translated nascent chain which carries a signal allowing interaction with SRP-receptor on the ER.",
+        "tethered mRNAs that interact with rRNA."
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "49": {
+      "stem": "A student exposed a plant to a herbicide that blocks electron transport both in Photosystem II and Photosystem I. What is the likely outcome?",
+      "optionText": [
+        "Increased production of NADPH and ATP",
+        "Only ATP would be produced but not NADPH",
+        "Neither ATP nor NADPH would be produced",
+        "The Calvin cycle would operate more efficiently"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "50": {
+      "stem": "Which one of the following is the correct chronological order of major eras from oldest to youngest?",
+      "optionText": [
+        "Proterozoic → Archean → Phanerozoic",
+        "Archean → Proterozoic → Phanerozoic",
+        "Archean → Phanerozoic → Proterozoic",
+        "Proterozoic → Phanerozoic → Archean"
+      ],
+      "provisionalAnswer": 2,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "51": {
+      "stem": "If 19% of the nucleotides in a genome are “A”, what percent are “C”, “G”, and “T”?",
+      "optionText": [
+        "C = 31%, G = 31%, and T = 19%",
+        "C = 19%, G = 19%, and T = 31%",
+        "C = 31%, G = 19%, and T = 31%",
+        "C = 19%, G = 31%, and T = 31%"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "52": {
+      "stem": "In the catalytic triad of trypsin protease, serine forms a hydrogen bond with the histidine side chain. What will be the effect of this interaction on the pKₐ of the serine side chain?",
+      "optionText": [
+        "The pKₐ decreases because the hydrogen bonding with histidine stabilises serine side chain’s protonated state.",
+        "The pKₐ increases because the hydrogen bonding with histidine stabilises serine side chain’s deprotonated state.",
+        "The pKₐ decreases because the hydrogen bonding with histidine stabilises serine side chain’s deprotonated state.",
+        "The pKₐ increases because the hydrogen bonding with histidine stabilises serine side chain’s protonated state."
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "53": {
+      "stem": "Ectopic expression of the Vestigial protein in developing eye, antennae and leg discs of Drosophila converts the normal structure into wing tissue. Which one of the following statements is true based on the above information?",
+      "optionText": [
+        "Vestigial expression is essential for wing development.",
+        "Cells in the eye, antennae and leg discs are incompetent for wing tissue specification.",
+        "Vestigial is downstream of the same Hox genes in all developing segments.",
+        "Leg and wing discs originate from distinct embryonic precursors."
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "54": {
+      "stem": "Drosophila melanogaster has 4 pairs of chromosomes. There is no recombination in males of this species. What is the number of possible combinations of chromosomes in gametes of males?",
+      "optionText": [
+        "Four",
+        "Eight",
+        "Sixteen",
+        "Thirty-two"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "55": {
+      "stem": "The heterotrimeric G-protein signaling component that is uniquely present in the plant lineage is",
+      "optionText": [
+        "GTPase-accelerating protein",
+        "G-protein-coupled receptor",
+        "regulator of G-protein signaling",
+        "extra-large Gα subunit"
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "56": {
+      "stem": "Under the current rules of taxonomy, which one of the following organismal lineages can legitimately receive genus names either under the ICN or under the ICNP, based on the authors’ choice?",
+      "optionText": [
+        "Chlorophyta (Green algae)",
+        "Bacillariophyta (Diatoms)",
+        "Cyanobacteria (Blue-green algae)",
+        "Mycetozoa (Slime moulds)"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "57": {
+      "stem": "Which one of the following are NOT glial cells?",
+      "optionText": [
+        "Schwann cells",
+        "Ependymal cells",
+        "Satellite cells of nervous system",
+        "Basket cells"
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "58": {
+      "stem": "Two temperature-sensitive mutants of Escherichia coli were mated with each other and none of the resulting exconjugants showed the wild-type phenotype. These mutations are:",
+      "optionText": [
+        "Allelic",
+        "Non-allelic",
+        "Recessive",
+        "Dominant-negative"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "59": {
+      "stem": "Which one of the following relationships correctly represents the narrow sense heritability? (V_A - additive variance, V_D - dominance variance, V_I - interaction variation, V_GE - genotype x environmental variance, V_T - total variance)",
+      "optionText": [
+        "V_A / V_T",
+        "V_A / V_GE",
+        "V_A + V_D + V_I / V_T",
+        "V_D / V_T"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "60": {
+      "stem": "Which one of the following habitats harbors the critically endangered Great Indian Bustard (Ardeotis nigriceps)?",
+      "optionText": [
+        "Sal forests of Madhya Pradesh",
+        "Desert grasslands of Rajasthan",
+        "Shola grasslands of southern India",
+        "Terai grasslands of northeastern India"
+      ],
+      "provisionalAnswer": 2,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "61": {
+      "stem": "Mutation of homeotic genes often results in which one of the following developmental defects in Drosophila?",
+      "optionText": [
+        "Polarity defects in every segment along the A-P axis",
+        "Absence of every other segment along the A-P axis",
+        "Transformation of one segment into another",
+        "Absence of a group of contiguous segments"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "62": {
+      "stem": "Which one of the following enzymes can unwind short stretches of DNA helix immediately ahead of a replication fork?",
+      "optionText": [
+        "Helicase",
+        "Topoisomerase",
+        "DNA polymerase",
+        "DNA gyrase"
+      ],
+      "provisionalAnswer": 1,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "63": {
+      "stem": "Which one of the following statements about human papillomavirus is correct?",
+      "optionText": [
+        "The viral structural protein-encoding genes occasionally integrate into the host genome, leading to cervical cancer.",
+        "The viral protein E7 promotes Rb binding to the E2F, which allows uncontrolled entry into the S Phase of the cell cycle.",
+        "The viral protein E6 binds to p53 and prevents its degradation.",
+        "They infect cervical epithelial cells and maintain themselves in a latent phase as extrachromosomal plasmids."
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "64": {
+      "stem": "In the circular synteny maps of Poaceae family, providing insights into the origin and evolution of grass genomes, which one of the following genomes should represent the “innermost” circle?",
+      "optionText": [
+        "Arabidopsis thaliana chromosomes (n = 5)",
+        "maize chromosomes (n = 10)",
+        "rice chromosomes (n = 12)",
+        "ancestral chromosomes (n = 12)"
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "65": {
+      "stem": "Which one of the following would be most suitable to study early embryogenesis event using live microscopy of unstained C. elegans embryos?",
+      "optionText": [
+        "Confocal microscope",
+        "Fluorescence microscope",
+        "Differential Interference Contrast microscope",
+        "Super-resolution microscope"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "66": {
+      "stem": "The activation of Cdk2 in vertebrates is dependent on",
+      "optionText": [
+        "dissociation of the inhibitory subunit",
+        "association with cyclin A",
+        "inactivation of CAK",
+        "activity of Wee1 kinase"
+      ],
+      "provisionalAnswer": 2,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "67": {
+      "stem": "Which one of the following statements depicts the correct function of TFIIB?",
+      "optionText": [
+        "It binds to the TATA box and helps in the proper positioning of RNA pol II.",
+        "It plays an important role in the elongation phase of transcription.",
+        "It forms the transcription initiation complex by interacting with RNA pol II and TBP.",
+        "It acts as a coactivator that facilitates the binding of enhancers to the promoter."
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "68": {
+      "stem": "Steroidogenic acute regulatory protein (StAR) facilitates transfer of cholesterol in which of the following sub-cellular organelles?",
+      "optionText": [
+        "Nucleus",
+        "Golgi bodies",
+        "Mitochondria",
+        "Endoplasmic reticulum"
+      ],
+      "provisionalAnswer": 3,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "69": {
+      "stem": "Which one of the following is an example of asymmetric cell division in plants?",
+      "optionText": [
+        "Formation of stomatal guard cells from a guard mother cell",
+        "First mitotic division of a microspore",
+        "First mitotic division of a megaspore",
+        "Cell division in the root elongation zone"
+      ],
+      "provisionalAnswer": 2,
+      "reviewStatus": "draft-needs-final-check"
+    },
+    "70": {
+      "stem": "Which one of the following carotenoids is NOT involved in the nonphotochemical quenching of chlorophyll fluorescence in plants?",
+      "optionText": [
+        "Zeaxanthin",
+        "Violaxanthin",
+        "Antheraxanthin",
+        "Canthaxanthin"
+      ],
+      "provisionalAnswer": 4,
+      "reviewStatus": "draft-needs-final-check"
     }
   }
 }
