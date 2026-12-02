@@ -18,31 +18,6 @@
   "C9": [],
   "D1": [
     [
-      3387,
-      "ambiguous OCR (parenthesis)"
-    ],
-    [
-      3388,
-      "unreadable",
-      "Check OCR or alternative senses"
-    ],
-    [
-      3389,
-      "ambiguous OCR (punctuation/digit)"
-    ],
-    [
-      3390,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      3393,
-      "missing spelling"
-    ],
-    [
-      3400,
-      "ambiguous OCR (multiple tokens merged)"
-    ],
-    [
       3435,
       "ambiguous OCR (punctuation/digit)"
     ],
