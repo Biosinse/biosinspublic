@@ -72,15 +72,15 @@ export const unit02A={
   ],
   A5:[
     detail('Primary pumps and secondary active transport',['Transport protein','Direct energy source and net movement','Exam distinction'],[
-      ['Na⁺/K⁺-ATPase','P-type ATPase; typically exports 3 Na⁺ and imports 2 K⁺ per ATP in animal plasma membranes.','Moves a net positive charge outward. Its large effect on resting voltage is usually indirect, by sustaining ion gradients.'],
-      ['SERCA and PMCA','P-type Ca²⁺ pumps; SERCA returns cytosolic Ca²⁺ to ER/SR, while PMCA expels it across the plasma membrane.','Do not confuse calcium removal with release through an ER/SR channel.'],
-      ['H⁺/K⁺-ATPase','P-type pump couples ATP hydrolysis to H⁺ secretion and K⁺ uptake in gastric parietal cells.','An exchanger can still be a primary active transporter if ATP drives it directly.'],
-      ['V-type H⁺-ATPase','Uses ATP to acidify compartments such as endosomes and lysosomes.','The cytosolic ATPase domain faces the cytosol while protons are delivered to the lumen.'],
-      ['F-type ATP synthase','Normally uses downhill H⁺ flow to make ATP in mitochondria and chloroplasts; some ATP synthases can run in reverse.','GRADIENT → ATP under synthesis conditions; ATP → gradient in the reverse regime. Orientation and conditions matter.'],
-      ['ABC transporters','ATP binding and hydrolysis can power transport, as in several lipid transporters and efflux pumps.','The ABC-family fold does not guarantee pumping: CFTR is an ATP-regulated Cl⁻ channel.'],
-      ['Na⁺–glucose symporter','Entry of Na⁺ down its electrochemical gradient can drive glucose into a cell against its gradient.','Not directly powered by ATP; loss of the Na⁺ gradient disrupts uptake even if the symporter remains intact.'],
-      ['Na⁺/Ca²⁺ exchanger','Na⁺ downhill entry can drive Ca²⁺ extrusion; working direction depends on coupled electrochemical driving forces.','An antiporter can be reversible. Opposite substrate directions do not imply that ATP binds the exchanger.'],
-    ],'Separate direct ATP consumption, gradient coupling and passive conduction. The same transport direction can arise by different mechanisms.',sodium,[transport,['Active transport — OpenStax Biology 2e','https://openstax.org/books/biology-2e/pages/5-3-active-transport']]),
+      ['Na⁺/K⁺-ATPase','A P-type pump directly hydrolyzes ATP. A typical animal-cell cycle exports three Na⁺ ions and imports two K⁺ ions.','One net positive charge leaves per cycle. The pump also sustains the ion gradients used by other transport systems.'],
+      ['SERCA and PMCA','These P-type Ca²⁺ pumps use ATP to lower cytosolic calcium. SERCA moves Ca²⁺ into ER or sarcoplasmic reticulum; PMCA moves it outside the cell.','Compare the destination of the transported calcium. Uptake into an internal store is not the same as release from it.'],
+      ['H⁺/K⁺-ATPase','In gastric parietal cells, ATP hydrolysis drives H⁺ secretion and K⁺ uptake through the same pump cycle.','Opposite transport directions do not make a process secondary active. ATP acts directly in this exchanger.'],
+      ['V-type H⁺-ATPase','ATP hydrolysis powers proton movement into compartments such as endosomes and lysosomes, which contributes to their acidification.','The catalytic ATPase domain faces the cytosol, while its transported protons accumulate on the luminal side.'],
+      ['F-type ATP synthase','Under typical synthesis conditions, downhill proton flow drives ATP formation. Some machines can reverse and use ATP to move protons.','Identify the direction of energy conversion before naming the function. ATP synthase does not always consume ATP.'],
+      ['ABC proteins','Many ABC transporters use ATP binding and hydrolysis to move substrates across a membrane. CFTR is an ATP-regulated chloride channel within this family.','Family membership and ATP binding do not prove pumping. When CFTR opens, chloride movement follows its electrochemical driving force.'],
+      ['Na⁺–glucose symporter','Na⁺ can enter down its electrochemical gradient and drive glucose uptake against the glucose gradient through the same transport cycle.','Both substrates move in the same direction. The symporter uses stored gradient energy, not direct ATP hydrolysis.'],
+      ['Na⁺/Ca²⁺ exchanger','In the usual calcium-extrusion mode, downhill Na⁺ entry can pay for Ca²⁺ movement outward. The exchanger can reverse if the combined driving forces change.','The substrates move in opposite directions. Antiport describes direction, not direct ATP use or an irreversible transport cycle.'],
+    ],'Classify by the energy that directly powers the step. An ATP-driven pump can create the gradient that a separate cotransporter subsequently uses.',null,[transport,['Active transport and cotransport','https://openstax.org/books/biology-2e/pages/5-3-active-transport']]),
   ],
   A6:[
     detail('Ion channels, Nernst potential and membrane current',['Concept','Interpretation','Exam distinction'],[

@@ -19,6 +19,11 @@ unit02Extended.A4[0].originalFigure={
  caption:'The upper cutaway distinguishes direct bilayer passage, a carrier that changes access and an open channel. Below, representative animal cells in hypotonic, isotonic and hypertonic surroundings illustrate net water movement and relative volume. Schematic; arrows indicate net tendencies, not molecular paths.',
  width:1000,height:815,blended:true
 };
+unit02Extended.A5[0].originalFigure={
+ src:'/assets/csir/unit02/original/active-transport-pumps-biosins.svg',
+ caption:'A primary Na⁺/K⁺ pump uses ATP directly to export Na⁺ and import K⁺. A separate Na⁺–glucose symporter uses downhill Na⁺ entry to drive glucose uptake; ATP does not act directly at that symporter. The figures compare energy logic and are not a shared membrane geography or a cycle animation.',
+ width:1000,height:760,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
