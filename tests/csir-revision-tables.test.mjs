@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
 import {revisionTables} from '../data/csir-revision-tables.mjs';
 import {cellWallTables} from '../data/csir-unit02-a1.mjs';
-import {unit02Sections} from '../components/csir-unit02-revision.mjs';
+import {unit02Sections,a1LocalFigure} from '../components/csir-unit02-revision.mjs';
 import {tableLibraryRoot,tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
 const root='/exams/csir-net/life-sciences/';
@@ -61,8 +61,16 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
   const html=byPath.get(url).content;
   assert.match(html,/<figure class="hy-science-figure">/);
   assert.match(html,/loading="lazy"/);
-  assert.match(html,/width=640/);
-  assert.ok(html.includes(t.figure[3]));
+  const local=a1LocalFigure(i);
+  if(local){
+   assert.ok([1,2,3,6,7].includes(i+1));
+   assert.ok(html.includes('src="'+local.src+'"'));
+   assert.ok(html.includes('href="'+local.src+'"'));
+   assert.ok(html.includes('AI-assisted educational illustration'));
+  }else{
+   assert.match(html,/width=640/);
+   assert.ok(html.includes(t.figure[3]));
+  }
   assert.match(html,/<table class="hy-table">/);
   assert.equal((html.match(/<th scope="col">/g)||[]).length,t.headers.length);
   assert.equal((html.match(/<th scope="row">/g)||[]).length,t.rows.length);
