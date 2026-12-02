@@ -490,6 +490,8 @@ function renderConfig() {
   };
   el.onchange=e=>{
     const r=e.target;
+    // The input event already updates the custom count. Do not replace the Start button on blur during a click.
+    if(r.id==='customCount')return;
     if(r.name==='mode'){
       selections[state.mode]=state.selected;state.mode=r.value;state.selected=selections[state.mode];renderTree();renderConfig();
     }else if(r.name==='order')state.order=r.value;
