@@ -1,7 +1,7 @@
 {
   "status": "draft-not-publishable",
   "completed": 145,
-  "outstanding": "Original source figure crops, second visual proofread and release validation.",
+  "outstanding": "Release manifest, figure files and regression validation.",
   "rows": [
     {
       "n": 1,
@@ -1617,7 +1617,7 @@
       "n": 56,
       "id": "703058",
       "part": "B",
-      "stem": "Runaway selection was proposed by R. A. Fisher to explain the evolution of extravagant secondary sexual characters. The model is based on the exaggeration of characters in male, and female choice for these exaggerated characters. Which one of the following statements is considered an assumption of this model?",
+      "stem": "Runaway selection was proposed by R. A. Fisher to explain the evolution of extravagant secondary sexual characters. The model is based on the exaggeration of characters in male, and female choice for these exaggerated characters.\n\nWhich one of the following statements is considered an assumption of this model?",
       "optionText": [
         "Exaggeration of characters in males, and female choosiness for exaggeration are both heritable.",
         "Neither exaggeration of characters in males, nor female choosiness for exaggeration are heritable.",
@@ -2081,9 +2081,9 @@
       "n": 72,
       "id": "703100",
       "part": "C",
-      "stem": "According to ABCDE model of flower development, different combinations of MADS box proteins belonging to class A, B, C, D and E bind to each other to form a tetrameric structure referred to as \"floral quartet\" as given below. The floral quartet bind to DNA to activate transcription of the genes needed to specify each floral organ types. AP1 = APETALA 1, AP3 = APETALA 3, Pl= PISTILLATA, AG= AGAMOUS STK = SEEDSTICK, SHP = SHATTERPROOF, SEP= SEPALLATA 1/2/3\n\n[[figure]]\n\nWhich one of the following options represents the combination of floral quartets that specify petals and carpel whorl of flower, respectively?",
+      "stem": "According to ABCDE model of flower development, different combinations of MADS box proteins belonging to class A, B, C, D and E bind to each other to form a tetrameric structure referred to as \"floral quartet\" as given below. The floral quartet bind to DNA to activate transcription of the genes needed to specify each floral organ types. AP1 = APETALA 1, AP3 = APETALA 3, PI = PISTILLATA, AG = AGAMOUS\nSTK = SEEDSTICK, SHP = SHATTERPROOF, SEP= SEPALLATA 1/2/3\n\n[[figure]]\n\nWhich one of the following options represents the combination of floral quartets that specify petals and carpel whorl of flower, respectively?",
       "optionText": [
-        "Band E",
+        "B and E",
         "C and D",
         "A and B",
         "D and E"
@@ -2614,7 +2614,7 @@
       "n": 90,
       "id": "703078",
       "part": "C",
-      "stem": "Given below are a list of sub-cellular compartments (Column X) and markers (Column Y).\n\n| Column X: Subcellular compartments | Column Y: Markers |\n|\nA. Endoplasmic reticulum | i. LC3b |\n|\nB. Golgi apparatus | ii. HSP60 |\n|\nC. Autophagosome | iii. Protein disulphide isomerase |\n|\nD. Mitochondria | iv. Mannosidase II |\n\nWhich one of the following options correctly matches the subcellular compartments with their markers?",
+      "stem": "Given below are a list of sub-cellular compartments (Column X) and markers (Column Y).\n\n| Column X: Subcellular compartments | Column Y: Markers |\n| A. Endoplasmic reticulum | i. LC3b |\n| B. Golgi apparatus | ii. HSP60 |\n| C. Autophagosome | iii. Protein disulphide isomerase |\n| D. Mitochondria | iv. Mannosidase II |\n\nWhich one of the following options correctly matches the subcellular compartments with their markers?",
       "optionText": [
         "A-iii, B-iv, C-i, D-ii",
         "A-iv, B-iii, C-ii, D-i",
@@ -2674,7 +2674,7 @@
       "n": 92,
       "id": "703140",
       "part": "C",
-      "stem": "Given below is a list of regulatory RNAs (Column X) and their modes of action (Column Y).\n\n| Column X: Regulatory RNA | Column Y: Mechanism for control of gene expression |\n|\nA. Riboswitch | i. Base-pairing with specific mRNAs and controlling their stability and translation. |\n|\nB. MicroRNA (miRNA) | ii. Change their conformation when bound to small molecules, usually metabolites. |\n|\nC. Small interfering RNAs (siRNAs) | iii. Complementary base pairing followed by RISC-mediated mRNA cleavage. |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
+      "stem": "Given below is a list of regulatory RNAs (Column X) and their modes of action (Column Y).\n\n| Column X: Regulatory RNA | Column Y: Mechanism for control of gene expression |\n| A. Riboswitch | i. Base-pairing with specific mRNAs and controlling their stability and translation. |\n| B. MicroRNA (miRNA) | ii. Change their conformation when bound to small molecules, usually metabolites. |\n| C. Small interfering RNAs (siRNAs) | iii. Complementary base pairing followed by RISC-mediated mRNA cleavage. |\n\nWhich one of the following options represents all correct matches between Column X and Column Y?",
       "optionText": [
         "A-ii, B-i, C-iii",
         "A-i, B-ii, C-iii",
@@ -2790,12 +2790,12 @@
       "n": 96,
       "id": "703102",
       "part": "C",
-      "stem": "The feedback control of the branched amino acid biosynthesis pathway in Arabidopsis is given below. The activity of Acetohydroxyacid Synthase (AHAS) enzyme is feedback inhibited by Leucine and Valine synergistically, whereas Isopropyl malate synthase (IPMS) enzyme activity is inhibited by Leucine only. Feedback resistant mutant lines of AHAS and IPMS genes are ahas2-1° and ipms1-1°, respectively.\n\n[[figure]]\n\nThe phenotype of these feedback resistant mutants was analyzed by growing them in the following Murashige and Skoog (MS) medium combinations.\nA. MS medium only\nB. MS medium supplemented with Leu only\nC. MS medium supplemented with Val + Leu\nD. MS medium supplemented with Val only Which one of the following statements is correct?",
+      "stem": "The feedback control of the branched amino acid biosynthesis pathway in Arabidopsis is given below. The activity of Acetohydroxyacid Synthase (AHAS) enzyme is feedback inhibited by Leucine and Valine synergistically, whereas Isopropyl malate synthase (IPMS) enzyme activity is inhibited by Leucine only. Feedback resistant mutant lines of AHAS and IPMS genes are ahas2-1ᴰ and ipms1-1ᴰ, respectively.\n\n[[figure]]\n\nThe phenotype of these feedback resistant mutants was analyzed by growing them in the following Murashige and Skoog (MS) medium combinations.\nA. MS medium only\nB. MS medium supplemented with Leu only\nC. MS medium supplemented with Val + Leu\nD. MS medium supplemented with Val only\n\nWhich one of the following statements is correct?",
       "optionText": [
-        "ahas2-1° will grow in (C) only, and ipms1-1° will grow in (B) only.",
-        "ahas2-1° will grow only in (D) and ipms1-1° will grow in both (A) and (B).",
-        "ahas2-1° will grow in both (A) and (C) and ipms1-1° will grow in both (A) and (B).",
-        "Both ahas2-1° and ipms1-1° mutants will grow in (A) only."
+        "ahas2-1ᴰ will grow in (C) only, and ipms1-1ᴰ will grow in (B) only.",
+        "ahas2-1ᴰ will grow only in (D) and ipms1-1ᴰ will grow in both (A) and (B).",
+        "ahas2-1ᴰ will grow in both (A) and (C) and ipms1-1ᴰ will grow in both (A) and (B).",
+        "Both ahas2-1ᴰ and ipms1-1ᴰ mutants will grow in (A) only."
       ],
       "options": [
         "703102-local-1",
@@ -2995,10 +2995,10 @@
       "n": 103,
       "id": "703087",
       "part": "C",
-      "stem": "Eukaryotic transcription factors TF1 and TF2 bind to independent cis regulatory elements (Cis1 and Cis2, respectively) upstream of TATA box and positively regulate gene expression. Histone modifier 1 (HM1) binds to TF1 but not to TF2. In order to determine how genes are regulated by these three factors, an in vitro transcription and translation assay was set up. A packaged DNA containing region from Cis1 to Cis2, along with eukaryotic minimal promoter fused upstream of a luciferase gene, was purified. The luciferase activity, upon addition of a combination of TF1, TF2 and/or HM1, in presence of RNA polymerase and translation mix is plotted below. IOOO 90!1 8() 70 ;;i.; g 600 ~.... 1:t 5(11 -= 400.; ::, ■ I ■ ■ I ■ I 100 0 R, A + + + + + + + + t•olymcro,c Trnnslolion + + + + + + + + Ut + + + + TF? + + + + HJ\\11 + + + + Which one of the following models best represents the results above?",
+      "stem": "Eukaryotic transcription factors TF1 and TF2 bind to independent cis regulatory elements (Cis1 and Cis2, respectively) upstream of TATA box and positively regulate gene expression. Histone modifier 1 (HM1) binds to TF1 but not to TF2. In order to determine how genes are regulated by these three factors, an in vitro transcription and translation assay was set up. A packaged DNA containing region from Cis1 to Cis2, along with eukaryotic minimal promoter fused upstream of a luciferase gene, was purified. The luciferase activity, upon addition of a combination of TF1, TF2 and/or HM1, in presence of RNA polymerase and translation mix is plotted below.\n\n[[figure]]\n\nWhich one of the following models best represents the results above?",
       "optionText": [
         "TF2 activates luciferase expression independent of TF1 and HM1.",
-        "HM 1 activates binding of either of TF1 or TF2 to their cognate Cis elements to activate luciferase expression.",
+        "HM1 activates binding of either of TF1 or TF2 to their cognate Cis elements to activate luciferase expression.",
         "TF1 binds to Cis1, recruits HM1 to modify DNA allowing TF2 to bind Cis2 to enhance luciferase expression.",
         "TF2 binds to Cis2, recruits HM1 to modify DNA allowing TF1 to bind Cis1 to activate luciferase expression."
       ],
@@ -3018,7 +3018,9 @@
         ],
         "fullPageScan": true
       },
-      "reviewStatus": "first-native-editorial-pass"
+      "reviewStatus": "first-native-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Luciferase activity bars with the TF1, TF2 and HM1 assay conditions below"
     },
     {
       "n": 104,
@@ -3412,7 +3414,7 @@
       "n": 117,
       "id": "703144",
       "part": "C",
-      "stem": "Results of immunoprecipitation (IP) of HA-Yfg are shown below.\n\n[[figure]]\n\nGiven below are options of controls that could be used to confirm that F1 p actually associates with HA-Yfg.\nA. Include a lane where α-HA is not added but Protein A-Sepharose is added\nB. Include a lane where neither α-HA nor Protein A-Sepharose are added\nC. Include a lane where α-HA is added but Protein A-Sepharose is not added\nD. Include a lane where α-Myc is added instead of α-HA before addition of Protein A-Sepharose. Which one of the following options represent(s) the most appropriate control(s)?",
+      "stem": "Results of immunoprecipitation (IP) of HA-Yfg are shown below.\n\n[[figure]]\n\nGiven below are options of controls that could be used to confirm that F₁β actually associates with HA-Yfg.\nA. Include a lane where α-HA is not added but Protein A-Sepharose is added\nB. Include a lane where neither α-HA nor Protein A-Sepharose are added\nC. Include a lane where α-HA is added but Protein A-Sepharose is not added\nD. Include a lane where α-Myc is added instead of α-HA before addition of Protein A-Sepharose. Which one of the following options represent(s) the most appropriate control(s)?",
       "optionText": [
         "A only",
         "A and B",
@@ -3503,11 +3505,11 @@
       "n": 120,
       "id": "703141",
       "part": "C",
-      "stem": "A researcher wants to stitch two fragments of DNA, \"A\" and \"B\" (shown in the figure below), using PCR. She uses primer pairs \"a\" and \"b\" to amplify DNA \"A\". Thereafter, she mixes equal concentrations of PCR amplified \"A\" and DNA \"B\" to set up a PCR using primers \" a' \" and \"c\".\n\n[[figure]]\n\nThe plus strand sequences of the two DNA fragments are given below (\".... \" stands for any of the four nucleotides): A: 5'-AGAGAGAGAGAGAGAG.................. GAGAGAGAGAGAGAGAGAGAG - 3' B: 5'-AGCTTGCATGCCTGCAGGTCGACT........................... TAGACGATGA- 3' Which one of the following options represents the correct sequence of primer \"b\"?",
+      "stem": "A researcher wants to stitch two fragments of DNA, \"A\" and \"B\" (shown in the figure below), using PCR. She uses primer pairs \"a\" and \"b\" to amplify DNA \"A\". Thereafter, she mixes equal concentrations of PCR amplified \"A\" and DNA \"B\" to set up a PCR using primers \" a' \" and \"c\".\n\n[[figure]]\n\nThe plus strand sequences of the two DNA fragments are given below (\".... \" stands for any of the four nucleotides):\n\nA: 5'-AGAGAGAGAGAGAGAG.................. GAGAGAGAGAGAGAGAGAGAG - 3'\nB: 5'-AGCTTGCATGCCTGCAGGTCGACT........................... TAGACGATGA- 3'\n\nWhich one of the following options represents the correct sequence of primer \"b\"?",
       "optionText": [
         "5'-CTCTCTCTCTCTCTCTCTTCGAACGTACGGACGTCCAGCTGA-3'",
         "5'-AGTCGACCTGCAGGCATGCAAGCTTCTCTCTCTCTCTCTC-3'",
-        "5'-AGCTTGCA TGCCTGCAGGTCGACTCTCTCTCTCTCTCTCTC-3'",
+        "5'-AGCTTGCATGCCTGCAGGTCGACTCTCTCTCTCTCTCTCTC-3'",
         "5'-AGTCGACCTGCAGGCATGCAAGCTGAGAGAGAGAGAGAG-3'"
       ],
       "options": [
@@ -3975,7 +3977,7 @@
       "n": 136,
       "id": "703112",
       "part": "C",
-      "stem": "Certain statements are made below about hemoglobin.\nA. HbA₁c has glucose attached to the terminal valine in each β chain.\nB. NADH-methemoglobin reductase system in RBC converts methemoglobin to hemoglobin.\nC. O₂ binds to the Fe2+ in the heme moiety of hemoglobin to form oxyhemoglobin.\nD. The affinity of hemoglobin for 02 is much higher than that of its affinity for carbon monoxide. Which one of the following options represents combination of all correct statements?",
+      "stem": "Certain statements are made below about hemoglobin.\nA. HbA₁c has glucose attached to the terminal valine in each β chain.\nB. NADH-methemoglobin reductase system in RBC converts methemoglobin to hemoglobin.\nC. O₂ binds to the Fe²⁺ in the heme moiety of hemoglobin to form oxyhemoglobin.\nD. The affinity of hemoglobin for O₂ is much higher than that of its affinity for carbon monoxide. Which one of the following options represents combination of all correct statements?",
       "optionText": [
         "A and B",
         "C and D",
@@ -4004,7 +4006,7 @@
       "n": 137,
       "id": "703082",
       "part": "C",
-      "stem": "Match the major cell cycle regulatory proteins in Column (X) and their typical function in Column (Y)\n\n| Column X: Cell-cycle regulatory proteins | Column Y: Typical function |\n|\nA. Wee1 | (i) Suppresses G₁/S-Cdk and S-Cdk activities after DNA damage |\n|\nB. p27 | (ii) Phosphorylates inhibitory sites in Cdk |\n|\nC. p21 | (iii) Activates APC/C in late mitosis and early G₁ phase |\n|\nD. Cdh1 | (iv) Suppresses G₁/S-Cdk and S-Cdk activities in G₁ phase |\n\nWhich one of the following options represents the correct match between column X and column Y?",
+      "stem": "Match the major cell cycle regulatory proteins in Column (X) and their typical function in Column (Y)\n\n| Column X: Cell-cycle regulatory proteins | Column Y: Typical function |\n| A. Wee1 | (i) Suppresses G₁/S-Cdk and S-Cdk activities after DNA damage |\n| B. p27 | (ii) Phosphorylates inhibitory sites in Cdk |\n| C. p21 | (iii) Activates APC/C in late mitosis and early G₁ phase |\n| D. Cdh1 | (iv) Suppresses G₁/S-Cdk and S-Cdk activities in G₁ phase |\n\nWhich one of the following options represents the correct match between column X and column Y?",
       "optionText": [
         "A-(ii), B-(iv), C-(i), D-(iii)",
         "A-(ii), B-(i), C-(iv), D-(iii)",
@@ -4093,7 +4095,7 @@
       "n": 140,
       "id": "703103",
       "part": "C",
-      "stem": "Given below is the list of F-box proteins of the SCF ubiquitin E3 ligase complex (Column X) and their associated regulatory proteins of phytohormone pathways (Column Y).\n\n| Column X | Column Y |\n|\nA. TIR1 | i. Degradation of JAZ repressor protein |\n|\nB. COI1 | ii. Targets the transcription activator EIN3 for degradation |\n|\nC. SLY1 | iii. Degradation of AUX/IAA repressor protein |\n|\nD. EBF1 | iv. Degradation of GID1-bound DELLA repressor |\n\nWhich of the following combinations represents the correct match between Column X and Column Y?",
+      "stem": "Given below is the list of F-box proteins of the SCF ubiquitin E3 ligase complex (Column X) and their associated regulatory proteins of phytohormone pathways (Column Y).\n\n| Column X | Column Y |\n| A. TIR1 | i. Degradation of JAZ repressor protein |\n| B. COI1 | ii. Targets the transcription activator EIN3 for degradation |\n| C. SLY1 | iii. Degradation of AUX/IAA repressor protein |\n| D. EBF1 | iv. Degradation of GID1-bound DELLA repressor |\n\nWhich of the following combinations represents the correct match between Column X and Column Y?",
       "optionText": [
         "A-i, B-iii, C-ii, D-iv",
         "A-iii, B-iv, C-i, D-ii",
@@ -4180,7 +4182,7 @@
       "n": 143,
       "id": "703134",
       "part": "C",
-      "stem": "The following tree shows phylogenetic relationships between species A to\nD.\n\n[[figure]]\n\nWhich of the following molecular mechanisms would be responsible for the phylogenetic relationships shown between species A to D?",
+      "stem": "The following tree shows phylogenetic relationships between species A to D.\n\n[[figure]]\n\nWhich of the following molecular mechanisms would be responsible for the phylogenetic relationships shown between species A to D?",
       "optionText": [
         "Gene duplication",
         "Horizontal gene transfer",
@@ -4205,7 +4207,7 @@
       },
       "reviewStatus": "first-native-editorial-pass",
       "figureRequired": true,
-      "figureAlt": "Two phylogenetic patterns for species A–D"
+      "figureAlt": "Phylogenetic tree with two corresponding sets of species A–D"
     },
     {
       "n": 144,
