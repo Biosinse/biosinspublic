@@ -1,6 +1,6 @@
 {
   "status": "draft-not-publishable",
-  "completed": 70,
+  "completed": 105,
   "rows": [
     {
       "n": 1,
@@ -1346,6 +1346,685 @@
         "703522-local-2",
         "703522-local-3",
         "703522-local-4"
+      ]
+    },
+    {
+      "n": 71,
+      "id": "703640",
+      "part": "C",
+      "stem": "The interpretation of any clinical laboratory test is done by comparing the patient's results to the test's reference intervals. For example, the reference interval for white blood cells (WBC) in human adults is 4,500 - 11,000 cells/microlitre. Estimation of this reference interval is done by testing",
+      "optionText": [
+        "a large number of healthy adults and estimating the range between 2.5 to 97.5 percentiles of the reference population.",
+        "a large number of healthy adults and estimating the range between 5 to 95 percentiles of the reference population.",
+        "a large number of random adults and estimating the range between 5 to 95 percentiles of the reference population.",
+        "a large number of random adults and estimating the range between −1.64 and +1.64 standard deviations either side of the mean of the reference population."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703640-local-1",
+        "703640-local-2",
+        "703640-local-3",
+        "703640-local-4"
+      ]
+    },
+    {
+      "n": 72,
+      "id": "703632",
+      "part": "C",
+      "stem": "Cystic fibrosis is caused by a recessive allele. Roughly one out of every 500 individuals (0.20%) have this disease. Using the Hardy-Weinberg equation, the percentage of individuals who are carriers of the recessive allele for the disease is",
+      "optionText": [
+        "10.2",
+        "1.0",
+        "15.2",
+        "7.6"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703632-local-1",
+        "703632-local-2",
+        "703632-local-3",
+        "703632-local-4"
+      ]
+    },
+    {
+      "n": 73,
+      "id": "703577",
+      "part": "C",
+      "stem": "The Ran GTPase imposes directionality on transport through nuclear pore complexes (NPCs). Like other GTPases, Ran is a molecular switch that can exist in two conformational states, depending on whether bound to GDP or GTP. Possible reasons for compartmentalization of Ran-GTP accumulation are:\n\nA. Ran-GAP is enriched in the nucleus\nB. Ran-GAP is localized in the cytosol\nC. Ran-GEF is enriched in the nucleus\nD. The nuclear import receptors help in the compartmentalization of Ran-GTP\n\nWhich of the options below has all the correct statements about Ran-GTP compartmentalization?",
+      "optionText": [
+        "A only",
+        "A and B",
+        "B and C",
+        "C and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703577-local-1",
+        "703577-local-2",
+        "703577-local-3",
+        "703577-local-4"
+      ]
+    },
+    {
+      "n": 74,
+      "id": "703608",
+      "part": "C",
+      "stem": "During physical exercise, a large amount of oxygen is delivered to the active muscles by many physiological adjustments including a change in the P₅₀ value (which is determined by PO₂ at which hemoglobin is half-saturated with oxygen). The following proposed statements explain the mechanism of change in P₅₀ during exercise:\n\nA. P₅₀ is increased during exercise as the temperature rises in active muscles.\nB. During exercise, metabolites accumulate in the active muscles resulting in higher pH that increases P₅₀.\nC. P₅₀ is increased during exercise as CO₂ is decreased in active muscles.\nD. An increase in 2,3-DPG has been reported in non-trained person within 60 min of exercise resulting in higher P₅₀.\n\nWhich one of the following options represents the correct combination of the above statements?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "C and D",
+        "A and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703608-local-1",
+        "703608-local-2",
+        "703608-local-3",
+        "703608-local-4"
+      ]
+    },
+    {
+      "n": 75,
+      "id": "703575",
+      "part": "C",
+      "stem": "Given below are a few statements regarding the rate of glycolysis, gluconeogenesis and glycogen metabolism.\n\nA. Increased blood glucose would decrease gluconeogenesis and increase glycogen synthesis.\nB. Increased levels of fructose-1,6-bisphosphate inhibits glycolysis.\nC. Increased blood glucagon inhibits glycogen synthesis and stimulates glycogen break down.\nD. Increase in AMP levels inhibits glycolysis and stimulates gluconeogenesis.\n\nWhich one of the following options represents INCORRECT statements?",
+      "optionText": [
+        "A and D",
+        "B and D",
+        "A and C",
+        "B and C"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703575-local-1",
+        "703575-local-2",
+        "703575-local-3",
+        "703575-local-4"
+      ]
+    },
+    {
+      "n": 76,
+      "id": "703629",
+      "part": "C",
+      "stem": "In a line transect of length L and half-width w, designed for estimating the density of gaur (D = N/2Lw), N animals were counted.\n\nThe following statements represent possible assumptions about population sampling.\n\nA. The probability of detection is independent of distance from the transect line.\nB. The animals in question are uniformly distributed through the study area.\nC. The animals are deemed to be stationary and thus detected only once during the sampling.\nD. Animals on the line will be detected with a probability equal to 1.\n\nSelect the options that are considered as assumptions in line transect sampling.",
+      "optionText": [
+        "A and B",
+        "C and D",
+        "A and C",
+        "B and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703629-local-1",
+        "703629-local-2",
+        "703629-local-3",
+        "703629-local-4"
+      ]
+    },
+    {
+      "n": 77,
+      "id": "703603",
+      "part": "C",
+      "stem": "Biosynthesis of glutamine and asparagine is sensitive to light and to the availability of reduced carbon. Following are a few statements regarding the same.\n\nA. Expression of the plastid-localized Glutamine Synthetase (GS) gene is upregulated by light.\nB. Darkness promotes the expression of Asparagine Synthetase (AS) gene.\nC. Expression of GS is inhibited by sucrose while that of AS is upregulated by sucrose.\nD. Asparagine is a more efficient carbon source than glutamine.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A, B and D",
+        "B, C and D",
+        "A, B and C",
+        "A, C and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703603-local-1",
+        "703603-local-2",
+        "703603-local-3",
+        "703603-local-4"
+      ]
+    },
+    {
+      "n": 78,
+      "id": "703639",
+      "part": "C",
+      "stem": "Given below are a few statements on transgenic plants.\n\nA. Transgenic plants generated using a transformation vector with the CaMV35S promoter-GUS-35SpA cassette can show variations in expression levels of GUS protein in independent transgenic events due to differences in strength of promoter used to express the GUS gene.\nB. A transgenic plant containing two insertions of the transgene cassette as inverted repeats in tandem would segregate in a 3:1 ratio for the transgenic phenotype on backcrossing the transgenic plant with the untransformed parent.\nC. A transgene containing a potential polyadenylation signal in its coding sequence would generate full-length transgene mRNA but a truncated transgenic protein.\nD. A gene-pyramiding experiment to bring together two transgenic traits by crossing independent homozygous single-copy transgenic lines for each trait would produce a plant homozygous for both the transgenes in the F2 generation.\n\nWhich one of the following options represents a combination of only correct statements?",
+      "optionText": [
+        "A and B",
+        "C and D",
+        "D only",
+        "A and C"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703639-local-1",
+        "703639-local-2",
+        "703639-local-3",
+        "703639-local-4"
+      ]
+    },
+    {
+      "n": 79,
+      "id": "703586",
+      "part": "C",
+      "stem": "Given below are a few statements related to enzymes and their functions in molecular reactions.\n\nA. Alkaline phosphatases remove 3′ phosphates from DNA and RNA.\nB. S1 nuclease removes single-stranded regions from partially double-stranded DNA.\nC. 5′ end-labelling of DNA molecules can be done by using polynucleotide kinase which transfers a ³²P-labelled phosphate group to the 5′ end of dephosphorylated DNA.\nD. 3′-5′ exonuclease activity of Taq polymerase releases the reporter from the 3′ end of Taqman probes in qPCR.\n\nWhich one of the following options represents a combination of all correct statements?",
+      "optionText": [
+        "A and D",
+        "B and C",
+        "B and D",
+        "A and C"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703586-local-1",
+        "703586-local-2",
+        "703586-local-3",
+        "703586-local-4"
+      ]
+    },
+    {
+      "n": 80,
+      "id": "703631",
+      "part": "C",
+      "stem": "Phylogenetic trees are used to examine\n\nA. relatedness among different populations, species or genera.\nB. similarity in characters among different populations, species or genera.\nC. common ancestry among different populations, species or genera.\nD. functional significance of traits in populations, species or genera.\n\nFrom the above statements, select the correct combination of statements that best represent the utility of phylogenetic trees.",
+      "optionText": [
+        "B, C and D",
+        "A, B and D",
+        "A, B and C",
+        "A, C and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703631-local-1",
+        "703631-local-2",
+        "703631-local-3",
+        "703631-local-4"
+      ]
+    },
+    {
+      "n": 81,
+      "id": "703601",
+      "part": "C",
+      "stem": "Following are certain statements regarding Crassulacean Acid Metabolism (CAM) plants:\n\nA. The HCO₃⁻ concentration is enriched in the cytosol during night by the CO₂ coming from the external atmosphere through the open stomata and the mitochondrial respiration.\nB. Oxaloacetate produced by the action of PEPCase is stored in the vacuole during dark.\nC. During light, oxaloacetate produces malate that provides CO₂ for Calvin-Benson cycle in the chloroplast.\nD. During dark, phosphoenolpyruvate is produced by the breakdown of starch present in the chloroplast.\nE. CAM is a mechanism of concentrating CO₂ around Rubisco by keeping stomata closed during day.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A, B and E",
+        "B, C and E",
+        "A, C and D",
+        "A, D and E"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703601-local-1",
+        "703601-local-2",
+        "703601-local-3",
+        "703601-local-4"
+      ]
+    },
+    {
+      "n": 82,
+      "id": "703584",
+      "part": "C",
+      "stem": "In order to investigate the involvement of the following proteins in the mismatch repair mechanism (MMR), an in vitro reconstitution experiment was performed. A 5′-nicked circular DNA substrate having a C:C mismatch at the PstI site was incubated with different combination of proteins (as shown below), where upon the repair of C:C mismatch, the PstI site will be regenerated. Following the incubation, the resulting DNA were digested with PstI and ScaI restriction endonucleases, and the products were electrophoresed in 0.8% agarose gel.\n\n[[figure]]\n\nBased on the results obtained identify the INCORRECT statement.",
+      "optionText": [
+        "Msh2-Msh6 complex is required for the repair of the C:C mismatched DNA.",
+        "Polδ and Msh2-Msh6 complex are necessary for the repair of the C:C mismatched DNA.",
+        "Polδ and Msh2-Msh6 complex are sufficient for the repair of the C:C mismatched DNA.",
+        "ExoI and Rad27 are redundant to each other for the repair of the C:C mismatched DNA."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Original circular DNA substrate and mismatch repair gel",
+      "options": [
+        "703584-local-1",
+        "703584-local-2",
+        "703584-local-3",
+        "703584-local-4"
+      ]
+    },
+    {
+      "n": 83,
+      "id": "703574",
+      "part": "C",
+      "stem": "Which one of the following options represents a classical Hoogsteen base pairing?",
+      "optionText": [
+        "anti A base-paired with anti T",
+        "anti G base-paired with anti C",
+        "syn A base-paired with anti T",
+        "anti G base-paired with anti U"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703574-local-1",
+        "703574-local-2",
+        "703574-local-3",
+        "703574-local-4"
+      ]
+    },
+    {
+      "n": 84,
+      "id": "703590",
+      "part": "C",
+      "stem": "SLN1 receptor, a part of a two-component system, is required for osmoregulation in yeast. The yeast mutant (sln1) lacking the SLN1 receptor protein dies. A researcher tries to rescue the mutant by expressing an Arabidopsis gene for the cytokinin receptor, CRE1, which like SLN1 is also a histidine kinase that acts through a two-component system.\n\nThe following statements are made regarding the outcome of the experiment.\n\nA. SLN1 and CRE1 proteins respond to the same external signals and therefore, CRE1 rescues the yeast mutant.\nB. As CRE1 cannot interact with the downstream signaling pathway in the yeast, it will not rescue the yeast mutant.\nC. CRE1 will rescue the yeast mutant, only if cytokinin is present.\nD. The effector domains of CRE1 and SLN1 proteins are sufficiently similar and therefore, CRE1 can induce the downstream signaling pathway and rescue the yeast mutant.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A and C",
+        "C and D",
+        "A only",
+        "B only"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703590-local-1",
+        "703590-local-2",
+        "703590-local-3",
+        "703590-local-4"
+      ]
+    },
+    {
+      "n": 85,
+      "id": "703644",
+      "part": "C",
+      "stem": "A student used the mark-recapture method to assess the population size of grasshopper in a field. The student was asked to repeat the recapture procedure once on three consecutive days. The procedure followed by the student and the observations made are as follows:\n\nA. On day one, 40 grasshoppers were captured, marked and released back in the field.\nB. On day two, 60 grasshoppers were re-captured of which, 4 were marked. He marked the unmarked ones and released all 60 in the field.\nC. On day three, 50 grasshoppers were re-captured of which 7 were marked. He marked the unmarked ones and released all 50 in the field.\nD. On day four, 25 grasshoppers were re-captured of which 6 were marked.\n\nThe student was asked to calculate the population size based on the mean of the three observations. The estimated population size is:",
+      "optionText": [
+        "600",
+        "~622",
+        "~351",
+        "~454"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703644-local-1",
+        "703644-local-2",
+        "703644-local-3",
+        "703644-local-4"
+      ]
+    },
+    {
+      "n": 86,
+      "id": "703595",
+      "part": "C",
+      "stem": "The following statements have been made regarding cell specification in an early embryo:\n\nA. The entire embryo rarely interacts with its environment, and its developmental trajectory cannot be guided by its immediate \"ecosystem\".\nB. When cells are removed, changes in cellular biochemistry and function are never preceded by a process involving the commitment of the cell to a certain fate.\nC. The fate of a cell or a tissue in the intact embryo is said to be specified when it is not capable of differentiating autonomously on being placed in a neutral environment, such as a petri dish or test tube.\nD. If cells are removed, the interactions of the remaining cells compensate the fate of the removed cells, because the fate of a cell depends upon the conditions in which the cell finds itself.\n\nWith regard to the experiment shown below, where removal of cells from an early blastula leads to normal development of the larval form, which one of the above combination of statements apply to the development of the organism?\n\n[[figure]]",
+      "optionText": [
+        "A and D",
+        "Only D",
+        "B and C",
+        "Only C"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Original blastula cell removal and resulting larval development",
+      "options": [
+        "703595-local-1",
+        "703595-local-2",
+        "703595-local-3",
+        "703595-local-4"
+      ]
+    },
+    {
+      "n": 87,
+      "id": "703604",
+      "part": "C",
+      "stem": "Sucrose-phosphate synthase (SPS) is a key enzyme in the biosynthesis of sucrose in plants. Following are certain statements regarding SPS:\n\nA. Uridine-diphosphate glucose and fructose-6-phosphate are the substrates for SPS.\nB. SPS directly converts its substrate into sucrose.\nC. Phosphorylation activates while dephosphorylation inactivates SPS.\nD. SPS converts its substrate into sucrose-6-phosphate which is then converted to sucrose by the action of sucrose-phosphate phosphatase.\nE. Glucose 6-phosphate activates while Pi inactivates SPS.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "optionText": [
+        "A, C and D",
+        "A, B and E",
+        "B, C and D",
+        "A, D and E"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703604-local-1",
+        "703604-local-2",
+        "703604-local-3",
+        "703604-local-4"
+      ]
+    },
+    {
+      "n": 88,
+      "id": "703611",
+      "part": "C",
+      "stem": "Given below are the blood clotting factors in column X and their names in column Y.\n\n| Column X | Column Y |\n| a. XII | i. Fitzgerald factor |\n| b. HMWK | ii. Laki-Lorand factor |\n| c. Pre-Ka | iii. Stuart-Prower factor |\n| d. X | iv. Fletcher factor |\n\nWhich of the following combination is a correct match of the factor with its name.",
+      "optionText": [
+        "a-iv, b-iii, c-i, d-ii",
+        "a-ii, b-iii, c-i, d-iv",
+        "a-ii, b-i, c-iv, d-iii",
+        "a-i, b-ii, c-iv, d-iii"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703611-local-1",
+        "703611-local-2",
+        "703611-local-3",
+        "703611-local-4"
+      ]
+    },
+    {
+      "n": 89,
+      "id": "703585",
+      "part": "C",
+      "stem": "In vivo interaction between FLAG-tagged protein P and chaperone H was examined by co-immunoprecipitation (co-IP). Co-chaperone A was included and the co-IP was performed in the presence or absence of cycloheximide (CHX). The results of the co-IP experiments are shown below.\n\n[[figure]]\n\nWhich of the following interpretations from these experiments is INCORRECT?",
+      "optionText": [
+        "Protein P interacts with chaperone H and co-chaperone A.",
+        "Chaperone H interacts only with the newly synthesized protein P.",
+        "Interaction between co-chaperone A and protein P is independent of chaperone H.",
+        "Interaction between chaperone H and protein P is independent of co-chaperone A."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "FLAG immunoprecipitation and Western blot under indicated conditions",
+      "options": [
+        "703585-local-1",
+        "703585-local-2",
+        "703585-local-3",
+        "703585-local-4"
+      ]
+    },
+    {
+      "n": 90,
+      "id": "703599",
+      "part": "C",
+      "stem": "Overexpression of protein 'A' in the brain of Drosophila melanogaster causes the degradation of ovaries in the animal. Overexpression of a secretion-incompetent allele of 'A' does not cause this phenotype. However, downregulation of protein 'B' in ovaries concomitant with overexpression of protein 'A' in the brain prevents ovary degradation. 'A' and 'B' are found to physically interact in ovary lysates. In the light of the above experiments, which of the following inferences would be correct?",
+      "optionText": [
+        "The protein 'A' cell autonomously influences ovary development while B is secreted to influence brain function.",
+        "'A' is a ligand secreted from the brain and 'B' is a receptor in ovaries.",
+        "'A' is a neurotransmitter secreted from the brain and 'B' is a signal transducer in the ovaries.",
+        "'A' is a receptor secreted from the ovaries and 'B' is a ligand in the ovary cell membrane."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703599-local-1",
+        "703599-local-2",
+        "703599-local-3",
+        "703599-local-4"
+      ]
+    },
+    {
+      "n": 91,
+      "id": "703600",
+      "part": "C",
+      "stem": "In the classic ABCDE model of flower development, different combinations of ABCDE class genes result in different whorls of organs. Which one of the following models would likely give rise to unisexual flower structures?",
+      "optionText": [
+        "Model pair 1",
+        "Model pair 2",
+        "Model pair 3",
+        "Model pair 4"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "optionFiguresRequired": true,
+      "options": [
+        "703600-local-1",
+        "703600-local-2",
+        "703600-local-3",
+        "703600-local-4"
+      ]
+    },
+    {
+      "n": 92,
+      "id": "703625",
+      "part": "C",
+      "stem": "An ecological community is more than just the sum of the attributes of the constituent species. Which one of the following options is NOT an attribute of ecological communities?",
+      "optionText": [
+        "Local extinction of a species caused by demographic stochasticity.",
+        "Logseries species abundance distributions.",
+        "Stability of a food web in the face of disturbance.",
+        "The limits to similarity of competing species."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703625-local-1",
+        "703625-local-2",
+        "703625-local-3",
+        "703625-local-4"
+      ]
+    },
+    {
+      "n": 93,
+      "id": "703581",
+      "part": "C",
+      "stem": "Some features mentioned below are important for the segregation of homologous chromosomes in meiosis I.\n\nA. Synaptonemal complex formation between homologous chromosomes.\nB. Degradation of cohesins at the chromosome arms.\nC. Retention of cohesins at the centromeres.\nD. Bi-orientation of kinetochores of sister chromatids.\n\nWhich one of the following options has all correct features?",
+      "optionText": [
+        "A and B only",
+        "A and C only",
+        "A, B and C only",
+        "A, B, C and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703581-local-1",
+        "703581-local-2",
+        "703581-local-3",
+        "703581-local-4"
+      ]
+    },
+    {
+      "n": 94,
+      "id": "703612",
+      "part": "C",
+      "stem": "The following statements are made for the effect of hormones on the glomerular filtration rate (GFR).\n\nA. Norepinephrine, epinephrine, and endothelin constrict renal blood vessels and decrease GFR.\nB. Endothelin dilates renal blood vessels to increase GFR.\nC. Norepinephrine and endothelin constrict renal blood vessels and decrease GFR, while epinephrine dilates renal blood vessels to increase GFR.\nD. Prostaglandin (PGE₂) and bradykinin decrease renal vascular resistance and increase GFR.\n\nWhich one of the following options represents the combination of correct statements?",
+      "optionText": [
+        "A and B",
+        "B and C",
+        "C and D",
+        "A and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703612-local-1",
+        "703612-local-2",
+        "703612-local-3",
+        "703612-local-4"
+      ]
+    },
+    {
+      "n": 95,
+      "id": "703598",
+      "part": "C",
+      "stem": "In a hypothetical organism, at a four-celled embryonic stage, blastomere 'X' instructs one of the daughter cells of an adjoining blastomere 'Y' to take the fate 'Ya'. The other daughter cell takes the fate 'Yp'. This is illustrated in the figure below as lineages for Ya and Yp. If the X blastomere is removed, both daughter cells take up the Yp fate.\n\n[[figure]]\n\nThis instruction is mediated by a paracrine factor, Pap2 secreted by X blastomere interacting with Pap5 present on the membrane of Y blastomere.\n\nThe following experimental manipulations were carried out, which involved creating partial genetically mosaic embryos in vitro and following the fate of the Y blastomere.\n\nWhich one of the mosaics will show a developmental pattern similar to that when blastomere X is removed?",
+      "optionText": [
+        "X blastomere null for Pap2 and wild type Y blastomere",
+        "Wild type X blastomere and constitutively activated Pap5 Y blastomere",
+        "X blastomere null for Pap2 and constitutively activated Pap5 Y blastomere",
+        "X blastomere null for Pap5 and wild type Y blastomere"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Normal blastomere development versus development in the absence of X",
+      "options": [
+        "703598-local-1",
+        "703598-local-2",
+        "703598-local-3",
+        "703598-local-4"
+      ]
+    },
+    {
+      "n": 96,
+      "id": "703645",
+      "part": "C",
+      "stem": "The CDS of the shortest isoform of human gene 'A' is cloned into a 3.3 kb vector under a CMV promoter at the BamHI and XhoI sites (pCMV-A vector).\n\n[[figure]]\n\nFrom the agarose gel and SDS-PAGE images shown above, which one of the following is most likely true for protein A in HeLa cells:",
+      "optionText": [
+        "Protein A forms homo-multimers.",
+        "Protein A is degraded by the lysosome.",
+        "Protein A is polyubiquitinated.",
+        "Protein A localizes to autophagosomes."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Original restriction digest gel and Western blot",
+      "options": [
+        "703645-local-1",
+        "703645-local-2",
+        "703645-local-3",
+        "703645-local-4"
+      ]
+    },
+    {
+      "n": 97,
+      "id": "703642",
+      "part": "C",
+      "stem": "A researcher used CRISPR-Cas9 system and observed a different type of mutation in two alleles of a target gene in a T₀ transgenic plant. These mutations are designated as follows:\n\nAllele 1: addition of a nucleotide\nAllele 2: deletion of a nucleotide\n\nThe observed mutations can be classified as",
+      "optionText": [
+        "monoallelic mutations.",
+        "biallelic heterozygous mutations.",
+        "biallelic homozygous mutations.",
+        "chimeric mutations."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703642-local-1",
+        "703642-local-2",
+        "703642-local-3",
+        "703642-local-4"
+      ]
+    },
+    {
+      "n": 98,
+      "id": "703589",
+      "part": "C",
+      "stem": "Which one of the following options represents all correct matches between Column X and Column Y?\n\n| Column X: Microorganism | Column Y: Host receptor |\n| A. Influenza virus | i. N-acetylglucosamine |\n| B. Entamoeba histolytica | ii. CD44 |\n| C. Streptococcus pyogenes | iii. Sialic acid residues of glycoproteins and glycolipids |\n| D. Human immunodeficiency virus | iv. CD4 |",
+      "optionText": [
+        "A-i, B-ii, C-iii, D-iv",
+        "A-ii, B-iv, C-i, D-iii",
+        "A-iv, B-ii, C-iii, D-i",
+        "A-iii, B-i, C-ii, D-iv"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703589-local-1",
+        "703589-local-2",
+        "703589-local-3",
+        "703589-local-4"
+      ]
+    },
+    {
+      "n": 99,
+      "id": "703613",
+      "part": "C",
+      "stem": "Given below are a few statements on concepts of molecular breeding.\n\nA. Correlations between quantitative traits can be because of pleiotropic effects of the same gene and/or genetic linkage of genes associated with the traits.\nB. In a Recombinant Inbred Line (RIL) population, genetic segregation of both dominant and codominant markers occurs in a 1:1 ratio.\nC. Near isogenic lines (NILs) can be produced by repeated backcrossing of the F1 to a recurrent parent.\nD. SNPs are dominant markers.\n\nWhich one of the following options represents all correct statements?",
+      "optionText": [
+        "A and B only",
+        "A, B and D",
+        "A, B and C",
+        "C and D only"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703613-local-1",
+        "703613-local-2",
+        "703613-local-3",
+        "703613-local-4"
+      ]
+    },
+    {
+      "n": 100,
+      "id": "703606",
+      "part": "C",
+      "stem": "ABA plays an important role in plant response to water stress. In the table below, column X represents some of the important enzymes in ABA biosynthesis/degradation pathways, while column Y summarizes the major function of these enzymes.\n\n| Column X (Enzymes) | Column Y (Functions) |\n| A. 9-cis-epoxycarotenoid dioxygenase | i. Involved in the oxidative catabolism of ABA |\n| B. Cytochrome P450 monooxygenase CYP707A3 | ii. Production of a sugar-conjugated form of ABA |\n| C. ABA glucosyltransferase | iii. Xanthoxin production |\n| D. β-glucosidase | iv. Releases ABA from its sugar-conjugated form |\n\nChoose the option showing the correct match between column X and column Y?",
+      "optionText": [
+        "A-iv, B-ii, C-i, D-iii",
+        "A-iii, B-i, C-ii, D-iv",
+        "A-ii, B-iii, C-iv, D-i",
+        "A-i, B-iv, C-iii, D-ii"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703606-local-1",
+        "703606-local-2",
+        "703606-local-3",
+        "703606-local-4"
+      ]
+    },
+    {
+      "n": 101,
+      "id": "703626",
+      "part": "C",
+      "stem": "The following statements represent possible outcomes of competition between two species.\n\nA. Niche differentiation between species\nB. Expansion of fundamental niche of both species\nC. Expansion of realized niche of both species\nD. Character displacement between species\n\nWhich one of the following options represents the correct set of possible outcomes?",
+      "optionText": [
+        "A and C",
+        "B and D",
+        "A and D",
+        "A and B"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703626-local-1",
+        "703626-local-2",
+        "703626-local-3",
+        "703626-local-4"
+      ]
+    },
+    {
+      "n": 102,
+      "id": "703571",
+      "part": "C",
+      "stem": "Given below are four topology diagrams corresponding to different proteins. N and C denote the N- and C-terminal ends of the protein chains.\n\n[[figure]]\n\nWhich one of the following statements is CORRECT?",
+      "optionText": [
+        "All four are of different folds.",
+        "All four are of the same fold.",
+        "(A), (C) and (D) are of the same fold.",
+        "(A) and (C) are of the same fold."
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "figureRequired": true,
+      "figureAlt": "Four protein topology diagrams A–D",
+      "options": [
+        "703571-local-1",
+        "703571-local-2",
+        "703571-local-3",
+        "703571-local-4"
+      ]
+    },
+    {
+      "n": 103,
+      "id": "703635",
+      "part": "C",
+      "stem": "The following statements describe different patterns of sequence evolution.\n\nA. Most non-synonymous mutations are selected against.\nB. Synonymous mutations can accumulate.\nC. The ratio of non-synonymous to synonymous substitutions is high.\nD. Non-synonymous sites accumulate mutations at higher rates.\n\nWhich one of the options is NOT true about sequence evolution under purifying selection?",
+      "optionText": [
+        "A and B",
+        "C and D",
+        "A and C",
+        "B and D"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703635-local-1",
+        "703635-local-2",
+        "703635-local-3",
+        "703635-local-4"
+      ]
+    },
+    {
+      "n": 104,
+      "id": "703634",
+      "part": "C",
+      "stem": "Molecular phylogeny indicates that whales are closely related to the artiodactyls. Given this information, select the phylogenetic tree that shows the correct set of terrestrial animals with which modern whales share their most recent ancestry.",
+      "optionText": [
+        "Phylogenetic tree 1",
+        "Phylogenetic tree 2",
+        "Phylogenetic tree 3",
+        "Phylogenetic tree 4"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "optionFiguresRequired": true,
+      "options": [
+        "703634-local-1",
+        "703634-local-2",
+        "703634-local-3",
+        "703634-local-4"
+      ]
+    },
+    {
+      "n": 105,
+      "id": "703636",
+      "part": "C",
+      "stem": "In a frog species, foot webbing is controlled by a single gene where the allele for nonwebbed feet (W) is dominant and webbed feet (w) is recessive. Assume there is a population of 500 individuals, where 320 have the genotype WW, 160 have the heterozygous genotype of Ww, and 20 have the genotype ww.\n\nWhat are the frequencies of the three genotypes and alleles in this population?",
+      "optionText": [
+        "Genotype frequencies: 0.04 WW, 0.32 Ww and 0.64 ww; Allele Frequencies W - 0.5 and w - 0.5",
+        "Genotype frequencies: 0.32 WW, 0.64 Ww and 0.04 ww; Allele Frequencies W - 0.8 and w - 0.2",
+        "Genotype frequencies: 0.64 WW, 0.32 Ww and 0.04 ww; Allele Frequencies W - 0.8 and w - 0.2",
+        "Genotype frequencies: 0.34 WW, 0.34 Ww and 0.32 ww; Allele Frequencies W - 0.5 and w - 0.5"
+      ],
+      "reviewStatus": "source-text-editorial-pass",
+      "options": [
+        "703636-local-1",
+        "703636-local-2",
+        "703636-local-3",
+        "703636-local-4"
       ]
     }
   ]
