@@ -12,9 +12,12 @@ test('original paper contains every question and artwork with stable option IDs'
  assert.equal(p.questions.length,145);
  assert.equal(p.questions[0].id,'458908856');
  assert.deepEqual(p.questions[0].options,['4589083421','4589083422','4589083423','4589083424']);
- const a=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2026/'));assert.equal(a.length,145);
- assert.equal(new Set(a.map(x=>x.path)).size,145);
- for(const x of a){assert.match(x.path,/\.jpg$/);assert.equal(x.bytes[0],255);assert.equal(x.bytes[1],216);}
+ const a=paperAssets().filter(x=>x.path.startsWith('/assets/papers/csir-2026/'));assert.equal(a.length,14);
+ assert.equal(new Set(a.map(x=>x.path)).size,14);
+ for(const x of a){assert.match(x.path,/figure-.*\.png$/);assert.deepEqual([...x.bytes.subarray(0,8)],[137,80,78,71,13,10,26,10]);assert.ok(x.bytes.readUInt32BE(16)>0);assert.ok(x.bytes.readUInt32BE(20)>0);}
+ assert.equal(p.questions.filter(q=>q.image).length,10);
+ assert.equal(p.questions[140].optionFigures.length,4);
+ for(const q of p.questions){assert.ok(q.stem.trim());assert.equal(q.optionText.length,4);assert.equal(new Set(q.optionText).size,4);assert.ok(q.optionText.every(o=>o.trim()));if(q.image)assert.ok(a.some(x=>x.path===q.image));for(const f of q.optionFigures??[])assert.ok(a.some(x=>x.path===f.image));}
  assert.equal(p.answerKeyType,'biosins-independent');assert.equal(Object.keys(p.answerKey).length,145);assert.equal(Object.values(p.answerKey).filter(x=>x==='excluded').length,5);
 });
 test('native year card and paper views are available, with no PDF embedding or personal response data',()=>{
@@ -23,7 +26,9 @@ test('native year card and paper views are available, with no PDF embedding or p
  assert.match(year.content,/Attend Mock/);assert.match(year.content,/View Paper/);
  assert.match(map.get(base.replace('2026/','')).content,/Original paper available/);
  assert.equal((reader.content.match(/data-question-number="/g)||[]).length,145);
- assert.equal((reader.content.match(/<img /g)||[]).length,145);
+ assert.equal((reader.content.match(/<img /g)||[]).length,14);
+ assert.equal((reader.content.match(/class="paper-stem"/g)||[]).length,145);
+ assert.doesNotMatch(reader.content,/csir-2026\/\d{3}\.jpg/);
  for(const page of [year,reader,mock]){assert.doesNotMatch(page.content,/<(?:iframe|embed|object)\b|\.pdf["']|Chosen Option|Application No/i);}
  assert.match(mock.content,/data-paper-exam/);assert.match(mock.content,/independently solved BioSins key/);assert.equal((reader.content.match(/class="paper-solution"/g)||[]).length,145);
  assert.ok(mock.scripts.includes('/js/past-paper.js'));

@@ -1,3 +1,4 @@
+import {extractNativeFigures} from './papers/csir-2026/native-figures.mjs';
 import {editorialOptions,editorialNotes} from './papers/csir-2026/editorial-solutions.mjs';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -7,9 +8,33 @@ const bytes=Buffer.from(encoded,'base64');
 if(createHash('sha256').update(bytes).digest('hex')!=='a11a76f0f827d9497698c1cb47364c3fc1c5f7b1314b5cb67f08e2e45daa7631')throw Error('CSIR 2026 source integrity mismatch');
 const imported=JSON.parse(bytes.toString('utf8'));
 const prefix='/assets/papers/csir-2026/';
+// Require complete native text and standalone figures for this paper.
+const nativeDraft=JSON.parse(readFileSync(new URL('native-transcription.json',base),'utf8'));
+const {nativeFigures,optionFigures141}=extractNativeFigures(imported);
+const nativeAssets=[];
+const nativeQuestions=imported.map(({n,id,part,options})=>{
+ const q=nativeDraft[n];
+ if(!q||typeof q.stem!=='string'||!q.stem.trim()||!Array.isArray(q.optionText)||q.optionText.length!==4||q.optionText.some(o=>typeof o!=='string'||!o.trim()))throw Error('Invalid native question: '+n);
+ const result={n,id,part,options,stem:q.stem,optionText:q.optionText};
+ const figure=nativeFigures[n];
+ const addAsset=(name,f)=>{
+  if(!f||!Number.isInteger(f.width)||f.width<1||!Number.isInteger(f.height)||f.height<1||!Buffer.isBuffer(f.bytes)||!f.bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))throw Error('Invalid standalone figure: '+name);
+  const path=prefix+name+'.png';nativeAssets.push({path,bytes:f.bytes});return {image:path,width:f.width,height:f.height};
+ };
+ if(Boolean(q.figureRequired)!==Boolean(figure))throw Error('Missing or unexpected standalone figure '+n);
+ if(figure)Object.assign(result,addAsset('figure-'+n,figure),{figureAlt:q.figureAlt});
+ if(n===141){
+  if(optionFigures141.length!==4)throw Error('Missing graphical options');
+  const descriptions=['Left lower extension: upper OH, lower P; right upper P, lower OH','Left upper extension: upper OH, lower P; right upper P, lower OH','Left upper extension: upper P, lower OH; right upper OH, lower P','Left lower extension: upper P, lower OH; right upper OH, lower P'];
+  result.optionFigures=optionFigures141.map((f,i)=>({...addAsset('figure-141-option-'+(i+1),f),figureAlt:descriptions[i]}));
+ }
+ return result;
+});
+if(Object.keys(nativeDraft).length!==145||nativeQuestions.length!==145)throw Error('Incomplete native paper');
+export const csir2026NativeProgress=Object.freeze({completed:nativeQuestions.length,total:imported.length,figures:nativeAssets.length});
 export const csir2026={
  id:'csir-life-sciences-2026-june-shift-1',exam:'Joint CSIR–UGC NET',subject:'Life Sciences',year:2026,session:'June 2026',date:'17 July 2026',shift:'Shift 1 · 9 AM–12 PM',duration:180,maxMarks:200,
- source:'Original June 2026 response-sheet question artwork supplied for BioSins; candidate data excluded.',
+ source:'Original June 2026 response sheet supplied for BioSins; native transcription and standalone original figure crops, candidate data excluded.',
  keySource:'https://csirnet.nta.nic.in/candidate-activity-2026/',
  schemeSource:'https://csirhrdg.res.in/Home/Index/1/InPage/37/26',
  parts:[{id:'A',name:'General Aptitude',count:20,limit:15,positive:2,negative:0.5},{id:'B',name:'Life Sciences',count:50,limit:35,positive:2,negative:0.5},{id:'C',name:'Analytical Life Sciences',count:75,limit:25,positive:4,negative:1}],
@@ -17,7 +42,7 @@ export const csir2026={
  answerKey:Object.fromEntries(imported.map(q=>{const choice=editorialOptions[q.n-1];if(choice===undefined)throw Error('Missing editorial answer '+q.n);return [q.id,choice===null?'excluded':(Array.isArray(choice)?choice:[choice]).map(n=>q.options[n-1])];})),
  answerKeyType:'biosins-independent',
  answerNotes:Object.fromEntries(imported.filter(q=>editorialNotes[q.n]).map(q=>[q.id,editorialNotes[q.n]])),
- questions:imported.map(({n,id,part,options,width,height})=>({n,id,part,options,width,height,image:prefix+String(n).padStart(3,'0')+'.jpg'}))
+ questions:nativeQuestions
 };
 // Canonical lookup is keyed by exam, subject, cycle year, cycle and individual paper.
 // The old year-only lookup remains compatible only when exactly one imported paper exists.
@@ -64,7 +89,7 @@ export function originalPaper(exam,paper,year,cycle,entry){
  const matches=[...paperRegistry].filter(([id])=>id.startsWith(prefix));
  return matches.length===1?matches[0][1]:null;
 }
-export function paperAssets(){return [...imported.map(q=>({path:prefix+String(q.n).padStart(3,'0')+'.jpg',bytes:Buffer.from(q.image,'base64')})),...extraAssets];}
+export function paperAssets(){return [...nativeAssets,...extraAssets];}
 export function validatePaper(paper){
  if(paper.questions.length!==paper.parts.reduce((s,p)=>s+p.count,0))throw Error('Incorrect paper question total');
  const ids=new Set();

@@ -5,13 +5,14 @@ const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch{}};
 const btn=(label,action)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',action);return b;};
 const show=(el,on)=>{if(el)el.hidden=!on;};
 // Render transcribed questions with textContent, never untrusted HTML.
+function appendOptionFigure(el,item,i){const f=item.optionFigures?.[i];if(!f)return;const img=document.createElement('img');img.src=f.image;img.width=f.width;img.height=f.height;img.alt=f.figureAlt;img.loading='lazy';img.className='paper-option-figure';el.append(img);}
 function questionBody(item,withOptions=true){
  const root=document.createElement('div');root.className=item.stem?'paper-native':'paper-question-art';
  if(item.stem){const stem=document.createElement('p');stem.className='paper-stem';stem.textContent=item.stem;root.append(stem);}
  if(item.image){const img=document.createElement('img');img.src=item.image;img.width=item.width;img.height=item.height;img.alt=item.figureAlt||'Original question '+item.n+' including options';img.loading='lazy';
   if(item.stem){const figure=document.createElement('figure');figure.className='paper-question-art';figure.append(img);root.append(figure);}else root.append(img);
  }
- if(item.stem&&withOptions){const ol=document.createElement('ol');ol.className='paper-native-options';for(const option of item.optionText){const li=document.createElement('li');li.textContent=option;ol.append(li);}root.append(ol);}
+ if(item.stem&&withOptions){const ol=document.createElement('ol');ol.className='paper-native-options';for(const [i,option] of item.optionText.entries()){const li=document.createElement('li');li.textContent=option;appendOptionFigure(li,item,i);ol.append(li);}root.append(ol);}
  return root;
 }
 function setupReading(root,key){
@@ -69,7 +70,7 @@ if(exam){
   const item=p.questions[state.index],part=p.parts.find(x=>x.id===item.part);q('question-title').textContent='Question '+item.n+' · Part '+item.part;q('question-marks').textContent='+'+part.positive+' / −'+part.negative;
   q('question-body').replaceChildren(questionBody(item,false));
   q('options').classList.toggle('paper-options-native',Boolean(item.stem));
-  for(const b of exam.querySelectorAll('[data-option]')){const i=Number(b.dataset.option);b.textContent=item.stem?(i+1)+'. '+item.optionText[i]:'Option '+(i+1);}
+  for(const b of exam.querySelectorAll('[data-option]')){const i=Number(b.dataset.option);b.textContent=item.stem?(i+1)+'. '+item.optionText[i]:'Option '+(i+1);appendOptionFigure(b,item,i);}
   for(const b of exam.querySelectorAll('[data-option]'))b.setAttribute('aria-pressed',String(state.answers[item.id]===item.options[Number(b.dataset.option)]));
   const marked=state.flags.includes(item.id);q('flag').setAttribute('aria-pressed',String(marked));q('flag').textContent=marked?'Marked for review':'Mark for review';
   q('message').textContent='';q('prev').disabled=state.index===0;q('next').textContent=state.index===p.questions.length-1?'Save answer':'Save & next';
