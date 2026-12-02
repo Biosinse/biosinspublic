@@ -127,8 +127,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  }
  assert.equal(subsections.size,38);
  assert.equal(Object.keys(unit02Extended).length,37);
- for(const sub of ['section-a/subsection-a2','section-b/subsection-b6']){
-  const html=byPath.get(unit+sub+'/table-01/').content;
-  assert.match(html,/hy-brand-underlay/);assert.match(html,/hy-original-figure/);
- }
+ const a2=byPath.get(unit+'section-a/subsection-a2/table-01/').content;
+ assert.match(a2,/hy-original-figure hy-blended-plate/);
+ assert.match(a2,/class="hy-figure-media hy-enlarge-figure" href="[^"]*fluid-mosaic-bilayer-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(a2,/hy-brand-underlay|hy-published-figure|membrane-architecture\.webp/);
+ assert.ok(unit02Extended.A2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ const b6=byPath.get(unit+'section-b/subsection-b6/table-01/').content;
+ assert.match(b6,/hy-brand-underlay/);assert.match(b6,/hy-original-figure/);
 });
