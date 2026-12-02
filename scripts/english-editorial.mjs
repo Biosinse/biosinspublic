@@ -45,6 +45,21 @@ export async function compileEnglishBank() {
         reviewed[pos] = { quarantine: stem };
         continue;
       }
+      if (answer === '@original') {
+        if (!(leaf.kind.startsWith('practice') || leaf.kind === 'delhi') || fields.length !== 4 || !d1?.trim())
+          throw new Error('Invalid printed question review: ' + where);
+        const patch = JSON.parse(stem);
+        if (!patch || Object.keys(patch).some(key => !['stem','options'].includes(key)))
+          throw new Error('Invalid printed question correction: ' + where);
+        const question = patch.stem ?? row[5];
+        const options = patch.options ?? row[6];
+        if (typeof question !== 'string' || !question.trim() || !Array.isArray(options) ||
+            options.length !== 4 || options.some(word => typeof word !== 'string' || !word.trim()) ||
+            new Set(options.map(normalise)).size !== 4 || !Number.isInteger(row[7]) || !options[row[7]])
+          throw new Error('Invalid restored printed choices: ' + where);
+        reviewed[pos] = { original: true, ...patch, explanation: d1 };
+        continue;
+      }
       if (answer === '@reuse') {
         const ref = /^([\w-]+):(\d+)$/.exec(stem);
         const basis = d1;

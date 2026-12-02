@@ -72,8 +72,14 @@ function drillPrompt(leaf,row){
   if(leaf.kind==='spell'||leaf.kind==='spell_exam')return 'Recall the spelling of the displayed word.';
   return 'Select the most appropriate answer.\n'+target;
 }
+function originalQuestion(leaf,row,i){
+  const leafId=leaf.id;
+  const review=reviewFor(leaf,row);
+  const prompt=originalPrompt(leaf,row); const opts=(review?.options ?? row[6]).slice(); const correct=row[7];
+      return {qid:'q'+(i+1), leafId, leafCode:leaf.code, leafTitle:leaf.title, kind:leaf.kind, loc:locator(leaf,row), pos:row[0], serial:row[2], exam:'', panel:'', set:row[1], pdf:row[3], printed:row[4], target:'', meaning:'', hindi:'', extra:'', explanation:review?.explanation, prompt, type:'mcq', options:opts, correctIndex:correct, answerText:opts[correct]||'', acceptList:[norm(opts[correct]||'')]};
+}
 function originalPrompt(leaf,row){
-  const q=row[5];
+  const q=reviewFor(leaf,row)?.stem ?? row[5];
   if(leaf.kind==='practice_syn') return 'Select the most appropriate synonym of the given word.\n'+q;
   if(leaf.kind==='practice_ant') return 'Select the most appropriate antonym of the given word.\n'+q;
   if(leaf.kind==='practice_ows') return 'Select the most appropriate one-word substitution for the given phrase.\n'+cleanQuestionText(q,row[4]);
@@ -154,7 +160,7 @@ function filteredPool(leaf, mode){
 }
 function dedupKey(leaf,row,mode){
   if(mode==='drills') return norm(drillPrompt(leaf,row))+'||'+norm(canonicalAnswer(leaf,row));
-  const q=originalPrompt(leaf,row); const opts=row[6]; return norm(q)+'||'+opts.map(o=>norm(o)).join('||')+'||'+row[7];
+  const q=originalPrompt(leaf,row); const opts=reviewFor(leaf,row)?.options ?? row[6]; return norm(q)+'||'+opts.map(o=>norm(o)).join('||')+'||'+row[7];
 }
 function combinedPool(){
   const groups=[]; const seen=new Set(); let dups=0;
@@ -228,8 +234,7 @@ function buildQuestions(){
       continue;
     }
     if(state.mode==='original'){
-      const prompt=originalPrompt(leaf,row); const opts=row[6].slice(); const correct=row[7];
-      questions.push({qid:'q'+(i+1), leafId, leafCode:leaf.code, leafTitle:leaf.title, kind:leaf.kind, loc:locator(leaf,row), pos:row[0], serial:row[2], exam:'', panel:'', set:row[1], pdf:row[3], printed:row[4], target:'', meaning:'', hindi:'', extra:'', prompt, type:'mcq', options:opts, correctIndex:correct, answerText:opts[correct]||'', acceptList:[norm(opts[correct]||'')]});
+      questions.push(originalQuestion(leaf,row,i));
     } else {
       if(leaf.kind==='spell'||leaf.kind==='spell_exam'){
         questions.push({qid:'q'+(i+1), leafId, leafCode:leaf.code, leafTitle:leaf.title, kind:leaf.kind, loc:locator(leaf,row), pos:row[0], serial:row[1], exam:row[2], panel:row[3], set:'', pdf:row[4], printed:row[5], target:row[6], meaning:row[7], hindi:row[8], extra:row[10], prompt:drillPrompt(leaf,row), type:'recall', options:null, correctIndex:-1, answerText:row[6], acceptList:[norm(row[6])]});
@@ -476,8 +481,7 @@ function renderSummary(){
 }
 function buildReplayQuestions(){
   const leafId=[...state.selected][0]; const leaf=leafById(leafId); const pool=filteredPool(leaf,'original');
-  const questions=[];
-  pool.forEach((row,i)=>{ const prompt=originalPrompt(leaf,row); const opts=row[6].slice(); const correct=row[7]; questions.push({qid:'q'+(i+1), leafId, leafCode:leaf.code, leafTitle:leaf.title, kind:leaf.kind, loc:locator(leaf,row), pos:row[0], serial:row[2], exam:'', panel:'', set:row[1], pdf:row[3], printed:row[4], target:'', meaning:'', hindi:'', extra:'', prompt, type:'mcq', options:opts, correctIndex:correct, answerText:opts[correct]||'', acceptList:[norm(opts[correct]||'')] }); });
+  const questions=pool.map((row,i)=>originalQuestion(leaf,row,i));
   return {questions, total:pool.length, requested:pool.length, warnings:[], allocation:[{leaf, count:pool.length, take:pool.length}], seed:12345};
 }
 // Only Resume test opens an existing draft.

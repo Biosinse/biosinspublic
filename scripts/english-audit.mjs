@@ -19,7 +19,7 @@ const workstreams = old.workstreams ?? {
 const manifest = {
   schema:1, sourceCommit:'a16e922dfc50810b188b2f241bce0b5b7549b91c', sourceDigest,
   totalSourceEntries:0, completedEntries:0, pendingEntries:0, correctedEntries:0, reconstructedQuestions:0,
-  verifiedDistractors:0, reusedEntries:0, reusedDistractorMappings:0, authoredDistractors:0, failedValidationEntries:0, quarantinedEntries:0, legacyExcludedPendingReview:0,
+  preservedEntries:0, repairedEntries:0, verifiedDistractors:0, reusedEntries:0, reusedDistractorMappings:0, authoredDistractors:0, failedValidationEntries:0, quarantinedEntries:0, legacyExcludedPendingReview:0,
   workstreams, sections:[], batches:[], lastCompletedCheckpoint:null, nextPendingBatch:null
 };
 const flags = {};
@@ -56,6 +56,10 @@ for (const leaf of engine.state.bank.leaves) {
   const completed=Object.keys(reviewed).length;
   const quarantined=Object.values(reviewed).filter(review=>review.quarantine).length;
   const reused=Object.values(reviewed).filter(review=>review.reusedFrom).length;
+  for (const review of Object.values(reviewed).filter(item => item.original)) {
+    if (review.stem || review.options) manifest.repairedEntries++;
+    else manifest.preservedEntries++;
+  }
   manifest.quarantinedEntries+=quarantined;
   manifest.reusedEntries+=reused;
   const total=leaf.rows.length;
@@ -76,11 +80,12 @@ for (const leaf of engine.state.bank.leaves) {
   }
 }
 manifest.pendingEntries=manifest.totalSourceEntries-manifest.completedEntries;
-manifest.reconstructedQuestions=manifest.completedEntries-manifest.quarantinedEntries;
+manifest.reconstructedQuestions=manifest.completedEntries-manifest.quarantinedEntries-manifest.preservedEntries-manifest.repairedEntries;
 manifest.correctedEntries=manifest.reconstructedQuestions-manifest.reusedEntries; // Newly authored rows, not references.
 manifest.authoredDistractors=manifest.correctedEntries*3;
+manifest.correctedEntries+=manifest.repairedEntries;
 manifest.reusedDistractorMappings=manifest.reusedEntries*3;
-manifest.verifiedDistractors=manifest.authoredDistractors+manifest.reusedDistractorMappings;
+manifest.verifiedDistractors=manifest.authoredDistractors+manifest.reusedDistractorMappings+3*(manifest.preservedEntries+manifest.repairedEntries);
 manifest.lastCompletedCheckpoint=manifest.batches.filter(b=>b.status==='validated').at(-1)?.id??null;
 for(const [file,record] of [['progress.json',manifest],['source-flags.json',flags]]) {
   const output=JSON.stringify(record,null,2)+'\n';

@@ -119,7 +119,8 @@ test('every reviewed row produces its authored choices, explanation and exact so
   for(const [id,records] of Object.entries(engine.state.bank.reviews)){
     engine.state.selected=new Set([id]);
     const leaf=engine.state.bank.leaves.find(l=>l.id===id);
-    const scope=new Set(engine.filteredPool(leaf,'drills').map(row=>row[0]));
+    engine.state.mode=leaf.kind.startsWith('practice') || leaf.kind==='delhi' ? 'original' : 'drills';
+    const scope=new Set(engine.filteredPool(leaf,engine.state.mode).map(row=>row[0]));
     const questions=engine.buildQuestions().questions;
     const byPosition=new Map(questions.map(q=>[q.pos,q]));
     for(const [position,review] of Object.entries(records)){
@@ -127,6 +128,21 @@ test('every reviewed row produces its authored choices, explanation and exact so
       let q=byPosition.get(Number(position));
       if(review.quarantine){assert.equal(q,undefined);assert.ok(!scope.has(row[0]));continue;}
       assert.ok(scope.has(row[0]) && engine.rowEligible(leaf,row),id+':'+position+' missing source position');
+      if(review.original){
+        // Isolate the source position when an identical printed question was deduplicated.
+        if(!q){
+          engine.state.perLeaf[id]={from:row[0],to:row[0]};
+          q=engine.buildQuestions().questions[0];
+          delete engine.state.perLeaf[id];
+        }
+        assert.equal(q.pos,row[0]);
+        assert.equal(q.loc,engine.locator(leaf,row));
+        assert.deepEqual(q.options,review.options ?? row[6]);
+        assert.equal(q.correctIndex,row[7]);
+        assert.equal(q.explanation,review.explanation);
+        assert.ok(q.prompt.includes(review.stem ?? row[5]));
+        continue;
+      }
       if(!q){
         // Identical authored questions may be deduplicated in a full-scope mock.
         // All source rows must remain individually eligible and retain their provenance.
@@ -142,6 +158,7 @@ test('every reviewed row produces its authored choices, explanation and exact so
       assert.ok(q.prompt.endsWith(review.stem));
     }
   }
+  engine.state.mode='drills';
   engine.state.selected=new Set(['A1']);
   engine.state.perLeaf.A1={from:60,to:60};
   assert.equal(engine.buildQuestions().questions[0].answerText,'Ambidextrous');
