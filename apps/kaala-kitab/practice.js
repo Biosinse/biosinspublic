@@ -283,114 +283,196 @@ async function storageSet(key,val){
 const sessionAttempts=new Map();
 async function loadAttempts(){const map=new Map();try{const a=JSON.parse(localStorage.getItem(LS_KEYS.attempts)||'[]');if(Array.isArray(a))for(const x of a)map.set(x.id,x);}catch(e){} for(const x of await idbAll('attempts'))map.set(x.id,x);for(const x of sessionAttempts.values())map.set(x.id,x);return [...map.values()];}
 async function saveAttempt(att){att.saved=true;const ok=await idbPut('attempts',att.id,att);att.saved=ok;if(!ok){try{const cur=await loadAttempts();const map=new Map(cur.map(a=>[a.id,a]));att.saved=true;map.set(att.id,att);localStorage.setItem(LS_KEYS.attempts,JSON.stringify([...map.values()]));}catch(e){att.saved=false;}}sessionAttempts.set(att.id,att);return att.saved;}
-let progressQueue=Promise.resolve();async function saveInProgress(att){const snapshot=att?JSON.parse(JSON.stringify(att)):null;progressQueue=progressQueue.catch(()=>{}).then(async()=>{if(!snapshot){await idbDel('kv','inprog');try{localStorage.removeItem(LS_KEYS.inprog);}catch(e){}return;}await storageSet('inprog',snapshot);});return progressQueue;}
-async function loadInProgress(){ await progressQueue.catch(()=>{});return await storageGet('inprog',null); }
+let progressQueue=Promise.resolve(), sessionDraft, storageWarningShown=false;
+async function saveInProgress(att){
+  const snapshot=att?{...att,answers:Object.fromEntries(Object.entries(att.answers).map(([id,a])=>[id,{...a}]))}:null;
+  sessionDraft=snapshot;
+  progressQueue=progressQueue.catch(()=>{}).then(async()=>{
+    if(snapshot!==sessionDraft)return;
+    if(!snapshot){
+      await idbDel('kv','inprog');
+      try{localStorage.removeItem(LS_KEYS.inprog);}catch{}
+      return;
+    }
+    const ok=await storageSet('inprog',snapshot);
+    if(!ok && !storageWarningShown){
+      storageWarningShown=true;
+      alert('Device storage is unavailable. You can continue in this tab. Closing or refreshing it will lose this unfinished test.');
+    }
+  });
+  return progressQueue;
+}
+async function loadInProgress(){
+  await progressQueue.catch(()=>{});
+  return sessionDraft===undefined?await storageGet('inprog',null):sessionDraft;
+}
 function uid(){ return (crypto.randomUUID?crypto.randomUUID():'id-'+Date.now()+'-'+Math.floor(Math.random()*1e9)); }
 // ---------- Builder ----------
-let builderSearch='';
-function uniqueVals(leaf, fieldIdx){
-  const s=new Set(); for(const r of leaf.rows){ const v=r[fieldIdx]; if(v!=null && String(v).trim()!=='') s.add(String(v)); } return [...s].sort();
-}
-function leafStats(leaf){
-  const pool=filteredPool(leaf, state.mode); const source=leaf.rows.length; const eligible=leaf.rows.filter(r=> rowEligible(leaf,r)).length;
-  return {source, eligible, filtered:pool.length};
-}
-function renderBuilder(){
-  const el=document.getElementById('view-builder');
-  el.innerHTML='<h2>Mock tests</h2><p class="muted">Select a topic, question range and test length.</p><div class="grid2"><div class="card"><label for="leafSearch">Topics</label><input id="leafSearch" type="search" placeholder="Search by code or title, e.g. A1, idioms, spelling" value="'+esc(builderSearch)+'"><div style="display:flex;gap:8px;margin:10px 0"><button class="btn secondary small" id="selAllBtn" type="button">Select visible</button><button class="btn secondary small" id="clearSelBtn" type="button">Clear selection</button></div><div id="treeWrap"></div></div><div><div class="card" id="configCard"></div><div class="card" id="summaryCard" style="margin-top:12px"></div></div></div>';
-  document.getElementById('leafSearch').addEventListener('input',e=>{builderSearch=e.target.value; renderTree();});
-  document.getElementById('selAllBtn').addEventListener('click',()=>{ for(const leaf of state.bank.leaves){ if(!leafMatchesSearch(leaf)) continue; const st=leafStats(leaf); if(st.filtered>0) state.selected.add(leaf.id);} renderTree(); renderSummary(); });
-  document.getElementById('clearSelBtn').addEventListener('click',()=>{ state.selected.clear(); renderTree(); renderSummary(); });
-  renderTree(); renderConfig(); renderSummary();
-}
-function leafMatchesSearch(leaf){ if(!builderSearch.trim()) return true; const q=builderSearch.toLowerCase(); return (leaf.code+' '+leaf.title).toLowerCase().includes(q); }
-function renderTree(){
-  const wrap=document.getElementById('treeWrap'); if(!wrap) return;
-  // group by section+part
-  const groups=new Map();
-  for(const leaf of state.bank.leaves){ if(!leafMatchesSearch(leaf)|| (state.mode==='drills'&&isPracticeKind(leaf.kind))||(state.mode==='original'&&!isPracticeKind(leaf.kind))) continue; const key=leaf.section+'||'+leaf.part; if(!groups.has(key)) groups.set(key,[]); groups.get(key).push(leaf); }
-  let html='';
-  for(const [key, leaves] of groups){
-    const [sec,part]=key.split('||'); const groupIds=leaves.map(l=>l.id);html+='<details class="topic-group" '+(leaves.some(l=>state.selected.has(l.id))||builderSearch?'open':'')+'><summary><input type="checkbox" class="group-check" data-group="'+esc(groupIds.join(','))+'" aria-label="Select '+esc(part)+'"> <span>'+esc(part)+'</span></summary>';
-    for(const leaf of leaves){
-      const st=leafStats(leaf); const checked=state.selected.has(leaf.id)?'checked':'';
-      const cfg=perLeafCfg(leaf.id);
-      // options for exam/panel/set
-      let examOpts='<option value="ALL">All exams</option>'; const exams=uniqueVals(leaf,2); for(const e of exams) examOpts+='<option value="'+esc(e)+'" '+(cfg.exam===e?'selected':'')+'>'+esc(e)+'</option>';
-      let panelOpts='<option value="ALL">All panels</option>'; const panels=uniqueVals(leaf,3); for(const e of panels) panelOpts+='<option value="'+esc(e)+'" '+(cfg.panel===String(e)?'selected':'')+'>'+esc(e)+'</option>';
-      let setOpts='<option value="ALL">All sets</option>'; const sets=uniqueVals(leaf,1); // for practice, set is idx1; for vocab, idx1 is serial, not set - handle below
-      let setHtml=''; let panelHtml=''; let examHtml=''; let freqHtml='';
-      if(isPracticeKind(leaf.kind)){ const svals=new Set(); for(const r of leaf.rows) if(r[1]) svals.add(String(r[1])); const sorted=[...svals].sort((a,b)=>Number(a)-Number(b)); setOpts='<option value="ALL">All sets</option>'; for(const s of sorted) setOpts+='<option value="'+esc(s)+'" '+(cfg.set===s?'selected':'')+'>Set '+esc(s)+'</option>'; setHtml='<div class="cfgrow"><label>Practice set<select data-cfg="set" data-leaf="'+leaf.id+'">'+setOpts+'</select></label><label>From serial<input type="number" data-cfg="from" data-leaf="'+leaf.id+'" value="'+(cfg.from??'')+'" placeholder="From"></label></div><div class="cfgrow"><label>To serial<input type="number" data-cfg="to" data-leaf="'+leaf.id+'" value="'+(cfg.to??'')+'" placeholder="To"></label><span></span></div>'; }
-      else if(leaf.kind==='root'){ setHtml='<div class="cfgrow"><label>From position<input type="number" data-cfg="from" data-leaf="'+leaf.id+'" value="'+(cfg.from??'')+'" placeholder="1"></label><label>To position<input type="number" data-cfg="to" data-leaf="'+leaf.id+'" value="'+(cfg.to??'')+'" placeholder="'+leaf.rows.length+'"></label></div>'; }
-      else {
-        const hasExam=exams.length>0; const hasPanel=panels.length>0;
-        const hasFreq=leaf.rows.some(r=>r[9]!=null);
-        examHtml=hasExam?'<label>Exam<select data-cfg="exam" data-leaf="'+leaf.id+'">'+examOpts+'</select></label>':'<span></span>';
-        panelHtml=hasPanel?'<label>Panel<select data-cfg="panel" data-leaf="'+leaf.id+'">'+panelOpts+'</select></label>':'<span></span>';
-        freqHtml=hasFreq?'<label>Minimum repetitions<input type="number" data-cfg="minFreq" data-leaf="'+leaf.id+'" value="'+(cfg.minFreq??'')+'" placeholder="e.g. 2"></label>':'<span></span>';
-        setHtml='<div class="cfgrow">'+examHtml+panelHtml+'</div><div class="cfgrow"><label>From serial<input type="number" data-cfg="from" data-leaf="'+leaf.id+'" value="'+(cfg.from??'')+'" placeholder="From"></label><label>To serial<input type="number" data-cfg="to" data-leaf="'+leaf.id+'" value="'+(cfg.to??'')+'" placeholder="To"></label></div>'+(hasFreq?'<div class="cfgrow">'+freqHtml+'<span></span></div>':'');
-      }
-      html+='<div class="leafrow"><input type="checkbox" data-leaf-check="'+leaf.id+'" '+checked+' aria-label="Select '+esc(leaf.title)+'"><div class="meta"><div class="title">'+esc(leaf.title)+'</div><div class="counts">Entries '+st.source+' \u2022 Eligible '+st.eligible+' \u2022 In range: '+st.filtered+'</div><button type="button" class="btn secondary small" data-toggle-cfg="'+leaf.id+'">Range / filters</button><div class="leafcfg" id="cfg-'+leaf.id+'">'+setHtml+'<button type="button" class="btn secondary small" data-clear-cfg="'+leaf.id+'">Reset range</button></div></div></div>';
-    }
-    html+='</details>';
+let builderSearch = '';
+const selections = {drills: new Set(['A1']), original: new Set(['A4'])};
+const expandedRanges = new Set();
+const groupsOpen = new Map();
+const sectionNames = {A:'One-word substitutions',B:'Idioms and phrases',C:'Synonyms and antonyms',D:'Spelling',E:'Newspaper vocabulary',F:'Special words',G:'Prefixes, suffixes and roots'};
+const scopeMetadata = new WeakMap();
+function metadata(leaf) {
+  if (!scopeMetadata.has(leaf)) {
+    const original = isPracticeKind(leaf.kind);
+    const serialIndex = original ? 2 : leaf.kind==='root' ? 0 : 1;
+    const values = index => [...new Set(leaf.rows.map(r=>String(r[index]??'')).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+    scopeMetadata.set(leaf, {
+      max:leaf.rows.reduce((n,r)=>Math.max(n,parseInt(r[serialIndex],10)||0),0),
+      exams:original?[]:values(2), panels:original?[]:values(3), sets:original?values(1):[],
+      freq:!original && leaf.rows.some(r=>r[9]!=null)
+    });
   }
-  wrap.innerHTML=html||'<p class="muted">No matching topics.</p>';
-  function syncGroups(){wrap.querySelectorAll('[data-group]').forEach(c=>{const ids=c.dataset.group.split(',');const n=ids.filter(id=>state.selected.has(id)).length;c.checked=n===ids.length;c.indeterminate=n>0&&n<ids.length;});}syncGroups();wrap.querySelectorAll('[data-group]').forEach(c=>{c.addEventListener('click',e=>e.stopPropagation());c.addEventListener('change',()=>{for(const id of c.dataset.group.split(',')){if(c.checked)state.selected.add(id);else state.selected.delete(id);}wrap.querySelectorAll('[data-leaf-check]').forEach(x=>x.checked=state.selected.has(x.dataset.leafCheck));syncGroups();renderSummary();});});
-  wrap.querySelectorAll('[data-leaf-check]').forEach(cb=>{ cb.addEventListener('change',()=>{ if(cb.checked) state.selected.add(cb.dataset.leafCheck); else state.selected.delete(cb.dataset.leafCheck); syncGroups(); renderSummary(); }); });
-  wrap.querySelectorAll('[data-toggle-cfg]').forEach(b=>{ b.addEventListener('click',()=>{ const el=document.getElementById('cfg-'+b.dataset.toggleCfg); el.classList.toggle('open'); }); });
-  wrap.querySelectorAll('[data-clear-cfg]').forEach(b=>{ b.addEventListener('click',()=>{ state.perLeaf[b.dataset.clearCfg]={from:null,to:null,exam:'ALL',panel:'ALL',set:'ALL',minFreq:null}; renderTree(); renderSummary(); }); });
-  wrap.querySelectorAll('[data-cfg]').forEach(inp=>{ inp.addEventListener(inp.tagName==='INPUT'?'input':'change',()=>{ const cfg=perLeafCfg(inp.dataset.leaf); const k=inp.dataset.cfg; let v=inp.value.trim(); if(k==='from'||k==='to'||k==='minFreq'){ cfg[k]=v==='' ? null : Number(v); } else { cfg[k]=v||'ALL'; } renderSummary(); }); });
+  return scopeMetadata.get(leaf);
 }
-function refreshLeafCounts(){
-  const wrap=document.getElementById('treeWrap');if(!wrap)return;
-  wrap.querySelectorAll('[data-leaf-check]').forEach(cb=>{const leaf=leafById(cb.dataset.leafCheck);const node=cb.closest('.leafrow')?.querySelector('.counts');if(!leaf||!node)return;const st=leafStats(leaf);node.textContent='Entries '+st.source+' · Eligible '+st.eligible+' · In range: '+st.filtered;});
+function shortTitle(leaf) {
+  return leaf.title.replace(/^[A-G]?\d*[a-z-]*\.\s+/i,'').replace(/\s*\(till February 2023\)/i,'')
+    .replace(/\s+asked in (recent )?SSC exams/i,'').replace(/\s*\(by TCS\)/i,'');
 }
-function renderConfig(){
-  const el=document.getElementById('configCard'); if(!el) return;
+function visibleLeaves() {
+  const query=builderSearch.trim().toLowerCase();
+  return state.bank.leaves.filter(leaf=>isPracticeKind(leaf.kind)===(state.mode==='original') &&
+    [leaf.code,leaf.title,leaf.part,sectionNames[leaf.id[0]]].join(' ').toLowerCase().includes(query));
+}
+function renderBuilder() {
+  const view=document.getElementById('view-builder');
+  view.innerHTML=`<h2>Create a mock test</h2>
+    <div class="builder-layout"><section class="topic-panel"><div class="panel-heading"><h3>Study topics</h3>
+    <button class="text-action" type="button" id="clearSelBtn">Clear selection</button></div>
+    <label class="search-field"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
+    <input type="search" id="leafSearch" aria-label="Search topics" placeholder="Search topics or subsection codes" value="${esc(builderSearch)}"></label>
+    <div class="tree-tools"><button class="text-action" type="button" id="selAllBtn">Select matching topics</button></div><div id="treeWrap"></div>
+    </section><aside class="builder-settings"><section id="configCard"></section><section id="summaryCard"></section></aside></div>`;
+  view.querySelector('#leafSearch').oninput=e=>{builderSearch=e.target.value;renderTree();};
+  view.querySelector('#selAllBtn').onclick=()=>{for(const l of visibleLeaves())state.selected.add(l.id);renderTree();renderSummary();};
+  view.querySelector('#clearSelBtn').onclick=()=>{state.selected.clear();renderTree();renderSummary();};
+  renderTree();renderConfig();renderSummary();
+}
+function rangeEditor(leaf) {
+  const cfg=perLeafCfg(leaf.id), meta=metadata(leaf), id=esc(leaf.id);
+  function number(key,label,placeholder) {
+    return `<label>${label}<input type="number" inputmode="numeric" step="1" min="1" data-cfg="${key}" data-leaf="${id}" value="${esc(cfg[key]??'')}" placeholder="${placeholder}"></label>`;
+  }
+  function select(key,label,values) {
+    if(!values.length) return '';
+    return `<label>${label}<select data-cfg="${key}" data-leaf="${id}"><option value="ALL">All</option>${values.map(v=>`<option value="${esc(v)}" ${String(cfg[key])===v?'selected':''}>${esc(v)}</option>`).join('')}</select></label>`;
+  }
+  const presets=[[1,50],[1,100],[101,200],[301,500]].filter(([,end])=>end<=meta.max);
+  return `<div class="leafcfg" id="cfg-${id}"><div class="cfgrow">${number('from','From',1)}${number('to','Through',meta.max)}</div>
+    <div class="presets">${presets.map(([a,b])=>`<button type="button" data-range="${a},${b}" data-leaf="${id}">${a}–${b}</button>`).join('')}
+    <button type="button" data-range="," data-leaf="${id}">Full range</button></div>
+    <div class="cfgrow">${select('exam','Exam',meta.exams)}${select('panel','Panel',meta.panels)}${select('set','Practice set',meta.sets)}${meta.freq?number('minFreq','Minimum repetitions',1):''}</div></div>`;
+}
+function renderTree() {
+  const tree=document.getElementById('treeWrap');
+  const groups=new Map();
+  for(const l of visibleLeaves()){const key=l.id[0];if(!groups.has(key))groups.set(key,[]);groups.get(key).push(l);}
+  tree.innerHTML=[...groups].map(([key,leaves])=>{
+    const open=builderSearch || (groupsOpen.get(key)??leaves.some(l=>state.selected.has(l.id)));
+    return `<details class="topic-group" data-section="${key}" ${open?'open':''}><summary><span>${esc(sectionNames[key])}</span></summary>
+    <label class="group-select"><input type="checkbox" data-group="${leaves.map(l=>l.id).join(',')}">Select this group</label>
+    ${leaves.map(l=>{
+      const id=esc(l.id), expanded=expandedRanges.has(l.id);
+      return `<div class="leafrow"><div class="leaf-heading"><label><input type="checkbox" data-leaf-check="${id}" ${state.selected.has(l.id)?'checked':''}>
+      <span><span class="leaf-code">${esc(l.code)}</span> ${esc(shortTitle(l))}</span></label>
+      <button type="button" class="text-action" data-toggle-cfg="${id}" aria-expanded="${expanded}" aria-label="Study range for ${id}">Range</button></div>
+      <span class="counts" data-count="${id}"></span>${expanded?rangeEditor(l):''}</div>`;
+    }).join('')}</details>`;
+  }).join('')||'<p class="muted">No topics match this search.</p>';
+  for(const l of visibleLeaves()) updateLeafCount(l);
+  function syncGroups(){
+    for(const input of tree.querySelectorAll('[data-group]')){
+      const ids=input.dataset.group.split(','), n=ids.filter(id=>state.selected.has(id)).length;
+      input.checked=n===ids.length;input.indeterminate=n>0 && n<ids.length;
+    }
+  }
+  syncGroups();
+  tree.querySelectorAll('details').forEach(d=>d.ontoggle=()=>{if(!builderSearch && d.isConnected)groupsOpen.set(d.dataset.section,d.open);});
+  tree.onchange=e=>{
+    const input=e.target;
+    if(input.dataset.group || input.dataset.leafCheck){
+      const ids=input.dataset.group?.split(',')??[input.dataset.leafCheck];
+      for(const id of ids) input.checked?state.selected.add(id):state.selected.delete(id);
+      tree.querySelectorAll('[data-leaf-check]').forEach(c=>c.checked=state.selected.has(c.dataset.leafCheck));
+      syncGroups();renderSummary();
+    }else if(input.tagName==='SELECT') updateFilter(input);
+  };
+  tree.oninput=e=>{if(e.target.type==='number')updateFilter(e.target);};
+  function updateFilter(input){
+    const cfg=perLeafCfg(input.dataset.leaf);
+    cfg[input.dataset.cfg]=input.type==='number'?(input.validity.badInput?-1:input.value===''?null:input.valueAsNumber):input.value;
+    updateLeafCount(leafById(input.dataset.leaf));renderSummary();
+  }
+  tree.onclick=e=>{
+    const button=e.target.closest('button');if(!button)return;
+    if(button.dataset.toggleCfg){
+      const id=button.dataset.toggleCfg;
+      expandedRanges.has(id)?expandedRanges.delete(id):expandedRanges.add(id);
+      renderTree();tree.querySelector('[data-toggle-cfg="'+id+'"]').focus({preventScroll:true});
+    }else if(button.hasAttribute('data-range')){
+      const cfg=perLeafCfg(button.dataset.leaf);
+      [cfg.from,cfg.to]=button.dataset.range.split(',').map(v=>v?Number(v):null);
+      const editor=button.closest('.leafcfg');
+      for(const key of ['from','to'])editor.querySelector('[data-cfg="'+key+'"]').value=cfg[key]??'';
+      updateLeafCount(leafById(button.dataset.leaf));renderSummary();
+    }
+  };
+}
+function updateLeafCount(leaf) {
+  const node=document.querySelector('[data-count="'+leaf.id+'"]');if(!node)return;
+  const cfg=perLeafCfg(leaf.id);
+  const total=filteredPool(leaf,state.mode).length;
+  const range=cfg.from!=null||cfg.to!=null?' · '+(cfg.from??1)+'–'+(cfg.to??metadata(leaf).max):'';
+  node.textContent=total.toLocaleString('en-IN')+' eligible entries'+range;
+}
+function renderConfig() {
+  const el=document.getElementById('configCard');
+  function group(name,title,options,value){
+    return `<fieldset><legend>${title}</legend><div class="segments">${options.map(([key,label])=>`<label><input type="radio" name="${name}" value="${key}" ${key===value?'checked':''}><span>${label}</span></label>`).join('')}</div></fieldset>`;
+  }
   el.innerHTML='<h3>Test settings</h3>'+
-  '<div style="display:flex;gap:16px;flex-wrap:wrap"><label><input type="radio" name="mode" value="drills" '+(state.mode==='drills'?'checked':'')+'> Vocabulary drills</label><label><input type="radio" name="mode" value="original" '+(state.mode==='original'?'checked':'')+'> Original practice questions</label></div>'+
-  '<div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px"><label><input type="radio" name="order" value="source" '+(state.order==='source'?'checked':'')+'> Source order</label><label><input type="radio" name="order" value="shuffled" '+(state.order==='shuffled'?'checked':'')+'> Random order</label></div>'+
-  (state.mode==='drills'?'<label style="display:block;margin-top:10px"><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'> Options from selected range only</label>':'')+
-  '<h3>Question count</h3><div style="display:flex;gap:12px;flex-wrap:wrap"><label><input type="radio" name="countMode" value="all" '+(state.countMode==='all'?'checked':'')+'> Use all eligible</label>'+[10,20,25,50,100,200].map(n=>'<label><input type="radio" name="countMode" value="preset-'+n+'" '+(state.countMode==='preset-'+n?'checked':'')+'> '+n+'</label>').join('')+'<label><input type="radio" name="countMode" value="custom" '+(state.countMode==='custom'?'checked':'')+'> Custom <input type="number" id="customCount" value="'+(state.countMode==='custom'?state.count:'')+'" placeholder="e.g. 40" style="width:90px"></label></div>'+
-  '<p class="muted">+2 correct · −0.5 incorrect · 0 skipped · 20 s/question</p>';
-  el.querySelectorAll('input[name="mode"]').forEach(r=>r.addEventListener('change',()=>{ state.mode=r.value; state.selected=new Set([state.mode==='original'?'A4':'A1']);renderTree(); renderConfig(); renderSummary(); }));
-  el.querySelectorAll('input[name="order"]').forEach(r=>r.addEventListener('change',()=>{ state.order=r.value; renderSummary(); }));
-  const so=el.querySelector('#studiedOnly'); if(so) so.addEventListener('change',()=>{ state.studiedOnly=so.checked; renderSummary(); });
-  el.querySelectorAll('input[name="countMode"]').forEach(r=>r.addEventListener('change',()=>{ const v=r.value; if(v==='all'){ state.countMode='all'; } else if(v.startsWith('preset-')){ state.countMode=v; state.count=Number(v.split('-')[1]); } else { state.countMode='custom'; const ci=el.querySelector('#customCount'); if(ci && ci.value) state.count=Number(ci.value); } renderSummary(); }));
-  const ci=el.querySelector('#customCount'); if(ci) ci.addEventListener('change',()=>{ state.countMode='custom'; state.count=Number(ci.value)||0; el.querySelector('input[name="countMode"][value="custom"]').checked=true; renderSummary(); });
+    group('mode','Question source',[['drills','Vocabulary'],['original','Book practice sets']],state.mode)+
+    group('countMode','Questions',[...[10,20,25,50,100,200].map(n=>['preset-'+n,n]),['all','All'],['custom','Custom']],state.countMode)+
+    (state.countMode==='custom'?'<label class="custom-field">Number of questions<input id="customCount" type="number" inputmode="numeric" min="1" step="1" value="'+esc(state.count||'')+'"></label>':'')+
+    group('order','Question order',[['source','Source order'],['shuffled','Random order']],state.order)+
+    (state.mode==='drills'?'<details class="advanced"><summary>Answer options</summary><label><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'>Use only words from my selected range</label><p class="small muted">Narrow ranges can use typed recall.</p></details>':'');
+  el.onchange=e=>{
+    const r=e.target;
+    if(r.name==='mode'){
+      selections[state.mode]=state.selected;state.mode=r.value;state.selected=selections[state.mode];renderTree();renderConfig();
+    }else if(r.name==='order')state.order=r.value;
+    else if(r.name==='countMode'){
+      state.countMode=r.value;if(r.value.startsWith('preset-'))state.count=Number(r.value.slice(7));
+      renderConfig();if(r.value==='custom')el.querySelector('#customCount').focus();
+    }else if(r.id==='studiedOnly'){state.studiedOnly=r.checked;}
+    renderSummary();
+  };
+  el.oninput=e=>{if(e.target.id==='customCount'){state.count=e.target.valueAsNumber||0;renderSummary();}};
 }
 function renderSummary(){
-  refreshLeafCounts();
-  const el=document.getElementById('summaryCard'); if(!el) return;
-  const {groups,total,dups}=combinedPool();
-  let requested= state.countMode==='all'? total : (state.countMode.startsWith('preset-')? Number(state.countMode.split('-')[1]) : Number(state.count)||0);
-  if(state.countMode==='all') requested=total;
-  const dur=requested*20;
-  let allocHtml=''; let warnings=[];
-  if(total===0) warnings.push('No eligible questions for '+state.mode+'.');
-  else if(requested>total) warnings.push('Only '+total+' eligible question(s) in this scope. Use \u201CUse all eligible\u201D or reduce the count.');
-  else if(requested>0){ const {alloc}=allocationFor(requested, groups); allocHtml='<h3>Question distribution</h3><table><thead><tr><th>Subsection</th><th>Available questions</th><th>Allocated</th></tr></thead><tbody>'+alloc.map(a=>'<tr><td>'+esc(a.leaf.code)+' \u2014 '+esc(a.leaf.title)+'</td><td>'+a.count+'</td><td>'+a.take+'</td></tr>').join('')+'</tbody></table>'; }
-  if(dups>0) warnings.push(dups+' duplicate question(s) will be removed from this mixed mock.');
-  // replay
-  let replayHtml='';
-  if(state.mode==='original' && state.selected.size===1){
-    const leaf=leafById([...state.selected][0]);
-    if(leaf && isPracticeKind(leaf.kind)){
-      const cfg=perLeafCfg(leaf.id);
-      if(cfg.set && cfg.set!=='ALL'){
-        const pool=filteredPool(leaf,'original');
-        replayHtml='<div style="margin-top:12px;padding:12px;border:1px dashed #cbd5e1;border-radius:10px"><strong>Replay complete printed set</strong><p class="muted">Set '+esc(cfg.set)+' in '+esc(leaf.title)+' has '+pool.length+' eligible question(s) in the current range. Replay uses original question and option order.</p><button class="btn secondary" id="replayBtn" type="button">Replay Set '+esc(cfg.set)+' in original order</button></div>';
-      }
-    }
-  }
-  el.innerHTML='<h3>Test summary</h3><div class="kpi"><div class="card"><div class="muted">Available questions</div><div class="big">'+total+'</div></div><div class="card"><div class="muted">Questions</div><div class="big">'+(requested||0)+'</div></div><div class="card"><div class="muted">Duration</div><div class="big">'+fmtClock(dur)+'</div><div class="muted">'+fmtDur(dur)+'</div></div></div>'+
-  '<p class="small">Selected: '+(state.selected.size? [...state.selected].map(id=>{const l=leafById(id); return l?l.code:'';}).join(', ') : 'none')+' \u2022 Mode: '+state.mode+' \u2022 Order: '+state.order+'</p>'+
-  (warnings.length?'<div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:10px;margin:10px 0">'+warnings.map(w=>'<div>\u26a0\ufe0f '+esc(w)+'</div>').join('')+'</div>':'')+
-  allocHtml+replayHtml+
-  '<p class="muted small">Start test creates a fresh attempt from this selection. To continue an unfinished attempt, use Resume test. The exam timer continues while you are away.</p><div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn" id="startBtn" type="button" '+(total===0||!Number.isInteger(requested)||requested<=0||requested>total?'disabled':'')+'>Start test ('+(requested||0)+' questions)</button><button class="btn secondary" id="useAllBtn" type="button">Use all eligible ('+total+')</button></div>';
-  const startBtn=el.querySelector('#startBtn'); if(startBtn) startBtn.addEventListener('click',()=>{ startTest(false); });
-  const useAll=el.querySelector('#useAllBtn'); if(useAll) useAll.addEventListener('click',()=>{ state.countMode='all'; renderConfig(); renderSummary(); });
-  const replayBtn=el.querySelector('#replayBtn'); if(replayBtn) replayBtn.addEventListener('click',()=>{ startTest(true); });
+  const el=document.getElementById('summaryCard'), {total,dups,groups}=combinedPool();
+  const count=state.countMode==='all'?total:state.count;
+  const valid=Number.isSafeInteger(count) && count>0 && count<=total;
+  const selected=[...state.selected].map(id=>leafById(id)?.code).filter(Boolean);
+  const mixed=valid && groups.length>1?allocationFor(count,groups).alloc:[];
+  const single=state.selected.size===1?leafById([...state.selected][0]):null;
+  const replay=state.mode==='original' && single && perLeafCfg(single.id).set!=='ALL' && total>0;
+  const issue=!selected.length?'Select a topic to start.':!total?'No eligible questions in this range.':!valid?'Choose a whole number between 1 and '+total+'.':'';
+  el.innerHTML=`<h3>Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}</p>
+    <dl class="summary-metrics"><div><dt>Available</dt><dd>${total.toLocaleString('en-IN')}</dd></div>
+    <div><dt>Questions</dt><dd>${valid?count:'—'}</dd></div><div><dt>Duration</dt><dd>${valid?fmtClock(count*20):'—'}</dd></div></dl>
+    ${mixed.length?`<details class="advanced"><summary>Question distribution</summary><ul>${mixed.map(a=>'<li>'+esc(a.leaf.code)+' · '+a.take+' of '+a.count+'</li>').join('')}</ul></details>`:''}
+    ${dups?'<p class="small muted">'+dups+' duplicate questions excluded.</p>':''}
+    ${issue?'<p role="status" class="scope-warning">'+esc(issue)+'</p>':''}
+    <button class="btn start" id="startBtn" type="button" ${valid?'':'disabled'}>Start test</button>
+    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' eligible questions</button>':''}
+    ${replay?'<button class="btn secondary" id="replayBtn" type="button">Replay this set in printed order</button>':''}
+    <p class="small muted">20 seconds per question. The timer continues while you are away.</p>`;
+  el.querySelector('#startBtn').onclick=()=>startTest(false);
+  const all=el.querySelector('#useAllBtn');if(all)all.onclick=()=>{state.countMode='all';renderConfig();renderSummary();};
+  const replayBtn=el.querySelector('#replayBtn');if(replayBtn)replayBtn.onclick=()=>startTest(true);
 }
 function buildReplayQuestions(){
   const leafId=[...state.selected][0]; const leaf=leafById(leafId); const pool=filteredPool(leaf,'original');
@@ -432,7 +514,7 @@ async function startTest(isReplay){
 // ---------- Exam ----------
 let examTimer=null, activeStart=null, recallState={};
 function stopTimer(){ if(examTimer) clearInterval(examTimer); examTimer=null; }
-function pauseActive(){ if(activeStart!=null && state.current){ const q=state.current.questions[state.current.currentIndex]; if(q){ const a=state.current.answers[q.qid]; a.activeMs+=(Date.now()-activeStart); } activeStart=null; } }
+function pauseActive(){ if(activeStart!=null && state.current){ const q=state.current.questions[state.current.currentIndex]; if(q){ const a=state.current.answers[q.qid]; a.activeMs+=Math.max(0,Math.min(Date.now(),Date.parse(state.current.deadline))-activeStart); } activeStart=null; } }
 function resumeActive(){ if(document.visibilityState==='visible' && state.current?.status==='in-progress' && location.hash==='#/exam' && activeStart==null) activeStart=Date.now(); }
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden'){pauseActive(); if(state.current?.status==='in-progress')saveInProgress(state.current);} else resumeActive(); });
 window.addEventListener('pagehide',()=>{pauseActive();if(state.current?.status==='in-progress')saveInProgress(state.current);});
@@ -443,15 +525,15 @@ async function renderExam(){
   const att=state.current;
   if(new Date(att.deadline).getTime()<=Date.now() && att.status==='in-progress'){ await submitAttempt(); return; }
   stopTimer();
-  el.innerHTML='<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between"><div><div class="exam-eyebrow">SSC ENGLISH</div><h2 style="margin:0">Mock test</h2><div class="exam-count">'+att.questions.length+' questions</div></div><div style="text-align:right"><div class="timer" id="timerEl">'+fmtClock(timeLeftSec(att))+'</div><div class="muted small" id="progressEl"></div></div></div><div class="examgrid"><div><div class="card" id="qCard"></div><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn secondary" id="prevBtn" type="button">Previous</button><button class="btn" id="nextBtn" type="button">Next</button><button class="btn secondary" id="clearBtn" type="button">Clear response</button><button class="btn secondary" id="markBtn" type="button">Mark for review</button><button class="btn" id="finishBtn" type="button" style="margin-left:auto">Submit test</button></div></div><div class="card"><h3 style="margin-top:0">Question palette</h3><div class="status-key"><span><i class="key-icon answered">✓</i>Answered</span><span><i class="key-icon skipped">○</i>Visited</span><span><i class="key-icon unseen">·</i>Not visited</span><span><i class="key-icon marked">⚑</i>Marked</span></div><div class="palette" id="paletteEl"></div><div class="muted small" id="paletteLegend"></div><button class="btn secondary small" id="saveExitBtn" type="button">Save &amp; exit</button></div></div><div class="modal" id="finishModal"><div class="box"><h3>Finish test?</h3><div id="finishSummary"></div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn" id="confirmFinish" type="button">Submit</button><button class="btn secondary" id="cancelFinish" type="button">Keep answering</button></div></div></div>';
+  el.innerHTML='<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between"><div><div class="exam-eyebrow">SSC ENGLISH</div><h2 style="margin:0">Mock test</h2><div class="exam-count">'+att.questions.length+' questions</div></div><div style="text-align:right"><div class="timer" id="timerEl">'+fmtClock(timeLeftSec(att))+'</div><div class="muted small" id="progressEl"></div></div></div><div class="examgrid"><div><div class="card" id="qCard"></div><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn secondary" id="prevBtn" type="button">Previous</button><button class="btn" id="nextBtn" type="button">Next</button><button class="btn secondary" id="clearBtn" type="button">Clear response</button><button class="btn secondary" id="markBtn" type="button">Mark for review</button><button class="btn" id="finishBtn" type="button" style="margin-left:auto">Submit test</button></div></div><div class="card"><h3 style="margin-top:0">Question palette</h3><div class="status-key"><span><i class="key-icon answered">✓</i>Answered</span><span><i class="key-icon skipped">○</i>Visited</span><span><i class="key-icon unseen">·</i>Not visited</span><span><i class="key-icon marked">⚑</i>Marked</span><span><i class="key-icon">✓ ⚑</i>Answered and marked</span></div><div class="palette" id="paletteEl"></div><button class="btn secondary small" id="saveExitBtn" type="button">Save &amp; exit</button></div></div><dialog id="finishModal" aria-labelledby="finish-heading"><h3 id="finish-heading">Submit this test?</h3><div id="finishSummary"></div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn" id="confirmFinish" type="button">Submit</button><button class="btn secondary" id="cancelFinish" type="button">Keep answering</button></div></dialog>';
   document.getElementById('prevBtn').addEventListener('click',()=>{ goTo(state.current.currentIndex-1); });
   document.getElementById('nextBtn').addEventListener('click',()=>{ goTo(state.current.currentIndex+1); });
   document.getElementById('clearBtn').addEventListener('click',()=>{ clearCurrent(); });
   document.getElementById('markBtn').addEventListener('click',()=>{ toggleMark(); });
   document.getElementById('finishBtn').addEventListener('click',()=>{ showFinishModal(); });
   document.getElementById('saveExitBtn').addEventListener('click',()=>{ if(attemptAction)return;pauseActive();stopTimer();location.hash='#/builder'; });
-  document.getElementById('cancelFinish').addEventListener('click',()=>{ document.getElementById('finishModal').classList.remove('open'); });
-  document.getElementById('confirmFinish').addEventListener('click',async()=>{ document.getElementById('finishModal').classList.remove('open'); await submitAttempt(); });
+  document.getElementById('cancelFinish').addEventListener('click',()=>{ document.getElementById('finishModal').close(); });
+  document.getElementById('confirmFinish').addEventListener('click',async()=>{ document.getElementById('finishModal').close(); await submitAttempt(); });
   examTimer=setInterval(()=>{ const t=document.getElementById('timerEl'); if(t) t.textContent=fmtClock(timeLeftSec(state.current)); if(timeLeftSec(state.current)<=0){ submitAttempt(); } },500);
   // mark visited for current
   const q=att.questions[att.currentIndex]; if(q) att.answers[q.qid].visited=true;
@@ -468,12 +550,37 @@ function updateProgress(){
   const answered=Object.values(att.answers).filter(a=>a.selected!=null || (a.text||'').trim()!=='').length;
   const marked=Object.values(att.answers).filter(a=>a.marked).length;
   el.textContent='Answered '+answered+' / '+att.questions.length+' \u2022 Marked '+marked+' \u2022 Q '+(att.currentIndex+1)+' of '+att.questions.length;
-  const leg=document.getElementById('paletteLegend'); if(leg) leg.textContent='Answered '+answered+' \u2022 Marked '+marked;
+
 }
-function renderPalette(){
-  const el=document.getElementById('paletteEl'); if(!el) return; const att=state.current;
-  el.innerHTML=att.questions.map((q,i)=>{ const a=att.answers[q.qid]; const cls=(a.selected!=null || (a.text||'').trim()!=='')?'answered':(a.visited?'skipped':''); const cur=i===att.currentIndex?'current':''; const mk=a.marked?'marked':''; return '<button type="button" class="pal '+cls+' '+cur+' '+mk+'" data-goto="'+i+'" aria-label="Question '+(i+1)+', '+(cls==='answered'?'answered':cls==='skipped'?'visited':'not visited')+(a.marked?', marked':'')+'" '+(cur?'aria-current="true"':'')+'><span>'+(i+1)+'</span>'+(a.marked?'<i aria-hidden="true" class="pal-flag">⚑</i>':'')+'</button>'; }).join('');
-  el.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>goTo(Number(b.dataset.goto))));
+function renderPalette() {
+  const el=document.getElementById('paletteEl'), att=state.current;
+  if(!el || !att)return;
+  function paint(button,i) {
+    const answer=att.answers[att.questions[i].qid];
+    const answered=answer.selected!=null || Boolean(answer.text?.trim());
+    const status=answered?'answered':answer.visited?'visited':'not visited';
+    const icon=answered?'✓':answer.visited?'○':'·';
+    button.className=['pal',answered?'answered':'',answer.marked?'marked':'',i===att.currentIndex?'current':''].join(' ');
+    button.setAttribute('aria-label','Question '+(i+1)+', '+status+(answer.marked?', marked for review':''));
+    if(i===att.currentIndex)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');
+    button.innerHTML='<span>'+(i+1)+'</span><small aria-hidden="true">'+icon+(answer.marked?' ⚑':'')+'</small>';
+  }
+  if(!el.childElementCount) {
+    const fragment=document.createDocumentFragment();
+    att.questions.forEach((q,i)=>{
+      const button=document.createElement('button');button.type='button';button.dataset.goto=i;
+      paint(button,i);fragment.append(button);
+    });
+    el.append(fragment);
+    el.onclick=e=>{const button=e.target.closest('[data-goto]');if(button)goTo(Number(button.dataset.goto));};
+  }else {
+    const previous=Number(el.dataset.current);
+    if(Number.isInteger(previous))paint(el.children[previous],previous);
+    paint(el.children[att.currentIndex],att.currentIndex);
+  }
+  el.dataset.current=att.currentIndex;
+  document.getElementById('prevBtn').disabled=att.currentIndex===0;
+  document.getElementById('nextBtn').disabled=att.currentIndex===att.questions.length-1;
 }
 function clearCurrent(){ const att=state.current; const q=att.questions[att.currentIndex]; const a=att.answers[q.qid]; a.selected=null; a.text=''; if(q.type==='recall') {recallState[q.qid]='hidden'; a.recallReady=false;} renderQuestion(); renderPalette(); updateProgress(); saveInProgress(att); }
 function toggleMark(){ const att=state.current; const q=att.questions[att.currentIndex]; const a=att.answers[q.qid]; a.marked=!a.marked; renderQuestion(); renderPalette(); updateProgress(); saveInProgress(att); }
@@ -506,7 +613,8 @@ function renderQuestion(){
 function showFinishModal(){
   const att=state.current; const answered=Object.values(att.answers).filter(a=>a.selected!=null || (a.text||'').trim()!=='').length; const marked=Object.values(att.answers).filter(a=>a.marked).length;
   document.getElementById('finishSummary').innerHTML='<p>Answered '+answered+' / '+att.questions.length+'</p><p>Unanswered '+(att.questions.length-answered)+'</p><p>Marked '+marked+'</p><p>Time left '+fmtClock(timeLeftSec(att))+'</p><p class="muted">Unanswered questions score 0. Wrong answers score \u22120.5.</p>';
-  document.getElementById('finishModal').classList.add('open');
+  document.getElementById('finishModal').showModal();
+  document.getElementById('cancelFinish').focus();
 }
 function outcomeFor(att,q){
   const a=att.answers[q.qid]; const attempted=(q.type==='mcq'? a.selected!=null : (a.text||'').trim()!=='');
@@ -537,15 +645,27 @@ async function getAttempt(id){
   if(state.current && state.current.id===id) return state.current;
   const arr=await loadAttempts(); return arr.find(a=>a.id===id)||null;
 }
+function mistakeKey(q){
+  return JSON.stringify([q.leafId,q.pos,norm(q.answerText),norm(q.prompt)]);
+}
+function repeatedMistakes(att,history){
+  const earlier=new Set();
+  for(const past of history){
+    if(past.id===att.id || past.status!=='submitted' || Date.parse(past.submittedAt)>Date.parse(att.startedAt))continue;
+    for(const q of past.questions)if(outcomeFor(past,q)==='wrong')earlier.add(mistakeKey(q));
+  }
+  return new Set(att.questions.filter(q=>outcomeFor(att,q)==='wrong' && earlier.has(mistakeKey(q))).map(q=>q.qid));
+}
 async function renderResults(id){
   const el=document.getElementById('view-results'); const att=await getAttempt(id);
   if(!att){ el.innerHTML='<p class="muted">Result not found.</p>'; return; }
+  state.repeated=repeatedMistakes(att,await loadAttempts());
   state.resultsFilter='all';state.resultsSub=null;
   const s=scoreAttempt(att);
   const fmtPct=v=>v==null?' \u2014 ':v.toFixed(1)+'%';
   const fmtSec=v=>v==null?' \u2014 ':v.toFixed(1)+' sec';
   el.innerHTML='<h2>Test analysis</h2><p class="muted">'+new Date(att.submittedAt||att.createdAt).toLocaleString()+' \u2022 '+esc(att.mode)+' \u2022 '+att.questions.length+' questions · '+(att.saved===false?'Not saved — download a backup':'Saved on this device')+'</p>'+
-  '<div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div><div class="muted">+2 correct, \u22120.5 wrong, 0 skipped</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div><div class="muted">Attempted '+s.attempted+' of '+s.total+'</div></div><div class="card"><div class="muted">Accuracy (correct / attempted)</div><div class="big">'+fmtPct(s.accuracy)+'</div><div class="muted">n = '+s.attempted+' attempted</div></div><div class="card"><div class="muted">Coverage (attempted / total)</div><div class="big">'+fmtPct(s.coverage)+'</div><div class="muted">Total elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+fmtSec(s.avgActive)+'</div></div></div>'+
+  '<div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div><div class="muted">Penalty: '+(s.wrong*0.5).toFixed(1)+' marks</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div><div class="muted">Attempted '+s.attempted+' of '+s.total+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+fmtPct(s.accuracy)+'</div><div class="muted">n = '+s.attempted+' attempted</div></div><div class="card"><div class="muted">Attempt rate</div><div class="big">'+fmtPct(s.coverage)+'</div><div class="muted">Total elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+fmtSec(s.avgActive)+'</div></div></div>'+
   '<div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print"><button class="btn" id="printBtn" type="button">Print / Save as PDF</button><button class="btn secondary" id="dlBtn" type="button">Download backup (JSON)</button><button class="btn secondary" id="retryWrongBtn" type="button">Retry mistakes ('+s.wrong+')</button><button class="btn secondary" id="retrySkipBtn" type="button">Retry skipped ('+s.skipped+')</button><a class="btn secondary" href="#/builder">New mock</a><a class="btn secondary" href="#/myresults">Test history</a></div>'+
   '<div id="chartsWrap"></div><div id="subTableWrap"></div><div id="reviewWrap"></div>';
   document.getElementById('printBtn').addEventListener('click',()=>{ location.hash='#/print/'+att.id; });
@@ -592,7 +712,7 @@ function renderSubTable(att,s){
 }
 function renderReview(att,s, focusIdx){
   const wrap=document.getElementById('reviewWrap'); if(!wrap) return;
-  const filters=[['all','All'],['correct','Correct'],['wrong','Incorrect'],['skipped','Skipped'],['slow','Slow (>20 sec active)'],['marked','Marked']];
+  const filters=[['all','All'],['correct','Correct'],['wrong','Incorrect'],['skipped','Skipped'],['slow','Slow (>20 sec active)'],['marked','Marked'],['repeated','Repeated mistakes']];
   let html='<div class="card" style="margin-top:12px"><h3>Review</h3><div class="filterbar">'+filters.map(f=>'<button type="button" data-filter="'+f[0]+'" class="'+(state.resultsFilter===f[0]?'active':'')+'">'+f[1]+'</button>').join('')+(state.resultsSub?'<button type="button" id="clearSubFilter" class="active">Clear subsection filter: '+esc(leafById(state.resultsSub)?.code||state.resultsSub)+' \u00d7</button>':'')+'</div><div id="reviewList"></div></div>';
   wrap.innerHTML=html;
   wrap.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{ state.resultsFilter=b.dataset.filter; renderReview(att,s); }));
@@ -604,21 +724,28 @@ function renderReview(att,s, focusIdx){
   if(state.resultsFilter==='wrong') items=items.filter(x=>x.o==='wrong');
   if(state.resultsFilter==='skipped') items=items.filter(x=>x.o==='skipped');
   if(state.resultsFilter==='slow') items=items.filter(x=>((x.a.activeMs||0)/1000)>20);
+  if(state.resultsFilter==='repeated') items=items.filter(x=>state.repeated?.has(x.q.qid));
   if(state.resultsFilter==='marked') items=items.filter(x=>x.a.marked);
   if(focusIdx!=null){ const f=items.find(x=>x.i===focusIdx); if(f) items=[f, ...items.filter(x=>x.i!==focusIdx)]; }
   if(!items.length){ list.innerHTML='<p class="muted">No questions match this filter.</p>'; return; }
+  if(state.resultsFilter!=='all' || state.resultsSub){
+    const retry=document.createElement('button');retry.type='button';retry.className='btn secondary';
+    retry.textContent='Practise this selection ('+items.length+')';
+    retry.onclick=()=>retryAttempt(att,'selection',items.map(item=>item.q));
+    list.before(retry);
+  }
   const pageSize=40;let page=0;const renderPage=()=>{const start=page*pageSize;list.innerHTML='<div class="review-nav"><span class="muted">'+(start+1)+'–'+Math.min(start+pageSize,items.length)+' of '+items.length+'</span><button class="btn secondary small" id="reviewPrev" '+(page===0?'disabled':'')+'>Previous</button><button class="btn secondary small" id="reviewNext" '+(start+pageSize>=items.length?'disabled':'')+'>Next</button></div>'+items.slice(start,start+pageSize).map(({q,i,o,a})=>{
     const cand=q.type==='mcq'? (a.selected!=null? q.options[a.selected] : 'Skipped') : ((a.text||'').trim()? a.text : 'Skipped');
     const correct=q.type==='mcq'? q.options[q.correctIndex] : q.answerText;
     const source=q.explanation ? '<p>'+esc(q.explanation)+'</p>' : q.kind!=='delhi' && !q.kind.startsWith('practice') ? ('<div><strong>Meaning:</strong> '+esc(q.meaning||''))+(q.hindi?' \u2022 Hindi: '+esc(q.hindi):'')+(q.extra?' \u2022 Extra: '+esc(q.extra):'')+'</div>' : (q.hindi?'<div>Hindi: '+esc(q.hindi)+'</div>':'');
-    return '<div class="review"><div class="loc">'+esc(q.loc)+'</div><div style="display:flex;gap:8px;align-items:center"><strong>Q'+(i+1)+'</strong><span class="badge '+o+'">'+o+'</span>'+(a.marked?'<span class="badge skipped">Marked</span>':'')+'<span class="muted small">Active '+(((a.activeMs||0)/1000).toFixed(1))+' sec</span></div><p style="margin:8px 0"><strong>'+esc(q.prompt)+'</strong></p>'+(q.type==='mcq'?'<div>Options: '+q.options.map((op,oi)=>'<span class="pill" style="'+(oi===q.correctIndex?'background:#dcfce7;border-color:#86efac':'')+'">'+esc(op)+'</span>').join('')+'</div>':'')+'<div><strong>Your answer:</strong> '+esc(String(cand))+'</div><div><strong>Correct answer:</strong> '+esc(String(correct))+'</div>'+source+'</div>';
+    return '<div class="review"><div class="loc">'+esc(q.leafCode)+' · '+esc(q.serial||q.pos)+'</div><div style="display:flex;gap:8px;align-items:center"><strong>Q'+(i+1)+'</strong><span class="badge '+o+'">'+o+'</span>'+(a.marked?'<span class="badge skipped">Marked</span>':'')+'<span class="muted small">Active '+(((a.activeMs||0)/1000).toFixed(1))+' sec</span></div><p style="margin:8px 0"><strong>'+esc(q.prompt)+'</strong></p>'+(q.type==='mcq'?'<div>Options: '+q.options.map((op,oi)=>'<span class="pill" style="'+(oi===q.correctIndex?'background:#dcfce7;border-color:#86efac':'')+'">'+esc(op)+'</span>').join('')+'</div>':'')+'<div><strong>Your answer:</strong> '+esc(String(cand))+'</div><div><strong>Correct answer:</strong> '+esc(String(correct))+'</div>'+source+'</div>';
   }).join('');list.querySelector('#reviewPrev').onclick=()=>{if(page>0){page--;renderPage();}};list.querySelector('#reviewNext').onclick=()=>{if((page+1)*pageSize<items.length){page++;renderPage();}};};renderPage();
 }
-async function retryAttempt(att, kind){
+async function retryAttempt(att, kind, selection){
   if(attemptAction)return;
   attemptAction=true;
   try{
-  const qs=att.questions.filter(q=>{ const o=outcomeFor(att,q); return kind==='wrong'? o==='wrong' : o==='skipped'; });
+  const qs=kind==='selection'?selection:att.questions.filter(q=>{ const o=outcomeFor(att,q); return kind==='wrong'? o==='wrong' : o==='skipped'; });
   if(!qs.length){ alert('No '+kind+' questions to retry.'); return; }
   if(!await allowNewAttempt())return;
   const seed=(Date.now()%2147483647)+7; const rand=mulberry(seed);
@@ -785,6 +912,7 @@ let routeVersion=0;
 async function route(){
   const version=++routeVersion;const h=location.hash||'#/builder';
   if(h!=='#/exam'){
+    const dialog=document.getElementById('finishModal');if(dialog?.open)dialog.close();
     pauseActive();stopTimer();const leaving=state.current;
     if(leaving?.status==='in-progress'){await saveInProgress(leaving);if(state.current===leaving&&version===routeVersion){state.current=null;recallState={};}}
   }

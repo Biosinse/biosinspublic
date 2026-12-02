@@ -17,11 +17,11 @@
     "competitiveDistractors": "in_progress",
     "explanationsAndRevision": "in_progress",
     "bioSinsBranding": "in_progress",
-    "interface": "pending",
+    "interface": "in_progress",
     "interactionTesting": "in_progress",
-    "analytics": "pending",
+    "analytics": "in_progress",
     "performance": "in_progress",
-    "deployment": "pending"
+    "deployment": "draft_pr_5"
   },
   "sections": [
     {
@@ -480,7 +480,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "2097f05b123b3d9fceee3f80ddb686097937fa6a"
     },
     {
       "id": "A1-0201-0300",
