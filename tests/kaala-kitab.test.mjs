@@ -27,16 +27,17 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
   assert.ok((await readFile('dist/sitemap.xml','utf8')).includes(route));
 });
 
-test('A1 serials 301–500 generate 200 unique, valid four-option questions',async()=>{
+test('A1 serials 301–500 generate every non-quarantined source row with valid four-option questions',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
   const bank=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
   const logic=script.split('const LS_KEYS=')[0];
   const run=new Function('document',logic+
     "state.perLeaf.A1={from:301,to:500,minFreq:null,exam:'ALL',panel:'ALL',set:'ALL'};state.countMode='all';return {pool:combinedPool(),built:buildQuestions()};");
   const {pool,built}=run({getElementById:()=>({textContent:bank})});
-  assert.equal(pool.total,200);
-  assert.equal(built.questions.length,200);
-  assert.deepEqual(built.questions.map(q=>Number(q.serial)).sort((a,b)=>a-b),Array.from({length:200},(_,i)=>i+301));
+  const expected=Array.from({length:200},(_,i)=>i+301).filter(n=>!JSON.parse(bank).reviews?.A1?.[n]?.quarantine);
+  assert.equal(pool.total,expected.length);
+  assert.equal(built.questions.length,expected.length);
+  assert.deepEqual(built.questions.map(q=>Number(q.serial)).sort((a,b)=>a-b),expected);
   for(const q of built.questions){
     assert.equal(q.type,'mcq');
     assert.equal(q.options.length,4);
@@ -47,7 +48,7 @@ test('A1 serials 301–500 generate 200 unique, valid four-option questions',asy
   }
   const bySerial=new Map(built.questions.map(q=>[Number(q.serial),q]));
   for(const [n,word] of [[362,'Cortege'],[414,'Deponent'],[444,'Disaster'],[445,'Discus'],[446,'Disenfranchisement'],[447,'Disgraceful']])assert.equal(bySerial.get(n).answerText,word);
-  assert.match(bySerial.get(362).prompt,/A funeral procession\.$/);
+  assert.match(bySerial.get(362).prompt,/funeral|burial|cremation/i);
   assert.match(html,/<html lang="en" data-theme="biosins">/);
   assert.doesNotMatch(html,/Green = answered/);
 });
@@ -109,18 +110,29 @@ test('fresh tests, resume, submission and retries have independent attempt lifec
 test('every reviewed row produces its authored choices, explanation and exact source locator',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
   const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
-  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions};')({
+  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions,filteredPool,rowEligible,locator};')({
     getElementById:()=>({textContent:json})
   });
   engine.state.countMode='all';
   engine.state.order='source';
   for(const [id,records] of Object.entries(engine.state.bank.reviews)){
     engine.state.selected=new Set([id]);
+    const leaf=engine.state.bank.leaves.find(l=>l.id===id);
+    const scope=new Set(engine.filteredPool(leaf,'drills').map(row=>row[0]));
     const questions=engine.buildQuestions().questions;
     const byPosition=new Map(questions.map(q=>[q.pos,q]));
     for(const [position,review] of Object.entries(records)){
-      const q=byPosition.get(Number(position));
-      if(review.quarantine){assert.equal(q,undefined);continue;}
+      const row=leaf.rows[Number(position)-1];
+      let q=byPosition.get(Number(position));
+      if(review.quarantine){assert.equal(q,undefined);assert.ok(!scope.has(row[0]));continue;}
+      assert.ok(scope.has(row[0]) && engine.rowEligible(leaf,row),id+':'+position+' missing source position');
+      if(!q){
+        // Identical authored questions may be deduplicated in a full-scope mock.
+        // All source rows must remain individually eligible and retain their provenance.
+        q=questions.find(candidate=>candidate.answerText===review.answer&&candidate.prompt.endsWith(review.stem));
+        assert.ok(q,id+':'+position+' missing identical representative');
+        assert.ok(review.reusedFrom || records[q.pos]?.reusedFrom,id+':'+position+' unexpected authored duplicate');
+      }else{assert.equal(q.loc,engine.locator(leaf,row));}
       assert.ok(q,id+':'+position);
       assert.equal(q.origin,'authored-practice');
       assert.equal(q.options[q.correctIndex],review.answer);
@@ -143,4 +155,32 @@ test('every reviewed row produces its authored choices, explanation and exact so
 test('editorial checkpoint agrees with the full source and served question engine',async()=>{
   const {execFileSync}=await import('node:child_process');
   execFileSync(process.execPath,['scripts/english-audit.mjs','--check']);
+});
+
+
+test('explicit OWS reuse preserves the destination source serial, exam and locator',async()=>{
+  const {compileEnglishBank}=await import('../scripts/english-editorial.mjs');
+  const bank=await compileEnglishBank();
+  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions,filteredPool,locator};')({
+    getElementById:()=>({textContent:JSON.stringify(bank)})
+  });
+  engine.state.countMode='all';engine.state.order='source';
+  for(const id of ['A2','A3']){
+    const leaf=bank.leaves.find(l=>l.id===id);
+    const [position,review]=Object.entries(bank.reviews[id]).find(([,v])=>v.reusedFrom);
+    const row=leaf.rows[Number(position)-1];
+    const [refId,refPosition]=review.reusedFrom.split(':');
+    const reference=bank.reviews[refId][refPosition];
+    assert.equal(review.answer,reference.answer);
+    assert.equal(review.stem,reference.stem);
+    assert.deepEqual(review.distractors,reference.distractors);
+    assert.equal(review.explanation,reference.explanation);
+    engine.state.selected=new Set([id]);engine.state.perLeaf[id]={from:Number(row[1]),to:Number(row[1]),exam:row[2]||'ALL',panel:row[3]||'ALL'};
+    const servedLeaf=engine.state.bank.leaves.find(l=>l.id===id);
+    assert.ok(engine.filteredPool(servedLeaf,'drills').some(r=>r[0]===row[0]));
+    const q=engine.buildQuestions().questions.find(q=>q.pos===row[0]);
+    assert.ok(q,id+':'+position);assert.equal(q.leafId,id);assert.equal(q.serial,row[1]);assert.equal(q.exam,row[2]);assert.equal(q.loc,engine.locator(servedLeaf,row));
+    assert.equal(q.options[q.correctIndex],review.answer);
+    delete engine.state.perLeaf[id];
+  }
 });

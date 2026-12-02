@@ -5,6 +5,9 @@ export const editorial = new URL('../apps/kaala-kitab/editorial/', import.meta.u
 export const sourceDigest = '9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8';
 const normalise = text => text.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 
+// Reuse is an explicit editorial decision, never a word-only automatic match.
+const senseNorm = text => normalise(text).replace(/[’‘]/g, "'").replace(/[.!?]+$/, '').trim();
+
 export async function compileEnglishBank() {
   const raw = await readFile(new URL('source-bank.json', editorial));
   if (createHash('sha256').update(raw).digest('hex') !== sourceDigest) {
@@ -40,6 +43,22 @@ export async function compileEnglishBank() {
       if (answer === '@quarantine') {
         if (fields.length !== 3 || !stem.trim()) throw new Error('Missing quarantine explanation: ' + where);
         reviewed[pos] = { quarantine: stem };
+        continue;
+      }
+      if (answer === '@reuse') {
+        const ref = /^([\w-]+):(\d+)$/.exec(stem);
+        const basis = d1;
+        if (fields.length !== 4 || !ref || !['exact', 'sense-reviewed'].includes(basis)) throw new Error('Invalid reuse reference: ' + where);
+        const [, refId, refPos] = ref;
+        const refLeaf = bank.leaves.find(candidate => candidate.id === refId);
+        const refRow = refLeaf?.rows[Number(refPos) - 1];
+        const prior = bank.reviews[refId]?.[refPos];
+        if (!leaf.kind.startsWith('ows') || !refLeaf?.kind.startsWith('ows') || !refRow || !prior || prior.quarantine ||
+            senseNorm(row[6]) !== senseNorm(refRow[6]) || senseNorm(row[6]) !== senseNorm(prior.answer)) {
+          throw new Error('Reuse must reference an earlier reviewed matching OWS headword: ' + where);
+        }
+        if (basis === 'exact' && senseNorm(row[7]) !== senseNorm(refRow[7])) throw new Error('Exact reuse definition mismatch: ' + where);
+        reviewed[pos] = { ...prior, reusedFrom: refId + ':' + refPos, reuseBasis: basis };
         continue;
       }
       if (fields.length !== 7 || fields.some(v => !v || v !== v.trim())) throw new Error('Incomplete field: ' + where);

@@ -3,14 +3,17 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 1638,
-  "pendingEntries": 18751,
-  "correctedEntries": 1614,
-  "reconstructedQuestions": 1614,
-  "verifiedDistractors": 4842,
+  "completedEntries": 2427,
+  "pendingEntries": 17962,
+  "correctedEntries": 1634,
+  "reconstructedQuestions": 2353,
+  "verifiedDistractors": 7059,
+  "reusedEntries": 719,
+  "reusedDistractorMappings": 2157,
+  "authoredDistractors": 4902,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 24,
-  "legacyExcludedPendingReview": 1111,
+  "quarantinedEntries": 74,
+  "legacyExcludedPendingReview": 1093,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -31,6 +34,7 @@
       "quarantined": 24,
       "pending": 0,
       "percentage": 100,
+      "reused": 0,
       "eligibleSourceRows": 1614,
       "uniqueFullScopeQuestions": 1614,
       "automatedFlags": 0
@@ -38,24 +42,26 @@
     {
       "id": "A2",
       "total": 200,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 200,
-      "percentage": 0,
-      "eligibleSourceRows": 197,
-      "uniqueFullScopeQuestions": 197,
-      "automatedFlags": 36
+      "completed": 200,
+      "quarantined": 4,
+      "pending": 0,
+      "percentage": 100,
+      "reused": 193,
+      "eligibleSourceRows": 196,
+      "uniqueFullScopeQuestions": 196,
+      "automatedFlags": 0
     },
     {
       "id": "A3",
       "total": 589,
-      "completed": 0,
-      "quarantined": 0,
-      "pending": 589,
-      "percentage": 0,
-      "eligibleSourceRows": 574,
-      "uniqueFullScopeQuestions": 563,
-      "automatedFlags": 17
+      "completed": 589,
+      "quarantined": 46,
+      "pending": 0,
+      "percentage": 100,
+      "reused": 526,
+      "eligibleSourceRows": 543,
+      "uniqueFullScopeQuestions": 433,
+      "automatedFlags": 0
     },
     {
       "id": "A4",
@@ -64,6 +70,7 @@
       "quarantined": 0,
       "pending": 300,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 242,
       "uniqueFullScopeQuestions": 242,
       "automatedFlags": 59
@@ -75,6 +82,7 @@
       "quarantined": 0,
       "pending": 1580,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 1560,
       "uniqueFullScopeQuestions": 1560,
       "automatedFlags": 375
@@ -86,6 +94,7 @@
       "quarantined": 0,
       "pending": 200,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 200,
       "uniqueFullScopeQuestions": 200,
       "automatedFlags": 154
@@ -97,6 +106,7 @@
       "quarantined": 0,
       "pending": 626,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 610,
       "uniqueFullScopeQuestions": 595,
       "automatedFlags": 23
@@ -108,6 +118,7 @@
       "quarantined": 0,
       "pending": 200,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 146,
       "uniqueFullScopeQuestions": 146,
       "automatedFlags": 60
@@ -119,6 +130,7 @@
       "quarantined": 0,
       "pending": 604,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 597,
       "uniqueFullScopeQuestions": 597,
       "automatedFlags": 7
@@ -130,6 +142,7 @@
       "quarantined": 0,
       "pending": 1339,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 1274,
       "uniqueFullScopeQuestions": 1274,
       "automatedFlags": 84
@@ -141,6 +154,7 @@
       "quarantined": 0,
       "pending": 100,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 99,
       "uniqueFullScopeQuestions": 99,
       "automatedFlags": 61
@@ -152,6 +166,7 @@
       "quarantined": 0,
       "pending": 581,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 518,
       "uniqueFullScopeQuestions": 506,
       "automatedFlags": 63
@@ -163,6 +178,7 @@
       "quarantined": 0,
       "pending": 200,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 121,
       "uniqueFullScopeQuestions": 121,
       "automatedFlags": 79
@@ -174,6 +190,7 @@
       "quarantined": 0,
       "pending": 1267,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 1133,
       "uniqueFullScopeQuestions": 1133,
       "automatedFlags": 171
@@ -185,6 +202,7 @@
       "quarantined": 0,
       "pending": 100,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 99,
       "uniqueFullScopeQuestions": 99,
       "automatedFlags": 2
@@ -196,6 +214,7 @@
       "quarantined": 0,
       "pending": 575,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 500,
       "uniqueFullScopeQuestions": 488,
       "automatedFlags": 77
@@ -207,6 +226,7 @@
       "quarantined": 0,
       "pending": 200,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 112,
       "uniqueFullScopeQuestions": 112,
       "automatedFlags": 88
@@ -218,6 +238,7 @@
       "quarantined": 0,
       "pending": 3749,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 3684,
       "uniqueFullScopeQuestions": 3684,
       "automatedFlags": 65
@@ -229,6 +250,7 @@
       "quarantined": 0,
       "pending": 200,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 199,
       "uniqueFullScopeQuestions": 199,
       "automatedFlags": 1
@@ -240,6 +262,7 @@
       "quarantined": 0,
       "pending": 1850,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 1789,
       "uniqueFullScopeQuestions": 1536,
       "automatedFlags": 61
@@ -251,6 +274,7 @@
       "quarantined": 0,
       "pending": 200,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 169,
       "uniqueFullScopeQuestions": 169,
       "automatedFlags": 31
@@ -262,6 +286,7 @@
       "quarantined": 0,
       "pending": 1077,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 1063,
       "uniqueFullScopeQuestions": 1062,
       "automatedFlags": 18
@@ -273,6 +298,7 @@
       "quarantined": 0,
       "pending": 112,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 100,
       "uniqueFullScopeQuestions": 100,
       "automatedFlags": 12
@@ -284,6 +310,7 @@
       "quarantined": 0,
       "pending": 17,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 17,
       "uniqueFullScopeQuestions": 17,
       "automatedFlags": 0
@@ -295,6 +322,7 @@
       "quarantined": 0,
       "pending": 473,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 470,
       "uniqueFullScopeQuestions": 470,
       "automatedFlags": 28
@@ -306,6 +334,7 @@
       "quarantined": 0,
       "pending": 203,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 183,
       "uniqueFullScopeQuestions": 183,
       "automatedFlags": 21
@@ -317,6 +346,7 @@
       "quarantined": 0,
       "pending": 141,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 139,
       "uniqueFullScopeQuestions": 139,
       "automatedFlags": 2
@@ -328,6 +358,7 @@
       "quarantined": 0,
       "pending": 50,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 44,
       "uniqueFullScopeQuestions": 44,
       "automatedFlags": 6
@@ -339,6 +370,7 @@
       "quarantined": 0,
       "pending": 84,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 44,
       "uniqueFullScopeQuestions": 44,
       "automatedFlags": 40
@@ -350,6 +382,7 @@
       "quarantined": 0,
       "pending": 12,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 12,
       "uniqueFullScopeQuestions": 12,
       "automatedFlags": 0
@@ -361,6 +394,7 @@
       "quarantined": 0,
       "pending": 13,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 13,
       "uniqueFullScopeQuestions": 13,
       "automatedFlags": 0
@@ -372,6 +406,7 @@
       "quarantined": 0,
       "pending": 58,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 52,
       "uniqueFullScopeQuestions": 52,
       "automatedFlags": 6
@@ -383,6 +418,7 @@
       "quarantined": 0,
       "pending": 633,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 586,
       "uniqueFullScopeQuestions": 586,
       "automatedFlags": 47
@@ -394,6 +430,7 @@
       "quarantined": 0,
       "pending": 66,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 66,
       "uniqueFullScopeQuestions": 66,
       "automatedFlags": 0
@@ -405,6 +442,7 @@
       "quarantined": 0,
       "pending": 168,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 168,
       "uniqueFullScopeQuestions": 168,
       "automatedFlags": 0
@@ -416,6 +454,7 @@
       "quarantined": 0,
       "pending": 60,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 58,
       "uniqueFullScopeQuestions": 58,
       "automatedFlags": 2
@@ -427,6 +466,7 @@
       "quarantined": 0,
       "pending": 418,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 416,
       "uniqueFullScopeQuestions": 416,
       "automatedFlags": 2
@@ -438,6 +478,7 @@
       "quarantined": 0,
       "pending": 24,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 24,
       "uniqueFullScopeQuestions": 24,
       "automatedFlags": 0
@@ -449,6 +490,7 @@
       "quarantined": 0,
       "pending": 173,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 164,
       "uniqueFullScopeQuestions": 164,
       "automatedFlags": 9
@@ -460,6 +502,7 @@
       "quarantined": 0,
       "pending": 309,
       "percentage": 0,
+      "reused": 0,
       "eligibleSourceRows": 198,
       "uniqueFullScopeQuestions": 196,
       "automatedFlags": 111
@@ -584,7 +627,7 @@
       "to": 1500,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "e78bf89876b55961a61336cb558de43f767fdfff"
     },
     {
       "id": "A1-1501-1600",
@@ -592,7 +635,7 @@
       "to": 1600,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "e78bf89876b55961a61336cb558de43f767fdfff"
     },
     {
       "id": "A1-1601-1638",
@@ -600,70 +643,70 @@
       "to": 1638,
       "status": "validated",
       "completed": 38,
-      "contentCommit": null
+      "contentCommit": "e78bf89876b55961a61336cb558de43f767fdfff"
     },
     {
       "id": "A2-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A2-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A3-0001-0100",
       "from": 1,
       "to": 100,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A3-0101-0200",
       "from": 101,
       "to": 200,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A3-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A3-0301-0400",
       "from": 301,
       "to": 400,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A3-0401-0500",
       "from": 401,
       "to": 500,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
       "id": "A3-0501-0589",
       "from": 501,
       "to": 589,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 89,
       "contentCommit": null
     },
     {
@@ -2227,6 +2270,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "A1-1601-1638",
-  "nextPendingBatch": "A2-0001-0100"
+  "lastCompletedCheckpoint": "A3-0501-0589",
+  "nextPendingBatch": "A4-0001-0100"
 }
