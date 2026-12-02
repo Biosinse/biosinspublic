@@ -1,6 +1,7 @@
 {
   "status": "draft-not-publishable",
-  "completed": 20,
+  "completed": 50,
+  "outstanding": "Q21–40 and Q71–145; figure visual validation and release tests.",
   "rows": [
     {
       "n": 1,
@@ -651,6 +652,876 @@
         217
       ],
       "figureAlt": "Population in millions plotted for months zero through eight"
+    },
+    {
+      "n": 41,
+      "id": "703038",
+      "part": "B",
+      "stem": "Which one of the following statements regarding the developmental potential of cells in embryo is INCORRECT?",
+      "optionText": [
+        "The cells of the 4-cell stage mouse embryo are totipotent.",
+        "The cells of inner cell mass of the mouse blastocyst differentiate into trophectoderm, mesoderm and endoderm.",
+        "Spermatogonial stem cells in testis are unipotent.",
+        "Haematopoietic stem cells which can differentiate into blood cells are multipotent."
+      ],
+      "options": [
+        "703038-local-1",
+        "703038-local-2",
+        "703038-local-3",
+        "703038-local-4"
+      ],
+      "sourceRegion": {
+        "page": 40,
+        "box": [
+          36.6,
+          499.71,
+          420.07,
+          638.56
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 42,
+      "id": "703034",
+      "part": "B",
+      "stem": "Phosphatidylinositol (PI) is unusual among membrane lipids because it can undergo reversible phosphorylation at multiple sites on the inositol head to generate a variety of phosphorylated PI lipids called phosphoinositides. In a cell signaling event, the enzyme that directly converts PI(4,5)P₂ to PI(3,4,5)P₃ is:",
+      "optionText": [
+        "PI3-Kinase",
+        "PLC",
+        "PTEN",
+        "Protein Kinase B"
+      ],
+      "options": [
+        "703034-local-1",
+        "703034-local-2",
+        "703034-local-3",
+        "703034-local-4"
+      ],
+      "sourceRegion": {
+        "page": 41,
+        "box": [
+          36.6,
+          563.29,
+          425.26,
+          716.42
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 43,
+      "id": "703058",
+      "part": "B",
+      "stem": "Which one of the following options lists landmasses that were all a part of the ancient Gondwana supercontinent?",
+      "optionText": [
+        "Australia, New Zealand, and North America",
+        "Africa, Europe, India, New Zealand, and South America",
+        "Africa, Europe, India, Madagascar, and North America",
+        "Africa, Australia, Antarctica, India, Madagascar, and South America"
+      ],
+      "options": [
+        "703058-local-1",
+        "703058-local-2",
+        "703058-local-3",
+        "703058-local-4"
+      ],
+      "sourceRegion": {
+        "page": 42,
+        "box": [
+          36.6,
+          584.71,
+          417.48,
+          696.31
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 44,
+      "id": "703026",
+      "part": "B",
+      "stem": "Which one of the following statements about distribution of chromosomes within the interphase nucleus of a mammalian cell is correct?",
+      "optionText": [
+        "Chromosomes are randomly distributed within the nuclear volume.",
+        "The gene-poor chromosomes tend to locate towards the nuclear envelope.",
+        "The larger chromosomes tend to locate at the nuclear periphery.",
+        "Centromeric region of all the chromosomes tend to concentrate at the center of the nucleus."
+      ],
+      "options": [
+        "703026-local-1",
+        "703026-local-2",
+        "703026-local-3",
+        "703026-local-4"
+      ],
+      "sourceRegion": {
+        "page": 43,
+        "box": [
+          36.6,
+          497.11,
+          423.32,
+          633.37
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 45,
+      "id": "703041",
+      "part": "B",
+      "stem": "Which one of the following statements is INCORRECT regarding plant phytochrome (PHY), cyanobacterial phytochrome 1 (Cph1) and bacterial phytochrome like protein (BphP)?",
+      "optionText": [
+        "PHY has two PRD domains in the C-terminal moiety.",
+        "Cph1 and BphP has histidine kinase domains at the N-terminal moiety.",
+        "GAF domain is present in N-terminal moiety of PHY, Cph1 and BphP.",
+        "The cysteine residue that forms the linkage is located in the GAF domain in canonical phytochromes such as PHY and Cph1."
+      ],
+      "options": [
+        "703041-local-1",
+        "703041-local-2",
+        "703041-local-3",
+        "703041-local-4"
+      ],
+      "sourceRegion": {
+        "page": 44,
+        "box": [
+          36.6,
+          560.7,
+          419.42,
+          713.18
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 46,
+      "id": "703069",
+      "part": "B",
+      "stem": "What type of electromagnetic radiation is used in biomolecular NMR spectroscopy?",
+      "optionText": [
+        "Radio waves",
+        "Beta emissions",
+        "X-ray waves",
+        "Microwaves"
+      ],
+      "options": [
+        "703069-local-1",
+        "703069-local-2",
+        "703069-local-3",
+        "703069-local-4"
+      ],
+      "sourceRegion": {
+        "page": 45,
+        "box": [
+          36.6,
+          576.27,
+          389.58,
+          685.28
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 47,
+      "id": "703055",
+      "part": "B",
+      "stem": "Select the species that was thought to be extinct because of climate change and habitat loss, but was recently rediscovered in the year 2022.",
+      "optionText": [
+        "Nicobar Wart Frog",
+        "Harlequin Frog",
+        "Nilgiri Cricket Frog",
+        "Lemur Leaf Frog"
+      ],
+      "options": [
+        "703055-local-1",
+        "703055-local-2",
+        "703055-local-3",
+        "703055-local-4"
+      ],
+      "sourceRegion": {
+        "page": 46,
+        "box": [
+          36.6,
+          495.16,
+          412.29,
+          606.77
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 48,
+      "id": "703033",
+      "part": "B",
+      "stem": "Choose the INCORRECT statement:",
+      "optionText": [
+        "Tetanospasmin is associated with Tetanus",
+        "Tetanospasmin is a neurotoxin",
+        "Tetanospasmin facilitates the release of gamma-aminobutyric acid at synapses",
+        "Immunization with toxoids is used for the prevention of tetanus."
+      ],
+      "options": [
+        "703033-local-1",
+        "703033-local-2",
+        "703033-local-3",
+        "703033-local-4"
+      ],
+      "sourceRegion": {
+        "page": 47,
+        "box": [
+          36.6,
+          495.81,
+          418.77,
+          607.41
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 49,
+      "id": "703047",
+      "part": "B",
+      "stem": "Aldosterone is synthesized exclusively in zona glomerulosa due to the presence of enzyme in addition to a dehydrogenase.",
+      "optionText": [
+        "11β-hydroxylase",
+        "17α-hydroxylase",
+        "18-hydroxylase",
+        "21-hydroxylase"
+      ],
+      "options": [
+        "703047-local-1",
+        "703047-local-2",
+        "703047-local-3",
+        "703047-local-4"
+      ],
+      "sourceRegion": {
+        "page": 48,
+        "box": [
+          36.6,
+          496.46,
+          399.96,
+          608.06
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 50,
+      "id": "703035",
+      "part": "B",
+      "stem": "Column X represents the type of junctions and column Y represents the proteins associated with the junctions.\n\n| Column X | Column Y |\n| A. Anchoring junction | i. Claudins |\n| B. Occluding junction | ii. Delta-Notch |\n| C. Channel-forming junction | iii. Desmoglein |\n| D. Signal-relaying junction | iv. Connexin |\n\nWhich one of the following options is a correct match between terms of Columns X and Y?",
+      "optionText": [
+        "A-iii, B-i, C-iv, D-ii",
+        "A-iv, B-i, C-iv, D-iii",
+        "A-iii, B-ii, C-iv, D-i",
+        "A-ii, B-iii, C-i, D-iv"
+      ],
+      "options": [
+        "703035-local-1",
+        "703035-local-2",
+        "703035-local-3",
+        "703035-local-4"
+      ],
+      "sourceRegion": {
+        "page": 49,
+        "box": [
+          36.6,
+          498.41,
+          407.1,
+          736.54
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 51,
+      "id": "703063",
+      "part": "B",
+      "stem": "Sometimes similar traits or characteristics evolve in two distinct lineages independently, such as venoms in scorpions and snakes. This process can be described as:",
+      "optionText": [
+        "Convergent evolution",
+        "Microevolution",
+        "Macroevolution",
+        "Divergent evolution"
+      ],
+      "options": [
+        "703063-local-1",
+        "703063-local-2",
+        "703063-local-3",
+        "703063-local-4"
+      ],
+      "sourceRegion": {
+        "page": 51,
+        "box": [
+          36.6,
+          72.11,
+          423.32,
+          197.34
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 52,
+      "id": "703045",
+      "part": "B",
+      "stem": "How much hemoglobin is present approximately in each normal human red blood cell?",
+      "optionText": [
+        "19 pg",
+        "29 pg",
+        "39 pg",
+        "49 pg"
+      ],
+      "options": [
+        "703045-local-1",
+        "703045-local-2",
+        "703045-local-3",
+        "703045-local-4"
+      ],
+      "sourceRegion": {
+        "page": 51,
+        "box": [
+          36.6,
+          528.25,
+          425.26,
+          639.86
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 53,
+      "id": "703025",
+      "part": "B",
+      "stem": "Fifteen spontaneous Ara⁻ mutants of E. coli that were not able to utilize arabinose as a sole carbon source in minimal synthetic medium at 42°C were isolated. However, interestingly all these mutants were able to use arabinose as the sole carbon source at 30°C. Based on the above information, which one of the following options represents the most likely type of the mutations?",
+      "optionText": [
+        "Deletions",
+        "Inversions",
+        "Frameshift mutations",
+        "Mis-sense mutations"
+      ],
+      "options": [
+        "703025-local-1",
+        "703025-local-2",
+        "703025-local-3",
+        "703025-local-4"
+      ],
+      "sourceRegion": {
+        "page": 52,
+        "box": [
+          36.6,
+          475.7,
+          414.88,
+          639.21
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 54,
+      "id": "703053",
+      "part": "B",
+      "stem": "Which one of the following statements is NOT correct about collenchyma?",
+      "optionText": [
+        "Collenchyma cell walls are thick and they require more glucose for their production.",
+        "Collenchyma cells are rigid.",
+        "Collenchyma is usually produced in shoot tips and young petioles.",
+        "Collenchyma is generally not present in subterranean shoots and roots."
+      ],
+      "options": [
+        "703053-local-1",
+        "703053-local-2",
+        "703053-local-3",
+        "703053-local-4"
+      ],
+      "sourceRegion": {
+        "page": 53,
+        "box": [
+          36.6,
+          625.58,
+          420.07,
+          748.21
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 55,
+      "id": "703066",
+      "part": "B",
+      "stem": "Which one of the following is NOT required in the blood glucose biosensor?",
+      "optionText": [
+        "Glucose oxidase as biologically active component",
+        "Electrode as electrochemical transducer",
+        "Piezoelectric crystal as sensor",
+        "FAD as coenzyme of glucose oxidase"
+      ],
+      "options": [
+        "703066-local-1",
+        "703066-local-2",
+        "703066-local-3",
+        "703066-local-4"
+      ],
+      "sourceRegion": {
+        "page": 54,
+        "box": [
+          36.6,
+          528.26,
+          366.87,
+          639.86
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 56,
+      "id": "703021",
+      "part": "B",
+      "stem": "Which one of the following enzymes does NOT catalyze the oxidation of substrate by reducing the electron acceptor, NAD⁺?",
+      "optionText": [
+        "Lactate dehydrogenase",
+        "Pyruvate dehydrogenase",
+        "Succinate dehydrogenase",
+        "Isocitrate dehydrogenase"
+      ],
+      "options": [
+        "703021-local-1",
+        "703021-local-2",
+        "703021-local-3",
+        "703021-local-4"
+      ],
+      "sourceRegion": {
+        "page": 55,
+        "box": [
+          36.6,
+          497.76,
+          410.34,
+          612.61
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 57,
+      "id": "703057",
+      "part": "B",
+      "stem": "Which one of the following correctly shows the total estimated biomass of the lifeforms on Earth given here, in increasing order?",
+      "optionText": [
+        "Bacteria < Viruses < Fungi",
+        "Bacteria < Fungi < Viruses",
+        "Viruses < Fungi < Bacteria",
+        "Fungi < Viruses < Bacteria"
+      ],
+      "options": [
+        "703057-local-1",
+        "703057-local-2",
+        "703057-local-3",
+        "703057-local-4"
+      ],
+      "sourceRegion": {
+        "page": 56,
+        "box": [
+          36.6,
+          500.36,
+          417.48,
+          611.96
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 58,
+      "id": "703027",
+      "part": "B",
+      "stem": "Which cell cycle phase is typically the shortest in mammalian cells?",
+      "optionText": [
+        "G₀ phase",
+        "G₁ phase",
+        "G₂ phase",
+        "Mitosis"
+      ],
+      "options": [
+        "703027-local-1",
+        "703027-local-2",
+        "703027-local-3",
+        "703027-local-4"
+      ],
+      "sourceRegion": {
+        "page": 57,
+        "box": [
+          36.6,
+          497.76,
+          385.68,
+          593.14
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 59,
+      "id": "703032",
+      "part": "B",
+      "stem": "RNA polymerase is an enzyme that transcribes DNA sequences into RNA. Which one of the following is NOT a property of the RNA polymerase?",
+      "optionText": [
+        "RNA polymerases initiate RNA synthesis without primers that provide a free 3'OH group",
+        "RNA polymerases have high fidelity due to the action of proof-reading endonuclease activity",
+        "In eukaryotes, RNA that encodes ribosomal proteins is transcribed by RNA polymerase II",
+        "RNA polymerases initiate RNA synthesis from defined regions of DNA"
+      ],
+      "options": [
+        "703032-local-1",
+        "703032-local-2",
+        "703032-local-3",
+        "703032-local-4"
+      ],
+      "sourceRegion": {
+        "page": 58,
+        "box": [
+          36.6,
+          481.54,
+          424.61,
+          634.02
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 60,
+      "id": "703042",
+      "part": "B",
+      "stem": "Which one of the following is referred to as tuberonic acid?",
+      "optionText": [
+        "Methyl jasmonate",
+        "cis-jasmone",
+        "Jasmonoyl-1-β-glucose",
+        "12-Hydroxy-(+)-7-isojasmonate"
+      ],
+      "options": [
+        "703042-local-1",
+        "703042-local-2",
+        "703042-local-3",
+        "703042-local-4"
+      ],
+      "sourceRegion": {
+        "page": 59,
+        "box": [
+          36.6,
+          615.2,
+          340.91,
+          713.18
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 61,
+      "id": "703028",
+      "part": "B",
+      "stem": "Porins, which are normally present on the outer mitochondrial membrane, reach their destination by",
+      "optionText": [
+        "direct synthesis of porins on mitochondria membrane by the mitochondrial protein synthesis machinery.",
+        "synthesis on the ER and transport via vesicles to the mitochondria.",
+        "synthesis in the cytosol, import by TOM complex and insertion from the inter-mitochondrial membrane space.",
+        "synthesis in the cytosol, import by TIM complex and insertion in the membrane."
+      ],
+      "options": [
+        "703028-local-1",
+        "703028-local-2",
+        "703028-local-3",
+        "703028-local-4"
+      ],
+      "sourceRegion": {
+        "page": 60,
+        "box": [
+          36.6,
+          464.02,
+          416.83,
+          613.9
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 62,
+      "id": "703051",
+      "part": "B",
+      "stem": "In a family, the father has an X-linked mutation causing a late-onset lethal disorder and the mother is not a carrier. Based on the above information, which one of the following statements about the children the couple may have is correct?",
+      "optionText": [
+        "There is a 50% chance that the son will show the disorder.",
+        "No children will show the disorder.",
+        "The probability that the parents have a daughter carrying a mutant allele is 25%.",
+        "All daughters will carry the mutant allele."
+      ],
+      "options": [
+        "703051-local-1",
+        "703051-local-2",
+        "703051-local-3",
+        "703051-local-4"
+      ],
+      "sourceRegion": {
+        "page": 61,
+        "box": [
+          36.6,
+          573.67,
+          416.83,
+          726.15
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 63,
+      "id": "703037",
+      "part": "B",
+      "stem": "Sperm ___, which helps in penetration of the egg during fertilization in mammals, contains _____.",
+      "optionText": [
+        "lysin, hyaluronidase",
+        "fertilizin, hyaluronidase",
+        "lysin, hyaluronic acid",
+        "fertilizin, hyaluronic acid"
+      ],
+      "options": [
+        "703037-local-1",
+        "703037-local-2",
+        "703037-local-3",
+        "703037-local-4"
+      ],
+      "sourceRegion": {
+        "page": 62,
+        "box": [
+          36.6,
+          577.57,
+          405.15,
+          689.17
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 64,
+      "id": "703022",
+      "part": "B",
+      "stem": "The pH of endocytic vesicles is 5.2, and the pH of gastric juice is 2.0. The endocytic vesicle has a [H⁺] that is",
+      "optionText": [
+        "15.85 times lower than that of gastric juice.",
+        "0.1585 times lower than that of gastric juice.",
+        "158.5 times lower than that of gastric juice.",
+        "1585 times lower than that of gastric juice."
+      ],
+      "options": [
+        "703022-local-1",
+        "703022-local-2",
+        "703022-local-3",
+        "703022-local-4"
+      ],
+      "sourceRegion": {
+        "page": 63,
+        "box": [
+          36.6,
+          497.76,
+          416.83,
+          612.61
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 65,
+      "id": "703030",
+      "part": "B",
+      "stem": "P-bodies are discrete cytoplasmic collections of RNAs and proteins that are involved in:",
+      "optionText": [
+        "Deadenylation, decapping and mRNA degradation",
+        "Deadenylation and mRNA degradation only",
+        "Deadenylation and decapping only",
+        "Decapping and mRNA degradation only"
+      ],
+      "options": [
+        "703030-local-1",
+        "703030-local-2",
+        "703030-local-3",
+        "703030-local-4"
+      ],
+      "sourceRegion": {
+        "page": 64,
+        "box": [
+          36.6,
+          501,
+          407.74,
+          612.61
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 66,
+      "id": "703048",
+      "part": "B",
+      "stem": "Which one of the following hormones has no supply store in the cells where it is synthesized?",
+      "optionText": [
+        "Catecholamines",
+        "Insulin",
+        "T₃ and T₄",
+        "Steroids"
+      ],
+      "options": [
+        "703048-local-1",
+        "703048-local-2",
+        "703048-local-3",
+        "703048-local-4"
+      ],
+      "sourceRegion": {
+        "page": 65,
+        "box": [
+          36.6,
+          495.81,
+          392.82,
+          606.77
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 67,
+      "id": "703065",
+      "part": "B",
+      "stem": "In the production of alcohol by fermentation, in the absence of oxygen, yeasts convert glucose to pyruvate and pyruvate to ethanol. Fermentation promotes glycolysis by",
+      "optionText": [
+        "Converting acetaldehyde to alcohol to prevent feed-back inhibition",
+        "Generating NADH for mitochondrial ATP generation",
+        "Preventing toxicity of acetaldehyde",
+        "Generating NAD⁺ for glycolysis"
+      ],
+      "options": [
+        "703065-local-1",
+        "703065-local-2",
+        "703065-local-3",
+        "703065-local-4"
+      ],
+      "sourceRegion": {
+        "page": 66,
+        "box": [
+          36.6,
+          497.76,
+          418.13,
+          622.99
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 68,
+      "id": "703046",
+      "part": "B",
+      "stem": "Which one of the following is involved in the pinching-off of the neck of invaginating coated pit to form endocytotic vesicle at the pre-synaptic terminal?",
+      "optionText": [
+        "Synaptojanin",
+        "AP2",
+        "Clathrin",
+        "Dynamin"
+      ],
+      "options": [
+        "703046-local-1",
+        "703046-local-2",
+        "703046-local-3",
+        "703046-local-4"
+      ],
+      "sourceRegion": {
+        "page": 67,
+        "box": [
+          36.6,
+          549.02,
+          401.26,
+          674.25
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 69,
+      "id": "703031",
+      "part": "B",
+      "stem": "Which one of the following functions is NOT facilitated by a tmRNA?",
+      "optionText": [
+        "Addition of a stop codon at the 3' end of a defective and/or truncated mRNA.",
+        "Addition of a proteolysis-inducing tag at carboxyl terminus of unfinished polypeptide.",
+        "Release of defective and/or truncated mRNA from the ribosome.",
+        "Recycling of the stalled ribosomes."
+      ],
+      "options": [
+        "703031-local-1",
+        "703031-local-2",
+        "703031-local-3",
+        "703031-local-4"
+      ],
+      "sourceRegion": {
+        "page": 68,
+        "box": [
+          36.6,
+          502.95,
+          416.83,
+          628.18
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
+    },
+    {
+      "n": 70,
+      "id": "703054",
+      "part": "B",
+      "stem": "Which one of the following terms describes the biological classification system based on common ancestry?",
+      "optionText": [
+        "Linnean taxonomy",
+        "Binomial nomenclature",
+        "Phylogenetic classification",
+        "Rank based classification"
+      ],
+      "options": [
+        "703054-local-1",
+        "703054-local-2",
+        "703054-local-3",
+        "703054-local-4"
+      ],
+      "sourceRegion": {
+        "page": 69,
+        "box": [
+          36.6,
+          539.29,
+          400.61,
+          648.29
+        ],
+        "fullPageScan": false
+      },
+      "reviewStatus": "first-native-editorial-pass"
     }
   ]
 }
