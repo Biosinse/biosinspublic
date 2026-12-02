@@ -55,17 +55,25 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
  assert.ok(byPath.get(section).content.includes(sub));
  assert.equal(cellWallTables.length,9);
  assert.equal(cellWallTables.reduce((sum,t)=>sum+t.rows.length,0),81);
- assert.equal(new Set(cellWallTables.map(t=>t.figure[0])).size,9);
+ assert.equal(new Set(cellWallTables.filter(t=>t.figure).map(t=>t.figure[0])).size,8);
  cellWallTables.forEach((t,i)=>{
   const url=sub+'table-'+pad(i+1)+'/';
   assert.ok(byPath.get(sub).content.includes(url));
   const html=byPath.get(url).content;
-  assert.match(html,/<figure class="hy-science-figure hy-published-figure">/);
   assert.match(html,/loading="lazy"/);
-  const sources=t.publishedFigures||[];
-  for(const f of sources){assert.ok(html.includes(f.licenseUrl));assert.ok(html.includes(f.source));assert.ok(html.includes(f.author));}
-  if(!sources.length)assert.ok(html.includes(t.figure[3]));
-  assert.match(html,/Image credit:/);
+  if(i===0){
+   assert.match(html,/hy-original-figure hy-blended-plate/);
+   assert.match(html,/class="hy-figure-media hy-enlarge-figure" href="[^"]*cell-organization-biosins\.svg" target="_blank"/);
+   assert.match(html,/Tap to enlarge/);
+   assert.doesNotMatch(html,/hy-published-figure|hy-brand-underlay/);
+   assert.ok(t.rows.every(r=>r.slice(1).every(c=>c.split(/\s+/).length>=7)));
+  }else{
+   assert.match(html,/<figure class="hy-science-figure hy-published-figure">/);
+   const sources=t.publishedFigures||[];
+   for(const f of sources){assert.ok(html.includes(f.licenseUrl));assert.ok(html.includes(f.source));assert.ok(html.includes(f.author));}
+   if(!sources.length)assert.ok(html.includes(t.figure[3]));
+   assert.match(html,/Image credit:/);
+  }
   assert.match(html,/<table class="hy-table">/);
   assert.equal((html.match(/<th scope="col">/g)||[]).length,t.headers.length);
   assert.equal((html.match(/<th scope="row">/g)||[]).length,t.rows.length);
@@ -97,7 +105,7 @@ test('all high-yield pages load the isolated reader stylesheet and script; every
  assert.match(section,/Open tables/);assert.match(section,/class="hy-btn hy-btn-primary"/);
 });
 
-test('Unit 02 all 38 official concept groups have working illustrated table pages and retain the five approved A1 plates',()=>{
+test('Unit 02 all 38 official concept groups have working illustrated table pages and preserve unchanged approved A1 plates',()=>{
  const unit=tableUnitUrl(1), subsections=new Set();
  for(const [letter,,topics] of unit02Sections)for(let i=0;i<topics.length;i++){
   const code=letter+(i+1);subsections.add(code);
@@ -118,7 +126,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  }
  assert.equal(subsections.size,38);
  assert.equal(Object.keys(unit02Extended).length,37);
- for(const n of [1,2,3,6,7]){
+ for(const n of [2,3,6,7]){
   const html=byPath.get(unit+'section-a/subsection-a1/table-'+pad(n)+'/').content;
   assert.ok(html.includes('/assets/csir/unit02/a1/table-'+pad(n)+'.webp'));
   assert.match(html,/Published reference figures and credits/);

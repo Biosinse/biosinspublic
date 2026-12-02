@@ -127,3 +127,12 @@
 .hy-original-figure .hy-brand-underlay .brand{font-size:clamp(.78rem,1.3vw,1rem);gap:.22rem;line-height:1}
 .hy-original-figure .hy-brand-underlay .brand svg{inline-size:1rem;block-size:1.3rem}
 .hy-original-figure .hy-figure-media>img{position:relative;z-index:1}
+
+/* Transparent original plates sit directly on the reader surface. */
+.hy-library-page .hy-blended-plate{grid-template-columns:minmax(0,1fr);gap:.6rem;background:transparent;border:0;box-shadow:none;padding:0 0 .5rem}
+.hy-library-page .hy-blended-plate .hy-figure-media{background:transparent;border:0;padding:0;overflow:visible}
+.hy-library-page .hy-blended-plate .hy-figure-media img{width:min(100%,850px);max-height:none;transform:none}
+.hy-library-page .hy-blended-plate figcaption{max-width:65ch;margin-inline:auto;text-align:center}
+.hy-library-page .hy-enlarge-figure{display:grid;justify-items:center;gap:.5rem;text-decoration:none;cursor:zoom-in}
+.hy-library-page .hy-enlarge-label{position:relative;z-index:2;padding:.36rem .75rem;border:1px solid var(--hy-border);border-radius:999px;background:#fff;color:var(--hy-accent);font-size:.84rem;font-weight:650}
+.hy-library-page .hy-enlarge-figure:hover .hy-enlarge-label{text-decoration:underline;text-underline-offset:3px}
