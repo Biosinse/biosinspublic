@@ -3,19 +3,19 @@
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
   "totalSourceEntries": 20389,
-  "completedEntries": 2627,
-  "pendingEntries": 17762,
-  "correctedEntries": 1704,
+  "completedEntries": 2727,
+  "pendingEntries": 17662,
+  "correctedEntries": 1757,
   "reconstructedQuestions": 2353,
-  "preservedEntries": 127,
-  "repairedEntries": 70,
-  "verifiedDistractors": 7650,
+  "preservedEntries": 172,
+  "repairedEntries": 123,
+  "verifiedDistractors": 7944,
   "reusedEntries": 719,
   "reusedDistractorMappings": 2157,
   "authoredDistractors": 4902,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 77,
-  "legacyExcludedPendingReview": 1060,
+  "quarantinedEntries": 79,
+  "legacyExcludedPendingReview": 1035,
   "workstreams": {
     "editorialReconstruction": "in_progress",
     "questionAuthoring": "in_progress",
@@ -68,14 +68,14 @@
     {
       "id": "A4",
       "total": 300,
-      "completed": 200,
-      "quarantined": 3,
-      "pending": 100,
-      "percentage": 66.67,
+      "completed": 300,
+      "quarantined": 5,
+      "pending": 0,
+      "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 272,
-      "uniqueFullScopeQuestions": 272,
-      "automatedFlags": 26
+      "eligibleSourceRows": 295,
+      "uniqueFullScopeQuestions": 295,
+      "automatedFlags": 0
     },
     {
       "id": "B1",
@@ -725,14 +725,14 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "e55bb31239294046ced10f1b74f8bb8003cda531"
     },
     {
       "id": "A4-0201-0300",
       "from": 201,
       "to": 300,
-      "status": "pending",
-      "completed": 0,
+      "status": "validated",
+      "completed": 100,
       "contentCommit": null
     },
     {
@@ -2272,6 +2272,6 @@
       "contentCommit": null
     }
   ],
-  "lastCompletedCheckpoint": "A4-0101-0200",
-  "nextPendingBatch": "A4-0201-0300"
+  "lastCompletedCheckpoint": "A4-0201-0300",
+  "nextPendingBatch": "B1-0001-0100"
 }
