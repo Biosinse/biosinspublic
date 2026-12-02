@@ -1,0 +1,2184 @@
+{
+  "status": "source-verified-index",
+  "source": "Original NTA June 2020 Life Sciences Shift 2 question book held 21 November 2020, 3 PM\u20136 PM, preserved by NDLI.",
+  "sourceRecord": "https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ls_s2_nov_2020",
+  "sourcePdf": "https://ndl.iitkgp.ac.in/serveFile/csir_net/69fd760d5ca3cc968a0ab166",
+  "sourceSha256": "423d7d944fcc1423286cb032e46fe24f9a734a1efd5d1fb492ed6f80f2896719",
+  "officialKeySource": "https://www.csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20251007131754959Final_Answer_Keys_All_Subjects_June-2020_07Oct2025.pdf#page=4",
+  "rows": [
+    {
+      "n": 1,
+      "part": "A",
+      "questionId": "802437901",
+      "headerPage": 2,
+      "sourceOptionIds": [
+        "8024373601",
+        "8024373602",
+        "8024373603",
+        "8024373604"
+      ],
+      "correctSourceOptionIds": [
+        "8024373601"
+      ]
+    },
+    {
+      "n": 2,
+      "part": "A",
+      "questionId": "802437902",
+      "headerPage": 3,
+      "sourceOptionIds": [
+        "8024373605",
+        "8024373606",
+        "8024373607",
+        "8024373608"
+      ],
+      "correctSourceOptionIds": [
+        "8024373605"
+      ]
+    },
+    {
+      "n": 3,
+      "part": "A",
+      "questionId": "802437903",
+      "headerPage": 5,
+      "sourceOptionIds": [
+        "8024373609",
+        "8024373610",
+        "8024373611",
+        "8024373612"
+      ],
+      "correctSourceOptionIds": [
+        "8024373610"
+      ]
+    },
+    {
+      "n": 4,
+      "part": "A",
+      "questionId": "802437904",
+      "headerPage": 7,
+      "sourceOptionIds": [
+        "8024373613",
+        "8024373614",
+        "8024373615",
+        "8024373616"
+      ],
+      "correctSourceOptionIds": [
+        "8024373615"
+      ]
+    },
+    {
+      "n": 5,
+      "part": "A",
+      "questionId": "802437905",
+      "headerPage": 8,
+      "sourceOptionIds": [
+        "8024373617",
+        "8024373618",
+        "8024373619",
+        "8024373620"
+      ],
+      "correctSourceOptionIds": [
+        "8024373617"
+      ]
+    },
+    {
+      "n": 6,
+      "part": "A",
+      "questionId": "802437906",
+      "headerPage": 10,
+      "sourceOptionIds": [
+        "8024373621",
+        "8024373622",
+        "8024373623",
+        "8024373624"
+      ],
+      "correctSourceOptionIds": [
+        "8024373623"
+      ]
+    },
+    {
+      "n": 7,
+      "part": "A",
+      "questionId": "802437907",
+      "headerPage": 11,
+      "sourceOptionIds": [
+        "8024373625",
+        "8024373626",
+        "8024373627",
+        "8024373628"
+      ],
+      "correctSourceOptionIds": [
+        "8024373627"
+      ]
+    },
+    {
+      "n": 8,
+      "part": "A",
+      "questionId": "802437908",
+      "headerPage": 13,
+      "sourceOptionIds": [
+        "8024373629",
+        "8024373630",
+        "8024373631",
+        "8024373632"
+      ],
+      "correctSourceOptionIds": [
+        "8024373630"
+      ]
+    },
+    {
+      "n": 9,
+      "part": "A",
+      "questionId": "802437909",
+      "headerPage": 15,
+      "sourceOptionIds": [
+        "8024373633",
+        "8024373634",
+        "8024373635",
+        "8024373636"
+      ],
+      "correctSourceOptionIds": [
+        "8024373634"
+      ]
+    },
+    {
+      "n": 10,
+      "part": "A",
+      "questionId": "802437910",
+      "headerPage": 16,
+      "sourceOptionIds": [
+        "8024373637",
+        "8024373638",
+        "8024373639",
+        "8024373640"
+      ],
+      "correctSourceOptionIds": [
+        "8024373640"
+      ]
+    },
+    {
+      "n": 11,
+      "part": "A",
+      "questionId": "802437911",
+      "headerPage": 18,
+      "sourceOptionIds": [
+        "8024373641",
+        "8024373642",
+        "8024373643",
+        "8024373644"
+      ],
+      "correctSourceOptionIds": [
+        "8024373643"
+      ]
+    },
+    {
+      "n": 12,
+      "part": "A",
+      "questionId": "802437912",
+      "headerPage": 19,
+      "sourceOptionIds": [
+        "8024373645",
+        "8024373646",
+        "8024373647",
+        "8024373648"
+      ],
+      "correctSourceOptionIds": [
+        "8024373645"
+      ]
+    },
+    {
+      "n": 13,
+      "part": "A",
+      "questionId": "802437913",
+      "headerPage": 22,
+      "sourceOptionIds": [
+        "8024373649",
+        "8024373650",
+        "8024373651",
+        "8024373652"
+      ],
+      "correctSourceOptionIds": [
+        "8024373651"
+      ]
+    },
+    {
+      "n": 14,
+      "part": "A",
+      "questionId": "802437914",
+      "headerPage": 23,
+      "sourceOptionIds": [
+        "8024373653",
+        "8024373654",
+        "8024373655",
+        "8024373656"
+      ],
+      "correctSourceOptionIds": [
+        "8024373653"
+      ]
+    },
+    {
+      "n": 15,
+      "part": "A",
+      "questionId": "802437915",
+      "headerPage": 25,
+      "sourceOptionIds": [
+        "8024373657",
+        "8024373658",
+        "8024373659",
+        "8024373660"
+      ],
+      "correctSourceOptionIds": [
+        "8024373659"
+      ]
+    },
+    {
+      "n": 16,
+      "part": "A",
+      "questionId": "802437916",
+      "headerPage": 27,
+      "sourceOptionIds": [
+        "8024373661",
+        "8024373662",
+        "8024373663",
+        "8024373664"
+      ],
+      "correctSourceOptionIds": [
+        "8024373663"
+      ]
+    },
+    {
+      "n": 17,
+      "part": "A",
+      "questionId": "802437917",
+      "headerPage": 29,
+      "sourceOptionIds": [
+        "8024373665",
+        "8024373666",
+        "8024373667",
+        "8024373668"
+      ],
+      "correctSourceOptionIds": [
+        "8024373665"
+      ]
+    },
+    {
+      "n": 18,
+      "part": "A",
+      "questionId": "802437918",
+      "headerPage": 31,
+      "sourceOptionIds": [
+        "8024373669",
+        "8024373670",
+        "8024373671",
+        "8024373672"
+      ],
+      "correctSourceOptionIds": [
+        "8024373671"
+      ]
+    },
+    {
+      "n": 19,
+      "part": "A",
+      "questionId": "802437919",
+      "headerPage": 32,
+      "sourceOptionIds": [
+        "8024373673",
+        "8024373674",
+        "8024373675",
+        "8024373676"
+      ],
+      "correctSourceOptionIds": [
+        "8024373674"
+      ]
+    },
+    {
+      "n": 20,
+      "part": "A",
+      "questionId": "802437920",
+      "headerPage": 34,
+      "sourceOptionIds": [
+        "8024373677",
+        "8024373678",
+        "8024373679",
+        "8024373680"
+      ],
+      "correctSourceOptionIds": [
+        "8024373677"
+      ]
+    },
+    {
+      "n": 21,
+      "part": "B",
+      "questionId": "802437921",
+      "headerPage": 37,
+      "sourceOptionIds": [
+        "8024373681",
+        "8024373682",
+        "8024373683",
+        "8024373684"
+      ],
+      "correctSourceOptionIds": [
+        "8024373683"
+      ]
+    },
+    {
+      "n": 22,
+      "part": "B",
+      "questionId": "802437922",
+      "headerPage": 38,
+      "sourceOptionIds": [
+        "8024373685",
+        "8024373686",
+        "8024373687",
+        "8024373688"
+      ],
+      "correctSourceOptionIds": [
+        "8024373685"
+      ]
+    },
+    {
+      "n": 23,
+      "part": "B",
+      "questionId": "802437923",
+      "headerPage": 40,
+      "sourceOptionIds": [
+        "8024373689",
+        "8024373690",
+        "8024373691",
+        "8024373692"
+      ],
+      "correctSourceOptionIds": [
+        "8024373691"
+      ]
+    },
+    {
+      "n": 24,
+      "part": "B",
+      "questionId": "802437924",
+      "headerPage": 41,
+      "sourceOptionIds": [
+        "8024373693",
+        "8024373694",
+        "8024373695",
+        "8024373696"
+      ],
+      "correctSourceOptionIds": [
+        "8024373694"
+      ]
+    },
+    {
+      "n": 25,
+      "part": "B",
+      "questionId": "802437925",
+      "headerPage": 44,
+      "sourceOptionIds": [
+        "8024373697",
+        "8024373698",
+        "8024373699",
+        "8024373700"
+      ],
+      "correctSourceOptionIds": [
+        "8024373699"
+      ]
+    },
+    {
+      "n": 26,
+      "part": "B",
+      "questionId": "802437926",
+      "headerPage": 45,
+      "sourceOptionIds": [
+        "8024373701",
+        "8024373702",
+        "8024373703",
+        "8024373704"
+      ],
+      "correctSourceOptionIds": [
+        "8024373703"
+      ]
+    },
+    {
+      "n": 27,
+      "part": "B",
+      "questionId": "802437927",
+      "headerPage": 46,
+      "sourceOptionIds": [
+        "8024373705",
+        "8024373706",
+        "8024373707",
+        "8024373708"
+      ],
+      "correctSourceOptionIds": [
+        "8024373708"
+      ]
+    },
+    {
+      "n": 28,
+      "part": "B",
+      "questionId": "802437928",
+      "headerPage": 48,
+      "sourceOptionIds": [
+        "8024373709",
+        "8024373710",
+        "8024373711",
+        "8024373712"
+      ],
+      "correctSourceOptionIds": [
+        "8024373711"
+      ]
+    },
+    {
+      "n": 29,
+      "part": "B",
+      "questionId": "802437929",
+      "headerPage": 49,
+      "sourceOptionIds": [
+        "8024373713",
+        "8024373714",
+        "8024373715",
+        "8024373716"
+      ],
+      "correctSourceOptionIds": [
+        "8024373714"
+      ]
+    },
+    {
+      "n": 30,
+      "part": "B",
+      "questionId": "802437930",
+      "headerPage": 51,
+      "sourceOptionIds": [
+        "8024373717",
+        "8024373718",
+        "8024373719",
+        "8024373720"
+      ],
+      "correctSourceOptionIds": [
+        "8024373718"
+      ]
+    },
+    {
+      "n": 31,
+      "part": "B",
+      "questionId": "802437931",
+      "headerPage": 52,
+      "sourceOptionIds": [
+        "8024373721",
+        "8024373722",
+        "8024373723",
+        "8024373724"
+      ],
+      "correctSourceOptionIds": [
+        "8024373722"
+      ]
+    },
+    {
+      "n": 32,
+      "part": "B",
+      "questionId": "802437932",
+      "headerPage": 54,
+      "sourceOptionIds": [
+        "8024373725",
+        "8024373726",
+        "8024373727",
+        "8024373728"
+      ],
+      "correctSourceOptionIds": [
+        "8024373728"
+      ]
+    },
+    {
+      "n": 33,
+      "part": "B",
+      "questionId": "802437933",
+      "headerPage": 55,
+      "sourceOptionIds": [
+        "8024373729",
+        "8024373730",
+        "8024373731",
+        "8024373732"
+      ],
+      "correctSourceOptionIds": [
+        "8024373730"
+      ]
+    },
+    {
+      "n": 34,
+      "part": "B",
+      "questionId": "802437934",
+      "headerPage": 56,
+      "sourceOptionIds": [
+        "8024373733",
+        "8024373734",
+        "8024373735",
+        "8024373736"
+      ],
+      "correctSourceOptionIds": [
+        "8024373735"
+      ]
+    },
+    {
+      "n": 35,
+      "part": "B",
+      "questionId": "802437935",
+      "headerPage": 59,
+      "sourceOptionIds": [
+        "8024373737",
+        "8024373738",
+        "8024373739",
+        "8024373740"
+      ],
+      "correctSourceOptionIds": [
+        "8024373740"
+      ]
+    },
+    {
+      "n": 36,
+      "part": "B",
+      "questionId": "802437936",
+      "headerPage": 60,
+      "sourceOptionIds": [
+        "8024373741",
+        "8024373742",
+        "8024373743",
+        "8024373744"
+      ],
+      "correctSourceOptionIds": [
+        "8024373743"
+      ]
+    },
+    {
+      "n": 37,
+      "part": "B",
+      "questionId": "802437937",
+      "headerPage": 61,
+      "sourceOptionIds": [
+        "8024373745",
+        "8024373746",
+        "8024373747",
+        "8024373748"
+      ],
+      "correctSourceOptionIds": [
+        "8024373746"
+      ]
+    },
+    {
+      "n": 38,
+      "part": "B",
+      "questionId": "802437938",
+      "headerPage": 63,
+      "sourceOptionIds": [
+        "8024373749",
+        "8024373750",
+        "8024373751",
+        "8024373752"
+      ],
+      "correctSourceOptionIds": [
+        "8024373751"
+      ]
+    },
+    {
+      "n": 39,
+      "part": "B",
+      "questionId": "802437939",
+      "headerPage": 64,
+      "sourceOptionIds": [
+        "8024373753",
+        "8024373754",
+        "8024373755",
+        "8024373756"
+      ],
+      "correctSourceOptionIds": [
+        "8024373753"
+      ]
+    },
+    {
+      "n": 40,
+      "part": "B",
+      "questionId": "802437940",
+      "headerPage": 66,
+      "sourceOptionIds": [
+        "8024373757",
+        "8024373758",
+        "8024373759",
+        "8024373760"
+      ],
+      "correctSourceOptionIds": [
+        "8024373760"
+      ]
+    },
+    {
+      "n": 41,
+      "part": "B",
+      "questionId": "802437941",
+      "headerPage": 68,
+      "sourceOptionIds": [
+        "8024373761",
+        "8024373762",
+        "8024373763",
+        "8024373764"
+      ],
+      "correctSourceOptionIds": [
+        "8024373762"
+      ]
+    },
+    {
+      "n": 42,
+      "part": "B",
+      "questionId": "802437942",
+      "headerPage": 69,
+      "sourceOptionIds": [
+        "8024373765",
+        "8024373766",
+        "8024373767",
+        "8024373768"
+      ],
+      "correctSourceOptionIds": [
+        "8024373766"
+      ]
+    },
+    {
+      "n": 43,
+      "part": "B",
+      "questionId": "802437943",
+      "headerPage": 70,
+      "sourceOptionIds": [
+        "8024373769",
+        "8024373770",
+        "8024373771",
+        "8024373772"
+      ],
+      "correctSourceOptionIds": [
+        "8024373770"
+      ]
+    },
+    {
+      "n": 44,
+      "part": "B",
+      "questionId": "802437944",
+      "headerPage": 72,
+      "sourceOptionIds": [
+        "8024373773",
+        "8024373774",
+        "8024373775",
+        "8024373776"
+      ],
+      "correctSourceOptionIds": [
+        "8024373776"
+      ]
+    },
+    {
+      "n": 45,
+      "part": "B",
+      "questionId": "802437945",
+      "headerPage": 73,
+      "sourceOptionIds": [
+        "8024373777",
+        "8024373778",
+        "8024373779",
+        "8024373780"
+      ],
+      "correctSourceOptionIds": [
+        "8024373780"
+      ]
+    },
+    {
+      "n": 46,
+      "part": "B",
+      "questionId": "802437946",
+      "headerPage": 74,
+      "sourceOptionIds": [
+        "8024373781",
+        "8024373782",
+        "8024373783",
+        "8024373784"
+      ],
+      "correctSourceOptionIds": [
+        "8024373782"
+      ]
+    },
+    {
+      "n": 47,
+      "part": "B",
+      "questionId": "802437947",
+      "headerPage": 76,
+      "sourceOptionIds": [
+        "8024373785",
+        "8024373786",
+        "8024373787",
+        "8024373788"
+      ],
+      "correctSourceOptionIds": [
+        "8024373785"
+      ]
+    },
+    {
+      "n": 48,
+      "part": "B",
+      "questionId": "802437948",
+      "headerPage": 77,
+      "sourceOptionIds": [
+        "8024373789",
+        "8024373790",
+        "8024373791",
+        "8024373792"
+      ],
+      "correctSourceOptionIds": [
+        "8024373791"
+      ]
+    },
+    {
+      "n": 49,
+      "part": "B",
+      "questionId": "802437949",
+      "headerPage": 78,
+      "sourceOptionIds": [
+        "8024373793",
+        "8024373794",
+        "8024373795",
+        "8024373796"
+      ],
+      "correctSourceOptionIds": [
+        "8024373794"
+      ]
+    },
+    {
+      "n": 50,
+      "part": "B",
+      "questionId": "802437950",
+      "headerPage": 80,
+      "sourceOptionIds": [
+        "8024373797",
+        "8024373798",
+        "8024373799",
+        "8024373800"
+      ],
+      "correctSourceOptionIds": [
+        "8024373799"
+      ]
+    },
+    {
+      "n": 51,
+      "part": "B",
+      "questionId": "802437951",
+      "headerPage": 82,
+      "sourceOptionIds": [
+        "8024373801",
+        "8024373802",
+        "8024373803",
+        "8024373804"
+      ],
+      "correctSourceOptionIds": [
+        "8024373802"
+      ]
+    },
+    {
+      "n": 52,
+      "part": "B",
+      "questionId": "802437952",
+      "headerPage": 84,
+      "sourceOptionIds": [
+        "8024373805",
+        "8024373806",
+        "8024373807",
+        "8024373808"
+      ],
+      "correctSourceOptionIds": [
+        "8024373808"
+      ]
+    },
+    {
+      "n": 53,
+      "part": "B",
+      "questionId": "802437953",
+      "headerPage": 87,
+      "sourceOptionIds": [
+        "8024373809",
+        "8024373810",
+        "8024373811",
+        "8024373812"
+      ],
+      "correctSourceOptionIds": [
+        "8024373809"
+      ]
+    },
+    {
+      "n": 54,
+      "part": "B",
+      "questionId": "802437954",
+      "headerPage": 88,
+      "sourceOptionIds": [
+        "8024373813",
+        "8024373814",
+        "8024373815",
+        "8024373816"
+      ],
+      "correctSourceOptionIds": [
+        "8024373815"
+      ]
+    },
+    {
+      "n": 55,
+      "part": "B",
+      "questionId": "802437955",
+      "headerPage": 89,
+      "sourceOptionIds": [
+        "8024373817",
+        "8024373818",
+        "8024373819",
+        "8024373820"
+      ],
+      "correctSourceOptionIds": [
+        "8024373817"
+      ]
+    },
+    {
+      "n": 56,
+      "part": "B",
+      "questionId": "802437956",
+      "headerPage": 90,
+      "sourceOptionIds": [
+        "8024373821",
+        "8024373822",
+        "8024373823",
+        "8024373824"
+      ],
+      "correctSourceOptionIds": [
+        "8024373822"
+      ]
+    },
+    {
+      "n": 57,
+      "part": "B",
+      "questionId": "802437957",
+      "headerPage": 92,
+      "sourceOptionIds": [
+        "8024373825",
+        "8024373826",
+        "8024373827",
+        "8024373828"
+      ],
+      "correctSourceOptionIds": [
+        "8024373827"
+      ]
+    },
+    {
+      "n": 58,
+      "part": "B",
+      "questionId": "802437958",
+      "headerPage": 93,
+      "sourceOptionIds": [
+        "8024373829",
+        "8024373830",
+        "8024373831",
+        "8024373832"
+      ],
+      "correctSourceOptionIds": [
+        "8024373829"
+      ]
+    },
+    {
+      "n": 59,
+      "part": "B",
+      "questionId": "802437959",
+      "headerPage": 96,
+      "sourceOptionIds": [
+        "8024373833",
+        "8024373834",
+        "8024373835",
+        "8024373836"
+      ],
+      "correctSourceOptionIds": [
+        "8024373835"
+      ]
+    },
+    {
+      "n": 60,
+      "part": "B",
+      "questionId": "802437960",
+      "headerPage": 97,
+      "sourceOptionIds": [
+        "8024373837",
+        "8024373838",
+        "8024373839",
+        "8024373840"
+      ],
+      "correctSourceOptionIds": [
+        "8024373840"
+      ]
+    },
+    {
+      "n": 61,
+      "part": "B",
+      "questionId": "802437961",
+      "headerPage": 99,
+      "sourceOptionIds": [
+        "8024373841",
+        "8024373842",
+        "8024373843",
+        "8024373844"
+      ],
+      "correctSourceOptionIds": [
+        "8024373842"
+      ]
+    },
+    {
+      "n": 62,
+      "part": "B",
+      "questionId": "802437962",
+      "headerPage": 100,
+      "sourceOptionIds": [
+        "8024373845",
+        "8024373846",
+        "8024373847",
+        "8024373848"
+      ],
+      "correctSourceOptionIds": [
+        "8024373845"
+      ]
+    },
+    {
+      "n": 63,
+      "part": "B",
+      "questionId": "802437963",
+      "headerPage": 102,
+      "sourceOptionIds": [
+        "8024373849",
+        "8024373850",
+        "8024373851",
+        "8024373852"
+      ],
+      "correctSourceOptionIds": [
+        "8024373849"
+      ]
+    },
+    {
+      "n": 64,
+      "part": "B",
+      "questionId": "802437964",
+      "headerPage": 103,
+      "sourceOptionIds": [
+        "8024373853",
+        "8024373854",
+        "8024373855",
+        "8024373856"
+      ],
+      "correctSourceOptionIds": [
+        "8024373854"
+      ]
+    },
+    {
+      "n": 65,
+      "part": "B",
+      "questionId": "802437965",
+      "headerPage": 105,
+      "sourceOptionIds": [
+        "8024373857",
+        "8024373858",
+        "8024373859",
+        "8024373860"
+      ],
+      "correctSourceOptionIds": [
+        "8024373859"
+      ]
+    },
+    {
+      "n": 66,
+      "part": "B",
+      "questionId": "802437966",
+      "headerPage": 106,
+      "sourceOptionIds": [
+        "8024373861",
+        "8024373862",
+        "8024373863",
+        "8024373864"
+      ],
+      "correctSourceOptionIds": [
+        "8024373863"
+      ]
+    },
+    {
+      "n": 67,
+      "part": "B",
+      "questionId": "802437967",
+      "headerPage": 108,
+      "sourceOptionIds": [
+        "8024373865",
+        "8024373866",
+        "8024373867",
+        "8024373868"
+      ],
+      "correctSourceOptionIds": [
+        "8024373866"
+      ]
+    },
+    {
+      "n": 68,
+      "part": "B",
+      "questionId": "802437968",
+      "headerPage": 109,
+      "sourceOptionIds": [
+        "8024373869",
+        "8024373870",
+        "8024373871",
+        "8024373872"
+      ],
+      "correctSourceOptionIds": [
+        "8024373869"
+      ]
+    },
+    {
+      "n": 69,
+      "part": "B",
+      "questionId": "802437969",
+      "headerPage": 112,
+      "sourceOptionIds": [
+        "8024373873",
+        "8024373874",
+        "8024373875",
+        "8024373876"
+      ],
+      "correctSourceOptionIds": [
+        "8024373875"
+      ]
+    },
+    {
+      "n": 70,
+      "part": "B",
+      "questionId": "802437970",
+      "headerPage": 113,
+      "sourceOptionIds": [
+        "8024373877",
+        "8024373878",
+        "8024373879",
+        "8024373880"
+      ],
+      "correctSourceOptionIds": [
+        "8024373880"
+      ]
+    },
+    {
+      "n": 71,
+      "part": "C",
+      "questionId": "802437971",
+      "headerPage": 115,
+      "sourceOptionIds": [
+        "8024373881",
+        "8024373882",
+        "8024373883",
+        "8024373884"
+      ],
+      "correctSourceOptionIds": [
+        "8024373882"
+      ]
+    },
+    {
+      "n": 72,
+      "part": "C",
+      "questionId": "802437972",
+      "headerPage": 117,
+      "sourceOptionIds": [
+        "8024373885",
+        "8024373886",
+        "8024373887",
+        "8024373888"
+      ],
+      "correctSourceOptionIds": [
+        "8024373887"
+      ]
+    },
+    {
+      "n": 73,
+      "part": "C",
+      "questionId": "802437973",
+      "headerPage": 119,
+      "sourceOptionIds": [
+        "8024373889",
+        "8024373890",
+        "8024373891",
+        "8024373892"
+      ],
+      "correctSourceOptionIds": [
+        "8024373889"
+      ]
+    },
+    {
+      "n": 74,
+      "part": "C",
+      "questionId": "802437974",
+      "headerPage": 121,
+      "sourceOptionIds": [
+        "8024373893",
+        "8024373894",
+        "8024373895",
+        "8024373896"
+      ],
+      "correctSourceOptionIds": [
+        "8024373893"
+      ]
+    },
+    {
+      "n": 75,
+      "part": "C",
+      "questionId": "802437975",
+      "headerPage": 123,
+      "sourceOptionIds": [
+        "8024373897",
+        "8024373898",
+        "8024373899",
+        "8024373900"
+      ],
+      "correctSourceOptionIds": [
+        "8024373897"
+      ]
+    },
+    {
+      "n": 76,
+      "part": "C",
+      "questionId": "802437976",
+      "headerPage": 125,
+      "sourceOptionIds": [
+        "8024373901",
+        "8024373902",
+        "8024373903",
+        "8024373904"
+      ],
+      "correctSourceOptionIds": [
+        "8024373901"
+      ]
+    },
+    {
+      "n": 77,
+      "part": "C",
+      "questionId": "802437977",
+      "headerPage": 127,
+      "sourceOptionIds": [
+        "8024373905",
+        "8024373906",
+        "8024373907",
+        "8024373908"
+      ],
+      "correctSourceOptionIds": [
+        "8024373905"
+      ]
+    },
+    {
+      "n": 78,
+      "part": "C",
+      "questionId": "802437978",
+      "headerPage": 129,
+      "sourceOptionIds": [
+        "8024373909",
+        "8024373910",
+        "8024373911",
+        "8024373912"
+      ],
+      "correctSourceOptionIds": [
+        "8024373912"
+      ]
+    },
+    {
+      "n": 79,
+      "part": "C",
+      "questionId": "802437979",
+      "headerPage": 132,
+      "sourceOptionIds": [
+        "8024373913",
+        "8024373914",
+        "8024373915",
+        "8024373916"
+      ],
+      "correctSourceOptionIds": [
+        "8024373913"
+      ]
+    },
+    {
+      "n": 80,
+      "part": "C",
+      "questionId": "802437980",
+      "headerPage": 134,
+      "sourceOptionIds": [
+        "8024373917",
+        "8024373918",
+        "8024373919",
+        "8024373920"
+      ],
+      "correctSourceOptionIds": [
+        "8024373919"
+      ]
+    },
+    {
+      "n": 81,
+      "part": "C",
+      "questionId": "802437981",
+      "headerPage": 136,
+      "sourceOptionIds": [
+        "8024373921",
+        "8024373922",
+        "8024373923",
+        "8024373924"
+      ],
+      "correctSourceOptionIds": [
+        "8024373921"
+      ]
+    },
+    {
+      "n": 82,
+      "part": "C",
+      "questionId": "802437982",
+      "headerPage": 139,
+      "sourceOptionIds": [
+        "8024373925",
+        "8024373926",
+        "8024373927",
+        "8024373928"
+      ],
+      "correctSourceOptionIds": [
+        "8024373925"
+      ]
+    },
+    {
+      "n": 83,
+      "part": "C",
+      "questionId": "802437983",
+      "headerPage": 142,
+      "sourceOptionIds": [
+        "8024373929",
+        "8024373930",
+        "8024373931",
+        "8024373932"
+      ],
+      "correctSourceOptionIds": [
+        "8024373929"
+      ]
+    },
+    {
+      "n": 84,
+      "part": "C",
+      "questionId": "802437984",
+      "headerPage": 144,
+      "sourceOptionIds": [
+        "8024373933",
+        "8024373934",
+        "8024373935",
+        "8024373936"
+      ],
+      "correctSourceOptionIds": [
+        "8024373935"
+      ]
+    },
+    {
+      "n": 85,
+      "part": "C",
+      "questionId": "802437985",
+      "headerPage": 145,
+      "sourceOptionIds": [
+        "8024373937",
+        "8024373938",
+        "8024373939",
+        "8024373940"
+      ],
+      "correctSourceOptionIds": [
+        "8024373938"
+      ]
+    },
+    {
+      "n": 86,
+      "part": "C",
+      "questionId": "802437986",
+      "headerPage": 147,
+      "sourceOptionIds": [
+        "8024373941",
+        "8024373942",
+        "8024373943",
+        "8024373944"
+      ],
+      "correctSourceOptionIds": [
+        "8024373943"
+      ]
+    },
+    {
+      "n": 87,
+      "part": "C",
+      "questionId": "802437987",
+      "headerPage": 151,
+      "sourceOptionIds": [
+        "8024373945",
+        "8024373946",
+        "8024373947",
+        "8024373948"
+      ],
+      "correctSourceOptionIds": [
+        "8024373946"
+      ]
+    },
+    {
+      "n": 88,
+      "part": "C",
+      "questionId": "802437988",
+      "headerPage": 153,
+      "sourceOptionIds": [
+        "8024373949",
+        "8024373950",
+        "8024373951",
+        "8024373952"
+      ],
+      "correctSourceOptionIds": [
+        "8024373950"
+      ]
+    },
+    {
+      "n": 89,
+      "part": "C",
+      "questionId": "802437989",
+      "headerPage": 156,
+      "sourceOptionIds": [
+        "8024373953",
+        "8024373954",
+        "8024373955",
+        "8024373956"
+      ],
+      "correctSourceOptionIds": [
+        "8024373954"
+      ]
+    },
+    {
+      "n": 90,
+      "part": "C",
+      "questionId": "802437990",
+      "headerPage": 157,
+      "sourceOptionIds": [
+        "8024373957",
+        "8024373958",
+        "8024373959",
+        "8024373960"
+      ],
+      "correctSourceOptionIds": [
+        "8024373959"
+      ]
+    },
+    {
+      "n": 91,
+      "part": "C",
+      "questionId": "802437991",
+      "headerPage": 160,
+      "sourceOptionIds": [
+        "8024373961",
+        "8024373962",
+        "8024373963",
+        "8024373964"
+      ],
+      "correctSourceOptionIds": [
+        "8024373962"
+      ]
+    },
+    {
+      "n": 92,
+      "part": "C",
+      "questionId": "802437992",
+      "headerPage": 162,
+      "sourceOptionIds": [
+        "8024373965",
+        "8024373966",
+        "8024373967",
+        "8024373968"
+      ],
+      "correctSourceOptionIds": [
+        "8024373966"
+      ]
+    },
+    {
+      "n": 93,
+      "part": "C",
+      "questionId": "802437993",
+      "headerPage": 166,
+      "sourceOptionIds": [
+        "8024373969",
+        "8024373970",
+        "8024373971",
+        "8024373972"
+      ],
+      "correctSourceOptionIds": [
+        "8024373971"
+      ]
+    },
+    {
+      "n": 94,
+      "part": "C",
+      "questionId": "802437994",
+      "headerPage": 168,
+      "sourceOptionIds": [
+        "8024373973",
+        "8024373974",
+        "8024373975",
+        "8024373976"
+      ],
+      "correctSourceOptionIds": [
+        "8024373975"
+      ]
+    },
+    {
+      "n": 95,
+      "part": "C",
+      "questionId": "802437995",
+      "headerPage": 170,
+      "sourceOptionIds": [
+        "8024373977",
+        "8024373978",
+        "8024373979",
+        "8024373980"
+      ],
+      "correctSourceOptionIds": [
+        "8024373978"
+      ]
+    },
+    {
+      "n": 96,
+      "part": "C",
+      "questionId": "802437996",
+      "headerPage": 172,
+      "sourceOptionIds": [
+        "8024373981",
+        "8024373982",
+        "8024373983",
+        "8024373984"
+      ],
+      "correctSourceOptionIds": [
+        "8024373984"
+      ]
+    },
+    {
+      "n": 97,
+      "part": "C",
+      "questionId": "802437997",
+      "headerPage": 175,
+      "sourceOptionIds": [
+        "8024373985",
+        "8024373986",
+        "8024373987",
+        "8024373988"
+      ],
+      "correctSourceOptionIds": [
+        "8024373988"
+      ]
+    },
+    {
+      "n": 98,
+      "part": "C",
+      "questionId": "802437998",
+      "headerPage": 180,
+      "sourceOptionIds": [
+        "8024373989",
+        "8024373990",
+        "8024373991",
+        "8024373992"
+      ],
+      "correctSourceOptionIds": [
+        "8024373991"
+      ]
+    },
+    {
+      "n": 99,
+      "part": "C",
+      "questionId": "802437999",
+      "headerPage": 182,
+      "sourceOptionIds": [
+        "8024373993",
+        "8024373994",
+        "8024373995",
+        "8024373996"
+      ],
+      "correctSourceOptionIds": [
+        "8024373994"
+      ]
+    },
+    {
+      "n": 100,
+      "part": "C",
+      "questionId": "8024371000",
+      "headerPage": 183,
+      "sourceOptionIds": [
+        "8024373997",
+        "8024373998",
+        "8024373999",
+        "8024374000"
+      ],
+      "correctSourceOptionIds": [
+        "8024373999"
+      ]
+    },
+    {
+      "n": 101,
+      "part": "C",
+      "questionId": "8024371001",
+      "headerPage": 185,
+      "sourceOptionIds": [
+        "8024374001",
+        "8024374002",
+        "8024374003",
+        "8024374004"
+      ],
+      "correctSourceOptionIds": [
+        "8024374003"
+      ]
+    },
+    {
+      "n": 102,
+      "part": "C",
+      "questionId": "8024371002",
+      "headerPage": 187,
+      "sourceOptionIds": [
+        "8024374005",
+        "8024374006",
+        "8024374007",
+        "8024374008"
+      ],
+      "correctSourceOptionIds": [
+        "8024374005"
+      ]
+    },
+    {
+      "n": 103,
+      "part": "C",
+      "questionId": "8024371003",
+      "headerPage": 190,
+      "sourceOptionIds": [
+        "8024374009",
+        "8024374010",
+        "8024374011",
+        "8024374012"
+      ],
+      "correctSourceOptionIds": [
+        "8024374010"
+      ]
+    },
+    {
+      "n": 104,
+      "part": "C",
+      "questionId": "8024371004",
+      "headerPage": 192,
+      "sourceOptionIds": [
+        "8024374013",
+        "8024374014",
+        "8024374015",
+        "8024374016"
+      ],
+      "correctSourceOptionIds": [
+        "8024374014"
+      ]
+    },
+    {
+      "n": 105,
+      "part": "C",
+      "questionId": "8024371005",
+      "headerPage": 193,
+      "sourceOptionIds": [
+        "8024374017",
+        "8024374018",
+        "8024374019",
+        "8024374020"
+      ],
+      "correctSourceOptionIds": [
+        "8024374019"
+      ]
+    },
+    {
+      "n": 106,
+      "part": "C",
+      "questionId": "8024371006",
+      "headerPage": 196,
+      "sourceOptionIds": [
+        "8024374021",
+        "8024374022",
+        "8024374023",
+        "8024374024"
+      ],
+      "correctSourceOptionIds": [
+        "8024374023"
+      ]
+    },
+    {
+      "n": 107,
+      "part": "C",
+      "questionId": "8024371007",
+      "headerPage": 197,
+      "sourceOptionIds": [
+        "8024374025",
+        "8024374026",
+        "8024374027",
+        "8024374028"
+      ],
+      "correctSourceOptionIds": [
+        "8024374026"
+      ]
+    },
+    {
+      "n": 108,
+      "part": "C",
+      "questionId": "8024371008",
+      "headerPage": 200,
+      "sourceOptionIds": [
+        "8024374029",
+        "8024374030",
+        "8024374031",
+        "8024374032"
+      ],
+      "correctSourceOptionIds": [
+        "8024374032"
+      ]
+    },
+    {
+      "n": 109,
+      "part": "C",
+      "questionId": "8024371009",
+      "headerPage": 202,
+      "sourceOptionIds": [
+        "8024374033",
+        "8024374034",
+        "8024374035",
+        "8024374036"
+      ],
+      "correctSourceOptionIds": [
+        "8024374036"
+      ]
+    },
+    {
+      "n": 110,
+      "part": "C",
+      "questionId": "8024371010",
+      "headerPage": 204,
+      "sourceOptionIds": [
+        "8024374037",
+        "8024374038",
+        "8024374039",
+        "8024374040"
+      ],
+      "correctSourceOptionIds": [
+        "8024374037"
+      ]
+    },
+    {
+      "n": 111,
+      "part": "C",
+      "questionId": "8024371011",
+      "headerPage": 206,
+      "sourceOptionIds": [
+        "8024374041",
+        "8024374042",
+        "8024374043",
+        "8024374044"
+      ],
+      "correctSourceOptionIds": [
+        "8024374043"
+      ]
+    },
+    {
+      "n": 112,
+      "part": "C",
+      "questionId": "8024371012",
+      "headerPage": 208,
+      "sourceOptionIds": [
+        "8024374045",
+        "8024374046",
+        "8024374047",
+        "8024374048"
+      ],
+      "correctSourceOptionIds": [
+        "8024374045"
+      ]
+    },
+    {
+      "n": 113,
+      "part": "C",
+      "questionId": "8024371013",
+      "headerPage": 211,
+      "sourceOptionIds": [
+        "8024374049",
+        "8024374050",
+        "8024374051",
+        "8024374052"
+      ],
+      "correctSourceOptionIds": [
+        "8024374051"
+      ]
+    },
+    {
+      "n": 114,
+      "part": "C",
+      "questionId": "8024371014",
+      "headerPage": 215,
+      "sourceOptionIds": [
+        "8024374053",
+        "8024374054",
+        "8024374055",
+        "8024374056"
+      ],
+      "correctSourceOptionIds": [
+        "8024374055"
+      ]
+    },
+    {
+      "n": 115,
+      "part": "C",
+      "questionId": "8024371015",
+      "headerPage": 217,
+      "sourceOptionIds": [
+        "8024374057",
+        "8024374058",
+        "8024374059",
+        "8024374060"
+      ],
+      "correctSourceOptionIds": [
+        "8024374057"
+      ]
+    },
+    {
+      "n": 116,
+      "part": "C",
+      "questionId": "8024371016",
+      "headerPage": 221,
+      "sourceOptionIds": [
+        "8024374061",
+        "8024374062",
+        "8024374063",
+        "8024374064"
+      ],
+      "correctSourceOptionIds": [
+        "8024374062"
+      ]
+    },
+    {
+      "n": 117,
+      "part": "C",
+      "questionId": "8024371017",
+      "headerPage": 223,
+      "sourceOptionIds": [
+        "8024374065",
+        "8024374066",
+        "8024374067",
+        "8024374068"
+      ],
+      "correctSourceOptionIds": [
+        "8024374065"
+      ]
+    },
+    {
+      "n": 118,
+      "part": "C",
+      "questionId": "8024371018",
+      "headerPage": 224,
+      "sourceOptionIds": [
+        "8024374069",
+        "8024374070",
+        "8024374071",
+        "8024374072"
+      ],
+      "correctSourceOptionIds": [
+        "8024374071"
+      ]
+    },
+    {
+      "n": 119,
+      "part": "C",
+      "questionId": "8024371019",
+      "headerPage": 228,
+      "sourceOptionIds": [
+        "8024374073",
+        "8024374074",
+        "8024374075",
+        "8024374076"
+      ],
+      "correctSourceOptionIds": [
+        "8024374074"
+      ]
+    },
+    {
+      "n": 120,
+      "part": "C",
+      "questionId": "8024371020",
+      "headerPage": 229,
+      "sourceOptionIds": [
+        "8024374077",
+        "8024374078",
+        "8024374079",
+        "8024374080"
+      ],
+      "correctSourceOptionIds": [
+        "8024374077"
+      ]
+    },
+    {
+      "n": 121,
+      "part": "C",
+      "questionId": "8024371021",
+      "headerPage": 230,
+      "sourceOptionIds": [
+        "8024374081",
+        "8024374082",
+        "8024374083",
+        "8024374084"
+      ],
+      "correctSourceOptionIds": [
+        "8024374084"
+      ]
+    },
+    {
+      "n": 122,
+      "part": "C",
+      "questionId": "8024371022",
+      "headerPage": 232,
+      "sourceOptionIds": [
+        "8024374085",
+        "8024374086",
+        "8024374087",
+        "8024374088"
+      ],
+      "correctSourceOptionIds": [
+        "8024374087",
+        "8024374088"
+      ]
+    },
+    {
+      "n": 123,
+      "part": "C",
+      "questionId": "8024371023",
+      "headerPage": 234,
+      "sourceOptionIds": [
+        "8024374089",
+        "8024374090",
+        "8024374091",
+        "8024374092"
+      ],
+      "correctSourceOptionIds": [
+        "8024374090"
+      ]
+    },
+    {
+      "n": 124,
+      "part": "C",
+      "questionId": "8024371024",
+      "headerPage": 236,
+      "sourceOptionIds": [
+        "8024374093",
+        "8024374094",
+        "8024374095",
+        "8024374096"
+      ],
+      "correctSourceOptionIds": [
+        "8024374096"
+      ]
+    },
+    {
+      "n": 125,
+      "part": "C",
+      "questionId": "8024371025",
+      "headerPage": 237,
+      "sourceOptionIds": [
+        "8024374097",
+        "8024374098",
+        "8024374099",
+        "8024374100"
+      ],
+      "correctSourceOptionIds": [
+        "8024374098"
+      ]
+    },
+    {
+      "n": 126,
+      "part": "C",
+      "questionId": "8024371026",
+      "headerPage": 239,
+      "sourceOptionIds": [
+        "8024374101",
+        "8024374102",
+        "8024374103",
+        "8024374104"
+      ],
+      "correctSourceOptionIds": [
+        "8024374104"
+      ]
+    },
+    {
+      "n": 127,
+      "part": "C",
+      "questionId": "8024371027",
+      "headerPage": 241,
+      "sourceOptionIds": [
+        "8024374105",
+        "8024374106",
+        "8024374107",
+        "8024374108"
+      ],
+      "correctSourceOptionIds": [
+        "8024374106"
+      ]
+    },
+    {
+      "n": 128,
+      "part": "C",
+      "questionId": "8024371028",
+      "headerPage": 242,
+      "sourceOptionIds": [
+        "8024374109",
+        "8024374110",
+        "8024374111",
+        "8024374112"
+      ],
+      "correctSourceOptionIds": [
+        "8024374110"
+      ]
+    },
+    {
+      "n": 129,
+      "part": "C",
+      "questionId": "8024371029",
+      "headerPage": 244,
+      "sourceOptionIds": [
+        "8024374113",
+        "8024374114",
+        "8024374115",
+        "8024374116"
+      ],
+      "correctSourceOptionIds": [
+        "8024374114"
+      ]
+    },
+    {
+      "n": 130,
+      "part": "C",
+      "questionId": "8024371030",
+      "headerPage": 246,
+      "sourceOptionIds": [
+        "8024374117",
+        "8024374118",
+        "8024374119",
+        "8024374120"
+      ],
+      "correctSourceOptionIds": [
+        "8024374120"
+      ]
+    },
+    {
+      "n": 131,
+      "part": "C",
+      "questionId": "8024371031",
+      "headerPage": 249,
+      "sourceOptionIds": [
+        "8024374121",
+        "8024374122",
+        "8024374123",
+        "8024374124"
+      ],
+      "correctSourceOptionIds": [
+        "8024374123"
+      ]
+    },
+    {
+      "n": 132,
+      "part": "C",
+      "questionId": "8024371032",
+      "headerPage": 252,
+      "sourceOptionIds": [
+        "8024374125",
+        "8024374126",
+        "8024374127",
+        "8024374128"
+      ],
+      "correctSourceOptionIds": [
+        "8024374128"
+      ]
+    },
+    {
+      "n": 133,
+      "part": "C",
+      "questionId": "8024371033",
+      "headerPage": 253,
+      "sourceOptionIds": [
+        "8024374129",
+        "8024374130",
+        "8024374131",
+        "8024374132"
+      ],
+      "correctSourceOptionIds": [
+        "8024374129"
+      ]
+    },
+    {
+      "n": 134,
+      "part": "C",
+      "questionId": "8024371034",
+      "headerPage": 254,
+      "sourceOptionIds": [
+        "8024374133",
+        "8024374134",
+        "8024374135",
+        "8024374136"
+      ],
+      "correctSourceOptionIds": [
+        "8024374136"
+      ]
+    },
+    {
+      "n": 135,
+      "part": "C",
+      "questionId": "8024371035",
+      "headerPage": 256,
+      "sourceOptionIds": [
+        "8024374137",
+        "8024374138",
+        "8024374139",
+        "8024374140"
+      ],
+      "correctSourceOptionIds": [
+        "8024374140"
+      ]
+    },
+    {
+      "n": 136,
+      "part": "C",
+      "questionId": "8024371036",
+      "headerPage": 259,
+      "sourceOptionIds": [
+        "8024374141",
+        "8024374142",
+        "8024374143",
+        "8024374144"
+      ],
+      "correctSourceOptionIds": [
+        "8024374141"
+      ]
+    },
+    {
+      "n": 137,
+      "part": "C",
+      "questionId": "8024371037",
+      "headerPage": 262,
+      "sourceOptionIds": [
+        "8024374145",
+        "8024374146",
+        "8024374147",
+        "8024374148"
+      ],
+      "correctSourceOptionIds": [
+        "8024374145"
+      ]
+    },
+    {
+      "n": 138,
+      "part": "C",
+      "questionId": "8024371038",
+      "headerPage": 264,
+      "sourceOptionIds": [
+        "8024374149",
+        "8024374150",
+        "8024374151",
+        "8024374152"
+      ],
+      "correctSourceOptionIds": [
+        "8024374149"
+      ]
+    },
+    {
+      "n": 139,
+      "part": "C",
+      "questionId": "8024371039",
+      "headerPage": 266,
+      "sourceOptionIds": [
+        "8024374153",
+        "8024374154",
+        "8024374155",
+        "8024374156"
+      ],
+      "correctSourceOptionIds": [
+        "8024374155"
+      ]
+    },
+    {
+      "n": 140,
+      "part": "C",
+      "questionId": "8024371040",
+      "headerPage": 267,
+      "sourceOptionIds": [
+        "8024374157",
+        "8024374158",
+        "8024374159",
+        "8024374160"
+      ],
+      "correctSourceOptionIds": [
+        "8024374158"
+      ]
+    },
+    {
+      "n": 141,
+      "part": "C",
+      "questionId": "8024371041",
+      "headerPage": 270,
+      "sourceOptionIds": [
+        "8024374161",
+        "8024374162",
+        "8024374163",
+        "8024374164"
+      ],
+      "correctSourceOptionIds": "dropped"
+    },
+    {
+      "n": 142,
+      "part": "C",
+      "questionId": "8024371042",
+      "headerPage": 272,
+      "sourceOptionIds": [
+        "8024374165",
+        "8024374166",
+        "8024374167",
+        "8024374168"
+      ],
+      "correctSourceOptionIds": [
+        "8024374168"
+      ]
+    },
+    {
+      "n": 143,
+      "part": "C",
+      "questionId": "8024371043",
+      "headerPage": 275,
+      "sourceOptionIds": [
+        "8024374169",
+        "8024374170",
+        "8024374171",
+        "8024374172"
+      ],
+      "correctSourceOptionIds": [
+        "8024374170"
+      ]
+    },
+    {
+      "n": 144,
+      "part": "C",
+      "questionId": "8024371044",
+      "headerPage": 276,
+      "sourceOptionIds": [
+        "8024374173",
+        "8024374174",
+        "8024374175",
+        "8024374176"
+      ],
+      "correctSourceOptionIds": [
+        "8024374174"
+      ]
+    },
+    {
+      "n": 145,
+      "part": "C",
+      "questionId": "8024371045",
+      "headerPage": 279,
+      "sourceOptionIds": [
+        "8024374177",
+        "8024374178",
+        "8024374179",
+        "8024374180"
+      ],
+      "correctSourceOptionIds": [
+        "8024374179"
+      ]
+    }
+  ]
+}
