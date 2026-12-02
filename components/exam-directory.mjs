@@ -66,7 +66,7 @@ const yearGrid=(url,exam,paper)=>grid(yearSlots.map(y=>{const py=exam&&paper?ori
 const yearNote=(e,unit=false)=>'<div class="directory-notice"><strong>Archive status</strong><p>Year cards are navigation slots. No paper is claimed as hosted or verified until an individual paper and its session have been checked.'+(unit?' Unit-tagged questions have not been extracted.':'')+'</p></div>'+source(e.archive||e.source,e.archive?'Official paper archive (choose year and paper)':'Official examination source');
 const pending=(type)=>'<div class="directory-notice"><strong>'+escape(type)+' content in preparation</strong><p>This page is organised for future verified BioSins material. No completed lesson, revision sheet or previous-year paper is claimed.</p></div>';
 export function makeDirectoryPages(){
-const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>pages.push({path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page',styles:['/css/exam-directory.css'],indexable});
+const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>pages.push({path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page'+(path.startsWith(tableLibraryRoot)?' hy-library-page':''),styles:['/css/exam-directory.css',...(path.startsWith(tableLibraryRoot)?['/css/revision-reader-v2.css']:[])],...(path.startsWith(tableLibraryRoot)?{scripts:['/js/revision-reader-v2.js']}:{}),indexable});
 for(const e of examDirectory){
  if(e.existing)continue;
  const er=root(e), ec=[...base,[e.name,er]];
