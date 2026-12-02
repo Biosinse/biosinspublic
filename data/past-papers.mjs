@@ -64,23 +64,57 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
  const folder=new URL('./papers/'+meta.folder+'/',import.meta.url);
  let manifest;
  try{manifest=JSON.parse(readFileSync(new URL('manifest.json',folder),'utf8'));}catch(err){if(err.code==='ENOENT')continue;throw err;}
- if(meta.year!==2025&&manifest.reviewStatus!=='approved')continue;
- if(!Number.isInteger(manifest.chunks)||manifest.chunks<1||manifest.chunks>1000||!/^[a-f0-9]{64}$/.test(manifest.sha256)||typeof manifest.source!=='string'||!manifest.source.trim())throw Error('Invalid 2025 paper manifest: '+meta.cycle);
- const data=Buffer.from(Array.from({length:manifest.chunks},(_,i)=>readFileSync(new URL('chunk-'+String(i+1).padStart(2,'0')+'.txt',folder),'utf8')).join(''),'base64');
- if(createHash('sha256').update(data).digest('hex')!==manifest.sha256)throw Error('2025 source integrity mismatch: '+meta.cycle);
+ if(!['native-v1','native-v2'].includes(manifest.format)||manifest.reviewStatus!=='approved'||manifest.figurePolicy!=='original-crops-only')continue;
+ if(typeof manifest.source!=='string'||!manifest.source.trim())throw Error('Missing original source: '+meta.folder);
+ const gitBlobSha=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
+ let data;
+ if(manifest.format==='native-v2'){
+  data=readFileSync(new URL('native-questions.json',folder));
+  if(!/^[a-f0-9]{40}$/.test(manifest.nativeBlobSha)||gitBlobSha(data)!==manifest.nativeBlobSha)throw Error('Native question integrity mismatch: '+meta.folder);
+ }else{
+  if(!Number.isInteger(manifest.chunks)||manifest.chunks<1||manifest.chunks>1000||!/^[a-f0-9]{64}$/.test(manifest.sha256))throw Error('Invalid native chunk manifest: '+meta.folder);
+  data=Buffer.from(Array.from({length:manifest.chunks},(_,i)=>readFileSync(new URL('chunk-'+String(i+1).padStart(2,'0')+'.txt',folder),'utf8')).join(''),'base64');
+  if(createHash('sha256').update(data).digest('hex')!==manifest.sha256)throw Error('Source integrity mismatch: '+meta.folder);
+ }
  const rows=JSON.parse(data.toString('utf8'));
- if(!Array.isArray(rows)||rows.length!==145)throw Error('Incomplete 2025 paper: '+meta.cycle);
+ if(!Array.isArray(rows)||rows.length!==145)throw Error('Incomplete native paper: '+meta.folder);
  const assetPrefix='/assets/papers/'+meta.folder+'/';
- // Match June 2026: one complete, original question image per question.
- const questions=rows.map(({n,id,part,options,explanation,width,height,image})=>{
-  if(typeof id!=='string'||!id.trim()||!Array.isArray(options)||options.some(o=>typeof o!=='string'||!o.trim())||typeof image!=='string'||!image.length)throw Error('Invalid question image or ID: '+meta.cycle+' '+n);
-  const asset=assetPrefix+String(n).padStart(3,'0')+'.jpg',bytes=Buffer.from(image,'base64');
-  if(bytes.length<4||bytes[0]!==255||bytes[1]!==216||bytes.at(-2)!==255||bytes.at(-1)!==217||!Number.isInteger(width)||width<1||!Number.isInteger(height)||height<1)throw Error('Invalid JPEG question: '+meta.cycle+' '+n);
-  extraAssets.push({path:asset,bytes});
-  return {n,id,part,options,image:asset,width,height,...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
+ // Native-only imports: every stem and option is selectable. Only reviewed original figure crops are accepted.
+ const pendingAssets=[];
+ const ids=new Set();
+ const questions=rows.map((row,index)=>{
+  const {n,id,part,options,stem,optionText,explanation,figure,optionFigures}=row;
+  if(n!==index+1||typeof id!=='string'||!id.trim()||ids.has(id)||!Array.isArray(options)||options.length!==4||options.some(o=>typeof o!=='string'||!o.trim())||new Set(options).size!==4)throw Error('Invalid question IDs: '+meta.cycle+' '+n);
+  if(typeof stem!=='string'||!stem.trim()||!Array.isArray(optionText)||optionText.length!==4||optionText.some(o=>typeof o!=='string'||!o.trim()))throw Error('Missing native text: '+meta.cycle+' '+n);
+  if(row.image||row.screenshot)throw Error('Full question artwork prohibited: '+meta.cycle+' '+n);
+  const expectedPart=n<=20?'A':n<=70?'B':'C';if(part!==expectedPart)throw Error('Unexpected part: '+n);
+  ids.add(id);
+  const crop=(f,suffix)=>{
+   if(!f||f.kind!=='original-crop'||typeof f.alt!=='string'||!f.alt.trim()||!Number.isInteger(f.page)||f.page<1||!Array.isArray(f.box)||f.box.length!==4||f.box.some(v=>!Number.isFinite(v)||v<0)||f.box[2]<=f.box[0]||f.box[3]<=f.box[1]||!Array.isArray(f.sourceSize)||f.sourceSize.length!==2||f.sourceSize.some(v=>!Number.isFinite(v)||v<=0)||f.box[2]>f.sourceSize[0]||f.box[3]>f.sourceSize[1])throw Error('Missing reviewed source crop metadata: '+n+suffix);
+   if(f.box[0]===0&&f.box[1]===0&&f.box[2]===f.sourceSize[0]&&f.box[3]===f.sourceSize[1])throw Error('Whole source image prohibited: '+n+suffix);
+   let bytes;
+   if(manifest.format==='native-v2'){
+    if(f.file!=='original-figures/figure-'+n+suffix+'.png'||!/^[a-f0-9]{40}$/.test(f.blobSha))throw Error('Unsafe figure file reference: '+n+suffix);
+    bytes=readFileSync(new URL(f.file,folder));
+    if(gitBlobSha(bytes)!==f.blobSha)throw Error('Original figure integrity mismatch: '+n+suffix);
+   }else bytes=Buffer.from(f.png??'','base64');
+   if(bytes.length<33||!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||bytes.toString('ascii',12,16)!=='IHDR')throw Error('Invalid figure PNG: '+n+suffix);
+   const width=bytes.readUInt32BE(16),height=bytes.readUInt32BE(20);
+   if(!width||!height||width>10000||height>10000||width!==f.box[2]-f.box[0]||height!==f.box[3]-f.box[1])throw Error('Invalid figure dimensions: '+n+suffix);
+   const image=assetPrefix+'figure-'+n+suffix+'.png';pendingAssets.push({path:image,bytes});return {image,width,height,figureAlt:f.alt};
+  };
+  const q={n,id,part,options,stem,optionText,...(row.optionIdStatus?{optionIdStatus:row.optionIdStatus}:{}),...(typeof explanation==='string'&&explanation.trim()?{explanation}:{})};
+  if(figure)Object.assign(q,crop(figure,''));
+  if(stem.includes('[[figure]]')&&!figure)throw Error('Unresolved figure marker: '+n);
+  if(optionFigures!=null){
+   if(!Array.isArray(optionFigures)||optionFigures.length!==4||!optionFigures.some(Boolean))throw Error('Invalid graphical option set: '+n);
+   q.optionFigures=optionFigures.map((f,i)=>f?crop(f,'-option-'+(i+1)):null);
+  }
+  return q;
  });
  const paper={id:'csir-life-sciences-'+meta.year+'-'+meta.cycle+'-'+meta.entry,exam:csir2026.exam,subject:csir2026.subject,year:meta.year,session:meta.session,date:meta.date,shift:meta.shift===1?'Shift 1 · 9 AM–12 PM':'Shift 2 · 3 PM–6 PM',duration:180,maxMarks:200,source:manifest.source,keySource:meta.keySource,schemeSource:csir2026.schemeSource,parts:csir2026.parts.map(x=>({...x})),answerKey:manifest.answerKey??null,answerKeyType:manifest.answerKeyType??null,answerNotes:manifest.answerNotes??{},questions};
  validatePaper(paper);
+ extraAssets.push(...pendingAssets);
  paperRegistry.set('csir-net/life-sciences/'+meta.year+'/'+meta.cycle+'/'+meta.entry,paper);
 }
 export function originalPaper(exam,paper,year,cycle,entry){

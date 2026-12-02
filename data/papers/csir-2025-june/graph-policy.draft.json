@@ -1,0 +1,87 @@
+{
+  "status": "draft-reviewed-graph-data",
+  "policy": {
+    "numericalGraphs": "Redraw only when all source values, scales, labels and series are established exactly. Do not interpolate missing values or introduce answer hints.",
+    "scientificDiagrams": "Use original figure-only crops.",
+    "unlabeledOrAmbiguousGraphs": "Use original figure-only crops rather than estimated data."
+  },
+  "graphs": [
+    {
+      "n": 5,
+      "page": 4,
+      "mode": "verified-native-chart",
+      "type": "line",
+      "xLabel": "Year",
+      "yLabel": "Population",
+      "xDomain": [
+        1999,
+        2008
+      ],
+      "yDomain": [
+        48000,
+        73000
+      ],
+      "yTicks": [
+        48000,
+        53000,
+        58000,
+        63000,
+        68000,
+        73000
+      ],
+      "points": [
+        [
+          2000,
+          50000
+        ],
+        [
+          2001,
+          50400
+        ],
+        [
+          2002,
+          51600
+        ],
+        [
+          2003,
+          53600
+        ],
+        [
+          2004,
+          56400
+        ],
+        [
+          2005,
+          60000
+        ],
+        [
+          2006,
+          64400
+        ],
+        [
+          2007,
+          69600
+        ]
+      ],
+      "showPointLabels": true,
+      "curve": "straight",
+      "source": "Values and axes read directly from embedded source question artwork."
+    },
+    {
+      "n": 20,
+      "page": 14,
+      "mode": "original-crop",
+      "reason": "Bar heights are not individually labeled; preserve original chart rather than guessing precise values.",
+      "box": [
+        42,
+        78,
+        666,
+        422
+      ],
+      "sourceSize": [
+        762,
+        616
+      ]
+    }
+  ]
+}
