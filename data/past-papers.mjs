@@ -66,7 +66,7 @@ for(const meta of [...csir2025Sources.map(m=>({...m,year:2025,shift:1,entry:'shi
  try{manifest=JSON.parse(readFileSync(new URL('manifest.json',folder),'utf8'));}catch(err){if(err.code==='ENOENT')continue;throw err;}
  if(!['native-v1','native-v2'].includes(manifest.format)||manifest.reviewStatus!=='approved'||manifest.figurePolicy!=='original-crops-only')continue;
  if(typeof manifest.source!=='string'||!manifest.source.trim())throw Error('Missing original source: '+meta.folder);
- const gitBlobSha=bytes=>createHash('sha1').update('blob '+bytes.length+'\\0').update(bytes).digest('hex');
+ const gitBlobSha=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
  let data;
  if(manifest.format==='native-v2'){
   data=readFileSync(new URL('native-questions.json',folder));
