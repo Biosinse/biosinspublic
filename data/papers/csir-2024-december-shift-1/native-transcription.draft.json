@@ -1,5 +1,5 @@
 {
-  "status": "draft-awaiting-final-proofreading",
+  "status": "editorial-pass-completed-awaiting-figure-integration",
   "rows": {
     "1": {
       "n": 1,
@@ -416,7 +416,7 @@
       "optionText": [
         "Slower developmental rates over their lifespan",
         "Predictable environmental conditions",
-        "Low adult survival! rates",
+        "Low adult survival rates",
         "Cost per reproductive event is high"
       ],
       "printedFinalKey": "2"
@@ -432,7 +432,7 @@
         "703149-local-3",
         "703149-local-4"
       ],
-      "stem": "In a population with the ABO blood group system, if the frequency of the allele /A is 0.3, the frequency of the allele /8 is 0.2, and the frequency of the allele i is 0.5, what would be the expected percentage of population with blood group A,. considering that the population is under Hardy-Weinberg equilibrium?",
+      "stem": "In a population with the ABO blood group system, if the frequency of the allele Iᴬ is 0.3, the frequency of the allele Iᴮ is 0.2, and the frequency of the allele i is 0.5, what would be the expected percentage of population with blood group A, considering that the population is under Hardy-Weinberg equilibrium?",
       "optionText": [
         "9%",
         "24%",
@@ -557,7 +557,7 @@
         "SSR (Simple sequence repeats)",
         "AFLP (Amplified fragment length polymorphism)",
         "RAPD (Randomly amplified polymorphic DNA)",
-        "SCAR (Sequence characterized amplified reg ions) •0"
+        "SCAR (Sequence characterized amplified regions)"
       ],
       "printedFinalKey": "3"
     },
@@ -577,7 +577,7 @@
         "It is absent in humans.",
         "It occurs in specialized microsomes called glyoxysomes.",
         "This cycle allows for the synthesis of sugars from fatty acids.",
-        "It involves enzymes of both the glyoxysome and the mitochondrion. •0"
+        "It involves enzymes of both the glyoxysome and the mitochondrion."
       ],
       "printedFinalKey": "2"
     },
@@ -595,8 +595,8 @@
       "stem": "Which one of the following statements regarding cytoskeleton proteins is INCORRECT?",
       "optionText": [
         "Actin and tubulin proteins appear to have arisen from single-copy genes, present before multicellular eukaryotes diverged.",
-        "Tubulin specifical ly binds ATP, while actin binds preferentially to GTP.",
-        "FtsZ, a tubulin re lative, forms a filamentous ring needed to affect cell division in certa in prokaryotic species.",
+        "Tubulin specifically binds ATP, while actin binds preferentially to GTP.",
+        "FtsZ, a tubulin relative, forms a filamentous ring needed to affect cell division in certain prokaryotic species.",
         "MreB, an actin relative, forms filaments required for the cell shape in certain prokaryotic species."
       ],
       "printedFinalKey": "2"
@@ -617,7 +617,7 @@
         "Nitrogen of the amine group",
         "Carbon of the carboxyl group",
         "Oxygen of the carboxyl group",
-        "Alpha-carbon (Ca)"
+        "Alpha-carbon (Cα)"
       ],
       "printedFinalKey": "1"
     },
@@ -655,9 +655,9 @@
       "stem": "A mutation in a Drosophila gene causes a reduction in eye size, if animals are grown at 29°C but not at 18°C. This happens even if the animals bear a single copy of this mutation. Based on this information, this mutation can be described as:",
       "optionText": [
         "Temperature insensitive, dominant",
-        "Temperature sensitive, recess ive",
+        "Temperature sensitive, recessive",
         "Temperature insensitive, recessive",
-        "Temperature sens.itive, dominant"
+        "Temperature sensitive, dominant"
       ],
       "printedFinalKey": "4"
     },
@@ -672,9 +672,9 @@
         "703126-local-3",
         "703126-local-4"
       ],
-      "stem": "The majority of modifications on histone molecules happen at their _ __",
+      "stem": "The majority of modifications on histone molecules happen at their ______",
       "optionText": [
-        "N-terminal ta il.",
+        "N-terminal tail.",
         "C-terminal tail.",
         "Globular core.",
         "Spread equally throughout the polypeptide."
@@ -692,10 +692,10 @@
         "703157-local-3",
         "703157-local-4"
       ],
-      "stem": "Within a broadly distributed taxonomic clade, populations and species of larger size are generally found in colder environments, while populations and species of smal ler size are typically found in w armer regions. This observation is commonly referred to as:",
+      "stem": "Within a broadly distributed taxonomic clade, populations and species of larger size are generally found in colder environments, while populations and species of smaller size are typically found in warmer regions. This observation is commonly referred to as:",
       "optionText": [
         "Allen's rule",
-        "Bergman's ru le",
+        "Bergman's rule",
         "Gause's rule",
         "Gloger's rule"
       ],
@@ -712,12 +712,12 @@
         "703133-local-3",
         "703133-local-4"
       ],
-      "stem": "The CaM Kinase II acts as a molecular memory device as well as a frequency decoder of Ca²⁺ oscillation. Which one of the following statements regarding CaM Kinase 11 is INCORRECT?",
+      "stem": "The CaM Kinase II acts as a molecular memory device as well as a frequency decoder of Ca²⁺ oscillation. Which one of the following statements regarding CaM Kinase II is INCORRECT?",
       "optionText": [
-        "CaM Kinase 11 activity increases as a function of Ca2 + pulse frequency.",
-        "CaM Kinase II requires Ca 2 + and Calmodulin to remain in an active state.",
+        "CaM Kinase II activity increases as a function of Ca²⁺ pulse frequency.",
+        "CaM Kinase II requires Ca²⁺ and Calmodulin to remain in an active state.",
         "A brain-specific CaM Kinase II knockout mouse will have difficulty in remembering where things are.",
-        "The molecular memory function is lost in an autophosphorylation defective CaM Kinase 11."
+        "The molecular memory function is lost in an autophosphorylation defective CaM Kinase II."
       ],
       "printedFinalKey": "2"
     },
@@ -734,10 +734,10 @@
       ],
       "stem": "Which one of the following acetylcholine receptors is located in the nodal tissue of heart?",
       "optionText": [
-        "Ms",
-        "NM",
-        "M2",
-        "M4"
+        "M₅",
+        "Nₘ",
+        "M₂",
+        "M₄"
       ],
       "printedFinalKey": "3"
     },
@@ -757,7 +757,7 @@
         "Kin selection",
         "Mutualism",
         "Direct competition",
-        "Character displacement •0"
+        "Character displacement"
       ],
       "printedFinalKey": "2"
     },
@@ -835,8 +835,8 @@
       "stem": "Which one of the following statements about human chorionic gonadotropin is INCORRECT?",
       "optionText": [
         "It contains galactose and hexosamine.",
-        "Its a-subunit is identical in TSH.",
-        "Its!3-subunit is smaller than a-subunit in size.",
+        "Its α-subunit is identical in TSH.",
+        "Itsβ-subunit is smaller than α-subunit in size.",
         "It is primarily luteinizing in nature."
       ],
       "printedFinalKey": "3"
@@ -876,8 +876,8 @@
       "optionText": [
         "Using seawater without oil contamination to monitor microbial growth.",
         "Testing microbial growth in seawater with added nutrients but no oil.",
-        "Monitoring oill concentration in a system inoculated with microbes versus an uninoculated system.",
-        "Comparing microbial growth in aerated versus non-aerated seawater samples. ()"
+        "Monitoring oil concentration in a system inoculated with microbes versus an uninoculated system.",
+        "Comparing microbial growth in aerated versus non-aerated seawater samples."
       ],
       "printedFinalKey": "3"
     },
@@ -892,7 +892,7 @@
         "703150-local-3",
         "703150-local-4"
       ],
-      "stem": "UV mutagenesis was performed to isolate mutants of the lacZ gene. The mutation rate of this gene is 1 X 104 per cell division. Assuming that an E. coli culture was initiated from a cu lture density of 1 X 102 cells and grown to a density of 1 X 106 ce lls, how many lacZ mutants are expected in th is population?",
+      "stem": "UV mutagenesis was performed to isolate mutants of the lacZ gene. The mutation rate of this gene is 1 × 10⁻⁴ per cell division. Assuming that an E. coli culture was initiated from a culture density of 1 × 10² cells and grown to a density of 1 × 10⁶ cells, how many lacZ mutants are expected in this population?",
       "optionText": [
         "~1",
         "~ 10",
@@ -912,12 +912,12 @@
         "703135-local-3",
         "703135-local-4"
       ],
-      "stem": "Fill in the blanks:\n\nGlioblastomas, oligodendrogliomas, and astrocytomas harbour mutations in isocitrate dehydrogenase (IDH ). The IDH mutations found in these cancers cause the enzyme to convert isocitrate into the oncometabolite, _ _ _ _ _, which accumu lates in cancer cells. This oncometabolite works by inhibiting several enzymes that require _ _ _ _ for their function.",
+      "stem": "Fill in the blanks:\n\nGlioblastomas, oligodendrogliomas, and astrocytomas harbour mutations in isocitrate dehydrogenase (IDH). The IDH mutations found in these cancers cause the enzyme to convert isocitrate into the oncometabolite, ______, which accumulates in cancer cells. This oncometabolite works by inhibiting several enzymes that require ______ for their function.",
       "optionText": [
         "2-hydroxyglutarate, succinate",
-        "2-hydroxybutyrate, a-ketoglutarate",
+        "2-hydroxybutyrate, α-ketoglutarate",
         "2-hydroxyglutarate, 2-hydroxybutyrate",
-        "2-hydroxyglutarate, a-ketoglutarate"
+        "2-hydroxyglutarate, α-ketoglutarate"
       ],
       "printedFinalKey": "4"
     },
@@ -956,7 +956,7 @@
       "optionText": [
         "Mass spectrometry",
         "SDS-PAGE",
-        "Li ght scattering",
+        "Light scattering",
         "CD spectroscopy"
       ],
       "printedFinalKey": "1"
@@ -996,7 +996,7 @@
       "optionText": [
         "Nucleotide addition resulting in incorporation of a stem-loop structure in the mRNA upstream of the Shine-Dalgarno sequence.",
         "Nucleotide addition resulting in the Shine-Dalgarno sequence being a part of a stem-loop structure in the mRNA.",
-        "Expression of an elF2 mutant that mimics its phosphorylated state.",
+        "Expression of an eIF2 mutant that mimics its phosphorylated state.",
         "Mutation that leads to decrease in the processivity of capping enzyme that leaves numerous mRNAs devoid of CAP structure."
       ],
       "printedFinalKey": "1"
@@ -1012,11 +1012,11 @@
         "703136-local-3",
         "703136-local-4"
       ],
-      "stem": "Which one of the follow ing statements about peripheral lymph nodes is INCORRECT?",
+      "stem": "Which one of the following statements about peripherallymph nodes is INCORRECT?",
       "optionText": [
         "They contain fibroblast reticular cells that form a conduit system to guide cell movement within the node.",
         "They are responsible for immune responses to blood-borne pathogens.",
-        "T ce lils encounter antigen presented on dendritic cells in the paracortex of lymph nodes.",
+        "T cells encounter antigen presented on dendritic cells in the paracortex of lymph nodes.",
         "They contain B cells in special areas called follicles."
       ],
       "printedFinalKey": "2"
@@ -1032,7 +1032,7 @@
         "703153-local-3",
         "703153-local-4"
       ],
-      "stem": "As per the India State of Forest Report 2021, the percentage cover of 'very dense forests' as a component of the country's tota l geographical area is:",
+      "stem": "As per the India State of Forest Report 2021, the percentage cover of 'very dense forests' as a component of the country's total geographical area is:",
       "optionText": [
         "3.04",
         "9.33",
@@ -1076,8 +1076,8 @@
       "optionText": [
         "RNA polymerase I synthesizes 18S, 5.8S and 28S rRNAs.",
         "RNA polymerase II synthesizes messenger RNA (mRNA).",
-        "RNA polymerase II requires a sigma factor (o) to initiate transcription.",
-        "RNA polymerase Ill synthesizes 5S rRNA and tRNA."
+        "RNA polymerase II requires a sigma factor (σ) to initiate transcription.",
+        "RNA polymerase III synthesizes 5S rRNA and tRNA."
       ],
       "printedFinalKey": "3"
     },
@@ -1094,7 +1094,7 @@
       ],
       "stem": "Which one of the following is likely to enter a pure phospholipid bilayer?",
       "optionText": [
-        "CO2 and Diethyl urea",
+        "CO₂ and Diethyl urea",
         "Water and Glucose",
         "Lysine and Ethanol",
         "Urea and Chloride ions"
@@ -1112,12 +1112,12 @@
         "703122-local-3",
         "703122-local-4"
       ],
-      "stem": "The Citric acid cycle (TCA) operates only in the presence of molecular oxygen (02). This is because",
+      "stem": "The Citric acid cycle (TCA) operates only in the presence of molecular oxygen (O₂). This is because",
       "optionText": [
-        "02 activates enzymatiic dehydrogenation reactions in the cycle.",
-        "02 accepts electrons from electron transport chain, allowing reoxidation of NADH to NAO+.",
-        "02 removes toxic by-products of the TCA cycle.",
-        "02 activates ATP synthase."
+        "O₂ activates enzymatic dehydrogenation reactions in the cycle.",
+        "O₂ accepts electrons from electron transport chain, allowing reoxidation of NADH to NAD⁺.",
+        "O₂ removes toxic by-products of the TCA cycle.",
+        "O₂ activates ATP synthase."
       ],
       "printedFinalKey": "2"
     },
@@ -1196,7 +1196,7 @@
       "optionText": [
         "Two sympatric lizards with similar morphologies consume the same insects.",
         "Two sympatric birds evolve distinct beak shapes to consume seeds of different plants.",
-        "A predator evolves higher visual acu ity to catch camouflaged prey.",
+        "A predator evolves higher visual acuity to catch camouflaged prey.",
         "Two plant species have similar flower shapes to attract the same pollinators."
       ],
       "printedFinalKey": "2"
@@ -1212,11 +1212,11 @@
         "703151-local-3",
         "703151-local-4"
       ],
-      "stem": "The disease phenylketonuria is caused by the null allele of the gene phenylalanine hydroxylase (PAH). This is an example of a recessive mutation. Which one of the following terms is the best description of the willd type allele of PAH?",
+      "stem": "The disease phenylketonuria is caused by the null allele of the gene phenylalanine hydroxylase (PAH). This is an example of a recessive mutation. Which one of the following terms is the best description of the wild type allele of PAH?",
       "optionText": [
         "Gain-of-function",
         "Haplosufficient",
-        "Epistatiic",
+        "Epistatic",
         "Allele with additive effect"
       ],
       "printedFinalKey": "2"
@@ -1294,7 +1294,7 @@
       ],
       "stem": "What type of invertebrate fossils, commonly found in the Spiti Valley of India, are characteristic of the Cambrian era?",
       "optionText": [
-        "Ammon ites",
+        "Ammonites",
         "Trilobites",
         "Mosquitoes",
         "Glossopteris"
@@ -1374,9 +1374,9 @@
       ],
       "stem": "Which of the following Vitamin B complex derivatives constitute the chromophore of the blue light photoreceptor cryptochrome in plants?",
       "optionText": [
-        "B3and B12",
-        "B2 and 89",
-        "B2 and 8 12",
+        "B3 and B12",
+        "B2 and B9",
+        "B2 and B12",
         "B3 and B9"
       ],
       "printedFinalKey": "2"
@@ -1392,10 +1392,10 @@
         "703159-local-3",
         "703159-local-4"
       ],
-      "stem": "Tectonic uplift can alter the drainage patterns of rivers, thereby isolating populations of many species. Population isolation of this kind results from w hich one of the fo llow ing processes?",
+      "stem": "Tectonic uplift can alter the drainage patterns of rivers, thereby isolating populations of many species. Population isolation of this kind results from which one of the following processes?",
       "optionText": [
-        "D ispersa I",
-        "V icariance",
+        "Dispersal",
+        "Vicariance",
         "Range expansion",
         "Competitive exclusion"
       ],
@@ -1432,12 +1432,12 @@
         "703173-local-3",
         "703173-local-4"
       ],
-      "stem": "At what range of substrate concentration will an enzyme with a k cat of 30 s-1 and a Km of 0.005 M show one-quarter of its maximum rate?",
+      "stem": "At what range of substrate concentration will an enzyme with a kcat of 30 s⁻¹ and a Kₘ of 0.005 M show one-quarter of its maximum rate?",
       "optionText": [
-        "3. 0 x 10-3 M to 3. 1 x 1Q-3 M",
-        "0.65 x10-3 M to 0.75 x10-3 M",
-        "1.65 X 10-3 M to 1. 75 X 10-3 M",
-        "2.7 x1 o-3 M to 2.8 x10-3 M"
+        "3.0 × 10⁻³ M to 3.1 × 10⁻³ M",
+        "0.65 × 10⁻³ M to 0.75 × 10⁻³ M",
+        "1.65 × 10⁻³ M to 1.75 × 10⁻³ M",
+        "2.7 × 10⁻³ M to 2.8 × 10⁻³ M"
       ],
       "printedFinalKey": "3"
     },
@@ -1455,7 +1455,7 @@
       "stem": "A cytoplasmic monomeric protein containing a single non-surface exposed cysteine residue precipitates upon mutation of the Cys to 'Ile'. However, the mutation of Cys to 'Ala' leads to a soluble and functional protein equivalent to the native form. Which one of the following statements explains the above observations?",
       "optionText": [
         "Cys mutated to 'Ile' alters the net charge of the protein, while mutation to 'Ala' does not.",
-        "Cys mutated to 'Ala' alters the net charge of the protein, whiile mutation to 'Ile' does not.",
+        "Cys mutated to 'Ala' alters the net charge of the protein, while mutation to 'Ile' does not.",
         "Cys mutated to 'Ala' causes steric hindrance in the core of the protein, while mutation to 'Ile' does not.",
         "Cys mutated to 'Ile' causes steric hindrance in the core of the protein, while mutation to 'Ala ' does not."
       ],
@@ -1472,7 +1472,7 @@
         "703182-local-3",
         "703182-local-4"
       ],
-      "stem": "Given below are a few statements about intracellular protein transport.\n\nA. Proteins that are destined for the lysosome are tagged with a mannose-6-phosphate (M 6P ) group in the Golgi apparatus, whi ch is recognized by the M6P receptor in the trans-Golgi network.\nB. Signal recognition particle directly mediates the insertion of proteins into the mitochondrial membrane.\nC. The KDEL receptor in the ER and Golgi apparatus works by retrieving soluble ER resident proteins that have accidentally moved to the Golgi.\nD. Cargo proteins that need to be exported from the ER are packaged into COPII vesicles based on the presence of an ER export signal in their cytosol ic tai l.\nE. Clathrin-coated vesicles are primarily involved in vesicle trafficking between the Golgi apparatus and the ER.\n\nChoose the option that has all correct statements.",
+      "stem": "Given below are a few statements about intracellular protein transport.\n\nA. Proteins that are destined for the lysosome are tagged with a mannose-6-phosphate (M6P ) group in the Golgi apparatus, which is recognized by the M6P receptor in the trans-Golgi network.\nB. Signal recognition particle directly mediates the insertion of proteins into the mitochondrial membrane.\nC. The KDEL receptor in the ER and Golgi apparatus works by retrieving soluble ER resident proteins that have accidentally moved to the Golgi.\nD. Cargo proteins that need to be exported from the ER are packaged into COPII vesicles based on the presence of an ER export signal in their cytosolic tail.\nE. Clathrin-coated vesicles are primarily involved in vesicle trafficking between the Golgi apparatus and the ER.\n\nChoose the option that has all correct statements.",
       "optionText": [
         "A, C and D",
         "A, B and E",
@@ -1492,12 +1492,12 @@
         "703191-local-3",
         "703191-local-4"
       ],
-      "stem": "The following statements are made regarding the role of cadherins in cell junctions.\n\nA. Cadherins are calcium-dependent adhesion molecules that mediate cell to ce ll adhesion by forming homophilic interactions.\nB. Cadherins function in tight j unctions, sealing the space between adjacent cells.\nC. N-cadherins are primarily found in epithelial cells and mediate adhesion to the basal lamina.\nD. Cadherins are involved in the formation of focal adhesiions linking the cell cytoskeleton to the ECM.\nE. Cadherins interact with the actin cytoskeleton through associated proteins Iike caten ins.\n\nWhich one of the following options represents all correct statements?",
+      "stem": "The following statements are made regarding the role of cadherins in cell junctions.\n\nA. Cadherins are calcium-dependent adhesion molecules that mediate cell to cell adhesion by forming homophilic interactions.\nB. Cadherins function in tight junctions, sealing the space between adjacent cells.\nC. N-cadherins are primarily found in epithelial cells and mediate adhesion to the basallamina.\nD. Cadherins are involved in the formation of focal adhesions linking the cell cytoskeleton to the ECM.\nE. Cadherins interact with the actin cytoskeleton through associated proteins like catenins.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "B, C and E",
         "A, B and D",
         "A and D only",
-        "A and E only •0"
+        "A and E only"
       ],
       "printedFinalKey": "4"
     },
@@ -1592,12 +1592,12 @@
         "703187-local-3",
         "703187-local-4"
       ],
-      "stem": "The mRNA of the E.coli lac operon contains the open reading frames for lacZ, lacY, and lacA genes from a single cistron. It is observed that lacZ is translated more frequently than /acY or lacA. Which one of the following statements best describes the reason for this observation?",
+      "stem": "The mRNA of the E.coli lac operon contains the open reading frames for lacZ, lacY, and lacA genes from a single cistron. It is observed that lacZ is translated more frequently than lacY or lacA. Which one of the following statements best describes the reason for this observation?",
       "optionText": [
         "The Shine-Dalgarno sequence is present upstream of lacZ, but not lacY or lacA, affecting translation initiation rates.",
-        "Inhibitory RNA structures are present upstream of the AUG codon of lacYand lacA, but not lacZ, affecting translation initiation rates.",
+        "Inhibitory RNA structures are present upstream of the AUG codon of lacY and lacA, but not lacZ, affecting translation initiation rates.",
         "Variations in the Shine-Dalgarno sequence upstream of lacZ, lacY, and lacA have different affinities for the ribosome, affecting translation initiation rates.",
-        "Inhibitory RNA structures are present in the lacY and lacA coding sequence but not lacZ, affecting translation e.longation rates."
+        "Inhibitory RNA structures are present in the lacY and lacA coding sequence but not lacZ, affecting translation elongation rates."
       ],
       "printedFinalKey": "3"
     },
@@ -1692,7 +1692,7 @@
         "703193-local-3",
         "703193-local-4"
       ],
-      "stem": "The following statements are made regarding apoptosis in the nematode, C. elegans:\n\nA. The human ortholog of C. efegans, CED-9 is overexpressed in a 8-cell lymphoma.\nB. A ced-9(gain-of-function);ced-3(foss-of-function) double mutant will have more than 947 non-gonadal cells.\nC. If purified EGL-1 is added to a CED-9/CED-4 complex in vitro, the autocleavage of CED-3 does not occur.\nD. CED-8 is a multi-spanning plasma membrane protein that is required for externalization of phosphatidylserine.\n\nWhich one of the following options represents all correct statements?",
+      "stem": "The following statements are made regarding apoptosis in the nematode, C. elegans:\n\nA. The human ortholog of C. elegans, CED-9 is overexpressed in a B-cell lymphoma.\nB. A ced-9(gain-of-function);ced-3(loss-of-function) double mutant will have more than 947 non-gonadal cells.\nC. If purified EGL-1 is added to a CED-9/CED-4 complex in vitro, the autocleavage of CED-3 does not occur.\nD. CED-8 is a multi-spanning plasma membrane protein that is required for externalization of phosphatidylserine.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "A, B, C and D",
         "A and B only",
@@ -1712,7 +1712,7 @@
         "703231-local-3",
         "703231-local-4"
       ],
-      "stem": "The following statements describe change in allele frequencies over time.\n\nA. Fixation of an allele is purely by chance, wh ile other alleles are lost.\nB. Genetic drift can lead to the loss of certain alleles over time, reducing genetic diversity within the population.\nC. Changes in allele frequencies are due to positive selection.\nD. There is a pronounced effect in small populations, where random events can drastically alter allele frequencies.\n\nWhich one of the followin g options represents the combination of al l correct statements if allele frequencies change purely due to genetic drift?",
+      "stem": "The following statements describe change in allele frequencies over time.\n\nA. Fixation of an allele is purely by chance, while other alleles are lost.\nB. Genetic drift can lead to the loss of certain alleles over time, reducing genetic diversity within the population.\nC. Changes in allele frequencies are due to positive selection.\nD. There is a pronounced effect in small populations, where random events can drastically alter allele frequencies.\n\nWhich one of the following options represents the combination of all correct statements if allele frequencies change purely due to genetic drift?",
       "optionText": [
         "A, B and C",
         "A, B and D",
@@ -1752,7 +1752,7 @@
         "703195-local-3",
         "703195-local-4"
       ],
-      "stem": "The following statements were made regarding regulation of aging in C. elegans:\n\nA. In most cells, p53 remains bound to a repressor protein to keep it inactive, which is activated under oxidative stress when DNA damage separates p53 from its repressor.\nB. DAF-2 functions as an insulin-like growth factor receptor to block Forkhead transcription factor and increases the life span.\nC. When DAF-2 is not active, cells reduce the production of DNA repair enzymes.\nD. Dietary restriction increases mTORC1 activity, enhancing functional! stem ce lls and longevity.\n\nWhich one of the following options has the combination of all correct statements?",
+      "stem": "The following statements were made regarding regulation of aging in C. elegans:\n\nA. In most cells, p53 remains bound to a repressor protein to keep it inactive, which is activated under oxidative stress when DNA damage separates p53 from its repressor.\nB. DAF-2 functions as an insulin-like growth factor receptor to block Forkhead transcription factor and increases the life span.\nC. When DAF-2 is not active, cells reduce the production of DNA repair enzymes.\nD. Dietary restriction increases mTORC1 activity, enhancing functional stem cells and longevity.\n\nWhich one of the following options has the combination of all correct statements?",
       "optionText": [
         "A and B",
         "B and C",
@@ -1837,7 +1837,7 @@
         "Populations exploited different diets in the rainforests.",
         "Over time, natural selection favoured traits that allowed the consumption of distinct diets.",
         "Diverging populations developed differences in diet. However, it did not lead to reproductive isolation.",
-        "Temporal differentiation in their forag ing activity led to their distinct diets."
+        "Temporal differentiation in their foraging activity led to their distinct diets."
       ],
       "printedFinalKey": "3"
     },
@@ -1852,7 +1852,7 @@
         "703215-local-3",
         "703215-local-4"
       ],
-      "stem": "Given below are a few statements regarding gene actions observed in plants.\n\nA. In terms of pollination, self-pollinated species often exhibit add itive gene action.\nB. Non-additive gene action is less prevalent in cross-pollinated species.\nC. Simply inherited (qualitative, oligogenic) traits predominantly exhibit non-additive and epistatic gene action.\nD. Genetic fixation of superior genes will be more difficult with dominance gene action.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "stem": "Given below are a few statements regarding gene actions observed in plants.\n\nA. In terms of pollination, self-pollinated species often exhibit additive gene action.\nB. Non-additive gene action is less prevalent in cross-pollinated species.\nC. Simply inherited (qualitative, oligogenic) traits predominantly exhibit non-additive and epistatic gene action.\nD. Genetic fixation of superior genes will be more difficult with dominance gene action.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, B and C",
         "A, C and D",
@@ -1892,7 +1892,7 @@
         "703206-local-3",
         "703206-local-4"
       ],
-      "stem": "A researcher obtained a loss-of-function mutant of plasmodesmata protein synaptotagmin (SYTA) in Arabidops is and infected the plants with cabbage leaf curl virus (CaLCuV). The following statements represent possible outcomes of the above experiment.\n\nA. The CaLCuV infection wi ll be slower in the mutant plants.\nB. The mutant plants will be completely resistant to the vira l infection.\nC. The endocytic recycling pathway in the infected cells willl be compromised in the mutant plants.\nD. The disease symptoms will be more severe in the mutant plants.\n\nWhich one of the following options represents all correct statement(s)?",
+      "stem": "A researcher obtained a loss-of-function mutant of plasmodesmata protein synaptotagmin (SYTA) in Arabidopsis and infected the plants with cabbage leaf curl virus (CaLCuV). The following statements represent possible outcomes of the above experiment.\n\nA. The CaLCuV infection will be slower in the mutant plants.\nB. The mutant plants will be completely resistant to the viral infection.\nC. The endocytic recycling pathway in the infected cells will be compromised in the mutant plants.\nD. The disease symptoms will be more severe in the mutant plants.\n\nWhich one of the following options represents all correct statement(s)?",
       "optionText": [
         "A and C",
         "B and C",
@@ -1994,8 +1994,8 @@
       ],
       "stem": "Which statement about studies on succession is INCORRECT?",
       "optionText": [
-        "Succession studies can revea l the effects of non-native species on the ecological structures and functions of a community.",
-        "Studies of succession can indicate th reshold conditions for the 'invasion window'.",
+        "Succession studies can reveal the effects of non-native species on the ecological structures and functions of a community.",
+        "Studies of succession can indicate threshold conditions for the 'invasion window'.",
         "Non-native invasion can divert succession by out-competing existing species.",
         "Succession studies show that coevolved native species always outcompete invasive species."
       ],
@@ -2032,7 +2032,7 @@
         "703235-local-3",
         "703235-local-4"
       ],
-      "stem": "The following statements are about parental care and variance in reproductive success in a bird species.\n\nA. If females provide more parental care than males, the variance in male reproductive success is significantly greater than that of fema les.\nB. Where only males provide parental care, the variance in female reproductive success is significantly higher than that of males.\nC. In the case of biparental ca re, the variance in male reproductive success is significantly greater than that of females.\nD. In the case of biparental care, the variance in female reproductive success is significantly greater than that of males.\n\nSelect the option that identifies the combination of all correct statements.",
+      "stem": "The following statements are about parental care and variance in reproductive success in a bird species.\n\nA. If females provide more parental care than males, the variance in male reproductive success is significantly greater than that of females.\nB. Where only males provide parental care, the variance in female reproductive success is significantly higher than that of males.\nC. In the case of biparental care, the variance in male reproductive success is significantly greater than that of females.\nD. In the case of biparental care, the variance in female reproductive success is significantly greater than that of males.\n\nSelect the option that identifies the combination of all correct statements.",
       "optionText": [
         "A and B",
         "A and C",
@@ -2132,7 +2132,7 @@
         "703244-local-3",
         "703244-local-4"
       ],
-      "stem": "The magnetic field generated from an electromagnet is used in the transcranial magnetic stimulation (TMS) of the brain. The following statements suggest some features of TMS:\n\nA. The magnetic field generated in TMS induces an electrical field in the underlying brain area.\nB. The electrical field in the brain area alters the membrane potential of the neurons in that locality causing them to depolarize synchronously, which in turn, may change the probability of the firing of neurons.\nC. In cognitive neuroscience research, TMS may be used as a tool to induce a 'virtual lesion' in a selected region of the cerebral cortex.\nD. TMS is safe and non-invasive but the neuronal activity of the stimulated area is disrupted for a long period of time.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "stem": "The magnetic field generated from an electromagnet is used in the transcranial magnetic stimulation (TMS) of the brain. The following statements suggest some features of TMS:\n\nA. The magnetic field generated in TMS induces an electrical field in the underlying brain area.\nB. The electrical field in the brain area alters the membrane potential of the neurons in that locality causing them to depolarize synchronously, which in turn, may change the probability of the firing of neurons.\nC. In cognitive neuroscience research, TMS may be used as a tool to induce a 'virtuallesion' in a selected region of the cerebral cortex.\nD. TMS is safe and non-invasive but the neuronal activity of the stimulated area is disrupted for a long period of time.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, B and C",
         "B, C and D",
@@ -2192,7 +2192,7 @@
         "703192-local-3",
         "703192-local-4"
       ],
-      "stem": "A researcher placed plant cells in a hypertonic solution to cause the cells to shrink.\nThe following statements are made regarding the plasmolysed cells.\n\nA. Microtubules are lost in the plasmolysed ce lls.\nB. Protoplasts are retracted in the plasmolysed cells.\nC. Hechtian strands are lost during plasmolysis.\nD. Patches of plasma membrane remain affixed to the wall.\n\nWhich one of the follow ing options represents the combination of all correct statements?",
+      "stem": "A researcher placed plant cells in a hypertonic solution to cause the cells to shrink.\nThe following statements are made regarding the plasmolysed cells.\n\nA. Microtubules are lost in the plasmolysed cells.\nB. Protoplasts are retracted in the plasmolysed cells.\nC. Hechtian strands are lost during plasmolysis.\nD. Patches of plasma membrane remain affixed to the wall.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, B and C",
         "B and C only",
@@ -2232,7 +2232,7 @@
         "703208-local-3",
         "703208-local-4"
       ],
-      "stem": "Given below are some statements regarding growth hormone (GH) secretion in humans.\n\nA. Fasting increases GH secretion.\nB. REM sleep decreases GH secretion.\nC. Cortisol increases GH secretion.\nD. Hypoglycemia decreases GH secretion.\n\nWhich one of the options giiven below represents both correct statements?",
+      "stem": "Given below are some statements regarding growth hormone (GH) secretion in humans.\n\nA. Fasting increases GH secretion.\nB. REM sleep decreases GH secretion.\nC. Cortisol increases GH secretion.\nD. Hypoglycemia decreases GH secretion.\n\nWhich one of the options given below represents both correct statements?",
       "optionText": [
         "A and B",
         "B and C",
@@ -2292,7 +2292,7 @@
         "703189-local-3",
         "703189-local-4"
       ],
-      "stem": "The statements below are made about some animal pathogens that may evade innate and inflammatory responses by the following mechanisms:\n\nA. The flagellin of Proteobacteria has a mutation that prevents it from being recognized by Toll-like receptors (TLRs).\nB. The lipopolysaccharides of Helicobacter have mutations that prevent it from being recognized by TLRs.\nC. M. tuberculosis escapes from the phagosome to the cytosol, thereby avoiding degradation by lysosomal enzymes.\nD. Influenza virus produces Yop protein that inhibits inflammasome activity.\nE. S. typhi encodes a protein that binds Type I IFNs and prevents them from binding to the IFN receptor.\n\nWhich one of the follow ing options represents the combination of all correct statements?",
+      "stem": "The statements below are made about some animal pathogens that may evade innate and inflammatory responses by the following mechanisms:\n\nA. The flagellin of Proteobacteria has a mutation that prevents it from being recognized by Toll-like receptors (TLRs).\nB. The lipopolysaccharides of Helicobacter have mutations that prevent it from being recognized by TLRs.\nC. M. tuberculosis escapes from the phagosome to the cytosol, thereby avoiding degradation by lysosomal enzymes.\nD. Influenza virus produces Yop protein that inhibits inflammasome activity.\nE. S. typhi encodes a protein that binds Type I IFNs and prevents them from binding to the IFN receptor.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "B and C",
         "A and C",
@@ -2352,7 +2352,7 @@
         "703243-local-3",
         "703243-local-4"
       ],
-      "stem": "A researcher needs to identify if Protein A is localized in the ER in a human cell line. The cell has an RFP-tagged protein that marks the ER in this cell. Following are the proposed experiments.\nA. Express Protein A fused to GFP at the N-terminus in the cells, fol lowed by microscopy to check for colocalization w ith RFP.\nB. Express Protein A fused to GFP at the C-terminus in the cells, fol lowed by microscopy to check for colocalization w ith RFP.\nC. lmmunofluorescence staining of A, followed by microscopy to check for co localization with RFP.\nD. Isolating the ER by differential centrifugation and checking for co-purification of Protein A with RFP.\nWhich one of the following options represents experiments that would most likely identify localization of Protein A in the ER?",
+      "stem": "A researcher needs to identify if Protein A is localized in the ER in a human cell line. The cell has an RFP-tagged protein that marks the ER in this cell. Following are the proposed experiments.\nA. Express Protein A fused to GFP at the N-terminus in the cells, followed by microscopy to check for colocalization with RFP.\nB. Express Protein A fused to GFP at the C-terminus in the cells, followed by microscopy to check for colocalization with RFP.\nC. Immunofluorescence staining of A, followed by microscopy to check for colocalization with RFP.\nD. Isolating the ER by differential centrifugation and checking for co-purification of Protein A with RFP.\nWhich one of the following options represents experiments that would most likely identify localization of Protein A in the ER?",
       "optionText": [
         "A and D",
         "B, C and D",
@@ -2372,7 +2372,7 @@
         "703211-local-3",
         "703211-local-4"
       ],
-      "stem": "Urine volume is increased in osmotic diuresis which may be experimentally produced by the intravenous administration of mannitol that is filtered in the glomerulus but not reabsorbed in the renal tubule. The following statements suggest some of the physiological mechanisms of osmotic diuresis.\n\nA. In the proximal tubule, water reabsorption falls due to presence of mannitol in tubular fluid and concentration of Na+ is decreased in this fluid.\nB. In the descending loop of Henle, reabsorption of water is increased as medullary hypertonicity is decreased in osmotic diuresis.\nC. In the thin ascending loop of Henle, reabsorption of Na+ is increased as the concentration gradient for Na+ is decreased.\nD. In the collecting duct, reabsorption of water is less because of decrease in osmotic gradient along the medullary pyramid in osmotic diuresis.\n\nWhich one of the following options represents the combination of al l correct statements?",
+      "stem": "Urine volume is increased in osmotic diuresis which may be experimentally produced by the intravenous administration of mannitol that is filtered in the glomerulus but not reabsorbed in the renal tubule. The following statements suggest some of the physiological mechanisms of osmotic diuresis.\n\nA. In the proximal tubule, water reabsorption falls due to presence of mannitol in tubular fluid and concentration of Na⁺ is decreased in this fluid.\nB. In the descending loop of Henle, reabsorption of water is increased as medullary hypertonicity is decreased in osmotic diuresis.\nC. In the thin ascending loop of Henle, reabsorption of Na⁺ is increased as the concentration gradient for Na⁺ is decreased.\nD. In the collecting duct, reabsorption of water is less because of decrease in osmotic gradient along the medullary pyramid in osmotic diuresis.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and B",
         "B and C",
@@ -2412,7 +2412,7 @@
         "703177-local-3",
         "703177-local-4"
       ],
-      "stem": "Protein X can be extracted from disrupted erythrocyte plasma membranes with high salt concentrations. Treatment of intact erythrocytes with protease followed by extraction led to intact protein X. Treatment of disrupted erythrocyte plasma membranes with protease followed by extraction led to fragmented protein X.\n\nThe following interpretations were made:\n\nA. Protein X is a peripheral membrane protein\nB. Protein X is an integral membrane protein\nC. Protein Xis on the extracellular matrix face of the plasma membrane\nD. Protein X is on the cytosolic face of the plasma membrane\n\nWhich one of the following options best represents the combination of all correct interpretations?",
+      "stem": "Protein X can be extracted from disrupted erythrocyte plasma membranes with high salt concentrations. Treatment of intact erythrocytes with protease followed by extraction led to intact protein X. Treatment of disrupted erythrocyte plasma membranes with protease followed by extraction led to fragmented protein X.\n\nThe following interpretations were made:\n\nA. Protein X is a peripheral membrane protein\nB. Protein X is an integral membrane protein\nC. Protein X is on the extracellular matrix face of the plasma membrane\nD. Protein X is on the cytosolic face of the plasma membrane\n\nWhich one of the following options best represents the combination of all correct interpretations?",
       "optionText": [
         "A and C",
         "A and D",
@@ -2432,7 +2432,7 @@
         "703210-local-3",
         "703210-local-4"
       ],
-      "stem": "The muscle spindles are the stretch receptors that initiate stretch reflex in skeletal muscles. The following statements are proposed to describe the structural and functional characteristics of the different components of a muscle spindle.\n\nA. The specialized intrafusal fibers in muscle spindles have non-contractile polar ends and a contracti le centre.\nB. The intrafusal fibers do not contribute to the overall contracti le force of the muscle.\nC. The primary sensory ending in a muscle spindle is formed by group la afferent fibers.\nD. The axons of a-motor neurons having a diameter of 12-20 µm innervate the muscle spindles as the motor nerve.\n\nWhich one of the following options represents the combination of correct statements?",
+      "stem": "The muscle spindles are the stretch receptors that initiate stretch reflex in skeletal muscles. The following statements are proposed to describe the structural and functional characteristics of the different components of a muscle spindle.\n\nA. The specialized intrafusal fibers in muscle spindles have non-contractile polar ends and a contractile centre.\nB. The intrafusal fibers do not contribute to the overall contractile force of the muscle.\nC. The primary sensory ending in a muscle spindle is formed by group Ia afferent fibers.\nD. The axons of α-motor neurons having a diameter of 12-20 µm innervate the muscle spindles as the motor nerve.\n\nWhich one of the following options represents the combination of correct statements?",
       "optionText": [
         "A and B",
         "B and C",
@@ -2472,7 +2472,7 @@
         "703205-local-3",
         "703205-local-4"
       ],
-      "stem": "A researcher simultaneously inhibited the activities of Triose-Phosphate Translocator (TPT) and Xylulose 5-Phosphate Translocator (XPT) in a plant and made the following assumptions:\n\nA. Triose phosphate will be accumulated more in the chloroplast.\nB. Triose phosphate will be accumulated more in the cytosol.\nC. Xylulose 5-phosphate will be accumulated more in the ch loroplast.\nD. Xylulose 5-phosphate will be accumulated more in the cytosol.\n\nWhich one of the following combinations of the above assumptions is correct?",
+      "stem": "A researcher simultaneously inhibited the activities of Triose-Phosphate Translocator (TPT) and Xylulose 5-Phosphate Translocator (XPT) in a plant and made the following assumptions:\n\nA. Triose phosphate will be accumulated more in the chloroplast.\nB. Triose phosphate will be accumulated more in the cytosol.\nC. Xylulose 5-phosphate will be accumulated more in the chloroplast.\nD. Xylulose 5-phosphate will be accumulated more in the cytosol.\n\nWhich one of the following combinations of the above assumptions is correct?",
       "optionText": [
         "A and C",
         "A and D",
@@ -2492,7 +2492,7 @@
         "703203-local-3",
         "703203-local-4"
       ],
-      "stem": "Fol lowing statements are made regarding methyl erythritol phosphate (MEP) and mevalonate pathways for plant terpenoid biosynthesis.\n\nA. The MEP pathway occurs in plastids whereas mevalonate pathway occurs in cytosol.\nB. The mevalonate pathway suppIles most of the C5 units of terpenoids for the biosynthesis of monoterpenes and diterpenes.\nC. The MEP pathway suppIles most of the Cs units of terpenoids for the biosynthesis of sesquiterpenes.\nD. Certain genes of the plant MEP pathw ay are beIleved to have been acquiired from the cyanobacterial symbiont.\n\nWhich one of the following options represents a combination of all correct statements?",
+      "stem": "Following statements are made regarding methyl erythritol phosphate (MEP) and mevalonate pathways for plant terpenoid biosynthesis.\n\nA. The MEP pathway occurs in plastids whereas mevalonate pathway occurs in cytosol.\nB. The mevalonate pathway supplies most of the C₅ units of terpenoids for the biosynthesis of monoterpenes and diterpenes.\nC. The MEP pathway supplies most of the C₅ units of terpenoids for the biosynthesis of sesquiterpenes.\nD. Certain genes of the plant MEP pathway are believed to have been acquired from the cyanobacterial symbiont.\n\nWhich one of the following options represents a combination of all correct statements?",
       "optionText": [
         "A, B and C",
         "B, C and D",
@@ -2515,7 +2515,7 @@
       "stem": "A student studying tree species diversity uses a large number of sampling quadrats (each of 1-hectare area) to cover >50% of the area of a 200-hectare tropical forest patch. Consider the statements in the options below:\n\nA. Species numbers increase with sampling area following a power-law relationship with exponent >0 and <1.\nB. The log of species numbers increases linearly with the log of the sampling area.\nC. Species numbers increase with sampling area following a power-law relationship with exponent >1.\nD. Species numbers increase linearly with the log of the sampling area.\n\nWhich combination of the statements above describes the expected pattern?",
       "optionText": [
         "A and B",
-        "Conly",
+        "C only",
         "B and C",
         "A and D"
       ],
@@ -2532,7 +2532,7 @@
         "703239-local-3",
         "703239-local-4"
       ],
-      "stem": "The following statements describe a few basic features of the interferometric reflectance imaging sensor used as a biosensing platform:\n\nA. This biosensing platform is capable of high-throughput multiplexing of protein-protein, protein-DNA and DNA-DNA interactions.\nB. The sensing surface is prepared by robotic spotting of biological probes that are immobiliized on functionalised Si/Si02 substrate.\nC. As biomass accumu lates on the substrate surface, a change in the interferometric signature occurs and the change can be correlated to a quantifiable mass.\nD. Using th is technique, picometer changes in biomass may be detected.\n\nWhich one of the following options represents the combination of al l correct statements?",
+      "stem": "The following statements describe a few basic features of the interferometric reflectance imaging sensor used as a biosensing platform:\n\nA. This biosensing platform is capable of high-throughput multiplexing of protein-protein, protein-DNA and DNA-DNA interactions.\nB. The sensing surface is prepared by robotic spotting of biological probes that are immobilized on functionalised Si/SiO₂ substrate.\nC. As biomass accumulates on the substrate surface, a change in the interferometric signature occurs and the change can be correlated to a quantifiable mass.\nD. Using this technique, picometer changes in biomass may be detected.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, B and C",
         "B, C and D",
@@ -2572,7 +2572,7 @@
         "703185-local-3",
         "703185-local-4"
       ],
-      "stem": "The following statements were made regarding the roles of histone modifications in transcriptional regu lation.\nA. Acetylation of histones is generally associated with transcriptional repression by making the chromatin more compact.\nB. Methylation of histones can either activate or repress transcription depending on the specific residue modified.\nC. Phosphorylation of histones occurs in response to DNA damage and can influence gene expression.\nD. Histone modifications influence the recruitment of RNA polymerase complex but not transcription factors.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "stem": "The following statements were made regarding the roles of histone modifications in transcriptional regulation.\nA. Acetylation of histones is generally associated with transcriptional repression by making the chromatin more compact.\nB. Methylation of histones can either activate or repress transcription depending on the specific residue modified.\nC. Phosphorylation of histones occurs in response to DNA damage and can influence gene expression.\nD. Histone modifications influence the recruitment of RNA polymerase complex but not transcription factors.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and D only",
         "B and C only",
@@ -2592,11 +2592,11 @@
         "703224-local-3",
         "703224-local-4"
       ],
-      "stem": "The evolution of algal lineages is closely linked to endosymbiotic events. Which of the fol liowing statements best explains the origin and diversification of plastids in different algal groups?",
+      "stem": "The evolution of algallineages is closely linked to endosymbiotic events. Which of the following statements best explains the origin and diversification of plastids in different algal groups?",
       "optionText": [
-        "Primary plastids originated from a eukaryotic host cell engulfing a red algal ancestor, followed by secondary endosymbiosis leading to the diversification of green and brown algal lineages.",
-        "Primary plastids evolved through the engulfment of a cyanobacterium by a eukaryotic host, while secondary and tertiary endosymbiosis invollving red and green aligae gave rise to plastids in diverse algal lineages such as diatoms and dinoflagellates.",
-        "All algal lineages acquired plastids through multiple independent primary endosymbiosis events, with cyanobacteria being engulfed by both red and green algal ancestors.",
+        "Primary plastids originated from a eukaryotic host cell engulfing a red algal ancestor, followed by secondary endosymbiosis leading to the diversification of green and brown algallineages.",
+        "Primary plastids evolved through the engulfment of a cyanobacterium by a eukaryotic host, while secondary and tertiary endosymbiosis involving red and green algae gave rise to plastids in diverse algallineages such as diatoms and dinoflagellates.",
+        "All algallineages acquired plastids through multiple independent primary endosymbiosis events, with cyanobacteria being engulfed by both red and green algal ancestors.",
         "Secondary endosymbiosis was responsible for the origin of primary plastids in green algae, while tertiary endosymbiosis involving diatoms led to the evolution of plastids in red algae."
       ],
       "printedFinalKey": "2"
@@ -2632,7 +2632,7 @@
         "703222-local-3",
         "703222-local-4"
       ],
-      "stem": "The statements given below describe an angiosperm flower.\n\nA. A flower develops in the axils of bracts like axillary shoots.\nB. The floral pedicel is the elongated node and the axis is condensed, like in a shoot.\nC. Floral parts like calyx, corolla, androecium and gynoecium are modified leaves.\nD. Floral buds may sometimes get modified into vegetative buds or bulbi ls.\n\nSelect the option w ith all correct statements that support the idea that a flower is a modified shoot.",
+      "stem": "The statements given below describe an angiosperm flower.\n\nA. A flower develops in the axils of bracts like axillary shoots.\nB. The floral pedicel is the elongated node and the axis is condensed, like in a shoot.\nC. Floral parts like calyx, corolla, androecium and gynoecium are modified leaves.\nD. Floral buds may sometimes get modified into vegetative buds or bulbils.\n\nSelect the option with all correct statements that support the idea that a flower is a modified shoot.",
       "optionText": [
         "A, B and C",
         "A, B and D",
@@ -2672,7 +2672,7 @@
         "703190-local-3",
         "703190-local-4"
       ],
-      "stem": "The insulin receptor is a receptor tyrosine kinase that engages the PI3 kinase pathway to regulate a FOXO transcription factor. A student uses qRT-PCR to determine the expression of a direct FOXO target gene (GeneX} in a mammalian cell line under different cond itions and makes the following observations.\n\nA. Treating the cells with a PTEN inhibitor increases GeneX expression.\nB. A cell line with an AKT (S308A) mutation has increased GeneX expression.\nC. Change in GeneX expression due to a ligand-binding defective insulin receptor is partly reversed by a PTEN inhibitor.\nD. Phosphorylation of FOXO by PDK1 creates a phosphoserine binding site for 14-3-3 protein, reducing GeneX expression.\n\nWhich one of the following options represents all correct statements?",
+      "stem": "The insulin receptor is a receptor tyrosine kinase that engages the PI3 kinase pathway to regulate a FOXO transcription factor. A student uses qRT-PCR to determine the expression of a direct FOXO target gene (GeneX) in a mammalian cell line under different conditions and makes the following observations.\n\nA. Treating the cells with a PTEN inhibitor increases GeneX expression.\nB. A cell line with an AKT (S308A) mutation has increased GeneX expression.\nC. Change in GeneX expression due to a ligand-binding defective insulin receptor is partly reversed by a PTEN inhibitor.\nD. Phosphorylation of FOXO by PDK1 creates a phosphoserine binding site for 14-3-3 protein, reducing GeneX expression.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "A, B and C",
         "A and C only",
@@ -2712,12 +2712,12 @@
         "703178-local-3",
         "703178-local-4"
       ],
-      "stem": "Spindle assembly in animal cells requires nuclear envelope breakdown (NEBO). NEBO is a multistep process, which begins when Cdk1 /cyclinB phosphorylates multiple components of the nuclear envelope. Given below are some components that are directly phosphorylated by Cdk1 /cyclinB:\n\nA. Nuclear Pore Complexes\nB. Nuclear lamina\nC. Greatwall kinase O. Histone H3\n\nChoose the option with correct Cdk1 /cyclinB substrate/s that are directly associated with NEBO.",
+      "stem": "Spindle assembly in animal cells requires nuclear envelope breakdown (NEBD). NEBD is a multistep process, which begins when Cdk1 /cyclinB phosphorylates multiple components of the nuclear envelope. Given below are some components that are directly phosphorylated by Cdk1 /cyclinB:\n\nA. Nuclear Pore Complexes\nB. Nuclear lamina\nC. Greatwall kinase\nD. Histone H3\n\nChoose the option with correct Cdk1 /cyclinB substrate/s that are directly associated with NEBD.",
       "optionText": [
         "B only",
-        "A, B and 0",
+        "A, B and D",
         "A and B only",
-        "B, C and 0"
+        "B, C and D"
       ],
       "printedFinalKey": "3"
     },
@@ -2737,7 +2737,7 @@
         "As q increases, the index puts increasing weight on the most common species in the assemblage, with the contribution of rare species gradually reducing in the summation.",
         "As q increases, the index puts increasing weight on the rare species in the assemblage, with the contribution of common species gradually reducing in the summation.",
         "As q increases, the diversity index decreases, unless all species are equally abundant.",
-        "Once q ~ 5, Hill numbers rapidly converge to the inverse of the relative abundance of the most common species."
+        "Once q ≥ 5, Hill numbers rapidly converge to the inverse of the relative abundance of the most common species."
       ],
       "printedFinalKey": "2"
     },
@@ -2752,7 +2752,7 @@
         "703207-local-3",
         "703207-local-4"
       ],
-      "stem": "The following statements are made about hematopoiesis in humans.\n\nA. Bone marrow stem cells are not the source of osteoclast and mast cells.\nB. Normally, three fourths of the cells in the marrow cavities mature to white blood cells and one fourth to red blood cells.\nC. In adults, blood cells are not actively produced in the marrow cavities of alil the bones.\nD. Hematopoietic stem cells are derived from committed cells.\n\nWhich one of the following options represents all correct statements?",
+      "stem": "The following statements are made about hematopoiesis in humans.\n\nA. Bone marrow stem cells are not the source of osteoclast and mast cells.\nB. Normally, three fourths of the cells in the marrow cavities mature to white blood cells and one fourth to red blood cells.\nC. In adults, blood cells are not actively produced in the marrow cavities of all the bones.\nD. Hematopoietic stem cells are derived from committed cells.\n\nWhich one of the following options represents all correct statements?",
       "optionText": [
         "A and B",
         "B and C",
@@ -2772,7 +2772,7 @@
         "703188-local-3",
         "703188-local-4"
       ],
-      "stem": "Cells have both reversible and non-reversible post-translational modifications. The following statements were made regarding the reversibility of post-translational modifications.\n\nA. Ubiquitination of proteins is reversible, but AD P-ribosylation of DNA is irreversible.\nB. Ubiquitination of proteins is reversible, but myristoylation of proteins is irreversible.\nC. Ubiq uitin ation of proteins is irreversi bl e, but ADP-ribosylation of DNA is reversible.\nD. Both ADP-ribosylation of DNA and prenylatiion of proteins are reversible.\nE. Both prenylation and myristoylation of proteins are irreversible.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "stem": "Cells have both reversible and non-reversible post-translational modifications. The following statements were made regarding the reversibility of post-translational modifications.\n\nA. Ubiquitination of proteins is reversible, but ADP-ribosylation of DNA is irreversible.\nB. Ubiquitination of proteins is reversible, but myristoylation of proteins is irreversible.\nC. Ubiquitination of proteins is irreversible, but ADP-ribosylation of DNA is reversible.\nD. Both ADP-ribosylation of DNA and prenylation of proteins are reversible.\nE. Both prenylation and myristoylation of proteins are irreversible.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A and B",
         "A, D and E",
@@ -2792,7 +2792,7 @@
         "703201-local-3",
         "703201-local-4"
       ],
-      "stem": "RuBisCO enzyme catalyzes carboxylation or oxygenation of RuBP in five steps. Following are certain statements regarding the catalysis carried out by RuBisCO:\n\nA. The first step of catalysis is enolization of RuBP.\nB. The carbon-carbon bond between C3 and C4 of RuBP is cleaved.\nC. Carboxylase activity produces only one molecule of 3-phosphog lycerate.\nD. Oxygenase activity produces one molecule of 3-phosphog lycerate and one molecule of 2-phosphoglycolate.\n\nWhich one of the following options represents the combination of all correct statements?",
+      "stem": "RuBisCO enzyme catalyzes carboxylation or oxygenation of RuBP in five steps. Following are certain statements regarding the catalysis carried out by RuBisCO:\n\nA. The first step of catalysis is enolization of RuBP.\nB. The carbon-carbon bond between C3 and C4 of RuBP is cleaved.\nC. Carboxylase activity produces only one molecule of 3-phosphoglycerate.\nD. Oxygenase activity produces one molecule of 3-phosphoglycerate and one molecule of 2-phosphoglycolate.\n\nWhich one of the following options represents the combination of all correct statements?",
       "optionText": [
         "A, B and D",
         "B, C and D",
@@ -2832,7 +2832,7 @@
         "703200-local-3",
         "703200-local-4"
       ],
-      "stem": "Embryos of a species display conditional specification at 16-cell stage, and gastrulation begins at a later stage. In the 16-celll embryo, the prospective fate of vegetal blastomere is endoderm, while that of animal pole blastomere is ectoderm. In a 16-cell stage, a vegetal pole blastomere was grafted to the animal pole.\n\nWhich one of the following outcomes is true for the grafted cell?",
+      "stem": "Embryos of a species display conditional specification at 16-cell stage, and gastrulation begins at a later stage. In the 16-cell embryo, the prospective fate of vegetal blastomere is endoderm, while that of animal pole blastomere is ectoderm. In a 16-cell stage, a vegetal pole blastomere was grafted to the animal pole.\n\nWhich one of the following outcomes is true for the grafted cell?",
       "optionText": [
         "It organizes the surrounding tissue to generate a secondary body axis.",
         "It completely disrupts development.",
@@ -2901,5 +2901,6 @@
       ],
       "printedFinalKey": "1"
     }
-  }
+  },
+  "editorialNote": "All 145 source question images inspected in contact sheets, targeted manual transcription of Part A, diagrams, mathematical questions and matching tables. Text of remaining questions recovered from source PDF and cleaned; no independent second manual audit of every character. Source prints question IDs and numbered choices but no original option IDs: internal stable identifiers use original question ID plus choice number."
 }
