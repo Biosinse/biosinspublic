@@ -18,51 +18,6 @@
   "C9": [],
   "D1": [
     [
-      2986,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      2988,
-      "ambiguous OCR (parenthesis)"
-    ],
-    [
-      2989,
-      "ambiguous OCR (multiple tokens merged)",
-      "Check trailing number in context"
-    ],
-    [
-      2991,
-      "ambiguous OCR (parenthesis)"
-    ],
-    [
-      2992,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      2993,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      2994,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      2995,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      2998,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
-      2999,
-      "ambiguous OCR (parenthesis)"
-    ],
-    [
-      3000,
-      "ambiguous OCR (two tokens merged)"
-    ],
-    [
       3276,
       "header fragment"
     ],
