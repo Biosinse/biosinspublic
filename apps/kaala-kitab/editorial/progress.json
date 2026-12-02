@@ -2229,7 +2229,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "b131c900cfed40ec64a7b5cb89b51a2e665c4107"
+      "contentCommit": "dfa2612e7dad897d4ecd04100ac03051b0eb0f0f"
     },
     {
       "id": "F-xvi-0101-0173",
@@ -2237,7 +2237,7 @@
       "to": 173,
       "status": "partial",
       "completed": 30,
-      "contentCommit": null
+      "contentCommit": "dfa2612e7dad897d4ecd04100ac03051b0eb0f0f"
     },
     {
       "id": "G-0001-0100",
