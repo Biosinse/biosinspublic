@@ -29,16 +29,16 @@ const sources = {
  E:['https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow','OpenStax: microbial growth']
 };
 const localA1 = {
- 0:['01','Cross-sections of a eukaryotic cell and a representative bacterium, contrasting the nucleus with the nucleoid.'],
+ 0:{src:'/assets/csir/unit02/original/cell-organization-biosins.svg',caption:'Compare the unenclosed nucleoid in a representative bacterium with DNA enclosed by a nuclear envelope in an animal cell. Both contain ribosomes. The illustration is not to scale.',width:1000,height:598,blended:true},
  1:['02','Side-by-side Gram-positive and Gram-negative envelopes showing the locations of their membranes and cell-wall layers.'],
  2:['03','Five representative cellular coverings: bacterial, archaeal, fungal, plant and animal.'],
  5:['06','Cross-sections comparing an LPS outer membrane, a teichoic-acid wall and a mycolic-acid-rich envelope.'],
  6:['07','Capsule, diffuse slime layer, S-layer and a mature surface-associated biofilm.']
 };
-function originalFigure({src,caption,width,height,underlay=false}){
+function originalFigure({src,caption,width,height,underlay=false,blended=false}){
  const sizes=Number.isInteger(width)&&Number.isInteger(height)?' width="'+width+'" height="'+height+'"':'';
  const brand=underlay?'<span class="hy-brand-underlay" aria-hidden="true">'+logo().replace(/<a class="brand"[^>]*>/,'<span class="brand">').replace('</a>','</span>')+'</span>':'';
- return '<figure class="hy-science-figure hy-original-figure"><div class="hy-figure-media">'+brand+'<img src="'+escape(src)+'" alt="'+escape(caption)+'"'+sizes+' loading="lazy" decoding="async"></div><figcaption><p>'+escape(caption)+'</p></figcaption></figure>';
+ return '<figure class="hy-science-figure hy-original-figure'+(blended?' hy-blended-plate':'')+'"><a class="hy-figure-media hy-enlarge-figure" href="'+escape(src)+'" target="_blank" rel="noopener" aria-label="Enlarge diagram (opens in a new tab)">'+brand+'<img src="'+escape(src)+'" alt="'+escape(caption)+'"'+sizes+' loading="lazy" decoding="async"><span class="hy-enlarge-label" aria-hidden="true">Tap to enlarge <span aria-hidden="true">↗︎</span></span></a><figcaption><p>'+escape(caption)+'</p></figcaption></figure>';
 }
 const anchor=(url,label)=>'<a href="'+escape(url)+'">'+escape(label)+'</a>';
 function scientificFigure(figure,local){
@@ -52,7 +52,7 @@ function scientificFigure(figure,local){
 }
 function tableFigures(t,code,i){
  const item=code==='A1'?localA1[i]:null;
- const original=item?originalFigure({src:'/assets/csir/unit02/a1/table-'+item[0]+'.webp',caption:item[1]}):t.originalFigure?originalFigure(t.originalFigure):'';
+ const original=item?.src?originalFigure(item):item?originalFigure({src:'/assets/csir/unit02/a1/table-'+item[0]+'.webp',caption:item[1]}):t.originalFigure?originalFigure(t.originalFigure):'';
  const books=t.publishedFigures||t.figures||(t.figure?[t.figure]:[]);
  const all=(code==='A1'&&t.figure&&(t.title.startsWith('Capsules,')||t.title.startsWith('Protoplasts,')))?[t.figure,...books]:books;
  const attributed=all.map((f,j)=>scientificFigure(f,j===0?unit02ReferenceCache[code.toLowerCase()+'-'+(i+1)]:null)).join('');

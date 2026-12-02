@@ -2,13 +2,6 @@
 export const cellWallTables = [
   {
     "title": "Prokaryotic versus eukaryotic organization",
-    "figure": [
-      "Celltypes.svg",
-      "Science Primer (NCBI); vectorized by Mortadelo2005",
-      "public domain",
-      "https://creativecommons.org/publicdomain/mark/1.0/",
-      "Compare the nucleoid with the membrane-enclosed nucleus; note the extra compartments in the eukaryote."
-    ],
     "headers": [
       "Feature",
       "Bacteria and archaea",
@@ -18,77 +11,73 @@ export const cellWallTables = [
     "rows": [
       [
         "Genome location",
-        "Nucleoid, no nuclear envelope",
-        "Nucleus with double envelope and pores",
-        "Nucleoid is organized, not naked unstructured DNA."
+        "Chromosomal DNA occupies a nucleoid, a region with no surrounding membrane.",
+        "Most genomic DNA is enclosed in a nucleus with a double envelope and nuclear pores.",
+        "A nucleoid is organized DNA, not a nucleus or a separate membrane-bound compartment."
       ],
       [
         "Chromosomes",
-        "Usually circular; multiple or linear chromosomes exist",
-        "Typically multiple linear nuclear chromosomes",
-        "Circularity alone does not diagnose a prokaryote."
+        "Many species have one circular chromosome, but some have several chromosomes or linear ones.",
+        "The nuclear genome usually contains multiple linear chromosomes.",
+        "Circular DNA alone is not diagnostic: some bacteria have linear chromosomes, and many organelles have circular DNA."
       ],
       [
         "Cytosolic ribosomes",
-        "70S (30S + 50S)",
-        "80S (40S + 60S)",
-        "Svedberg coefficients are not additive arithmetic quantities."
+        "70S ribosomes contain 30S and 50S subunits.",
+        "80S cytosolic ribosomes contain 40S and 60S subunits.",
+        "S values describe sedimentation behavior and do not add arithmetically. Organellar ribosomes are not the same as cytosolic 80S particles."
       ],
       [
-        "Compartmentation",
-        "No nucleus; some have specialized internal membranes or compartments",
-        "ER, Golgi, mitochondria and other organelles",
-        "Prokaryotes are not universally devoid of internal membranes."
+        "Compartments",
+        "There is no nucleus, but some lineages contain specialized internal membranes or compartments.",
+        "Organelles such as the ER and Golgi separate distinct functions into membrane-bound compartments.",
+        "“No membrane-bound nucleus” is more reliable than “no internal membranes.”"
       ],
       [
-        "Transcription / translation",
-        "Often coupled in bacteria",
-        "Nuclear transcription; cytosolic translation",
-        "Organellar gene expression is a separate case."
+        "Gene expression",
+        "In bacteria, ribosomes can begin translating an mRNA while it is still being transcribed.",
+        "Nuclear transcripts are processed and exported before cytosolic translation.",
+        "The nuclear envelope separates these steps in the usual eukaryotic nuclear pathway."
       ],
       [
         "Energy conversion",
-        "Plasma membrane or specialized internal membranes",
-        "Mitochondria; chloroplasts in photosynthetic lineages",
-        "No mitochondria does not mean no respiratory electron transport."
+        "When present, respiratory electron transport occurs at the cell membrane or at specialized internal membranes.",
+        "Mitochondria support respiration; chloroplast thylakoids carry out light-driven electron transport.",
+        "Respiratory electron transport does not require a mitochondrion in every cell."
       ],
       [
-        "Cell wall",
-        "Bacterial peptidoglycan common; archaea lack true peptidoglycan",
-        "Plant cellulose; fungal chitin/glucans; animals lack a wall",
-        "Mycoplasma is a wall-less bacterium."
+        "Cell covering",
+        "Most bacteria have peptidoglycan. Archaea lack true peptidoglycan and often have an S-layer.",
+        "Plant walls contain cellulose; fungal walls contain chitin and glucans. Animal cells lack a wall.",
+        "A wall does not identify a prokaryote, and some bacteria, such as Mycoplasma, lack one."
       ],
       [
         "Cell division",
-        "Fission common; archaeal systems vary",
-        "Mitosis; meiosis in sexual cycles",
-        "FtsZ is homologous to tubulin; MreB to actin."
+        "Many bacteria divide by binary fission using FtsZ. Archaeal division machinery varies by lineage.",
+        "Mitosis distributes nuclear chromosomes; meiosis reduces chromosome number in sexual life cycles.",
+        "FtsZ is related to tubulin but does not form a eukaryotic mitotic spindle."
       ],
       [
         "Typical size",
-        "Often ~0.5–5 µm",
-        "Often ~10–100 µm",
-        "Size ranges overlap; giant bacteria and tiny eukaryotes exist."
+        "Many prokaryotic cells are a few micrometres across or smaller.",
+        "Many eukaryotic cells are tens of micrometres across.",
+        "Size ranges overlap. Use cellular structure, not a size cutoff, to classify a cell."
       ]
     ],
-    "takeaway": "A nucleus, not a size threshold or cell wall, is the defining contrast. Archaeal information processing often resembles eukaryotic systems.",
-    "publishedFigures": [
-      {
-        "file": "Prokaryote cell.svg",
-        "author": "Ali Zifan",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "caption": "Bacterial cell architecture: nucleoid, ribosomes and cell envelope. This is a representative bacterium, not an archaeal cell.",
-        "source": "https://commons.wikimedia.org/wiki/File:Prokaryote_cell.svg"
-      },
-      {
-        "file": "Animal cell NIH.jpg",
-        "author": "National Institutes of Health (NIH)",
-        "license": "Public domain (US)",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "caption": "Animal cell cross-section: compare the nucleus and membrane-bound organelles with the bacterial cell.",
-        "source": "https://commons.wikimedia.org/wiki/File:Animal_cell_NIH.jpg"
-      }
+    "takeaway": "Identify what surrounds the DNA first. Then use ribosomes, gene expression and energy conversion to rule out tempting but unreliable shortcuts.",
+    "reading": [
+      [
+        "Prokaryotic cells: structure and nucleoid",
+        "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells"
+      ],
+      [
+        "Eukaryotic cells: organelles and compartmentation",
+        "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      ],
+      [
+        "Bacteria and archaea: cell coverings",
+        "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      ]
     ]
   },
   {
