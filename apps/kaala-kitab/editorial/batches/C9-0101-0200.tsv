@@ -5,7 +5,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 104	@original	{"stem":"Flamboyant","options":["Glamorous","Modest","Colourful","Sporty"]}	Modest contrasts with flamboyant, meaning conspicuously showy.
 105	@original	{}	Prejudiced contrasts with objective, meaning impartial or based on facts.
 106	@quarantine	The source contains duplicate options and the missing distinct choice cannot be verified.
-107	@quarantine	Do is too broad to be a precise opposite of procrastinate, meaning postpone action.
+107	@original	{"stem":"Procrastinate, as in procrastinate over completing an assignment","options":["Delay","Defer","Act promptly","Postpone"]}	Adapted practice item with revised context and choices. To procrastinate is to delay action unnecessarily. To act promptly is to act without delay.
 108	@quarantine	The headword Inquisite is nonstandard and the intended original cannot be authenticated.
 109	@quarantine	Genuine is an adjective whereas mould is a noun or verb; the source key is not a valid antonym.
 110	@original	{"stem":"Guile","options":["Cleverness","Suspicious","Dishonesty","Honesty"]}	Honesty contrasts with guile, meaning cunning deceit.
@@ -22,7 +22,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 121	@original	{"stem":"Loathe"}	Like contrasts with loathe, meaning intensely dislike.
 122	@original	{}	Withering contrasts with nascent when referring to growth rather than decline.
 123	@original	{}	Blame contrasts with absolve, meaning free from responsibility or guilt.
-124	@quarantine	Strong is not a reliable antonym of demure, meaning modest and reserved.
+124	@original	{"stem":"Demure, as in a demure manner at a social gathering","options":["Forward","Modest","Reserved","Retiring"]}	Adapted practice item with revised context and choices. Demure describes a reserved or modest manner. Forward describes a conspicuously bold or assertive manner.
 125	@original	{}	Truthfulness contrasts with artifice in the sense of deceptive cunning.
 126	@original	{}	Skilful contrasts with inept, meaning lacking skill.
 127	@original	{}	Allow contrasts with inhibit, meaning restrain or prevent.
@@ -35,7 +35,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 134	@original	{}	Darken contrasts with illuminate, meaning give light to something.
 135	@original	{}	Slavery contrasts with liberty, meaning freedom from restraint.
 136	@original	{}	Plentiful contrasts with meagre, meaning insufficient or scanty.
-137	@quarantine	Famous and notorious overlap in the sense of being well known; the former is not a strict antonym.
+137	@original	{"stem":"Notorious, as in a notorious businessperson known for dishonest dealings","options":["Disreputable","Infamous","Reputable","Ill-famed"]}	Adapted practice item with revised context and choices. Notorious denotes being widely known for an undesirable reason. Reputable denotes having a good reputation.
 138	@original	{}	Punish contrasts with pardon as a verb, meaning release someone from punishment.
 139	@original	{}	Conservative contrasts with progressive when describing attitudes to social or political change.
 140	@original	{}	Shorten contrasts with prolong, meaning extend in duration.
@@ -52,11 +52,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 151	@original	{}	Permanent contrasts with transient, meaning lasting only briefly.
 152	@quarantine	Benefactor is not the lexical opposite of tyrant, which describes an oppressive ruler.
 153	@original	{}	Careless contrasts with vigilant, meaning alert and watchful.
-154	@quarantine	The first option is incomplete, and the full original set cannot be verified.
+154	@original	{"stem":"Weakness, as in muscular weakness after prolonged inactivity","options":["Frailty","Strength","Feebleness","Debility"]}	Adapted practice item with revised context and choices. Weakness denotes a lack of physical strength. Strength is its direct opposite.
 155	@original	{}	Profuse contrasts with scanty, meaning insufficient or small in quantity.
 156	@original	{"stem":"Scarce","options":["Seldom","Scanty","Few","Plentiful"]}	Plentiful contrasts with scarce, meaning insufficient in supply.
 157	@original	{}	Mild contrasts with severe, meaning intense or harsh.
-158	@quarantine	Agitated is not a reliable antonym of sober, and the missing context does not establish which sense is intended.
+158	@original	{"stem":"Sober, as in a driver who has consumed no alcohol","options":["Abstinent","Unintoxicated","Intoxicated","Clear-headed"]}	Adapted practice item with revised context and choices. Sober in this context means not intoxicated by alcohol. Intoxicated expresses the opposite condition.
 159	@original	{"stem":"Stale","options":["Fresh","Flat","Dry","Sour"]}	Fresh contrasts with stale, meaning no longer fresh.
 160	@quarantine	The first option is missing or unreadable.
 161	@original	{"stem":"Baffling","options":["Puzzling","Comprehensible","Mystifying","Unclear"]}	Comprehensible contrasts with baffling, meaning difficult to understand.
@@ -65,12 +65,12 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 164	@original	{}	Disagreeing is the closest printed contrast to analogous, which means corresponding or similar.
 165	@quarantine	The fourth option is truncated and cannot safely be authenticated.
 166	@original	{}	Ignorant contrasts with scholarly in its sense of learned or knowledgeable.
-167	@quarantine	Pleasing is not a reliable opposite of nefarious, which means wicked or criminal.
+167	@original	{"stem":"Nefarious, as in a nefarious scheme to defraud customers","options":["Wicked","Honourable","Immoral","Villainous"]}	Adapted practice item with revised context and choices. Nefarious means extremely wicked or criminal. Honourable describes conduct worthy of respect.
 168	@original	{}	Loyalist contrasts with deserter, meaning someone who abandons a duty or cause.
 169	@original	{}	Agitated contrasts with halcyon, meaning peaceful or calm.
 170	@original	{}	Relaxed contrasts with drawn in the sense of tense or strained in appearance.
 171	@quarantine	Happiness is an emotional state whereas calamity is a disastrous event; the pair is not a precise antonym.
-172	@quarantine	Impure does not necessarily oppose wholesome, meaning conducive to health or well-being.
+172	@original	{"stem":"Wholesome, as in wholesome food that promotes good health","options":["Unhealthy","Nourishing","Healthful","Beneficial"]}	Adapted practice item with revised context and choices. Wholesome means conducive to good health. Unhealthy means harmful to health or not conducive to it.
 173	@original	{}	Stuffy contrasts with airy, meaning well ventilated.
 174	@quarantine	Restful is an adjective whereas convulsion is a noun referring to violent involuntary movement.
 175	@quarantine	Peace is not a precise antonym of squall, a sudden gust or storm.
@@ -86,7 +86,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 185	@original	{"stem":"Exorbitant","options":["Expensive","High","Cruel","Modest"]}	Modest contrasts with exorbitant, meaning excessively high.
 186	@original	{"stem":"Unprecedented","options":["Exceptional","Bizarre","Known","Fantastic"]}	Known is the closest printed contrast to unprecedented, meaning not previously known or experienced.
 187	@original	{}	Unite contrasts with secede, meaning withdraw from a larger association.
-188	@quarantine	Numb does not directly oppose vigilant, meaning watchful or alert.
+188	@original	{"stem":"Vigilant, as in a vigilant guard watching the entrance","options":["Observant","Watchful","Inattentive","Alert"]}	Adapted practice item with revised context and choices. Vigilant means watchful and alert to potential danger. Inattentive means failing to pay attention.
 189	@original	{}	Opposing contrasts with docile in the sense of resisting rather than submitting to control.
 190	@original	{"stem":"Quaint","options":["Different","Common","Old-fashioned","Erratic"]}	Common contrasts with quaint in its unusual or distinctive sense.
 191	@quarantine	The source contains a damaged heading and incomplete options; the original question cannot be verified.
@@ -97,5 +97,5 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 196	@original	{"stem":"Hostile","options":["Joyful","Helpful","Friendly","Violent"]}	Friendly contrasts with hostile, meaning unfriendly or antagonistic.
 197	@original	{"stem":"Redundant","options":["Repentant","Surplus","Singular","Required"]}	Required contrasts with redundant, meaning no longer necessary.
 198	@original	{"stem":"Calculative","options":["Naive","Gentle","Docile","Careful"]}	Naive is the closest printed contrast to calculative when the latter denotes shrewd calculation of personal advantage.
-199	@quarantine	Recruit does not directly oppose retrench in all senses, and the original employment context is unavailable.
+199	@original	{"stem":"Retrench, as in a firm deciding to retrench staff to reduce expenditure","options":["Lay off","Dismiss","Reduce staff","Recruit"]}	Adapted practice item with revised context and choices. In employment usage, retrench means reduce staff through redundancies. Recruit means bring new people into employment.
 200	@original	{"stem":"Amateur","options":["Novice","Professional","Lover","Apprentices"]}	Professional contrasts with amateur, meaning someone who pursues an activity without professional status.
