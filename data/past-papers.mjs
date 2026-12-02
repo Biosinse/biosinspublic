@@ -1,4 +1,4 @@
-import {nativeFigures,optionFigures141} from './papers/csir-2026/native-figures.mjs';
+import {extractNativeFigures} from './papers/csir-2026/native-figures.mjs';
 import {editorialOptions,editorialNotes} from './papers/csir-2026/editorial-solutions.mjs';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -10,6 +10,7 @@ const imported=JSON.parse(bytes.toString('utf8'));
 const prefix='/assets/papers/csir-2026/';
 // Require complete native text and standalone figures for this paper.
 const nativeDraft=JSON.parse(readFileSync(new URL('native-transcription.json',base),'utf8'));
+const {nativeFigures,optionFigures141}=extractNativeFigures(imported);
 const nativeAssets=[];
 const nativeQuestions=imported.map(({n,id,part,options})=>{
  const q=nativeDraft[n];
@@ -17,8 +18,8 @@ const nativeQuestions=imported.map(({n,id,part,options})=>{
  const result={n,id,part,options,stem:q.stem,optionText:q.optionText};
  const figure=nativeFigures[n];
  const addAsset=(name,f)=>{
-  if(!f||!Number.isInteger(f.width)||f.width<1||!Number.isInteger(f.height)||f.height<1||!f.svg.startsWith('<svg ')||/<(?:image|script|foreignObject)\\b/i.test(f.svg))throw Error('Invalid standalone vector: '+name);
-  const path=prefix+name+'.svg';nativeAssets.push({path,bytes:Buffer.from(f.svg,'utf8')});return {image:path,width:f.width,height:f.height};
+  if(!f||!Number.isInteger(f.width)||f.width<1||!Number.isInteger(f.height)||f.height<1||!Buffer.isBuffer(f.bytes)||!f.bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))throw Error('Invalid standalone figure: '+name);
+  const path=prefix+name+'.png';nativeAssets.push({path,bytes:f.bytes});return {image:path,width:f.width,height:f.height};
  };
  if(Boolean(q.figureRequired)!==Boolean(figure))throw Error('Missing or unexpected standalone figure '+n);
  if(figure)Object.assign(result,addAsset('figure-'+n,figure),{figureAlt:q.figureAlt});
@@ -33,7 +34,7 @@ if(Object.keys(nativeDraft).length!==145||nativeQuestions.length!==145)throw Err
 export const csir2026NativeProgress=Object.freeze({completed:nativeQuestions.length,total:imported.length,figures:nativeAssets.length});
 export const csir2026={
  id:'csir-life-sciences-2026-june-shift-1',exam:'Joint CSIR–UGC NET',subject:'Life Sciences',year:2026,session:'June 2026',date:'17 July 2026',shift:'Shift 1 · 9 AM–12 PM',duration:180,maxMarks:200,
- source:'Original June 2026 response sheet supplied for BioSins; native transcription and standalone redrawn figures, candidate data excluded.',
+ source:'Original June 2026 response sheet supplied for BioSins; native transcription and standalone original figure crops, candidate data excluded.',
  keySource:'https://csirnet.nta.nic.in/candidate-activity-2026/',
  schemeSource:'https://csirhrdg.res.in/Home/Index/1/InPage/37/26',
  parts:[{id:'A',name:'General Aptitude',count:20,limit:15,positive:2,negative:0.5},{id:'B',name:'Life Sciences',count:50,limit:35,positive:2,negative:0.5},{id:'C',name:'Analytical Life Sciences',count:75,limit:25,positive:4,negative:1}],
