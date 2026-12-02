@@ -9,6 +9,11 @@ unit02Extended.A2[0].originalFigure={
  caption:'This membrane cutaway shows a fluid mosaic of lipids and individual proteins, with the carbohydrate group facing the extracellular side and cholesterol sitting between lipid tails. Sideways motion does not require a lipid to cross the bilayer. The historical inset shows the older continuous protein-coat proposal.',
  width:1000,height:775,blended:true
 };
+unit02Extended.A3[0].originalFigure={
+ src:'/assets/csir/unit02/original/membrane-protein-topology-biosins.svg',
+ caption:'The cutaways distinguish bilayer-spanning α-helical and β-barrel proteins from GPI, cytosolic-lipid and peripheral surface associations. The purple protein body remains on its labeled water-facing side when a distinct lipid tether attaches it to one leaflet.',
+ width:1000,height:760,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
