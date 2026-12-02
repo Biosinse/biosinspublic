@@ -1789,7 +1789,7 @@
       "to": 1300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "d3ef975b88e280c86d98b83f9189dfeab4cbb08c"
     },
     {
       "id": "D3-1301-1400",
