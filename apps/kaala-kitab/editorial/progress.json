@@ -1933,7 +1933,7 @@
       "to": 1000,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "d4362c414c5e4f0e6a55f47e235fc5da4b591fa5"
     },
     {
       "id": "E-1001-1077",
@@ -1941,7 +1941,7 @@
       "to": 1077,
       "status": "validated",
       "completed": 77,
-      "contentCommit": null
+      "contentCommit": "d4362c414c5e4f0e6a55f47e235fc5da4b591fa5"
     },
     {
       "id": "F-i-0001-0100",
