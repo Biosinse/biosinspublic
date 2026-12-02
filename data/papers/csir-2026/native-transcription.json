@@ -565,5 +565,464 @@
       "A, B, and C only",
       "A, B, and D only"
     ]
+  },
+  "69": {
+    "stem": "The frequency of affected individuals for a disease caused by a recessive mutation, in an isolated population is, 1/1100. Assuming Hardy Weinberg equilibrium, what is the frequency of individuals who are carrier of this disease in the same population?",
+    "optionText": [
+      "0.03",
+      "0.06",
+      "0.97",
+      "0.0009"
+    ]
+  },
+  "70": {
+    "stem": "The standard free energy change for the reaction:\nGlucose + Pi → Glucose-6-phosphate    ΔG = 15 kJ/mol\nAnd the standard free energy change for the reaction:\nATP → ADP + Pi    ΔG = −30.5 kJ/mol\nWhat is the free energy change for the following reaction?\nGlucose + ATP→ Glucose-6-phosphate + ADP",
+    "optionText": [
+      "−45.5 kJ/mol",
+      "−15.5 kJ/mol",
+      "15.5 kJ/mol",
+      "45.5 kJ/mol"
+    ]
+  },
+  "71": {
+    "stem": "The Shannon-Weiner diversity index (H') for four different forest types are 4.78, 2.71. 2.96, and 3.62. Arrange the Simpson's concentration of dominance (CD) values of 0.04, 0.72, 0.68, and 0.06 as per the H' values.",
+    "optionText": [
+      "4.78 - 0.04, 2.71 - 0.72, 2.96 - 0.68, 3.62 - 0.06",
+      "4.78 - 0.72, 2.71 - 0.04, 2.96 - 0.06, 3.62 - 0.68",
+      "4.78 - 0.04, 2.71 - 0.06, 2.96 - 0.68, 3.62 - 0.72",
+      "4.78 - 0.72, 2.71 - 0.68, 2.96 - 0.06, 3.62 - 0.04"
+    ]
+  },
+  "72": {
+    "stem": "Which of the following statement about vitamin D3 in INCORRECT?",
+    "optionText": [
+      "Cholecalciferol (Vitamin D3) is formed in the skin.",
+      "Cholecalciferol is converted to 1,25-hydroxycholecalciferol in the skin.",
+      "Calcium ion concentration controls the formation of 1,25-dihydroxycholecalciferol.",
+      "1,25-dihydrocholecalciferol is formed in the liver."
+    ]
+  },
+  "73": {
+    "stem": "Given below are two statements:\nStatement I: Ca²⁺ activates pyruvate dehydrogenase kinase.\nStatement II: Pyruvate dehydrogenase activity is unaffected by cAMP.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "74": {
+    "stem": "Rhodopsin, the photosensitive GPCR in rod cells comprises the protein linked to 11-cis retina. The presence of light induces:",
+    "optionText": [
+      "Isomerization of the 11-cis retinal moiety to all-trans retinal",
+      "Isomerization of trans retinal moiety to all-cis retinal",
+      "Polymerization of 11-cis retinal moiety and trans retinal",
+      "Breakdown of 11-cis retinal moiety to small components which further couples with GPCR"
+    ]
+  },
+  "75": {
+    "stem": "Given below are two statements:\nStatement I: In metazoans, cyclin D in G1 phase binds to CDK4 and CDK6, but do not show a strong stage-dependent fluctuation.\nStatement II: Cyclin E in metazoans is a S/G2 cyclin, which binds to CDK2 to trigger S/G2 transition.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true but Statement II is false",
+      "Statement I is false but Statement II is true"
+    ]
+  },
+  "76": {
+    "stem": "How will the photosynthesis be affected, if the atmospheric CO₂ concentration is doubled and temperature remains the same?",
+    "optionText": [
+      "Photorespiration increases.",
+      "Decrease in carboxylation by RubisCo.",
+      "Calvin Cycle stops.",
+      "Increased carbon fixation by RubisCo."
+    ]
+  },
+  "77": {
+    "stem": "Which of the following transcription factor is involved in the functioning of phytochrome receptors in plants?",
+    "optionText": [
+      "PIF",
+      "WRKY",
+      "SEUSS",
+      "STM"
+    ]
+  },
+  "78": {
+    "stem": "An E.coli seqA⁻ strain was constructed by an investigator. To make the E.coli seqA⁻ lacZ⁺ strain, the lacZ gene can be transferred by:",
+    "optionText": [
+      "Generalized transduction mediated via P1 phage",
+      "Generalized transduction mediated via λ phage",
+      "Specialized transduction mediated via P1 phage",
+      "Specialized transduction mediated via P22 phage"
+    ]
+  },
+  "79": {
+    "stem": "Which of the following statement is INCORRECT about classical MHC genes?",
+    "optionText": [
+      "MHC Class I genes encode proteins that present cytosolic peptide antigens to CD8⁺ T cells.",
+      "Proteins encoded by MHC Class III genes do not play a direct role in presenting antigen to T cells.",
+      "Glycoproteins encoded by MHC Class II genes primarily present exogenous peptide antigen to CD4⁺ T cells.",
+      "MHC Class III gene products are predominantly expressed on macrophages, dendritic cells, and B cells."
+    ]
+  },
+  "80": {
+    "stem": "A typical NGS-based exome sequence experiment aims to achieve 100X coverage for a eukaryotic genome of 50 Mb. What is the minimum amount of sequence data needed to achieve this goal?",
+    "optionText": [
+      "500 Mb",
+      "5 Gb",
+      "50 Gb",
+      "500 Gb"
+    ]
+  },
+  "81": {
+    "stem": "Aspartate transcarbamoylase catalyzes the reaction between carbamoyl phosphate and aspartate to form N-carbamoyl aspartate. Following plot represents the rate of reaction vs increasing concentration of aspartate. ATP and CTP are the allosteric effectors of the enzyme. Identify the curves which are obtained in the presence of ATP or CTP.",
+    "optionText": [
+      "a : ATP, b : No effectors, c : CTP",
+      "a : No effectors, b : ATP, c : CTP",
+      "a : ATP, b : CTP, c : No effectors",
+      "a : No effectors, b : CTP, c : ATP"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Aspartate concentration versus initial rate plot with curves a, b and c"
+  },
+  "82": {
+    "stem": "The protein yields of five bacterial cultures are 3, 5, 2, 4 and 1 mg/ml, respectively. The standard error of the mean in the ungrouped data is:",
+    "optionText": [
+      "0.55",
+      "0.71",
+      "0.22",
+      "0.33"
+    ]
+  },
+  "83": {
+    "stem": "SOCS-2 is a negative regulator of cytokine signaling. socs-2 knockout mice were phenotypically larger in size as compared to the wild type. Their lifespan was not affected. This defect is, therefore, due to:",
+    "optionText": [
+      "Downregulated cytokine signaling and elevated levels of growth hormones",
+      "Reduced SOCS-2 levels which could potentially promotes cytokine signaling",
+      "Elevated cytokine signaling which could play a significant role in regulating cell growth",
+      "Inhibition of mTOR pathway which is associated with cell size"
+    ]
+  },
+  "84": {
+    "stem": "Which of the following statement is correct for histidine biosynthesis in eukaryotes?",
+    "optionText": [
+      "Transcriptional attenuation takes place because of pairing between leader regions 1 and 2.",
+      "Transcriptional attenuation takes place because of the formation of termination loops between leader regions 3 and 4.",
+      "Antitermination loop is formed between leader regions 2 and 3.",
+      "Transcriptional attenuation will not take place."
+    ]
+  },
+  "85": {
+    "stem": "Which of the following rate equation is correct when malonate is added to a stereospecific dehydrogenation of succinate to fumarate catalyzed by succinate dehydrogenase?",
+    "optionText": [
+      "v = Vₘₐₓ[S] / (Kₘ + [S])",
+      "v = Vₘₐₓ[S] / (Kₘ(1 + [I]/Kᵢ) + [S])",
+      "v = Vₘₐₓ(1 + [I]/Kᵢ) · [S] / (Kₘ + [S])",
+      "v = Vₘₐₓ[S] / (Kₘ + [S](1 + [I]/Kᵢ))"
+    ]
+  },
+  "86": {
+    "stem": "Given below are two statements:\nStatement I: The lambda repressor cI acts at the Oₗ and Oᵣ operators to block immediate early genes.\nStatement II: Cro binds to the same operator as the lambda repressor but with different affinities to establish lysogeny.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "87": {
+    "stem": "Which of the following is a free-living anaerobic nitrogen fixer?",
+    "optionText": [
+      "Clostridium",
+      "Azotobacter",
+      "Calothrix",
+      "Nostoc"
+    ]
+  },
+  "88": {
+    "stem": "If X ray treatment with 1000 roentgens (R) increases the mutation rate of a gene by 2%, what approximate percent increase in mutation rate of the gene would be expected if the organism is treated with X ray doses of 500 R in three independent rounds of treatment or 1500 R in a single treatment?",
+    "optionText": [
+      "3% increase in both the rounds of treatment.",
+      "6% increase in fragmented rounds compared to ~3% in single round.",
+      "9% increase in both the rounds of treatment.",
+      "6% increase in fragmented rounds compared to ~9% in single round."
+    ]
+  },
+  "89": {
+    "stem": "The rate of synonymous site substitutions in a particular gene was higher than the rate of non-synonymous substitutions. Which of the following statement best describes the mode of evolution operating on this gene?",
+    "optionText": [
+      "It is undergoing positive selection.",
+      "It is undergoing diversifying selection.",
+      "It is evolving neutrally.",
+      "It is undergoing negative selection."
+    ]
+  },
+  "90": {
+    "stem": "Match List I with List II\n\nList I\nA. Glycine\nB. Threonine\nC. Cysteine\nD. Histidine\n\nList II\nI. Imidazole side chain\nII. Sulfhydryl side chain\nIII. Uncharged polar side chain\nIV. Non polar side chain\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-IV, B-III, C-II, D-I",
+      "A-III, B-IV, C-I, D-II",
+      "A-II, B-IV, C-III, D-I",
+      "A-IV, B-II, C-III, D-I"
+    ]
+  },
+  "91": {
+    "stem": "The contributing genome in fertile allopolyploid species may be quantitatively different under which of the following condition?",
+    "optionText": [
+      "Polyploids created by hybridization between different species",
+      "Polyploids created by chromosome duplication within a species",
+      "Polyploids created by hybridization within same species",
+      "The univalent solitary chromosome yields aneuploid cells during anaphase of first meiotic division"
+    ]
+  },
+  "92": {
+    "stem": "Match List I with List II\n\nList I (Secondary metabolites)\nA. Pyrethroids\nB. Limonoids\nC. Gibberellins\nD. Carotenoids\n\nList II (Terpene type)\nI. Triterpenes\nII. Diterpenes\nIII. Monoterpenes\nIV. Tetraterpenes\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-IV, B-III, C-II, D-I",
+      "A-II, B-IV, C-I, D-III",
+      "A-III, B-I, C-II, D-IV",
+      "A-III, B-II, C-I, D-IV"
+    ]
+  },
+  "93": {
+    "stem": "As per Woese’s three-domain classification, which of the following cannot be used to differentiate between Eubacteria, Archaea and Eukaryota?",
+    "optionText": [
+      "Sensitivity to antibiotics",
+      "Structure of membrane lipids",
+      "Sequence of rRNA",
+      "Type of locomotion"
+    ]
+  },
+  "94": {
+    "stem": "You are required to make 50 ml TE buffer (pH 8) containing 50 mM Tris-chloride (Tris-Cl) and 10 mM EDTA. You are given a stock solution of 2 M Tris-chloride and 0.5 M EDTA, calculate the volume required from the stock in each case for making TE buffer.",
+    "optionText": [
+      "1.0 ml Tris-Cl and 2.0 ml EDTA",
+      "1.25 ml Tris-Cl and 1.0 ml EDTA",
+      "1.0 ml Tris-Cl and 1.25 ml EDTA",
+      "2.0 ml Tris-Cl and 1.0 ml EDTA"
+    ]
+  },
+  "95": {
+    "stem": "Which of the following Cas enzymes can be used to target specific genomic loci without creating nick or break?",
+    "optionText": [
+      "Cas9",
+      "dCas9",
+      "SpCas9",
+      "Cas12"
+    ]
+  },
+  "96": {
+    "stem": "Identify the type of ecological succession based on gross production (P) and community respiration (R) relationship when P>R.",
+    "optionText": [
+      "Allogenic",
+      "Autotrophic",
+      "Heterotrophic",
+      "Secondary"
+    ]
+  },
+  "97": {
+    "stem": "Which of the following conditions must be used to separate two proteins with following characteristics?\n\nProtein | Molecular weight (in kDa) | pI\nA | 115 | 5.1\nB | 115 | 7.0",
+    "optionText": [
+      "10% PAGE for IEF pH 3-12 and 20% SDS-PAGE",
+      "4% PAGE for IEF pH 3-12 and 10% SDS-PAGE",
+      "4% PAGE for IEF pH 3-12 and 20% SDS-PAGE",
+      "12% PAGE for IEF pH 3-12 and 10% SDS-PAGE"
+    ]
+  },
+  "98": {
+    "stem": "Which of the following is NOT a precursor for the biosynthesis of IAA?",
+    "optionText": [
+      "Indole",
+      "Indole-3-glycerol phosphate",
+      "Tryptophan",
+      "Mevalonic acid"
+    ]
+  },
+  "99": {
+    "stem": "Treatment of IgG with enzymes / chemicals gives rise to different products I and II. Find ‘a’ and ‘b’ in the schematic given below that yields the indicated products.",
+    "optionText": [
+      "a: pepsin; b: papain",
+      "a: papain; b: pepsin",
+      "a: mercaptoethanol; b: pepsin",
+      "a: papain; b: mercaptoethanol"
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "IgG cleavage schematic with pathways a and b and products I and II"
+  },
+  "100": {
+    "stem": "Standard reduction potential of the half reactions of NADH oxidation by O₂ are the following:\nNAD⁺ + 2H⁺ + 2e⁻ ⇌ NADH    ε°′ = −0.315 V\nAnd ½O₂ + 2H⁺ + 2e⁻ ⇌ H₂O    ε°′ = −0.815 V\nWhat would be the standard free energy change (ΔG°′) for overall reaction?\n½O₂ + NADH + H⁺ ⇌ H₂O + NAD⁺ (1 Faraday = 96485 J.V⁻¹ mol⁻¹)",
+    "optionText": [
+      "−142 kJ mol⁻¹",
+      "−218 kJ mol⁻¹",
+      "500 kJ mol⁻¹",
+      "−1130 kJ mol⁻¹"
+    ]
+  },
+  "101": {
+    "stem": "UDP Glucoronyl tranferase is involved in which of the following function?",
+    "optionText": [
+      "In spleen, for conversion of biliverdin to bilirubin",
+      "In liver, for metabolizing bilirubin",
+      "In liver, for metabolizing glucose",
+      "In kidney, for transfer of bilirubin to liver"
+    ]
+  },
+  "102": {
+    "stem": "Which of the following statement regarding translation in bacteria is correct?",
+    "optionText": [
+      "UAG is recognized by RF1, UGA by RF2, and UAA by both RF1 and RF2.",
+      "UAG is recognized by RF1 and RF2, UGA by RF2, and UAA by RF1.",
+      "UAG is recognized by RF2, UGA by RF1, and UAA by both RF1 and RF2.",
+      "UAG is recognized by RF1, UGA by both RF1 and RF2, and UAA by RF2."
+    ]
+  },
+  "103": {
+    "stem": "Shown below is a diagram of a biosensor:\n\nWhich of the following strategies would result in a better biosensor?",
+    "optionText": [
+      "Use of constitutive promoter at ‘a’ and inducible promoter at ‘c’.",
+      "Use of constitutive promoter at ‘c’ and inducible promoter at ‘a’.",
+      "Use of repressive promoters at ‘a’ and ‘c’.",
+      "Use of constitutive promoters at ‘a’ and ‘c’."
+    ],
+    "figureRequired": true,
+    "figureStatus": "pending",
+    "figureAlt": "Four-segment biosensor construct: a, Transcription factor, c, GFP"
+  },
+  "104": {
+    "stem": "Which of the following statement is correct for F₁-component of ATP synthase?",
+    "optionText": [
+      "It has tetrahedral symmetry.",
+      "It has dihedral symmetry.",
+      "It has pseudo-three-fold symmetry.",
+      "It has pseudo-four-fold symmetry."
+    ]
+  },
+  "105": {
+    "stem": "Which of the following nitrogen fixing legumes is NOT an amide exporter?",
+    "optionText": [
+      "Pea",
+      "Clove",
+      "Broad bean",
+      "Soyabean"
+    ]
+  },
+  "106": {
+    "stem": "Cancer cells de-emphasize oxidative phosphorylation even when oxygen is plentiful, taking up glucose in large quantity. This phenomenon is explained by:",
+    "optionText": [
+      "Glycolysis is the most efficient way of ATP production required by the cancer cells to proliferate.",
+      "Despite the inefficient way of ATP production, glycolysis subsequently leads to the production of intermediate metabolites essential for the synthesis of proteins and nucleic acids that enable cellular proliferation.",
+      "Warburg effect states oxidative phosphorylation is preferred by the cancer cells under aerobic condition. Under anerobic condition glycolysis is the only option for cancer cells for energy production.",
+      "Oxidative phosphorylation is the most efficient way to manage energy production, hence cancer cells do not de-emphasize but switch to oxidative phosphorylation despite glucose availability."
+    ]
+  },
+  "107": {
+    "stem": "A protein with four identical subunits shows:",
+    "optionText": [
+      "Cyclic C4 and Dihedral D2 symmetry",
+      "Cyclic C2 and Icosahedral symmetry",
+      "Cyclic C3 and Octahedral symmetry",
+      "Cyclic C3 and Icosahedral symmetry"
+    ]
+  },
+  "108": {
+    "stem": "Which of the following type of structural proteins in plant cell walls are implicated in the growth, nutrition, and guidance of pollen tubes through stylar tissues?",
+    "optionText": [
+      "Arabinogalactan proteins",
+      "Glycine-rich proteins",
+      "Hydroxyproline-rich glycoproteins",
+      "Proline-rich proteins"
+    ]
+  },
+  "109": {
+    "stem": "In relation to atmospheric gas composition and global warming:\nA. The atmosphere contains about 380 ppm CO₂ by volume.\nB. The concentration of CH₄ is about 1000 times less than that of CO₂ in the atmosphere but at least 20 times as potent at retaining heat.\nC. Ozone is more potent at retaining heat and is more in concentration compared to CO₂.\nD. Nitrogen oxides are more potent and persistent, and are in equal concentration compared to CO₂.\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A and B Only",
+      "B and C Only",
+      "A and C Only",
+      "A and D Only"
+    ]
+  },
+  "110": {
+    "stem": "Which of the following event is NOT associated with jaundice?",
+    "optionText": [
+      "Increased hemolysis, excess unconjugated bilirubin can appear in plasma",
+      "Blockage of intra hepatic biliary canaliculi",
+      "Blockage of bile duct",
+      "Enhanced breakdown of bilirubin"
+    ]
+  },
+  "111": {
+    "stem": "BRCA1 loss of function mutations are associated with ovarian and breast cancer. The best-known mechanism to cause transformation of cells due to loss of BRCA1 is:",
+    "optionText": [
+      "BRCA1 is essential for homologous recombination repair. Loss of BRCA1 leads to genomic instability leading to cancer.",
+      "BRCA1 is essential for nucleotide excision repair. Pyrimidine dimers caused due to UV exposure cannot be repaired with loss of BRCA1.",
+      "BRCA1 is essential for base excision repair. Spontaneous deamination of cytosine and uracil due to carcinogen cannot be repaired in cells lacking BRCA1.",
+      "BRCA1 is essential for non-homologous end joining (NHEJ) pathway. Loss of BRCA1, thus, leads to genomic instability due to loss of NHEJ activity."
+    ]
+  },
+  "112": {
+    "stem": "“Nitrogen Narcosis”, also called as “raptures of the depth”, can occur during deep sea diving due to compressed nitrogen. The mechanism behind this is:",
+    "optionText": [
+      "It dissolves cytosolic proteins of cardiac cells.",
+      "It dissolves fatty substances in neurons.",
+      "It enhances neuronal excitability.",
+      "Excess calcium secreted out of cardiac cells."
+    ]
+  },
+  "113": {
+    "stem": "Match List I with List II\n\nList I\nA. Prolactin\nB. Insulin\nC. Oxytocin\nD. Dopamine\n\nList II\nI. Posterior pituitary\nII. Hypothalamus\nIII. Anterior pituitary\nIV. Pancreas\n\nChoose the correct answer from the options given below:",
+    "optionText": [
+      "A-III, B-IV, C-I, D-II",
+      "A-IV, B-III, C-II, D-I",
+      "A-III, B-IV, C-II, D-I",
+      "A-I, B-III, C-II, D-IV"
+    ]
+  },
+  "114": {
+    "stem": "Which of the following parameter best assesses the efficacy of a conjugate vaccine against SARS-CoV-2?",
+    "optionText": [
+      "Cytokine levels in blood",
+      "IgM and IgG antibody titers",
+      "IgA and IgD antibody titers",
+      "IgE antibody titer"
+    ]
+  },
+  "115": {
+    "stem": "Given below are two statements:\nStatement I: Catabolite repressor protein (CRP) regulates both arabinose and lactose operons.\nStatement II: Both ara and lac operon will be switched on when E. coli are grown in a medium containing arabinose and lactose.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+    "optionText": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ]
+  },
+  "116": {
+    "stem": "The half-life of a radionucleotide with a decay constant of 2 × 10⁻² min⁻¹ is:",
+    "optionText": [
+      "0.35 min",
+      "3.46 min",
+      "34.50 min",
+      "346.50 min"
+    ]
+  },
+  "117": {
+    "stem": "Which of the following combination do not represent the functional attributes of a grassland ecosystem?",
+    "optionText": [
+      "nutrient cycling and energy flow",
+      "macroconsumers and microconsumers",
+      "homeostasis, and diversity in time and space",
+      "food chain and development of ecosystem"
+    ]
+  },
+  "118": {
+    "stem": "Which of the following diagnostic techniques(/s) use radiofrequency?\nA. Magnetic Resonance Imaging\nB. X-Ray\nC. Positron Emission Tomography\nD. Ultrasound\nChoose the most appropriate answer from the options given below:",
+    "optionText": [
+      "A and B Only",
+      "A and C Only",
+      "A, B, and C Only",
+      "D Only"
+    ]
   }
 }
