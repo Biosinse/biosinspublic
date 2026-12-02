@@ -1693,7 +1693,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": null
+      "contentCommit": "aabe60b2dfe36cffcc0f206e4fd0e3d67ee19ed3"
     },
     {
       "id": "D3-0101-0200",
