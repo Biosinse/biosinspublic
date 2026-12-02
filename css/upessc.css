@@ -46,3 +46,18 @@
 .up-note-adjacent a{font-size:12px;color:var(--up-ink);max-width:45%;line-height:1.6;}
 @media(max-width:650px){.up-portal .page-intro h1{font-size:clamp(40px,11vw,64px)!important}.up-section-head{padding:18px;flex-wrap:wrap}.up-note-row{grid-template-columns:38px minmax(0,1fr) 16px;gap:8px;padding:13px 12px}.up-note-state{grid-column:2;grid-row:2;white-space:normal}.up-chevron{grid-column:3;grid-row:1}.up-note-adjacent a{max-width:100%;}}
 }
+@layer responsive {
+.up-subject-card h2,.up-unit-card h2{font:700 clamp(20px,2.3vw,27px)/1.24 var(--sans);letter-spacing:-.025em;color:#183b32;}
+.up-portal .science-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;border:1px solid currentColor;background:#e8efdf;color:#365f40}
+.up-portal .science-icon svg{width:27px;height:27px}
+.up-portal .tone-green{background:#e7f0df;color:#37613f;border-color:#cedec5}
+.up-portal .tone-teal{background:#e0efeb;color:#236760;border-color:#c4ded6}
+.up-portal .tone-amber{background:#f5ebd8;color:#8a5d23;border-color:#e9d6b5}
+.up-portal .tone-violet{background:#ede8f5;color:#65468a;border-color:#ded3ef}
+.up-portal .tone-rose{background:#f7e6e7;color:#954b56;border-color:#ebcdd0}
+.up-portal .tone-blue{background:#e5edf6;color:#395e8e;border-color:#cdddeb}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.up-portal .science-icon{transition:transform .18s ease,box-shadow .18s ease}
+.up-portal a:hover .science-icon{transform:translateY(-2px) scale(1.05);box-shadow:0 4px 14px #183c3214}
+}
+}
