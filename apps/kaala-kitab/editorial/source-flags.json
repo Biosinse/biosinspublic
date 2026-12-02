@@ -13,77 +13,8 @@
   "C4": [],
   "C5": [],
   "C6": [],
-  "C7": [
-    [
-      85,
-      "ambiguous/missing antonym"
-    ],
-    [
-      100,
-      "Check trailing number in context"
-    ]
-  ],
+  "C7": [],
   "C8": [
-    [
-      21,
-      "ambiguous/missing antonym"
-    ],
-    [
-      22,
-      "ambiguous/missing antonym"
-    ],
-    [
-      29,
-      "ambiguous/missing antonym"
-    ],
-    [
-      30,
-      "ambiguous/missing antonym"
-    ],
-    [
-      44,
-      "ambiguous/missing antonym"
-    ],
-    [
-      45,
-      "ambiguous/missing antonym"
-    ],
-    [
-      46,
-      "ambiguous/missing antonym"
-    ],
-    [
-      50,
-      "Check trailing number in context"
-    ],
-    [
-      63,
-      "unreadable"
-    ],
-    [
-      64,
-      "ambiguous/missing antonym"
-    ],
-    [
-      86,
-      "unreadable"
-    ],
-    [
-      89,
-      "unreadable"
-    ],
-    [
-      94,
-      "unreadable"
-    ],
-    [
-      95,
-      "unreadable"
-    ],
-    [
-      98,
-      "missing field"
-    ],
     [
       106,
       "unreadable"
