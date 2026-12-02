@@ -35,7 +35,7 @@ const shapes={
  signal:'<path d="M3 20V4m0 16h18M5 14l4-5 4 6 4-9 4 2"/><circle cx="9" cy="9" r="1"/>',
  water:'<path d="M12 2c-2 4-8 9-8 14a8 8 0 0 0 16 0c0-5-6-10-8-14Z"/><path d="M8 16c0 2 1 3 3 3"/>'
 };
-const exams={'neet-ug':'pulse',cuet:'cap','iiser-iat':'physics',nest:'microscope','gate-xl':'cell','gate-bt':'genome','gate-ey':'evolution','gate-bm':'pulse','gate-es':'ecology','iit-jam':'flask','gat-b':'engineering','csir-net':'microscope','dbt-bet':'genome',jgeebils:'search','icar-aieea-pg':'farm','icar-aice':'plant','ugc-net-biosciences':'cap','dhr-bret':'shield','aiims-msc':'medicine',kcet:'book','icar-ug':'farm',asrb:'soil',gpat:'medicine','niper-jee':'molecule','set-slet':'award',upessc:'cap'};
+const exams={'neet-ug':'pulse',cuet:'cap','iiser-iat':'physics',nest:'microscope','gate-xl':'cell','gate-bt':'genome','gate-ey':'evolution','gate-bm':'pulse','gate-es':'ecology','iit-jam':'flask','gat-b':'engineering','csir-net':'microscope','dbt-bet':'genome',jgeebils:'search','icar-aieea-pg':'farm','icar-aice':'plant','ugc-net-biosciences':'cap','dhr-bret':'shield','aiims-msc':'medicine',kcet:'plant','icar-ug':'farm',asrb:'soil',gpat:'medicine','niper-jee':'molecule','set-slet':'award',upessc:'cap'};
 const rules=[
  ['data',/bio.?informatics|computational|database|sequence alignment|programming|biostatistics/],
  ['medicine',/pharmac|medicin|pharmacy|pharmaceutical|toxicology/],
@@ -46,14 +46,15 @@ const rules=[
  ['person',/anthropolog|human evolution|human development|human reproduction/],
  ['development',/development|reproduction/],['evolution',/evolution|phylogen|systematics|diversity of life/],
  ['genome',/genetic|genom|chromatin|inheritance|dna|molecular biology|biotechnology|breeding/],
- ['cell',/cell|membrane|organi[sz]ation|fundamental processes/],['molecule',/biochem|biomolecule|metabolism|chemistry|chemical/],
+ ['signal',/signal|communication/],['cell',/cell|membrane|organi[sz]ation|fundamental processes/],['molecule',/biochem|biomolecule|metabolism|chemistry|chemical/],
  ['plant',/botany|plant|horticultur/],['animal',/zoology|animal|veterinary|poultry|vertebrate/],
  ['ecology',/ecolog|environment|conservation|biodiversity|climate/],
  ['math',/math|quantitative/],['physics',/physics|nano/],['engineering',/engineering|bioprocess|industrial/],
- ['signal',/signal|communication/],['water',/water/],['microscope',/biology|biological|life science|bioscience/]
+ ['water',/water/],['microscope',/biology|biological|life science|bioscience/]
 ];
 export function scientificSymbol(label){return rules.find(([,pattern])=>pattern.test(label.toLowerCase()))?.[0]||'microscope';}
 export function examSymbol(slug){return exams[slug]||'cap';}
-export function paperSymbol(slug,name){return scientificSymbol(slug.replace(/-/g,' ')+' '+name.replace(/^CUET (UG|PG) · /,''));}
+const papers={'biology':'cell','ug-biology':'cell','biochemistry':'molecule','pg-biochemistry':'molecule','plant-breeding':'genome','pg-plant-biotechnology':'plant','biomedical':'pulse','biomedical-research':'pulse','pg-medical-laboratory':'microscope','pg-integrative-biosciences':'physics','pg-forensic-science':'search','masters':'medicine','life-sciences':'cell','pg-life-sciences':'cell','pg-home-science':'food','ug-home-science':'food'};
+export function paperSymbol(slug,name){return papers[slug]||scientificSymbol(slug.replace(/-/g,' ')+' '+name.replace(/^CUET (UG|PG) · /,''));}
 const hues={plant:'green',farm:'green',tree:'green',ecology:'teal',water:'teal',animal:'amber',insect:'amber',food:'amber',soil:'amber',genome:'violet',molecule:'violet',development:'violet',evolution:'violet',cell:'teal',microbe:'teal',virus:'teal',medicine:'rose',pulse:'rose',person:'rose',shield:'rose',data:'blue',math:'blue',physics:'blue',engineering:'blue',signal:'blue',microscope:'teal',search:'blue',cap:'green',award:'amber',book:'green',spark:'amber',paper:'blue',calendar:'blue',flask:'violet'};
 export function scientificIcon(symbol){const name=Object.hasOwn(shapes,symbol)?symbol:'microscope';return '<span class="directory-icon science-icon tone-'+(hues[name]||'green')+'" data-science-icon="'+name+'" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+shapes[name]+'</svg></span>';}
