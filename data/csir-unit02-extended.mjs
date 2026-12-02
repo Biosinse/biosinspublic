@@ -14,6 +14,11 @@ unit02Extended.A3[0].originalFigure={
  caption:'The cutaways distinguish bilayer-spanning α-helical and β-barrel proteins from GPI, cytosolic-lipid and peripheral surface associations. The purple protein body remains on its labeled water-facing side when a distinct lipid tether attaches it to one leaflet.',
  width:1000,height:760,blended:true
 };
+unit02Extended.A4[0].originalFigure={
+ src:'/assets/csir/unit02/original/passive-transport-tonicity-biosins.svg',
+ caption:'The upper cutaway distinguishes direct bilayer passage, a carrier that changes access and an open channel. Below, representative animal cells in hypotonic, isotonic and hypertonic surroundings illustrate net water movement and relative volume. Schematic; arrows indicate net tendencies, not molecular paths.',
+ width:1000,height:815,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
