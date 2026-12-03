@@ -180,8 +180,8 @@ unit02Extended.E2[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.E3[0].originalFigure={
- src:'/assets/csir/unit02/original/microbial-cell-division-morphology-biosins.svg',
- caption:'Original shaded cutaways of representative microbial cells. Compare a constricting outline, an attached pair with a visible septum, and separated daughters. The diagram illustrates morphology rather than species identity, elapsed time or molecular machinery. Not to scale.',
- width:1000,height:1000,blended:true
+ src:'/assets/csir/unit02/original/microbial-cell-division-morphology-biosins.webp',
+ caption:'These generic cutaways distinguish a narrowing outline, an attached pair with a visible septum, and physically separate daughters. An outline alone does not prove that the cytoplasm is already partitioned. These models do not identify species, division timing or underlying machinery. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.E3[0].reading=[['Bacterial cell division at a glance','https://pmc.ncbi.nlm.nih.gov/articles/PMC7157936/'],['Division site positioning in bacteria','https://pmc.ncbi.nlm.nih.gov/articles/PMC3910319/']];
