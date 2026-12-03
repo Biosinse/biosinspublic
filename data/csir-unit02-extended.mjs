@@ -119,3 +119,8 @@ unit02Extended.C3[0].originalFigure={
  caption:'A single DNA duplex wraps the histone octamer. H1 sits outside the core near the DNA entry and exit region; linker DNA extends beyond the core. The lower panels contrast adding a chemical mark to a histone tail with moving a nucleosome to a new position along the same DNA. The artwork is schematic and not to scale.',
  width:1000,height:855,blended:true
 };
+unit02Extended.C4[0].originalFigure={
+ src:'/assets/csir/unit02/original/chromosome-structure-and-landmarks-biosins.svg',
+ caption:'The upper illustration shows one replicated chromosome with two sister chromatids. The short p and long q arms lie on opposite sides of the centromere; telomeres cap all four chromatid ends. Kinetochores form on the sister chromatids at the centromere. The lower diagrams compare typical arm proportions. Schematic and not to scale.',
+ width:1000,height:890,blended:true
+};

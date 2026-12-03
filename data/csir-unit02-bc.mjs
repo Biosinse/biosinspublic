@@ -120,13 +120,13 @@ export const unit02BC={
  ['Chromatin remodeling','ATP-dependent remodeling complexes can change nucleosome position, composition or occupancy and thereby alter access to DNA.','Remodeling is distinct from covalent modification of histones. A nucleosome can change position without acquiring a new chemical mark.']
  ],'Separate the DNA wrapped around the core, chemical histone marks, and changes in nucleosome position.')],
  C4:[t('Functional landmarks of a chromosome',[
- ['Centromere','Chromosomal region supporting kinetochore assembly','The kinetochore is the protein structure that contacts spindle microtubules.'],
- ['Sister chromatids','Replicated molecules physically joined by cohesion','Sisters are not the two parental homologs.'],
- ['Telomere','Protects linear chromosome ends','A physiological chromosome end is not handled like an ordinary DNA break.'],
- ['Origins','Sites where replication initiates','Many eukaryotic chromosomes use multiple origins.'],
- ['Arm names','p is short; q is long','Arm labels do not define DNA strand orientation.'],
- ['Centromere position','Metacentric, submetacentric and acrocentric positions change relative arm length','Shape alone does not reveal exact sequence or transcriptional activity.']
- ],'Count chromosomes by centromeres and distinguish attachment machinery from chromosome DNA.')],
+ ['Centromere','The centromere is the chromosomal region where a kinetochore forms. In the example shown, it lies at a visible constriction.','The kinetochore is the protein complex that contacts spindle microtubules; the centromere is the underlying chromosomal region.'],
+ ['Sister chromatids','Replication produces two sister chromatids. Cohesion holds them together until they separate during chromosome segregation.','A joined sister pair counts as one replicated chromosome. Sisters are not the maternal and paternal homologs.'],
+ ['Telomeres','Telomeres are specialized DNA–protein structures at the ends of linear chromosomes. They help protect the ends from degradation and fusion.','An intact telomere keeps a natural chromosome end from being treated like an ordinary DNA break.'],
+ ['Replication origins','DNA replication starts at origins, and many eukaryotic chromosomes use multiple origins along their length.','An origin starts DNA copying; it is not defined by a chromosome end or the site of spindle attachment.'],
+ ['Chromosome arms','The centromere separates the p and q arms. The p arm is the shorter arm and q is the longer arm.','The arm names describe the chromosome map, not the 5′ to 3′ direction of either DNA strand.'],
+ ['Centromere position','A metacentric chromosome has nearly equal arms. Submetacentric and acrocentric chromosomes have progressively shorter p arms relative to q.','These categories describe proportions, not the underlying DNA sequence or whether genes in an arm are active.']
+ ],'Separate the centromere from its kinetochore, and the two sisters from a pair of homologs.')],
  C5:[t('Transposable element classes and effects',[
  ['Class I','RNA intermediate copied back into DNA','Often leaves donor copy in place.'],
  ['LTR elements','Long terminal repeats around retroelement','LTRs are not terminal inverted repeats.'],
@@ -143,7 +143,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- C4:['Chromosome.svg','Magnus Manske, Dietzel65 and Tryphon','CC BY-SA 3.0',sa('3.0'),'Sister chromatids, chromosome arms and the centromere.'],
  C5:['Transposable elements (2).png','Arvid Ågren and Andrew G. Clark','CC BY 2.5',by('2.5'),'Conceptual comparison of RNA-intermediate and DNA-intermediate mobility.']
 };
 for(const [code,figure] of Object.entries(visuals))unit02BC[code][0].figure=figure;
