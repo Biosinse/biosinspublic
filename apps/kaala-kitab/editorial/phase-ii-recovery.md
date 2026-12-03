@@ -42,3 +42,9 @@ Reviewed all 141 C8 quarantines and restored 100 as newly authored contextual qu
 Reviewed all 64 C9 holds. Restored 20 practice items with clearly readable targets and original answer indices. The question and option wording is adapted, not an authenticated reproduction of the printed item; every explanation explicitly identifies the adaptation. The original source remains immutable. Remaining C9 holds: 44. Cumulative recovery: 195/745; 550 remain quarantined. Full regression and browser validation required before merge.
 
 Recovered positions: 2, 8, 14, 15, 18, 26, 46, 49, 50, 72, 92, 107, 124, 137, 154, 158, 167, 172, 188, 199.
+
+## Checkpoint 5 — OCR recovery and contextual antonym
+
+Nine newly authored practice items restored: E positions 719, 720, 781, 784, 792; C7 position 14; F-xiii positions 45, 47, 54. The E items correct identifiable OCR spellings or explicitly adapt the merged ransack label. C7 independently tests affirm versus deny in the assertion-of-truth sense. F-xiii rare historical senses were cross-checked against https://www.phrontistery.info/worship.html. The immutable source bank is unchanged. Remaining C7 accusation and unresolved source fragments stay held. The original uploaded scan was not consulted. Full regression and browser checks required before merge.
+
+Cumulative recovery: 204/745; 541 remain quarantined.
