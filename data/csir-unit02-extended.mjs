@@ -94,3 +94,8 @@ unit02Extended.B10[0].originalFigure={
  caption:'A helical actin filament has distinct barbed and pointed ends. During treadmilling, balanced addition and loss can leave average length unchanged. Below, Arp2/3 nucleates a daughter branch, while a formin illustrates unbranched growth at the barbed end. Motor arrows identify movement along actin, not movement of the filament. Not to scale.',
  width:1000,height:915,blended:true
 };
+unit02Extended.B11[0].originalFigure={
+ src:'/assets/csir/unit02/original/microtubules-and-axonemes-biosins.svg',
+ caption:'The hollow tube represents a typical cytoplasmic microtubule. The trace illustrates switching from growth to shortening (catastrophe) and back to growth (rescue). The lower cross sections show nine doublets with or without a central pair, compared with nine triplets in a basal body. Drawings are schematic and not to scale.',
+ width:1000,height:925,blended:true
+};
