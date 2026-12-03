@@ -92,7 +92,7 @@ for(const e of examDirectory){
  for(const p of e.papers){
  const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
  const intro='Choose how you want to prepare. Study and revision contain the unitwise outline; practice lets you build your own session.';
- add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr),e.slug==='csir-net'||e.slug==='upessc');
+ add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr)+(lsArchive(e,p)?'<section class="directory-group" aria-label="CSIR NET aptitude"><h2>Part A · General Aptitude</h2>'+grid([card('/exams/csir-net-part-a/','CSIR NET Part A','Study outline','Numerical ability, reasoning and data interpretation.','practice')])+'</section>':''),e.slug==='csir-net'||e.slug==='upessc');
  add(pr+'practice/',p.name+' · Practice at Your Own Pace','Build a personalised biology practice session.',[...pc,['Practice at Your Own Pace']],practiceBody(e,p));
  addPracticeAssets(pages.at(-1),e,p);
  for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
