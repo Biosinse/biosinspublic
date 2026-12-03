@@ -158,7 +158,7 @@ def lifecycle(browser, width, height):
     assert saved["scope"]["initialLetters"]==["B","C"]
     q=saved["questions"][0]
     assert q["leafId"]=="B1"
-    source=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())
+    source=json.loads((ROOT/"apps/english-practice/editorial/source-bank.json").read_text())
     row=next(leaf for leaf in source["leaves"] if leaf["id"]=="B1")["rows"][q["pos"]-1]
     assert row[6].upper().startswith(("B","C")), row
 
@@ -199,7 +199,7 @@ def reduced_motion_feedback(browser):
 
 def every_subsection(browser):
     """Use a fresh browser profile per subsection and drive the real test builder."""
-    leaves=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())["leaves"]
+    leaves=json.loads((ROOT/"apps/english-practice/editorial/source-bank.json").read_text())["leaves"]
     for leaf in leaves:
         print("Checking subsection",leaf["id"],flush=True)
         ctx=browser.new_context(viewport={"width":390,"height":844})

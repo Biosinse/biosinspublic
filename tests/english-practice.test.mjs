@@ -2,16 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {Script} from 'node:vm';
-const script=await readFile('apps/kaala-kitab/practice.js','utf8');
+const script=await readFile('apps/english-practice/practice.js','utf8');
 const route='/exams/english-practice/';
-test('Kaala Kitab is published with the full source bank and executable scripts',async()=>{
-  const source=await readFile('apps/kaala-kitab/index.html','utf8');
+test('English Vocabulary Practice is published with the full source bank and executable scripts',async()=>{
+  const source=await readFile('apps/english-practice/index.html','utf8');
   const html=await readFile('dist'+route+'index.html','utf8');
   const canonical=html.match(/<link rel="canonical" href="([^"]+)">/)[1];
   assert.equal(new URL(canonical).pathname,route);
   assert.ok(source.includes('{{BANK}}'));
   assert.equal(await readFile('dist'+route+'practice.js','utf8'),script);
-  assert.equal(await readFile('dist'+route+'practice.css','utf8'),await readFile('apps/kaala-kitab/practice.css','utf8'));
+  assert.equal(await readFile('dist'+route+'practice.css','utf8'),await readFile('apps/english-practice/practice.css','utf8'));
   assert.ok(html.includes('src="./practice.js"'));
   new Script(script);
   assert.match(html,/<main id="main">/);
