@@ -114,3 +114,8 @@ unit02Extended.C2[0].originalFigure={
  caption:'Matching colors and shapes represent related copies, not specific DNA sequences. Read the four strips by copy number, placement and size. A tandem array has adjacent units, while interspersed copies are separated by other DNA. The duplicated segments represent longer blocks with shared internal features. Not to scale.',
  width:1000,height:860,blended:true
 };
+unit02Extended.C3[0].originalFigure={
+ src:'/assets/csir/unit02/original/nucleosomes-and-chromatin-states-biosins.svg',
+ caption:'A single DNA duplex wraps the histone octamer. H1 sits outside the core near the DNA entry and exit region; linker DNA extends beyond the core. The lower panels contrast adding a chemical mark to a histone tail with moving a nucleosome to a new position along the same DNA. The artwork is schematic and not to scale.',
+ width:1000,height:855,blended:true
+};
