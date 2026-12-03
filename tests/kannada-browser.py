@@ -20,7 +20,9 @@ def serve(route):
         route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
 
 def select_mode(page, selector, mode):
+    page.wait_for_load_state("load")
     toggle = page.locator(selector)
+    expect(toggle).to_be_enabled()
     toggle.click()
     expect(toggle).to_have_attribute("aria-pressed", "true")
     page.wait_for_function("([key, value]) => localStorage.getItem(key) === value", arg=[LANG_KEY, mode])
@@ -34,7 +36,7 @@ def run(browser, width, height):
     page.goto(ORIGIN + ROOT + "alphabet/")
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     select_mode(page, "[data-ka-mode=kn]", "kn")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28)]:
         print(f"{browser.browser_type.name} at {width} x {height}: {slug}", flush=True)
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
@@ -117,6 +119,13 @@ def run(browser, width, height):
             expect(page).to_have_url(ORIGIN + ROOT + "number/")
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "case-suffixes/")
+        if slug == "tenses":
+            expect(page.locator("[data-kg-visual=tense-timeline] + .ge-table table")).to_be_visible()
+            expect(page.locator(".kg-adjacent").get_by_text("ಅವ್ಯಯಗಳು")).to_be_visible()
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "case-suffixes/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "tenses/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
