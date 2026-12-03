@@ -64,6 +64,11 @@ unit02Extended.B4[0].originalFigure={
  caption:'Follow cargo from the ER to the cis, medial and trans sides of a schematic Golgi stack. The trans-Golgi network directs selected cargo towards the cell surface, secretory granules in specialized cells, or endosomes. A separate backward arrow depicts recycling of resident Golgi enzymes, not a reversal of overall cargo flow. Not to scale.',
  width:1000,height:850,blended:true
 };
+unit02Extended.B5[0].originalFigure={
+ src:'/assets/csir/unit02/original/endosome-maturation-and-lysosomal-routes-biosins.svg',
+ caption:'The diagram separates early sorting, endosome maturation and lysosomal degradation. Selected material can return to the cell surface through a recycling endosome. An autophagosome delivers cytoplasmic material into the same degradative system by fusion. The cutaways show a representative late endosome with internal vesicles and an unfused double-membrane autophagosome. Not to scale.',
+ width:1000,height:810,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
