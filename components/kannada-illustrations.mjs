@@ -235,3 +235,32 @@ export const tenseTimeline=`<figure class="kg-visual" data-kg-visual="tense-time
  <circle cx="423" cy="135" r="13" fill="#f5e2bd" stroke="#a58b5e"/><text x="423" y="140">3</text>
 </g>
 </svg><figcaption>ಸಮಯದ ದಿಕ್ಕು · ೧ ರಿಂದ ೩ ರವರೆಗಿನ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
+
+export const indeclinableRain=`<figure class="kg-visual" data-kg-visual="indeclinable-rain">
+<svg viewBox="0 0 520 200" width="520" height="200" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="ir-sky" x2="0" y2="1"><stop stop-color="#dce9ef"/><stop offset="1" stop-color="#f4efe2"/></linearGradient>
+<linearGradient id="ir-water" x2="0" y2="1"><stop stop-color="#a6c5c7"/><stop offset="1" stop-color="#6f9ba2"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="518" height="198" rx="19" fill="url(#ir-sky)" stroke="#d8dfd2"/>
+<path d="M41 73q-8-17 14-22 2-19 24-20 20-4 29 13 19-2 25 11 6 17-12 19z" fill="#adbec9"/>
+<path d="M53 79l-8 16m23-17-8 17m25-17-7 17m25-17-8 17" stroke="#75a3b0" stroke-width="3" stroke-linecap="round"/>
+<path d="M14 125q79-32 178-11t312-8v71H14z" fill="#c3d3a9"/>
+<path d="M15 146q43-11 90-12 86 0 142-21-26 24-68 30-45 6-58 32H15z" fill="url(#ir-water)"/>
+<path d="M24 156q56-12 104-9m-84 18q38-6 63-6" stroke="#d4e5df" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M274 171q68-52 228-40" fill="none" stroke="#d8c6a6" stroke-width="23" stroke-linecap="round"/>
+<ellipse cx="278" cy="164" rx="41" ry="6" fill="#827957" opacity=".22"/>
+<path d="M255 155q3-30 20-34h12q17 8 24 34z" fill="#ad7a61"/><circle cx="281" cy="102" r="20" fill="#c18e65"/>
+<path d="M261 99q-2-20 16-23 19-1 25 20-12-2-20-10-7 9-21 13z" fill="#3d352e"/>
+<path d="M302 124l18-12 1-13" stroke="#ac7959" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M329 85l9-9m-5 20 14-2m-18-20 3-11" stroke="#7f7961" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M403 151l-6 18m13-18 11 15" stroke="#4d6f78" stroke-width="7" stroke-linecap="round"/>
+<path d="M390 151q2-23 16-27h5q17 2 19 25z" fill="#638e73"/>
+<circle cx="408" cy="112" r="14" fill="#bb855d"/><path d="M395 109q-1-14 13-16 14 0 16 13-11-1-16-6-4 8-13 9z" fill="#312c2b"/>
+<path d="M393 130l-10 13m41-14 14 9" stroke="#aa7857" stroke-width="5" stroke-linecap="round"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" font-weight="700" font-size="14" fill="#2f4436">
+ <circle cx="96" cy="177" r="12" fill="#e1edf1"/><text x="96" y="182">1</text>
+ <circle cx="281" cy="177" r="12" fill="#f2dfce"/><text x="281" y="182">2</text>
+ <circle cx="414" cy="181" r="12" fill="#f0e4be"/><text x="414" y="186">3</text>
+</g>
+</svg><figcaption>ನೀರಿನ ಧ್ವನಿ, ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ನಡೆಯುವ ರೀತಿ · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
