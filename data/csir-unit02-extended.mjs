@@ -124,3 +124,8 @@ unit02Extended.C4[0].originalFigure={
  caption:'The upper illustration shows one replicated chromosome with two sister chromatids. The short p and long q arms lie on opposite sides of the centromere; telomeres cap all four chromatid ends. Kinetochores form on the sister chromatids at the centromere. The lower diagrams compare typical arm proportions. Schematic and not to scale.',
  width:1000,height:890,blended:true
 };
+unit02Extended.C5[0].originalFigure={
+ src:'/assets/csir/unit02/original/transposable-element-patterns-biosins.svg',
+ caption:'These abstract examples compare natural positions and copy counts, not how movement occurs. In the upper example the original copy remains and a second copy is present elsewhere. In the lower example the same number of copies is found at a different position. The lower pattern is common among DNA transposons but does not describe every Class II family.',
+ width:1000,height:790,blended:true
+};

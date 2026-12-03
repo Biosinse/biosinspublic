@@ -263,5 +263,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(c4,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.C4[0].rows.length,6);
  assert.ok(unit02Extended.C4[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
- assert.match(byPath.get(unit+'section-c/subsection-c5/table-01/').content,/hy-published-figure/);
+ const c5=byPath.get(unit+'section-c/subsection-c5/table-01/').content;
+ assert.match(c5,/hy-original-figure hy-blended-plate/);
+ assert.match(c5,/class="hy-figure-media hy-enlarge-figure" href="[^"]*transposable-element-patterns-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(c5,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.C5[0].rows.length,6);
+ assert.ok(unit02Extended.C5[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.doesNotMatch(unit02Extended.C5[0].rows.flat().join(' '),/transposase|reverse transcriptase|endonuclease|target-site duplication|vector|plasmid/i);
 });
