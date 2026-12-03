@@ -476,3 +476,20 @@ export const authorWorkMap=`<figure class="kg-visual" data-kg-visual="author-wor
 <g fill="#faf1d5" stroke="#9aaa91"><circle cx="100" cy="135" r="13"/><circle cx="259" cy="135" r="13"/><circle cx="419" cy="135" r="13"/></g>
 <g fill="#3c594c" font-family="system-ui,sans-serif" font-weight="700" font-size="14" text-anchor="middle"><text x="100" y="140">1</text><text x="259" y="140">2</text><text x="419" y="140">3</text></g>
 </svg><figcaption>ಕರ್ತೃ, ಕೃತಿ ಮತ್ತು ಪ್ರಕಾರ: ಮೂರು ಸುಳಿವುಗಳನ್ನು ಜೋಡಿಸಿ.</figcaption></figure>`;
+
+export const awardRecordMap=`<figure class="kg-visual" data-kg-visual="award-record-map">
+<svg viewBox="0 0 520 170" width="520" height="170" aria-hidden="true" focusable="false">
+<defs><linearGradient id="ar-back" x2="0" y2="1"><stop stop-color="#edf1e9"/><stop offset="1" stop-color="#f6ecdb"/></linearGradient><linearGradient id="ar-medal" x2="1" y2="1"><stop stop-color="#f2d48f"/><stop offset="1" stop-color="#c2924f"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="168" rx="20" fill="url(#ar-back)" stroke="#d8dfd1"/>
+<path d="M112 126h302" stroke="#9cac99" stroke-width="2" stroke-dasharray="5 7"/>
+<g fill="#fbf6e7" stroke="#98b09e" stroke-width="1.5"><rect x="52" y="36" width="102" height="69" rx="10"/><rect x="209" y="36" width="102" height="69" rx="10"/><rect x="368" y="36" width="102" height="69" rx="10"/></g>
+<path d="M52 52h102m-78-21v14m54-14v14" stroke="#6d8d7d" stroke-width="3" stroke-linecap="round"/>
+<path d="M77 67h10m16 0h10m16 0h9M77 83h10m16 0h10m16 0h9" stroke="#8da991" stroke-width="4" stroke-linecap="round"/>
+<path d="m245 75-5 22 15-5 7 9 6-20m6-7 5 23-11-5" fill="#819ba2" stroke="#607f86" stroke-width="1.4"/>
+<circle cx="260" cy="67" r="19" fill="url(#ar-medal)" stroke="#ab8648" stroke-width="1.7"/>
+<path d="m251 67 6 6 12-13" fill="none" stroke="#fff0c8" stroke-width="3" stroke-linecap="round"/>
+<path d="M385 52q24-4 34 7 11-11 34-7v33q-19-3-34 6-16-9-34-6z" fill="#d9e4da" stroke="#6e9281" stroke-width="1.7"/>
+<path d="M419 59v31m-26-25 19 4m-19 6 19 4m14-10 19-4m-19 14 19-4" stroke="#91aa94" stroke-width="1.7" stroke-linecap="round"/>
+<g fill="#fbefd1" stroke="#9caa94"><circle cx="104" cy="126" r="13"/><circle cx="260" cy="126" r="13"/><circle cx="419" cy="126" r="13"/></g>
+<g fill="#395649" font-family="system-ui,sans-serif" font-weight="700" font-size="14" text-anchor="middle"><text x="104" y="131">1</text><text x="260" y="131">2</text><text x="419" y="131">3</text></g>
+</svg><figcaption>ವರ್ಷ, ಪ್ರಶಸ್ತಿಯ ವಿಭಾಗ ಮತ್ತು ಪುರಸ್ಕೃತರು: ದಾಖಲೆಯ ಮೂರು ಸುಳಿವುಗಳು.</figcaption></figure>`;
