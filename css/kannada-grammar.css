@@ -36,3 +36,11 @@
 }
 
 @layer responsive{.kg-study .kg-compass{max-width:430px;margin:20px auto;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.kg-study .kg-compass .ka-letter strong{font-size:clamp(14px,2.2vw,22px)!important;overflow-wrap:anywhere;text-align:center}.kg-study .kg-compass .ka-letter:nth-child(5){background:#d6e6ca}.kg-study .ge-table{max-width:100%}.kg-study .ge-lesson{min-width:0}.kg-study .kg-equation-tiles .ka-letter{max-width:100%}}
+
+@layer responsive {
+.kg-study .kg-adjacent{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.kg-study .kg-adjacent>a,.kg-study .kg-pending{display:grid;gap:5px;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:13px;padding:12px 14px;overflow-wrap:anywhere}
+.kg-study .kg-adjacent>a:hover,.kg-study .kg-adjacent>a:focus-visible{border-color:var(--forest)}
+.kg-study .kg-adjacent span,.kg-study .kg-adjacent small{font-size:.86rem;color:var(--muted)}
+.kg-study .kg-adjacent>.kg-pending{font-size:inherit}
+}

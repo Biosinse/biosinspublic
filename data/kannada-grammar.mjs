@@ -1,4 +1,5 @@
 import {nounChapter} from './kannada-nouns.mjs';
+import {pronounChapter} from './kannada-pronouns.mjs';
 // Source-based study lessons; English explanations expanded from the supplied Kannada text. Not official previous-year exam questions.
 export const grammarChapters=[
   {
@@ -825,4 +826,4 @@ export const grammarChapters=[
     "source": "FDA_SDA_04_Kannada_Tadbhava_Tatsama.pdf"
   }
 ];
-grammarChapters.push(nounChapter);
+grammarChapters.push(nounChapter,pronounChapter);

@@ -1,5 +1,6 @@
 """Cross-browser regression for Kannada grammar lessons using generated static files."""
 from pathlib import Path
+import os
 import mimetypes
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright, expect
@@ -27,7 +28,7 @@ def run(browser, width, height):
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     page.locator("[data-ka-mode=kn]").click()
     expect(page.locator("[data-ka-mode=kn]")).to_have_attribute("aria-pressed","true")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28)]:
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
         expect(page.locator(".kg-english").first).to_be_hidden()
@@ -57,14 +58,32 @@ def run(browser, width, height):
             check.check()
             page.reload()
             expect(page.locator("[data-kg-check]").first).to_be_checked()
+        if slug == "pronouns":
+            expect(page.locator("[data-kg-visual=roles] + .ge-table table")).to_be_visible()
+            expect(page.locator(".kg-adjacent").get_by_text("ಕ್ರಿಯಾಪದ")).to_be_visible()
+            second = page.locator("[data-kg-question]").nth(1)
+            wrong = (int(second.get_attribute("data-correct")) + 1) % 4
+            second.locator(f'input[value="{wrong}"]').check()
+            expect(second.locator(".ge-explanation")).to_be_visible()
+            expect(page.locator("[data-kg-score]")).to_have_text("ಸರಿಯಾದ ಉತ್ತರಗಳು: 0 / 28 · ಉತ್ತರಿಸಿದವು: 1")
+            expect(page.locator("[data-kg-progress]")).to_have_js_property("value",1)
+            page.reload()
+            expect(second.locator(f'input[value="{wrong}"]')).to_be_checked()
+            expect(page.locator("[data-kg-progress]")).to_have_js_property("value",1)
+            page.locator(".kg-reset").click()
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "nouns/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "pronouns/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         page.locator("[data-kg-mode=kn]").click()
     assert not errors, errors
     ctx.close()
 
 with sync_playwright() as p:
-    for name in ("chromium","firefox","webkit"):
-        browser = getattr(p,name).launch()
+    for name in os.environ.get("KANNADA_TEST_BROWSERS","chromium,firefox,webkit").split(","):
+        options = {"executable_path":os.environ["KANNADA_CHROMIUM_PATH"]} if name == "chromium" and "KANNADA_CHROMIUM_PATH" in os.environ else {}
+        browser = getattr(p,name).launch(**options)
         for width,height in [(390,844),(1280,900)]:
             run(browser,width,height)
             print(f"{name}: Kannada lessons passed at {width} x {height}")
