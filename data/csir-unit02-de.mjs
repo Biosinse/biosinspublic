@@ -42,14 +42,14 @@ export const unit02DE = {
   ["Independent assortment", "Different homolog pairs orient independently at metaphase I, producing different combinations of maternal and paternal chromosomes.", "The second division partitions sisters that may already differ because of crossing over; it does not reshuffle whole homolog pairs."]
  ],'After one premeiotic S phase, follow DNA per nucleus: 2n, 4C → n, 2C → n, 1C. Only the first division reduces the number of chromosome sets.')],
  D5: [table('Reading cell-cycle experiments',['Readout','What an observation supports','What it cannot establish alone'],[
-  ['DNA-content histogram','A typical diploid population shows a 2C peak, intermediate S-phase signal and a 4C peak.','2C does not distinguish G₀ from G₁; 4C does not distinguish G₂ from M.'],
-  ['EdU or BrdU pulse','Label marks nuclei synthesizing DNA during the pulse; pulse–chase can follow the labelled cohort.','A labelled cell is not necessarily still in S phase later; DNA repair synthesis can complicate the readout.'],
-  ['Phospho-histone H3','Useful for identifying cells undergoing mitotic chromosome condensation in many assays.','Signal can begin in late G₂ and disappear before division finishes; interpret with morphology and time course.'],
-  ['FUCCI reporter','A phase reporter separates broad cell-cycle states in living cells over time.','Reporter colour depends on the system and protein turnover; it is not a direct DNA-content measurement.'],
-  ['Doublets in flow cytometry','Two 2C cells recorded together can produce an apparent 4C event.','Check singlet gating before inferring a larger G₂/M population.'],
-  ['Sub-G₁ signal','DNA fragmentation can yield a population below the G₁ peak.','Debris can give similar signals, and not all apoptotic cells form a clear sub-G₁ peak.'],
-  ['Population snapshots','An increased fraction in one phase is compatible with longer residence in that phase.','Changed entry rate, death or sampling can also change proportions; use time-resolved evidence.']
- ],'Pair a state marker with an independent readout: DNA content plus mitotic marker, or a replication pulse plus a time course.')],
+  ["DNA-content distribution", "A typical diploid population shows a 2C peak, an intermediate range enriched for S phase, and a second peak at 4C.", "DNA amount alone cannot tell quiescent G₀ from cycling G₁, or G₂ from mitosis."],
+  ["DNA-synthesis label", "Cells that take up EdU or BrdU into DNA have synthesized DNA during the labeling window.", "A labeled cell need not remain in S phase later. DNA repair synthesis may also contribute signal."],
+  ["Mitotic marker", "Phosphorylated histone H3 can support identification of mitotic cells when interpreted with DNA amount and chromosome shape.", "The signal can emerge near the end of G₂ or diminish before mitosis is over; it is not an exact phase boundary."],
+  ["Phase reporter", "A reporter such as FUCCI helps distinguish broad phase transitions in living cells by changes in reporter signals.", "A reporter estimates phase through protein turnover. Its colors do not directly measure DNA content."],
+  ["Doublet artifact", "Two G₁ cells detected as one event can produce a combined signal similar to that of a single 4C cell.", "An apparent increase in the 4C peak does not prove that more individual cells are in G₂ or mitosis."],
+  ["Sub-G₁ signal", "Cells with substantial DNA loss or fragmentation can appear below the main 2C peak; this can support an apoptosis interpretation.", "Low signal also occurs with debris, and not every apoptotic population develops a distinct sub-G₁ peak."],
+  ["Population snapshot", "A larger fraction in one phase is consistent with cells spending more time in that phase.", "Entry rate, differential cell loss and sampling can also change a snapshot; one time point does not establish cause."]
+ ],'When different states share the same DNA amount, combine DNA content with an independent readout, such as chromosome appearance or a mitotic marker.')],
  D6: [table('Intrinsic and extrinsic apoptosis',['Feature','Mechanism','Readout or distinction'],[
   ['Intrinsic initiation','Cell-internal stress changes the balance of pro- and anti-apoptotic BCL-2 family activity.','BAX/BAK promote mitochondrial outer membrane permeabilization (MOMP); BCL-2-family survival proteins oppose it.'],
   ['Cytochrome c and apoptosome','Released cytochrome c participates in forming the APAF1 apoptosome.','Caspase-9 is the classical initiator downstream of the apoptosome.'],
@@ -134,7 +134,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- D5:commons('Nicoletti assay 2.png','Shinryuu','Public domain',publicDomain,'DNA-content histogram showing an apoptotic sub-G₁ fraction alongside the cycling population. Here the printed 2n and 4n labels refer to DNA content, not ploidy.'),
  D6:{...commons('Schematic illustration of extrinsic and intrinsic pathways of apoptosis.webp','Lei Zhong, Yueshan Li, Liang Xiong and Wenjing Wang','CC BY 4.0',ccby4,'Intrinsic and death-receptor routes to executioner caspases; this overview is broader than a single tissue.'),source:'https://doi.org/10.1038/s41392-021-00572-w'},
  D7:commons('Structural changes of cells undergoing necrosis or apoptosis.png','National Institute on Alcohol Abuse and Alcoholism (NIAAA)','Public domain',publicDomain,'Classic morphological comparison of apoptotic shrinkage with necrotic swelling. The image does not classify specific regulated necrotic pathways.'),
  D8:{...commons('Autophagy diagram PLoS Biology.jpg','Gábor Juhász and Thomas P. Neufeld; original images by Ryan Scott and Noboru Mizushima','CC BY 2.5','https://creativecommons.org/licenses/by/2.5/','The schematic and electron micrographs connect phagophore enclosure with double-membrane autophagosomes.'),source:'https://doi.org/10.1371/journal.pbio.0040036'},

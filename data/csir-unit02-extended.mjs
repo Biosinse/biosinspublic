@@ -149,3 +149,8 @@ unit02Extended.D4[0].originalFigure={
  caption:'Follow one illustrative homolog pair. In meiosis I, each duplicated homolog stays intact. In meiosis II, each sister separates. C measures DNA per nucleus. Crossing over and unequal cytokinesis are omitted to isolate the counting rule; not to scale.',
  width:1000,height:820,blended:true
 };
+unit02Extended.D5[0].originalFigure={
+ src:'/assets/csir/unit02/original/cell-cycle-readouts-biosins.svg',
+ caption:'An idealized DNA-content histogram of a diploid population. The peak heights are illustrative, not measured counts. The lower cards show two possible interpretations of a single 4C nucleus: chromosome appearance and a mitotic marker provide information that DNA amount alone cannot.',
+ width:1000,height:860,blended:true
+};
