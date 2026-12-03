@@ -14,11 +14,13 @@ test('homepage exposes a single prominent English Practice card',()=>{
 });
 test('shared navigation distinguishes current page and current section',()=>{
  const html=shell({title:'Test',description:'Test',content:'Test',pillar:'exams',path:'/exams/example/'});
- assert.match(html,/href="\/exams\/" aria-current="location"/);
+ assert.match(html,/href="\/biology\/" aria-current="location"/);
  assert.match(html,/<nav id="mobile-nav"[^>]*hidden>/);
  assert.match(html,/<a href="\/saved\/">My learning/);
- const landing=shell({title:'Test',description:'Test',content:'Test',pillar:'exams',path:'/exams/'});
- assert.match(landing,/href="\/exams\/" aria-current="page"/);
+ const landing=shell({title:'Test',description:'Test',content:'Test',pillar:'',path:'/biology/'});
+ assert.match(landing,/href="\/biology\/" aria-current="page"/);
+ const general=shell({title:"Test",description:"Test",content:"Test",pillar:"exams",path:"/exams/general/"});
+ assert.match(general,/href="\/exams\/general\/" aria-current="page"/);
 });
 test('responsive navigation CSS and script share a breakpoint',()=>{
  const css=readFileSync(new URL('../css/premium.css',import.meta.url),'utf8');
