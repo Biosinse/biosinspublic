@@ -105,7 +105,7 @@ export const authorWorkBank={
  g('ಆತ್ಮಕಥೆ, ಪ್ರವಾಸ, ವಿಮರ್ಶೆ ಮತ್ತು ಸಂಶೋಧನೆ','Autobiography, travel, criticism and research',`
 ಊರು ಕೇರಿ|ಸಿದ್ಧಲಿಂಗಯ್ಯ|ತಮ್ಮ ಬದುಕಿನ ಆತ್ಮಕಥನ.|Siddalingaiah’s autobiography.
 ಗಾಂಧಿ ಕಥನ|ಡಿ. ಎಸ್. ನಾಗಭೂಷಣ|ಗಾಂಧಿಯವರ ಜೀವನಚರಿತ್ರೆ; ಗಾಂಧಿಯ ಸ್ವಂತ ಆತ್ಮಕಥೆ ಅಲ್ಲ.|A biography of Gandhi, not Gandhi’s autobiography.
-ಕುಡಿ ಎಸರು|ವಿಜಯಾ|ಆತ್ಮಕಥನ; ಒಂದು ಕಾದಂಬರಿ ಎಂದು ವರ್ಗೀಕರಿಸಬೇಡಿ.|An autobiography by Vijaya.
+ಕುದಿ ಎಸರು|ವಿಜಯಾ|ಆತ್ಮಕಥನ; ಒಂದು ಕಾದಂಬರಿ ಎಂದು ವರ್ಗೀಕರಿಸಬೇಡಿ.|An autobiography by Vijaya.
 ಹೊತ್ತು ಕಂತುವ ಮುನ್ನ|ಸಾರಾ ಅಬೂಬಕ್ಕರ್|ಬರಹಗಾರ್ತಿಯ ಆತ್ಮಕಥೆ.|Sarah Aboobacker’s autobiography.
 ಅಮೆರಿಕದಲ್ಲಿ ಗೋರೂರು|ಗೋರೂರು ರಾಮಸ್ವಾಮಿ ಅಯ್ಯಂಗಾರ್|ಪ್ರವಾಸಕಥನ; ಶೀರ್ಷಿಕೆಯಲ್ಲೇ ಲೇಖಕರ ಊರಿನ ಹೆಸರು ಇದೆ.|Travel writing by Gorur.
 ಹಸುರು ಹೊನ್ನು|ಬಿ. ಜಿ. ಎಲ್. ಸ್ವಾಮಿ|ಪ್ರವಾಸಕಥನದ ಜೊತೆಗೆ ಸಸ್ಯ–ಪ್ರಕೃತಿ ಗಮನಿಕೆಗಳು.|Travel and observations of plants and nature.
