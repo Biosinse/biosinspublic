@@ -1,8 +1,8 @@
 name: Kannada notes cross-browser QA
 on:
-  push:
+  pull_request:
     branches: [main]
-    paths:
+    paths: &kannada_paths
       - 'components/kannada-*.mjs'
       - 'components/general-exams.mjs'
       - 'data/kannada-*.mjs'
@@ -11,6 +11,9 @@ on:
       - 'js/kannada-*.js'
       - 'tests/kannada-browser.py'
       - '.github/workflows/kannada-qa.yml'
+  push:
+    branches: [main]
+    paths: *kannada_paths
   workflow_dispatch:
 permissions:
   contents: read
