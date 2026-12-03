@@ -60,3 +60,78 @@
 #ge-score{display:block;font-weight:650;margin-top:16px}
 @media(max-width:900px){.ge-study{display:block}.ge-toc{position:static;max-height:220px;margin-bottom:20px}.ge-lesson{font-size:17px}.ge-art{grid-template-columns:1fr}}
 }
+
+
+/* General exam landing — emerald enamel, brushed gold and accessible motion. */
+@layer responsive {
+  .ge-home-catalogue .ge-category-card {
+    --ge-gold:#ad8645;
+    position:relative;isolation:isolate;overflow:hidden;
+    padding:clamp(22px,2.5vw,30px);gap:12px;
+    border:1px solid #d9cfb7;border-radius:22px;
+    background:linear-gradient(145deg,#fffefa 0%,#f8f6ed 65%,#ecefe3 100%);
+    box-shadow:0 4px 14px #263e2410,inset 0 1px 0 #fff;
+    transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  }
+  .ge-home-catalogue .ge-category-card::before {
+    content:"";position:absolute;z-index:-1;pointer-events:none;inset:0;
+    background:radial-gradient(ellipse at 100% 0%,#d6b56e25,transparent 62%);
+  }
+  .ge-home-catalogue .ge-category-card::after {
+    content:"";position:absolute;pointer-events:none;top:0;left:22px;right:22px;height:1px;
+    background:linear-gradient(90deg,transparent,#c29b56,transparent);opacity:.75;
+  }
+  .ge-home-catalogue .ge-category-medallion {
+    display:grid;place-items:center;flex:none;position:relative;isolation:isolate;overflow:hidden;
+    width:72px;height:72px;border-radius:20px;margin-bottom:5px;
+    background:radial-gradient(ellipse at 24% 12%,#41604c 0%,#214537 43%,#132e26 100%);
+    border:1px solid #c59e58;
+    box-shadow:inset 0 0 0 3px #e6c68120,inset 0 1px 0 #f6d58e70,0 4px 12px #1d342a26;
+    transition:transform .32s ease,box-shadow .32s ease;
+  }
+  .ge-home-catalogue .ge-category-medallion::before {
+    content:"";position:absolute;inset:5px;z-index:-1;border:1px solid #e3bc6c36;border-radius:15px;
+  }
+  .ge-home-catalogue .ge-category-medallion::after {
+    content:"";position:absolute;inset:-55%;pointer-events:none;
+    background:linear-gradient(115deg,transparent 36%,#fff1c43d 48%,transparent 60%);
+    transform:translateX(-90%);opacity:0;
+  }
+  .ge-home-catalogue .ge-category-medallion svg {
+    width:39px;height:39px;overflow:visible;filter:drop-shadow(0 1px 1px #0a211a99);
+  }
+  .ge-home-catalogue .ge-category-card .eyebrow {color:#795a2d;font-weight:700}
+  .ge-home-catalogue .ge-category-card h3 {font-size:clamp(21px,2.2vw,27px);line-height:1.24}
+  .ge-home-catalogue .ge-category-card p {font-size:16px;line-height:1.65;color:#465b50}
+  .ge-home-catalogue .ge-category-card .text-link {color:#6e5228;font-size:14px;gap:9px}
+  .ge-home-catalogue .ge-category-card .text-link .icon {transition:transform .25s ease}
+  .ge-home-catalogue .ge-category-card:focus-visible {outline:3px solid #a27a32;outline-offset:4px;border-color:#a27a32}
+  @media (prefers-reduced-motion:no-preference) {
+    .ge-home-catalogue .ge-category-card {animation:ge-category-arrive .42s cubic-bezier(.22,.61,.36,1) both}
+    .ge-home-catalogue .ge-category-card:nth-child(2) {animation-delay:45ms}
+    .ge-home-catalogue .ge-category-card:nth-child(3) {animation-delay:90ms}
+    .ge-home-catalogue .ge-category-card:nth-child(4) {animation-delay:135ms}
+    .ge-home-catalogue .ge-category-card:nth-child(5) {animation-delay:180ms}
+    .ge-home-catalogue .ge-category-card:nth-child(6) {animation-delay:225ms}
+    .ge-home-catalogue .ge-category-card:nth-child(7) {animation-delay:270ms}
+    .ge-home-catalogue .ge-category-card:nth-child(8) {animation-delay:315ms}
+    .ge-home-catalogue .ge-category-card:active {transform:scale(.985)}
+    .ge-home-catalogue .ge-category-card:focus-visible .ge-category-medallion::after {animation:ge-gold-sweep .75s ease-out}
+  }
+  @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+    .ge-home-catalogue .ge-category-card:hover {transform:translateY(-5px);border-color:#bc985a;box-shadow:0 16px 36px #263e241d,0 3px 10px #b4945421}
+    .ge-home-catalogue .ge-category-card:hover .ge-category-medallion {transform:translateY(-2px) scale(1.055);box-shadow:inset 0 0 0 3px #e6c68126,0 7px 19px #b99a5b48}
+    .ge-home-catalogue .ge-category-card:hover .ge-category-medallion::after {animation:ge-gold-sweep .75s ease-out}
+    .ge-home-catalogue .ge-category-card:hover .text-link .icon {transform:translateX(4px)}
+  }
+  @keyframes ge-category-arrive {from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
+  @keyframes ge-gold-sweep {0%{opacity:0;transform:translateX(-90%)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(90%)}}
+  @media (max-width:600px) {
+    .ge-home-catalogue .ge-category-card {padding:22px;border-radius:18px}
+    .ge-home-catalogue .ge-category-medallion {width:64px;height:64px;border-radius:17px}
+    .ge-home-catalogue .ge-category-medallion svg {width:35px;height:35px}
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .ge-home-catalogue .ge-category-card,.ge-home-catalogue .ge-category-medallion,.ge-home-catalogue .ge-category-medallion::after,.ge-home-catalogue .ge-category-card .text-link .icon {animation:none!important;transition:none!important;transform:none!important;translate:none!important}
+  }
+}

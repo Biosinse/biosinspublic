@@ -12,8 +12,24 @@ const page=(url,title,description,crumbs,body)=>({path:url,title,description,pil
 const section=(title,body)=>'<section class="directory-group"><h2>'+escape(title)+'</h2>'+body+'</section>';
 const notice=copy=>'<div class="directory-notice"><strong>Content status</strong><p>'+escape(copy)+'</p></div>';
 const entryList=entries=>'<ul class="ge-entry-list">'+entries.map(t=>'<li><span>'+escape(t)+'</span><small>Planned</small></li>').join('')+'</ul>';
+// Eight original vector emblems, scoped to the general examination landing page.
+const categoryGlyphs={
+  "central": "<path d=\"M3 12 16 4l13 8v2H3zM5 27h22M3 30h26M7 16v9m6-9v9m6-9v9m6-9v9\"/><circle cx=\"16\" cy=\"10\" r=\"1.5\"/>",
+  "state": "<circle cx=\"16\" cy=\"16\" r=\"12\"/><ellipse cx=\"16\" cy=\"16\" rx=\"5.5\" ry=\"12\"/><path d=\"M4 16h24M7 9.5c5 3 13 3 18 0M7 22.5c5-3 13-3 18 0\"/><path d=\"m22 5 2-2 2 2\" stroke-width=\"1.2\"/>",
+  "defence-police": "<path d=\"M16 3 5 7v8c0 7 4.5 11.5 11 14 6.5-2.5 11-7 11-14V7zM16 7l-7 2.5v5.7c0 4.5 2.8 8 7 10\"/><path d=\"m12 16 3 3 6-7\"/>",
+  "teaching": "<path d=\"m2 12 14-7 14 7-14 7zM7 15v7c5 5 13 5 18 0v-7M29 13v8\"/><circle cx=\"29\" cy=\"23\" r=\"1.2\"/><path d=\"M12 10.5 16 8.5 20 10.5\" stroke-width=\"1.2\"/>",
+  "judiciary": "<path d=\"M16 4v23M10 28h12M6 30h20M5 9h22M7 9l-5 11h10zM25 9l-5 11h10zM2 20c0 3 10 3 10 0m8 0c0 3 10 3 10 0\"/><circle cx=\"16\" cy=\"5\" r=\"2\"/>",
+  "technical": "<path d=\"m13 3 6 0 1 4 3 1.8 4-1.2 3 5.2-3 2.7v3l3 2.7-3 5.2-4-1.2-3 1.8-1 4h-6l-1-4-3-1.8-4 1.2-3-5.2 3-2.7v-3l-3-2.7 3-5.2 4 1.2 3-1.8z\" transform=\"translate(0 -1) scale(1 .97)\"/><circle cx=\"16\" cy=\"16\" r=\"6\"/><circle cx=\"16\" cy=\"16\" r=\"2\"/>",
+  "entrance": "<path d=\"M6 28V13a10 10 0 0 1 20 0v15M3 29h26M10 28V13a6 6 0 0 1 12 0v15M13 19h9m-4-4 4 4-4 4\"/><path d=\"M16 3v4\"/>",
+  "professional": "<rect x=\"5\" y=\"3.5\" width=\"22\" height=\"23\" rx=\"2.5\"/><path d=\"M10 9h12m-12 4h12m-12 4h6\"/><circle cx=\"22\" cy=\"22\" r=\"5\"/><path d=\"m19 26-1 4 4-2 4 2-1-4m-5-4 1.5 1.5 2.5-3\"/>"
+};
+const categoryIcon=slug=>{
+ const id='ge-gold-'+slug;
+ return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
+};
+const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.slug)+'<span class="eyebrow">Explore category</span><h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p><span class="text-link">Explore '+icon('arrow')+'</span></a>';
 export function generalCatalogueSection(){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories">'+grid(groups.filter(g=>!['subjects','practice'].includes(g.slug)).map(g=>card(g.title,g.description,path(g.slug),'book','Explore category')))+'</section></div>';
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories">'+grid(groups.filter(g=>!['subjects','practice'].includes(g.slug)).map(categoryCard))+'</section></div>';
 }
 export function makeGeneralExamPages(){
  const pages=[];
