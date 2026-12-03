@@ -97,13 +97,13 @@ export const unit02BC={
  ['Junction anchoring','Desmosomes connect intermediate filament networks of neighboring cells. Adherens junctions connect their actin networks through associated proteins.','Both junctions help couple cells mechanically. Their cytoskeletal attachments distinguish them even when both use cadherins.']
  ],'Match the filament to its diameter, polarity and motor or junction before deciding what it does.')],
  C1:[t('Read a gene map without mixing landmarks',[
- ['Promoter versus +1','Promoter recruits transcription machinery; +1 marks RNA initiation','The transcription start need not be the start codon.'],
- ['UTRs','Transcribed regions on either side of the coding sequence','Untranslated does not mean untranscribed.'],
- ['Exons and introns','Exons remain in mature RNA; introns are generally removed by splicing','Exons may be translated, untranslated or a mixture.'],
- ['Enhancer','Can affect target promoter at a distance','Nearest gene is not necessarily the target.'],
- ['Gene architecture','Many bacterial operons make polycistronic RNA','A transcription unit need not encode just one protein.'],
- ['Genome size','Includes both coding and noncoding DNA','Size alone does not imply higher complexity or gene count.']
- ],'Trace the transcript boundaries, coding sequence and mature RNA independently.')],
+ ['Promoter versus +1','A promoter helps position the transcription machinery. The +1 position marks the first nucleotide transcribed into RNA.','The start codon marks where translation begins. On a protein-coding transcript, it is usually downstream of +1.'],
+ ['Untranslated regions','The 5′ and 3′ untranslated regions (UTRs) flank the coding sequence in mature messenger RNA.','UTRs are transcribed and can be part of exons even though they do not encode the protein.'],
+ ['Exons and introns','Both appear in a typical primary transcript. Splicing removes introns and joins the exons retained in that RNA isoform.','An exon can contain coding sequence, untranslated sequence, or both. Exon does not mean protein-coding.'],
+ ['Enhancers','An enhancer is a DNA region that can increase transcription from a target promoter, sometimes across a long genomic interval.','The closest gene is not necessarily the target; enhancer activity is not restricted to upstream DNA.'],
+ ['Genes and transcription units','Many bacterial operons are transcribed into a single RNA that contains several coding regions for different proteins.','One RNA molecule or one transcription start site does not automatically mean one protein product.'],
+ ['Genome size','Genome size counts all DNA, including coding sequence, introns, intergenic regions and repeated DNA.','A larger genome need not have more protein-coding genes or greater organismal complexity.']
+ ],'Trace the start of transcription, the start and stop of translation, and the splice joins separately.')],
  C2:[t('Unique, tandem and interspersed DNA',[
  ['Unique or low-copy','One or few copies per haploid genome','Not all low-copy DNA encodes proteins.'],
  ['Microsatellites','Short tandemly repeated units','Repeat-number changes can alter allele length.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- C1:['Gene structure eukaryote 2 annotated.svg','Thomas Shafee','CC BY 4.0',by('4.0'),'Gene landmarks and the relationship between DNA and RNA.'],
  C2:['Tandem and interspersed repeat schematic.png','Raspberry Neuron','CC BY-SA 4.0',sa('4.0'),'Tandem repeat copies contrasted with dispersed copies.'],
  C4:['Chromosome.svg','Magnus Manske, Dietzel65 and Tryphon','CC BY-SA 3.0',sa('3.0'),'Sister chromatids, chromosome arms and the centromere.'],
  C5:['Transposable elements (2).png','Arvid Ågren and Andrew G. Clark','CC BY 2.5',by('2.5'),'Conceptual comparison of RNA-intermediate and DNA-intermediate mobility.']

@@ -104,3 +104,8 @@ unit02Extended.B12[0].originalFigure={
  caption:'Compare the relative widths and shapes of actin filaments, intermediate filaments and microtubules. Actin and microtubules have two different ends and serve as tracks for different motors; intermediate filaments are nonpolar and help resist stretching. Thicknesses are approximate and the lengths are schematic.',
  width:1000,height:805,blended:true
 };
+unit02Extended.C1[0].originalFigure={
+ src:'/assets/csir/unit02/original/gene-map-and-rna-landmarks-biosins.svg',
+ caption:'Follow a generic eukaryotic gene from DNA to pre-mRNA and then mature mRNA. The +1 mark begins transcription, not translation. The pre-mRNA contains both exons and introns; in this example, splicing joins three exons and leaves the 5′ and 3′ untranslated regions on either side of the coding sequence. One simplified route is shown. Not to scale.',
+ width:1000,height:805,blended:true
+};
