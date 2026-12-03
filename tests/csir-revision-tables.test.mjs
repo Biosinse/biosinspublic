@@ -245,5 +245,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(c1,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.C1[0].rows.length,6);
  assert.ok(unit02Extended.C1[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
- assert.match(byPath.get(unit+'section-c/subsection-c2/table-01/').content,/hy-published-figure/);
+ const c2=byPath.get(unit+'section-c/subsection-c2/table-01/').content;
+ assert.match(c2,/hy-original-figure hy-blended-plate/);
+ assert.match(c2,/class="hy-figure-media hy-enlarge-figure" href="[^"]*unique-tandem-and-interspersed-dna-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(c2,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.C2[0].rows.length,6);
+ assert.ok(unit02Extended.C2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-c/subsection-c3/table-01/').content,/hy-published-figure/);
 });
