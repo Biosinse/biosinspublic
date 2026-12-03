@@ -64,7 +64,7 @@ test('Unit 02 follows official A–E sequence and A1 contains nine detailed illu
   if(i<=8){
    assert.match(html,/hy-original-figure hy-blended-plate/);
    const plate=['cell-organization','gram-envelopes','cell-coverings','peptidoglycan-crosslinks','peptidoglycan-assembly','bacterial-surface-components','surface-coats-and-matrix','plant-wall-layers','wall-loss-and-plasmolysis'][i];
-   assert.ok(html.includes('class="hy-figure-media hy-enlarge-figure" href="/assets/csir/unit02/original/'+plate+'-biosins.'+(i===0?'webp':'svg')+'" target="_blank"'));
+   assert.ok(html.includes('class="hy-figure-media hy-enlarge-figure" href="/assets/csir/unit02/original/'+plate+'-biosins.'+([0,6].includes(i)?'webp':'svg')+'" target="_blank"'));
    assert.match(html,/Tap to enlarge/);
    assert.doesNotMatch(html,/hy-published-figure|hy-brand-underlay/);
    assert.ok(t.rows.every(r=>r.slice(1).every(c=>c.split(/\s+/).length>=7)));
@@ -129,7 +129,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.equal(Object.keys(unit02Extended).length,37);
  const a2=byPath.get(unit+'section-a/subsection-a2/table-01/').content;
  assert.match(a2,/hy-original-figure hy-blended-plate/);
- assert.match(a2,/class="hy-figure-media hy-enlarge-figure" href="[^"]*fluid-mosaic-bilayer-biosins\.svg" target="_blank"/);
+ assert.match(a2,/class="hy-figure-media hy-enlarge-figure" href="[^"]*fluid-mosaic-bilayer-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(a2,/hy-brand-underlay|hy-published-figure|membrane-architecture\.webp/);
  assert.ok(unit02Extended.A2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const a3=byPath.get(unit+'section-a/subsection-a3/table-01/').content;
