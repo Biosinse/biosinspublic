@@ -1,3 +1,4 @@
+import {addGateXLPages} from './gate-xl-2027.mjs';
 import {csirPypPracticePanel} from './csir-pyp-practice.mjs';
 import {originalPaper} from '../data/past-papers.mjs';
 import {addHighYieldPages,tableLibraryRoot,tableUnitUrl} from './csir-revision-tables.mjs';
@@ -79,9 +80,13 @@ const addPracticeAssets=(page,e,p)=>{
 };
 const pending=(type)=>'<div class="directory-notice"><strong>'+escape(type)+' content in preparation</strong><p>This page is organised for future verified BioSins material. No completed lesson, revision sheet or previous-year paper is claimed.</p></div>';
 export function makeDirectoryPages(){
-const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>pages.push({path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page'+(path.startsWith(tableLibraryRoot)?' hy-library-page':''),styles:['/css/exam-directory.css',...(path.startsWith(tableLibraryRoot)?['/css/revision-reader-v2.css']:[])],...(path.startsWith(tableLibraryRoot)?{scripts:['/js/revision-reader-v2.js']}:{}),indexable});
+const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>{
+ const page={path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page'+(path.startsWith(tableLibraryRoot)?' hy-library-page':''),styles:['/css/exam-directory.css',...(path.startsWith(tableLibraryRoot)?['/css/revision-reader-v2.css']:[])],...(path.startsWith(tableLibraryRoot)?{scripts:['/js/revision-reader-v2.js']}:{}),indexable};
+ pages.push(page);return page;
+};
 for(const e of examDirectory){
  if(e.existing)continue;
+ if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base,yearSlots});continue;}
  const er=root(e), ec=[...base,[e.name,er]];
  add(er,e.name,'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?['ug','pg'].map(level=>'<h2 class="directory-heading">CUET '+level.toUpperCase()+'</h2>'+grid(e.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name))))).join(''):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name))))),e.slug==='csir-net'||e.slug==='upessc');
  for(const p of e.papers){
