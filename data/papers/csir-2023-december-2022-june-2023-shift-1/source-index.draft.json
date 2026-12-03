@@ -1,6 +1,6 @@
 {
   "status": "source-verified-index",
-  "source": "Original NTA June 2023 Life Sciences Shift 1 exam bank, June 6, 2023, 9 AM\u201312 PM, delivered by National Digital Library of India.",
+  "source": "Original NTA June 2023 Life Sciences Shift 1 exam bank, June 6, 2023, 9 AM–12 PM, delivered by National Digital Library of India.",
   "sourceRecord": "https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ls_S1_jun_2023",
   "sourcePdf": "https://ndl.iitkgp.ac.in/serveFile/csir_net/69fd7600eae33b3c240bab2c",
   "sourceSha256": "fab0c78e8f61ff8b503df8d4a2aaa701862f053cd817db6b5abc27533c0a25f2",
@@ -586,10 +586,8 @@
       "n": 65,
       "questionId": "703065",
       "part": "B",
-      "headerPage": 48,
-      "correctSourceOptions": [
-        1
-      ]
+      "correctSourceOptions": "excluded",
+      "withheld": true
     },
     {
       "n": 66,
@@ -1054,10 +1052,8 @@
       "n": 117,
       "questionId": "703117",
       "part": "C",
-      "headerPage": 126,
-      "correctSourceOptions": [
-        2
-      ]
+      "correctSourceOptions": "excluded",
+      "withheld": true
     },
     {
       "n": 118,

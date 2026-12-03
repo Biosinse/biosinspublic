@@ -75,6 +75,12 @@ rows, key = [], {}
 for q, m in zip(draft, index["rows"], strict=True):
     n, qid = q["n"], q["id"]
     assert n == m["n"] == len(rows)+1 and qid == m["questionId"] and q["part"] == m["part"]
+    if q.get("withheld"):
+        assert m.get("withheld") and m["correctSourceOptions"] == "excluded"
+        assert q["options"] == q["optionText"] == []
+        rows.append({k: q[k] for k in ("n","id","part","options","optionText","withheld","stem")})
+        key[qid] = "excluded"
+        continue
     assert len(q["optionText"]) == len(set(q["optionText"])) == 4
     assert all(t.strip() for t in [q["stem"], *q["optionText"]])
     row = {k: q[k] for k in ("n", "id", "part", "stem", "optionText", "options")}
@@ -104,6 +110,7 @@ manifest = dict(
     nativeBlobSha=sha(data), keySource=index["officialKeySource"],
     source="Original NTA December 2022–June 2023 merged-cycle Life Sciences Shift 1 question paper preserved by the National Digital Library of India, 6 June 2023, 9 AM–12 PM. English question text and all original printed question IDs preserved. Figure assets use bounded original crops from the checksum-verified examination pages.",
     answerKeyType="official-source-copy", answerKey=key,
+    answerNotes={id: "Question not available for attempts or scoring." for id, grade in key.items() if grade == "excluded"},
 )
 (base / "manifest.json").write_bytes(jsonbytes(manifest))
 print(f"145 native questions, 580 options, {len(list(out.glob('*.png')))} original crops, and 145 official scoring rows")
