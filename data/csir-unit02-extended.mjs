@@ -105,9 +105,9 @@ unit02Extended.B12[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.C1[0].originalFigure={
- src:'/assets/csir/unit02/original/gene-map-and-rna-landmarks-biosins.svg',
- caption:'Follow a generic eukaryotic gene from DNA to pre-mRNA and then mature mRNA. The +1 mark begins transcription, not translation. The pre-mRNA contains both exons and introns; in this example, splicing joins three exons and leaves the 5′ and 3′ untranslated regions on either side of the coding sequence. One simplified route is shown. Not to scale.',
- width:1000,height:805,blended:true
+ src:'/assets/csir/unit02/original/gene-map-and-rna-landmarks-biosins.webp',
+ caption:'This example uses a eukaryotic gene with three exons and two introns. The +1 site starts transcription, not translation. RNA processing removes introns and joins the exons; the mature RNA has a cap, untranslated regions flanking the coding sequence and a poly(A) tail. These stages are simplified and not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.C2[0].originalFigure={
  src:'/assets/csir/unit02/original/unique-tandem-and-interspersed-dna-biosins.svg',
