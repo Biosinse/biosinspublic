@@ -9,7 +9,7 @@
 <path d="M128 423 C198 425 224 422 278 403 C319 389 349 336 388 285 C441 216 464 198 503 191 C551 183 607 184 672 194 C713 201 735 210 765 239 C802 275 833 305 894 321 L894 456 H128 Z" fill="url(#curve)"/>
 <path d="M128 423 C198 425 224 422 278 403 C319 389 349 336 388 285 C441 216 464 198 503 191 C551 183 607 184 672 194 C713 201 735 210 765 239 C802 275 833 305 894 321" fill="none" stroke="#587d69" stroke-width="5" stroke-linecap="round"/>
 <g transform="translate(76 306) rotate(-90)"><text x="0" y="0" text-anchor="middle" font-size="22">Population signal</text></g>
-<text x="191" y="396" text-anchor="middle" font-size="27">Lag</text><text x="337" y="269" text-anchor="middle" font-size="23">Rising region</text><text x="585" y="157" text-anchor="middle" font-size="27">Stationary</text><text x="811" y="226" text-anchor="middle" font-size="25">Decline</text>
+<text x="191" y="396" text-anchor="middle" font-size="27">Lag</text><text x="302" y="269" text-anchor="middle" font-size="23">Rising region</text><text x="585" y="157" text-anchor="middle" font-size="27">Stationary</text><text x="811" y="226" text-anchor="middle" font-size="25">Decline</text>
 <text x="513" y="499" text-anchor="middle" font-size="24">Order of observations</text>
 <text x="505" y="565" transform="rotate(-15 505 565)" opacity=".24" text-anchor="middle" font-size="29">Biosins.com</text>
 <text x="500" y="631" text-anchor="middle" font-size="32">Cell count is not the same as biomass</text>
