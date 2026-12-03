@@ -2,7 +2,7 @@
   "format": "native-v2",
   "reviewStatus": "approved",
   "figurePolicy": "original-crops-only",
-  "nativeBlobSha": "a9e3d6fa59e5154642ba14fbf5cbd856c942ae13",
+  "nativeBlobSha": "3900fbd033a989c2fe28bb319e1008cca054fb3b",
   "source": "Original 28 July 2025 Shift 1 response-sheet order; user-supplied June 2025 paper cross-checked against alternate question order by all 145 question IDs. Original diagram-only crops from the checksum-matched alternate source PDF. The final source question has original question ID but local option identifiers because the original option IDs were not printed.",
   "answerKey": {
     "835594656": [
@@ -268,9 +268,7 @@
     "835594743": [
       "8355942970"
     ],
-    "835594744": [
-      "8355942974"
-    ],
+    "835594744": "excluded",
     "835594745": [
       "8355942980"
     ],
@@ -341,9 +339,7 @@
     "835594767": [
       "8355943066"
     ],
-    "835594768": [
-      "8355943071"
-    ],
+    "835594768": "excluded",
     "835594769": [
       "8355943074"
     ],
@@ -446,6 +442,8 @@
     "835594714": "Final source key accepts options 3 or 4.",
     "835594732": "Original option IDs unavailable; the four options retain their printed order and use internal identifiers for scoring.",
     "835594736": "Dropped in the final answer key printed in the supplied paper.",
-    "835594764": "Final source key accepts options 2 or 3."
+    "835594764": "Final source key accepts options 2 or 3.",
+    "835594744": "Question not available for attempts or scoring.",
+    "835594768": "Question not available for attempts or scoring."
   }
 }

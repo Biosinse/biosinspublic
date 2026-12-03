@@ -138,7 +138,13 @@ def reflow(lines):
     return re.sub(r"\n{3,}","\n\n"," ".join(result).replace(" \n","\n").replace("\n ","\n")).strip()
 draft=[]
 for q in rows:
-    n=q["n"]; lines=q["lines"]; marks=[(i,int(m[1])) for i,(_,t) in enumerate(lines) if (m:=re.match(r"^([1-4])\s*\.{1,2}\s*",t))]
+    n=q["n"]
+    if q["id"] == "703589":
+        draft.append(dict(n=n,id=q["id"],part=q["part"],options=[],optionText=[],
+                          stem="This question is not displayed or scored.",withheld=True))
+        key[q["id"]]="excluded"
+        continue
+    lines=q["lines"]; marks=[(i,int(m[1])) for i,(_,t) in enumerate(lines) if (m:=re.match(r"^([1-4])\s*\.{1,2}\s*",t))]
     seq=next((marks[i:i+4] for i in range(len(marks)-3) if [x[1] for x in marks[i:i+4]]==[1,2,3,4]),None)
     if not seq and n not in opts: raise ValueError(("Missing choices",n))
     stemlines=lines[:seq[0][0]] if seq else []

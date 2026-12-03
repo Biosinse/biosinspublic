@@ -1723,25 +1723,7 @@
       "figureRequired": true
     },
     "78": {
-      "stem": "A transformation experiment is performed with two Pneumococcal strains. One strain is resistant to four drugs - A, B, C, and D, whereas the other is sensitive to all the drugs. Both strains are mixed and the mixture is plated on media containing various combinations of the drugs. The colonies obtained on these plates are given below:\n\n| Drugs added | No. of colonies | Drugs added | No. of colonies |\n| A | 1156 | CD | 786 |\n| B | 1148 | ABC | 30 |\n| C | 1161 | ABD | 42 |\n| D | 1139 | ACD | 630 |\n| AB | 46 | BCD | 36 |\n| AC | 640 | ABCD | 30 |\n| AD | 942 |  |  |\n| BC | 51 |  |  |\n\nBased on the above results, which one of the below options represents the most likely order of the drug-resistance genes?",
-      "optionText": [
-        "A-B-C-D",
-        "A-C-B-D",
-        "A-D-C-B",
-        "A-D-B-C"
-      ],
-      "reviewStatus": "text-editorial-pass-completed",
-      "id": "835594768",
-      "options": [
-        "8355943069",
-        "8355943070",
-        "8355943071",
-        "8355943072"
-      ],
-      "printedFinalKey": [
-        3
-      ],
-      "sourceNumber": 119
+      "withheld": true
     },
     "79": {
       "stem": "Match the animal phyla/classes (Column X) with their defining set of characteristics (Column Y).\n\n| Column X | Column Y |\n| A. Phylum Platyhelminthes | i. Bilateral symmetry, pseudocoelomate, complete digestive tract, often microscopic with a corona of cilia. |\n| B. Phylum Annelida | ii. Radial symmetry (often pentamerous as adults), water vascular system, exclusively marine, deuterostomes. |\n| C. Class Insecta | iii. Bilateral symmetry, acoelomate, triploblastic, usually with a flattened body and an incomplete digestive tract (if present). |\n| D. Phylum Echinodermata | iv. Segmented body (metamerism) with a true coelom, chitinous chaetae (typically), closed circulatory system. |\n|  | v. Exoskeleton of chitin, three main body parts (head, thorax, abdomen), six legs, usually with wings in the adult stage. |",
@@ -2189,25 +2171,7 @@
       "sourceNumber": 107
     },
     "100": {
-      "stem": "The following statements are made regarding TAL effectors that play an important role during bacterial pathogenesis in plants.\n\nA. They are bacterial proteins that are translocated into the host plant cells using the type IV secretion system.\nB. They harbour a central DNA-binding region comprising a tandem array of nearly identical repeats.\nC. They can act as both virulence factors as well as avirulence factors.\nD. They are only restricted to members of the Xanthomonas species that infect rice.\n\nWhich one of the following options represents the combination of all correct statements?",
-      "optionText": [
-        "A and B",
-        "B and C",
-        "C and D",
-        "A and D"
-      ],
-      "reviewStatus": "text-editorial-pass-completed",
-      "id": "835594744",
-      "options": [
-        "8355942973",
-        "8355942974",
-        "8355942975",
-        "8355942976"
-      ],
-      "printedFinalKey": [
-        2
-      ],
-      "sourceNumber": 140
+      "withheld": true
     },
     "101": {
       "stem": "Following statements are made regarding the biosynthesis of phytohormones\n\nA. Indole-3-butyric acid is converted to IAA by β-oxidation in peroxisomes.\nB. The gibberellin precursor, geranyl geranyl diphosphate is synthesized in the plastids.\nC. Cytokinins are synthesized from adenine nucleotides and dimethylallyl diphosphate in the mitochondria.\nD. The oxidative reactions that convert xanthoxin to abscisic acid occur in the cytosol.\nE. Cytochrome P450 monooxygenase enzyme family associated with endoplasmic reticulum catalyzes most of the reactions in brassinosteroid biosynthesis.\n\nWhich one of the following combinations contains all correct statements?",

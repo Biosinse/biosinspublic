@@ -2,7 +2,7 @@
   "format": "native-v2",
   "reviewStatus": "approved",
   "figurePolicy": "original-crops-only",
-  "nativeBlobSha": "38dfeeea207c96de4f8cfb774183d94e05bd9796",
+  "nativeBlobSha": "725604d002746aca71ffb6796868a4c9804c8070",
   "source": "User-supplied CSIR NET December 2024 Shift 1 question paper, held 1 March 2025; original question IDs and printed option order preserved. Diagram-only PNG crops extracted from an exact checksum-matched copy of the source. Original option IDs are not printed, so internal stable IDs use the source question ID and option position.",
   "answerKey": {
     "703101": [
@@ -254,9 +254,7 @@
     "703183": [
       "703183-local-4"
     ],
-    "703184": [
-      "703184-local-3"
-    ],
+    "703184": "excluded",
     "703185": [
       "703185-local-2"
     ],
@@ -269,9 +267,7 @@
     "703188": [
       "703188-local-4"
     ],
-    "703189": [
-      "703189-local-4"
-    ],
+    "703189": "excluded",
     "703190": [
       "703190-local-3"
     ],
@@ -320,9 +316,7 @@
     "703205": [
       "703205-local-2"
     ],
-    "703206": [
-      "703206-local-1"
-    ],
+    "703206": "excluded",
     "703207": [
       "703207-local-2"
     ],
@@ -444,6 +438,9 @@
   },
   "answerKeyType": "official-source-copy",
   "answerNotes": {
-    "703245": "The final answer key printed in the supplied paper accepts options 2 or 4. Original exam wording and both accepted alternatives are retained."
+    "703245": "The final answer key printed in the supplied paper accepts options 2 or 4. Original exam wording and both accepted alternatives are retained.",
+    "703189": "Question not available for attempts or scoring.",
+    "703184": "Question not available for attempts or scoring.",
+    "703206": "Question not available for attempts or scoring."
   }
 }

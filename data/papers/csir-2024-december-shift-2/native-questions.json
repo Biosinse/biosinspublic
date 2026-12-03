@@ -2806,21 +2806,10 @@
     "n": 119,
     "id": "703589",
     "part": "C",
-    "sectionNumber": 49,
-    "options": [
-      "703589-local-1",
-      "703589-local-2",
-      "703589-local-3",
-      "703589-local-4"
-    ],
-    "optionIdStatus": "Original option IDs not printed; internal identifiers preserve printed choice positions.",
-    "stem": "The following statements are made about the involvement of the type III protein secretion system (T3SS) during bacterial pathogenesis in plants and animals.\nA. It involves a protein complex that spans both the inner and outer bacterial membranes.\nB. T3SS mostly secretes Avr effector proteins directly into plant apoplast.\nC. The genes encoding conserved components of the T3SS of plant and animal pathogenic bacteria are referred to as Hrp (hypersensitive response and pathogenicity cluster).\nD. Once Avr effectors are delivered inside the plant cell, Hrp proteins are not needed for the activation of the defence response.\nWhich one of the following options represents the combination of all correct statements?",
-    "optionText": [
-      "A and C",
-      "B and C",
-      "A and D",
-      "B and D"
-    ]
+    "options": [],
+    "optionText": [],
+    "stem": "This question is not displayed or scored.",
+    "withheld": true
   },
   {
     "n": 120,
