@@ -78,14 +78,13 @@ export const unit02DE = {
   ["Survival versus death", "Autophagy often supports survival by recycling cellular material and removing selected cargo during stress.", "Seeing autophagy in a dying cell is not enough. Autophagy-dependent death requires evidence that the process contributes causally."]
  ],'Flux is passage through the whole pathway. If an intermediate accumulates, consider both faster arrival and slower removal.')],
  E1: [table('Microbial growth, nutrition and energetic labels',['Concept','What the label describes','Exam distinction'],[
-  ['Growth','Population growth often means an increase in cell number; biomass is a separate measure.','An enlarging cell or clump may increase biomass without increasing the measured count.'],
-  ['Phototroph / chemotroph','Energy comes principally from light or from chemical reactions, respectively.','Energy source does not by itself identify the carbon source.'],
-  ['Lithotroph / organotroph','Electrons are donated principally by inorganic or organic compounds, respectively.','Classify electron donor separately from energy and carbon source.'],
-  ['Autotroph / heterotroph','Autotrophs use inorganic carbon such as CO₂ as their main carbon source; heterotrophs acquire organic carbon.','Autotrophy is not synonymous with photosynthesis.'],
-  ['Respiration and fermentation','Respiration uses an electron transport chain with a terminal electron acceptor; fermentation balances redox without a respiratory acceptor.','Anaerobic respiration and fermentation are not equivalent.'],
-  ['Facultative anaerobe','Can grow with or without oxygen using suitable metabolic options.','Unlike an aerotolerant anaerobe, a facultative anaerobe can use oxygen for respiration when available.'],
-  ['Nutritional requirements','Macronutrients are needed in larger amounts than micronutrients; growth factors are required organic compounds the organism cannot make sufficiently.','A compound may be essential even when required only in small quantities.']
- ],'Decode nutritional terms using three independent questions: where do energy, electrons and carbon come from?')],
+  ["Population growth versus biomass", "Population growth describes a change in cell number. Biomass describes the total amount of cellular material.", "Individual cells can get larger without becoming more numerous. Always check which quantity a graph reports."],
+  ["Energy: phototroph or chemotroph", "A phototroph derives energy from light. A chemotroph derives energy from chemical reactions.", "This label names the energy source only. It does not say where the carbon or electrons come from."],
+  ["Electrons: lithotroph or organotroph", "A lithotroph uses inorganic electron donors. An organotroph takes electrons from organic compounds.", "An electron donor gives up electrons; it is not the electron acceptor or necessarily the carbon source."],
+  ["Carbon: autotroph or heterotroph", "An autotroph builds organic molecules using inorganic carbon such as carbon dioxide. A heterotroph obtains carbon from organic compounds.", "Autotrophy does not mean photosynthesis. An autotroph can be classified independently by its energy source."],
+  ["Reading combined names", "A chemolithoautotroph is described by three labels: chemical energy, inorganic electron donors and inorganic carbon.", "The three labels answer different questions. Do not assume that a single label implies the other two."],
+  ["Respiration versus fermentation", "Respiration transfers electrons through a respiratory chain to a terminal acceptor. Fermentation balances electron transfer without a respiratory chain.", "Respiration does not always require oxygen. The absence of oxygen does not by itself identify fermentation."]
+ ],'Read each part of a nutritional label separately: what supplies energy, what donates electrons, and what supplies carbon?')],
  E2: [table('Growth curves, doubling time and measurement',['Concept','Calculation or pattern','Interpretation trap'],[
   ['Lag','Population number may change little during adaptation.','Lag is not necessarily metabolic inactivity.'],
   ['Exponential','Under the simple model, N(t) = N₀e^(μt) and doubling time g = ln(2)/μ.','Fit μ using the slope of ln(N) versus time only over the exponential interval.'],
@@ -134,7 +133,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- E1:{...commons('Plphys v161 3 1334 f2C.jpg','Anindita Bandyopadhyay, Thanura Elvitigala, Michelle Liberton and Himadri B. Pakrasi','CC BY 4.0',ccby4,'Published cyanobacterial micrograph: thylakoids illustrate a light-energy system and carboxysomes illustrate compartments supporting CO₂ fixation.'),source:'https://doi.org/10.1104/pp.112.208231'},
  E2:commons('Bacterial growth en.svg','M. Komorniczak','CC BY-SA 3.0',bysa3,'Conceptual batch growth curve showing lag, exponential, stationary and decline phases.'),
  E3:commons('Binary Fission 2.svg','Ecoddington14','CC BY-SA 3.0',bysa3,'Illustrated sequence of chromosome duplication, partitioning and division in a representative bacterium.'),
  E4:{...commons('Chaperonin 1AON.png','Thomas Splettstoesser','CC BY-SA 3.0',bysa3,'Structure of the GroEL–GroES folding complex, illustrating one type of cellular defence against protein misfolding.'),source:'https://www.rcsb.org/structure/1AON'},
