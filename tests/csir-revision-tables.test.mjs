@@ -308,7 +308,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.D6[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const d7=byPath.get(unit+'section-d/subsection-d7/table-01/').content;
  assert.match(d7,/hy-original-figure hy-blended-plate/);
- assert.match(d7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*cell-death-morphology-biosins\.svg" target="_blank"/);
+ assert.match(d7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*cell-death-morphology-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(d7,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.D7[0].rows.length,6);
  assert.ok(unit02Extended.D7[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
