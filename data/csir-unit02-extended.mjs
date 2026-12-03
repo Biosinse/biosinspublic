@@ -179,3 +179,10 @@ unit02Extended.E2[0].originalFigure={
  caption:'An abstract, unit-free sketch of four textbook curve regions. The small illustrations show why a cell count and total biomass can tell different stories. No plotted values or intervals represent measured data.',
  width:1000,height:870,blended:true
 };
+
+unit02Extended.E3[0].originalFigure={
+ src:'/assets/csir/unit02/original/microbial-cell-division-morphology-biosins.svg',
+ caption:'Original shaded cutaways of representative microbial cells. Compare a constricting outline, an attached pair with a visible septum, and separated daughters. The diagram illustrates morphology rather than species identity, elapsed time or molecular machinery. Not to scale.',
+ width:1000,height:1000,blended:true
+};
+unit02Extended.E3[0].reading=[['Bacterial cell division at a glance','https://pmc.ncbi.nlm.nih.gov/articles/PMC7157936/'],['Division site positioning in bacteria','https://pmc.ncbi.nlm.nih.gov/articles/PMC3910319/']];
