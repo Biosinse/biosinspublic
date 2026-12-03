@@ -493,3 +493,20 @@ export const awardRecordMap=`<figure class="kg-visual" data-kg-visual="award-rec
 <g fill="#fbefd1" stroke="#9caa94"><circle cx="104" cy="126" r="13"/><circle cx="260" cy="126" r="13"/><circle cx="419" cy="126" r="13"/></g>
 <g fill="#395649" font-family="system-ui,sans-serif" font-weight="700" font-size="14" text-anchor="middle"><text x="104" y="131">1</text><text x="260" y="131">2</text><text x="419" y="131">3</text></g>
 </svg><figcaption>ವರ್ಷ, ಪ್ರಶಸ್ತಿಯ ವಿಭಾಗ ಮತ್ತು ಪುರಸ್ಕೃತರು: ದಾಖಲೆಯ ಮೂರು ಸುಳಿವುಗಳು.</figcaption></figure>`;
+
+export const readingEvidence=`<figure class="kg-visual" data-kg-visual="reading-evidence">
+<svg viewBox="0 0 520 174" width="520" height="174" aria-hidden="true" focusable="false">
+<defs><linearGradient id="re-bg" x2="0" y2="1"><stop stop-color="#e8efea"/><stop offset="1" stop-color="#f6ebd6"/></linearGradient><linearGradient id="re-book" x2="1" y2="1"><stop stop-color="#fff9eb"/><stop offset="1" stop-color="#e5d8b8"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="172" rx="20" fill="url(#re-bg)" stroke="#d8ded3"/>
+<path d="M42 117q99-10 206-1t231-1" fill="none" stroke="#a5b39d" stroke-dasharray="5 7" stroke-width="2"/>
+<path d="M49 41q25-6 54 9 28-15 55-9v60q-26-4-55 10-30-14-54-10z" fill="#91a999" stroke="#6c9381" stroke-width="2"/>
+<path d="M55 34q24-5 48 9 25-14 49-9v60q-25-2-49 12-25-14-48-12z" fill="url(#re-book)" stroke="#a99e81" stroke-width="1.6"/>
+<path d="M103 43v61m-39-55 30 7m-30 7 30 7m-30 7 30 7m17-28 31-7m-31 21 31-7m-31 21 31-7" fill="none" stroke="#a6a58b" stroke-width="1.65" stroke-linecap="round"/>
+<path d="m278 77 25 26" stroke="#688b80" stroke-width="10" stroke-linecap="round"/>
+<circle cx="256" cy="56" r="29" fill="#dfece6" fill-opacity=".8" stroke="#6d9384" stroke-width="4"/>
+<path d="M242 53h28m-28 10h22" stroke="#92b09b" stroke-width="3" stroke-linecap="round"/>
+<rect x="375" y="35" width="89" height="70" rx="10" fill="url(#re-book)" stroke="#a5ab8d" stroke-width="1.8"/>
+<path d="m386 56 6 6 9-11m-15 25 6 6 9-11m10-15h39m-39 20h31" fill="none" stroke="#6d9981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fbefd6" stroke="#9eaf96"><circle cx="104" cy="130" r="13"/><circle cx="257" cy="130" r="13"/><circle cx="419" cy="130" r="13"/></g>
+<g fill="#425d50" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="104" y="135">1</text><text x="257" y="135">2</text><text x="419" y="135">3</text></g>
+</svg><figcaption>ಪಠ್ಯವನ್ನು ಓದಿ, ಸಾಕ್ಷ್ಯವನ್ನು ಗುರುತಿಸಿ, ನಂತರ ಉತ್ತರವನ್ನು ಪರಿಶೀಲಿಸಿ.</figcaption></figure>`;
