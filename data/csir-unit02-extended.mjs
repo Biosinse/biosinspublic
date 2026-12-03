@@ -139,3 +139,8 @@ unit02Extended.D2[0].originalFigure={
  caption:'Three gates compare where a typical mammalian cell can pause: before S phase, before mitosis, and before anaphase. The tiles distinguish the pending event from normal progression. The diagram is a conceptual comparison, not a complete list of cell-cycle controls.',
  width:1000,height:860,blended:true
 };
+unit02Extended.D3[0].originalFigure={
+ src:'/assets/csir/unit02/original/mitotic-landmarks-and-anaphase-biosins.svg',
+ caption:'Three snapshots of representative open mitosis contrast early condensation, alignment at the spindle equator, and re-forming daughter nuclei. The lower sketches isolate two components of anaphase: in A, chromosomes move closer to their own poles; in B, the poles move farther apart. These movements can overlap. Not to scale.',
+ width:1000,height:900,blended:true
+};

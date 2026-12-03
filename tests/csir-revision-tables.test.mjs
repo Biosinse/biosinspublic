@@ -282,5 +282,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(d2,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.D2[0].rows.length,7);
  assert.ok(unit02Extended.D2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
- assert.match(byPath.get(unit+'section-d/subsection-d3/table-01/').content,/hy-published-figure/);
+ const d3=byPath.get(unit+'section-d/subsection-d3/table-01/').content;
+ assert.match(d3,/hy-original-figure hy-blended-plate/);
+ assert.match(d3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*mitotic-landmarks-and-anaphase-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(d3,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.D3[0].rows.length,7);
+ assert.ok(unit02Extended.D3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-d/subsection-d4/table-01/').content,/hy-published-figure/);
 });

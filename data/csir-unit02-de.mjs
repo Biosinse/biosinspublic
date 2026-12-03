@@ -23,14 +23,14 @@ export const unit02DE = {
   ['APC/C and separase','APC/C–CDC20 promotes securin destruction. Separase is then free to cleave cohesin so the sister chromatids can separate.','APC/C marks regulators for destruction; separase is the enzyme that cuts cohesin. These are different jobs.']
  ],'For each checkpoint, identify the transition being delayed and what the cell has not yet completed.')],
  D3: [table('Mitosis: structural landmarks and segregation',['Stage or structure','What changes','Exam distinction'],[
-  ['Prophase','Chromatin condenses and the spindle begins to assemble.','In a typical open mitosis, the nuclear envelope has not yet fully disassembled.'],
-  ['Prometaphase','Nuclear-envelope breakdown allows spindle microtubules to contact kinetochores.','A centromere is a chromosomal region; a kinetochore is the protein assembly built there.'],
-  ['Metaphase','Sister kinetochores generally attach to opposite spindle poles; chromosomes align near the equator.','Alignment is an outcome; properly attached kinetochores are central to checkpoint silencing.'],
-  ['Anaphase A','Chromosomes move toward spindle poles as kinetochore fibres shorten.','Poleward chromosome movement is distinct from separation of the poles.'],
-  ['Anaphase B','Spindle poles move farther apart.','Interpolar sliding and cortical forces can contribute; the relative roles vary by cell type.'],
-  ['Telophase','Chromosomes decondense and daughter nuclei re-form in open mitosis.','Reassembly of nuclei is not the same as cleavage of cytoplasm.'],
-  ['Cytokinesis','Animal cells commonly constrict an actomyosin ring; plant cells assemble a cell plate guided by the phragmoplast.','Animal cleavage generally progresses inward; a plant cell plate expands outward.']
- ],'Distinguish attachment, alignment, chromatid separation and spindle elongation; different defects interrupt different steps.')],
+  ['Prophase','Chromosomes condense and the mitotic spindle begins to assemble. During typical open mitosis, the nuclear envelope is still present early on.','Condensation and early spindle assembly occur before the chromosomes line up at the spindle equator.'],
+  ['Prometaphase','The nuclear envelope breaks down in open mitosis, allowing spindle microtubules to contact chromosome kinetochores.','The kinetochore is the protein complex that makes the attachment. The centromere is the chromosome region under it.'],
+  ['Metaphase','Duplicated chromosomes align near the spindle equator, with sister kinetochores typically attached to microtubules from opposite poles.','Alignment alone is not the signal that releases the spindle checkpoint. Attachment status matters.'],
+  ['Anaphase A','After sisters separate, daughter chromosomes move toward their respective poles as kinetochore microtubules typically shorten.','Anaphase A describes the decreasing distance from each chromosome to its pole, not the increasing distance between poles.'],
+  ['Anaphase B','The spindle poles move farther apart, increasing the distance between the two groups of chromosomes.','Anaphase A and B describe different movements. They can overlap, and their relative contributions vary by cell type.'],
+  ['Telophase','Chromosomes begin to decondense and a nuclear envelope re-forms around each separated set in open mitosis.','Making two daughter nuclei is distinct from dividing the cytoplasm; cytokinesis can overlap with telophase.'],
+  ['Cytokinesis','In many animal cells a contractile ring narrows the cleavage furrow. In plants, a cell plate grows toward the existing wall.','Animal cleavage usually progresses inward from the surface. The plant cell plate typically grows outward from the center.']
+ ],'Track attachment, alignment, chromosome-to-pole distance and pole-to-pole distance as separate observations.')],
  D4: [table('Meiosis I versus meiosis II',['Event','Meiosis I','Meiosis II or exam contrast'],[
   ['Before division','One premeiotic S phase produces a diploid 2n, 4C cell.','No second S phase precedes meiosis II.'],
   ['Prophase','Homologs pair; synapsis and recombination occur during prophase I.','Homolog synapsis is not a normal feature of prophase II.'],
@@ -134,7 +134,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- D3:commons('Mitosis Stages.svg','Ali Zifan; spelling correction by Cmglee','CC BY-SA 4.0',bysa4,'Chromosome, spindle and nuclear changes across the stages of open mitosis.'),
  D4:commons('Meiosis Stages.svg','Ali Zifan','CC BY-SA 4.0',bysa4,'The first division separates homologs; the second separates sister chromatids.'),
  D5:commons('Nicoletti assay 2.png','Shinryuu','Public domain',publicDomain,'DNA-content histogram showing an apoptotic sub-G₁ fraction alongside the cycling population. Here the printed 2n and 4n labels refer to DNA content, not ploidy.'),
  D6:{...commons('Schematic illustration of extrinsic and intrinsic pathways of apoptosis.webp','Lei Zhong, Yueshan Li, Liang Xiong and Wenjing Wang','CC BY 4.0',ccby4,'Intrinsic and death-receptor routes to executioner caspases; this overview is broader than a single tissue.'),source:'https://doi.org/10.1038/s41392-021-00572-w'},
