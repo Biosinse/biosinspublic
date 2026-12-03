@@ -53,7 +53,7 @@ const lsCycles=y=>lsHistorical[y]||['december','june'].map((m,i)=>{
  const label=(m==='june'?'June ':'December ')+y,date=printedDates[y][i];
  if(y>=2015||(y===2014&&m==='december')||(y===2013&&m==='june')||(y===2013&&m==='june'))return lsBooklets(m,label,date);
  if(y===2013&&m==='december')return lsCycle(m,label,date,[{slug:'paper',label:'Main examination · printed paper',status:'pending',kind:'printed'},{slug:'guwahati',label:'Guwahati · additional paper',date:'Guwahati examination date to verify',status:'pending',kind:'regional'}]);
- if(y===2012&&m==='december')return lsCycle(m,label,date,[{slug:'set-a',label:'Booklet A',status:'pending',kind:'booklet'}]);
+ if(y===2012)return lsCycle(m,label,date,[{slug:'set-a',label:'Booklet A',status:'pending',kind:'booklet'}]);
  return lsCycle(m,label,date,[{slug:'paper',label:'Printed paper · booklet codes to verify',status:'pending',kind:'printed'}]);
 });
 const lsImported=(year,cycle,entry)=>originalPaper('csir-net','life-sciences',year,cycle,entry);
