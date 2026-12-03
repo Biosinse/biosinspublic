@@ -54,6 +54,11 @@ unit02Extended.B2[0].originalFigure={
  caption:'The upper schematic shows the nuclear lamina below the inner membrane and a nucleolus without a membrane. The magnified cutaway shows the two membranes meeting at a nuclear pore, while the space between them opens into the ER lumen. The bottom compares the opposite effects of nuclear Ran–GTP on classical import and typical export cargo binding. Not to scale.',
  width:1000,height:920,blended:true
 };
+unit02Extended.B3[0].originalFigure={
+ src:'/assets/csir/unit02/original/rough-and-smooth-er-biosins.svg',
+ caption:'Ribosomes sit on the cytosolic surface of rough ER sheets. A connecting tubule continues into ribosome-poor smooth ER, with a continuous lumen. The lower strip distinguishes lumenal folding from ER-associated degradation, in which many persistently misfolded proteins reach the cytosolic proteasome. Not to scale.',
+ width:1000,height:805,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
