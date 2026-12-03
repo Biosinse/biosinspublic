@@ -85,15 +85,14 @@ export const unit02DE = {
   ["Reading combined names", "A chemolithoautotroph is described by three labels: chemical energy, inorganic electron donors and inorganic carbon.", "The three labels answer different questions. Do not assume that a single label implies the other two."],
   ["Respiration versus fermentation", "Respiration transfers electrons through a respiratory chain to a terminal acceptor. Fermentation balances electron transfer without a respiratory chain.", "Respiration does not always require oxygen. The absence of oxygen does not by itself identify fermentation."]
  ],'Read each part of a nutritional label separately: what supplies energy, what donates electrons, and what supplies carbon?')],
- E2: [table('Growth curves, doubling time and measurement',['Concept','Calculation or pattern','Interpretation trap'],[
-  ['Lag','Population number may change little during adaptation.','Lag is not necessarily metabolic inactivity.'],
-  ['Exponential','Under the simple model, N(t) = N₀e^(μt) and doubling time g = ln(2)/μ.','Fit μ using the slope of ln(N) versus time only over the exponential interval.'],
-  ['Doubling arithmetic','If a hypothetical population rises from 100 to 800, it undergoes log₂(8) = 3 doublings.','A tenfold increase is approximately 3.32 doublings, not ten generations.'],
-  ['Stationary','Net population growth approaches zero in the textbook batch curve.','Births and deaths may still occur; a flat curve is not evidence of inactivity.'],
-  ['Decline','Measured viable count falls.','Not every cell loses culturability simultaneously; total biomass can decline on a different schedule.'],
-  ['Optical density','Turbidity is a proxy for light scattering and, over a calibrated range, biomass.','Clumps, dead cells and changing cell size can affect the signal; OD is not a direct viable count.'],
-  ['Colony-forming units','Estimates units capable of forming colonies under the observation conditions.','A clump may form one colony and some viable cells may not form colonies under the chosen conditions.']
- ],'Read the axis label first: population size, log count, turbidity and viable counts answer different questions.')],
+ E2: [table('Growth-curve phases and population readouts',['Concept','What the pattern shows','Exam distinction'],[
+  ["Read the vertical axis", "The plotted quantity could represent cell number, total biomass, or another population signal.", "A rise in a signal does not always mean an equal rise in the number of cells."],
+  ["Lag region", "On a schematic curve, the opening region can look nearly level before the measured population signal rises.", "A nearly flat population signal does not prove that individual cells are inactive."],
+  ["Rising region", "In a textbook curve the exponential region appears between lag and the later plateau. It represents an increasing population signal.", "A rising segment is a visual clue, but the shape alone does not prove an exact mathematical growth law."],
+  ["Stationary region", "A visible plateau means little net change in the quantity shown across that part of the plot.", "A level count does not show whether individual cells entered or left the counted population."],
+  ["Decline region", "A falling curve means that the measured quantity becomes lower across the observations shown.", "A decrease in one readout does not prove that every other population measure declines in the same way."],
+  ["Cell count versus biomass", "Cell count describes how many cells are present. Biomass describes the total amount of biological material.", "The same number of larger cells can represent more biomass. These readouts are not interchangeable."]
+ ],'Name the readout before interpreting a curve. A plateau or decline describes the measured quantity, not every process in the population.')],
  E3: [table('Bacterial division and alternatives',['Event or model','Conceptual role','Exam distinction'],[
   ['Binary fission','Chromosome duplication, segregation and septation produce two descendants in the common model.','Binary fission does not involve a mitotic spindle or eukaryotic mitosis.'],
   ['FtsZ','A GTPase related to tubulin, commonly assembles near the future septum.','The Z ring helps organise division; it does not duplicate DNA.'],
@@ -133,7 +132,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- E2:commons('Bacterial growth en.svg','M. Komorniczak','CC BY-SA 3.0',bysa3,'Conceptual batch growth curve showing lag, exponential, stationary and decline phases.'),
  E3:commons('Binary Fission 2.svg','Ecoddington14','CC BY-SA 3.0',bysa3,'Illustrated sequence of chromosome duplication, partitioning and division in a representative bacterium.'),
  E4:{...commons('Chaperonin 1AON.png','Thomas Splettstoesser','CC BY-SA 3.0',bysa3,'Structure of the GroEL–GroES folding complex, illustrating one type of cellular defence against protein misfolding.'),source:'https://www.rcsb.org/structure/1AON'},
  E5:commons('Antibiotic Resistance Spread.jpg','Centers for Disease Control and Prevention (CDC)','U.S. public domain',publicDomain,'CDC overview of how resistance can spread and why infection prevention and responsible antimicrobial use matter.')
