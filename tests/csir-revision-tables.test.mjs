@@ -290,7 +290,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.D3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const d4=byPath.get(unit+'section-d/subsection-d4/table-01/').content;
  assert.match(d4,/hy-original-figure hy-blended-plate/);
- assert.match(d4,/class="hy-figure-media hy-enlarge-figure" href="[^"]*meiotic-divisions-and-dna-biosins\.svg" target="_blank"/);
+ assert.match(d4,/class="hy-figure-media hy-enlarge-figure" href="[^"]*meiotic-divisions-and-dna-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(d4,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.D4[0].rows.length,8);
  assert.ok(unit02Extended.D4[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));

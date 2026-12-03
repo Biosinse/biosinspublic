@@ -145,9 +145,9 @@ unit02Extended.D3[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D4[0].originalFigure={
- src:'/assets/csir/unit02/original/meiotic-divisions-and-dna-biosins.svg',
- caption:'Follow one illustrative homolog pair. In meiosis I, each duplicated homolog stays intact. In meiosis II, each sister separates. C measures DNA per nucleus. Crossing over and unequal cytokinesis are omitted to isolate the counting rule; not to scale.',
- width:1000,height:820,blended:true
+ src:'/assets/csir/unit02/original/meiotic-divisions-and-dna-biosins.webp',
+ caption:'Follow one illustrative homologous pair. Meiosis I separates the duplicated homologs, leaving each daughter with n chromosomes and 2C DNA. In meiosis II the sister chromatids separate, giving four products with n chromosomes and 1C DNA each. Crossing over is not shown. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D5[0].originalFigure={
  src:'/assets/csir/unit02/original/cell-cycle-readouts-biosins.svg',
