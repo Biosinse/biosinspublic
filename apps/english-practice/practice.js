@@ -211,9 +211,9 @@ function buildQuestions(){
   let requested;
   if(state.countMode==='all') requested=total;
   else requested=Number(state.count)||0;
-  if(total===0) return {questions:[], total, requested:0, warnings:[...warnings,'No eligible questions for '+state.mode+'.'], allocation:[]};
+  if(total===0) return {questions:[], total, requested:0, warnings:[...warnings,'No questions available for '+state.mode+'.'], allocation:[]};
   if(!Number.isInteger(requested)||requested<=0) return {questions:[], total, requested, warnings:[...warnings,'Choose a question count.'], allocation:[]};
-  if(requested>total) return {questions:[], total, requested, warnings:[...warnings,'Only '+total+' eligible question(s) in this scope. Use \u201CUse all eligible\u201D or reduce the count.'], allocation:[]};
+  if(requested>total) return {questions:[], total, requested, warnings:[...warnings,'Only '+total+' question(s) available in this selection. Use all available questions or reduce the count.'], allocation:[]};
   const {alloc}=allocationFor(requested, groups);
   const seed=(Date.now()%2147483647)+Math.floor(Math.random()*100000);
   const rand=mulberry(seed);
@@ -374,7 +374,7 @@ function visibleLeaves() {
 }
 function renderBuilder() {
   const view=document.getElementById('view-builder');
-  view.innerHTML=`<div class="builder-intro"><div class="builder-copy"><span class="eyebrow">SSC ENGLISH · PRACTICE STUDIO</span><h2>Create a mock test</h2><p>Choose what you have studied. Build a test around your own pace and goals.</p><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div><div class="builder-art">${studioArt.book}</div></div>
+  view.innerHTML=`<div class="builder-intro"><div class="builder-copy"><h2>Master Your Vocabulary</h2><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div><div class="builder-art">${studioArt.book}</div></div>
     <div class="builder-layout"><section class="topic-panel"><div class="panel-heading"><h3><span class="step-index">01</span> Study topics</h3>
     <button class="text-action" type="button" id="clearSelBtn">Clear selection</button></div>
     <label class="search-field"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
@@ -461,7 +461,7 @@ function updateLeafCount(leaf) {
   const cfg=perLeafCfg(leaf.id);
   const total=filteredPool(leaf,state.mode).length;
   const range=cfg.from!=null||cfg.to!=null?' · '+(cfg.from??1)+'–'+(cfg.to??metadata(leaf).max):'';
-  node.textContent=total.toLocaleString('en-IN')+' eligible entries'+range;
+  node.textContent=total.toLocaleString('en-IN')+' questions'+range;
 }
 function renderConfig() {
   const el=document.getElementById('configCard');
@@ -475,7 +475,7 @@ function renderConfig() {
       '</div></section>' : '')+
     group('countMode','Questions',[...[10,20,25,50,100,200].map(n=>['preset-'+n,n]),['all','All'],['custom','Custom']],state.countMode)+
     (state.countMode==='custom'?'<label class="custom-field">Number of questions<input id="customCount" type="number" inputmode="numeric" min="1" step="1" value="'+esc(state.count||'')+'"></label>':'')+
-    group('order','Question order',[['source','Source order'],['shuffled','Random order']],state.order)+
+    group('order','Question order',[['source','Alphabetical order'],['shuffled','Random order']],state.order)+
     (state.mode==='drills'?'<details class="advanced"><summary>Answer options</summary><label><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'>Use only words from my selected range</label><p class="small muted">Narrow ranges can use typed recall.</p></details>':'');
   function selectLetter(letter) {
     toggleBookLetter(letter);
@@ -512,7 +512,7 @@ function renderSummary(){
   const mixed=valid && groups.length>1?allocationFor(count,groups).alloc:[];
   const single=state.selected.size===1?leafById([...state.selected][0]):null;
   const replay=state.mode==='original' && single && perLeafCfg(single.id).set!=='ALL' && total>0;
-  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No eligible questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
+  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
   el.innerHTML=`<h3><span class="step-index">03</span> Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · '+esc(letter):''}</p>
     <dl class="summary-metrics"><div><dt>Available</dt><dd>${total.toLocaleString('en-IN')}</dd></div>
     <div><dt>Questions</dt><dd>${valid?count:'—'}</dd></div><div><dt>Duration</dt><dd>${valid?fmtClock(count*20):'—'}</dd></div></dl>
@@ -520,7 +520,7 @@ function renderSummary(){
     ${dups?'<p class="small muted">'+dups+' duplicate questions excluded.</p>':''}
     ${issue?'<p role="status" class="scope-warning">'+esc(issue)+'</p>':''}
     <button class="btn start" id="startBtn" type="button" ${valid?'':'disabled'}>Start test</button>
-    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' eligible questions</button>':''}
+    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' questions</button>':''}
     ${replay?'<button class="btn secondary" id="replayBtn" type="button">Replay this set in printed order</button>':''}
     <p class="small muted">20 seconds per question. The timer continues while you are away.</p>`;
   el.querySelector('#startBtn').onclick=()=>startTest(false);
@@ -849,7 +849,7 @@ async function renderMyResults(){
   document.getElementById('refreshResults').addEventListener('click',()=>renderMyResults());
   document.getElementById('importBackupInput').addEventListener('change',async(e)=>{ const f=e.target.files[0]; if(!f) return; await importBackupFile(f); });
   const list=document.getElementById('myList');
-  if(!subs.length){ list.innerHTML='<section class="history-empty card">'+studioArt.history+'<h3>Your progress starts here</h3><p>No saved results yet. Finish a mock test to see your scores and revision priorities.</p><a class="btn" href="#/builder">Create a mock test</a></section>'; return; }
+  if(!subs.length){ list.innerHTML='<section class="history-empty card">'+studioArt.history+'<h3>Your progress starts here</h3><p>No saved results yet. Finish a mock test to see your scores and revision priorities.</p><a class="btn" href="#/builder">Start practicing</a></section>'; return; }
   list.innerHTML=subs.map(a=>{ const ss=scoreAttempt(a); return '<div class="card" style="margin:8px 0"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><strong>'+new Date(a.createdAt).toLocaleString()+'</strong><div class="muted small">'+esc(a.mode)+letterSuffix(a.scope)+' \u2022 '+a.questions.length+' questions \u2022 Topics: '+esc(a.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</div></div><div>Score <strong>'+ss.score.toFixed(1)+' / '+ss.max+'</strong> \u2022 Accuracy '+(ss.accuracy==null?' \u2014 ':ss.accuracy.toFixed(1)+'%')+' \u2022 Coverage '+ss.coverage.toFixed(1)+'%</div></div><a class="btn secondary small" href="#/results/'+esc(a.id)+'">Open</a></div>'; }).join('');
 }
 function validateBackup(o){
@@ -973,7 +973,7 @@ function renderImport(){
   const el=document.getElementById('view-import');
   let rowsHtml=state.bank.leaves.map(leaf=>{ const src=leaf.rows.length; const elig=leaf.rows.filter(r=> rowEligible(leaf,r)).length; const excl=src-elig; const reasons={}; for(const r of leaf.rows){ const e=rowEligible(leaf,r); if(!e){ const rs=reviewFor(leaf,r)?.quarantine || (qualityHold.has(leaf.id+':'+r[0])?'Manual OCR quality hold':(isVocabKind(leaf.kind)?r[12]:r[9])||'Invalid or ambiguous row'); reasons[rs]=(reasons[rs]||0)+1; } } const top=Object.entries(reasons).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>esc(k)+' ('+v+')').join('; '); return '<tr><td>'+esc(leaf.code)+' \u2014 '+esc(leaf.title)+'</td><td>'+src+'</td><td>'+elig+'</td><td>'+excl+'</td><td>'+(top||'\u2014')+'</td></tr>'; }).join('');
   const totalSrc=state.bank.leaves.reduce((a,l)=>a+l.rows.length,0); const totalElig=state.bank.leaves.reduce((a,l)=>a+l.rows.filter(r=>rowEligible(l,r)).length,0);
-  el.innerHTML='<h2>Question bank</h2><p class="muted">Import a DOCX to replace the local question bank. OCR-derived entries may contain errors; excluded rows are not scored. The supplied source text is retained.</p><div class="card"><label>Choose the DOCX file<input id="docxInput" type="file" accept=".docx"></label><div id="importStatus" style="margin-top:10px"></div><p class="muted">The file is parsed in this browser. Nothing is uploaded.</p></div><div class="card" style="margin-top:12px"><h3>Question bank audit</h3><p class="muted">Total source '+totalSrc+' \u2022 Eligible '+totalElig+' \u2022 Excluded '+(totalSrc-totalElig)+'. Excluded rows are hidden from tests and drills. Top exclusion reasons are shown per leaf.</p><table><thead><tr><th>Subsection</th><th>Source</th><th>Eligible</th><th>Excluded</th><th>Top exclusion reasons</th></tr></thead><tbody>'+rowsHtml+'</tbody></table></div>';
+  el.innerHTML='<h2>Question bank</h2><p class="muted">Import a DOCX to replace the local question bank. OCR-derived entries may contain errors; excluded rows are not scored. The supplied source text is retained.</p><div class="card"><label>Choose the DOCX file<input id="docxInput" type="file" accept=".docx"></label><div id="importStatus" style="margin-top:10px"></div><p class="muted">The file is parsed in this browser. Nothing is uploaded.</p></div><div class="card" style="margin-top:12px"><h3>Question bank audit</h3><p class="muted">Total source '+totalSrc+' \u2022 Available '+totalElig+' \u2022 Excluded '+(totalSrc-totalElig)+'. Excluded rows are hidden from tests and drills. Top exclusion reasons are shown per leaf.</p><table><thead><tr><th>Subsection</th><th>Source</th><th>Available</th><th>Excluded</th><th>Top exclusion reasons</th></tr></thead><tbody>'+rowsHtml+'</tbody></table></div>';
   document.getElementById('docxInput').addEventListener('change',async(e)=>{ const f=e.target.files[0]; if(!f) return; await importDocxFile(f, document.getElementById('importStatus')); });
 }
 // ---------- Router / init ----------
