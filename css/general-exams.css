@@ -143,3 +143,8 @@
 .ge-focus-grid .ge-focus-card h3{font-size:clamp(20px,2.3vw,26px);line-height:1.25}
 .ge-focus-grid .ge-focus-card .text-link{display:flex;width:fit-content;min-height:36px;text-decoration:underline;text-underline-offset:4px}
 .ge-focus-period{margin:8px 0 20px;color:var(--body);line-height:1.6}
+
+/* Recruitment navigation uses the same gold emblems as the parent catalogue. */
+.ge-recruitment-categories .directory-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.ge-recruitment-categories .directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ge-recruitment-categories .directory-grid{grid-template-columns:1fr}}
