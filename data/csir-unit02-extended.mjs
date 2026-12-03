@@ -10,9 +10,9 @@ unit02Extended.A2[0].originalFigure={
  width:1448,height:1086,blended:true
 };
 unit02Extended.A3[0].originalFigure={
- src:'/assets/csir/unit02/original/membrane-protein-topology-biosins.svg',
- caption:'The cutaways distinguish bilayer-spanning α-helical and β-barrel proteins from GPI, cytosolic-lipid and peripheral surface associations. The purple protein body remains on its labeled water-facing side when a distinct lipid tether attaches it to one leaflet.',
- width:1000,height:760,blended:true
+ src:'/assets/csir/unit02/original/membrane-protein-topology-biosins.webp',
+ caption:'The α-helical bundle and β-barrel span the bilayer. A GPI anchor tethers its protein to the extracellular side; a separate lipid anchor tethers its protein to the cytosolic side. The peripheral protein contacts the membrane surface without crossing it. These are representative topologies, not individual atomic structures.',
+ width:1752,height:897,blended:true
 };
 unit02Extended.A4[0].originalFigure={
  src:'/assets/csir/unit02/original/passive-transport-tonicity-biosins.svg',

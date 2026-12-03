@@ -134,7 +134,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.A2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const a3=byPath.get(unit+'section-a/subsection-a3/table-01/').content;
  assert.match(a3,/hy-original-figure hy-blended-plate/);
- assert.match(a3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*membrane-protein-topology-biosins\.svg" target="_blank"/);
+ assert.match(a3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*membrane-protein-topology-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(a3,/hy-brand-underlay|hy-published-figure/);
  assert.ok(unit02Extended.A3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const a4=byPath.get(unit+'section-a/subsection-a4/table-01/').content;
