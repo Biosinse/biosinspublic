@@ -155,9 +155,9 @@ unit02Extended.D5[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D6[0].originalFigure={
- src:'/assets/csir/unit02/original/apoptosis-routes-biosins.svg',
- caption:'Two common routes to apoptosis. The mitochondrial route signals through an apoptosome and caspase-9, while a classical death-receptor route signals through a receptor-associated DISC and caspase-8. Both can activate executioner caspases. The simplified diagram omits context-dependent signals between the routes.',
- width:1000,height:850,blended:true
+ src:'/assets/csir/unit02/original/apoptosis-routes-biosins.webp',
+ caption:'In the mitochondrial route, cytochrome c release supports apoptosome formation and caspase-9 activation. In the death-receptor route illustrated here, receptor-associated DISC supports caspase-8 activation. Either route can activate executioner caspases. This simplified teaching diagram omits context-dependent cross-talk and other pathways.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D7[0].originalFigure={
  src:'/assets/csir/unit02/original/cell-death-morphology-biosins.svg',
