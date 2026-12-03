@@ -135,9 +135,9 @@ unit02Extended.D1[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D2[0].originalFigure={
- src:'/assets/csir/unit02/original/cyclin-cdk-and-checkpoints-biosins.svg',
- caption:'Three gates compare where a typical mammalian cell can pause: before S phase, before mitosis, and before anaphase. The tiles distinguish the pending event from normal progression. The diagram is a conceptual comparison, not a complete list of cell-cycle controls.',
- width:1000,height:860,blended:true
+ src:'/assets/csir/unit02/original/cyclin-cdk-and-checkpoints-biosins.webp',
+ caption:'The lock icons identify the next event that is delayed: S-phase entry, mitotic entry or the start of anaphase. Genome damage, incomplete DNA replication and an unattached kinetochore are examples of the problems monitored at these points. The figure compares distinct checkpoints, not an exhaustive list of controls.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D3[0].originalFigure={
  src:'/assets/csir/unit02/original/mitotic-landmarks-and-anaphase-biosins.svg',
