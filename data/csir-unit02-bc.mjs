@@ -13,13 +13,13 @@ export const unit02BC={
  ['Ribosome and cytoskeleton','Neither has a bounding lipid membrane. Ribosomes translate mRNA; cytoskeletal filaments support cell shape, organization and movement.','Free and ER-bound cytosolic ribosomes belong to the same pool. Binding to the ER depends on the protein being made.']
  ],'Classify by the bounding membrane first, then ask which cargo enters and what the compartment does.')],
  B2:[t('Nuclear envelope, pores and nucleolus',[
- ['Envelope','Outer membrane is continuous with ER; perinuclear space with ER lumen','The two nuclear membranes join around nuclear pores.'],
- ['Nuclear pores','Gate traffic; small molecules can diffuse, large cargo often uses receptors','Transport can occur with cargo proteins folded.'],
- ['NLS and importin','Target nuclear proteins for import','NLS commonly remains part of the mature protein.'],
- ['Ran gradient','Ran-GTP enriched in nucleus gives transport directionality','Nuclear Ran-GTP releases import cargo but stabilizes a typical export complex.'],
- ['Nuclear lamina','Lamins support inner envelope and organize chromosome regions','Lamins are intermediate-filament proteins.'],
- ['Nucleolus','rRNA processing and ribosomal subunit assembly','Most rRNA is Pol I; typical mammalian 5S rRNA is Pol III outside the nucleolus.']
- ],'Import cargo dissociates where a typical export complex assembles.')],
+ ['Nuclear envelope','The inner and outer nuclear membranes meet around each nuclear pore, while the space between them is continuous with the ER lumen.','The outer membrane continues into the ER, but the nucleoplasm is not continuous with the ER lumen.'],
+ ['Nuclear pore complex','Small solutes can diffuse through nuclear pores. Many larger proteins and RNA complexes cross selectively with transport receptors.','Unlike transport across many organelle membranes, receptor-mediated passage through a nuclear pore can carry a folded protein.'],
+ ['Nuclear localization signal and importin','In classical import, importin α recognizes a nuclear localization signal (NLS) in the cargo, and importin β helps the complex cross the pore.','A classical NLS usually remains on the mature protein rather than being cleaved off during import.'],
+ ['Ran and directionality','Ran–GTP is enriched in the nucleus. It promotes release from a classical import complex but favors assembly of a typical export complex.','GTP hydrolysis in the cytosol promotes export cargo release. The gradient regulates receptor binding, rather than powering a mechanical pore gate.'],
+ ['Nuclear lamina','A lamin meshwork under the inner nuclear membrane supports nuclear shape and helps organize peripheral chromatin.','Lamins are intermediate filament proteins; the lamina is not a third membrane or the selective barrier of the pore.'],
+ ['Nucleolus','This membrane-free compartment processes pre-rRNA and assembles early ribosomal subunits. In mammals, RNA polymerase I makes the precursor for 18S, 5.8S and 28S rRNAs.','Mammalian 5S rRNA is transcribed by RNA polymerase III outside the nucleolus, then joins the assembling large subunit.']
+ ],'In the nucleus, Ran–GTP promotes classical import cargo release and typical export cargo loading.')],
  B3:[t('Rough ER, smooth ER and quality control',[
  ['Rough ER','Surface ribosomes synthesize many secreted and membrane proteins','A signal sequence recruits SRP; ribosomes are not permanently specialized.'],
  ['Smooth ER','Lipid synthesis, detoxification and calcium storage in specialized tissue','Sarcoplasmic reticulum is smooth ER specialized for calcium handling.'],
@@ -145,7 +145,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B2:['Diagram human cell nucleus.svg',lady,'Public domain',p,'The nucleus, including its envelope, pores and nucleolus.'],
  B4:['Golgi apparatus (borderless version)-en.svg',kelvin,'CC BY 3.0',by('3.0'),'Stacked cisternae and vesicular compartments of a Golgi apparatus.'],
  B5:['XBio illustration – Lysosome.png','explorebiology','CC BY 4.0',by('4.0'),'Lysosomal degradation in the wider cellular environment.'],
  B7:['Peroxisome.svg','Agateller (original); Qef (vector)','Public domain',p,'A peroxisome and its internal matrix enclosed by one membrane.'],

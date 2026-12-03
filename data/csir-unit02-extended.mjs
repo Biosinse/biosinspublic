@@ -49,6 +49,11 @@ unit02Extended.B1[0].originalFigure={
  caption:'Compare representative compartments by the number of enclosing membranes. The nucleus, mitochondrion and chloroplast have two; the Golgi cisterna and peroxisome have one each. A cytosolic ribosome has none. Cristae and thylakoids are internal features, not extra envelope membranes. Cutaways are not to scale.',
  width:1000,height:970,blended:true
 };
+unit02Extended.B2[0].originalFigure={
+ src:'/assets/csir/unit02/original/nuclear-envelope-and-pores-biosins.svg',
+ caption:'The upper schematic shows the nuclear lamina below the inner membrane and a nucleolus without a membrane. The magnified cutaway shows the two membranes meeting at a nuclear pore, while the space between them opens into the ER lumen. The bottom compares the opposite effects of nuclear Ran–GTP on classical import and typical export cargo binding. Not to scale.',
+ width:1000,height:920,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
