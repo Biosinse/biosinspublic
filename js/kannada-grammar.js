@@ -4,7 +4,10 @@ if(root){
  const key='biosins.general.kannada.'+root.dataset.kgChapter+'.checks.v1';
  let mode='bilingual';try{if(localStorage.getItem(langKey)==='kn')mode='kn';}catch{}
  const setMode=m=>{mode=m;root.dataset.kaLanguage=m;root.querySelectorAll('.kg-english').forEach(el=>el.hidden=m!=='bilingual');root.querySelectorAll('[data-kg-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kgMode===m)));try{localStorage.setItem(langKey,m);}catch{}};
- root.querySelectorAll('[data-kg-mode]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.kgMode)));setMode(mode);
+ const modeButtons=[...root.querySelectorAll('[data-kg-mode]')];
+ modeButtons.forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.kgMode)));
+ setMode(mode);
+ modeButtons.forEach(b=>b.disabled=false);
  const fields=[...root.querySelectorAll('[data-kg-question]')];
  const quiz=root.querySelector('#ge-quiz');
  const attemptKey=root.hasAttribute('data-kg-save-quiz')?'biosins.general.kannada.'+root.dataset.kgChapter+'.quiz.v1':null;

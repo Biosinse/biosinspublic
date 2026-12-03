@@ -20,7 +20,9 @@ def serve(route):
         route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
 
 def select_mode(page, selector, mode):
+    page.wait_for_load_state("load")
     toggle = page.locator(selector)
+    expect(toggle).to_be_enabled()
     toggle.click()
     expect(toggle).to_have_attribute("aria-pressed", "true")
     page.wait_for_function("([key, value]) => localStorage.getItem(key) === value", arg=[LANG_KEY, mode])
