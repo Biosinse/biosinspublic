@@ -20,9 +20,9 @@ unit02Extended.A4[0].originalFigure={
  width:1774,height:887,blended:true
 };
 unit02Extended.A5[0].originalFigure={
- src:'/assets/csir/unit02/original/active-transport-pumps-biosins.svg',
- caption:'A primary Na⁺/K⁺ pump uses ATP directly to export Na⁺ and import K⁺. A separate Na⁺–glucose symporter uses downhill Na⁺ entry to drive glucose uptake; ATP does not act directly at that symporter. The figures compare energy logic and are not a shared membrane geography or a cycle animation.',
- width:1000,height:760,blended:true
+ src:'/assets/csir/unit02/original/active-transport-pumps-biosins.webp',
+ caption:'Left: Na⁺/K⁺-ATPase uses one ATP to move three Na⁺ out and two K⁺ in per cycle. Right: Na⁺ entry can drive glucose entry through a separate symporter without direct ATP hydrolysis by that symporter. Arrows show net transport through the respective proteins, not passage through the surrounding lipids. The cutaways compare energy logic, not a shared membrane map.',
+ width:1752,height:897,blended:true
 };
 unit02Extended.A6[0].originalFigure={
  src:'/assets/csir/unit02/original/channel-gating-and-current-biosins.svg',
