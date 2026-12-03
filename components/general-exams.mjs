@@ -30,33 +30,245 @@ const categoryIcon=slug=>{
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
 export const purposeCategories=[
- {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'UPSC, SSC, Railways, Banking, KPSC and other state services, defence, teaching jobs and technical recruitment.'},
- {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, KCET, CAT, CLAT, CUET and other admissions pathways.'},
- {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, State TET, SET, CA, CS, CMA and professional or skill qualifications.'}
+ {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'UPSC, SSC, IBPS, KEA FDA & SDA and selected defence and technical exams.'},
+ {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, CLAT, XAT, CMAT, NIFT and CUET PG.'},
+ {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, CA Foundation & Intermediate, and GATE engineering.'}
 ];
 const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.emblem||g.slug)+'<span class="eyebrow">Explore category</span><h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p><span class="text-link">Explore '+icon('arrow')+'</span></a>';
 export function generalCatalogueSection(){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories"><h2>Choose your examination</h2>'+grid(purposeCategories.map(categoryCard))+'</section></div>';
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories"><h2>Choose your examination</h2><p class="ge-focus-period">Current preparation window · December 2026 – August 2027. Only selected exams with a published or reported schedule.</p>'+grid(purposeCategories.map(categoryCard))+'</section></div>';
 }
 
-// These are navigation views, not separate copies of examination or subject content.
-const recruitmentLinks=[
- ['Central recruitment','UPSC, SSC, Railways, Banking, insurance and other national organisations.','central','landmark'],
- ['State & UT recruitment','Choose your state or union territory, including Karnataka.','state','globe'],
- ['Defence & security','Armed forces, police and intelligence recruitment.','defence-police','shield'],
- ['Teaching recruitment','School and higher-education recruitment; shared eligibility pathways are cross-linked.','teaching/central-teaching','book'],
- ['Judiciary & legal recruitment','Judicial services and court recruitment, alongside the existing legal directory.','judiciary','scale'],
- ['Engineering & technical recruitment','Engineering services, PSUs and technical organisations; some exams serve more than one purpose.','technical','settings']
-];
-const eligibilityLinks=[
- ['Teacher eligibility','CTET and state TET pathways.','teaching','book'],
- ['State teacher eligibility','Browse state-level teacher eligibility tests.','teaching/state-teacher-eligibility','book'],
- ['Higher education eligibility','SET and other non-biology eligibility pathways.','teaching/higher-education','book'],
- ['Professional qualifications','CA, CS, CMA, banking and other professional credentials.','professional/professional-qualifications','check'],
- ['Skills and proficiency','Computer, language and departmental proficiency tests.','professional/skills-and-departmental-tests','check'],
- ['Legal qualifications','AIBE and the shared legal directory.','judiciary/judicial-and-legal','book'],
- ['Engineering eligibility','GATE engineering and related technical pathways.','technical/engineering','flask']
-];
+// Editorial focus: actual examination dates, not notice or application dates.
+// Unlisted pathways remain in the source roadmap, not in the active public catalogue.
+export const focusWindow={from:'2026-12-03',through:'2027-08-31',checked:'2026-12-03'};
+export const focusExams=[
+  [
+    "recruitment",
+    "central/ssc",
+    "SSC CHSL 2026 · Tier I",
+    "2026-12-03",
+    "2026-12-31",
+    "3–31 December 2026",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_23112026.pdf",
+    "Official schedule"
+  ],
+  [
+    "recruitment",
+    "central/banking",
+    "IBPS RRB Office Assistant · Prelims / Mains",
+    "2026-12-06",
+    "2027-01-30",
+    "6, 12, 13 December 2026; mains 30 January 2027",
+    "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "central/banking",
+    "IBPS RRB Officer Scale I · Mains; Scale II/III · Single exam",
+    "2026-12-20",
+    "2026-12-20",
+    "20 December 2026",
+    "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "central/banking",
+    "IBPS CSA · Mains",
+    "2026-12-27",
+    "2026-12-27",
+    "27 December 2026",
+    "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "state/karnataka",
+    "KEA FDA & SDA 2026",
+    "2027-01-08",
+    "2027-01-17",
+    "Kannada test 8 January; competitive exams 9, 10, 16, 17 January 2027",
+    "https://timesofindia.indiatimes.com/education/news/kea-fda-and-sda-recruitment-2026-last-date-to-apply-extended-till-december-4/articleshow/136361626.cms",
+    "Reported schedule — verify with KEA",
+    "state/karnataka/fda-sda"
+  ],
+  [
+    "recruitment",
+    "central/ssc",
+    "SSC GD Constable 2027",
+    "2027-01-01",
+    "2027-03-31",
+    "January–March 2027",
+    "https://ssc.gov.in/for-candidates/examination-calendar",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "technical/engineering",
+    "UPSC Engineering Services 2027",
+    "2027-01-31",
+    "2027-06-18",
+    "Prelims 31 January; mains 18 June 2027",
+    "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "defence-police/armed-forces",
+    "UPSC NDA & NA I 2027",
+    "2027-04-11",
+    "2027-04-11",
+    "11 April 2027",
+    "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "defence-police/armed-forces",
+    "UPSC CDS I 2027",
+    "2027-04-11",
+    "2027-04-11",
+    "11 April 2027",
+    "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "central/upsc",
+    "UPSC Civil Services 2027",
+    "2027-05-23",
+    "2027-08-24",
+    "Prelims 23 May; mains from 20 August 2027",
+    "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "central/upsc",
+    "UPSC Indian Forest Service 2027 · Prelims",
+    "2027-05-23",
+    "2027-05-23",
+    "23 May 2027 (mains outside this window)",
+    "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "recruitment",
+    "defence-police/central-forces",
+    "UPSC CAPF Assistant Commandant 2027",
+    "2027-07-04",
+    "2027-07-04",
+    "4 July 2027",
+    "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "entrance",
+    "entrance/law",
+    "CLAT 2027 · UG and PG",
+    "2026-12-06",
+    "2026-12-06",
+    "6 December 2026",
+    "https://consortiumofnlus.ac.in/clat-2027/ug-instructions.html",
+    "Official schedule"
+  ],
+  [
+    "entrance",
+    "entrance/management",
+    "XAT 2027",
+    "2027-01-03",
+    "2027-01-03",
+    "3 January 2027",
+    "https://xatonline.in/",
+    "Official schedule"
+  ],
+  [
+    "entrance",
+    "entrance/university-and-design",
+    "NIFT 2027",
+    "2027-01-10",
+    "2027-01-10",
+    "10 January 2027",
+    "https://nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "entrance",
+    "entrance/university-and-design",
+    "JEE Main 2027",
+    "2027-01-20",
+    "2027-04-07",
+    "20–24, 28 January; 2–7 April 2027",
+    "https://nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf",
+    "Tentative revised calendar"
+  ],
+  [
+    "entrance",
+    "entrance/management",
+    "CMAT 2027",
+    "2027-02-07",
+    "2027-02-07",
+    "7 February 2027",
+    "https://nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "entrance",
+    "entrance/university-and-design",
+    "CUET PG 2027 · Non-biology subjects",
+    "2027-03-02",
+    "2027-03-31",
+    "Selected dates in March 2027",
+    "https://nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf",
+    "Tentative calendar"
+  ],
+  [
+    "entrance",
+    "entrance/university-and-design",
+    "JEE Advanced 2027",
+    "2027-05-23",
+    "2027-05-23",
+    "23 May 2027",
+    "https://jeeadv.ac.in/",
+    "Official schedule"
+  ],
+  [
+    "eligibility",
+    "teaching/central-teaching",
+    "CTET December 2026",
+    "2026-12-12",
+    "2026-12-13",
+    "12–13 December 2026",
+    "https://ctet.nic.in/observer-consent-for-dec-1213-2026/",
+    "Official schedule"
+  ],
+  [
+    "eligibility",
+    "professional/professional-qualifications",
+    "CA Foundation & Intermediate · January 2027",
+    "2027-01-01",
+    "2027-01-31",
+    "January 2027",
+    "https://www.icai.org/post/24478",
+    "Official schedule"
+  ],
+  [
+    "eligibility",
+    "technical/engineering",
+    "GATE 2027 · Engineering and non-biology papers",
+    "2027-02-06",
+    "2027-02-21",
+    "6, 7, 13, 14, 20, 21 February 2027",
+    "https://gate2027.iitm.ac.in/important_dates",
+    "Official schedule"
+  ]
+].map(([category,route,title,start,end,dates,source,status,study])=>({category,route,title,start,end,dates,source,status,study}));
+const activeExams=focusExams.filter(e=>e.end>=focusWindow.from&&e.start<=focusWindow.through);
+const focusNotice='<div class="directory-notice"><strong>Preparation focus: 3 December 2026 – 31 August 2027</strong><p>Selected major examinations with a published or reported examination schedule. Dates can change. Sources are linked; this is not a complete national calendar. Exam dates, not notification dates, determine inclusion. Last checked 3 December 2026.</p></div>';
+const examRows=items=>'<div class="ge-focus-grid">'+items.map(e=>'<article class="directory-card ge-focus-card"><span class="eyebrow">'+escape(e.status)+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p><a class="text-link" href="'+escape(e.source)+'">Check '+(e.status.startsWith('Reported')?'reported':'official')+' schedule '+icon('arrow')+'</a><a class="text-link" href="'+(e.study?path(...e.study.split('/')):path('subjects'))+'">'+(e.study?'Study material':'Shared study subjects')+' '+icon('arrow')+'</a></article>').join('')+'</div>';
+const focusView=items=>focusNotice+examRows(items);
 const purposeCards=items=>grid(items.map(([title,description,slug,mark])=>card(title,description,path(...slug.split('/')),mark,'Browse directory')));
 export const preparationModes=[
  {slug:'previous-year-papers',title:'Previous-year papers',description:'Browse authentic papers by examination and year as they are verified.',mark:'book'},
@@ -68,8 +280,8 @@ const preparationCards=()=>grid(preparationModes.map(t=>card(t.title,t.descripti
 export function makeGeneralExamPages(){
  const pages=[];
  const stateRoot=path('state'),ka=path('state','karnataka'),fda=path('state','karnataka','fda-sda'),p2=fda+'paper-2/',kn=p2+'kannada/';
- pages.push(page(path('recruitment'),'Recruitment Examinations','Find employment pathways by recruiting authority, region or sector.',[...base,['Recruitment Examinations']],section('Choose your recruitment pathway',purposeCards(recruitmentLinks))));
- pages.push(page(path('eligibility'),'Eligibility & Professional Examinations','Browse qualification, licensing and proficiency pathways.',[...base,['Eligibility & Professional Examinations']],section('Choose your qualification',purposeCards(eligibilityLinks))));
+ pages.push(page(path('recruitment'),'Recruitment Examinations','Find employment pathways by recruiting authority, region or sector.',[...base,['Recruitment Examinations']],focusView(activeExams.filter(e=>e.category==='recruitment'))));
+ pages.push(page(path('eligibility'),'Eligibility & Professional Examinations','Browse qualification, licensing and proficiency pathways.',[...base,['Eligibility & Professional Examinations']],focusView(activeExams.filter(e=>e.category==='eligibility'))));
  const practiceRoot=path('practice');
  const practiceCrumbs=[...base,['Test your preparation',practiceRoot]];
  const practiceBodies={
@@ -81,26 +293,25 @@ export function makeGeneralExamPages(){
  for(const g of groups){
    const url=path(g.slug);
    if(g.slug==='practice'){pages.push(page(url,'Test your preparation','Previous-year papers, mock tests and topic practice.',[...base,['Test your preparation']],preparationCards()));for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Choose a preparation tool.',[...practiceCrumbs,[f.title]],preparationCards()));}
-   else
-   if(g.slug==='state'){
-     const stateSections=['State','Union territory'].map(kind=>{
-       const cards=states.filter(s=>s.kind===kind).map(s=>card(s.title,stateExamNames[s.title].length+' planned recruitment pathways.',path('state',s.slug),'globe',s.kind));
-       return section(kind==='State'?'States':'Union territories',grid(cards));
-     }).join('');
-     pages.push(page(url,g.title,g.description,[...base,[g.title]],stateSections));
+   else if(g.slug==='subjects'){
+     const cards=g.families.map(f=>card(f.title,'Shared study subjects.',path(g.slug,f.slug),'book','Explore subjects'));
+     pages.push(page(url,g.title,g.description,[...base,[g.title]],grid(cards)));
+     for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Shared topics for multiple examinations.',[...base,[g.title,url],[f.title]],entryList(f.entries)));
    }else{
-     const cards=g.families.map(f=>card(f.title,f.entries.length+' planned entries.',path(g.slug,f.slug),'book','Explore directory'));
-     pages.push(page(url,g.title,g.description,[...base,[g.title]],notice('Editorial roadmap; names and selection methods require official verification before publishing study material.')+grid(cards)));
+     const items=g.slug==='entrance'?activeExams.filter(e=>e.category==='entrance'):activeExams.filter(e=>e.route.startsWith(g.slug+'/'));
+     const inactive=()=>page(url,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>');
+     pages.push(items.length?page(url,g.title,'Selected upcoming exams in the current preparation window.',[...base,[g.title]],focusView(items)):inactive());
      for(const f of g.families){
-       pages.push(page(path(g.slug,f.slug),f.title,'Browse proposed study and recruitment pathways.',[...base,[g.title,url],[f.title]],notice('Planned directory only. Some entries are not standalone written examinations or regular recruitment cycles.')+entryList(f.entries)));
+       const familyItems=activeExams.filter(e=>e.route===g.slug+'/'+f.slug);
+       const familyUrl=path(g.slug,f.slug);
+       pages.push(familyItems.length?page(familyUrl,f.title,'Selected upcoming exams in the current preparation window.',[...base,[g.title,url],[f.title]],focusView(familyItems)):page(familyUrl,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>'));
      }
    }
  }
  for(const s of states){
    const url=path('state',s.slug);
-   const entries=stateExamNames[s.title];
-   const featured=s.slug==='karnataka'?section('Featured pathway',grid([card('FDA & SDA','First and Second Division Assistant study outline.',fda,'book','Outline available')])):'';
-   pages.push(page(url,s.title+' examinations','Browse proposed state and territorial recruitment pathways.',[...base,['State government exams',stateRoot],[s.title]],notice('Editorial roadmap. Check the official recruitment authority for current notices.')+featured+section('Examination and recruitment directory',entryList(entries))));
+   const entries=activeExams.filter(e=>e.route==='state/'+s.slug);
+   pages.push(entries.length?page(url,s.title+' examinations','Selected upcoming exams in the current preparation window.',[...base,['State government exams',stateRoot],[s.title]],focusView(entries)):page(url,'Examination outside current focus','No examination is listed in the current preparation window for this pathway.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>'));
  }
  const alphabet=kn+'alphabet/';
  const fdaCrumbs=[...base,['State government exams',stateRoot],['Karnataka',ka],['FDA & SDA',fda]];
