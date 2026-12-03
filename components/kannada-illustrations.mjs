@@ -282,3 +282,26 @@ export const synonymPaths=`<figure class="kg-visual" data-kg-visual="synonym-pat
  <circle cx="411" cy="164" r="13" fill="#e0edf0"/><text x="411" y="169">2</text>
 </g>
 </svg><figcaption>ಒಂದೇ ಸಮುದ್ರಕ್ಕೆ ಎರಡು ಪದಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
+
+export const antonymAxis=`<figure class="kg-visual" data-kg-visual="antonym-axis">
+<svg viewBox="0 0 520 181" width="520" height="181" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="an-bg" x2="1" y2="1"><stop stop-color="#deecef"/><stop offset="1" stop-color="#f6efd9"/></linearGradient>
+ <linearGradient id="an-green" x2="0" y2="1"><stop stop-color="#b6c99a"/><stop offset="1" stop-color="#7d9f74"/></linearGradient>
+ <marker id="an-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4 0 8z" fill="#5e7768"/></marker>
+</defs>
+<rect x="1" y="1" width="518" height="179" rx="20" fill="url(#an-bg)" stroke="#d8dfd2"/>
+<path d="M21 119q112-22 228-13t250-14v46H21z" fill="url(#an-green)" opacity=".43"/>
+<ellipse cx="107" cy="122" rx="41" ry="7" fill="#69806c" opacity=".22"/>
+<ellipse cx="258" cy="122" rx="49" ry="7" fill="#69806c" opacity=".22"/>
+<ellipse cx="415" cy="122" rx="57" ry="8" fill="#69806c" opacity=".22"/>
+<path d="M83 83l24-10 24 10-24 10zM218 71l41-14 40 14-41 14zM356 55l58-20 59 20-59 20z" fill="#eacb8f"/>
+<path d="M83 83l24 10v28l-24-10zM218 71l40 14v36l-40-13zM356 55l58 20v48l-58-17z" fill="#c79d64"/>
+<path d="M107 93l24-10v27l-24 11zM258 85l41-14v36l-41 14zM414 75l59-20v52l-59 16z" fill="#a58056"/>
+<path d="M75 146h379" fill="none" stroke="#5e7768" stroke-width="2.4" marker-end="url(#an-arrow)"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" font-weight="700" font-size="14" fill="#304a3d">
+ <circle cx="107" cy="146" r="12" fill="#e0edf2"/><text x="107" y="151">1</text>
+ <circle cx="258" cy="146" r="12" fill="#e3ecd9"/><text x="258" y="151">2</text>
+ <circle cx="414" cy="146" r="12" fill="#f4e4ba"/><text x="414" y="151">3</text>
+</g>
+</svg><figcaption>ಗಾತ್ರದ ಎರಡು ತುದಿಗಳು ಮತ್ತು ಮಧ್ಯದ ಗಾತ್ರ · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
