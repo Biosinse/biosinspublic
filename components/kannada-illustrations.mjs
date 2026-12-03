@@ -58,3 +58,34 @@ export const pronounDistance=`<figure class="kg-visual" data-kg-visual="distance
 <use href="#pr-fruit-icon" transform="translate(142 120) scale(1.4)"/>
 <use href="#pr-fruit-icon" transform="translate(410 71) scale(.69)"/>
 </svg><figcaption>ಹತ್ತಿರದ ಹಣ್ಣು: ಇದು · ದೂರದ ಹಣ್ಣು: ಅದು</figcaption></figure>`;
+
+export const verbRoles=`<figure class="kg-visual" data-kg-visual="verb-roles">
+<svg viewBox="0 0 520 190" width="520" height="190" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="vr-bg" x2="0" y2="1"><stop stop-color="#f5ecd6"/><stop offset="1" stop-color="#fbf9f0"/></linearGradient>
+<radialGradient id="vr-fruit" cx=".32" cy=".28" r=".77"><stop stop-color="#f4bb67"/><stop offset=".7" stop-color="#d0864d"/><stop offset="1" stop-color="#a95837"/></radialGradient>
+<linearGradient id="vr-board" x2="0" y2="1"><stop stop-color="#bd9163"/><stop offset="1" stop-color="#926848"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="518" height="188" rx="19" fill="url(#vr-bg)" stroke="#e6dbc6"/>
+<path d="M174 25v116m172-116v116" stroke="#d7c4a9" stroke-dasharray="4 6"/>
+<ellipse cx="89" cy="133" rx="50" ry="8" fill="#836c49" opacity=".18"/>
+<path d="M47 125q1-34 27-39h24q28 5 33 39z" fill="#778a73"/>
+<path d="M82 74h12v17H82z" fill="#a96e4d"/>
+<circle cx="88" cy="62" r="25" fill="#bc855f"/>
+<path d="M64 74q-10-36 16-42 35-6 35 31-11-5-17-16-12 13-25 17l-5 12z" fill="#3d342e"/>
+<ellipse cx="261" cy="119" rx="45" ry="10" fill="#8d7557" opacity=".22"/>
+<path d="M255 59q-35-16-38 18-3 29 26 37 30 7 48-15 20-27-9-36-17-6-27-4z" fill="url(#vr-fruit)"/>
+<path d="M256 63q1-17 11-21" stroke="#6d573c" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M263 50q12-18 25-13-9 13-25 13z" fill="#5e8a62"/>
+<rect x="369" y="69" width="123" height="63" rx="12" fill="url(#vr-board)"/>
+<path d="M373 94h115m-115 22h115" stroke="#d6ad83" opacity=".42"/>
+<path d="M384 89q27-32 54-8-3 30-31 34-17-2-23-26z" fill="#d07949"/>
+<path d="M386 88q24-22 48-7-8 20-26 23-14 0-22-16z" fill="#f1bc6c"/>
+<path d="M439 105q19-14 35-7-10 18-26 17z" fill="#e7a258" stroke="#edbf83" stroke-width="2"/>
+<path d="M447 55l-3 17m17-11-9 16m-15-18 2 14" fill="none" stroke="#5f7865" stroke-width="2.5" stroke-linecap="round"/>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#303f34">
+<circle cx="88" cy="157" r="14" fill="#e2eadc"/><text x="88" y="162">1</text>
+<circle cx="260" cy="157" r="14" fill="#f3dfbb"/><text x="260" y="162">2</text>
+<circle cx="432" cy="157" r="14" fill="#dfebef"/><text x="432" y="162">3</text>
+</g>
+</svg><figcaption>ಮೀನಾ ಹಣ್ಣನ್ನು ಕತ್ತರಿಸಿದಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
