@@ -174,3 +174,8 @@ unit02Extended.E1[0].originalFigure={
  caption:'Read each classification axis independently. The first names the source of energy, the second names the type of electron donor, and the third names the source of carbon used to build cellular material. The symbols are conceptual.',
  width:1000,height:880,blended:true
 };
+unit02Extended.E2[0].originalFigure={
+ src:'/assets/csir/unit02/original/population-curve-reading-biosins.svg',
+ caption:'An abstract, unit-free sketch of four textbook curve regions. The small illustrations show why a cell count and total biomass can tell different stories. No plotted values or intervals represent measured data.',
+ width:1000,height:870,blended:true
+};
