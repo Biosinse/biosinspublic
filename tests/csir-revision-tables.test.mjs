@@ -187,7 +187,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.B3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const b4=byPath.get(unit+'section-b/subsection-b4/table-01/').content;
  assert.match(b4,/hy-original-figure hy-blended-plate/);
- assert.match(b4,/class="hy-figure-media hy-enlarge-figure" href="[^"]*golgi-polarity-and-sorting-biosins\.svg" target="_blank"/);
+ assert.match(b4,/class="hy-figure-media hy-enlarge-figure" href="[^"]*golgi-polarity-and-sorting-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(b4,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.B4[0].rows.length,6);
  assert.ok(unit02Extended.B4[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));

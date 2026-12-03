@@ -60,9 +60,9 @@ unit02Extended.B3[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B4[0].originalFigure={
- src:'/assets/csir/unit02/original/golgi-polarity-and-sorting-biosins.svg',
- caption:'Follow cargo from the ER to the cis, medial and trans sides of a schematic Golgi stack. The trans-Golgi network directs selected cargo towards the cell surface, secretory granules in specialized cells, or endosomes. A separate backward arrow depicts recycling of resident Golgi enzymes, not a reversal of overall cargo flow. Not to scale.',
- width:1000,height:850,blended:true
+ src:'/assets/csir/unit02/original/golgi-polarity-and-sorting-biosins.webp',
+ caption:'ER-derived carriers deliver cargo to the cis face. Cargo moves through the medial and trans regions, then the trans-Golgi network sorts it toward the cell surface, endosomes or, in specialized cells, secretory granules. The backward arrow shows recycling of resident enzymes, not reversal of the overall cargo route. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B5[0].originalFigure={
  src:'/assets/csir/unit02/original/endosome-maturation-and-lysosomal-routes-biosins.svg',
