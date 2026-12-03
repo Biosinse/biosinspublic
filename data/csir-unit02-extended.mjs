@@ -70,9 +70,9 @@ unit02Extended.B5[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B6[0].originalFigure={
- src:'/assets/csir/unit02/original/mitochondrial-compartments-and-energetics-biosins.svg',
- caption:'The cutaway distinguishes the matrix, the intermembrane space and the two membranes. A crista is a fold of the inner membrane, and its interior opens into the intermembrane space. The lower inset compares respiratory complexes that move protons out of the matrix with ATP synthase, which uses proton return to make ATP. Complex II feeds electrons into the chain but does not pump protons. Not to scale.',
- width:1000,height:900,blended:true
+ src:'/assets/csir/unit02/original/mitochondrial-compartments-and-energetics-biosins.webp',
+ caption:'A crista is a fold of the inner membrane; its lumen communicates with the intermembrane space. In the inset, complexes I, III and IV move protons out of the matrix. Complex II feeds electrons into the chain without pumping protons. ATP synthase lets protons return to the matrix, where its catalytic head makes ATP. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B7[0].originalFigure={
  src:'/assets/csir/unit02/original/peroxisomal-metabolism-and-import-biosins.svg',
