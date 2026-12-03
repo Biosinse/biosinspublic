@@ -27,7 +27,8 @@ const equations=()=>'<div class="ka-equations">'+['ಕ','ಗ','ಮ','ರ'].map(l
 const formula=()=>'<div class="ka-equations">'+['49 = 13 + 2 + 34','13 = 6 + 7','34 = 25 + 9','25 = 10 + 10 + 5'].map(x=>'<strong>'+x+'</strong>').join('')+'</div>';
 const render={classification,alphabet,vowelgroups,duration,equations,positions,vargas:vargaTable,art,signs,kag,facts,formula,quiz:questions,check:checklist};
 const inline=s=>escape(s).replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/[\u0C80-\u0CFF]+/g,x=>'<span lang="kn">'+x+'</span>');
-const dual=(en,ka,formatter=inline)=>en===ka?formatter(en):'<span class="ka-bilingual">'+formatter(en)+'</span><span class="ka-kannada" lang="kn" hidden>'+formatter(ka)+'</span>';
+// Where the original is already Kannada, use the clearer Kannada wording in both modes.
+const dual=(en,ka,formatter=inline)=>en===ka||!/[A-Za-zāīūṛēōśṣḷ]/.test(en)?formatter(ka):'<span class="ka-bilingual">'+formatter(en)+'</span><span class="ka-kannada" lang="kn" hidden>'+formatter(ka)+'</span>';
 function renderNotes(raw,title,translated,knTitle){
  const lines=raw.split('\n'),knLines=translated.split('\n'),out=[];
  if(lines.length!==knLines.length)throw new Error('Translation line mismatch: '+title);
