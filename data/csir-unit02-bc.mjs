@@ -36,12 +36,12 @@ export const unit02BC={
  ['Cisternal maturation','A cisterna can change from early to late identity while carrying cargo. Some resident Golgi enzymes recycle back to younger cisternae.','Forward cargo movement and backward recycling are compatible; they describe the traffic of different groups of molecules.']
  ],'The cis side receives, the trans-Golgi network sorts, and selected resident proteins recycle backward.')],
  B5:[t('Endosomal maturation and lysosomal routes',[
- ['Early endosome','Receives endocytic cargo and begins sorting','Acidification can dissociate receptor from ligand; their fates can diverge.'],
- ['Recycling endosome','Returns selected membrane cargo to the surface','Recycling is not degradation.'],
- ['Late endosome','Further acidifies and can contain intraluminal vesicles','Selected cargo buds away from cytosol into the endosome lumen.'],
- ['Lysosome','V-ATPase maintains acidic conditions for hydrolases','Lysosomal hydrolysis differs from cytosolic proteasomal degradation.'],
- ['Autophagosome','Double-membrane carrier delivers selected cytoplasmic material','A carrier is not the final degradative compartment.']
- ],'Do not infer receptor fate solely from ligand fate.',em)],
+ ['Early endosome','This first major sorting compartment receives cargo from endocytic carriers. Its mildly acidic lumen can separate some receptors from their ligands.','A receptor can return to the surface while its ligand continues to a degradative compartment.'],
+ ['Recycling endosome','Selected membrane proteins and lipids can pass through recycling endosomes on their way back to the cell surface.','Some cargo returns directly from early endosomes, so the recycling endosome is not an obligatory stop.'],
+ ['Late endosome','As endosomes mature, Rab5 typically gives way to Rab7, the lumen acidifies further, and internal vesicles often accumulate.','A multivesicular endosome contains vesicles inside its lumen; these are not carriers budding out into the cytosol.'],
+ ['Lysosome','Acid hydrolases break down delivered material. A vacuolar H⁺-ATPase uses ATP to help maintain the acidic lumen.','Lysosomal degradation occurs inside a membrane-bound compartment, unlike degradation by proteasomes in the cytosol.'],
+ ['Autophagosome','This double-membrane carrier encloses cytoplasmic material and delivers it to the late endosome–lysosome system.','The autophagosome packages the material; most breakdown occurs after fusion in the resulting degradative compartment.']
+ ],'Follow the receptor and its ligand separately: sorting can send them to different destinations.')],
  B6:[t('Mitochondrial compartments and energetics',[
  ['Outer membrane','Porins allow passage of many small solutes','More permeable than inner membrane.'],
  ['Inner membrane and cristae','Host respiratory chain and ATP synthase','Complexes I, III, IV pump protons in the canonical mammalian chain; II does not.'],
@@ -145,7 +145,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B5:['XBio illustration – Lysosome.png','explorebiology','CC BY 4.0',by('4.0'),'Lysosomal degradation in the wider cellular environment.'],
  B7:['Peroxisome.svg','Agateller (original); Qef (vector)','Public domain',p,'A peroxisome and its internal matrix enclosed by one membrane.'],
  B8:['Chloroplast (borderless version)-en.svg',kelvin,'CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Chloroplast envelope, stroma, grana and thylakoids.'],
  B9:['Plant cell structure-en.svg',lady,'Public domain',p,'A plant central vacuole in its cellular context.'],
