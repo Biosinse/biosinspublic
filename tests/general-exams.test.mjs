@@ -7,13 +7,13 @@ test('general exam routes are unique, scoped, registered and internally linked',
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,91+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
+ assert.equal(pages.length,92+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
    for(const [,link] of p.content.matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
    assert.ok(p.styles.includes('/css/general-exams.css'));
-   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama|nouns|pronouns|verbs|adjectives|gender|number)\/$/.test(p.path));
+   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama|nouns|pronouns|verbs|adjectives|gender|number|case-suffixes)\/$/.test(p.path));
  }
  for(const [,link] of generalCatalogueSection().matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
 });
@@ -28,7 +28,7 @@ test('all states and territories are represented and Kannada outline is ordered'
  assert.equal(kannadaChapters.length,26);
  assert.deepEqual(kannadaChapters.map(c=>c.number),Array.from({length:26},(_,i)=>i+1));
  assert.equal(kannadaChapters[0].status,'available');
- assert.ok(kannadaChapters.slice(0,10).every(c=>c.status==='available'));assert.ok(kannadaChapters.slice(10).every(c=>c.status==='planned'));
+ assert.ok(kannadaChapters.slice(0,11).every(c=>c.status==='available'));assert.ok(kannadaChapters.slice(11).every(c=>c.status==='planned'));
 });
 test('each state and category family has a browseable directory',()=>{
  const routes=new Set(makeGeneralExamPages().map(p=>p.path));
@@ -66,11 +66,11 @@ test('simple Kannada preserves study content and exam facts',()=>{
 import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from '../components/kannada-grammar.mjs';
 test('Kannada grammar chapters retain complete lessons and original quizzes',()=>{
- assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4,5,6,7,8,9,10]);
- assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12,24,28,28,28,28,28]);
- assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7,11,8,8,8,7,7]);
+ assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4,5,6,7,8,9,10,11]);
+ assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12,24,28,28,28,28,28,28]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7,11,8,8,8,7,7,8]);
  assert.equal(grammarChapters[2].sections.flatMap(s=>s.pairs).length,24);
- assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4,4,5,5,5,5,5]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4,4,5,5,5,5,5,5]);
  for(const c of grammarChapters){
   assert.ok(c.quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why&&q.english));
   const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
@@ -235,8 +235,24 @@ test('number lesson links from gender and includes a bilingual original quiz and
  assert.ok(content('').includes('href="'+base+'number/"'));
  assert.ok(content('gender/').includes('data-kg-next href="'+base+'number/"'));
  assert.ok(content('number/').includes('data-kg-prev href="'+base+'gender/"'));
- assert.match(content('number/'),/kg-pending[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ<\/strong>/);
+ assert.match(content('number/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ<\/strong>/);
  assert.match(content('number/'),/data-kg-visual="number-orchard"[\s\S]+?<\/figure><div class="ge-table"><table>/);
+ assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
+ assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
+ assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
+});
+
+test('case suffixes lesson links from number; its case table, SVG legend and bilingual quiz are published',()=>{
+ const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
+ const pages=makeGeneralExamPages();
+ const content=path=>pages.find(p=>p.path===base+path)?.content;
+ const c=grammarChapters.find(c=>c.slug==='case-suffixes');
+ assert.ok(content('').includes('href="'+base+'case-suffixes/"'));
+ assert.ok(content('number/').includes('data-kg-next href="'+base+'case-suffixes/"'));
+ assert.ok(content('case-suffixes/').includes('data-kg-prev href="'+base+'number/"'));
+ assert.match(content('case-suffixes/'),/kg-pending[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಕಾಲಗಳು<\/strong>/);
+ assert.match(content('case-suffixes/'),/data-kg-visual="case-library"[\s\S]+?<\/figure><div class="ge-table"><table>/);
+ assert.equal(c.sections[1].tables[0].rows.length,7);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
