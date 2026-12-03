@@ -420,3 +420,17 @@ export const sentenceProof=`<figure class="kg-visual" data-kg-visual="sentence-p
 <g fill="#fcfaf0" stroke="#98aa95"><circle cx="147" cy="116" r="12"/><circle cx="220" cy="116" r="12"/><circle cx="304" cy="116" r="12"/></g>
 <g fill="#314b40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="147" y="121">1</text><text x="220" y="121">2</text><text x="304" y="121">3</text></g>
 </svg><figcaption>ವಾಕ್ಯ ತಿದ್ದುವ ಮೊದಲು ಕರ್ತೃ, ಕಾಲದ ಸುಳಿವು ಮತ್ತು ಕ್ರಿಯಾರೂಪವನ್ನು ಬೇರ್ಪಡಿಸಿ ನೋಡಿ.</figcaption></figure>`;
+
+export const spellingSigns=`<figure class="kg-visual" data-kg-visual="spelling-signs">
+<svg viewBox="0 0 520 180" width="520" height="180" aria-hidden="true" focusable="false">
+<defs><linearGradient id="ss-back" x2="1" y2="1"><stop stop-color="#f8f2e3"/><stop offset="1" stop-color="#e3ebdf"/></linearGradient><linearGradient id="ss-card" x2="0" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#f1ede0"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="178" rx="19" fill="url(#ss-back)" stroke="#d6dfd2"/>
+<path d="M33 148h455" stroke="#c1c8b4" stroke-dasharray="3 6"/>
+<g fill="#697765" opacity=".14"><rect x="28" y="38" width="140" height="88" rx="12"/><rect x="190" y="38" width="140" height="88" rx="12"/><rect x="352" y="38" width="140" height="88" rx="12"/></g>
+<g fill="url(#ss-card)" stroke="#a7b8a4" stroke-width="1.5"><rect x="28" y="31" width="140" height="88" rx="12"/><rect x="190" y="31" width="140" height="88" rx="12"/><rect x="352" y="31" width="140" height="88" rx="12"/></g>
+<g fill="#e1ebdc"><rect x="40" y="45" width="48" height="58" rx="7"/><rect x="202" y="45" width="48" height="58" rx="7"/><rect x="364" y="45" width="48" height="58" rx="7"/></g>
+<g fill="#f5e6c5"><rect x="108" y="45" width="48" height="58" rx="7"/><rect x="270" y="45" width="48" height="58" rx="7"/><rect x="432" y="45" width="48" height="58" rx="7"/></g>
+<g font-family="Noto Sans Kannada, Tunga, sans-serif" text-anchor="middle" fill="#39554a" font-size="24"><text x="64" y="82">ಕಿ</text><text x="132" y="82">ಕೀ</text><text x="226" y="82">ತ</text><text x="294" y="82">ತ್ತ</text><text x="388" y="82">ಸಂ</text><text x="456" y="82">ದುಃ</text></g>
+<g fill="#faf7ec" stroke="#abb99f"><circle cx="98" cy="148" r="13"/><circle cx="260" cy="148" r="13"/><circle cx="422" cy="148" r="13"/></g>
+<g fill="#3e564b" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="98" y="153">1</text><text x="260" y="153">2</text><text x="422" y="153">3</text></g>
+</svg><figcaption>ಸ್ವರಚಿಹ್ನೆ, ದ್ವಿತ್ವ, ಅನುಸ್ವಾರ ಮತ್ತು ವಿಸರ್ಗವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಹೋಲಿಸಿ.</figcaption></figure>`;
