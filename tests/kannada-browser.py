@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright, expect
 DIST = Path(__file__).resolve().parents[1] / "dist"
 ORIGIN = "https://kannada.test"
 ROOT = "/exams/general/state/karnataka/fda-sda/paper-2/kannada/"
+LANG_KEY = "biosins.general.kannada.language.v1"
 
 def serve(route):
     file = (DIST / urlsplit(route.request.url).path.lstrip("/")).resolve()
@@ -18,6 +19,12 @@ def serve(route):
     else:
         route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
 
+def select_mode(page, selector, mode):
+    toggle = page.locator(selector)
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+    page.wait_for_function("([key, value]) => localStorage.getItem(key) === value", arg=[LANG_KEY, mode])
+
 def run(browser, width, height):
     ctx = browser.new_context(viewport={"width": width, "height": height})
     ctx.route("**/*", lambda r: serve(r) if r.request.url.startswith(ORIGIN+"/") else r.abort())
@@ -26,13 +33,13 @@ def run(browser, width, height):
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(ORIGIN + ROOT + "alphabet/")
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
-    page.locator("[data-ka-mode=kn]").click()
-    expect(page.locator("[data-ka-mode=kn]")).to_have_attribute("aria-pressed","true")
+    select_mode(page, "[data-ka-mode=kn]", "kn")
     for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28)]:
+        print(f"{browser.browser_type.name} at {width} x {height}: {slug}", flush=True)
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
         expect(page.locator(".kg-english").first).to_be_hidden()
-        page.locator("[data-kg-mode=bilingual]").click()
+        select_mode(page, "[data-kg-mode=bilingual]", "bilingual")
         expect(page.locator(".kg-english").first).to_be_visible()
         expect(page.locator("[data-kg-question]")).to_have_count(count)
         expect(page.locator("[data-kg-progress]")).to_have_attribute("max",str(count))
@@ -111,7 +118,7 @@ def run(browser, width, height):
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "case-suffixes/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
-        page.locator("[data-kg-mode=kn]").click()
+        select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
     ctx.close()
 
