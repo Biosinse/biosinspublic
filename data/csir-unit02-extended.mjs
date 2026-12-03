@@ -150,9 +150,9 @@ unit02Extended.D4[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D5[0].originalFigure={
- src:'/assets/csir/unit02/original/cell-cycle-readouts-biosins.svg',
- caption:'An idealized DNA-content histogram of a diploid population. The peak heights are illustrative, not measured counts. The lower cards show two possible interpretations of a single 4C nucleus: chromosome appearance and a mitotic marker provide information that DNA amount alone cannot.',
- width:1000,height:860,blended:true
+ src:'/assets/csir/unit02/original/cell-cycle-readouts-biosins.webp',
+ caption:'This idealized histogram of a diploid population shows a 2C peak, intermediate S-phase values and a 4C peak. A 4C reading alone does not distinguish G2 from mitosis; nuclear and chromosome appearance can help. Peak heights are schematic, not measured counts.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D6[0].originalFigure={
  src:'/assets/csir/unit02/original/apoptosis-routes-biosins.svg',
