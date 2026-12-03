@@ -1,3 +1,4 @@
+import {csirPypPracticePanel} from './csir-pyp-practice.mjs';
 import {originalPaper} from '../data/past-papers.mjs';
 import {addHighYieldPages,tableLibraryRoot,tableUnitUrl} from './csir-revision-tables.mjs';
 import {paperYearPanel,makePaperPages} from './past-paper.mjs';
@@ -65,6 +66,17 @@ export function directoryLanding(){return groups.map(([key,label])=>'<section cl
 const actions=(url,unit=false)=>'<div class="directory-grid directory-actions">'+[card(url+'study/','Study','Learn','Detailed lessons and concept explanations.','book'),card(url+'quick-revision/','Quick Revision','Review','Concise revision material.','spark'),card(url+'previous-year-papers/','Previous Year Papers','Explore archives',unit?'Unit-tagged questions by year.':'Browse examination papers by year.','paper'),card(url+'practice/','Practice at Your Own Pace','Personalise','Choose units, sections, topics and question count.','practice')].join('')+'</div>';
 const yearGrid=(url,exam,paper)=>grid(yearSlots.map(y=>{const py=exam&&paper?originalPaper(exam.slug,paper.slug,y):null;return card(url+y+'/',String(y),py?'Original paper available':'Archive year',py?py.session+' · '+py.questions.length+' questions · Attend or view':'Check paper availability.','calendar');}));
 const yearNote=(e,unit=false)=>'<div class="directory-notice"><strong>Archive status</strong><p>Year cards are navigation slots. No paper is claimed as hosted or verified until an individual paper and its session have been checked.'+(unit?' Unit-tagged questions have not been extracted.':'')+'</p></div>'+source(e.archive||e.source,e.archive?'Official paper archive (choose year and paper)':'Official examination source');
+const practiceBody=(e,p,unit='')=>lsArchive(e,p)?csirPypPracticePanel(unit?'u'+unit:''):practicePanel(e,p,unit);
+const addPracticeAssets=(page,e,p)=>{
+ if(lsArchive(e,p)){
+  page.bodyClass+=' csir-pace-page';
+  page.styles.push('/css/past-paper.css','/css/csir-pyp-practice.css');
+  page.scripts=['/js/csir-pyp-practice.js'];
+ }else{
+  page.styles.push('/css/biology-practice.css');
+  page.scripts=['/js/biology-practice.js'];
+ }
+};
 const pending=(type)=>'<div class="directory-notice"><strong>'+escape(type)+' content in preparation</strong><p>This page is organised for future verified BioSins material. No completed lesson, revision sheet or previous-year paper is claimed.</p></div>';
 export function makeDirectoryPages(){
 const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>pages.push({path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page'+(path.startsWith(tableLibraryRoot)?' hy-library-page':''),styles:['/css/exam-directory.css',...(path.startsWith(tableLibraryRoot)?['/css/revision-reader-v2.css']:[])],...(path.startsWith(tableLibraryRoot)?{scripts:['/js/revision-reader-v2.js']}:{}),indexable});
@@ -76,8 +88,8 @@ for(const e of examDirectory){
  const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
  const intro='Choose how you want to prepare. Study and revision contain the unitwise outline; practice lets you build your own session.';
  add(pr,p.name,intro,[...ec,[p.name]],source(p.source||e.source)+actions(pr),e.slug==='csir-net'||e.slug==='upessc');
- add(pr+'practice/',p.name+' · Practice at Your Own Pace','Build a personalised biology practice session.',[...pc,['Practice at Your Own Pace']],practicePanel(e,p));
- pages.at(-1).styles.push('/css/biology-practice.css');pages.at(-1).scripts=['/js/biology-practice.js'];
+ add(pr+'practice/',p.name+' · Practice at Your Own Pace','Build a personalised biology practice session.',[...pc,['Practice at Your Own Pace']],practiceBody(e,p));
+ addPracticeAssets(pages.at(-1),e,p);
  for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
  add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],(kind==='quick-revision'&&lsArchive(e,p)?grid([card(tableLibraryRoot,'High-Yield Tables','Revision library','Unit → Section → Subsection · concise concept comparisons.','book')])+'<h2 class="directory-heading">Unit-wise revision</h2>':'')+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
  }
@@ -122,8 +134,8 @@ for(const e of examDirectory){
  let existing=e.slug==='csir-net'&&i===9?'<p>'+button('Open existing Ecology notes',ecologyRoot)+'</p>':'';
  if(e.slug==='upessc'){const n=String(i+1).padStart(2,'0');const old=zoologyUnits.find(x=>x.number===n);const href=n==='02'?'/exams/upessc/zoology/cell-membrane/':old?unitUrl(old):upesscRoot+'unit-'+n+'/';existing='<p>'+button('Open existing UPESSC unit material',href)+'</p>';}
  add(ur,u,'Choose how to prepare this topic.',[...pc,[u]],actions(ur,true)+existing);
- add(ur+'practice/',u+' · Practice at Your Own Pace','Build a session with this unit preselected.',[...uc,['Practice at Your Own Pace']],practicePanel(e,p,String(i+1).padStart(2,'0')));
- pages.at(-1).styles.push('/css/biology-practice.css');pages.at(-1).scripts=['/js/biology-practice.js'];
+ add(ur+'practice/',u+' · Practice at Your Own Pace','Build a session with this unit preselected.',[...uc,['Practice at Your Own Pace']],practiceBody(e,p,String(i+1).padStart(2,'0')));
+ addPracticeAssets(pages.at(-1),e,p);
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],existing||pending('Study'));
  add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],lsArchive(e,p)?grid([card(tableUnitUrl(i),'High-Yield Tables','Unit '+(i+1),'Choose a section and subsection.','book')]):pending('Quick revision'));
  const ua=ur+'previous-year-papers/';

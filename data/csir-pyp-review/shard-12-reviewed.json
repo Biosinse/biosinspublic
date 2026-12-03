@@ -1,0 +1,476 @@
+[
+  {
+    "id": "2024/june/shift-2:q73",
+    "contentSha256": "6198b9ec70faa289a101b92dffbabbcb71212cf1f0eec2c7532a66aaf8e87110",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Helper T cell functions are compared in CD8 T cell activation."
+  },
+  {
+    "id": "2024/june/shift-2:q74",
+    "contentSha256": "9cef484af15bcf344c3138eb8cacbee74ab70cff40b923063c15845fc1f730fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Cadherin-dependent adhesion supports compaction during early cleavage."
+  },
+  {
+    "id": "2024/june/shift-2:q75",
+    "contentSha256": "79653aec91e3aae80486752914acfedc8bccc34e39ae74cc693611efc9f58dd0",
+    "status": "withheld"
+  },
+  {
+    "id": "2024/june/shift-2:q76",
+    "contentSha256": "331d58d03e92b54e477320612f7a768fb04b08bcba7fd779a89daf4901b6b12f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Ion fluxes and membrane voltage define phases of neuronal action potentials."
+  },
+  {
+    "id": "2024/june/shift-2:q77",
+    "contentSha256": "1be32a87df6a758913027052e86684f5d5b47981e8a55b1554cc3174e9422f7d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Weberian ossicles transmit mechanical vibration to auditory structures."
+  },
+  {
+    "id": "2024/june/shift-2:q78",
+    "contentSha256": "848819ecbdd4bd1dc90385c8d4592d7f8baa5ef8903a9ff7a34e40dd7ad71ca7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "Ecological distribution of mates and resources influences mating-system evolution."
+  },
+  {
+    "id": "2024/june/shift-2:q79",
+    "contentSha256": "9fc78f0249382e0f77a14b2181d59dca6afdefcfc8dcd1ee0815eb8ebfe994b8",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q80",
+    "contentSha256": "40b902be3659559ee25fcfedad3135392633ed6bb3821bb4cf462c0e837fe292",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "FGF8 positional signaling changes identity during vertebrate brain patterning."
+  },
+  {
+    "id": "2024/june/shift-2:q81",
+    "contentSha256": "940c37d21587afd8c712a2cbb7038b97b30c2bd930a73bf6504bdb3d888eff40",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Salicylic acid-dependent plant immune signaling mediates systemic acquired resistance."
+  },
+  {
+    "id": "2024/june/shift-2:q82",
+    "contentSha256": "6ed888170401e35933a4a5c7dc8c791d702e6d77486e4425a8c80dad9ea68c49",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Isotopic labeling distinguishes initiation defects from ongoing DNA replication."
+  },
+  {
+    "id": "2024/june/shift-2:q83",
+    "contentSha256": "b54c52acac83875d19c7c9125c55fe7c0bb477ebd0a1f1eb63bf789b5861cf55",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q84",
+    "contentSha256": "45ef955d40e75e75f40bf6b1219c53556be9c18744a776d16f9e5f56081dfc97",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q85",
+    "contentSha256": "8529ae6e6186a104a2eb9545675e78b2af04f26ce2f533f49db7222f5e2e4a9b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Indian mammal species are matched to their biogeographical occurrence."
+  },
+  {
+    "id": "2024/june/shift-2:q86",
+    "contentSha256": "0c976d72defdf22989fbae8e429aadaad79935400b22102bf0013498a4fa8633",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q87",
+    "contentSha256": "d8eae9792b0e5c1f4016d1f14784258c77afac41f115f5d5b42bfddf5eab1622",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Mesangial cell contraction alters the available area for glomerular filtration."
+  },
+  {
+    "id": "2024/june/shift-2:q88",
+    "contentSha256": "107974f22add922927e805fac144c27b70f3303004659731b1e44659837be5b2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-03"
+    },
+    "related": [],
+    "topicRationale": "Complementary strands form a four-arm structure characteristic of a recombination intermediate."
+  },
+  {
+    "id": "2024/june/shift-2:q89",
+    "contentSha256": "f0d3b2fa9151d724f0e6a6bcbd83ccab754fa2d2a55de00318f0919e4de8f9e8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-02"
+    },
+    "related": [],
+    "topicRationale": "The ordered reactions of lipid beta oxidation are identified."
+  },
+  {
+    "id": "2024/june/shift-2:q90",
+    "contentSha256": "149e5eb4d689b096154dfe27315c2675d9388efdd86b1505a663d2231349be40",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-03"
+    },
+    "related": [],
+    "topicRationale": "Organelle markers identify endomembrane compartments."
+  },
+  {
+    "id": "2024/june/shift-2:q91",
+    "contentSha256": "364d067293b47f29f70e06454b10b6eb4b1c7bbb1f670eb139028d1a59249548",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q92",
+    "contentSha256": "0a39c75301a7eb74ad58f21c3542e62d827a08160b7389fde2495c6b62ef0541",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-03"
+    },
+    "related": [],
+    "topicRationale": "Regulatory RNAs are differentiated by their molecular modes of action."
+  },
+  {
+    "id": "2024/june/shift-2:q93",
+    "contentSha256": "76deffdae45592e979b1c1eebf94c6e0e6f807fc92782963e86334d48f5a3b68",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "DELLA and PIF interactions link growth hormone signaling and light-regulated gene expression."
+  },
+  {
+    "id": "2024/june/shift-2:q94",
+    "contentSha256": "29085e17d73eecda028be95b61574b5f7dff7f2a504ba11ca675703687d356ae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Mitotic phosphatase regulation alters the persistence of Cdk1 substrate phosphorylation."
+  },
+  {
+    "id": "2024/june/shift-2:q95",
+    "contentSha256": "f623fdb7e4cc04ab307c1d6ff88cc67aee14370e9ab84b393ba49aad7d6b0ae3",
+    "status": "withheld"
+  },
+  {
+    "id": "2024/june/shift-2:q96",
+    "contentSha256": "d5a25c168b7380583b02b3ed2f5b324f208ba83da3ded116c2c2c7dc529a8d1d",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q97",
+    "contentSha256": "ae0c17f1bb2f05ac70be0d0e64654ef166133da96a9f122dd8a617630397eef6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "Electrocardiographic leads are matched to electrode placement."
+  },
+  {
+    "id": "2024/june/shift-2:q98",
+    "contentSha256": "131167916bfa8b237836e6e529d896a058ab4501ac95f7b3fcc162a3f3c7f9a5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Quantitative inheritance distinguishes population-level continuous phenotypes and genetic effects."
+  },
+  {
+    "id": "2024/june/shift-2:q99",
+    "contentSha256": "748c3a484ef7ec291c0a1325a6e0d974b4a8f8ca815eec23193f3557eb56819f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Mutation rate is distinguished from observed frequencies of variants in populations."
+  },
+  {
+    "id": "2024/june/shift-2:q100",
+    "contentSha256": "53a6b5d68c6c0478be6a1f71515e38e61a1d24ef692833086c0353f98c4856b1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Cisgenesis is defined using the relation of donor DNA to the recipient plant's breeding pool."
+  },
+  {
+    "id": "2024/june/shift-2:q101",
+    "contentSha256": "1beac0e43fd2dace14665b19638ab3efcc1b9e05093ad769cb8bffa774c25f1c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Bird taxa are matched to characteristic geographical distributions."
+  },
+  {
+    "id": "2024/june/shift-2:q102",
+    "contentSha256": "a03b822a4eb61790802bdfdcf5ca4344a040fadb8de82caa31ab53093eb74442",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Stable coexistence requires stronger self-limitation than competition between species."
+  },
+  {
+    "id": "2024/june/shift-2:q103",
+    "contentSha256": "69905e6dd53f70df070fd052c93727516223deb201a6d21d0693c6dfd6bb6cf8",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q104",
+    "contentSha256": "66b81c949e011e89dbbd87a72f2b879e2511840f10608e1f4a3bd156a427de47",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Transcriptionally active chromosome regions are identified from RNA polymerase II-associated features."
+  },
+  {
+    "id": "2024/june/shift-2:q105",
+    "contentSha256": "db5af934635b65dc8230cc2a9933d29ca73cecde597af9e0fb7d2277a1d6eaf5",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q106",
+    "contentSha256": "c0c309a4373f15f52fe1eb276d01bffc30ad0365fed0987819321fd24236a894",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q107",
+    "contentSha256": "e11d1552366e7fa364f1244b9925e5e1b7c70f789b10caf8f10ddea797ae7331",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q108",
+    "contentSha256": "8273183f6eaeafdd11add2f2e94092e8ea902d9651c4464817fdb37833794e7c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Experimental embryology tests mechanisms underlying vertebrate axis establishment."
+  },
+  {
+    "id": "2024/june/shift-2:q109",
+    "contentSha256": "9bdcb642d2f5dda4144a7720b0e450a11829a4a5237c0db2657443d6e3bc9148",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q110",
+    "contentSha256": "772d7e3aedfadec9db1c5ba61d238f3c3b53f2404ecee926443d0d18be5311c2",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q111",
+    "contentSha256": "ebe199a2ef185c19d7a07f2daeaf2da7a9658e894e12d0dde9c6274ad140f8a8",
+    "status": "withheld"
+  },
+  {
+    "id": "2024/june/shift-2:q112",
+    "contentSha256": "40c5fa098934d087a36c7bab5e55c91f02f431a26f5217b6d7454dcfbcfac45d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Individual and social fitness consequences shape alarm-call behavior."
+  },
+  {
+    "id": "2024/june/shift-2:q113",
+    "contentSha256": "d22fc30e8d080dfd26883f521e33d52a693cb916c585385b1e80da3e779505eb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-01"
+    },
+    "related": [],
+    "topicRationale": "Estimating cellulose residues uses plant wall material structure and stem growth."
+  },
+  {
+    "id": "2024/june/shift-2:q114",
+    "contentSha256": "09fbf641ac874dba8e306e966749c0686700e745531125c348ec3563d9c1794e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Drosophila Hox regulation specifies alternative appendage identities."
+  },
+  {
+    "id": "2024/june/shift-2:q115",
+    "contentSha256": "042cb1d7a03ee692970da360def745bdf1af30ae6ad1bc02598d29217acbdafd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "Zoological and botanical nomenclatural codes are compared."
+  },
+  {
+    "id": "2024/june/shift-2:q116",
+    "contentSha256": "a7d108c8bcf3b658cd557dd48d4f6443c7c6c4e7d2cdadc81e50f5885e3c7ffe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Recombination between Drosophila markers is used to compare genetic distances."
+  },
+  {
+    "id": "2024/june/shift-2:q117",
+    "contentSha256": "8cd1d7ede8c74943b4d1642c932c7ec1ded3249696b91b735c05d168c5afe2ba",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q118",
+    "contentSha256": "80ab241a5f5beff785a848ad2657054a3065ef74e77f38fca0a5489c86be42c8",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-2:q119",
+    "contentSha256": "3ca56062ad5544920eac699834e63607d4ae5264a0f8e8533d6d195feee0891b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Density-dependent population regulation determines the character of a population's response."
+  },
+  {
+    "id": "2024/june/shift-2:q120",
+    "contentSha256": "9c6bc3392260609d8347a4f6e789f1cdc17eeabff03914182f82697ed14e56d3",
+    "status": "withheld"
+  },
+  {
+    "id": "2024/june/shift-2:q121",
+    "contentSha256": "71d7f0bd1a89c0d8b21d06491c0abccb6dcfed0292598c9e974e823f28dd7b03",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Vaccines are compared by immune antigen platform and basic classification."
+  },
+  {
+    "id": "2024/june/shift-2:q122",
+    "contentSha256": "eeab52fcf735015d745d14059a0070c1b7e80910d9c6978b2ba0a6c5b471e5fb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Sodium transport mechanisms are assigned to different nephron segments."
+  }
+]

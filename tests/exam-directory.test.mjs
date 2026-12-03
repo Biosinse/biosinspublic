@@ -39,7 +39,10 @@ test('every subject dashboard offers exactly four modes and no duplicate unit gr
   assert.equal((html.match(/class="directory-card"/g)||[]).length,4,root);
   assert.doesNotMatch(html,/Units and topics/);
   for(const route of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+root+route+'"'));
-  assert.match(byPath.get(root+'practice/').content,/data-biology-practice/);
+  const practice=byPath.get(root+'practice/').content;
+  const csirPYQ=e.slug==='csir-net'&&p.slug==='life-sciences';
+  assert.match(practice,csirPYQ?/data-csir-pace/:/data-biology-practice/);
+  assert.doesNotMatch(practice,csirPYQ?/data-biology-practice/:/data-csir-pace/);
  }
 });
 test('KSET is a separate teaching eligibility pathway from KCET',()=>{

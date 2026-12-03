@@ -1,0 +1,583 @@
+[
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q48",
+    "contentSha256": "604790049a7a8bae3f736299c384e03abcb15308c37ecdf6655ee02d030585fb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies environmental synchronizers of biological rhythms."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q49",
+    "contentSha256": "7525596f7cb09147f6a45ba3c6776f467517f83e9d8120f947fe3b37bfa1b632",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies a suitable organism for ordered tetrad analysis."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q50",
+    "contentSha256": "df04f7ded2155eb0a795ae3bcd8546af9d86e039fe6965c0dacf8e65c97146a8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes G-band patterns and aneuploidy in a human karyotype."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q51",
+    "contentSha256": "bd99d14b728b7c9638b1d16af6a2a57cbdc0498b91ff952bab396571e61781a2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies allele frequencies that maximize heterozygosity."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q52",
+    "contentSha256": "3543292046ec949f6c165c4eb746566ea16c6bf624182678a7f9b31c34274ed8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Explains persistence of recessive lethal alleles in heterozygotes."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q53",
+    "contentSha256": "02f6f7d33e5dae253718089cfa38662a9b4e6cbb29addb2ff556cce229caaf9b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Relates a mammal to its evergreen forest habitat."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q54",
+    "contentSha256": "8b741bc4456d8ee308c124c0d69d3c6279860c3b106fdd0efc7419f986bac159",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies the natural range of a giant squirrel."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q55",
+    "contentSha256": "a9267fb6b3e52643f7cbf3d974d8fe7834cce4fd4c8639573b9968951ee863af",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes typical bryophyte anatomy from variable conducting adaptations."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q56",
+    "contentSha256": "33772c299b226fc9feb313186578d58bc04eaaedaf67ca27847fa8e5a5b793a5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies a bird migration associated with crossing the Himalayas."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q57",
+    "contentSha256": "f1721ca821bf587c28867795983850085239b8439629801e741a019322d81b63",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes guilds from shared use of resources."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q58",
+    "contentSha256": "c0ba7c20e1b97607af77c06a002c2a4360e203c81a4c1a19dbab28d04d7c8642",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-e",
+      "subsectionId": "u10-e-01"
+    },
+    "related": [],
+    "topicRationale": "Explains a potential mechanism underlying invasive species success."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q59",
+    "contentSha256": "f1da63beba107d4536c85347140b1339883771eb00138b663ca9a47ceda1bf57",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes an Allee effect from low-density positive dependence."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q60",
+    "contentSha256": "676bcedcb55078accf456bc9d14f52417ff2d9fdd74b4b2daf0f5e670be7e3fb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes shade-leaf adjustments in respiration and light harvesting."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q61",
+    "contentSha256": "a9a6311cbef18fd0a77520ebfc8250bc911bf4ee6bd4b9264f0028a3ac0ec58a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Links pioneer species in succession to early-mortality life histories."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q62",
+    "contentSha256": "60d02cc5e4b1eef83ecfc1b70abc696aaebbed8e4b10021b237cd757fa2e90a3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Predicts the effects of directional selection on a quantitative trait."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q63",
+    "contentSha256": "c761472134165bae1537de7d870d451b2fd5ff83f2036d8f6a5e01d05cd0c183",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes innate vocal behavior from learning by foster parents."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q65",
+    "contentSha256": "6d4ae413c4f9011ffdef1cd13c5a63b271e553c7d32de8fb9ac12fca31981299",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q66",
+    "contentSha256": "d77331b9133b0ebe07900e2d8a0b89eca1183dbe4771bac669d18368ea761261",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies molecular markers for genotyping and linkage analysis."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q67",
+    "contentSha256": "765c097703b888532c2f4f80a5981ca3e1a66c5844beb48e9d7c5e8753589a8d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Identifies cells mediating delayed-type hypersensitivity."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q68",
+    "contentSha256": "df2aa0e060839ee3d93ddfe384ad9e9d3ea26b82f66ad5a2635b7b85272311ec",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a traditional plant source of fermentable floral products."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q69",
+    "contentSha256": "5ac265b5dd91f5ce982321c7f8d7684483cc2739a42b3b65571bca5f58b2b038",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Chooses an abundance estimation method for mobile fish."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q70",
+    "contentSha256": "5b383a5c78c79cac0fa42d62bca627165bff9c19fb07708506106dcd64f1a7f5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes optical resolution determinants from illumination intensity."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q71",
+    "contentSha256": "fcab58f42bc2737dd36c98e49a0dfc3f08e9cc5781bfdcb481f7e5962c7faae8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates dilute strong-acid pH while accounting for water autoionization."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q72",
+    "contentSha256": "b74cf85cd428f14c1511588d6e3b01c705dd03fa2094c17b4d41a2f227e3b18b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Infers peptide architecture from terminal-enzyme and fragment-sequencing data."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q73",
+    "contentSha256": "f1fbe4fe5fe0d257a9e9e92daecb894a2eed2dbda5400d55c9c80733af4ada55",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-05"
+    },
+    "related": [],
+    "topicRationale": "Connects grain preparation to niacin availability."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q74",
+    "contentSha256": "5991699d29541c61e2b85090b750d3702673f2cca152066df5879e6ca81f7c35",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies amino acids belonging to the aspartate biosynthetic family."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q75",
+    "contentSha256": "0e0e242863ca888d6ff58519468ab5d85a9afb7ea9e4f46c6d5395ca57b8772c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies steps and regulation of pyruvate oxidation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q76",
+    "contentSha256": "12b29bcae5faf725ee210566f131f8af4b41fb0b21c8ca80db011cfeb1ef045c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Matches enzyme kinetic properties to their mathematical expressions."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q77",
+    "contentSha256": "55d0e61d32d26f378091afb49478be492550844f357c9b9d438c28dfd9be5bf2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Uses nuclease digestion kinetics to infer nucleosome arrangement."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q78",
+    "contentSha256": "b0d33734e95444b82520ff54729d844bb9db01d375d708314d6b29298275d292",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes models of higher-order chromatin folding."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q79",
+    "contentSha256": "6eab12c4f0da843ad87908c439b3945ec5276d09fcf816137627253b099fbd60",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies kinase regulation across fission yeast checkpoints."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q80",
+    "contentSha256": "abc472980d4c1caf5420c4168345ced3e6193233bd597e696ba40e40845cfd5e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies messengers and membrane cofactors of conventional PKC."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q81",
+    "contentSha256": "bb1eec601a087c48aa3762cd36537ed46b95d377c21c1788ade163aa7d6eb87f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-04"
+    },
+    "related": [],
+    "topicRationale": "Matches organelles to their characteristic functions."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q82",
+    "contentSha256": "e3e8b68aeae8acc6061fb9c6e0abd7798b8edc7f79e252a28389c44163ad2892",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Matches cytoskeletal proteins to their effects on filament organization."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q83",
+    "contentSha256": "2fa07c26b8d4d7b5ab73166c01c7d43c7cc9faf40a7404f57bd14b00902dcd7c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes natural DNA-damage regulation from repair activities."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q84",
+    "contentSha256": "bb5c75b1f63eab0ffd0c38432e99677513b07d30b994699b37f01a7752a83a0b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies specialized telomere structure and protection."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q85",
+    "contentSha256": "0bf3bfa3e1c67805a4dff31da61b00b06a3d09667828cb71eba5991f703c08b8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Compares ligand-responsive repression of lac and trp operons."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q86",
+    "contentSha256": "9c716ccf50cb8a0f502ef3e5daec468a1688a33605660b8a0f7be817a2bf9e74",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-c",
+      "subsectionId": "u09-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes natural lysogeny strategies of temperate phages."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q87",
+    "contentSha256": "95c80cb425e04d38a125bb074c8f7820629a298572352bf9c77326848f6f1697",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies factors contributing to DNA replication fidelity."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q88",
+    "contentSha256": "32bb53c7df17d9aae38c8209ef96bbbc316b738f8ba74c3c0c6f9ba54be68944",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes translation stages affected by an antibiotic."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q89",
+    "contentSha256": "58be0a7b7669d4068ee88e823ce677ff9928ea52b96bb1aab56470a8a94b8219",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies complement components in opsonization and activation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q90",
+    "contentSha256": "3a5fb9ecac351cb14b865539f2724acaefd8388c5101b61d541b048423ef8e53",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Matches GPCR stimuli to physiological contexts."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q91",
+    "contentSha256": "0b27e0ee4ceb8c01e7189c0c2aeb32078690ccbae5d3e9189ac1444c75ae1021",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes regulators of the Ras nucleotide switch."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q92",
+    "contentSha256": "ebcfcaecd9de04b798304f7d5b4021a19ca0bc1822dc7dc6c710c0ce9c7da1c0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-03"
+    },
+    "related": [],
+    "topicRationale": "Interprets ligand-dependent timing and outputs of Notch signaling."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q93",
+    "contentSha256": "ae0007dd985e855b54c1f6aa46cd0a664f284361e9619b28b1054cbb4b900c03",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Infers MAP kinase activation relationships from phosphorylation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q94",
+    "contentSha256": "69d14991d1562447ca1b531f4868b2035e0c1c449c87e59be4437cec91cfe06e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Matches plant defense protein classes to typical activities."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q95",
+    "contentSha256": "1e54c4bac2aa4269b14482b8279642b3a840bd00b7307f76da55658f35a1e524",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes principles of developmental fate and differentiation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q96",
+    "contentSha256": "02ecddac619c8455c86f48aa93ff8507360c3d389e0faf43cfbe1e03a02b654b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Links neural-plate morphogenesis to neural-tube formation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q97",
+    "contentSha256": "45e2899d53724c566991e44f0e043547668c90197a10b31f7a601ed336950986",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies processes underlying early amphibian pattern formation."
+  }
+]

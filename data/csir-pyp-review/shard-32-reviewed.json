@@ -1,0 +1,574 @@
+[
+  {
+    "id": "2021/june/shift-2:q83",
+    "contentSha256": "bb03aa2691dc1d9b726320ff77104c79131691f26d052de8fec82b84389a294f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Dorsal limb identity requires dorsal ectoderm and mesenchymal patterning signals."
+  },
+  {
+    "id": "2021/june/shift-2:q84",
+    "contentSha256": "19dcd05254da628c649c5003927cc59c0040bf4c0261f2d9e6998910fd7b1da2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "PCR primer orientation is evaluated using the reverse complement."
+  },
+  {
+    "id": "2021/june/shift-2:q85",
+    "contentSha256": "d7f45e98774c24189928b94c3528231d68a7c14a9c0275e66f7dad594b30bab4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Bivalent antibody antigen-binding fragments can cross-link red cells."
+  },
+  {
+    "id": "2021/june/shift-2:q86",
+    "contentSha256": "a388a36323155baf093642e0fe61901c03ef5f01f76d0054e6bacb02f3193051",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Cis operator mutations cause allele-specific constitutive expression."
+  },
+  {
+    "id": "2021/june/shift-2:q87",
+    "contentSha256": "672f9dcc3710347a8cc7bad8c3054a15b2726ee33d0bbc04dc899777deef2c75",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Atrial stretch receptor firing links volume to cardiovascular regulation."
+  },
+  {
+    "id": "2021/june/shift-2:q88",
+    "contentSha256": "7b67ab892d0b33cedd1e244c259c8b94608d9fe1dc311fdbf4069a91d6a66508",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Renal ion exchange and ammonium handling support acid excretion."
+  },
+  {
+    "id": "2021/june/shift-2:q89",
+    "contentSha256": "cf91d0eeb1e0ef0a9a231c6df64bd736e62caa945da443f2c5cf3ea60758346b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Stages B-cell development using markers and immunoglobulin rearrangements."
+  },
+  {
+    "id": "2021/june/shift-2:q90",
+    "contentSha256": "2f372c0269992e657ea523a1a4207f5ffbc91a8207abde5208eff84c08160a3f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Michaelis–Menten velocities approach saturation as substrate increases."
+  },
+  {
+    "id": "2021/june/shift-2:q91",
+    "contentSha256": "b421648086e4862e6b68ce688888c3e83d890bc20f7a341642941f5c7ef0bb43",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Histone organization and tails affect nucleosome structure and compaction."
+  },
+  {
+    "id": "2021/june/shift-2:q92",
+    "contentSha256": "e8a31bda8d0f927ae2b97f6411ca15c3caf75ca9283d148f52e96c90b76239e0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Hardy–Weinberg proportions estimate ABO allele frequencies."
+  },
+  {
+    "id": "2021/june/shift-2:q93",
+    "contentSha256": "c4311160ba345c2a21037e5e1111122969dd4243fe6dd5d3a09364555731666f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Reducing-agent cleavage and peptide fragments identify disulfide connectivity."
+  },
+  {
+    "id": "2021/june/shift-2:q94",
+    "contentSha256": "47119934307295dc28422ab1760e29c655da7f5510acc43dc6349d6fa3d0d887",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Amphibian and avian gastrulation use different morphogenetic movements."
+  },
+  {
+    "id": "2021/june/shift-2:q95",
+    "contentSha256": "661958cef49334a61ca800da42a5b5e4910f7671a8e6d36781811f160f04df37",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Seed maturation couples reserve accumulation with desiccation tolerance."
+  },
+  {
+    "id": "2021/june/shift-2:q97",
+    "contentSha256": "39d1619ab1381a4435769150fb517978326920f54522c4ef6a4dc43ed7a9bd71",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-g",
+      "subsectionId": "u14-g-01"
+    },
+    "related": [],
+    "topicRationale": "Channel function can be interpreted from expression and electrophysiology."
+  },
+  {
+    "id": "2021/june/shift-2:q98",
+    "contentSha256": "c486ed7a64a50e03f0464c22f154141ac9841946adef9e93b22424a363fdcf1d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Terpenoid formation proceeds through precursors, cyclization and tailoring."
+  },
+  {
+    "id": "2021/june/shift-2:q99",
+    "contentSha256": "6556cac2d3c0a008f9760df884833a34a735e4d377af3199cd46367833df9542",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Recombination density follows genetic distance divided by physical distance."
+  },
+  {
+    "id": "2021/june/shift-2:q100",
+    "contentSha256": "cc3eec4ab7775a620fe33e683ada1cab4985f45df41e1f9555e1a8601bef1f14",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Early innate NK responses precede antigen-specific cytotoxic T cells."
+  },
+  {
+    "id": "2021/june/shift-2:q102",
+    "contentSha256": "38594ac9a456c156d6aa9f26f8d8cb4ca80938b8a6f31e06d3fbbf9b23cf461a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-05"
+    },
+    "related": [],
+    "topicRationale": "Vitamin-derived cofactors support distinct enzyme reactions and interactions."
+  },
+  {
+    "id": "2021/june/shift-2:q103",
+    "contentSha256": "73c85fe0fad0119b354f36a1a5f2d2697c4765d6a2e236478cd1aafb8b0ea625",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "Nymphaeales branches earlier than the other listed angiosperm lineages."
+  },
+  {
+    "id": "2021/june/shift-2:q104",
+    "contentSha256": "fa635e43f412d7215db07bde8896bc3352d35b481ea580e1a7878adf529f9f00",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Origin position and fork direction determine Okazaki fragment order."
+  },
+  {
+    "id": "2021/june/shift-2:q105",
+    "contentSha256": "ca2003d6d44f9d4419677613b6c33dbae4ad09f8614136bff5b8bae9ebf0e242",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "Attached-X crosses alter inheritance of an X-linked lethal allele."
+  },
+  {
+    "id": "2021/june/shift-2:q106",
+    "contentSha256": "2fdc5cabd3fa53c12056e5893f67dbedcee86d06a6bea9415102a7eda95ccce8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-01"
+    },
+    "related": [],
+    "topicRationale": "Nitrate uptake systems differ in affinity and concentration range."
+  },
+  {
+    "id": "2021/june/shift-2:q107",
+    "contentSha256": "f1f77ce97d54e71ddc5a8aeda0a9a17b467cca79bb44bbe6ce01da7e7d801ac4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Iron-dependent mRNA stability is controlled at the transferrin receptor 3′ UTR."
+  },
+  {
+    "id": "2021/june/shift-2:q108",
+    "contentSha256": "c8fa4034eb68b07577f71a475effc743d47d67f6d421efe311495978ba2fb4f2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Different morphogen thresholds induce distinct embryonic responses."
+  },
+  {
+    "id": "2021/june/shift-2:q109",
+    "contentSha256": "05cb25ffc0ce2b0d6abb212e21f616d78929b9cbed8af5b67092b2c361186f05",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-g",
+      "subsectionId": "u07-g-01"
+    },
+    "related": [],
+    "topicRationale": "Ectotherms rely substantially on environmental heat sources and behavior."
+  },
+  {
+    "id": "2021/june/shift-2:q110",
+    "contentSha256": "f63a973a4cfd3a7dd4b34979deb78567a05321ef90901efd3873ae36e1c405db",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-04"
+    },
+    "related": [],
+    "topicRationale": "Purines are assembled on ribose phosphate; pyrimidine rings are made first."
+  },
+  {
+    "id": "2021/june/shift-2:q111",
+    "contentSha256": "039b5c96263e4de4664954c2ce43ff8ff6a8c82cdb48e6495f701aa6d18d1910",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Periodic cyclin synthesis and destruction time cell-cycle transitions."
+  },
+  {
+    "id": "2021/june/shift-2:q112",
+    "contentSha256": "25fe71172d6855d5c6cfbebec6b50ac7c969dcf98cc1660ce395703caef6a1c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes extinct fossil taxa from extant relict lineages."
+  },
+  {
+    "id": "2021/june/shift-2:q114",
+    "contentSha256": "ee2dcca6b57ee02936d74e3c293a91f906b9b971415670f3ac04546ef2125c9e",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q115",
+    "contentSha256": "b0b4bff8fa83e401ca71ada0e4fd10686a897af66660df9aac7d7ad0b9f400ce",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-02"
+    },
+    "related": [],
+    "topicRationale": "Photorespiration begins with phosphoglycolate and spans multiple organelles."
+  },
+  {
+    "id": "2021/june/shift-2:q116",
+    "contentSha256": "a56fc8a2b5e90902db5ba08f3f16743696424cea9d31da8bf2f20c6799db5ce6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "PLC produces IP3 for release of calcium from internal stores."
+  },
+  {
+    "id": "2021/june/shift-2:q117",
+    "contentSha256": "2faab4f4cd7539bbe09dd4ddc338eb5e7a85d5ed87e2ab36282407809feaa8bf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u11",
+      "sectionId": "u11-c",
+      "subsectionId": "u11-c-02"
+    },
+    "related": [],
+    "topicRationale": "UPGMA is hierarchical clustering with an ultrametric assumption."
+  },
+  {
+    "id": "2021/june/shift-2:q118",
+    "contentSha256": "ce666a7c1bb709bff4c9c1a80be537f84ea8ea16ad3bdad980df975f8db9569f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Composite and replicative transposition have characteristic genetic products."
+  },
+  {
+    "id": "2021/june/shift-2:q119",
+    "contentSha256": "0e2f406ee295e667382c4cdd64d53fdff074834ba8a8dd5a27505f0b248a5e73",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Adrenal medullary catecholamines mediate rapid emergency responses."
+  },
+  {
+    "id": "2021/june/shift-2:q120",
+    "contentSha256": "a15f890d2fdcaf92372d7c4b5a93827f2481675298487a5da9d46dbdaadd6b5c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes photosystem II antenna, quinones and core-protein identities."
+  },
+  {
+    "id": "2021/june/shift-2:q121",
+    "contentSha256": "387c1209867086e103d4fb403c2c4a1149314804821c6e442b608bcfd0314e79",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Links species declines to distinct chemical and environmental stressors."
+  },
+  {
+    "id": "2021/june/shift-2:q122",
+    "contentSha256": "963f189b838275ad498f82de45a6f9aef37d60562c02a2c893b705269bafc854",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "A syndrome is a suite of correlated traits within or across contexts."
+  },
+  {
+    "id": "2021/june/shift-2:q123",
+    "contentSha256": "a04a120b763dfe1ce1884805a1102b9ea6003da2e8953af043d432236a83e855",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Placental hCG supports corpus luteum hormone secretion early in pregnancy."
+  },
+  {
+    "id": "2021/june/shift-2:q124",
+    "contentSha256": "e061dff2dd9bb67b19f13ff281ef373fcd0a52f16e9b6c5b91d7402d0f6b0fad",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Independent plant transformants may differ in expression across insertion events."
+  },
+  {
+    "id": "2021/june/shift-2:q125",
+    "contentSha256": "6662a2ad6c591d954c4208060bcb82876988a4b3516d0180e27e0f153c9a0f60",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q126",
+    "contentSha256": "9b43fe0c900a4b92f8d1224e3bf5bb245a4703d21cac901762cdf98362dbb4ea",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q127",
+    "contentSha256": "ffa8c9aa39504d2c3caba2e605e5a09b0da5256dfa337ed03f95386c2922912c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Incompatible vector ends suppress self-ligation in directional cloning."
+  },
+  {
+    "id": "2021/june/shift-2:q128",
+    "contentSha256": "e7f1af59e20d3f820d903883adeb37e5da391de98dc92ee53df24fc94775d911",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Biased gene conversion shifts alleles without requiring an adaptive advantage."
+  },
+  {
+    "id": "2021/june/shift-2:q129",
+    "contentSha256": "948e7a7e86544e1721c5822aa97535d24933bb0602f9cbb5acea901dec59224e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-e",
+      "subsectionId": "u10-e-01"
+    },
+    "related": [],
+    "topicRationale": "Earlier flowering can disrupt pollination or increase frost exposure."
+  },
+  {
+    "id": "2021/june/shift-2:q130",
+    "contentSha256": "28a2742390b320dc43f4798d2c46b609ecd61c153fd9e61a12ab3a4e059e0803",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Vesicular coats and adaptors direct cargo between compartments."
+  },
+  {
+    "id": "2021/june/shift-2:q131",
+    "contentSha256": "af6ee38d51962d2db21c181713d885baf66bdc06ea889f562a8289e130ae00a2",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-2:q132",
+    "contentSha256": "d35651592a415783d558568b21934c05e2fad3960260e9a77182b1358e99493c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Codominant RFLP bands distinguish a recessive genotype from a heterozygote."
+  },
+  {
+    "id": "2021/june/shift-2:q133",
+    "contentSha256": "97c4b788949f476b5e002d437a5473765c5b79f97fb3a5e06a82a71fbbb85bb6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Halophyte salinity tolerance depends on ion compartmentalization and osmotic adjustment."
+  },
+  {
+    "id": "2021/june/shift-2:q134",
+    "contentSha256": "ed5290ad7836317db0d26eed0aad4328e483ca3b76d3cb56dbc34d175108d63e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "X-linked recessive allele frequencies estimate female heterozygote frequency."
+  },
+  {
+    "id": "2021/june/shift-2:q135",
+    "contentSha256": "c890b5ce2341ecdb53ad3102a4d1aa65f40bfd367859aba7af71cd51aa963258",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "A double-negative gene circuit specifies sea urchin micromeres."
+  }
+]

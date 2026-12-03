@@ -1,0 +1,588 @@
+[
+  {
+    "id": "2024/december/shift-2:q123",
+    "contentSha256": "2e2c6f2fbed3dda85a6c6983ce86a14eed3ebf519cf0bad9d711096956c0eebf",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-2:q124",
+    "contentSha256": "3846c16d6173d61ecbb904697f164b8612a4d5fa24046ea2b31c610d739766a3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "Applies ICZN nomenclature rules to name validity and priority."
+  },
+  {
+    "id": "2024/december/shift-2:q125",
+    "contentSha256": "8cd8afd09c7248f722a049c403d7246625700089b0de3d09686ef142aa486df7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Matches migratory birds to regions of origin in a biogeographic comparison."
+  },
+  {
+    "id": "2024/december/shift-2:q126",
+    "contentSha256": "ebe17b785dd24a468bd779c0ebe248dbe04d6a2dea431fe256a930671f6b6ba0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes how ACE inhibition affects blood pressure and peptide regulation."
+  },
+  {
+    "id": "2024/december/shift-2:q127",
+    "contentSha256": "9d7ab000e2544f3226c3d5d5d4e1ef24008c9a42faffe8483ad2815528cadd20",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates calcitropic hormone actions that regulate calcium homeostasis."
+  },
+  {
+    "id": "2024/december/shift-2:q128",
+    "contentSha256": "9f8e57e348066ca8dbc245c4f3f2a02513fe83b08feb4ba995691505c7ec4ee8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes ribose ring pucker geometry in nucleic acid conformations."
+  },
+  {
+    "id": "2024/december/shift-2:q129",
+    "contentSha256": "be6a6c9af9a0b6c7f0d823088094e059ed61527440ad3eabb6bb0ea9a8ef1256",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies asymmetric phospholipid distribution across the plasma membrane."
+  },
+  {
+    "id": "2024/december/shift-2:q130",
+    "contentSha256": "c266b96935aa0bda21150a7e9a6bd8dcb91cf07cd4c089c8ec6845481d7753e1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Matches differential stains to the microbial structures they visualize."
+  },
+  {
+    "id": "2024/december/shift-2:q131",
+    "contentSha256": "e160b03ce7b3f65760b9d2f99ef4dcf37a2492f942d6f72b5d137ce3fa6c7b4e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes competing evolutionary explanations for origins of multicellularity."
+  },
+  {
+    "id": "2024/december/shift-2:q132",
+    "contentSha256": "ea48b59bc41db9f5cfc652cb34446dc9b81a7999fbf7fadd259b74a6ff1ac0bb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates the molar absorption coefficient using the Beer–Lambert plot."
+  },
+  {
+    "id": "2024/december/shift-2:q133",
+    "contentSha256": "afc47873b2ea2b6df7340e4ffa1439cd389d65e0bab2151771bc3c2a749cec79",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "Calculates phylogenetic diversity from the represented branches in each community."
+  },
+  {
+    "id": "2024/december/shift-2:q134",
+    "contentSha256": "8e3e0993e6368851b819f55170ec8bd224c7867ce6c4ce21d55d09a32d059a61",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Explains adaptation by natural selection while accounting for evolutionary constraints."
+  },
+  {
+    "id": "2024/december/shift-2:q135",
+    "contentSha256": "304baa9a5f6042a06e19ce42cc845bd18079eb022271dcb0700a20d8c8bd6b98",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Compares restriction fragments for compatibility of cohesive or blunt ends in generic cloning."
+  },
+  {
+    "id": "2024/december/shift-2:q136",
+    "contentSha256": "da4c3e0c4a554fddd1e90a2def9321ba589197ca5009fd5a629824c09e858b49",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes the criteria for positive and negative thymic T-cell selection."
+  },
+  {
+    "id": "2024/december/shift-2:q137",
+    "contentSha256": "c3ca0190239ab66bcc39d224cf00c8b591dfe135440ae9303e466eb657114bfa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Matches bacterial transcriptional and post-transcriptional regulation mechanisms."
+  },
+  {
+    "id": "2024/december/shift-2:q138",
+    "contentSha256": "0adf0f07f72ef66226061504130ae653654c27104619eed0b889052a0291d9df",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Matches insects to their orders using zoological classification."
+  },
+  {
+    "id": "2024/december/shift-2:q139",
+    "contentSha256": "972f357a3d0aae599f76a8d9e160f79cc8ee387279366d998c1ffb5d45e21ac7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Uses prey profitability and search time to infer an optimal foraging decision."
+  },
+  {
+    "id": "2024/december/shift-2:q140",
+    "contentSha256": "685669ed0132c51d4c9efcb597e6dd5f92729cd778652fb7ab24dd062c2c297d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Infers protein subunit association from fractionation and paired SDS-PAGE dimensions."
+  },
+  {
+    "id": "2024/december/shift-2:q141",
+    "contentSha256": "d65b9c8a506c77a572f4076d01f38fdab0fb1a66b79ebfdd782673f74e86e81a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-04"
+    },
+    "related": [],
+    "topicRationale": "Uses membrane polarity to locate transport proteins in pancreatic duct epithelium."
+  },
+  {
+    "id": "2024/december/shift-2:q142",
+    "contentSha256": "796a1cb81b70b6b1d6189d28b0269802c7c297057f170cdf36cbf42427a52f1f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "Matches protein modifications to the residues that typically receive them."
+  },
+  {
+    "id": "2024/december/shift-2:q143",
+    "contentSha256": "758e05732d0562a8adef97ef950850a102779bec4cc5c7c025b4c056efedab82",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Predicts how perturbing TATA-box recognition affects RNA polymerase II initiation."
+  },
+  {
+    "id": "2024/december/shift-2:q144",
+    "contentSha256": "33a45af835b0487588a27b9548bc143fae77a13841cfb5884dd1cb7f315c96e5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes richness and evenness contributions to Shannon diversity."
+  },
+  {
+    "id": "2024/december/shift-2:q145",
+    "contentSha256": "e7921fa49dc60a2eeef222f8323e2640bd920597af58348e6b3a958f04c407d1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Infers relative regulatory thresholds from concentration-dependent cell-fate domains."
+  },
+  {
+    "id": "2024/june/shift-1:q21",
+    "contentSha256": "c152b48fdcdc09e5b5b38bc7839fc1b67ab7ede0ee7fecf2b69a6694151bfe38",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Predicts water-potential relationships in plant organs during drought and diurnal variation."
+  },
+  {
+    "id": "2024/june/shift-1:q22",
+    "contentSha256": "c9c5798d18f971492bb22e93c230a379960d3fa65757d781d62521f400a73cb6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes traits of fast-reproducing and density-regulated life histories."
+  },
+  {
+    "id": "2024/june/shift-1:q23",
+    "contentSha256": "848231efc1757b0837440ee4368fdf99b5d1c3972a255370a6bfffd3799ca774",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a transmitter whose synthesis is completed inside synaptic vesicles."
+  },
+  {
+    "id": "2024/june/shift-1:q24",
+    "contentSha256": "37227b3aa4df34ebf947e1d5f6d12c204781f32c34419d6985e1570d0863e42d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Predicts transcription of the lac operon from lactose and glucose availability."
+  },
+  {
+    "id": "2024/june/shift-1:q25",
+    "contentSha256": "e53b58a9bea27395154bf9860b4fa3f66fb81325a6bba32bad3013a1ae215ad4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the sea-urchin cortical reaction underlying the block to polyspermy."
+  },
+  {
+    "id": "2024/june/shift-1:q26",
+    "contentSha256": "b236757b38e1f0a48f0fd9e2436c869917a49dff6271ccd18a9a49cfd95e9bab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the classic evidence that mutations arise before selective exposure."
+  },
+  {
+    "id": "2024/june/shift-1:q27",
+    "contentSha256": "01aacb58bcf3224b3961e03f9a46def4bf3352fa89ed8fefa94af27e1c5824b0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Relates the regional species pool to environmental filtering and local community composition."
+  },
+  {
+    "id": "2024/june/shift-1:q28",
+    "contentSha256": "ea66e060a4155bdd8bc9867f2eeeedd796982422b76cd27b34f7c14f040e4c83",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes dishonest mimicry from reliable communicative signals."
+  },
+  {
+    "id": "2024/june/shift-1:q29",
+    "contentSha256": "d2a7dcf32e64587dbfc0f709767eb96011836f1ce01ef3ffb00bb360bb210eb9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the size of the calcitonin peptide and its endocrine context."
+  },
+  {
+    "id": "2024/june/shift-1:q30",
+    "contentSha256": "8e5f8585ccc82167bef435887b9c3e927dc73a455fafda8336a5701180f62fc7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes sugar forms used for long-distance phloem transport."
+  },
+  {
+    "id": "2024/june/shift-1:q31",
+    "contentSha256": "2043abf2dec0587b614653157cdaad748188230736f3762b1f1c1d6112addf39",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Uses absorbance and fractionation profiles to identify a protein–nucleic acid complex."
+  },
+  {
+    "id": "2024/june/shift-1:q32",
+    "contentSha256": "0535be4a0f02de30f0787b354e57f272a57d729d102e8aefcfe9f24700b1cc78",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes PCR products diagnostic of a plant transgene from the endogenous locus."
+  },
+  {
+    "id": "2024/june/shift-1:q33",
+    "contentSha256": "92511ed15dad61a335f45c5a0632e6354ca88326163e86ca8a4e6a2cca06083a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies four-carbon intermediates used during C4 carbon assimilation."
+  },
+  {
+    "id": "2024/june/shift-1:q34",
+    "contentSha256": "5e8559ca03cd2a0ace248c5475dd6ca3ca8a8a78c9186b0b92caff7a247726ab",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/june/shift-1:q35",
+    "contentSha256": "f64b8e1686c2138d57609faa8d8454269a93c3984f1d78b6155233ef543db553",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes plasmodesmata from independent organelles or ordinary membrane transporters."
+  },
+  {
+    "id": "2024/june/shift-1:q36",
+    "contentSha256": "9884d53a061195aa0cc2c28d1d72787c58fc67337dfb6021f3706883008163d5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes ATP-dependent nucleosome remodeling and resulting chromatin accessibility."
+  },
+  {
+    "id": "2024/june/shift-1:q37",
+    "contentSha256": "533cd8151b0a463a4f1e08ea489126f1da1d168445d90016319b78494ad86f2b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Explains differential light absorption used by a pulse oximeter."
+  },
+  {
+    "id": "2024/june/shift-1:q38",
+    "contentSha256": "ed8b74126002b815e2f4354c9103345e6015f7d2772081ee657de7830f2ae6a2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes properties of mammalian innate immunity from the adaptive response."
+  },
+  {
+    "id": "2024/june/shift-1:q39",
+    "contentSha256": "f559627735f63126363ef197dc9323f6a99a5cdd45036658f61411394632415b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Chooses a measure of central tendency robust to skew or extreme values."
+  },
+  {
+    "id": "2024/june/shift-1:q40",
+    "contentSha256": "aca5ed99dc302018d2551a3d31661dc094ba2e2db5e13120f5837d2c9ad94150",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Infers RNA base composition by complementarity to the DNA template."
+  },
+  {
+    "id": "2024/june/shift-1:q41",
+    "contentSha256": "50312bc6e34d1b4b8de527cb5df892a2fa0643a8b2f60be49913d85c21affa9c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the atom sequences that define backbone φ and ψ angles."
+  },
+  {
+    "id": "2024/june/shift-1:q42",
+    "contentSha256": "45ffdc9c4efd8520c5281faf1678459f1bc28b8640e411e7e7c9e1b7a65256dd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Orders major steps in bacterial homologous repair of a DNA double-strand break."
+  },
+  {
+    "id": "2024/june/shift-1:q43",
+    "contentSha256": "5e7e99a1d7b43312246aabb7baf8c5da97f8c28bba72905bef696ba172af3a5c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the subunit composition of a rod phototransduction enzyme."
+  },
+  {
+    "id": "2024/june/shift-1:q44",
+    "contentSha256": "0dbaa16f79dc8eeec9cf4590f1c42a12b61a8ebe482aec0dfcdd9e7b714a526e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Connects reciprocal host–parasite adaptation with the Red Queen hypothesis."
+  },
+  {
+    "id": "2024/june/shift-1:q45",
+    "contentSha256": "df912836fc625da719d47b640cba42377a16a9a108da34603c6b4c01034956f4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes embryonic lineage potential from trophoblast contributions in a chimera."
+  },
+  {
+    "id": "2024/june/shift-1:q46",
+    "contentSha256": "79d5ce8709726cc8352cae8826c746bedb4cd5875d1afc2972f6ebc8807fe2de",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the phytochrome interconversion that occurs without illumination."
+  },
+  {
+    "id": "2024/june/shift-1:q47",
+    "contentSha256": "37890fed21a746d1e3317658ebd3fbc32076269da05a12e6ca5358680201215a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Relates xylem vessel diameter to hydraulic function and mechanical support."
+  }
+]
