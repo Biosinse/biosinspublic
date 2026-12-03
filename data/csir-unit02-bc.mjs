@@ -1,7 +1,6 @@
 // BioSins original revision comparisons for organelles, cytoskeleton and chromosomes.
 const t=(title, rows, takeaway, figure)=>({title,headers:['Concept','Core mechanism or organization','Exam distinction'],rows,takeaway,...(figure?{figure}:{})});
 const em=['Endomembrane system diagram en.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain','https://commons.wikimedia.org/wiki/File:Endomembrane_system_diagram_en.svg#Licensing','The rough and smooth ER, Golgi, nuclear envelope and transport vesicles in spatial context.'];
-const nu=['Nucleosome structure.png','Richard Wheeler (Zephyris)','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','Assembly of the nucleosome core and its associated DNA.'];
 export const unit02BC={
  B1:[t('Compare cellular compartments',[
  ['Nucleus','Two membranes enclose the genome. Nuclear pore complexes provide selective passage between the nucleoplasm and cytosol.','The outer nuclear membrane is continuous with the ER, but the nucleolus inside the nucleus has no membrane.'],
@@ -113,13 +112,13 @@ export const unit02BC={
  ['DNA reassociation','Abundant complementary sequences tend to find their partners sooner than rare ones. This underlies the early phase of a C₀t curve.','An early component indicates relatively abundant DNA under comparable conditions, not the identity or location of a repeat.']
  ],'Tandem and interspersed describe the arrangement of copies, not what the sequence does.')],
  C3:[t('Nucleosomes and chromatin states',[
- ['Core particle','About 147 bp DNA around an octamer of H2A, H2B, H3, H4','H1 is not part of the histone core octamer.'],
- ['Linker and H1','H1 associates near DNA entry and exit; linker length varies','Repeat length exceeds core-wrapped DNA length.'],
- ['Acetylation','Can reduce lysine positive charge and recruit reader proteins','Accessibility does not prove a gene is actively transcribed.'],
- ['Methylation','Depends on residue, context and degree','H3K4me3 often associates with active promoters; H3K9me3 with constitutive heterochromatin.'],
- ['Heterochromatin','Constitutive states persist at characteristic regions; facultative states vary','Inactive X is a common facultative example.'],
- ['Remodeling','ATP-dependent complexes reposition or evict nucleosomes','A change in placement does not require covalent histone modification.']
- ],'A single chromatin mark is not a universal on/off switch.',nu)],
+ ['Core particle','About 147 base pairs of DNA wrap around a histone octamer containing two copies each of H2A, H2B, H3 and H4.','The core particle is the octamer plus wrapped DNA. Linker histone H1 is not one of the eight core histones.'],
+ ['Linker DNA and H1','Linker DNA joins neighboring core particles. Histone H1 can bind near a nucleosome’s DNA entry and exit region.','Nucleosome repeat length includes the linker; it is therefore greater than the amount of DNA wrapped around one core.'],
+ ['Acetylation','Acetylation neutralizes the positive charge on a modified lysine and can help recruit proteins that recognize the mark.','A more accessible region is not automatically being transcribed. Accessibility and transcription measure different things.'],
+ ['Methylation','The effect of histone methylation depends on the residue, degree of methylation and chromatin context.','H3K4me3 often marks active promoters, whereas H3K9me3 is characteristic of many constitutive heterochromatin regions.'],
+ ['Heterochromatin','Constitutive heterochromatin is characteristically maintained at particular regions. Facultative heterochromatin depends more on cell type or developmental state.','The inactive X chromosome is a classic facultative example. Many repeat-rich pericentromeric regions instead form constitutive heterochromatin.'],
+ ['Chromatin remodeling','ATP-dependent remodeling complexes can change nucleosome position, composition or occupancy and thereby alter access to DNA.','Remodeling is distinct from covalent modification of histones. A nucleosome can change position without acquiring a new chemical mark.']
+ ],'Separate the DNA wrapped around the core, chemical histone marks, and changes in nucleosome position.')],
  C4:[t('Functional landmarks of a chromosome',[
  ['Centromere','Chromosomal region supporting kinetochore assembly','The kinetochore is the protein structure that contacts spindle microtubules.'],
  ['Sister chromatids','Replicated molecules physically joined by cohesion','Sisters are not the two parental homologs.'],
