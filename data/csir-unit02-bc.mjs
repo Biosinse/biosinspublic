@@ -81,13 +81,13 @@ export const unit02BC={
  ['Cortex and contractile ring','Cortical actin helps support animal cell shape. In cytokinesis, an actin–myosin II ring contributes to constriction of the cleavage furrow.','Animal cells typically pinch inward. Plant cells instead assemble a cell plate that expands outward.']
  ],'Track end polarity, exchange of subunits and motor direction as separate properties.')],
  B11:[t('Microtubules, motors and axonemes',[
- ['Microtubule wall','Usually 13 α/β-tubulin protofilaments in cytoplasmic microtubules','Exchangeable GTP is on β-tubulin.'],
- ['Dynamic instability','Switches between growth and shortening at individual ends','Catastrophe is growth-to-shrinkage; rescue is the reverse.'],
- ['Nucleation','γ-tubulin complexes nucleate microtubules','Many centrosomal minus ends are anchored.'],
- ['Motors','Kinesin-1 typically goes plusward; cytoplasmic dynein minusward','Not every kinesin behaves like kinesin-1.'],
- ['Motile axoneme','Typically nine peripheral doublets and central pair','Dynein sliding becomes bending via structural coupling.'],
- ['Primary cilium and basal body','Typical primary cilium 9+0; basal body nine triplets','Nodal 9+0 cilia are a motile exception.']
- ],'The basal-body cross section is not the axoneme cross section.')],
+ ['Microtubule wall','α/β-tubulin dimers form parallel protofilaments. A typical cytoplasmic microtubule has 13 protofilaments surrounding a hollow core.','β-tubulin binds exchangeable GTP that can be hydrolyzed after assembly. The GTP on α-tubulin is not exchangeable in the dimer.'],
+ ['Dynamic instability','An individual microtubule end can alternate between growth and rapid shortening. Loss of a stabilizing GTP-rich cap favors shortening.','Catastrophe means growth switches to shortening. Rescue means a shortening end switches back to growth.'],
+ ['Nucleation','γ-tubulin ring complexes help start microtubules. Many cytoplasmic microtubules keep their minus ends anchored at a centrosome.','γ-tubulin organizes the start of the polymer; α/β-tubulin dimers form most of the microtubule wall.'],
+ ['Motor direction','Kinesin-1 typically carries cargo toward the plus end, while cytoplasmic dynein typically travels toward the minus end.','Not every kinesin behaves like kinesin-1. Axonemal dynein acts between neighboring doublets rather than carrying cytoplasmic cargo.'],
+ ['Motile axoneme','A typical motile axoneme has nine outer doublets and a central pair. Axonemal dynein produces sliding between adjacent doublets.','Structural links and anchorage constrain sliding so it bends the axoneme rather than simply separating doublets.'],
+ ['Primary cilium and basal body','Most primary cilia have nine outer doublets and no central pair. A basal body has nine peripheral triplets.','Count tubules per group as well as groups. Some motile cilia, including many nodal cilia, have a 9+0 axoneme.']
+ ],'Separate the single microtubule, the axonemal cross section and the basal body before counting structures.')],
  B12:[t('Compare the three cytoskeletal systems',[
  ['Actin','Polar ∼7 nm filament; cortex and contraction','Myosin track; ATP-actin assembly.'],
  ['Intermediate filaments','Nonpolar ∼10 nm ropes; tensile strength','Not tracks for kinesin or myosin.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B11:['Microtubule structure.png','Thomas Splettstoesser','CC BY-SA 4.0',sa('4.0'),'Tubulin subunits assembled into a hollow microtubule.'],
  B12:['Cytoskeleton - Actine filament Microtubule Intermediate filament -- Smart-Servier.jpg','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'Actin, intermediate filaments and microtubules compared.'],
  C1:['Gene structure eukaryote 2 annotated.svg','Thomas Shafee','CC BY 4.0',by('4.0'),'Gene landmarks and the relationship between DNA and RNA.'],
  C2:['Tandem and interspersed repeat schematic.png','Raspberry Neuron','CC BY-SA 4.0',sa('4.0'),'Tandem repeat copies contrasted with dispersed copies.'],

@@ -227,5 +227,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(b10,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.B10[0].rows.length,6);
  assert.ok(unit02Extended.B10[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
- assert.match(byPath.get(unit+'section-b/subsection-b11/table-01/').content,/hy-published-figure/);
+ const b11=byPath.get(unit+'section-b/subsection-b11/table-01/').content;
+ assert.match(b11,/hy-original-figure hy-blended-plate/);
+ assert.match(b11,/class="hy-figure-media hy-enlarge-figure" href="[^"]*microtubules-and-axonemes-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(b11,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.B11[0].rows.length,6);
+ assert.ok(unit02Extended.B11[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-b/subsection-b12/table-01/').content,/hy-published-figure/);
 });
