@@ -5,13 +5,13 @@ const mi=['Mitochondrion (borderless version)-en.svg','Kelvinsong','CC0 1.0','ht
 const nu=['Nucleosome structure.png','Richard Wheeler (Zephyris)','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','Assembly of the nucleosome core and its associated DNA.'];
 export const unit02BC={
  B1:[t('Compare cellular compartments',[
- ['Nucleus','Double envelope and pores; contains most cellular DNA','The nucleolus lacks a bounding membrane.'],
- ['ER and Golgi','Single-membrane endomembrane compartments','ER synthesizes and folds cargo; Golgi processes and sorts it.'],
- ['Endosome and lysosome','Sorting and degradative compartments, respectively','An early endosome is not the terminal digestive compartment.'],
- ['Mitochondria and plastids','Double envelopes; retain reduced genomes and ribosomes','Most of their proteins are nevertheless nuclear encoded.'],
- ['Peroxisome','Single membrane; oxidative metabolism; no resident genome','Not a lysosome or a classical vesicular secretory compartment.'],
- ['Ribosome and cytoskeleton','No bounding lipid membrane','Free and ER-bound cytosolic ribosomes are not separate classes.']
- ],'Classify by membrane boundary, genetic autonomy and route of cargo entry.')],
+ ['Nucleus','Two membranes enclose the genome. Nuclear pore complexes provide selective passage between the nucleoplasm and cytosol.','The outer nuclear membrane is continuous with the ER, but the nucleolus inside the nucleus has no membrane.'],
+ ['Endoplasmic reticulum and Golgi','The ER makes many membrane and secreted proteins and helps them fold. Golgi compartments modify and sort arriving cargo.','Each Golgi cisterna and each ER segment is bounded by one membrane, even when several flattened sacs are stacked.'],
+ ['Endosome and lysosome','Endosomes sort internalized material and can send selected cargo back to the surface. Lysosomes use acid hydrolases to degrade material.','Sorting is not the same as degradation: delivery to an early endosome does not commit cargo to lysosomal breakdown.'],
+ ['Mitochondrion and chloroplast','Both have two envelope membranes and retain their own reduced genomes and ribosomes. Chloroplasts also have internal thylakoid membranes.','Their own genomes do not make them independent. Most of their proteins are encoded in the nucleus and imported.'],
+ ['Peroxisome','A single membrane encloses enzymes for oxidative reactions. Catalase helps break down hydrogen peroxide, and there is no resident genome.','Peroxisomes can import folded matrix proteins from the cytosol; their main role is not lysosomal digestion of endocytosed material.'],
+ ['Ribosome and cytoskeleton','Neither has a bounding lipid membrane. Ribosomes translate mRNA; cytoskeletal filaments support cell shape, organization and movement.','Free and ER-bound cytosolic ribosomes belong to the same pool. Binding to the ER depends on the protein being made.']
+ ],'Classify by the bounding membrane first, then ask which cargo enters and what the compartment does.')],
  B2:[t('Nuclear envelope, pores and nucleolus',[
  ['Envelope','Outer membrane is continuous with ER; perinuclear space with ER lumen','The two nuclear membranes join around nuclear pores.'],
  ['Nuclear pores','Gate traffic; small molecules can diffuse, large cargo often uses receptors','Transport can occur with cargo proteins folded.'],
@@ -145,7 +145,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B1:['Animal cell structure en.svg',lady,'Public domain',p,'Animal cell compartments in spatial context. Contrast the membrane boundaries of the pictured organelles.'],
  B2:['Diagram human cell nucleus.svg',lady,'Public domain',p,'The nucleus, including its envelope, pores and nucleolus.'],
  B4:['Golgi apparatus (borderless version)-en.svg',kelvin,'CC BY 3.0',by('3.0'),'Stacked cisternae and vesicular compartments of a Golgi apparatus.'],
  B5:['XBio illustration – Lysosome.png','explorebiology','CC BY 4.0',by('4.0'),'Lysosomal degradation in the wider cellular environment.'],

@@ -44,6 +44,11 @@ unit02Extended.A8[1].originalFigure={
  caption:'A sorting endosome can send selected material back to the surface, toward the Golgi, or along a degradative route. The lower cutaway shows an inward bud enclosing cytosol-facing domains inside an intraluminal vesicle. Arrows show possible routes, not the fate of every cargo.',
  width:1000,height:805,blended:true
 };
+unit02Extended.B1[0].originalFigure={
+ src:'/assets/csir/unit02/original/compartment-boundaries-biosins.svg',
+ caption:'Compare representative compartments by the number of enclosing membranes. The nucleus, mitochondrion and chloroplast have two; the Golgi cisterna and peroxisome have one each. A cytosolic ribosome has none. Cristae and thylakoids are internal features, not extra envelope membranes. Cutaways are not to scale.',
+ width:1000,height:970,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
