@@ -7,13 +7,13 @@ test('general exam routes are unique, scoped, registered and internally linked',
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,77);
+ assert.equal(pages.length,80);
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
    for(const [,link] of p.content.matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
    assert.ok(p.styles.includes('/css/general-exams.css'));
-   assert.equal(p.indexable,p.path.endsWith('/alphabet/'));
+   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama)\/$/.test(p.path));
  }
  for(const [,link] of generalCatalogueSection().matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
 });
@@ -28,7 +28,7 @@ test('all states and territories are represented and Kannada outline is ordered'
  assert.equal(kannadaChapters.length,26);
  assert.deepEqual(kannadaChapters.map(c=>c.number),Array.from({length:26},(_,i)=>i+1));
  assert.equal(kannadaChapters[0].status,'available');
- assert.ok(kannadaChapters.slice(1).every(c=>c.status==='planned'));
+ assert.ok(kannadaChapters.slice(0,4).every(c=>c.status==='available'));assert.ok(kannadaChapters.slice(4).every(c=>c.status==='planned'));
 });
 test('each state and category family has a browseable directory',()=>{
  const routes=new Set(makeGeneralExamPages().map(p=>p.path));
@@ -61,4 +61,21 @@ test('simple Kannada preserves study content and exam facts',()=>{
  assert.match(kannadaSections.find(s=>s[0]==='kagunita')[2],/34 × 15 = 510/);
  assert.equal(whyKn.length,quiz.length);
  assert.ok(expansions.every(([kn,en])=>!/[A-Za-z]/.test(kn)&&/[A-Za-z]/.test(en)));
+});
+
+import {grammarChapters} from '../data/kannada-grammar.mjs';
+import {grammarBody} from '../components/kannada-grammar.mjs';
+test('three sourced Kannada chapters retain complete lessons and original quizzes',()=>{
+ assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4]);
+ assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7]);
+ assert.equal(grammarChapters[2].sections.flatMap(s=>s.pairs).length,24);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4]);
+ for(const c of grammarChapters){
+  assert.ok(c.quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why&&q.english));
+  const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
+  assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,12);
+  assert.match(html,/data-kg-mode="kn"/);assert.match(html,/data-kg-mode="bilingual"/);
+  assert.equal((html.match(/data-kg-pair data-first=/g)||[]).length,c.number===4?24:0);
+ }
 });

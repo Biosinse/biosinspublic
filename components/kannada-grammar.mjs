@@ -1,0 +1,42 @@
+import {escape} from './ui.mjs';
+const e=escape;
+const nums='ಅಆಇಈ';
+const en=t=>t?'<p class="kg-english" lang="en" hidden>'+e(t)+'</p>':'';
+const table=(headers,rows)=>'<div class="ge-table"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+e(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+e(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const blocks=t=>t.trim().split(/\n\s*\n/).filter(Boolean).map(b=>{
+ const lines=b.split('\n');
+ let out='',para=[];
+ const flush=()=>{if(para.length){out+='<p>'+e(para.join(' ').trim())+'</p>';para=[];}};
+ for(let i=0;i<lines.length;i++){
+  const l=lines[i];
+  if(/^\s+/.test(l)&&/[=→]/.test(l)){flush();out+='<div class="kg-equation">'+e(l.trim())+'</div>';}
+  else if(i===0&&lines.length>1&&l.length<95&&!/[.?!“”‘’]$/.test(l)&&!/[೧೨೩೪೫೬೭೮೯೦]\./.test(l)){flush();out+='<h3>'+e(l)+'</h3>';}
+  else if(l.includes(' · ')&&b.split('\n').length===1){flush();out+='<p class="kg-rule">'+e(l)+'</p>';}
+  else para.push(l);
+ }
+ flush();return out;
+}).join('');
+const sandhiRows=[['ಲೋಪ','ಮಾತು + ಇಲ್ಲ = ಮಾತಿಲ್ಲ','ಉ ಲೋಪ'],['ಆಗಮ · ಯಕಾರ','ಮನೆ + ಅಲ್ಲಿ = ಮನೆಯಲ್ಲಿ','ಯ್ ಸೇರ್ಪಡೆ'],['ಆಗಮ · ವಕಾರ','ಮಗು + ಇಗೆ = ಮಗುವಿಗೆ','ವ್ ಸೇರ್ಪಡೆ'],['ಆದೇಶ','ಮಳೆ + ಕಾಲ = ಮಳೆಗಾಲ','ಕ್ → ಗ್ (ಉತ್ತರಪದ)'],['ಸವರ್ಣದೀರ್ಘ','ಗಿರಿ + ಈಶ = ಗಿರೀಶ','ಇ + ಈ = ಈ'],['ಗುಣ','ದೇವ + ಇಂದ್ರ = ದೇವೇಂದ್ರ','ಅ + ಇ = ಏ'],['ವೃದ್ಧಿ','ಜನ + ಐಕ್ಯ = ಜನೈಕ್ಯ','ಅ + ಐ = ಐ'],['ಯಣ್','ಪ್ರತಿ + ಉತ್ತರ = ಪ್ರತ್ಯುತ್ತರ','ಇ → ಯ್'],['ಜಶ್ತ್ವ','ದಿಕ್ + ಅಂತ = ದಿಗಂತ','ಕ್ → ಗ್ (ಪೂರ್ವಪದ)'],['ಶ್ಚುತ್ವ','ಶರತ್ + ಚಂದ್ರ = ಶರಚ್ಚಂದ್ರ','ತ್ + ಚ್ = ಚ್ಚ್'],['ಅನುನಾಸಿಕ','ಚಿತ್ + ಮಯ = ಚಿನ್ಮಯ','ತ್ → ನ್']];
+const samasaRows=[['ತತ್ಪುರುಷ','ತಲೆನೋವು = ತಲೆಯಲ್ಲಿ ನೋವು','ಸ್ಥಳದ ಸಂಬಂಧ'],['ಕರ್ಮಧಾರಯ','ಹೆಮ್ಮರ = ಹಿರಿದಾದ ಮರ','ಗುಣ'],['ದ್ವಿಗು','ಇಮ್ಮಡಿ = ಎರಡು ಮಡಿ','ಸಂಖ್ಯೆ / ಪ್ರಮಾಣ'],['ಅಂಶಿ','ಅಂಗೈ = ಕೈಯ ಅಡಿ','ಭಾಗ ಮತ್ತು ಇಡಿ'],['ದ್ವಂದ್ವ','ತಂದೆತಾಯಿ = ತಂದೆ ಮತ್ತು ತಾಯಿ','ಸಮಪ್ರಾಮುಖ್ಯ'],['ಬಹುವ್ರೀಹಿ','ಮುಕ್ಕಣ್ಣ = ಮೂರು ಕಣ್ಣುಳ್ಳವನು','ಬೇರೊಬ್ಬ ವ್ಯಕ್ತಿ'],['ಕ್ರಿಯಾ','ಕೈಮುಗಿ = ಕೈಗಳನ್ನು ಮುಗಿ','ಕೆಲಸ'],['ಗಮಕ','ಆ ಕಲ್ಲು = ಅದು + ಕಲ್ಲು','ನಾಮಪದವನ್ನು ಗುರುತಿಸುವುದು']];
+const visual=(slug,i)=>{
+ if(slug==='sandhi'&&i===2)return '<figure class="kg-visual"><div class="kg-tiles"><span>ಮನೆ</span><b class="kg-insert">ಯ್</b><span>ಅಲ್ಲಿ</span><i aria-hidden="true">→</i><strong>ಮನೆಯಲ್ಲಿ</strong></div><figcaption>ಮನೆ + ಅಲ್ಲಿ = ಮನೆಯಲ್ಲಿ · ಯಕಾರಾಗಮ</figcaption></figure>';
+ if(slug==='samasa'&&i===3)return '<figure class="kg-visual"><svg viewBox="0 0 440 210" role="img" aria-label="ಅಂಗೈ ಎಂದರೆ ಕೈಯ ಒಳಭಾಗ"><defs><linearGradient id="kg-hand" x2="1" y2="1"><stop stop-color="#f5d7b8"/><stop offset="1" stop-color="#c99b75"/></linearGradient></defs><path d="M180 190L171 152 132 116Q119 103 128 94Q138 87 151 98L169 115 156 52Q153 39 163 36Q175 34 179 48L190 88 188 24Q188 12 199 12Q211 12 212 25L216 82 227 28Q230 17 241 20Q252 23 249 36L242 90 258 48Q263 37 272 42Q282 47 278 60L262 115Q262 160 231 179L232 190Z" fill="url(#kg-hand)" stroke="#886347" stroke-width="2"/><ellipse cx="215" cy="128" rx="34" ry="35" fill="#d1a84e" opacity=".72" stroke="#755a32"/><path d="M240 127H326M157 53H78" stroke="#587454" stroke-width="2"/><text x="332" y="132" fill="currentColor" font-size="18">ಅಂಗೈ</text><text x="40" y="58" fill="currentColor" font-size="18">ಕೈ</text></svg><figcaption>ಅಂಗೈ ಎಂದರೆ ಕೈಯ ಒಳಭಾಗ</figcaption></figure>';
+ if(slug==='tadbhava-tatsama'&&i===0)return '<figure class="kg-visual"><div class="kg-sky"><span>ಆಕಾಶ<small>ತತ್ಸಮ</small></span><svg viewBox="0 0 150 76" aria-hidden="true"><circle cx="106" cy="22" r="18" fill="#e8bf69"/><path d="M20 63Q1 54 13 40Q20 32 34 36Q37 13 61 17Q78 17 85 36Q102 31 111 47Q118 63 99 67H23Z" fill="#fffefa" stroke="#adc7d3" stroke-width="2"/></svg><span>ಆಗಸ<small>ತದ್ಭವ</small></span></div><figcaption>ಒಂದೇ ಆಕಾಶವನ್ನು ಸೂಚಿಸುವ ಎರಡು ಸಂಬಂಧಿತ ಪದಗಳು</figcaption></figure>';
+ return '';
+};
+function recall(pairs){return '<section class="ge-study-section" id="recall"><h2>ಪದಜೋಡಿಗಳ ಅಭ್ಯಾಸ</h2><label>ದಿಕ್ಕು <select data-kg-direction><option value="0">ತತ್ಸಮ → ತದ್ಭವ</option><option value="1">ತದ್ಭವ → ತತ್ಸಮ</option></select></label><div class="kg-recall">'+pairs.map(p=>'<details data-kg-pair data-first="'+e(p[0])+'" data-second="'+e(p[1])+'"><summary><strong data-kg-prompt>'+e(p[0])+'</strong><small>'+e(p[2])+'</small></summary><p data-kg-answer>'+e(p[1])+'</p></details>').join('')+'</div></section>';}
+export function grammarBody(c,base,chapters){
+ const toc=c.sections.map((s,i)=>'<a href="#section-'+(i+1)+'">'+e(s.title)+'</a>').join('');
+ const pairs=c.sections.flatMap(s=>s.pairs);
+ const nav=chapters.filter(x=>x.slug!==c.slug).map(x=>'<a href="'+e(base+x.slug+'/')+'">'+e(x.title)+'</a>').join('');
+ const sections=c.sections.map((s,i)=>{
+ let body=blocks(s.body);
+ if(s.pairs.length)body+=table(['ತತ್ಸಮ','ತದ್ಭವ','ಅರ್ಥ'],s.pairs);
+ if(s.answers.length)body+='<div class="kg-written">'+s.answers.map((a,j)=>'<details><summary>ಮಾದರಿ ಉತ್ತರ '+(j+1)+'</summary><p>'+e(a)+'</p></details>').join('')+'</div>';
+ if(s.checks.length)body+='<h3>ಸ್ವಯಂ ಪರಿಶೀಲನೆ</h3>'+s.checks.map((t,j)=>'<label class="ge-check"><input type="checkbox" data-kg-check="'+j+'"><span>'+e(t)+'</span></label>').join('');
+ return '<section class="ge-study-section" id="section-'+(i+1)+'"><h2><span class="ka-section-number">'+String(i+1).padStart(2,'0')+'</span><span>'+e(s.title)+'</span></h2>'+(s.subtitle?'<p class="kg-subtitle">'+e(s.subtitle)+'</p>':'')+visual(c.slug,i)+body+en(s.english)+'</section>';
+ }).join('');
+ const revision=c.slug==='sandhi'?table(['ಸಂಧಿ','ಉದಾಹರಣೆ','ಧ್ವನಿ ಬದಲಾವಣೆ'],sandhiRows):c.slug==='samasa'?table(['ಸಮಾಸ','ವಿಗ್ರಹವಾಕ್ಯ','ಸುಳಿವು'],samasaRows):table(['ವಿಧ','ಉದಾಹರಣೆ','ಮೂಲ'],[['ದೇಶ್ಯ','ಕೈ','ಕನ್ನಡ'],['ಅನ್ಯದೇಶ್ಯ','ಬಸ್ಸು','ಇಂಗ್ಲಿಷ್'],['ತತ್ಸಮ','ಆಕಾಶ','ಸಂಸ್ಕೃತ ಮೂಲರೂಪ'],['ತದ್ಭವ','ಆಗಸ','ಬದಲಾದ ಸಂಸ್ಕೃತ ಮೂಲ']]);
+ const quiz=c.quiz.map((q,i)=>'<fieldset data-kg-question data-correct="'+q.a+'"><legend>'+String(i+1).padStart(2,'0')+'. '+e(q.q)+'</legend>'+q.options.map((o,j)=>'<label class="ge-option"><input type="radio" name="kg-q-'+i+'" value="'+j+'"><span>'+nums[j]+') '+e(o)+'</span></label>').join('')+'<div class="ge-explanation" hidden><strong data-kg-result></strong><p>ಸರಿಯಾದ ಉತ್ತರ: '+nums[q.a]+') '+e(q.options[q.a])+'</p><p>'+e(q.why)+'</p>'+en(q.english)+'</div></fieldset>').join('');
+ return '<div class="ge-study ka-editorial kg-study" data-kg-chapter="'+e(c.slug)+'"><aside class="ge-toc" lang="kn"><h2>ಅಧ್ಯಾಯದ ವಿಷಯಗಳು</h2>'+toc+'<a href="#revision">ಪುನರಾವರ್ತನೆ</a>'+(pairs.length?'<a href="#recall">ಪದಜೋಡಿಗಳ ಅಭ್ಯಾಸ</a>':'')+'<a href="#practice">ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು</a><a href="#references">ಆಕರಗಳು</a><a href="'+e(base)+'">ಎಲ್ಲ ಅಧ್ಯಾಯಗಳು</a><progress data-kg-progress max="12" value="0" aria-label="ಅಭ್ಯಾಸದ ಪ್ರಗತಿ"></progress><p data-kg-count aria-live="polite">0 / 12</p></aside><article class="ge-lesson" lang="kn"><div class="ka-language-control" role="group" aria-label="ಅಧ್ಯಯನದ ಭಾಷೆ"><button type="button" data-kg-mode="kn" aria-pressed="true">ಕನ್ನಡ</button><button type="button" data-kg-mode="bilingual" aria-pressed="false">ಕನ್ನಡ + English</button></div><p class="ka-chapter-kicker">ಅಧ್ಯಾಯ '+String(c.number).padStart(2,'0')+' · ಸಾಮಾನ್ಯ ಕನ್ನಡ</p><p class="kg-subtitle">ಕರ್ನಾಟಕ ಎಫ್‌ಡಿಎ / ಎಸ್‌ಡಿಎ · ಮೂಲ ಪಾಠ, ಪುನರಾವರ್ತನೆ ಮತ್ತು ಅಭ್ಯಾಸ</p>'+sections+'<section class="ge-study-section" id="revision"><h2>ಒಂದು ನೋಟದಲ್ಲಿ ಪುನರಾವರ್ತನೆ</h2>'+revision+'</section>'+(pairs.length?recall(pairs):'')+'<section class="ge-study-section" id="practice"><h2>ಅಭ್ಯಾಸ · 12 ಮಾದರಿ ಪ್ರಶ್ನೆಗಳು</h2><p>ಪ್ರತಿ ಪ್ರಶ್ನೆಗೆ ಒಂದು ಸರಿಯಾದ ಉತ್ತರ. ಇವು ಅಭ್ಯಾಸಕ್ಕಾಗಿ ರಚಿಸಿದ ಪ್ರಶ್ನೆಗಳು; ಹಿಂದಿನ ವರ್ಷದ ಅಧಿಕೃತ ಪ್ರಶ್ನೆಗಳಲ್ಲ.</p><form id="ge-quiz">'+quiz+'<button class="kg-reset" type="reset">ಮತ್ತೆ ಅಭ್ಯಾಸ ಮಾಡಿ</button><output data-kg-score aria-live="polite">0 / 12</output></form></section><section class="ge-study-section" id="references"><h2>ಆಕರಗಳು</h2><p>ಒದಗಿಸಿದ ಅಧ್ಯಾಯದ ಪಠ್ಯ ಮತ್ತು ಪ್ರಶ್ನೆಗಳು. ಮೂಲ ಅಧ್ಯಾಯದಲ್ಲಿ ಸೂಚಿಸಿದ ಆಕರಗಳು:</p><ul>'+c.refs.map(t=>'<li>'+e(t)+'</li>').join('')+'</ul></section><nav class="kg-next" aria-label="ಇತರ ಅಧ್ಯಾಯಗಳು"><a href="'+e(base+'alphabet/')+'">ವರ್ಣಮಾಲೆ</a>'+nav+'</nav></article></div>';
+}
