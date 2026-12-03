@@ -70,7 +70,7 @@ unit02Extended.B5[0].originalFigure={
  width:1000,height:810,blended:true
 };
 unit02Extended.B6[0].originalFigure={
- src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
- caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
- width:1440,height:737,underlay:true
+ src:'/assets/csir/unit02/original/mitochondrial-compartments-and-energetics-biosins.svg',
+ caption:'The cutaway distinguishes the matrix, the intermembrane space and the two membranes. A crista is a fold of the inner membrane, and its interior opens into the intermembrane space. The lower inset compares respiratory complexes that move protons out of the matrix with ATP synthase, which uses proton return to make ATP. Complex II feeds electrons into the chain but does not pump protons. Not to scale.',
+ width:1000,height:900,blended:true
 };

@@ -198,5 +198,10 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.equal(unit02Extended.B5[0].rows.length,5);
  assert.ok(unit02Extended.B5[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const b6=byPath.get(unit+'section-b/subsection-b6/table-01/').content;
- assert.match(b6,/hy-brand-underlay/);assert.match(b6,/hy-original-figure/);
+ assert.match(b6,/hy-original-figure hy-blended-plate/);
+ assert.match(b6,/class="hy-figure-media hy-enlarge-figure" href="[^"]*mitochondrial-compartments-and-energetics-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(b6,/hy-brand-underlay|hy-published-figure|mitochondrial-compartments\.webp/);
+ assert.equal(unit02Extended.B6[0].rows.length,6);
+ assert.ok(unit02Extended.B6[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-b/subsection-b7/table-01/').content,/hy-published-figure/);
 });
