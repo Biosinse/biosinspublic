@@ -79,5 +79,5 @@
 /* Editorial, ink-style visual for the homepage section introduction. */
 .home-page .hub-illustrated-heading{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,4vw,36px);margin-bottom:18px}
 .home-page .hub-illustrated-heading h2{max-width:22ch;margin:0}
-.home-page .hub-editorial-mark{display:block;width:clamp(150px,23vw,272px);height:auto;flex:none}
-@media(max-width:680px){.home-page .hub-illustrated-heading{gap:10px;margin-bottom:15px}.home-page .hub-illustrated-heading h2{font-size:clamp(25px,5.7vw,34px)}.home-page .hub-editorial-mark{width:clamp(108px,33vw,165px)}}
+
+@media(max-width:680px){.home-page .hub-illustrated-heading{gap:10px;margin-bottom:15px}.home-page .hub-illustrated-heading h2{font-size:clamp(25px,5.7vw,34px)}}
