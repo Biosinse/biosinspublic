@@ -140,9 +140,9 @@ unit02Extended.D2[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D3[0].originalFigure={
- src:'/assets/csir/unit02/original/mitotic-landmarks-and-anaphase-biosins.svg',
- caption:'Three snapshots of representative open mitosis contrast early condensation, alignment at the spindle equator, and re-forming daughter nuclei. The lower sketches isolate two components of anaphase: in A, chromosomes move closer to their own poles; in B, the poles move farther apart. These movements can overlap. Not to scale.',
- width:1000,height:900,blended:true
+ src:'/assets/csir/unit02/original/mitotic-landmarks-and-anaphase-biosins.webp',
+ caption:'Prophase condenses chromosomes, metaphase aligns them at the spindle equator, and telophase re-forms two nuclei. The lower panels isolate two movements: in anaphase A, chromosomes move toward their own poles; in anaphase B, the poles move apart. The two movements can overlap. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D4[0].originalFigure={
  src:'/assets/csir/unit02/original/meiotic-divisions-and-dna-biosins.svg',
