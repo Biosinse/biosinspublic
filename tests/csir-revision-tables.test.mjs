@@ -239,5 +239,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(b12,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.B12[0].rows.length,6);
  assert.ok(unit02Extended.B12[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
- assert.match(byPath.get(unit+'section-c/subsection-c1/table-01/').content,/hy-published-figure/);
+ const c1=byPath.get(unit+'section-c/subsection-c1/table-01/').content;
+ assert.match(c1,/hy-original-figure hy-blended-plate/);
+ assert.match(c1,/class="hy-figure-media hy-enlarge-figure" href="[^"]*gene-map-and-rna-landmarks-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(c1,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.C1[0].rows.length,6);
+ assert.ok(unit02Extended.C1[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-c/subsection-c2/table-01/').content,/hy-published-figure/);
 });
