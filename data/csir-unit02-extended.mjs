@@ -100,9 +100,9 @@ unit02Extended.B11[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B12[0].originalFigure={
- src:'/assets/csir/unit02/original/three-cytoskeletal-systems-biosins.svg',
- caption:'Compare the relative widths and shapes of actin filaments, intermediate filaments and microtubules. Actin and microtubules have two different ends and serve as tracks for different motors; intermediate filaments are nonpolar and help resist stretching. Thicknesses are approximate and the lengths are schematic.',
- width:1000,height:805,blended:true
+ src:'/assets/csir/unit02/original/three-cytoskeletal-systems-biosins.webp',
+ caption:'Compare the narrow actin helix, rope-like intermediate filament and hollow microtubule. Actin filaments and microtubules have structurally different ends. Intermediate filaments are nonpolar and help resist tensile stress. Diameters are approximate, and the illustrations are not scale bars. See the table for the associated motor proteins.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.C1[0].originalFigure={
  src:'/assets/csir/unit02/original/gene-map-and-rna-landmarks-biosins.svg',
