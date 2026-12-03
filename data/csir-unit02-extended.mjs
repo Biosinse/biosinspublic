@@ -25,9 +25,9 @@ unit02Extended.A5[0].originalFigure={
  width:1752,height:897,blended:true
 };
 unit02Extended.A6[0].originalFigure={
- src:'/assets/csir/unit02/original/channel-gating-and-current-biosins.svg',
- caption:'A closed gate blocks ion conduction even when a driving force exists. An open channel permits conduction, but net current can still be zero at reversal. The diagram uses a positive ion and an open-channel, constant-conductance current–voltage line; outward conventional current is positive.',
- width:1000,height:790,blended:true
+ src:'/assets/csir/unit02/original/channel-gating-and-current-biosins.webp',
+ caption:'A closed gate blocks conduction. At reversal an open channel can allow microscopic movement in both directions with zero net current. At right, the example shows outward movement of a positive ion, so conventional current is outward. Arrows show direction schematically, not rates or trajectories.',
+ width:1774,height:887,blended:true
 };
 unit02Extended.A7[0].originalFigure={
  src:'/assets/csir/unit02/original/intracellular-protein-sorting-biosins.svg',
