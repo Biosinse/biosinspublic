@@ -164,3 +164,8 @@ unit02Extended.D7[0].originalFigure={
  caption:'Illustrative snapshots compare early apoptotic shrinkage and an intact outer barrier with a swollen, ruptured cell showing necrotic morphology. These are different shapes, not a test for a specific pathway. Uncleared apoptotic cells can lose membrane integrity later.',
  width:1000,height:820,blended:true
 };
+unit02Extended.D8[0].originalFigure={
+ src:'/assets/csir/unit02/original/macroautophagy-and-flux-biosins.svg',
+ caption:'A simplified macroautophagy sequence follows cargo from a membrane cup into a closed double-membrane vesicle and finally into an autolysosome. A larger pool of closed vesicles is ambiguous: material can enter the pool faster or leave it more slowly. Diagram not to scale.',
+ width:1000,height:840,blended:true
+};

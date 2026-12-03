@@ -68,15 +68,15 @@ export const unit02DE = {
   ["Barrier loss", "Entry of a normally excluded dye shows that the cell membrane barrier failed at the time observed.", "The same readout can occur across several routes. Use timing and independent pathway evidence before naming a mechanism."]
  ],'Treat swelling, rupture and dye entry as observations. Classify a death pathway using its distinguishing molecular evidence and the timing of those changes.')],
  D8: [table('Autophagy pathways and flux interpretation',['Feature','Core process','Exam distinction'],[
-  ['Macroautophagy','A phagophore grows around cytoplasmic cargo and closes to form a double-membrane autophagosome.','An autophagosome is distinct from an autolysosome formed after lysosomal fusion.'],
-  ['Delivery and recycling','Autophagosomal cargo is delivered to the lysosome for degradation and reuse of building blocks.','Cargo sequestration alone is not successful clearance.'],
-  ['Microautophagy','A lysosomal or vacuolar membrane directly takes up cytoplasmic material in representative forms.','It does not require a separate double-membrane autophagosome.'],
-  ['Chaperone-mediated autophagy','Selected soluble proteins are recognised by a chaperone and translocated through LAMP2A at the lysosome.','Canonical substrates are delivered individually rather than enclosed in bulk vesicles.'],
-  ['Mitophagy','Selective autophagy removes mitochondria.','Mitophagy is a cargo-selective process, not a synonym for all autophagy.'],
-  ['LC3-II or puncta','More autophagosome-associated LC3 may reflect formation or failed turnover.','A static increase does not distinguish higher flux from a downstream block.'],
-  ['SQSTM1/p62 and paired measures','Cargo receptor turnover can help interpret degradation alongside LC3 and lysosomal readouts.','p62 abundance can also change through expression; concordant measurements are stronger than a single marker.'],
-  ['Survival versus death','Autophagy often helps maintain homeostasis during stress.','Autophagy-dependent cell death requires evidence that autophagic machinery contributes causally to death.']
- ],'Flux measures passage through the entire pathway, from sequestration through degradation. An accumulating intermediate can mean slower clearance.')],
+  ["Macroautophagy", "An open membrane cup called a phagophore encloses cytoplasmic cargo. Closing the cup produces a double-membrane autophagosome.", "An autophagosome encloses cargo but is not yet the degradative compartment formed after lysosomal fusion."],
+  ["Delivery and recycling", "Following fusion with a lysosome, the delivered cargo can be broken down and its components reused.", "Finding more cargo inside vesicles does not establish that the cell is clearing or recycling it faster."],
+  ["Microautophagy", "In representative forms, a lysosomal or vacuolar membrane directly takes up nearby cytoplasmic material.", "Direct uptake does not require a separate double-membrane autophagosome that travels to the lysosome."],
+  ["Chaperone-mediated autophagy", "A chaperone recognizes selected soluble proteins and delivers them to the lysosomal membrane for transport through LAMP2A.", "Individual proteins cross the membrane in this route. The lysosome does not receive them inside a bulk vesicle."],
+  ["Mitophagy", "Selective autophagy of mitochondria helps the cell control the number and condition of its mitochondria.", "The name describes the cargo. It does not mean that every example of macroautophagy removes mitochondria."],
+  ["LC3-II or puncta", "More LC3-II or more LC3-positive puncta can reflect faster formation of autophagosomes or slower turnover.", "A single snapshot counts the accumulated material. It does not show how quickly cargo passes through the whole pathway."],
+  ["SQSTM1/p62", "Turnover of the cargo receptor p62 can provide supporting information about cargo degradation alongside other observations.", "p62 abundance also depends on how much the cell makes. Its level alone does not establish autophagic flux."],
+  ["Survival versus death", "Autophagy often supports survival by recycling cellular material and removing selected cargo during stress.", "Seeing autophagy in a dying cell is not enough. Autophagy-dependent death requires evidence that the process contributes causally."]
+ ],'Flux is passage through the whole pathway. If an intermediate accumulates, consider both faster arrival and slower removal.')],
  E1: [table('Microbial growth, nutrition and energetic labels',['Concept','What the label describes','Exam distinction'],[
   ['Growth','Population growth often means an increase in cell number; biomass is a separate measure.','An enlarging cell or clump may increase biomass without increasing the measured count.'],
   ['Phototroph / chemotroph','Energy comes principally from light or from chemical reactions, respectively.','Energy source does not by itself identify the carbon source.'],
@@ -134,7 +134,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- D8:{...commons('Autophagy diagram PLoS Biology.jpg','Gábor Juhász and Thomas P. Neufeld; original images by Ryan Scott and Noboru Mizushima','CC BY 2.5','https://creativecommons.org/licenses/by/2.5/','The schematic and electron micrographs connect phagophore enclosure with double-membrane autophagosomes.'),source:'https://doi.org/10.1371/journal.pbio.0040036'},
  E1:{...commons('Plphys v161 3 1334 f2C.jpg','Anindita Bandyopadhyay, Thanura Elvitigala, Michelle Liberton and Himadri B. Pakrasi','CC BY 4.0',ccby4,'Published cyanobacterial micrograph: thylakoids illustrate a light-energy system and carboxysomes illustrate compartments supporting CO₂ fixation.'),source:'https://doi.org/10.1104/pp.112.208231'},
  E2:commons('Bacterial growth en.svg','M. Komorniczak','CC BY-SA 3.0',bysa3,'Conceptual batch growth curve showing lag, exponential, stationary and decline phases.'),
  E3:commons('Binary Fission 2.svg','Ecoddington14','CC BY-SA 3.0',bysa3,'Illustrated sequence of chromosome duplication, partitioning and division in a representative bacterium.'),
