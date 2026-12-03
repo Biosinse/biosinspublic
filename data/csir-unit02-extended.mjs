@@ -50,9 +50,9 @@ unit02Extended.B1[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B2[0].originalFigure={
- src:'/assets/csir/unit02/original/nuclear-envelope-and-pores-biosins.svg',
- caption:'The upper schematic shows the nuclear lamina below the inner membrane and a nucleolus without a membrane. The magnified cutaway shows the two membranes meeting at a nuclear pore, while the space between them opens into the ER lumen. The bottom compares the opposite effects of nuclear Ran–GTP on classical import and typical export cargo binding. Not to scale.',
- width:1000,height:920,blended:true
+ src:'/assets/csir/unit02/original/nuclear-envelope-and-pores-biosins.webp',
+ caption:'The lamina lines the nucleoplasmic side of the inner membrane. The outer membrane is continuous with the ER, and the perinuclear space opens into the ER lumen. The inset shows the central channel at the junction of the two membranes and the nuclear basket on the nucleoplasmic side. The table below covers the Ran cycle and its roles in import and export. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B3[0].originalFigure={
  src:'/assets/csir/unit02/original/rough-and-smooth-er-biosins.svg',
