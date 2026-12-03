@@ -6,9 +6,10 @@ import {readFileSync} from 'node:fs';
 const pages=makePages();
 test('homepage exposes a single prominent English Practice card',()=>{
  const html=pages.find(p=>p.path==='/').content;
- assert.match(html,/class="home-practice-card" href="\/exams\/english-practice\/"/);
+ assert.match(html,/class="hub-quick-card home-practice-card" href="\/exams\/english-practice\/"/);
  assert.equal((html.match(/href="\/exams\/english-practice\/"/g)||[]).length,1);
- assert.ok(html.indexOf('home-practice-feature')<html.indexOf('premium-search'));
+ assert.ok(html.indexOf('hub-home-paths')<html.indexOf('home-practice-card'));
+ assert.ok(html.indexOf('home-practice-card')<html.indexOf('hub-beyond'));
 });
 test('shared navigation distinguishes current page and current section',()=>{
  const html=shell({title:'Test',description:'Test',content:'Test',pillar:'exams',path:'/exams/example/'});
