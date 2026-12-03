@@ -9,6 +9,7 @@ test('homepage has two clean clickable learning portals and preserves practice a
  const portals=[...html.matchAll(/<a class="hub-feature (hub-science|hub-general)" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
  assert.deepEqual(portals.map(m=>[m[1],m[2]]),[['hub-science','/exams/'],['hub-general',generalHubPath]]);
  for(const m of portals){assert.doesNotMatch(m[3],/<a\b|<button\b|hub-mini-grid|hub-exam-links/);assert.equal((m[3].match(/class="hub-primary-link"/g)||[]).length,1);}
+ assert.doesNotMatch(portals.map(m=>m[3]).join(" "),/hub-feature-icon/);
  assert.match(portals[0][3],/Biology &amp;<br>Life Sciences/);
  assert.match(portals[0][3],/CSIR NET · GATE · IIT JAM · NEET · SET Exams/);
  assert.match(portals[1][3],/General<br>Competitive Exams/);
