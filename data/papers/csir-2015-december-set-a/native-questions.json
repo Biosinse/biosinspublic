@@ -2568,12 +2568,12 @@
     "n": 115,
     "id": "set-a-q115",
     "part": "C",
-    "stem": "Consider the following hypothetical pathway: H allele converts X substance to H substance h allele cannot convert X to H substance and leads to phenotype ‘O’ A allele converts H substance leading to A phenotype a allele cannot convert H substance B allele converts H substance leading to B phenotype b allele cannot convert H substance An individual with A phenotype when crossed with that of B phenotype has a progeny with O phenotype. Which one of the following crosses can lead to the above observation?",
+    "stem": "Consider the following hypothetical pathway:\n\n[[figure]]\n\nH allele converts X substance to H substance\nh allele cannot convert X to H substance and leads to phenotype ‘O’\nA allele converts H substance leading to A phenotype\na allele cannot convert H substance\nB allele converts H substance leading to B phenotype\nb allele cannot convert H substance\n\nAn individual with A phenotype when crossed with that of B phenotype has a progeny with O phenotype. Which one of the following crosses can lead to the above observation?",
     "optionText": [
-      "Aahh BbHH",
-      "AaHh BBHh",
-      "AaHh BBHH",
-      "AAHH BbHh"
+      "Aahh × BbHH",
+      "AaHh × BBHh",
+      "AaHh × BBHH",
+      "AAHH × BbHh"
     ],
     "options": [
       "1",
@@ -2581,7 +2581,24 @@
       "3",
       "4"
     ],
-    "optionIdStatus": "Original printed choice positions 1–4 preserved."
+    "optionIdStatus": "Original printed choice positions 1–4 preserved.",
+    "figure": {
+      "page": 35,
+      "box": [
+        678,
+        156,
+        924,
+        324
+      ],
+      "sourceSize": [
+        1190,
+        1683
+      ],
+      "kind": "original-crop",
+      "alt": "X substance converts to H substance via H, which branches to A phenotype via A and B phenotype via B.",
+      "file": "original-figures/figure-115.png",
+      "blobSha": "7b9b8f643910c294003da23dbd437f1b04840bc6"
+    }
   },
   {
     "n": 116,

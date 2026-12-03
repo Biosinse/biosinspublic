@@ -2378,13 +2378,21 @@
         "4"
       ],
       "reviewStatus": "source-checked",
-      "stem": "Consider the following hypothetical pathway: H allele converts X substance to H substance h allele cannot convert X to H substance and leads to phenotype ‘O’ A allele converts H substance leading to A phenotype a allele cannot convert H substance B allele converts H substance leading to B phenotype b allele cannot convert H substance An individual with A phenotype when crossed with that of B phenotype has a progeny with O phenotype. Which one of the following crosses can lead to the above observation?",
+      "stem": "Consider the following hypothetical pathway:\n\n[[figure]]\n\nH allele converts X substance to H substance\nh allele cannot convert X to H substance and leads to phenotype ‘O’\nA allele converts H substance leading to A phenotype\na allele cannot convert H substance\nB allele converts H substance leading to B phenotype\nb allele cannot convert H substance\n\nAn individual with A phenotype when crossed with that of B phenotype has a progeny with O phenotype. Which one of the following crosses can lead to the above observation?",
       "optionText": [
-        "Aahh BbHH",
-        "AaHh BBHh",
-        "AaHh BBHH",
-        "AAHH BbHh"
-      ]
+        "Aahh × BbHH",
+        "AaHh × BBHh",
+        "AaHh × BBHH",
+        "AAHH × BbHh"
+      ],
+      "figureRegion": [
+        35,
+        339,
+        78,
+        462,
+        162
+      ],
+      "figureAlt": "X substance converts to H substance via H, which branches to A phenotype via A and B phenotype via B."
     },
     {
       "n": 116,
