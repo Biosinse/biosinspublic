@@ -105,13 +105,13 @@ export const unit02BC={
  ['Genome size','Genome size counts all DNA, including coding sequence, introns, intergenic regions and repeated DNA.','A larger genome need not have more protein-coding genes or greater organismal complexity.']
  ],'Trace the start of transcription, the start and stop of translation, and the splice joins separately.')],
  C2:[t('Unique, tandem and interspersed DNA',[
- ['Unique or low-copy','One or few copies per haploid genome','Not all low-copy DNA encodes proteins.'],
- ['Microsatellites','Short tandemly repeated units','Repeat-number changes can alter allele length.'],
- ['Minisatellites and satellites','Tandem arrays, sometimes long blocks','A repeat sequence alone is not universal evidence of centromere function.'],
- ['Interspersed repeats','Related copies dispersed in the genome','Many derive from mobile elements.'],
- ['Segmental duplications','Related extended genomic blocks at multiple loci','Not simply adjacent iterations of a short motif.'],
- ['DNA reassociation','Abundant sequences generally reassociate earlier under comparable conditions','A fast Cot component indicates abundance rather than one specific sequence.']
- ],'Tandem and interspersed describe arrangement, not biological function.')],
+ ['Unique or low-copy DNA','A sequence may occur once or only a few times per haploid genome, rather than as a large repeat family.','Copy number does not tell you whether a sequence encodes a protein. Many low-copy regions are noncoding.'],
+ ['Microsatellites','A short unit repeats directly next to itself. Different alleles may carry different numbers of these units.','Changing repeat count changes the array length even when the repeated unit stays the same.'],
+ ['Minisatellites and satellite DNA','Minisatellites typically have longer repeat units than microsatellites. Satellite DNA can form very large tandem arrays.','Satellite arrays occur at many centromeres, but a repeated sequence alone does not establish centromere activity.'],
+ ['Interspersed repeats','Related copies occur at separated sites with other DNA in between. Many interspersed repeats descend from mobile elements.','Interspersed describes where copies are located. They need not cluster in a run of adjacent repeats.'],
+ ['Segmental duplications','Related copies of a longer DNA block occur at more than one genomic position and may include several distinct features.','A duplicated block is not simply a string of identical short units. Block copies can be nearby or far apart.'],
+ ['DNA reassociation','Abundant complementary sequences tend to find their partners sooner than rare ones. This underlies the early phase of a C₀t curve.','An early component indicates relatively abundant DNA under comparable conditions, not the identity or location of a repeat.']
+ ],'Tandem and interspersed describe the arrangement of copies, not what the sequence does.')],
  C3:[t('Nucleosomes and chromatin states',[
  ['Core particle','About 147 bp DNA around an octamer of H2A, H2B, H3, H4','H1 is not part of the histone core octamer.'],
  ['Linker and H1','H1 associates near DNA entry and exit; linker length varies','Repeat length exceeds core-wrapped DNA length.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- C2:['Tandem and interspersed repeat schematic.png','Raspberry Neuron','CC BY-SA 4.0',sa('4.0'),'Tandem repeat copies contrasted with dispersed copies.'],
  C4:['Chromosome.svg','Magnus Manske, Dietzel65 and Tryphon','CC BY-SA 3.0',sa('3.0'),'Sister chromatids, chromosome arms and the centromere.'],
  C5:['Transposable elements (2).png','Arvid Ågren and Andrew G. Clark','CC BY 2.5',by('2.5'),'Conceptual comparison of RNA-intermediate and DNA-intermediate mobility.']
 };
