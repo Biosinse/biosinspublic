@@ -130,9 +130,9 @@ unit02Extended.C5[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D1[0].originalFigure={
- src:'/assets/csir/unit02/original/cell-cycle-ploidy-and-dna-biosins.svg',
- caption:'In a typical diploid cycle, each G₁ cell starts with 2C DNA, reaches 4C during S phase, and retains 4C before mitosis. Each daughter receives 2C DNA after division; DNA is partitioned rather than destroyed. The chromosome symbols show one representative homologous pair. Phase lengths and DNA rise are schematic.',
- width:1000,height:885,blended:true
+ src:'/assets/csir/unit02/original/cell-cycle-ploidy-and-dna-biosins.webp',
+ caption:'In a typical diploid cycle, DNA per cell rises from 2C to 4C during S phase and remains at 4C through G2. Mitosis and cytokinesis partition the DNA into two daughters, each with 2C. The colored shapes follow one illustrative homologous pair and do not depict the actual appearance of interphase chromatin.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D2[0].originalFigure={
  src:'/assets/csir/unit02/original/cyclin-cdk-and-checkpoints-biosins.svg',
