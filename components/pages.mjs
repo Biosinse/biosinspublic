@@ -1,7 +1,7 @@
 import {makeGeneralExamPages} from './general-exams.mjs';
 import {directoryLanding,makeDirectoryPages} from './exam-directory.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
-import {premiumHome} from './home.mjs';
+import {premiumHome,biologyHome,biologyNotes} from './home.mjs';
 import {generalExamHub,generalHubPath} from './general-exam-hub.mjs';
 import {csirPathway,makeEcologyPages} from './ecology.mjs';
 import {makeUpesscPages} from './upessc.mjs';
@@ -40,6 +40,8 @@ const info={
 export function makePages(){
 const pages=[];const add=(path,title,description,pillar,content,bodyClass='',extra={})=>pages.push({path,title,description,pillar,content,bodyClass,...extra});
 add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css']});
+add('/biology/','Biology & Life Sciences','Explore academic biology, biology examinations and the living world.','',biologyHome(),'biology-hub-page',{styles:['/css/learning-hubs.css']});
+add('/biology/notes/','Biology notes','Find academic and exam-specific biology study notes.','',biologyNotes(),'biology-hub-page',{styles:['/css/learning-hubs.css']});
 add('/academics/','Academics','Biology learning pathways from school to university.','academics',academicLanding());
 for(const l of levels)add('/academics/'+l.slug+'/',l.name,l.description,'academics',levelPage(l));
 add('/academics/undergraduate/cell-biology/','Cell Biology','The undergraduate Cell Biology reference collection.','academics',cellCollection());
