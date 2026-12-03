@@ -1,5 +1,5 @@
 import {escape} from './ui.mjs';
-import {pronounRoles,pronounDistance,verbRoles,adjectiveScene} from './kannada-illustrations.mjs';
+import {pronounRoles,pronounDistance,verbRoles,adjectiveScene,genderAgreement} from './kannada-illustrations.mjs';
 const e=escape;
 const nums='ಅಆಇಈ';
 const en=t=>t?'<p class="kg-english" lang="en" hidden>'+e(t)+'</p>':'';
@@ -51,7 +51,7 @@ export function grammarBody(c,base,chapters,curriculum=[]){
  const nav=chapters.filter(x=>x.slug!==c.slug).map(x=>'<a href="'+e(base+x.slug+'/')+'">'+e(x.title)+'</a>').join('');
  const sections=c.sections.map((s,i)=>{
  let body=blocks(s.body);
- const illustration=s.visual==='roles'?pronounRoles:s.visual==='distance'?pronounDistance:s.visual==='verb-roles'?verbRoles:s.visual==='adjective-scene'?adjectiveScene:'';
+ const illustration=s.visual==='roles'?pronounRoles:s.visual==='distance'?pronounDistance:s.visual==='verb-roles'?verbRoles:s.visual==='adjective-scene'?adjectiveScene:s.visual==='gender-agreement'?genderAgreement:'';
  if(s.tables)body+=illustration+s.tables.map(t=>table(t.headers,t.rows)).join('');
  if(s.pairs.length)body+=table(['ತತ್ಸಮ','ತದ್ಭವ','ಅರ್ಥ'],s.pairs);
  if(s.answers.length)body+='<div class="kg-written">'+s.answers.map((a,j)=>'<details><summary>ಮಾದರಿ ಉತ್ತರ '+(j+1)+'</summary><p>'+e(a)+'</p></details>').join('')+'</div>';

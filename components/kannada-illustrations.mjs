@@ -122,3 +122,36 @@ export const adjectiveScene=`<figure class="kg-visual" data-kg-visual="adjective
 </g>
 <rect x="1" y="1" width="518" height="204" rx="21" fill="none" stroke="#d5ddd0"/>
 </svg><figcaption>ಒಂದು ತೋಟದಲ್ಲಿ ಮೂರು ಲಕ್ಷಣಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
+
+export const genderAgreement=`<figure class="kg-visual" data-kg-visual="gender-agreement">
+<svg viewBox="0 0 520 204" width="520" height="204" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="ga-sky" x2="0" y2="1"><stop stop-color="#deecec"/><stop offset="1" stop-color="#f7f2e4"/></linearGradient>
+ <linearGradient id="ga-wrap" x2="1" y2="1"><stop stop-color="#f0dba9"/><stop offset="1" stop-color="#cea368"/></linearGradient>
+ <clipPath id="ga-fit"><rect x="1" y="1" width="518" height="202" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#ga-fit)">
+ <rect width="520" height="204" fill="url(#ga-sky)"/>
+ <circle cx="423" cy="40" r="22" fill="#ecd095"/>
+ <path d="M27 54q11-17 28-10 11-20 31-9 9 3 13 12 16-2 24 10H26z" fill="#fffdf6"/>
+ <path d="M0 124q116-32 237-13t283-15v108H0z" fill="#cadaba"/>
+ <path d="M0 164q129-34 276-15t244-17v72H0z" fill="#b7caa3"/>
+ <path d="M173 36v118m173-118v118" stroke="#9cae95" stroke-dasharray="5 8" opacity=".64"/>
+ <ellipse cx="87" cy="163" rx="52" ry="7" fill="#597451" opacity=".18"/>
+ <path d="M43 158q3-34 32-43h23q31 7 35 43z" fill="#557e85"/><path d="M79 99h15v22H79z" fill="#a77453"/><circle cx="87" cy="82" r="27" fill="#be8966"/>
+ <path d="M60 87q-11-33 15-38 32-12 43 26-14-5-24-11-11 10-28 13l-1 14z" fill="#352f2d"/>
+ <ellipse cx="259" cy="163" rx="52" ry="7" fill="#597451" opacity=".18"/>
+ <path d="M218 158q5-34 30-43h26q27 7 30 43z" fill="#aa785e"/><circle cx="259" cy="82" r="25" fill="#c28a62"/>
+ <path d="M232 88q-10-35 17-39 31-5 39 26l-3 21-7 9-1-24q-16-6-27-18-5 14-15 20l5 17-10 2z" fill="#3d332d"/>
+ <path d="M253 103h13v17h-13z" fill="#af7550"/>
+ <ellipse cx="431" cy="164" rx="48" ry="7" fill="#597451" opacity=".18"/>
+ <path d="M400 120q6-22 32-25 32 1 33 29-2 32-33 38-30-7-32-42z" fill="url(#ga-wrap)"/>
+ <circle cx="430" cy="99" r="17" fill="#c59167"/><path d="M418 88q12-10 21 0" fill="none" stroke="#523d32" stroke-width="3" stroke-linecap="round"/>
+ <path d="M405 117l46 32m9-28-43 32" stroke="#a98455" fill="none" stroke-width="2"/>
+ <g text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="14" fill="#2a4137">
+  <circle cx="87" cy="180" r="13" fill="#e1ebf0"/><text x="87" y="185">1</text>
+  <circle cx="259" cy="180" r="13" fill="#f3dfd3"/><text x="259" y="185">2</text>
+  <circle cx="431" cy="180" r="13" fill="#f4e6c4"/><text x="431" y="185">3</text>
+ </g>
+</g><rect x="1" y="1" width="518" height="202" rx="20" fill="none" stroke="#d8dfd2"/>
+</svg><figcaption>ಕರ್ತೃ ಬದಲಾದಂತೆ ಕ್ರಿಯಾರೂಪ ಹೇಗೆ ಬದಲಾಗುತ್ತದೆ? ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
