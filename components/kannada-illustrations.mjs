@@ -178,3 +178,39 @@ export const numberOrchard=`<figure class="kg-visual" data-kg-visual="number-orc
  <circle cx="350" cy="161" r="12" fill="#e2edf0"/><text x="350" y="166">2</text>
 </g>
 </svg><figcaption>ಒಂದು ಮರ ಮತ್ತು ಹಲವು ಮರಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
+
+export const caseLibrary=`<figure class="kg-visual" data-kg-visual="case-library">
+<svg viewBox="0 0 520 209" width="520" height="209" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="cl-wall" x2="0" y2="1"><stop stop-color="#e8ede3"/><stop offset="1" stop-color="#f7eedb"/></linearGradient>
+<linearGradient id="cl-wood" x2="0" y2="1"><stop stop-color="#c7a374"/><stop offset="1" stop-color="#9e7651"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="518" height="207" rx="19" fill="url(#cl-wall)" stroke="#d8dfd2"/>
+<rect x="330" y="23" width="151" height="113" rx="5" fill="url(#cl-wood)"/>
+<path d="M337 52h137m-137 38h137" stroke="#815e48" stroke-width="4"/>
+<g fill="#687f91"><rect x="343" y="31" width="9" height="19" rx="2"/><rect x="380" y="30" width="8" height="20" rx="2"/><rect x="421" y="62" width="10" height="26" rx="2"/></g>
+<g fill="#ac6f55"><rect x="356" y="28" width="9" height="22" rx="2"/><rect x="443" y="30" width="8" height="20" rx="2"/><rect x="376" y="64" width="9" height="24" rx="2"/></g>
+<g fill="#789467"><rect x="368" y="33" width="10" height="17" rx="2"/><rect x="455" y="30" width="9" height="20" rx="2"/><rect x="389" y="58" width="10" height="30" rx="2"/></g>
+<rect x="43" y="34" width="93" height="65" rx="4" fill="#c6e0e2" stroke="#adbdad" stroke-width="3"/>
+<path d="M44 81q31-19 54-1 16-7 36-7v24H44z" fill="#b1c590"/>
+<path d="M89 34v65m-46-33h93" stroke="#e9eee5" stroke-width="3"/>
+<path d="M18 161h483v25H18z" fill="#d7c6a8" opacity=".74"/>
+<ellipse cx="122" cy="164" rx="52" ry="7" fill="#8f856a" opacity=".22"/>
+<path d="M77 156q3-41 38-48h19q28 6 37 40l3 8z" fill="#547c7e"/>
+<circle cx="123" cy="82" r="25" fill="#c5936c"/>
+<path d="M99 82q-4-26 18-31 28-5 32 26-14 0-23-12-10 11-26 17z" fill="#3b3331"/>
+<path d="M155 129l41 8 22-10" fill="none" stroke="#bd8b62" stroke-linecap="round" stroke-width="9"/>
+<rect x="214" y="115" width="60" height="24" rx="4" fill="#78945f" transform="rotate(-8 244 126)"/>
+<path d="M219 132l43-6" stroke="#f6ebcb" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="315" cy="163" rx="43" ry="7" fill="#8f856a" opacity=".22"/>
+<path d="M281 157q2-32 27-43h13q23 8 28 43z" fill="#ad765d"/>
+<circle cx="315" cy="97" r="20" fill="#b8805a"/>
+<path d="M296 97q-4-24 15-27 22-3 25 20-12-3-17-10-6 11-23 17z" fill="#40352f"/>
+<path d="M288 135l-15 0-12-10" fill="none" stroke="#b98462" stroke-linecap="round" stroke-width="8"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#30483d">
+ <circle cx="123" cy="181" r="12" fill="#e0edf0"/><text x="123" y="186">1</text>
+ <circle cx="243" cy="157" r="12" fill="#e3ecd7"/><text x="243" y="162">2</text>
+ <circle cx="315" cy="181" r="12" fill="#f4decf"/><text x="315" y="186">3</text>
+ <circle cx="454" cy="151" r="12" fill="#f3e1ba"/><text x="454" y="156">4</text>
+</g>
+</svg><figcaption>ರವಿ ಶಾಲೆಯಲ್ಲಿ ಮಗುವಿಗೆ ಪುಸ್ತಕವನ್ನು ಕೊಟ್ಟನು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;

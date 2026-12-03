@@ -28,7 +28,7 @@ def run(browser, width, height):
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     page.locator("[data-ka-mode=kn]").click()
     expect(page.locator("[data-ka-mode=kn]")).to_have_attribute("aria-pressed","true")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28)]:
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
         expect(page.locator(".kg-english").first).to_be_hidden()
@@ -103,6 +103,13 @@ def run(browser, width, height):
             expect(page).to_have_url(ORIGIN + ROOT + "gender/")
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "number/")
+        if slug == "case-suffixes":
+            expect(page.locator("[data-kg-visual=case-library] + .ge-table table")).to_be_visible()
+            expect(page.locator(".kg-adjacent").get_by_text("ಕಾಲಗಳು")).to_be_visible()
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "number/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "case-suffixes/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         page.locator("[data-kg-mode=kn]").click()
     assert not errors, errors
