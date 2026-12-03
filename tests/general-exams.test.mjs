@@ -106,3 +106,21 @@ test('focus catalogue contains only selected examination stages inside the agree
  for(const slug of ['state/bihar','central/railways','judiciary','central/insurance','technical/psu-recruitment']){const p=get(slug);assert.ok(p.libraryHidden);assert.equal(p.indexable,false);assert.doesNotMatch(p.content,/ge-entry-list|ge-focus-card/);}
  assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);assert.match(get('state/karnataka/fda-sda/paper-2/kannada/alphabet').content,/ವರ್ಣಮಾಲೆ/);
 });
+
+test('published Kannada cards are full native links and lessons have ordered previous/next controls',()=>{
+ const pages=makeGeneralExamPages(),base=root+'state/karnataka/fda-sda/paper-2/kannada/';
+ const published=kannadaChapters.filter(c=>c.status==='available'&&c.slug);
+ const directory=pages.find(p=>p.path===base).content;
+ const cards=[...directory.matchAll(/<li class="ge-chapter-available"><a class="ge-chapter-link ge-sweep" href="([^"]+)">([\s\S]*?)<\/a><\/li>/g)];
+ assert.deepEqual(cards.map(c=>c[1]),published.map(c=>base+c.slug+'/'));
+ for(const c of cards){assert.match(c[2],/ge-number/);assert.match(c[2],/ge-chapter-copy/);assert.match(c[2],/ge-chapter-action/);}
+ assert.equal((directory.match(/class="ge-chapter-planned"/g)||[]).length,kannadaChapters.length-published.length);
+ published.forEach((c,i)=>{
+  const html=pages.find(p=>p.path===base+c.slug+'/').content;
+  const nav=html.match(/<nav class="ge-topic-nav"[^>]*>([\s\S]*?)<\/nav>/);
+  assert.ok(nav,c.slug);assert.ok(html.indexOf(nav[0])>html.indexOf('id="references"'));
+  assert.deepEqual([...nav[1].matchAll(/rel="(prev|next)" href="([^"]+)"/g)].map(m=>[m[1],m[2]]),[i>0?['prev',base+published[i-1].slug+'/']:null,i+1<published.length?['next',base+published[i+1].slug+'/']:null].filter(Boolean));
+  assert.equal((nav[1].match(/ge-topic-label/g)||[]).length,2);
+  assert.doesNotMatch(html,/class="kg-next"/);
+ });
+});
