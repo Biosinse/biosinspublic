@@ -40,9 +40,9 @@ unit02Extended.A8[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.A8[1].originalFigure={
- src:'/assets/csir/unit02/original/endosomal-recycling-and-degradation-biosins.svg',
- caption:'A sorting endosome can send selected material back to the surface, toward the Golgi, or along a degradative route. The lower cutaway shows an inward bud enclosing cytosol-facing domains inside an intraluminal vesicle. Arrows show possible routes, not the fate of every cargo.',
- width:1000,height:805,blended:true
+ src:'/assets/csir/unit02/original/endosomal-recycling-and-degradation-biosins.webp',
+ caption:'A sorting endosome can recycle selected cargo to the cell surface, return selected cargo to the trans-Golgi network, or route cargo toward lysosomal degradation via endosomal maturation. The green bud curves inward; after scission, an intraluminal vesicle lies fully inside the endosome. Arrows show destinations, not direct fusion steps or the fate of every cargo.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B1[0].originalFigure={
  src:'/assets/csir/unit02/original/compartment-boundaries-biosins.svg',
