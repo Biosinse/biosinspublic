@@ -328,3 +328,21 @@ export const meaningFork=`<figure class="kg-visual" data-kg-visual="meaning-fork
  <circle cx="393" cy="162" r="12" fill="#e0edef"/><text x="393" y="167">2</text>
 </g>
 </svg><figcaption>ಒಂದೇ ಪದದಿಂದ ಎರಡು ಸಂದರ್ಭಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
+
+export const idiomHorizon=`<figure class="kg-visual" data-kg-visual="idiom-horizon">
+<svg viewBox="0 0 520 187" width="520" height="187" aria-hidden="true" focusable="false">
+<defs><linearGradient id="ih-bg" x2="1" y2="1"><stop stop-color="#edf1e7"/><stop offset="1" stop-color="#efe1c6"/></linearGradient><linearGradient id="ih-box" x2="0" y2="1"><stop stop-color="#ceaa73"/><stop offset="1" stop-color="#a48156"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="185" rx="20" fill="url(#ih-bg)" stroke="#d8dfd2"/>
+<path d="M20 132q133-31 258-8t222-4v44H20z" fill="#bed0a8" opacity=".58"/>
+<path d="M259 23v141" stroke="#a6ac95" stroke-dasharray="5 6"/>
+<ellipse cx="128" cy="141" rx="79" ry="9" fill="#736753" opacity=".18"/>
+<path d="M63 93l30-24h72l30 24-25 44H86z" fill="url(#ih-box)" stroke="#9d784d" stroke-width="2"/>
+<path d="M63 93l34 10h59l39-10m-98 10v34m59-34v34" fill="none" stroke="#896646" stroke-width="2"/>
+<path d="M120 34l34 22-13 21-14 10q-10 4-12-3l8-13-20-16z" fill="#b98463" stroke="#9d714f" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="388" cy="140" rx="80" ry="10" fill="#736753" opacity=".18"/>
+<rect x="326" y="54" width="114" height="82" rx="8" fill="#fbf6df" stroke="#849785" stroke-width="2"/>
+<path d="M345 75h67m-67 16h55m-55 16h49" stroke="#8c9a80" stroke-width="3" stroke-linecap="round"/>
+<path d="M364 121l8 7 16-16" fill="none" stroke="#658d6c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415 115l24-32 7 5-24 32-12 7z" fill="#6f9290" stroke="#587876"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#344a3f"><circle cx="126" cy="155" r="13" fill="#f7e2b8"/><text x="126" y="160">1</text><circle cx="385" cy="155" r="13" fill="#e2edf1"/><text x="385" y="160">2</text></g>
+</svg><figcaption>ಒಂದೇ ಪದಗುಚ್ಛಕ್ಕೆ ನೇರ ಮತ್ತು ಸೂಚ್ಯಾರ್ಥದ ಬಳಕೆ.</figcaption></figure>`;
