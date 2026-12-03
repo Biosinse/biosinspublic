@@ -1,0 +1,483 @@
+[
+  {
+    "id": "2023/december/shift-2:q77",
+    "contentSha256": "8cdd810eaa95e46e9eafef96ad9d481a6dca06247bc16fecb7ade4deb1ca1f28",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q78",
+    "contentSha256": "c0069ef2482d46a565adb9424eea84ac93e711732afa07c5e4f26efde993e5f8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "Cohesin removal enables separation of sister chromatids in anaphase."
+  },
+  {
+    "id": "2023/december/shift-2:q79",
+    "contentSha256": "07bf605188bbcefb04f8ffc297d5d696aa00d2a87074e9ef72a98a74594dd07f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Experimental criteria identify inductive signals from embryonic organizers."
+  },
+  {
+    "id": "2023/december/shift-2:q80",
+    "contentSha256": "8a117e70a59ca755948214f47bb95b57edda359d3449ff5fa039cb9b56f01d13",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q81",
+    "contentSha256": "02f2dc43bdc9fbc4d487b5ae8efe97ce73976efd0e3bc67e8527a9154e39cdc5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Time-series flowering data compare reproductive phenology across populations."
+  },
+  {
+    "id": "2023/december/shift-2:q82",
+    "contentSha256": "f92573cd2860ef2b1803b9793928aa064191cc430dad145c8fd94317bb0192af",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-02"
+    },
+    "related": [],
+    "topicRationale": "Alpha-helical rise per residue links helix length to the number of residues."
+  },
+  {
+    "id": "2023/december/shift-2:q83",
+    "contentSha256": "ea2cd419c2e02a7c0e834b5f7e2ff138bb48cc9b6437fe4f5082ee03ed482c4b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "Electron-transport inhibitors are matched to respiratory complexes."
+  },
+  {
+    "id": "2023/december/shift-2:q84",
+    "contentSha256": "2ad3a891e4703f7010662b642e044a4570a9cee5083687876854e2fad42e4595",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q85",
+    "contentSha256": "0e41bbf2a3cad69e6b52fc01d42f8b87940a2a1719f5c2be0327216b21aa2679",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Plant resistance gene categories are interpreted by protein class and race specificity."
+  },
+  {
+    "id": "2023/december/shift-2:q86",
+    "contentSha256": "303a27ed7296e60101be258926ae03050fc6907e9fec066e3bb0ba0f2abed695",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Mark–recapture data estimate fish population size."
+  },
+  {
+    "id": "2023/december/shift-2:q87",
+    "contentSha256": "ad29cb8a02759b07f76da87fbcc4d26ec38e35e4b1a774fd93a1759931cd30fc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Co-stimulatory interactions provide a second signal for T-cell activation."
+  },
+  {
+    "id": "2023/december/shift-2:q88",
+    "contentSha256": "bb97550fe13828bdf86d1268007df5f9230618cf28bd06a2415295de206f2461",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Different optical arrangements in molluscan eyes illustrate sensory organization."
+  },
+  {
+    "id": "2023/december/shift-2:q89",
+    "contentSha256": "19aa80db0f8004995ed2185ec16ad9f318c6fcdf26967f20472ff4322e39a502",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Disease incidence is related to carrier frequency under population-genetic assumptions."
+  },
+  {
+    "id": "2023/december/shift-2:q90",
+    "contentSha256": "3856ed3a46a481a31a943f4c15c832ac69f965a7a35e0f9726a127476996b168",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Endemic richness and habitat status explain designation as a biodiversity hotspot."
+  },
+  {
+    "id": "2023/december/shift-2:q91",
+    "contentSha256": "907e4d45ddf90bfbbec0ee12ccf6b647a84a938dbe3b4c571df4deb875ac4490",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Low-frequency acoustic signals are compared across animal communication systems."
+  },
+  {
+    "id": "2023/december/shift-2:q92",
+    "contentSha256": "fca456cd211b52581ca8abdb44bbccf5b0be132349f4b7daa965cc7d775ff52c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Microtubule regulators affect assembly, disassembly and stability."
+  },
+  {
+    "id": "2023/december/shift-2:q93",
+    "contentSha256": "6938dc4e31a378ddd6c80ef0f5e5d61770a61ecc8e832edc27d9c937816e7c33",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Fragile X syndrome illustrates a human disorder caused by repeat expansion."
+  },
+  {
+    "id": "2023/december/shift-2:q94",
+    "contentSha256": "4074a9afde9bd245bb5f05d8f4613f8c88004c9ad20d6f2d80933b7f914d7586",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Life histories are compared by reproductive strategy and population dynamics."
+  },
+  {
+    "id": "2023/december/shift-2:q95",
+    "contentSha256": "839733a44e55c64471f71116b42e12a032a330b78fdb8b2adbef2acfccceb79a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Solute and pressure terms contribute to plant cell water potential."
+  },
+  {
+    "id": "2023/december/shift-2:q96",
+    "contentSha256": "5ebce7336032cf8ef430d91970e96fbe6936e69d85706901caa34b19dd24c332",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q97",
+    "contentSha256": "b7e82683b8a95d2735bf07e82048e85e73e6295e6c2920307999015414c291ee",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "Co-translational translocation introduces proteins into the endoplasmic reticulum."
+  },
+  {
+    "id": "2023/december/shift-2:q98",
+    "contentSha256": "e524846ef83972cce58830097520d7670e4b99f2d8778d82ba0137b3ecd00053",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q99",
+    "contentSha256": "15f1e5a1dc76e78458325a25ccdae44815c720e9e2d2c2f576634e1416977a5e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "Hormones cause distinct cellular responses through cyclic AMP signaling."
+  },
+  {
+    "id": "2023/december/shift-2:q100",
+    "contentSha256": "78c12f0c46bf9c7f4595602d9a9b1ecbfcd956f460f3fec714160b670b307a0e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Tumour-associated genetic changes are matched to disrupted regulatory mechanisms."
+  },
+  {
+    "id": "2023/december/shift-2:q101",
+    "contentSha256": "48fd5da1ef6a2e6dbe26869bacb30f127122c5b5defe235a73a21e1a9e427f4b",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-2:q102",
+    "contentSha256": "bed61502283631a9a6e85a961f6c0e43606bc6f95e75353512ff5063681ebc69",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q103",
+    "contentSha256": "08295ecc58b06bece4453a365b0bf220a8b9b8ffcf157cbb1e8b1712bf259d9f",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-2:q104",
+    "contentSha256": "92781951e10c3c7ffc342f88541b6850871dc6c38f52ff142000f403b351017a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Liverwort apical-cell geometry produces different growth forms."
+  },
+  {
+    "id": "2023/december/shift-2:q105",
+    "contentSha256": "57211fc667a6b2c5b9c0f63a0f0c30276a50f5d0328bddbd976bcf221e42d82a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Eukaryotic transcripts are compared by their splicing and polyadenylation status."
+  },
+  {
+    "id": "2023/december/shift-2:q106",
+    "contentSha256": "c6504ff55e8df436164a9896cce30021ee28a5ad4eeb2b0a25ebed4cc4385cb9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-d",
+      "subsectionId": "u14-d-01"
+    },
+    "related": [],
+    "topicRationale": "Competitive receptor assays use labeled ligands to quantify binding."
+  },
+  {
+    "id": "2023/december/shift-2:q107",
+    "contentSha256": "137f8734e241c3080ff95a46ecd1bc9803f11e39cd1ace350ca4da3494c6d520",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q108",
+    "contentSha256": "65d1c1b7d883b5050ae3beb246cf7e62aaa3955762fb99a89d0a95b86d9fbfcf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Endothelial products influence vascular tone and circulation."
+  },
+  {
+    "id": "2023/december/shift-2:q109",
+    "contentSha256": "83feddb3627b9f35306b981b3a34c5dd925ed9cf75356635965c0f15544505a2",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q110",
+    "contentSha256": "7edca386409489666ae79bebb7aceebbdf0b704a5bd07fe05377d5a132ff7418",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-03"
+    },
+    "related": [],
+    "topicRationale": "Biochemical treatment of ER fractions distinguishes mode of membrane association."
+  },
+  {
+    "id": "2023/december/shift-2:q111",
+    "contentSha256": "ed3b981b5802d4961ac7b6a5f45159dd801a7c04b72f5d41810416c9dc256dbb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Insulin activates a receptor-linked PI3K cascade."
+  },
+  {
+    "id": "2023/december/shift-2:q112",
+    "contentSha256": "b0a5032b33ba64d8b7f471875944cd0f83b2c1175da4c61c261d59b2171b24b5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-01"
+    },
+    "related": [],
+    "topicRationale": "Ecological niche concepts are matched to their definitional relationships."
+  },
+  {
+    "id": "2023/december/shift-2:q113",
+    "contentSha256": "0d17b72cacf2bad6d749ca2300ce233def7cd02b0248082606b650a9d52f0d3f",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-2:q114",
+    "contentSha256": "f6f1a55538f67a3dd4d51a6aff53914e3d3ef096ac1447066e1f15589919228b",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q115",
+    "contentSha256": "fa488ba6209ca8f58c607203bf09240b76fd0d719b02dc11c9d8b0ae0b0fc486",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-2:q116",
+    "contentSha256": "40b620508329e3d183f5cb8caa44f984f28183914b7f8672e69b344cf1405880",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-02"
+    },
+    "related": [],
+    "topicRationale": "Tetrad segregation frequencies determine the distance between a gene and centromere."
+  },
+  {
+    "id": "2023/december/shift-2:q117",
+    "contentSha256": "687d4947b3e91eefb0d28eb743048f0977547dd1f2571da4d8b5dbe3d044314d",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q118",
+    "contentSha256": "5230112597262c04ae06a8b06d11bb897748e7aabaa40c89288660d5a6907fe4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Thyroid hormone production includes iodination and coupling reactions."
+  },
+  {
+    "id": "2023/december/shift-2:q119",
+    "contentSha256": "feaad2c8c5056eefa836416dbe8dc3ff25fab9eaf63f855ad9539d6b0b545e2a",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q120",
+    "contentSha256": "8b41447ac71232fd16e36eeb45e572d83355603679e3f9eb2392861125fc64fc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "A systematic genetic screen characterizes embryonic segmentation in Drosophila."
+  },
+  {
+    "id": "2023/december/shift-2:q121",
+    "contentSha256": "a7f9f65d580ba60e3cfe9e8b20ee96d5723f2de11d1ac3d6abccc7cbedba6014",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Toxic metal exposure elicits cellular stress responses in plants."
+  },
+  {
+    "id": "2023/december/shift-2:q122",
+    "contentSha256": "ae35f500515862464069d88c43a18fd395b3728ab7dad7545d6633e22a3b7cce",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "GPCR action is interpreted through G-protein activation and downstream signaling."
+  },
+  {
+    "id": "2023/december/shift-2:q123",
+    "contentSha256": "17662d191cb91f77778ea58aba7a1d0572e07be77fe7abd44fc9db2726ee3811",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q124",
+    "contentSha256": "e4f9920419416753f78dbceed3dcaf47332e436dfb95f3884fcb2ae532301e66",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-03"
+    },
+    "related": [],
+    "topicRationale": "Precursor microRNA structure is identified from sequence compatibility with a hairpin."
+  },
+  {
+    "id": "2023/december/shift-2:q125",
+    "contentSha256": "7442506480b956a2dd4b244064bab8e6a128a9f36619c7ded265e727d2efe499",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-2:q126",
+    "contentSha256": "75227fa8c0012710f30312af25eb87473c83e5fcb9d0f37a5491098b379eedd6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Micelle formation requires detergent concentration above the critical threshold."
+  }
+]

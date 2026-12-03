@@ -1147,13 +1147,10 @@
     },
     {
       "n": 115,
-      "part": "C",
-      "sourceQuestionNumber": 45,
       "questionId": "703105",
-      "headerPage": 130,
-      "correctSourceOptions": [
-        1
-      ]
+      "part": "C",
+      "correctSourceOptions": "excluded",
+      "withheld": true
     },
     {
       "n": 116,

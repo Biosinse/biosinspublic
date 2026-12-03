@@ -1,0 +1,541 @@
+[
+  {
+    "id": "2024/december/shift-1:q47",
+    "contentSha256": "4596cc963bc2ed355d8c788c96e899eb949d168ef4a8d4bdf096d57684722767",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Whisk ferns show dichotomous branching and lack true roots and ordinary leaves."
+  },
+  {
+    "id": "2024/december/shift-1:q48",
+    "contentSha256": "ff27a2e17cc48b9481468dff25116b14fc7d0bd5f8c593bbc3187ab0cb4230d6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-02"
+    },
+    "related": [],
+    "topicRationale": "Mass spectrometry can identify a peptide mass shift and localize acetylation to a lysine by fragment ions."
+  },
+  {
+    "id": "2024/december/shift-1:q49",
+    "contentSha256": "b16fc714b451a51ccc523d53ffc2f49922e4238d34f92056eb80b7727cce914f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-01"
+    },
+    "related": [],
+    "topicRationale": "Platelets are cytoplasmic fragments produced by megakaryocytes in bone marrow."
+  },
+  {
+    "id": "2024/december/shift-1:q50",
+    "contentSha256": "cb64ac823c327affafa51a4b1cdcc6ada60ee2a5dbc4da876def92590ddfe5c0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Translation initiation is sensitive to ribosome access to the binding site, initiation-factor status, and cap recognition; an upstream stem-loop is not necessarily an occlusion."
+  },
+  {
+    "id": "2024/december/shift-1:q51",
+    "contentSha256": "faf5868c790ae2bf74ecd8db58f151628873329d70324c7a4f3e1db43974b082",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Unlike the spleen, lymph nodes principally filter lymph and organize T and B cells into distinct regions."
+  },
+  {
+    "id": "2024/december/shift-1:q52",
+    "contentSha256": "fae93844d093e8894bda10d72260a24a5e1102627fc2d509f87e461387542bf0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "The forest-cover class is evaluated as a share of India's entire geographical area in a specifically dated survey."
+  },
+  {
+    "id": "2024/december/shift-1:q53",
+    "contentSha256": "d51a53ea2dd259e63afc9a776d1cbae686735e34fd1557d96e173397d9b7c9c4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "The distinguishing developmental criterion is whether the sporangium originates from one initial cell or multiple initial cells."
+  },
+  {
+    "id": "2024/december/shift-1:q54",
+    "contentSha256": "4b2f0c6b6d02fe233dea7593f93d883ca9ebaed6a670f2cba7501577f50359fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Nuclear RNA polymerases have distinct products; eukaryotic polymerase II uses general transcription factors rather than bacterial sigma."
+  },
+  {
+    "id": "2024/december/shift-1:q55",
+    "contentSha256": "28318a7615d0df05c7b449bc1ca9e3c2c03300aed139a9bc1af4a7e3c15d38a2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-03"
+    },
+    "related": [],
+    "topicRationale": "Approach the pairwise options by excluding charged solutes and large, highly hydrated sugars from simple diffusion across a pure lipid bilayer."
+  },
+  {
+    "id": "2024/december/shift-1:q56",
+    "contentSha256": "18ad5c7a809a2dfdfe5eb7ab684ea327ad030babf8c26db00a95ab0f8ed5e9ea",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "In the aerobic respiratory context of the question, oxygen supports TCA flux indirectly by enabling mitochondrial electron transport to regenerate NAD⁺."
+  },
+  {
+    "id": "2024/december/shift-1:q57",
+    "contentSha256": "1e5d04804a8b230637efb9e8133b88c54e5a88f9bb3ede733f8c47778e9e6c36",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q58",
+    "contentSha256": "38d346592330ca5e1044ad566fcf23ff43051ebf69ecff1b68aca1a064a7b3ac",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-e",
+      "subsectionId": "u05-e-02"
+    },
+    "related": [],
+    "topicRationale": "Faulty mitochondrial electron transport does not imply uniformly reduced reactive oxygen species in aging."
+  },
+  {
+    "id": "2024/december/shift-1:q59",
+    "contentSha256": "3a3a6e700dc2b5df20068f055fd34581ff0cb1496437de26b178de58287cabaa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizing vaccine classes tests adaptive immunization; the historic smallpox vaccine uses a live vaccine virus rather than variola virus."
+  },
+  {
+    "id": "2024/december/shift-1:q60",
+    "contentSha256": "dd11c3ff02ad8f3ecf7fd4c8e0fcaa5ee241ab9898735992216f5a016aebdd15",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Trait divergence between coexisting species can reduce resource competition, the ecological interpretation of character displacement."
+  },
+  {
+    "id": "2024/december/shift-1:q61",
+    "contentSha256": "f35b7e2d8f3c0406d94ac2814378ede5743b3a5d498caf830a8f3db3cbe14d07",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "A functional PAH copy is ordinarily sufficient to prevent the classical recessive phenotype."
+  },
+  {
+    "id": "2024/december/shift-1:q62",
+    "contentSha256": "e939a645b01e962b7c19080c4bffc9fd468e5ebbd2886cd9045ce775689aaa0d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Maternal patterning precedes increasingly local gap, pair-rule, and segment-polarity programs in fly embryos."
+  },
+  {
+    "id": "2024/december/shift-1:q63",
+    "contentSha256": "13d97f22c99b342ef1da071f443a0927ddffcdbcda6200f6420dbe13fd025bc6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "The example distinguishes active removal of DNA methylation from placement of a repressive histone methylation mark."
+  },
+  {
+    "id": "2024/december/shift-1:q64",
+    "contentSha256": "12e59ba03cad0aefeb376db43296138e20b9b339b66098ff4728ca11975fd9c7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "An approximately one-half recessive progeny fraction identifies the monohybrid testcross among the listed possibilities."
+  },
+  {
+    "id": "2024/december/shift-1:q65",
+    "contentSha256": "462b3f8e3cd64270fd800481dc9cb9fc0a12b0b15ff0a78ddd5702f2ba071e3f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Trilobites are characteristic Cambrian marine arthropod fossils."
+  },
+  {
+    "id": "2024/december/shift-1:q66",
+    "contentSha256": "8d30af49128b7752de8fa81fc1b6c345997ace8852fd0a152cf7b020c7f5e7ec",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Nucleosome stability relies strongly on attraction between the anionic DNA backbone and positively charged histone residues."
+  },
+  {
+    "id": "2024/december/shift-1:q67",
+    "contentSha256": "99735d1e4ab0c41cb2dd237a005db6254256a2caed88a094c9bdafdcaaf409f1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-02"
+    },
+    "related": [],
+    "topicRationale": "Each beta-oxidation round processes the beta carbon and shortens the fatty acyl chain by two carbons."
+  },
+  {
+    "id": "2024/december/shift-1:q68",
+    "contentSha256": "0176f44a969784b96972d3f8dbecf5787f5812aab5e4648d60e6c10944f19778",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "The thylakoid proton gradient directly supplies the driving force for ATP synthase."
+  },
+  {
+    "id": "2024/december/shift-1:q69",
+    "contentSha256": "44b042f153779ce34e8eeea4e74e95abc42f613ee22a9f9189c728d90bfff091",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q70",
+    "contentSha256": "5ccbec325510237e10f02e5854666d5f2450940e397b7a020dd81aaf059448aa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "A new geographical barrier dividing an existing range is vicariance rather than colonization by dispersal."
+  },
+  {
+    "id": "2024/december/shift-1:q71",
+    "contentSha256": "2bff1f497c31cdbefbbbd33c602b8e22473b5e219795d448f5a66ce7d1adc421",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "The table differentiates findings by mutagen class and by the corresponding form of chemical interaction with DNA."
+  },
+  {
+    "id": "2024/december/shift-1:q72",
+    "contentSha256": "71af45e39a47ba9f6afbd44cf3e5239df5e95cfa7e73550f2daa5e500fb32b80",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Michaelis–Menten kinetics gives a quarter-maximal rate when substrate concentration equals one-third of Kₘ."
+  },
+  {
+    "id": "2024/december/shift-1:q73",
+    "contentSha256": "50a635df8adfa76b637154ecb02c31e7289970fb8be94750b383cef6ef70c456",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-i",
+      "subsectionId": "u01-i-01"
+    },
+    "related": [],
+    "topicRationale": "The bulk of a substituted side chain can disrupt packing at a buried protein position without changing charge."
+  },
+  {
+    "id": "2024/december/shift-1:q74",
+    "contentSha256": "63d1a9810b8061629a20a4811d200a22746ba4c1745a9b9fb9bcf8ec3df22454",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "Intracellular targeting cues distinguish lysosomal delivery, ER retrieval, and secretory cargo transport."
+  },
+  {
+    "id": "2024/december/shift-1:q75",
+    "contentSha256": "9d2aebea2cf1ce7862a6da6de932a240ba2f3ac926b977f34c33280071964b7f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Cadherins mediate calcium-dependent cell-cell adhesion and connect to actin through junctional partners, unlike integrin focal adhesions."
+  },
+  {
+    "id": "2024/december/shift-1:q76",
+    "contentSha256": "6f4cf6abbf6a3db166d8d9915ecb3c51221d23f519a5db794f70b49d935b1cf8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-04"
+    },
+    "related": [],
+    "topicRationale": "Transport mechanisms differ by energy coupling, direction relative to electrochemical gradients, and channel versus carrier-mediated movement."
+  },
+  {
+    "id": "2024/december/shift-1:q77",
+    "contentSha256": "a0b130327fe24f5ae22f89be431e4a4ebb4218be15d994b20e18ab70079dc4df",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q78",
+    "contentSha256": "b8922b23e41f5e24d822e377fdce7ac2d0d3dbb6bc25e64b31498c1e694870e7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Biparental QTL mapping uses a controlled cross and linkage, whereas GWAS uses association shaped by linkage disequilibrium in a larger population."
+  },
+  {
+    "id": "2024/december/shift-1:q79",
+    "contentSha256": "607e002365063cbe07859cefd5d4e764ce0dd46f54b20c84c338821e40d69632",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "The options compare developmental axes by their upstream signals and local patterning pathways."
+  },
+  {
+    "id": "2024/december/shift-1:q80",
+    "contentSha256": "527636fb34244bbebde8ae6f3b0a6ca2435c46d07eb0342aecd9c324b014c592",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q81",
+    "contentSha256": "c29cc8f74aa072342374886d80f5301bde6f02b870f6de5d7c900cd3d781fb93",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "The match table compares distinctive sensory and structural features across vertebrates and arthropods."
+  },
+  {
+    "id": "2024/december/shift-1:q82",
+    "contentSha256": "984fa20942e058c5a3462a29236ef2cd52974ac8335dacd0f00548ea7cc7f623",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Ecological neutrality allows stochastic species turnover rather than guaranteeing stable persistence of each species."
+  },
+  {
+    "id": "2024/december/shift-1:q83",
+    "contentSha256": "61838aa2e3eb4a10d06581e3ce17b18c8218b93868f4acfd9ace3e5d33df2fc9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-01"
+    },
+    "related": [],
+    "topicRationale": "A catalyst accelerates attainment of equilibrium in both directions without changing the equilibrium constant."
+  },
+  {
+    "id": "2024/december/shift-1:q84",
+    "contentSha256": "1f017e3a1c2018e4625ef8b0a5832de3e1a5286c2d652b6a531e715f3ef84c08",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "The pathway diagram links altered flux at one amino-acid branch to feedback at shared and neighboring branches."
+  },
+  {
+    "id": "2024/december/shift-1:q85",
+    "contentSha256": "43e405b4a4b584cc3382888e69715344f1bcd45e719a881d0706da96cd975dd5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-e",
+      "subsectionId": "u05-e-01"
+    },
+    "related": [],
+    "topicRationale": "Nematode genetic and biochemical evidence separates upstream apoptotic regulation from downstream corpse-recognition signals."
+  },
+  {
+    "id": "2024/december/shift-1:q86",
+    "contentSha256": "8a81deae1ac8a0a798dd6e862693c141272b11b8804625e6cf90fc356dcd6ea1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Neutral drift changes allele frequency by chance and has especially large effects in small populations."
+  },
+  {
+    "id": "2024/december/shift-1:q87",
+    "contentSha256": "b9aaf2c885e909adaf800040e781a815b11c4750e4c6270df714397a5c47bbc4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "The figure distinguishes overall spread around the mean from measures of uncertainty in the mean; here SD is wider than CI, which is wider than SEM."
+  },
+  {
+    "id": "2024/december/shift-1:q88",
+    "contentSha256": "78c4f208afc64737554152ea723a6c650ce5f05cabf27eeac4558aef762fb13d",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q89",
+    "contentSha256": "253947c736978bca1af5c8ed4843ae3c61c47502ee3cb194a978b493926c21db",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "The thymocyte plot separates double-negative and double-positive developmental stages, which differ in when receptor loci rearrange."
+  },
+  {
+    "id": "2024/december/shift-1:q90",
+    "contentSha256": "f1cab43af9bd433997cbac7d8d55d5f28a1061553beb2b10fdbc5fc2f5b4d632",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q91",
+    "contentSha256": "78144e91de256e45263c4ad8a513e136c4cdf0b6324185c9ceb9e14ac5cf3169",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q92",
+    "contentSha256": "63b3f261a435edc0a0627e37dd2afd375a04d9756e64e02506851cbb2f044ebe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Ecological divergence can contribute to sympatric speciation only when lineages develop reproductive isolation."
+  },
+  {
+    "id": "2024/december/shift-1:q93",
+    "contentSha256": "89e60f04e1cb93afbc19e5d603bbf4167c11bc599ede0c7155f37fe59e57ff60",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Additive, dominant and epistatic effects differ in selection response and ease of fixing favorable alleles during breeding."
+  },
+  {
+    "id": "2024/december/shift-1:q94",
+    "contentSha256": "11d1e376619bb4c5db7c794622e96d15bc0dd3e052264af2eda16593416278a0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "The item is a disease recognition table pairing named plant disease categories with their most characteristic causal organisms."
+  },
+  {
+    "id": "2024/december/shift-1:q96",
+    "contentSha256": "ead442afa37f34c4c8b00c797be2c827a7bdf989e39950e2a588ca7f19806270",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-02"
+    },
+    "related": [],
+    "topicRationale": "The product-to-reactant ratio sets the equilibrium constant, and −RT ln K converts it to the standard free-energy change."
+  }
+]

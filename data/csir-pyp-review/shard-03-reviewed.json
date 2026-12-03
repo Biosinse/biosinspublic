@@ -1,0 +1,715 @@
+[
+  {
+    "id": "2025/june/shift-1:q121",
+    "contentSha256": "788a20c4c7e197927962a753b4e65e7bb549322139d33a734b111e1d2782c3b1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-01"
+    },
+    "related": [],
+    "topicRationale": "Compares the relative scale of the major mass extinctions in the fossil record."
+  },
+  {
+    "id": "2025/june/shift-1:q122",
+    "contentSha256": "bce61bda0355261dd570b0e2e58e6bcfbcf01f7a4f697a4e85c89b3649a78bed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [
+      {
+        "unitId": "u03",
+        "sectionId": "u03-d",
+        "subsectionId": "u03-d-01"
+      }
+    ],
+    "topicRationale": "Interprets activating and inhibitory relationships among early embryonic patterning genes."
+  },
+  {
+    "id": "2025/june/shift-1:q123",
+    "contentSha256": "3a348ac157ab7c8745cdc4970b1f9e2fe136ad95ed3a618ecd5def10b440f849",
+    "status": "withheld"
+  },
+  {
+    "id": "2025/june/shift-1:q124",
+    "contentSha256": "fdfb29482a6df691bec0e1ae2a5984051d7ed037f3405cab706aaee69dd9bfc5",
+    "status": "unverified"
+  },
+  {
+    "id": "2025/june/shift-1:q125",
+    "contentSha256": "267899ae26e3c4cbd07632639946247e3aa3ea2e6c4e2b9632c7626cf728b703",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes a free-running circadian rhythm from entrainment by interpreting two actograms."
+  },
+  {
+    "id": "2025/june/shift-1:q126",
+    "contentSha256": "c75c3f15a1fa01c7346e42da0cc26a804744c5d0dc97fd41f7f3977be5ae851f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [
+      {
+        "unitId": "u04",
+        "sectionId": "u04-b",
+        "subsectionId": "u04-b-01"
+      }
+    ],
+    "topicRationale": "Separates evidence of gamete-protein interaction from evidence of expression or functional requirement."
+  },
+  {
+    "id": "2025/june/shift-1:q127",
+    "contentSha256": "a9e2c9903a29afb3360c37d3a3d7f7dae149368cefcdcdab8e275566639001fe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [
+      {
+        "unitId": "u07",
+        "sectionId": "u07-e",
+        "subsectionId": "u07-e-01"
+      }
+    ],
+    "topicRationale": "Connects magnetoreception with animal orientation during migration."
+  },
+  {
+    "id": "2025/june/shift-1:q128",
+    "contentSha256": "f8ee209c5dd3e5c87a05cd584ec5415391ef6d996c7c508297470fd2c1c6c534",
+    "status": "unverified"
+  },
+  {
+    "id": "2025/june/shift-1:q129",
+    "contentSha256": "43373aa53c8b7626586b3f187f9206bfdd30c23fc54ef6ed2798b167044dfb50",
+    "status": "unverified"
+  },
+  {
+    "id": "2025/june/shift-1:q130",
+    "contentSha256": "52cf048ef3d0bbcc67be15750da7ecdc77c16141e5c666be8ba600020f32ce51",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [
+      {
+        "unitId": "u04",
+        "sectionId": "u04-c",
+        "subsectionId": "u04-c-02"
+      }
+    ],
+    "topicRationale": "Distinguishes innate danger signaling and immune-cell trafficking during a local infection."
+  },
+  {
+    "id": "2025/june/shift-1:q131",
+    "contentSha256": "5941ed896018b5ccd5a88bda0c2bbc25dbe2275b018e791f02523e287f343ea7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [
+      {
+        "unitId": "u04",
+        "sectionId": "u04-c",
+        "subsectionId": "u04-c-04"
+      },
+      {
+        "unitId": "u04",
+        "sectionId": "u04-e",
+        "subsectionId": "u04-e-02"
+      }
+    ],
+    "topicRationale": "Uses tumor-growth plots to separate class I-dependent T-cell recognition from natural-killer-cell recognition."
+  },
+  {
+    "id": "2025/june/shift-1:q132",
+    "contentSha256": "c0afb9b1d69d165a8380b7fa530843275bbcc3ca949c786954d0497b9cb169e3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [
+      {
+        "unitId": "u02",
+        "sectionId": "u02-a",
+        "subsectionId": "u02-a-04"
+      }
+    ],
+    "topicRationale": "Matches renal sodium transporters with their positions along the nephron."
+  },
+  {
+    "id": "2025/june/shift-1:q133",
+    "contentSha256": "834357efabae4648049f1cbebd7bb1417adbade695d2016092e4ed7b12ee4ad2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Applies the payoff logic of the Hawk–Dove model of animal behavior."
+  },
+  {
+    "id": "2025/june/shift-1:q135",
+    "contentSha256": "164670f6240159b5efdaca0639eff3b5a29dce8548ce26fb1e9025208566c449",
+    "status": "unverified"
+  },
+  {
+    "id": "2025/june/shift-1:q136",
+    "contentSha256": "81d9cef971cad8f4e4afa8786e447aa5fea6904c6c6150ccd1720c6af8672da6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [
+      {
+        "unitId": "u08",
+        "sectionId": "u08-c",
+        "subsectionId": "u08-c-03"
+      }
+    ],
+    "topicRationale": "Infers chromosome-set number from segregation, marker inheritance and sterility."
+  },
+  {
+    "id": "2025/june/shift-1:q137",
+    "contentSha256": "8c9036116e6a867f4d5eaed6599f16a7f995cdb2f0a1fe44bb7a38ba4b729898",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes inhibitors of translation by their ribosomal subunits and effects."
+  },
+  {
+    "id": "2025/june/shift-1:q138",
+    "contentSha256": "6a5879af8aa8cd03193a012c950d63c4d400190dbd22407d8bf4d0ab9a99513b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Classifies false-positive and false-negative decisions in statistical hypothesis testing."
+  },
+  {
+    "id": "2025/june/shift-1:q139",
+    "contentSha256": "ab70633b2ce19fbfaf5fbedb88f552ad1f035933baea10ae46705ade0db85434",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [
+      {
+        "unitId": "u01",
+        "sectionId": "u01-j",
+        "subsectionId": "u01-j-01"
+      }
+    ],
+    "topicRationale": "Distinguishes the effects of glucagon on liver metabolism from those on muscle."
+  },
+  {
+    "id": "2025/june/shift-1:q140",
+    "contentSha256": "bbfb2d2bc8c8e3c9caf8548e8e6c98955b7d0c30094c4a10d79ba4cebbd12944",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Applies the logistic growth equation to identify maximum population growth."
+  },
+  {
+    "id": "2025/june/shift-1:q141",
+    "contentSha256": "98063e108887c6f3f8e58c1b9402e8edd635ec2458e37cc5a0e5150f0841f371",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets red and far-red reversal of phytochrome-dependent seed germination."
+  },
+  {
+    "id": "2025/june/shift-1:q142",
+    "contentSha256": "692b9d583aa797a1b546bfcdf55d0659c04227feea29054addceafadc701bcfa",
+    "status": "unverified"
+  },
+  {
+    "id": "2025/june/shift-1:q143",
+    "contentSha256": "7f8d38d20501d4162d148f7672043e41e4177c9205b349c399bbcc81e16d2d59",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [
+      {
+        "unitId": "u14",
+        "sectionId": "u14-c",
+        "subsectionId": "u14-c-02"
+      }
+    ],
+    "topicRationale": "Uses Northern blot probe signals and transcript lengths to distinguish initiation and splicing models."
+  },
+  {
+    "id": "2025/june/shift-1:q144",
+    "contentSha256": "63e67cb5471c015a74db4b2949c46bbec5e0bb4bed2568263b42948eb05b7117",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-i",
+      "subsectionId": "u01-i-01"
+    },
+    "related": [
+      {
+        "unitId": "u01",
+        "sectionId": "u01-c",
+        "subsectionId": "u01-c-01"
+      },
+      {
+        "unitId": "u01",
+        "sectionId": "u01-g",
+        "subsectionId": "u01-g-02"
+      }
+    ],
+    "topicRationale": "Calculates the specified energetic contribution of backbone interactions to protein unfolding."
+  },
+  {
+    "id": "2025/june/shift-1:q145",
+    "contentSha256": "c015036e66a098e1f1802264033bad254438285cd18711160f54d54a614a6a39",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [
+      {
+        "unitId": "u02",
+        "sectionId": "u02-b",
+        "subsectionId": "u02-b-06"
+      }
+    ],
+    "topicRationale": "Identifies components involved in forming and nucleating mitotic spindle microtubules."
+  },
+  {
+    "id": "2015/december/set-a:q115",
+    "contentSha256": "8faa7009c1a6716ee3eab6683357a8a06ebc46ab5dde1c5dab244f896aa659da",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [
+      {
+        "unitId": "u08",
+        "sectionId": "u08-c",
+        "subsectionId": "u08-c-03"
+      }
+    ],
+    "topicRationale": "Uses a hypothetical pathway to infer an epistatic recessive phenotype from a genetic cross."
+  },
+  {
+    "id": "2024/december/shift-1:q21",
+    "contentSha256": "affbb048e5de35e5e7463a5bcc88b215643bdb2fbde10d2ecc748c1cb94f0d0d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Connects repeated reproductive opportunities to environmental predictability and life-history strategy."
+  },
+  {
+    "id": "2024/december/shift-1:q22",
+    "contentSha256": "aa5bc8ac26d4c20f9a895b4d2f662a4bdc14e64f7c69545b322ed8ae402a9c7c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [
+      {
+        "unitId": "u07",
+        "sectionId": "u07-a",
+        "subsectionId": "u07-a-02"
+      }
+    ],
+    "topicRationale": "Uses Hardy–Weinberg genotype frequencies to calculate a blood-group phenotype frequency."
+  },
+  {
+    "id": "2024/december/shift-1:q23",
+    "contentSha256": "8d6c2e5c896f1d53819257a3f97f6508753b36b6e3a2fa40ac732b5c91804ea1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [
+      {
+        "unitId": "u07",
+        "sectionId": "u07-j",
+        "subsectionId": "u07-j-02"
+      }
+    ],
+    "topicRationale": "Identifies trophoblast-derived pregnancy hormone in the context of early development."
+  },
+  {
+    "id": "2024/december/shift-1:q24",
+    "contentSha256": "39ed1260056114bf13318bd4fa9375d7163f5e8d1b29b66764da2f15e07fbb95",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Matches functionally comparable components of bacterial and eukaryotic DNA replication."
+  },
+  {
+    "id": "2024/december/shift-1:q25",
+    "contentSha256": "75565ab0c242d6cab672735b696be34b51864fbed2603d1daedce121daa867c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [
+      {
+        "unitId": "u05",
+        "sectionId": "u05-a",
+        "subsectionId": "u05-a-03"
+      }
+    ],
+    "topicRationale": "Identifies the blastema as a developmental intermediate in vertebrate limb regeneration."
+  },
+  {
+    "id": "2024/december/shift-1:q26",
+    "contentSha256": "f5bcc2a960b553c647f8e88752a26d0d7b45ccc55ffc61e75b5da41641e23211",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [
+      {
+        "unitId": "u14",
+        "sectionId": "u14-f",
+        "subsectionId": "u14-f-01"
+      },
+      {
+        "unitId": "u02",
+        "sectionId": "u02-b",
+        "subsectionId": "u02-b-06"
+      }
+    ],
+    "topicRationale": "Compares lateral mobility of membrane proteins using fluorescence recovery."
+  },
+  {
+    "id": "2024/december/shift-1:q27",
+    "contentSha256": "b15bf628aaa65d80abe1591347a14dc6847bd78e3c1b3562b58fbb9327c79d5f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes cellular roles of dynein from plus-end directed organelle transport."
+  },
+  {
+    "id": "2024/december/shift-1:q28",
+    "contentSha256": "00a76460006fad451425a806b5cdad62cf025cd271b5807ef0b72fdd6d275f97",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes commonly used DNA marker assays by their primer strategy."
+  },
+  {
+    "id": "2024/december/shift-1:q29",
+    "contentSha256": "e683ba6de8f5864e764d769ffcda4683b7b707cb5a775c03dfaec4d3091b9e4b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-01"
+    },
+    "related": [
+      {
+        "unitId": "u02",
+        "sectionId": "u02-b",
+        "subsectionId": "u02-b-04"
+      }
+    ],
+    "topicRationale": "Connects glyoxylate cycle reactions with carbohydrate synthesis and organelle localization."
+  },
+  {
+    "id": "2024/december/shift-1:q30",
+    "contentSha256": "cf56d87ddd06af12265e4acede40f7beb6261949404deaa89d70024651500ae3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes cytoskeletal proteins and their respective nucleotide binding."
+  },
+  {
+    "id": "2024/december/shift-1:q31",
+    "contentSha256": "40a534f59117492d702c45e4efcc9024a40d85dd679086ec16859e322963fdf7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [
+      {
+        "unitId": "u01",
+        "sectionId": "u01-b",
+        "subsectionId": "u01-b-03"
+      }
+    ],
+    "topicRationale": "Analyzes peptide bond nucleophiles in a hypothetical reversal of ribosomal synthesis."
+  },
+  {
+    "id": "2024/december/shift-1:q32",
+    "contentSha256": "bac782126f9a3b9a08203f75b78506bb3ac46a16f15813dbc89a05405b927ef5",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q33",
+    "contentSha256": "6c6126fb5eb4e7fe4bbfaa0e2b16611ad75c34aaf0741bbc870cca549298e026",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [
+      {
+        "unitId": "u08",
+        "sectionId": "u08-a",
+        "subsectionId": "u08-a-01"
+      }
+    ],
+    "topicRationale": "Identifies conditional expression and dominance from mutation phenotypes."
+  },
+  {
+    "id": "2024/december/shift-1:q34",
+    "contentSha256": "dfed33c8da24c3fa447310f1ff49275096fd0882bcc55bb8fbd35f28fd6bd438",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [
+      {
+        "unitId": "u02",
+        "sectionId": "u02-c",
+        "subsectionId": "u02-c-02"
+      }
+    ],
+    "topicRationale": "Identifies the region of histones that commonly carries regulatory modifications."
+  },
+  {
+    "id": "2024/december/shift-1:q35",
+    "contentSha256": "9c8c1a4dcac7dc3b5467a5f4c41efc051becabf2d59f623515ac707986d916b6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [
+      {
+        "unitId": "u07",
+        "sectionId": "u07-g",
+        "subsectionId": "u07-g-01"
+      }
+    ],
+    "topicRationale": "Recognizes the relationship between body size and temperature described by Bergmann’s rule."
+  },
+  {
+    "id": "2024/december/shift-1:q36",
+    "contentSha256": "f8791b0c45f520b6602b9a5b4eadbc702768e9271a8196257ce6a78fa5bdb8c6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [
+      {
+        "unitId": "u07",
+        "sectionId": "u07-d",
+        "subsectionId": "u07-d-01"
+      }
+    ],
+    "topicRationale": "Distinguishes calcium pulse sensing from sustained kinase activity after autophosphorylation."
+  },
+  {
+    "id": "2024/december/shift-1:q37",
+    "contentSha256": "36376352e1d80b1f0590f9c46436c19be7aa2750d72171443164a73c2c55e576",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [
+      {
+        "unitId": "u04",
+        "sectionId": "u04-a",
+        "subsectionId": "u04-a-01"
+      }
+    ],
+    "topicRationale": "Identifies the muscarinic receptor involved in cardiac nodal regulation."
+  },
+  {
+    "id": "2024/december/shift-1:q38",
+    "contentSha256": "8866db83563c62570481c0268020388ad99c2c6e065ee04c819731865ea27f40",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the benefit to both partners in a cleaning interaction between fish."
+  },
+  {
+    "id": "2024/december/shift-1:q39",
+    "contentSha256": "d810b5bade37afb4abdc13fa470575e56a3599841333566559799ccc87f9868b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-e",
+      "subsectionId": "u09-e-01"
+    },
+    "related": [
+      {
+        "unitId": "u04",
+        "sectionId": "u04-d",
+        "subsectionId": "u04-d-01"
+      }
+    ],
+    "topicRationale": "Distinguishes fungal feeding strategies using examples of plant-associated fungi."
+  },
+  {
+    "id": "2024/december/shift-1:q40",
+    "contentSha256": "d66f5e046b429f007555af8d81386ea902914c6d5adf606bea89b9a127ad1796",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q41",
+    "contentSha256": "bf0d087a548f8a5ee95a455bb51d6d45ecb26b389cd40e8bc6ada3c9c9281bab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [
+      {
+        "unitId": "u14",
+        "sectionId": "u14-g",
+        "subsectionId": "u14-g-01"
+      }
+    ],
+    "topicRationale": "Connects quantal neurotransmitter release with a miniature endplate potential."
+  },
+  {
+    "id": "2024/december/shift-1:q42",
+    "contentSha256": "df0c44546757aae3a49a9798be87543501fec3b4091bd23ee4acfc006cf0c632",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [
+      {
+        "unitId": "u07",
+        "sectionId": "u07-j",
+        "subsectionId": "u07-j-02"
+      }
+    ],
+    "topicRationale": "Identifies structural features of the glycoprotein hormone hCG."
+  },
+  {
+    "id": "2024/december/shift-1:q43",
+    "contentSha256": "afd2037f4a3506f22938dca4c97acd41be0fb32e3b4420d606b04a523ebc8cfc",
+    "status": "unverified"
+  },
+  {
+    "id": "2024/december/shift-1:q44",
+    "contentSha256": "d4029455fe4d890c036aa9d00fe79d9b7241f2511a51ef730d3f8248a14cfe4f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-f",
+      "subsectionId": "u13-f-01"
+    },
+    "related": [],
+    "topicRationale": "Chooses a control that separates biodegradation from background loss of the pollutant."
+  },
+  {
+    "id": "2024/december/shift-1:q45",
+    "contentSha256": "26caf5616b628f832ae2d3e438861956b442304305961713a4fbfb080e005650",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Uses a per-division mutation probability to estimate the scale of expected mutation events."
+  },
+  {
+    "id": "2024/december/shift-1:q46",
+    "contentSha256": "f0a246595efd17ded1d25b7cc1d00f54209a10d36243502e6344ea11182d2b18",
+    "status": "unverified"
+  }
+]

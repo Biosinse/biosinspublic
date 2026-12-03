@@ -1,0 +1,567 @@
+[
+  {
+    "id": "2022/june/shift-2:q28",
+    "contentSha256": "87f85b31bab19928710a0823a285c6c99f97031c1c4fd9710b3b22c8f5af2b2d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Cell-cycle progression and methods for monitoring proliferating cells."
+  },
+  {
+    "id": "2022/june/shift-2:q29",
+    "contentSha256": "c446b13563e90441c4c84598b8e292529d146a46de37a14d84040d42ca4a8f16",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Replication initiation, origin recognition, and fork progression across contexts."
+  },
+  {
+    "id": "2022/june/shift-2:q30",
+    "contentSha256": "312a18f3a80aa547b7f9d293c392fbdeb60131558f2ef1faa4598eebbf8517e0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Lagging-strand polarity and sequential placement of new Okazaki fragment primers."
+  },
+  {
+    "id": "2022/june/shift-2:q31",
+    "contentSha256": "f16e686af52464dbf412ae8e9cf113c49605184cc327685d3f1a39e0a7dc8bd5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Histone ubiquitination associated with chromatin responses during DNA repair."
+  },
+  {
+    "id": "2022/june/shift-2:q32",
+    "contentSha256": "0fce3fa90ad2c7efa6d460821bdd0dbcd9c399059b3cdf6dc7dfb875f0b5601a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Minimum number of tRNAs inferred from allowable wobble-base pairing."
+  },
+  {
+    "id": "2022/june/shift-2:q33",
+    "contentSha256": "973fb665b10993d700b36ad6c85a4dc8a165081321dc4ba965d7f03f23d9f341",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes extracellular matrix-associated proteins from nuclear lamina proteins."
+  },
+  {
+    "id": "2022/june/shift-2:q34",
+    "contentSha256": "b044c49b9bd60ee5d60a87a21c47a182e62d9ac86721505eaddd98cdb6dbee42",
+    "status": "withheld"
+  },
+  {
+    "id": "2022/june/shift-2:q35",
+    "contentSha256": "7a4e8497c561fec0f48ad63c34fe3c0d6d4756f089b5749dc6a06b93ec56e7aa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes the noninfectious particle type used in prophylactic HPV vaccination."
+  },
+  {
+    "id": "2022/june/shift-2:q36",
+    "contentSha256": "a97729806fda3906a17ac93f7c505d040b36061773c7bef5d148e565e9dc213b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Cell-surface immunoglobulin idiotypes distinguish mature B-cell populations."
+  },
+  {
+    "id": "2022/june/shift-2:q37",
+    "contentSha256": "1465ba2a7de563e971a43874b489ddd6cbec8cdc401357ec0a1f1e869c64ee07",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Competence is the capacity to respond to an inductive signal."
+  },
+  {
+    "id": "2022/june/shift-2:q38",
+    "contentSha256": "3ef62007f0806b2082b045cbea87dddc6286331a3d73cce5fc4ff33354f82602",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "BMP-dependent interdigital cell death contributes to limb digit separation."
+  },
+  {
+    "id": "2022/june/shift-2:q39",
+    "contentSha256": "251770740574b6f3819e4d89a7bc049d6c59847ee6c918c487bcac70b754adfa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Early vertebrate dorsal patterning depends on extracellular BMP antagonism."
+  },
+  {
+    "id": "2022/june/shift-2:q40",
+    "contentSha256": "66d421c2cf9859f4bc45a1306ae425c386899ade3f3c27db5339b41388f541cd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-03"
+    },
+    "related": [],
+    "topicRationale": "Compensatory regeneration restores tissue by division of differentiated cells."
+  },
+  {
+    "id": "2022/june/shift-2:q41",
+    "contentSha256": "8c6e6338f5fcdd0d97210a3d4dee8b30b64a02ac0e5242bdc1605782da6ed57e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Dehydrin properties and induction during dehydration-associated plant stress."
+  },
+  {
+    "id": "2022/june/shift-2:q42",
+    "contentSha256": "60782c59db855cce9a64eaded03d411d3fcbbcc1988d2b33e1acc1fd896a197a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes a domain in plant receptors mediating root symbiotic signaling."
+  },
+  {
+    "id": "2022/june/shift-2:q43",
+    "contentSha256": "cdd419c41ed007ee971ef1683e4e3c691b5a4d9b051ff7674ccc326febf4ee28",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the inhibited electron-transfer step in chloroplast photosynthetic light reactions."
+  },
+  {
+    "id": "2022/june/shift-2:q44",
+    "contentSha256": "2956b7f62897623a62536601237f08c6deecde39e34549e66996501a2f8f4908",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Classifies gibberellin phytohormones by their diterpenoid biosynthetic origin."
+  },
+  {
+    "id": "2022/june/shift-2:q45",
+    "contentSha256": "bcf517ddd0810c5c473efcb407e1e576f9c9557ab6fe536ed5c379a3cb10b89a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies the hemoglobin subunit and amino-terminal residue glycated in HbA1c."
+  },
+  {
+    "id": "2022/june/shift-2:q46",
+    "contentSha256": "327a34907709bf0f841214addae6fd4773e1398165148d493b142d6ab607299a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Locates pericytes within the wall of blood microvessels."
+  },
+  {
+    "id": "2022/june/shift-2:q47",
+    "contentSha256": "e57c952de213ec10d9fa0cc001bb6d70714f0660066eb7376226e8ce5218dc2d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes substances involved in regulating renal sodium and water reabsorption."
+  },
+  {
+    "id": "2022/june/shift-2:q48",
+    "contentSha256": "a71942c9bd5138cdb1032c32ab32919c7caa6b76e0c101cee3f2afc83dc628d1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies the testicular cell type producing anti-Müllerian hormone during development."
+  },
+  {
+    "id": "2022/june/shift-2:q49",
+    "contentSha256": "7ecfd3dd86a71ca105d2e0e71fa446af989454c363c0ac6c56df7497c86b12d3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Connects Fragile X inheritance with premutation alleles across generations."
+  },
+  {
+    "id": "2022/june/shift-2:q50",
+    "contentSha256": "c502ab1e78309a5e57dcb13334bd4574741bb7554253e35a599c010ff92f2df9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "Uses doubled-haploid segregation to distinguish allelic codominant marker fragments."
+  },
+  {
+    "id": "2022/june/shift-2:q51",
+    "contentSha256": "8fcc2c311947f0938a0874d4b1d2a9248f1e0ad50c619de9a224a7f6c99076e7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Predicts aneuploid offspring frequency following second meiotic division nondisjunction."
+  },
+  {
+    "id": "2022/june/shift-2:q52",
+    "contentSha256": "f4c68d9bce997d9dfa4e8988a2d365445705a2b34b5f9ac2bfa6e7209a7d4d53",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Infers the number of complementation groups from pairwise mutant tests."
+  },
+  {
+    "id": "2022/june/shift-2:q53",
+    "contentSha256": "e59e645c118a4e364c61ba499b00af02b2248abc544dec347131ed44a855d934",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a community historically associated with blackbuck conservation in India."
+  },
+  {
+    "id": "2022/june/shift-2:q54",
+    "contentSha256": "24c3e30eabda2ef73c3191efd78698f733e9b88e0721a89a544b6cbf8422dfda",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes ecological processes maintaining natural savanna tree–grass coexistence."
+  },
+  {
+    "id": "2022/june/shift-2:q55",
+    "contentSha256": "f70f3fc3cde092de2a76bb2f1e38227ff687efd82c04ef00b2cb04dd7167ba57",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Connects a documented contaminant exposure with population declines in Gyps vultures."
+  },
+  {
+    "id": "2022/june/shift-2:q56",
+    "contentSha256": "04a06657a20115327f6c9a723906e4b7033e6e948e59ebc3f09ec90d04f77a47",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes an example of floral resource defense by an Indian nectar feeder."
+  },
+  {
+    "id": "2022/june/shift-2:q57",
+    "contentSha256": "47bcf33aa7f3cf0c0454130f9e085cdb3ba0cd9d1b489a9290671673df7a2883",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-2:q58",
+    "contentSha256": "ced10b58dfcf32dca623a6900f76ba113db596136fe8a8593389e551f3406ce2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Compares alpha, beta and gamma diversity and their alternative partitioning conventions."
+  },
+  {
+    "id": "2022/june/shift-2:q59",
+    "contentSha256": "7a9ee01bdc6c0851ced0c3eb5c905f4b5790b04ec3b6bb508d1e92ede70a4c3e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Characterizes ecotones as transition zones between adjacent ecological communities."
+  },
+  {
+    "id": "2022/june/shift-2:q60",
+    "contentSha256": "cb9fe59fce83ef6534cca3890038361bb23df689907ace25f1c4fd82725f364d",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-2:q61",
+    "contentSha256": "3eaee8c3bc70efc47d5ecdfe47393dd065d9559e2e4c798573007174e86bf37d",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-2:q62",
+    "contentSha256": "a218dbe876fc4e119c875538f21408ea37785e6cc292b1e95d2c47d4e869371f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Predicts a life-history allocation response to size- and age-specific predation."
+  },
+  {
+    "id": "2022/june/shift-2:q63",
+    "contentSha256": "08acf476e15310c05def757775b659307009d59862a9e2639772e9e36bcad2a8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Contrasts proximate mechanisms of social behavior with ultimate fitness consequences."
+  },
+  {
+    "id": "2022/june/shift-2:q64",
+    "contentSha256": "db06d413afe606b879e8598251502510077045c7cf1eac948aed54aef3c120a7",
+    "status": "withheld"
+  },
+  {
+    "id": "2022/june/shift-2:q65",
+    "contentSha256": "7350b93f6d713b02ab4f5bb6c59b839bf37540d7cc8b99389ccba9773d1bb685",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes proliferation-linked labeling from unrelated assay readouts."
+  },
+  {
+    "id": "2022/june/shift-2:q66",
+    "contentSha256": "5ea050eeafcd4eea8dfe85f532be2369672527c2d26cd7b74f6f18c6fdd822bf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates diagnostic sensitivity and specificity from a contingency table."
+  },
+  {
+    "id": "2022/june/shift-2:q67",
+    "contentSha256": "2a286062a412f250739a017b76f56c070f33809b1e7c4ddf7fb92566a69b9073",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets a Pearson coefficient approaching a perfect negative linear relationship."
+  },
+  {
+    "id": "2022/june/shift-2:q68",
+    "contentSha256": "d4a50b7295e788c5dae5a660f5fb342efce3e421e26c164599b7e654a412ba02",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Standardizes a height measurement using a normal-distribution z-score."
+  },
+  {
+    "id": "2022/june/shift-2:q69",
+    "contentSha256": "cb4270d615f8ac367c57c005f2a14fad1d83785428b564d432b9abca39f9d704",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Explains the fluorescence Stokes shift using nonradiative energy loss."
+  },
+  {
+    "id": "2022/june/shift-2:q70",
+    "contentSha256": "5c8096a8a8aabe3129ac2a0f942e5e9cb88839682e3270d64fed23256e02e550",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Converts optical absorbance into percentage transmission using the logarithmic definition."
+  },
+  {
+    "id": "2022/june/shift-2:q71",
+    "contentSha256": "069824d32be2aefc0692c2130c00fac77e69c0b03d997c0edcda77b2f29377d5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "Relates membrane-coupled ATP synthesis to an electrochemical proton gradient."
+  },
+  {
+    "id": "2022/june/shift-2:q72",
+    "contentSha256": "36e13a6f80710caac22fca5165be3d857d3db221a00a13c85736fc3d247f86c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Assigns conformational regions on a Ramachandran plot using backbone torsion angles."
+  },
+  {
+    "id": "2022/june/shift-2:q73",
+    "contentSha256": "81422cb3af8a00c3d9acaf2d5d15f46ee8520d91f3f5ebb77166d19e99e157f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Calculates Michaelis–Menten velocity with a competitive inhibitor."
+  },
+  {
+    "id": "2022/june/shift-2:q74",
+    "contentSha256": "217c2de34978c3debb054aab925b0ab4b595a819f39d04cc1cc18dbaae191faa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-04"
+    },
+    "related": [],
+    "topicRationale": "Identifies the coupled chemical transformation that favors phosphoryl transfer by pyruvate kinase."
+  },
+  {
+    "id": "2022/june/shift-2:q75",
+    "contentSha256": "3ca74ee569a6b71d10ee3d80fcfb236fc2b90137390aa3d12b31d3c2c2a4b0d4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-a",
+      "subsectionId": "u01-a-02"
+    },
+    "related": [],
+    "topicRationale": "Uses molecular symmetry and stereochemistry to distinguish optically active structures."
+  },
+  {
+    "id": "2022/june/shift-2:q76",
+    "contentSha256": "50708d8109b0acb46e8041424b626110764b85f81ad24bcb80b74126d0277ff9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Matches microfilament turnover regulators with their effects on actin dynamics."
+  },
+  {
+    "id": "2022/june/shift-2:q77",
+    "contentSha256": "b3a4ce54e8bec834cf287976c87d57f44f575913d3634e2d91cb8ebcb948d669",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Orders cargo selection, coat assembly, vesicle formation and clathrin uncoating."
+  }
+]

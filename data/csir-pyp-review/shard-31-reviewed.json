@@ -1,0 +1,581 @@
+[
+  {
+    "id": "2021/june/shift-2:q31",
+    "contentSha256": "73b7fbcfa6cb7f922529caa32b541da3916f9811d14a835a8805b4aa70165e21",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Asymmetric stem-cell division preserves a stem-cell daughter."
+  },
+  {
+    "id": "2021/june/shift-2:q32",
+    "contentSha256": "dec68ed11724d613bca47fa421a247aba4452c82e18e30d93390de53f75b4625",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-02"
+    },
+    "related": [],
+    "topicRationale": "Fructose bisphosphate signaling activates glycolytic PFK-1."
+  },
+  {
+    "id": "2021/june/shift-2:q33",
+    "contentSha256": "77b9f0b7554bd089ae26415c4137ee4cf40c2fcf6bf690a679151eda850e534c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Linked insert copies segregate together as one Mendelian locus."
+  },
+  {
+    "id": "2021/june/shift-2:q34",
+    "contentSha256": "adf678ece0fe1df9f3f4089ab2891e447063441af93834a527e2f9313e3bad2b",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q35",
+    "contentSha256": "578b4e961abf9186cf7343cac736d29c8c6628164657f6986667a17d4a856c25",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Heritability partitions phenotypic variance attributable to genetic differences."
+  },
+  {
+    "id": "2021/june/shift-2:q36",
+    "contentSha256": "83a1e2a441dc0dee0e7cabc8bde8cc7071298ef73b83bd761116c6dbf3c647b0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-01"
+    },
+    "related": [],
+    "topicRationale": "Pancreatic lipase produces fatty acids and 2-monoacylglycerol."
+  },
+  {
+    "id": "2021/june/shift-2:q37",
+    "contentSha256": "3210ec25703cc97978455f7fd7f45dc6d865468f507fb51f5f7556ea905b389a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Basic localization signals direct nuclear import."
+  },
+  {
+    "id": "2021/june/shift-2:q38",
+    "contentSha256": "e547671da1f64013224a99d23653e9e7d1fdd0f05600323cf3080f6ac8f66037",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Inversion breakpoints can disrupt essential genes."
+  },
+  {
+    "id": "2021/june/shift-2:q39",
+    "contentSha256": "089315c76111e51ebf8d92ca3b5a0ef26dcb1e72ff27ede8a96869649cb8ed74",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Illumination decreases glutamate release by rod photoreceptors."
+  },
+  {
+    "id": "2021/june/shift-2:q40",
+    "contentSha256": "8ac2ee903a3a9f620df1eb6e7ab1bddd7135ceca2d37c26f9c9cafad6488d3fb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes topoisomerase strand breaks and replication-polymerase roles."
+  },
+  {
+    "id": "2021/june/shift-2:q41",
+    "contentSha256": "0c18435f22f5be41b1b1044da7d319b10d40b652ceed3eeb44639ad4b9858b07",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Fast axonal transport supplies distal motor terminals."
+  },
+  {
+    "id": "2021/june/shift-2:q42",
+    "contentSha256": "6a22fed18d2de2c09080dbd717284ec2dc22044227c53351a7b9d978303ea72e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Compares sensitivity of antigen-antibody agglutination assay formats."
+  },
+  {
+    "id": "2021/june/shift-2:q43",
+    "contentSha256": "964f42f88bb34bac90c184ac5f2c85f7b9a743248880a11e4f411d887bc341c2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-e",
+      "subsectionId": "u02-e-02"
+    },
+    "related": [],
+    "topicRationale": "The heat-shock response is mediated by sigma 32."
+  },
+  {
+    "id": "2021/june/shift-2:q44",
+    "contentSha256": "14000b2e54a7ea0c5e766e95c8ce1dd36fd5609473afc2ffd80436d9e785b991",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes protein salting-in from salting-out."
+  },
+  {
+    "id": "2021/june/shift-2:q45",
+    "contentSha256": "8d33335886d725c4705f1df3670e8935253442110b167267284f55c6c3386549",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "Nitric oxide stimulates guanylyl cyclase and raises cGMP."
+  },
+  {
+    "id": "2021/june/shift-2:q46",
+    "contentSha256": "bc62b5b0df27e23a99baecba9028b29c2538de2977429fa9183393cf66194dae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Reproductive division of labor defines eusociality."
+  },
+  {
+    "id": "2021/june/shift-2:q47",
+    "contentSha256": "3bd6acd0b63b77644376e688fc9b406163256a80bebbb177387dbc95990331f2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Classifies fall armyworm within Lepidoptera."
+  },
+  {
+    "id": "2021/june/shift-2:q48",
+    "contentSha256": "488d17b3292ba1c22f0564f53d2eb73a38ec54c04450a3e294f1181243677f0c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Red and brown algal plastids encode both Rubisco subunits."
+  },
+  {
+    "id": "2021/june/shift-2:q49",
+    "contentSha256": "cfbc7ed2b8658ac46a4ce641a07c7055c65952efce31c345b3742bc6f55d969f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-02"
+    },
+    "related": [],
+    "topicRationale": "The ocean stores large quantities of inorganic carbon."
+  },
+  {
+    "id": "2021/june/shift-2:q50",
+    "contentSha256": "723e14ca840753e51a9a9b33f57fe1ab52f67159e37132bac1e718134af14c4e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Island richness equilibrium balances colonization and extinction."
+  },
+  {
+    "id": "2021/june/shift-2:q51",
+    "contentSha256": "a411afa7eb324afd0315390c10bdbf0512f7fcbc4c0526665e86a6a6ed657da7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-03"
+    },
+    "related": [],
+    "topicRationale": "Microtubules position the perinuclear Golgi apparatus."
+  },
+  {
+    "id": "2021/june/shift-2:q52",
+    "contentSha256": "a57a4d7ea8bca451a9a4fa19cce35b2726a0b799aadb16fe3e01c99f11f1410b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Sucrose phosphate synthase forms the transport-sugar precursor."
+  },
+  {
+    "id": "2021/june/shift-2:q53",
+    "contentSha256": "dbd7c0babcdbbfd9ecd716d6925aa385313f9c19ea1e3c87b50e53fc9ad15ed0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Point-scanning confocal instruments use a point detector."
+  },
+  {
+    "id": "2021/june/shift-2:q54",
+    "contentSha256": "f0e65da5237a733c70f75aafbd2c741683a6d1fb61fe5a16397d27b02effca91",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Myristica swamps exemplify geographically distinctive wetland biodiversity."
+  },
+  {
+    "id": "2021/june/shift-2:q55",
+    "contentSha256": "5c1f7b238bfd241786b051774f7427da0b62bbb6806545f703d0a07eb3d50773",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "PLETHORA factors delimit developmental zones in roots."
+  },
+  {
+    "id": "2021/june/shift-2:q56",
+    "contentSha256": "0d3a7c1f2582cf530c1a43993584ce7c0c0508852602bffb74a6393be963e7c1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Myrosinase hydrolyzes glucosinolates in the mustard-oil system."
+  },
+  {
+    "id": "2021/june/shift-2:q57",
+    "contentSha256": "d70bcbd8f0ae60936a148141d513bf86ddb34c55e82b5f52f5cd8e9814245d9b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-03"
+    },
+    "related": [],
+    "topicRationale": "Site-specific recombination can rearrange DNA between chromosomes."
+  },
+  {
+    "id": "2021/june/shift-2:q58",
+    "contentSha256": "9b37f4c3496ef197946ba1a4239ba0ad824218d8ed5072686e0ed7d3177ae1af",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-b",
+      "subsectionId": "u13-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes inactivated-virus vaccination from other platforms."
+  },
+  {
+    "id": "2021/june/shift-2:q59",
+    "contentSha256": "4ca31fa64882f205ba523d281da578bcaa9ff3cb9829c3bef34bbf6e679ed079",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Embryonic stem cells derive from the blastocyst inner cell mass."
+  },
+  {
+    "id": "2021/june/shift-2:q60",
+    "contentSha256": "903e95654ffdfab675715681679695ac04da9d54a506940579ab2fbb08ca2fbe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-01"
+    },
+    "related": [],
+    "topicRationale": "Root ammonium uptake depends on distinct transporter expression domains."
+  },
+  {
+    "id": "2021/june/shift-2:q61",
+    "contentSha256": "9c9fa156982b9bf2ef9b0e4d5bb2688bf63aa175e57862b281036076cbc8c60b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Beer–Lambert coefficient units follow concentration and optical path length."
+  },
+  {
+    "id": "2021/june/shift-2:q62",
+    "contentSha256": "b2ae54d6db946ca683f68ca61e8746c1ed0b79cb1b5b437175d51548729d9138",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Territorial defense distinguishes a territory from a home range."
+  },
+  {
+    "id": "2021/june/shift-2:q63",
+    "contentSha256": "ce852ef5bc479ed3747036d56bb8158277e66cc369377017f1de7bcf9a735da5",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q64",
+    "contentSha256": "df6e21f79c63edc1c29ff5f06f32205fd37ecb699dc5d8c72b7437417f4e6a9b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-g",
+      "subsectionId": "u14-g-01"
+    },
+    "related": [],
+    "topicRationale": "EEG electrode positions follow standardized scalp-label conventions."
+  },
+  {
+    "id": "2021/june/shift-2:q65",
+    "contentSha256": "bb025318827f83366403be7e8fd10c0dc3ba04b30e52f07d009bfc92bcaa28d6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Peptide net charge follows titratable groups and their pKa values."
+  },
+  {
+    "id": "2021/june/shift-2:q66",
+    "contentSha256": "8d1e8386484b68730c67586840f0a9b2675524e0fe6c9dc70d2b1b78b071ff00",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Retinoic acid can proximalize regenerating limb positional identity."
+  },
+  {
+    "id": "2021/june/shift-2:q67",
+    "contentSha256": "c881a8b6d4e8c85a8a76e04c4f7c5a95be36b2f132dfc26751d38883b6150ff3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Western blotting detects protein rather than DNA."
+  },
+  {
+    "id": "2021/june/shift-2:q68",
+    "contentSha256": "da91a936e819acca9639da2a409cb5ee42eb355a08ef3b42b79ee548500e92d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "SINEs are nonautonomous retrotransposons."
+  },
+  {
+    "id": "2021/june/shift-2:q69",
+    "contentSha256": "0eebdd4283601b2525ba48ebd7947bfe8cd34dfe4a6e9bf07606741f5fbbd82c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Convergence produces analogous rather than homologous structures."
+  },
+  {
+    "id": "2021/june/shift-2:q71",
+    "contentSha256": "ff4440c01d94265477242a945d7d9d4596851e599070741b2b96de0ad0e53908",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-01"
+    },
+    "related": [],
+    "topicRationale": "Macrophage turnover of erythrocytes recycles hemoglobin breakdown products."
+  },
+  {
+    "id": "2021/june/shift-2:q72",
+    "contentSha256": "24e91ab0cd19af7d468817745e61a604df61bcdd522990bac44e193d971118f7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-02"
+    },
+    "related": [],
+    "topicRationale": "Nervous systems range from diffuse nets to central and peripheral structures."
+  },
+  {
+    "id": "2021/june/shift-2:q73",
+    "contentSha256": "7d8a0df9de9abfd266ea61886d7c34feba7bfcafa749def30520a548463fb335",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Aminoacyl-tRNA synthetase specificity follows recognition determinants."
+  },
+  {
+    "id": "2021/june/shift-2:q74",
+    "contentSha256": "d4bb732755cfe02a5402536c75dea2ca5bfb22765bee0264d1b54fcd9d1e58c5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Life-history trade-offs relate high maternal investment to lower fecundity."
+  },
+  {
+    "id": "2021/june/shift-2:q75",
+    "contentSha256": "429ae7313ac9dc6f4077bb8b827b7cf48c68201207ccaaa15fb059351c903b19",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Optimal diet choice compares prey profitability with average intake rate."
+  },
+  {
+    "id": "2021/june/shift-2:q77",
+    "contentSha256": "70ed2147841ff055074e53e4bd7efa1c4dd344851bfcc05434ede91a24544a1b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Peptide pI is bracketed by pKa values surrounding the neutral species."
+  },
+  {
+    "id": "2021/june/shift-2:q78",
+    "contentSha256": "87865750dbf99fab6b3751e5941a80bf5c343072b1ed665f2fe9ad9430e538a6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Foundational contributions distinguish evolution, ethology and sociobiology."
+  },
+  {
+    "id": "2021/june/shift-2:q79",
+    "contentSha256": "a88d18ab85b7db7a7305428e5c826c5eb267186dc6ff5fd2a3f8d5c6ab9906c2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Infers heterotrimeric G-protein function from defining signaling features."
+  },
+  {
+    "id": "2021/june/shift-2:q80",
+    "contentSha256": "e34dba9d150e18b7aff49c2067adb1cf1ac367333d855a110688cf9ec4b62656",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q81",
+    "contentSha256": "ec65704ace491ba08116098be7c498c1944e463d5e1c641f4a031c7e841b9aa1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Inductive signals influence neighboring cell fate in pattern formation."
+  },
+  {
+    "id": "2021/june/shift-2:q82",
+    "contentSha256": "668b14b86d8aeea04745a3e3760ee40048c31d39a012e2a929c8bedb9659fa72",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Steric exclusion limits permitted backbone torsion-angle combinations."
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "2023/december/shift-2:q127",
+    "contentSha256": "6e475f0e0bc748b5a6997fbf4ec6e0a15a611782092c12bbc02602e2d9541480",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Gamete formation and fertilization terms are matched to their roles."
+  },
+  {
+    "id": "2023/december/shift-2:q128",
+    "contentSha256": "3c90146a7191b0b19efaf5ba2748feda4e22a492bda3b0f9a8f321ae144bbf84",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Local plant defense signaling is distinguished from other stress responses."
+  },
+  {
+    "id": "2023/december/shift-2:q129",
+    "contentSha256": "0fc1a101b634c733308c3eea7736fc4d9f2fcfadcde1e916db6c9951aea9464b",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q130",
+    "contentSha256": "ec50954266a6e7c9bb0b79b2d4b5208378bb01a4adac71d956f04ccad91a6467",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-01"
+    },
+    "related": [],
+    "topicRationale": "DNA topology explains changes in torsion and supercoiling."
+  },
+  {
+    "id": "2023/december/shift-2:q131",
+    "contentSha256": "11ef5de3a977ea0223bf63bcddb8e8a5ab73cf80d0d022eee916774e96047947",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "Extracellular antigens can enter a cross-presentation pathway for cytotoxic T cells."
+  },
+  {
+    "id": "2023/december/shift-2:q132",
+    "contentSha256": "398fec73cc428087ebdc69b110b69376e678478764613dad4c3f7963dc9d62f6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Rod phototransduction links light absorption to changes in membrane current."
+  },
+  {
+    "id": "2023/december/shift-2:q133",
+    "contentSha256": "4c9ecf8dcfcb4ac3e32664c029e1c0f3b62c7e8d85a8e15c328996328cf880a0",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q134",
+    "contentSha256": "a76a6ea186c27d429920d3eadbdb9d8c9d0710a28c508b911afd92233b6cd999",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Histone-associated DNA packaging explains chromatin appearance under microscopy."
+  },
+  {
+    "id": "2023/december/shift-2:q135",
+    "contentSha256": "fb7b511618cf008d5e16e3ac23de3ef14dd457faad0e19c6616a301bc4dea58a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Gibberellin occurrence and developmental effects are compared."
+  },
+  {
+    "id": "2023/december/shift-2:q136",
+    "contentSha256": "42e75574dd6275f9bf0da01cba00a8f0501a8d71a50310de5ccf708190217a87",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Intracellular motors move cargo between a neuron soma and its axon terminal."
+  },
+  {
+    "id": "2023/december/shift-2:q137",
+    "contentSha256": "21578e9a4a41a683b957accad5d2f5f3d2dacadd64759809dc2aa4071082a0e5",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-2:q138",
+    "contentSha256": "0474190afbd84a4f1cdb13591ade13fbdce7134a5fd1893f2602503c6603d1f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "DNA glycosylases initiate base excision repair."
+  },
+  {
+    "id": "2023/december/shift-2:q139",
+    "contentSha256": "4a2c6ddd721dacd1ca062a08c7da2d5a6a9583f7f3240600e8d77e22e5cc49dc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Arthropod classes are distinguished by their anatomical characteristics."
+  },
+  {
+    "id": "2023/december/shift-2:q140",
+    "contentSha256": "6cfc6ca16480fa1d5184e4e6e2e4c538ae92abcf2a9f5d89b5c461e8d68d2e61",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Crop domestication centers are related to cultivated plant origins."
+  },
+  {
+    "id": "2023/december/shift-2:q141",
+    "contentSha256": "c8255a0d7e38f2a085845ce2e6097d373fad69e9d3fa1c47ee8ba470f8a0fe2d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Derived pollen characters distinguish flowering-plant lineages."
+  },
+  {
+    "id": "2023/december/shift-2:q142",
+    "contentSha256": "2db51223ab3e07c9ac33db98fecb02490443fc0b2f9c27e353a52099bfbc50de",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Behavioral biology concepts are paired with their functional descriptions."
+  },
+  {
+    "id": "2023/december/shift-2:q143",
+    "contentSha256": "04419f048370149895e52b340c2c797b1a21a0833273492d074b872486f26ac3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Grass embryonic tissues are distinguished by structure and function."
+  },
+  {
+    "id": "2023/december/shift-2:q144",
+    "contentSha256": "f1ec97dcb860dd3d9eb002a6950bda535974ec3639c372603d2303685ee6d394",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Millet common names are matched to their taxonomic identities."
+  },
+  {
+    "id": "2023/december/shift-2:q145",
+    "contentSha256": "b8ee769d51b02ceced11240c57a92a7095b207d8a8366998cadc36a50264d088",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Structural segments of the nephron are linked to renal function."
+  },
+  {
+    "id": "2022/june/shift-1:q21",
+    "contentSha256": "b57d68d66f8c9bd3015a1e329550486171ce5af8e91796a71e2ae3077322c7a7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Neurotransmitters are differentiated by precursor pathways."
+  },
+  {
+    "id": "2022/june/shift-1:q22",
+    "contentSha256": "e5dd235d2aad43cfbbf357de85ec5b0e8983b246de73c6de1645f40ccb52046c",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-1:q23",
+    "contentSha256": "7b97e59512d3743ead417211764b7519a34fff07a8eebe1867da0ea8d6b54be5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Bacterial replisome organization and origin elements are compared."
+  },
+  {
+    "id": "2022/june/shift-1:q24",
+    "contentSha256": "937b1856a8f30801f75a23afe286d9f3827a1d0df691d3e336361a3e0c343649",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-01"
+    },
+    "related": [],
+    "topicRationale": "Absorbed sugars leave intestinal epithelium across its basolateral surface."
+  },
+  {
+    "id": "2022/june/shift-1:q25",
+    "contentSha256": "00a914c987e30813a493565d554ad63c24b2671bb545fbd68ded9d89e95ab582",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Vertebrate groups and associated flora are evaluated for fossil-era coexistence."
+  },
+  {
+    "id": "2022/june/shift-1:q26",
+    "contentSha256": "f5a97f7183970c97191b7aaf9d3266a3fa4e8a160fb0f3d3d1306ab173e10ae6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Homeotic gene loss changes floral organ identity and meristem determinacy."
+  },
+  {
+    "id": "2022/june/shift-1:q27",
+    "contentSha256": "dd3aef4ec9a3aa93e48b76259a775296d64995b1957dcf310b741083651a3f70",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-1:q28",
+    "contentSha256": "f2408552cd9cdfd1f462af1b69a0c6984feb6a811f66a69bd8ded7b944a9db26",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "CD molecules are matched to immune recognition or antigen display roles."
+  },
+  {
+    "id": "2022/june/shift-1:q29",
+    "contentSha256": "4be722ca4a59d0c99118e6cd239811a7fc4513bb624225e4e458464bcdec1f5e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-c",
+      "subsectionId": "u13-c-01"
+    },
+    "related": [],
+    "topicRationale": "Cultured mammalian cells are distinguished experimentally by proliferative status."
+  },
+  {
+    "id": "2022/june/shift-1:q30",
+    "contentSha256": "b9aac118fac8a33d081c1a9d8ee1637e0f732de854524bdde4fcfb1853ae4835",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-1:q31",
+    "contentSha256": "0b76cbabf8d36a8c8d2d07441c502d372d107b1e69fb3bcd11258a9c3b34e8d9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-02"
+    },
+    "related": [],
+    "topicRationale": "The regulation of phosphofructokinase links enzyme activity to glycolytic flux."
+  },
+  {
+    "id": "2022/june/shift-1:q32",
+    "contentSha256": "025fb2a6ccd8b9b2655f8598db045c4335d3d9a5e67ca61830b901d1bda8cc7e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "Antimycin A is assigned to its inhibited respiratory-chain complex."
+  },
+  {
+    "id": "2022/june/shift-1:q33",
+    "contentSha256": "012168608a432a118c0cd9e94a18388f57306860c894be80b7ab684508a07b36",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Histone variants contribute to eukaryotic chromatin diversity."
+  },
+  {
+    "id": "2022/june/shift-1:q34",
+    "contentSha256": "f5eeefff9af5eea15708597c7b26d0c7db48cc69c159ff5ffc632a9f4e01ffd7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Egg activation is tested for its calcium signaling during fertilization."
+  },
+  {
+    "id": "2022/june/shift-1:q35",
+    "contentSha256": "57b71335f682fed1747590a95cb34a386902b568c535b9588dec7988486b90e8",
+    "status": "withheld"
+  },
+  {
+    "id": "2022/june/shift-1:q36",
+    "contentSha256": "0972d12e9959cf93495eb22a2363a712c5ccef5089903cf27ed55c3d147000d7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Crossover interference controls whether recombination distances behave additively."
+  },
+  {
+    "id": "2022/june/shift-1:q37",
+    "contentSha256": "b6fb781e3d7afc80fa2bcde1642064f297674a81e202d8c481c5ace1d55be80a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Autopolyploidy involves duplication of chromosome sets within one species."
+  },
+  {
+    "id": "2022/june/shift-1:q38",
+    "contentSha256": "ef56cb7efc2873421a3dc0005237a512ba3596ba7ee960866f26c50cb2d2f998",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-g",
+      "subsectionId": "u07-g-01"
+    },
+    "related": [],
+    "topicRationale": "Heat acclimatization alters sweating and electrolyte conservation."
+  },
+  {
+    "id": "2022/june/shift-1:q39",
+    "contentSha256": "f22d0450eebe7569720f282a7299fa6c54de0632a6a50afd49fdb485cf1c9593",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "Metaphase chromosome condensation makes individual chromosomes visible."
+  },
+  {
+    "id": "2022/june/shift-1:q40",
+    "contentSha256": "9155abe0e70ac0fc9dd0632054c3d1c4e88a582b30564010460e73cfdd49c2cb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Invasive species are evaluated for traits that facilitate establishment."
+  },
+  {
+    "id": "2022/june/shift-1:q41",
+    "contentSha256": "d77a650393f910cdc80ac027ffaea0baf7967899143a4cf4c6f5cf1f5c68dff2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Major plant characters are ordered along the history of land plant evolution."
+  },
+  {
+    "id": "2022/june/shift-1:q42",
+    "contentSha256": "bb16f4f9094b4b9ad565ebb160613401fdc855f7a4ebdbdba0682ab116e68e21",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-1:q43",
+    "contentSha256": "dffe63b9bd29d962a6e29160c361a9c349d949a75d5a2da7b2521e726a55362d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "The 50th percentile is the median of ordered observations."
+  },
+  {
+    "id": "2022/june/shift-1:q44",
+    "contentSha256": "efd21130d2f2ff7af4a7cefc6b247e1a422569cbe0c75f3dbe7b28b25f69d930",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Indian vegetation distribution is classified by prevalent forest type."
+  },
+  {
+    "id": "2022/june/shift-1:q45",
+    "contentSha256": "69a94cf640326cb1f446d4b529d87542c0fbb8d1a5cfc776958fa2ef3c958fef",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Conservation status and natural range identify the mammal species."
+  },
+  {
+    "id": "2022/june/shift-1:q46",
+    "contentSha256": "8c7728c908dede47327a5c4362a920d292b97828eab8233f30782e63364c3fcb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Hydrogen–deuterium exchange and proton NMR reveal structural differences in biomolecules."
+  },
+  {
+    "id": "2022/june/shift-1:q47",
+    "contentSha256": "022ff9cbdff2e228ead2fc327a56e31f037f2e03e740cbe19b095166ef5566b1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Synthetases identify cognate tRNAs through recognition determinants."
+  },
+  {
+    "id": "2022/june/shift-1:q48",
+    "contentSha256": "b190a7104e1a6463f3eb503a83d100d4ad10b6218ed16a0ad80800ce118afd89",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Species richness counts the distinct species recorded within an area."
+  },
+  {
+    "id": "2022/june/shift-1:q49",
+    "contentSha256": "7d7ae36e5c0d1d1d8c15eba58da50ecf2b498d2576484e3b4dfbd4ca09126fe0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Indian biome occurrence is compared across vegetation types."
+  },
+  {
+    "id": "2022/june/shift-1:q50",
+    "contentSha256": "04b334bde17b62b6356c517265e6adc162f6622a400391141899b337b73f965d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Reproductive isolation is evaluated as a criterion across organisms with different modes of reproduction."
+  },
+  {
+    "id": "2022/june/shift-1:q51",
+    "contentSha256": "f04d63970e5ac726d71a431baa9368e5bbd418172c66f27ee1464a907188a488",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Salicylate catabolism yields a defined intermediate in aromatic metabolism."
+  }
+]

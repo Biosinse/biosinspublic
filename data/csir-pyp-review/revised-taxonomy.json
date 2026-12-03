@@ -1,0 +1,1474 @@
+{
+  "syllabus": "https://www.csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20260121115025355Merged_Syllabus_CSIR-DBT_21Jan2026.pdf",
+  "revision": "2026-01-21",
+  "pdfSha256": "9b5f9e6cc25e4dc4e09ce48d21411112da517584675707d4e49936b61acae090",
+  "note": "Section letters follow official CSIR labels. Subsection IDs and study buckets are BioSins subdivisions, not official CSIR numbering.",
+  "units": [
+    {
+      "id": "u01",
+      "label": "Structure and Function of Biomolecules",
+      "sections": [
+        {
+          "id": "u01-a",
+          "label": "Atoms and chemical bonds",
+          "subsections": [
+            {
+              "id": "u01-a-01",
+              "label": "Atomic structure"
+            },
+            {
+              "id": "u01-a-02",
+              "label": "Chemical bonds"
+            }
+          ]
+        },
+        {
+          "id": "u01-b",
+          "label": "Biomolecules: composition, structure and function",
+          "subsections": [
+            {
+              "id": "u01-b-01",
+              "label": "Carbohydrates"
+            },
+            {
+              "id": "u01-b-02",
+              "label": "Lipids"
+            },
+            {
+              "id": "u01-b-03",
+              "label": "Proteins"
+            },
+            {
+              "id": "u01-b-04",
+              "label": "Nucleic acids"
+            },
+            {
+              "id": "u01-b-05",
+              "label": "Vitamins"
+            }
+          ]
+        },
+        {
+          "id": "u01-c",
+          "label": "Stabilizing interactions",
+          "subsections": [
+            {
+              "id": "u01-c-01",
+              "label": "Hydrogen bonding"
+            },
+            {
+              "id": "u01-c-02",
+              "label": "Hydrophobic interactions"
+            },
+            {
+              "id": "u01-c-03",
+              "label": "Electrostatic and van der Waals interactions"
+            }
+          ]
+        },
+        {
+          "id": "u01-d",
+          "label": "Biophysical chemistry",
+          "subsections": [
+            {
+              "id": "u01-d-01",
+              "label": "pH and buffers"
+            },
+            {
+              "id": "u01-d-02",
+              "label": "Kinetics and thermodynamics"
+            },
+            {
+              "id": "u01-d-03",
+              "label": "Colligative properties"
+            }
+          ]
+        },
+        {
+          "id": "u01-e",
+          "label": "Bioenergetics",
+          "subsections": [
+            {
+              "id": "u01-e-01",
+              "label": "Bioenergetics"
+            },
+            {
+              "id": "u01-e-02",
+              "label": "Glycolysis"
+            },
+            {
+              "id": "u01-e-03",
+              "label": "Oxidative phosphorylation"
+            },
+            {
+              "id": "u01-e-04",
+              "label": "Group transfer and coupled reactions"
+            }
+          ]
+        },
+        {
+          "id": "u01-f",
+          "label": "Enzymes and catalysis",
+          "subsections": [
+            {
+              "id": "u01-f-01",
+              "label": "Catalysis and mechanisms"
+            },
+            {
+              "id": "u01-f-02",
+              "label": "Enzyme kinetics"
+            },
+            {
+              "id": "u01-f-03",
+              "label": "Enzyme regulation and isozymes"
+            }
+          ]
+        },
+        {
+          "id": "u01-g",
+          "label": "Protein conformation",
+          "subsections": [
+            {
+              "id": "u01-g-01",
+              "label": "Ramachandran plot"
+            },
+            {
+              "id": "u01-g-02",
+              "label": "Secondary structure"
+            },
+            {
+              "id": "u01-g-03",
+              "label": "Domains, motifs and folds"
+            }
+          ]
+        },
+        {
+          "id": "u01-h",
+          "label": "Nucleic-acid conformation",
+          "subsections": [
+            {
+              "id": "u01-h-01",
+              "label": "A-, B- and Z-DNA"
+            },
+            {
+              "id": "u01-h-02",
+              "label": "RNA conformation"
+            }
+          ]
+        },
+        {
+          "id": "u01-i",
+          "label": "Protein and nucleic-acid stability",
+          "subsections": [
+            {
+              "id": "u01-i-01",
+              "label": "Protein stability"
+            },
+            {
+              "id": "u01-i-02",
+              "label": "Nucleic-acid stability"
+            }
+          ]
+        },
+        {
+          "id": "u01-j",
+          "label": "Biomolecule metabolism",
+          "subsections": [
+            {
+              "id": "u01-j-01",
+              "label": "Carbohydrate metabolism"
+            },
+            {
+              "id": "u01-j-02",
+              "label": "Lipid metabolism"
+            },
+            {
+              "id": "u01-j-03",
+              "label": "Amino-acid metabolism"
+            },
+            {
+              "id": "u01-j-04",
+              "label": "Nucleotide metabolism"
+            },
+            {
+              "id": "u01-j-05",
+              "label": "Vitamin metabolism"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "label": "Cellular Organization",
+      "sections": [
+        {
+          "id": "u02-a",
+          "label": "Cell wall and cell membrane: structure and function",
+          "subsections": [
+            {
+              "id": "u02-a-01",
+              "label": "Cell walls"
+            },
+            {
+              "id": "u02-a-02",
+              "label": "Membrane architecture"
+            },
+            {
+              "id": "u02-a-03",
+              "label": "Passive transport and osmosis"
+            },
+            {
+              "id": "u02-a-04",
+              "label": "Channels, pumps and active transport"
+            },
+            {
+              "id": "u02-a-05",
+              "label": "Sorting and intracellular transport"
+            },
+            {
+              "id": "u02-a-06",
+              "label": "Electrical properties"
+            }
+          ]
+        },
+        {
+          "id": "u02-b",
+          "label": "Structural organization and function of intracellular organelles",
+          "subsections": [
+            {
+              "id": "u02-b-01",
+              "label": "Nucleus"
+            },
+            {
+              "id": "u02-b-02",
+              "label": "Mitochondria"
+            },
+            {
+              "id": "u02-b-03",
+              "label": "Golgi and endoplasmic reticulum"
+            },
+            {
+              "id": "u02-b-04",
+              "label": "Lysosomes and peroxisomes"
+            },
+            {
+              "id": "u02-b-05",
+              "label": "Plastids and vacuoles"
+            },
+            {
+              "id": "u02-b-06",
+              "label": "Cytoskeleton and motility"
+            }
+          ]
+        },
+        {
+          "id": "u02-c",
+          "label": "Organization of genes and chromosomes",
+          "subsections": [
+            {
+              "id": "u02-c-01",
+              "label": "Operons and gene organization"
+            },
+            {
+              "id": "u02-c-02",
+              "label": "Chromatin and chromosomes"
+            },
+            {
+              "id": "u02-c-03",
+              "label": "Repetitive DNA and gene families"
+            },
+            {
+              "id": "u02-c-04",
+              "label": "Transposons"
+            }
+          ]
+        },
+        {
+          "id": "u02-d",
+          "label": "Cell division and cell cycle",
+          "subsections": [
+            {
+              "id": "u02-d-01",
+              "label": "Mitosis and meiosis"
+            },
+            {
+              "id": "u02-d-02",
+              "label": "Cell cycle and control"
+            },
+            {
+              "id": "u02-d-03",
+              "label": "Cell death and autophagy"
+            }
+          ]
+        },
+        {
+          "id": "u02-e",
+          "label": "Microbial Physiology",
+          "subsections": [
+            {
+              "id": "u02-e-01",
+              "label": "Growth and division"
+            },
+            {
+              "id": "u02-e-02",
+              "label": "Stress responses"
+            },
+            {
+              "id": "u02-e-03",
+              "label": "Antimicrobial resistance concepts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03",
+      "label": "Fundamental Processes",
+      "sections": [
+        {
+          "id": "u03-a",
+          "label": "DNA replication, repair and recombination",
+          "subsections": [
+            {
+              "id": "u03-a-01",
+              "label": "DNA replication"
+            },
+            {
+              "id": "u03-a-02",
+              "label": "DNA repair"
+            },
+            {
+              "id": "u03-a-03",
+              "label": "Recombination"
+            }
+          ]
+        },
+        {
+          "id": "u03-b",
+          "label": "RNA synthesis, processing and regulation",
+          "subsections": [
+            {
+              "id": "u03-b-01",
+              "label": "Transcription"
+            },
+            {
+              "id": "u03-b-02",
+              "label": "RNA processing"
+            },
+            {
+              "id": "u03-b-03",
+              "label": "Noncoding RNA and RNA functions"
+            },
+            {
+              "id": "u03-b-04",
+              "label": "RNA transport"
+            }
+          ]
+        },
+        {
+          "id": "u03-c",
+          "label": "Protein synthesis, processing and degradation",
+          "subsections": [
+            {
+              "id": "u03-c-01",
+              "label": "Translation"
+            },
+            {
+              "id": "u03-c-02",
+              "label": "Protein modification and trafficking"
+            },
+            {
+              "id": "u03-c-03",
+              "label": "Protein degradation"
+            }
+          ]
+        },
+        {
+          "id": "u03-d",
+          "label": "Control of gene expression at transcription and translation level",
+          "subsections": [
+            {
+              "id": "u03-d-01",
+              "label": "Gene expression regulation"
+            },
+            {
+              "id": "u03-d-02",
+              "label": "Chromatin and epigenetics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "label": "Cell Communication and Cell Signaling",
+      "sections": [
+        {
+          "id": "u04-a",
+          "label": "Cell signaling",
+          "subsections": [
+            {
+              "id": "u04-a-01",
+              "label": "Receptors and signaling pathways"
+            },
+            {
+              "id": "u04-a-02",
+              "label": "Second messengers"
+            },
+            {
+              "id": "u04-a-03",
+              "label": "Signal integration"
+            }
+          ]
+        },
+        {
+          "id": "u04-b",
+          "label": "Cellular communication",
+          "subsections": [
+            {
+              "id": "u04-b-01",
+              "label": "Cell adhesion and junctions"
+            },
+            {
+              "id": "u04-b-02",
+              "label": "Cell communication and extracellular matrix"
+            }
+          ]
+        },
+        {
+          "id": "u04-c",
+          "label": "Innate and adaptive immune system",
+          "subsections": [
+            {
+              "id": "u04-c-01",
+              "label": "Innate immunity"
+            },
+            {
+              "id": "u04-c-02",
+              "label": "Adaptive immunity"
+            },
+            {
+              "id": "u04-c-03",
+              "label": "Antigen processing and presentation"
+            },
+            {
+              "id": "u04-c-04",
+              "label": "Immune effector mechanisms"
+            }
+          ]
+        },
+        {
+          "id": "u04-d",
+          "label": "Host pathogen interaction",
+          "subsections": [
+            {
+              "id": "u04-d-01",
+              "label": "Host–pathogen interactions"
+            },
+            {
+              "id": "u04-d-02",
+              "label": "Host defenses and disease concepts"
+            }
+          ]
+        },
+        {
+          "id": "u04-e",
+          "label": "Cancer",
+          "subsections": [
+            {
+              "id": "u04-e-01",
+              "label": "Cancer genetics and cell-cycle control"
+            },
+            {
+              "id": "u04-e-02",
+              "label": "Invasion, metastasis and treatment concepts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "label": "Developmental Biology",
+      "sections": [
+        {
+          "id": "u05-a",
+          "label": "Basic concepts of development",
+          "subsections": [
+            {
+              "id": "u05-a-01",
+              "label": "Potency, commitment and differentiation"
+            },
+            {
+              "id": "u05-a-02",
+              "label": "Patterning and induction"
+            },
+            {
+              "id": "u05-a-03",
+              "label": "Morphogenesis and growth"
+            }
+          ]
+        },
+        {
+          "id": "u05-b",
+          "label": "Gametogenesis, fertilization and early development",
+          "subsections": [
+            {
+              "id": "u05-b-01",
+              "label": "Gametogenesis and fertilization"
+            },
+            {
+              "id": "u05-b-02",
+              "label": "Cleavage and gastrulation"
+            },
+            {
+              "id": "u05-b-03",
+              "label": "Early embryonic patterning"
+            }
+          ]
+        },
+        {
+          "id": "u05-c",
+          "label": "Morphogenesis and organogenesis in animals",
+          "subsections": [
+            {
+              "id": "u05-c-01",
+              "label": "Invertebrate development"
+            },
+            {
+              "id": "u05-c-02",
+              "label": "Vertebrate development"
+            },
+            {
+              "id": "u05-c-03",
+              "label": "Organogenesis"
+            }
+          ]
+        },
+        {
+          "id": "u05-d",
+          "label": "Morphogenesis and organogenesis in plants",
+          "subsections": [
+            {
+              "id": "u05-d-01",
+              "label": "Plant development and meristems"
+            },
+            {
+              "id": "u05-d-02",
+              "label": "Flowering and organogenesis"
+            }
+          ]
+        },
+        {
+          "id": "u05-e",
+          "label": "Programmed cell death, aging and senescence in animals and plants",
+          "subsections": [
+            {
+              "id": "u05-e-01",
+              "label": "Programmed cell death"
+            },
+            {
+              "id": "u05-e-02",
+              "label": "Aging and senescence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u06",
+      "label": "System Physiology – Plant",
+      "sections": [
+        {
+          "id": "u06-a",
+          "label": "Photosynthesis",
+          "subsections": [
+            {
+              "id": "u06-a-01",
+              "label": "Light reactions"
+            },
+            {
+              "id": "u06-a-02",
+              "label": "Carbon assimilation"
+            }
+          ]
+        },
+        {
+          "id": "u06-b",
+          "label": "Respiration and photorespiration",
+          "subsections": [
+            {
+              "id": "u06-b-01",
+              "label": "Respiration"
+            },
+            {
+              "id": "u06-b-02",
+              "label": "Photorespiration"
+            }
+          ]
+        },
+        {
+          "id": "u06-c",
+          "label": "Nitrogen metabolism",
+          "subsections": [
+            {
+              "id": "u06-c-01",
+              "label": "Nitrogen assimilation"
+            },
+            {
+              "id": "u06-c-02",
+              "label": "Nitrogen fixation"
+            }
+          ]
+        },
+        {
+          "id": "u06-d",
+          "label": "Plant hormones",
+          "subsections": [
+            {
+              "id": "u06-d-01",
+              "label": "Hormones and regulation"
+            }
+          ]
+        },
+        {
+          "id": "u06-e",
+          "label": "Sensory photobiology",
+          "subsections": [
+            {
+              "id": "u06-e-01",
+              "label": "Photoreceptors and responses"
+            },
+            {
+              "id": "u06-e-02",
+              "label": "Photoperiodism and clocks"
+            }
+          ]
+        },
+        {
+          "id": "u06-f",
+          "label": "Solute transport and photoassimilate translocation",
+          "subsections": [
+            {
+              "id": "u06-f-01",
+              "label": "Water and mineral transport"
+            },
+            {
+              "id": "u06-f-02",
+              "label": "Phloem and assimilate transport"
+            }
+          ]
+        },
+        {
+          "id": "u06-g",
+          "label": "Secondary metabolites",
+          "subsections": [
+            {
+              "id": "u06-g-01",
+              "label": "Secondary metabolites"
+            }
+          ]
+        },
+        {
+          "id": "u06-h",
+          "label": "Stress physiology",
+          "subsections": [
+            {
+              "id": "u06-h-01",
+              "label": "Abiotic and biotic stress responses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u07",
+      "label": "System Physiology – Animal",
+      "sections": [
+        {
+          "id": "u07-a",
+          "label": "Blood and circulation",
+          "subsections": [
+            {
+              "id": "u07-a-01",
+              "label": "Blood cells and plasma"
+            },
+            {
+              "id": "u07-a-02",
+              "label": "Haemostasis and blood groups"
+            }
+          ]
+        },
+        {
+          "id": "u07-b",
+          "label": "Cardiovascular system",
+          "subsections": [
+            {
+              "id": "u07-b-01",
+              "label": "Cardiac physiology"
+            },
+            {
+              "id": "u07-b-02",
+              "label": "Blood pressure and circulation"
+            }
+          ]
+        },
+        {
+          "id": "u07-c",
+          "label": "Respiratory system",
+          "subsections": [
+            {
+              "id": "u07-c-01",
+              "label": "Respiration and gas transport"
+            }
+          ]
+        },
+        {
+          "id": "u07-d",
+          "label": "Nervous system",
+          "subsections": [
+            {
+              "id": "u07-d-01",
+              "label": "Neurons and synaptic signaling"
+            },
+            {
+              "id": "u07-d-02",
+              "label": "Nervous-system organization"
+            }
+          ]
+        },
+        {
+          "id": "u07-e",
+          "label": "Sense organs",
+          "subsections": [
+            {
+              "id": "u07-e-01",
+              "label": "Sensory physiology"
+            }
+          ]
+        },
+        {
+          "id": "u07-f",
+          "label": "Excretory system",
+          "subsections": [
+            {
+              "id": "u07-f-01",
+              "label": "Renal functions and osmoregulation"
+            }
+          ]
+        },
+        {
+          "id": "u07-g",
+          "label": "Thermoregulation",
+          "subsections": [
+            {
+              "id": "u07-g-01",
+              "label": "Temperature regulation"
+            }
+          ]
+        },
+        {
+          "id": "u07-h",
+          "label": "Stress and adaptation",
+          "subsections": [
+            {
+              "id": "u07-h-01",
+              "label": "Stress and adaptation"
+            }
+          ]
+        },
+        {
+          "id": "u07-i",
+          "label": "Digestive system",
+          "subsections": [
+            {
+              "id": "u07-i-01",
+              "label": "Digestion and absorption"
+            },
+            {
+              "id": "u07-i-02",
+              "label": "Energy balance"
+            }
+          ]
+        },
+        {
+          "id": "u07-j",
+          "label": "Endocrinology and reproduction",
+          "subsections": [
+            {
+              "id": "u07-j-01",
+              "label": "Hormonal regulation"
+            },
+            {
+              "id": "u07-j-02",
+              "label": "Reproductive physiology"
+            }
+          ]
+        },
+        {
+          "id": "u07-k",
+          "label": "Metaorganisms and holobionts",
+          "subsections": [
+            {
+              "id": "u07-k-01",
+              "label": "Gut microbiome and physiology"
+            }
+          ]
+        },
+        {
+          "id": "u07-l",
+          "label": "Interorgan communication and metabolic health",
+          "subsections": [
+            {
+              "id": "u07-l-01",
+              "label": "Interorgan signaling and metabolic health"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "label": "Inheritance Biology",
+      "sections": [
+        {
+          "id": "u08-a",
+          "label": "Chromosomal and extrachromosomal inheritance",
+          "subsections": [
+            {
+              "id": "u08-a-01",
+              "label": "Mendelian and non-Mendelian inheritance"
+            },
+            {
+              "id": "u08-a-02",
+              "label": "Gene interactions and epistasis"
+            },
+            {
+              "id": "u08-a-03",
+              "label": "Extrachromosomal inheritance"
+            }
+          ]
+        },
+        {
+          "id": "u08-b",
+          "label": "Genes and mutations",
+          "subsections": [
+            {
+              "id": "u08-b-01",
+              "label": "Mutation and complementation"
+            }
+          ]
+        },
+        {
+          "id": "u08-c",
+          "label": "Genetic analysis",
+          "subsections": [
+            {
+              "id": "u08-c-01",
+              "label": "Linkage and mapping"
+            },
+            {
+              "id": "u08-c-02",
+              "label": "Recombination and tetrad analysis"
+            },
+            {
+              "id": "u08-c-03",
+              "label": "Genetic crosses and analysis"
+            }
+          ]
+        },
+        {
+          "id": "u08-d",
+          "label": "Human genetics",
+          "subsections": [
+            {
+              "id": "u08-d-01",
+              "label": "Human pedigrees and genetic disorders"
+            }
+          ]
+        },
+        {
+          "id": "u08-e",
+          "label": "Quantitative genetics",
+          "subsections": [
+            {
+              "id": "u08-e-01",
+              "label": "Quantitative inheritance and heritability"
+            }
+          ]
+        },
+        {
+          "id": "u08-f",
+          "label": "Structural and numerical alterations of chromosomes",
+          "subsections": [
+            {
+              "id": "u08-f-01",
+              "label": "Chromosome number and structural variation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "label": "Evolution and Diversity of Life Forms",
+      "sections": [
+        {
+          "id": "u09-a",
+          "label": "Evolution of Life and Life Forms",
+          "subsections": [
+            {
+              "id": "u09-a-01",
+              "label": "Origins of life"
+            },
+            {
+              "id": "u09-a-02",
+              "label": "Evolutionary theory and selection"
+            },
+            {
+              "id": "u09-a-03",
+              "label": "Population genetics"
+            },
+            {
+              "id": "u09-a-04",
+              "label": "Speciation and phylogeny"
+            }
+          ]
+        },
+        {
+          "id": "u09-b",
+          "label": "Principles & Methods of Taxonomy",
+          "subsections": [
+            {
+              "id": "u09-b-01",
+              "label": "Taxonomy and classification"
+            },
+            {
+              "id": "u09-b-02",
+              "label": "Systematics and molecular phylogenetics"
+            }
+          ]
+        },
+        {
+          "id": "u09-c",
+          "label": "Microbial Life",
+          "subsections": [
+            {
+              "id": "u09-c-01",
+              "label": "Microbial diversity"
+            }
+          ]
+        },
+        {
+          "id": "u09-d",
+          "label": "Protists",
+          "subsections": [
+            {
+              "id": "u09-d-01",
+              "label": "Protist diversity"
+            }
+          ]
+        },
+        {
+          "id": "u09-e",
+          "label": "Fungi",
+          "subsections": [
+            {
+              "id": "u09-e-01",
+              "label": "Fungal diversity"
+            }
+          ]
+        },
+        {
+          "id": "u09-f",
+          "label": "Plant Life",
+          "subsections": [
+            {
+              "id": "u09-f-01",
+              "label": "Plant diversity"
+            }
+          ]
+        },
+        {
+          "id": "u09-g",
+          "label": "Animal Life",
+          "subsections": [
+            {
+              "id": "u09-g-01",
+              "label": "Animal diversity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "label": "Ecology and Behavioural Biology",
+      "sections": [
+        {
+          "id": "u10-a",
+          "label": "Introduction to Ecology",
+          "subsections": [
+            {
+              "id": "u10-a-01",
+              "label": "Ecological organization and niches"
+            },
+            {
+              "id": "u10-a-02",
+              "label": "Environmental factors and adaptations"
+            }
+          ]
+        },
+        {
+          "id": "u10-b",
+          "label": "Population Ecology",
+          "subsections": [
+            {
+              "id": "u10-b-01",
+              "label": "Population growth and regulation"
+            },
+            {
+              "id": "u10-b-02",
+              "label": "Demography, life history and metapopulations"
+            }
+          ]
+        },
+        {
+          "id": "u10-c",
+          "label": "Community Ecology",
+          "subsections": [
+            {
+              "id": "u10-c-01",
+              "label": "Species interactions"
+            },
+            {
+              "id": "u10-c-02",
+              "label": "Community composition and succession"
+            }
+          ]
+        },
+        {
+          "id": "u10-d",
+          "label": "Ecosystem Ecology",
+          "subsections": [
+            {
+              "id": "u10-d-01",
+              "label": "Energy flow and productivity"
+            },
+            {
+              "id": "u10-d-02",
+              "label": "Biogeochemical cycles"
+            }
+          ]
+        },
+        {
+          "id": "u10-e",
+          "label": "Human Impacts on Ecosystems",
+          "subsections": [
+            {
+              "id": "u10-e-01",
+              "label": "Pollution and global environmental change"
+            }
+          ]
+        },
+        {
+          "id": "u10-f",
+          "label": "Biodiversity and Conservation",
+          "subsections": [
+            {
+              "id": "u10-f-01",
+              "label": "Biodiversity and conservation"
+            }
+          ]
+        },
+        {
+          "id": "u10-g",
+          "label": "Act and policies",
+          "subsections": [
+            {
+              "id": "u10-g-01",
+              "label": "Environmental laws and policies"
+            }
+          ]
+        },
+        {
+          "id": "u10-h",
+          "label": "Behavioural Ecology",
+          "subsections": [
+            {
+              "id": "u10-h-01",
+              "label": "Foraging and habitat use"
+            },
+            {
+              "id": "u10-h-02",
+              "label": "Mating systems and sexual selection"
+            },
+            {
+              "id": "u10-h-03",
+              "label": "Social behavior and cooperation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "label": "Bioinformatics and Computational Biology",
+      "sections": [
+        {
+          "id": "u11-a",
+          "label": "Major Bioinformatic Resources",
+          "subsections": [
+            {
+              "id": "u11-a-01",
+              "label": "Databases and resources"
+            }
+          ]
+        },
+        {
+          "id": "u11-b",
+          "label": "Basic Concepts of Sequence Analysis",
+          "subsections": [
+            {
+              "id": "u11-b-01",
+              "label": "Sequence alignment and searching"
+            },
+            {
+              "id": "u11-b-02",
+              "label": "Alignment scores, homology and phylogenetic applications"
+            }
+          ]
+        },
+        {
+          "id": "u11-c",
+          "label": "Gene annotation",
+          "subsections": [
+            {
+              "id": "u11-c-01",
+              "label": "Genome annotation"
+            },
+            {
+              "id": "u11-c-02",
+              "label": "Computational phylogenetic methods"
+            }
+          ]
+        },
+        {
+          "id": "u11-d",
+          "label": "Molecular Modelling and Dynamics",
+          "subsections": [
+            {
+              "id": "u11-d-01",
+              "label": "Molecular modeling and dynamics"
+            }
+          ]
+        },
+        {
+          "id": "u11-e",
+          "label": "Classification and comparison of protein 3D structures",
+          "subsections": [
+            {
+              "id": "u11-e-01",
+              "label": "Protein structure comparison"
+            }
+          ]
+        },
+        {
+          "id": "u11-f",
+          "label": "Drug design",
+          "subsections": [
+            {
+              "id": "u11-f-01",
+              "label": "Drug-design concepts"
+            }
+          ]
+        },
+        {
+          "id": "u11-g",
+          "label": "Systems Biology",
+          "subsections": [
+            {
+              "id": "u11-g-01",
+              "label": "Network and systems biology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "label": "Biochemical Engineering and Industrial Biotechnology",
+      "sections": [
+        {
+          "id": "u12-a",
+          "label": "Introductory Mathematics",
+          "subsections": [
+            {
+              "id": "u12-a-01",
+              "label": "Mathematical foundations"
+            }
+          ]
+        },
+        {
+          "id": "u12-b",
+          "label": "Engineering Principles",
+          "subsections": [
+            {
+              "id": "u12-b-01",
+              "label": "Engineering and transport principles"
+            }
+          ]
+        },
+        {
+          "id": "u12-c",
+          "label": "Thermodynamics in Biological Systems",
+          "subsections": [
+            {
+              "id": "u12-c-01",
+              "label": "Biological thermodynamics"
+            }
+          ]
+        },
+        {
+          "id": "u12-d",
+          "label": "Bioprocess Engineering and Technology",
+          "subsections": [
+            {
+              "id": "u12-d-01",
+              "label": "Bioreactors and process control"
+            }
+          ]
+        },
+        {
+          "id": "u12-e",
+          "label": "Enzymes and microbial technology",
+          "subsections": [
+            {
+              "id": "u12-e-01",
+              "label": "Industrial enzymes and microbial technology"
+            }
+          ]
+        },
+        {
+          "id": "u12-f",
+          "label": "Downstream processing in biotechnology",
+          "subsections": [
+            {
+              "id": "u12-f-01",
+              "label": "Recovery and purification"
+            }
+          ]
+        },
+        {
+          "id": "u12-g",
+          "label": "Bioprocess Plant Design",
+          "subsections": [
+            {
+              "id": "u12-g-01",
+              "label": "Bioprocess plant design"
+            }
+          ]
+        },
+        {
+          "id": "u12-h",
+          "label": "Metabolic Engineering and Synthetic Biology",
+          "subsections": [
+            {
+              "id": "u12-h-01",
+              "label": "Metabolic-engineering and synthetic-biology concepts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "label": "Advances in Biotechnology",
+      "sections": [
+        {
+          "id": "u13-a",
+          "label": "Recombinant DNA technology",
+          "subsections": [
+            {
+              "id": "u13-a-01",
+              "label": "Recombinant DNA concepts"
+            }
+          ]
+        },
+        {
+          "id": "u13-b",
+          "label": "Medical Biotechnology",
+          "subsections": [
+            {
+              "id": "u13-b-01",
+              "label": "Medical biotechnology concepts"
+            }
+          ]
+        },
+        {
+          "id": "u13-c",
+          "label": "Animal Biotechnology",
+          "subsections": [
+            {
+              "id": "u13-c-01",
+              "label": "Animal biotechnology concepts"
+            }
+          ]
+        },
+        {
+          "id": "u13-d",
+          "label": "Agriculture Biotechnology",
+          "subsections": [
+            {
+              "id": "u13-d-01",
+              "label": "Agricultural biotechnology concepts"
+            }
+          ]
+        },
+        {
+          "id": "u13-e",
+          "label": "Marine Biotechnology",
+          "subsections": [
+            {
+              "id": "u13-e-01",
+              "label": "Marine biotechnology concepts"
+            }
+          ]
+        },
+        {
+          "id": "u13-f",
+          "label": "Environmental Biotechnology",
+          "subsections": [
+            {
+              "id": "u13-f-01",
+              "label": "Environmental biotechnology concepts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "label": "Methods in Biology",
+      "sections": [
+        {
+          "id": "u14-a",
+          "label": "Molecular Biology Techniques",
+          "subsections": [
+            {
+              "id": "u14-a-01",
+              "label": "Separation, chromatography and electrophoresis"
+            }
+          ]
+        },
+        {
+          "id": "u14-b",
+          "label": "Biophysical Methods",
+          "subsections": [
+            {
+              "id": "u14-b-01",
+              "label": "Spectroscopy and structure determination"
+            },
+            {
+              "id": "u14-b-02",
+              "label": "Mass spectrometry and molecular analysis"
+            }
+          ]
+        },
+        {
+          "id": "u14-c",
+          "label": "Genomics, Transcriptomics, Proteomics and Metabolomics",
+          "subsections": [
+            {
+              "id": "u14-c-01",
+              "label": "Comparative and functional genomics"
+            },
+            {
+              "id": "u14-c-02",
+              "label": "Transcriptomics and proteomics"
+            },
+            {
+              "id": "u14-c-03",
+              "label": "Metabolomics and single-cell omics"
+            }
+          ]
+        },
+        {
+          "id": "u14-d",
+          "label": "Radiolabeling techniques",
+          "subsections": [
+            {
+              "id": "u14-d-01",
+              "label": "Radiolabeling techniques"
+            }
+          ]
+        },
+        {
+          "id": "u14-e",
+          "label": "Histochemical and Immunotechniques",
+          "subsections": [
+            {
+              "id": "u14-e-01",
+              "label": "Histochemistry and immunotechniques"
+            }
+          ]
+        },
+        {
+          "id": "u14-f",
+          "label": "Microscopic techniques",
+          "subsections": [
+            {
+              "id": "u14-f-01",
+              "label": "Light and fluorescence microscopy"
+            },
+            {
+              "id": "u14-f-02",
+              "label": "Electron microscopy and imaging"
+            }
+          ]
+        },
+        {
+          "id": "u14-g",
+          "label": "Electrophysiological methods",
+          "subsections": [
+            {
+              "id": "u14-g-01",
+              "label": "Electrophysiological methods"
+            }
+          ]
+        },
+        {
+          "id": "u14-h",
+          "label": "Methods in field biology",
+          "subsections": [
+            {
+              "id": "u14-h-01",
+              "label": "Field sampling and measurement"
+            }
+          ]
+        },
+        {
+          "id": "u14-i",
+          "label": "Statistical Methods",
+          "subsections": [
+            {
+              "id": "u14-i-01",
+              "label": "Statistical description and inference"
+            }
+          ]
+        },
+        {
+          "id": "u14-j",
+          "label": "IPR, Biosafety and Bioethics",
+          "subsections": [
+            {
+              "id": "u14-j-01",
+              "label": "Intellectual property, biosafety and bioethics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

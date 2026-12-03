@@ -1,0 +1,588 @@
+[
+  {
+    "id": "2024/june/shift-2:q123",
+    "contentSha256": "3f646b5101400e45ddfee08ef9691dfe1163e3086dad0f3e9a5703573ec3a804",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-02"
+    },
+    "related": [],
+    "topicRationale": "Uses protease protection and membrane disruption to localize an organelle protein."
+  },
+  {
+    "id": "2024/june/shift-2:q124",
+    "contentSha256": "d84f24534ca934cc22f6386c3610301cc878f73881471e208693b3be1fbec13b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Uses differential tumour formation to reason about cancer stem cells."
+  },
+  {
+    "id": "2024/june/shift-2:q125",
+    "contentSha256": "86ae70ff7d59e5ff324adc835405fff0d1ead3f920207e3c3576b2ee9965304a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies rapid plant responses to perceived biotic stress."
+  },
+  {
+    "id": "2024/june/shift-2:q126",
+    "contentSha256": "ba0c205b649fa9a263a80cdf3b2c80a04d3357b8a719a77c46bcef9470e720c1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes regeneration modes and the timing of metamorphosis."
+  },
+  {
+    "id": "2024/june/shift-2:q127",
+    "contentSha256": "a7f276bf766ea34533532df60e28b52994456f39f546c67f585e4407ec18ff0d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies life-history allocation trade-offs from within-genotype relationships."
+  },
+  {
+    "id": "2024/june/shift-2:q128",
+    "contentSha256": "7da2e82f85955f9c7f7aec1f288e06b0ca68971c766e92b0651bb52d214f094e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Matches protected parks to their mountain ranges."
+  },
+  {
+    "id": "2024/june/shift-2:q129",
+    "contentSha256": "18c7bd86d37fd7a680ed173d6dde57070a0b692c2fb331bbf52075d8581600c4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes density dependence in the logistic growth equation."
+  },
+  {
+    "id": "2024/june/shift-2:q130",
+    "contentSha256": "033875aa20d40be3b144bfffac8220d236ea9033b28696716a530a31e215b5b4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Computes Shannon diversity for a nearly even community."
+  },
+  {
+    "id": "2024/june/shift-2:q131",
+    "contentSha256": "ba3e2f92d0903fb01fc1488b74a7ce531857ec601c9c6886523a16523cd38011",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies compartmental reactions in NADP-malic enzyme C4 photosynthesis."
+  },
+  {
+    "id": "2024/june/shift-2:q132",
+    "contentSha256": "488b801d304f9260186914d623a6c9dae45afc987d8fe7c7b78604a17a6c3b76",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes antigen composition of an antimalarial subunit vaccine."
+  },
+  {
+    "id": "2024/june/shift-2:q133",
+    "contentSha256": "73403f5ded7900b151d72b743831fab31c5676da3ae11328030483b14853d208",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-g",
+      "subsectionId": "u07-g-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes physiological adjustments for heat tolerance."
+  },
+  {
+    "id": "2024/june/shift-2:q134",
+    "contentSha256": "c29b7ea3231f114c82e75208514818db6c70f15f4d55784d29216303cd9adbe3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies regulatory conditions affecting lac transcription."
+  },
+  {
+    "id": "2024/june/shift-2:q135",
+    "contentSha256": "e5e3b11536de1e03857b8fa40732772b1f724cfbaa81c7caa73259c1dd71c673",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Uses current-versus-future reproductive curves to evaluate life-history trade-offs."
+  },
+  {
+    "id": "2024/june/shift-2:q136",
+    "contentSha256": "1a0cef4d4632cdaba9c220e7b86bd9c63cfbcfa6e3376bc38832bab4ac33e55d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes hemoglobin properties involved in gas transport."
+  },
+  {
+    "id": "2024/june/shift-2:q137",
+    "contentSha256": "f2fbe80f2814de2822ebc75d50d0b8614a1c9dd316fed3e4d74229b178060e89",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Matches cell-cycle regulators to checkpoint and progression functions."
+  },
+  {
+    "id": "2024/june/shift-2:q138",
+    "contentSha256": "9a1c04d007809214b1a1429633e86b82b19238b85c0d5ca7bfc29dc3a8553486",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-03"
+    },
+    "related": [],
+    "topicRationale": "Uses disorder scores to distinguish domains from flexible connecting regions."
+  },
+  {
+    "id": "2024/june/shift-2:q139",
+    "contentSha256": "7d52626a0332e8b8bdfe173f6f6aaeac8e06a70b004e34215ac13ea462d8cdc6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies determinants of plant secondary metabolite abundance."
+  },
+  {
+    "id": "2024/june/shift-2:q140",
+    "contentSha256": "4423709db70e54dbe2760b4d2fda5acea3b828c621e1683a7e8ce5c78fb65a55",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-03"
+    },
+    "related": [],
+    "topicRationale": "Matches ubiquitin-ligase recognition components to their roles."
+  },
+  {
+    "id": "2024/june/shift-2:q141",
+    "contentSha256": "d86791be2e2a6acbdd696d3a9b0f531f37d57c1b015d35fed951d6591b99b415",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Infers peptide net charge from ionizable groups at a specified pH."
+  },
+  {
+    "id": "2024/june/shift-2:q142",
+    "contentSha256": "c90282512e0311226c68e0e4595106208d6a00af4fabddfa48fdf4b61276ce8e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies antigen presentation requirements for cytotoxic recognition."
+  },
+  {
+    "id": "2024/june/shift-2:q143",
+    "contentSha256": "7cdd996bd41fb41131449c5eec48791ad1751c4e97a2116cb475970c5a13458d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets gene-tree topology as evidence of a duplication."
+  },
+  {
+    "id": "2024/june/shift-2:q144",
+    "contentSha256": "4f6070b3c1a03d80f55f61cc8a87ebb5437069bc7f189f0e6c70e8cce94a082a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes inhibitor mechanisms using apparent kinetic parameters."
+  },
+  {
+    "id": "2024/june/shift-2:q145",
+    "contentSha256": "d198b1d83797d5d1abff4428fc29a9251d3d32465d9ca8902012e40e2f151c28",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes osmotic and volume-related regulation of thirst."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q21",
+    "contentSha256": "3d17871709596119dbddce44e54e134a4e3dbdc700caf4cbcdc23686aa20d5dd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the sugar without an available reducing end."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q22",
+    "contentSha256": "8530fb5b5442b8a15b699bc2422f1149c54a4a97789720905daa7fa2d75949eb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-c",
+      "subsectionId": "u01-c-03"
+    },
+    "related": [],
+    "topicRationale": "Relates solvent dielectric properties to ionic separability."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q23",
+    "contentSha256": "6339072d90c58dffb5a0ce178148fb10f5f8d0e33db2b4bb6ac36156c4441598",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies the fate of glucose carbons during erythrocyte glycolysis."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q24",
+    "contentSha256": "d3cca86bd92ac97db0c9406817cdc631b7e1bc937f8f69497a8452833b6e63a5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-04"
+    },
+    "related": [],
+    "topicRationale": "Recognizes the free-energy change of phosphorylated metabolite hydrolysis."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q25",
+    "contentSha256": "a5d4710868bee17d990a67c895c9a60eadca8582191c7d5e1b30273ec6b28197",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes the typical genomic distribution of LINE retroelements."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q26",
+    "contentSha256": "b95ff0a272f551218725d66f0da2092a9691bf5c239dd9a8c4c9211b646341a0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-c",
+      "subsectionId": "u01-c-02"
+    },
+    "related": [],
+    "topicRationale": "Explains spontaneous membrane assembly through hydrophobic association."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q27",
+    "contentSha256": "014c4a8484a8aef1ff04cfbf87c2352248512d2338ec1e889a8f454e3e31a191",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies a kinase needed at multiple cell-cycle transitions."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q28",
+    "contentSha256": "6d0f32197c793203f57ebda7f6c818556d676542adc3eb7fa2813dcbffafed0a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Locates cargo release in the Ran-dependent nuclear import cycle."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q29",
+    "contentSha256": "a9b2655844ad27b2b990e895c8af94952ad27db44e103b6267812acc5a4aec45",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-04"
+    },
+    "related": [],
+    "topicRationale": "Identifies RNA processing and proteins that favor nuclear export."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q30",
+    "contentSha256": "83446e01a2fb08ad2c1adfc452c1d8fcf5fdce7e83e5830d454270c79d43d5f9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a bacterial initiation factor supporting start-site fidelity."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q31",
+    "contentSha256": "ba742da2d29a2f880c178eebb640c8932eaa2ff43773a8c0a85ceeac54b9d3cb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes context-dependent decoding of a codon as selenocysteine."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q32",
+    "contentSha256": "9f7218544c58494b98b49727e80676d76b687392f322d9227df0166926eef340",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes mechanisms and outcomes of site-specific recombination."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q33",
+    "contentSha256": "60ad3eb9bb9fe869825eb74066315cd4328466cc2321973961fb203ef722e98d",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q34",
+    "contentSha256": "346b4d00b115852de0073780056dfb2929bf08802559076212f9d95b38655ac6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies cytoplasmic bridges between adjacent plant cells."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q35",
+    "contentSha256": "1076e7bbd829487e9825e56e6ce7a77f2e3eab078e2d2a766e71dd1d0566ac83",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Separates extracellular recognition from intracellular receptor signaling."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q36",
+    "contentSha256": "def3b3f2f3582d4312d06c89edcdd297437d2453cf5ab9fb70d58e25f3bad0fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes a characteristic fungal infection structure descriptively."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q37",
+    "contentSha256": "d8b90cb028cb57994202ed33bfe24f8cada1f9881c5794e405d58809c0bbac56",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies planarian regeneration as dependent on stem-like neoblasts."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q38",
+    "contentSha256": "2da8065678463d778ac282f589a2aaa317f3fdea47c067c9debb287f455bb8ca",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes amphisomes from autophagosomal and endosomal precursors."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q39",
+    "contentSha256": "d88d92d4541ef77aebca44aee8dba86530027d1aaebfeffdc59bfe1c6d153b7b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Connects homeotic-selector misexpression to fly segment identity."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q40",
+    "contentSha256": "89c1267a2d9e3c137e09ace6a28db69747ad153196235ff37ec7224644b4cada",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies root meristem initials producing vascular tissue and pericycle."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q41",
+    "contentSha256": "805fc2722775cf8a45168537dbbd51ede3a11196c954ae55798e4a8530ca95f0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a plant secondary metabolite associated with analgesic use."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q42",
+    "contentSha256": "0979aa9b5fea4f24b53b3cff4ed3a5e4deb405d60e6ee7af635b36ebfaefaf25",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q43",
+    "contentSha256": "f458e1179d1802bee24387cf5ff6a9168c395df8ef367bc56890c7b5216fae2f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies the glycolytic precursor of alanine."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q44",
+    "contentSha256": "42ed91e420ad6eb5f75bd28b829ceaa694bbf9ffe6f84c5960cd2c63ece1e867",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes roles and timing of PEP carboxylase in C4 and CAM plants."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q45",
+    "contentSha256": "80122e15bc538f46ca7f4f9e00333d8977e8c6df3ec7cc50bf84bd76fb3f9e01",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-03"
+    },
+    "related": [],
+    "topicRationale": "Predicts red-cell lysis from osmotic water movement."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q46",
+    "contentSha256": "9c48b15a1b8e494468ce19abb8d19079de3eed19768a2c40f3b13c1ba7f4e404",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies bronchiolar secretory epithelial cells."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-1:q47",
+    "contentSha256": "e159f1203c4587569bfc66fd92b06d89e969988dbab4f7efccc525ebe33bc55a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Predicts effects of afferent arterial pressure on renin release."
+  }
+]

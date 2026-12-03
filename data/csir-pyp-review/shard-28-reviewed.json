@@ -1,0 +1,539 @@
+[
+  {
+    "id": "2022/june/shift-2:q129",
+    "contentSha256": "6684c654147ce465ca0beec8a353499fabad992ad5d6e138b6771f7549c4b5fe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates global primary production and production-to-biomass ratios using ecosystem measurements."
+  },
+  {
+    "id": "2022/june/shift-2:q130",
+    "contentSha256": "68c2574e2a14f7ce05d49d64c6636cd7ebd5ecba19460a13e931d7e476274622",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Reads degree patterns and modules in a plant–herbivore interaction network."
+  },
+  {
+    "id": "2022/june/shift-2:q131",
+    "contentSha256": "c9eebdf2e94ac3cc434988469adda9874db128ab5dd0969722fe6bf3a2e4b031",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a consumer interaction involving plant, sap-feeding herbivore and ants."
+  },
+  {
+    "id": "2022/june/shift-2:q132",
+    "contentSha256": "206896a2957879db91b996a0532da47c5a3331a6b8794bc605de2afd7fe73623",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-2:q133",
+    "contentSha256": "92eae991aadfbd1e6932fd52b31f6ab4da98259152e81c11b6162c0b4f78f5c5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets a noncausal association between environmental stress and offspring size."
+  },
+  {
+    "id": "2022/june/shift-2:q134",
+    "contentSha256": "7fb2a2eb66e2b28cc8657d11922c02d80755998f2686f5672d81e952c58fabae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "Predicts condition dependence under an honest sexual-signaling model."
+  },
+  {
+    "id": "2022/june/shift-2:q135",
+    "contentSha256": "d8a081dce36e6c5b11e804dc64394029691c189b6fbcec2b1cf67e41eba8aa18",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Compares flowering traits affecting pollen availability and resulting seed set."
+  },
+  {
+    "id": "2022/june/shift-2:q136",
+    "contentSha256": "bc40df28e847c560c057363ec470f5a98cac52ae1512db33daeba697d999d83a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "Compares alternative phylogenies using the number of implied nucleotide substitutions."
+  },
+  {
+    "id": "2022/june/shift-2:q137",
+    "contentSha256": "88ebff9ec6136997b51ca2159a10dcde80a950716e15e948f5df4c4ab1489008",
+    "status": "withheld"
+  },
+  {
+    "id": "2022/june/shift-2:q138",
+    "contentSha256": "029292fd5449dfaff1411401ab1daf76bed74b5f1bf31e7ccc544227d4dd26f4",
+    "status": "withheld"
+  },
+  {
+    "id": "2022/june/shift-2:q139",
+    "contentSha256": "b044f7f737f889a72c0cae4ae46f4a0232812c57317a1618dbd20129eecb601f",
+    "status": "unverified"
+  },
+  {
+    "id": "2022/june/shift-2:q140",
+    "contentSha256": "975faaee64fecefbbab046e5ea147407385ed3c36dd46c32da3442a0ced57dc3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes magnetic resonance image acquisition, spatial encoding and signal detection."
+  },
+  {
+    "id": "2022/june/shift-2:q141",
+    "contentSha256": "e81609b5afe36ac56246fc1462d22dca7cf9a5541da00a4b2cdf2467d20bfce5",
+    "status": "withheld"
+  },
+  {
+    "id": "2022/june/shift-2:q142",
+    "contentSha256": "19351e9405ee07535d89fbce5490ba28f8da27c41dde885aaa9e6b2c8de5eb50",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes dependent and independent variables in linearized enzyme kinetic plots."
+  },
+  {
+    "id": "2022/june/shift-2:q143",
+    "contentSha256": "bbfca3bcafd328c93bdf8708ee69e7592c5add981ee3437afb0382ca5259bcc5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Matches standard statistical terms with count data, mean comparisons and sampling properties."
+  },
+  {
+    "id": "2022/june/shift-2:q144",
+    "contentSha256": "eb089dda688484992d822795e689cad1af15ab1b8751ff42c53745d4133397c2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-d",
+      "subsectionId": "u14-d-01"
+    },
+    "related": [],
+    "topicRationale": "Infers which radiolabel remains incorporated in a DNA product from band patterns."
+  },
+  {
+    "id": "2022/june/shift-2:q145",
+    "contentSha256": "96283e9ada41486afeba4ee8289dfbbba4a35aa51e319bb29749809fb8f4b129",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes ionizing and nonionizing imaging modalities and their physical signal sources."
+  },
+  {
+    "id": "2021/june/shift-1:q21",
+    "contentSha256": "14d9366f48753b991a65c61081661d1f2c0d410ebfb866405629b2e6ccb85e69",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Compares factors contributing to heterochromatic organization in yeast and humans."
+  },
+  {
+    "id": "2021/june/shift-1:q22",
+    "contentSha256": "6ad8845045888d0d7c3da7dc5dd0b1d01147440cfc39944b14a91d08ea01b13d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Uses fire scars identified in annual growth rings to reconstruct past fire occurrence."
+  },
+  {
+    "id": "2021/june/shift-1:q23",
+    "contentSha256": "783e4716fd660a7adeb31241c7041fcf4c4ac134dba5249f4def60d68ccd7f01",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Infers relative relatedness from primate clade membership."
+  },
+  {
+    "id": "2021/june/shift-1:q24",
+    "contentSha256": "0ba4a05e31b7594ffa54264ea32f7144a167f127486a2f71faf1d56af8373adc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Orders major fossil-record time intervals in the geological chronology of life."
+  },
+  {
+    "id": "2021/june/shift-1:q25",
+    "contentSha256": "266166d2abd14a733361a282849192fdd13380890d0bf55723a86318809ff90a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Ranks global production contributions by considering ecosystem area and productivity."
+  },
+  {
+    "id": "2021/june/shift-1:q26",
+    "contentSha256": "fef0fe3690954c46c0e7a525656a94bcad34561cb4840c132990ebe6df69629f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the dominant diploid generation in a representative vascular plant life cycle."
+  },
+  {
+    "id": "2021/june/shift-1:q27",
+    "contentSha256": "72299c00bb9984c3dcbc99b070c6376457c85b49aeefcf90514ef6edfa2b9c03",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes deceptive resemblance in Batesian mimicry and its implications for receivers."
+  },
+  {
+    "id": "2021/june/shift-1:q28",
+    "contentSha256": "fb7cc035ee42d1a5be543f53e5d1b6c98862c69f6a4d8ff32db1345f2ce16eed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes an endocytic receptor from receptors with intrinsic tyrosine kinase activity."
+  },
+  {
+    "id": "2021/june/shift-1:q29",
+    "contentSha256": "ac4da53e71e5a4992d3468fa01b74573b9158f1e23a0cf74824153328e934d80",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-02"
+    },
+    "related": [],
+    "topicRationale": "Counts alpha-helical backbone hydrogen bonds from the sequence separation of bond partners."
+  },
+  {
+    "id": "2021/june/shift-1:q30",
+    "contentSha256": "10ec03e6b316b42c2fa63031c308d4135960d7f997b6b5ba0927e8da0e6fea23",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q31",
+    "contentSha256": "2d5e8ac6a5e97d7090fb391c797ab03a39216ddf745c74ba5e0b069daa8df2ba",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Applies the half-maximal velocity rule when substrate concentration equals the Michaelis constant."
+  },
+  {
+    "id": "2021/june/shift-1:q32",
+    "contentSha256": "0f7d54996d279686fad91f9cf61be660a7a5ef5410c7302eb0a5d445e2ef49c4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes intrinsic bacterial transcription termination from optional assisting factors."
+  },
+  {
+    "id": "2021/june/shift-1:q33",
+    "contentSha256": "b967f546c0d68c352e878a7bd7c367a256ca9c8ccea930216ca5e67a50fca0f9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes coordinated invagination, involution and epiboly during amphibian gastrulation."
+  },
+  {
+    "id": "2021/june/shift-1:q34",
+    "contentSha256": "5d2fb076ea57991fdd911f0e67be37b7493280c0b9780e8a7b801214426bf2ac",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes ribosome-independent synthesis as one route to peptides containing D-amino acids."
+  },
+  {
+    "id": "2021/june/shift-1:q35",
+    "contentSha256": "f1cbdfa13264c3d8bd4813e75dc679a8bec69caf86a297ce3459c27b4c0ff5d8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies ANOVA as a way to compare mean responses among treatment groups."
+  },
+  {
+    "id": "2021/june/shift-1:q36",
+    "contentSha256": "f267e89efdeeaff650f519718f6f43a92b804af04827624b13369337b475afb5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the exonuclease polarity associated with DNA polymerase proofreading."
+  },
+  {
+    "id": "2021/june/shift-1:q37",
+    "contentSha256": "d43c2dfb689b5c02c1fed441c5f467cada59d4bff26e3036b5142eef35b131c9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes single-molecule localization super-resolution from standard fluorescence imaging modes."
+  },
+  {
+    "id": "2021/june/shift-1:q38",
+    "contentSha256": "125a41535f0e8c3970aa31dfbc4784a6ca299c0a5ef2b42351542f35091c18b6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets a tissue transplantation experiment demonstrating species-specific inductive responses."
+  },
+  {
+    "id": "2021/june/shift-1:q39",
+    "contentSha256": "3fa9f15e8f4dba8d5a99773850f870d9e6016fc103ffb33e6e655a15b534ce14",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies the N-terminal acceptor residue used in a common lipid anchoring modification."
+  },
+  {
+    "id": "2021/june/shift-1:q40",
+    "contentSha256": "897f6e3aadd3d425f82ac57552995ae350fb0710c4385f601f3b8ec9f85e00de",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q41",
+    "contentSha256": "6686c3b925f3b3c54edf7ba77a72d15100fe0ffb0be08f7fa323535fffcebfed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Infers nonallelic mutations from recovery of wild-type phenotype in a complementation cross."
+  },
+  {
+    "id": "2021/june/shift-1:q42",
+    "contentSha256": "51eb32de6339ea49accab4be03e6266c0f62eb08139c515d785a3956601edd8c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes cell or tissue of origin as a standard classification criterion for tumors."
+  },
+  {
+    "id": "2021/june/shift-1:q43",
+    "contentSha256": "ed3653cf64e324b4d6eb8c745445ef7dfc79faef29874b9a1ac90fd7b292116f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes direct reversal of a damaged base from excision and resynthesis."
+  },
+  {
+    "id": "2021/june/shift-1:q44",
+    "contentSha256": "a9941e98eb1119ce017bbb8284929502cb94c4e433b7423e4ce4f99c098b8705",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Predicts both apparent Michaelis constant and maximum velocity changes under uncompetitive inhibition."
+  },
+  {
+    "id": "2021/june/shift-1:q45",
+    "contentSha256": "99974377834ceea159b1a45e25223d99e583cb673fdc729819180beb0aa48304",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Uses a matched colorimetric standard and dilution factor to infer starting protein concentration."
+  },
+  {
+    "id": "2021/june/shift-1:q46",
+    "contentSha256": "5e0eccc6b8ae0b819506f3b6e37be0ef8c758fb32b75b54dafeb7483d15ac051",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q47",
+    "contentSha256": "08d91013f990081c97d5113c5a25d5f576139b6a175ccc24fedfb8d979372e9f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes slit diaphragm proteins from proteins associated with other cellular structures."
+  },
+  {
+    "id": "2021/june/shift-1:q48",
+    "contentSha256": "6c858920974711aeb639978984d9257570b815fda5c24ebcdfea4f2e37f2f51e",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q49",
+    "contentSha256": "992ed84f22acd6bc2d98b8d7c95c392a50957ddfea7de8634bbe17d30cc8ce88",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Relates nuclear resonance frequency to the wavelength of the excitation radiation."
+  },
+  {
+    "id": "2021/june/shift-1:q50",
+    "contentSha256": "03f7117f91e77202cc01b4d3737d9bb2ff0f0708964532e5cc6d74c4498e2dea",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Associates dirigent proteins with stereoselective formation of plant lignans."
+  },
+  {
+    "id": "2021/june/shift-1:q51",
+    "contentSha256": "4823bc45c5bcf5829677a18de1b8b30b66c33028481d5b53ea3374cd77c815b1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Connects β-catenin stabilization with endomesoderm specification in early sea urchin development."
+  },
+  {
+    "id": "2021/june/shift-1:q52",
+    "contentSha256": "e5617a5229ba5586b7e74ac42bfebcef2d322e30a05f80ed51b81b22c967ecf8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-b",
+      "subsectionId": "u13-b-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the general therapeutic immune-cell class from a description of cancer immunotherapy."
+  },
+  {
+    "id": "2021/june/shift-1:q53",
+    "contentSha256": "6ff9def7dda9f322f533430089e6b4901488a7a2ea27201fad830fbfadea3362",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes an electron-transport complex lacking an iron–sulfur center from iron–sulfur proteins."
+  }
+]

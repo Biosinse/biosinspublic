@@ -1524,23 +1524,10 @@
       "n": 65,
       "id": "703065",
       "part": "B",
-      "stem": "Which one of the following types of promoters would NOT be used within the T-DNA for expression of a negative selection marker gene for generation of transgenic plants by Agrobacterium-mediated transformation?",
-      "optionText": [
-        "strong constitutive promoter",
-        "tissue-specific promoter",
-        "substrate-inducible promoter",
-        "stress-inducible promoter"
-      ],
-      "options": [
-        "703065-local-1",
-        "703065-local-2",
-        "703065-local-3",
-        "703065-local-4"
-      ],
-      "sourcePages": [
-        48
-      ],
-      "reviewStatus": "source-checked"
+      "options": [],
+      "optionText": [],
+      "withheld": true,
+      "stem": "This question is not displayed or scored."
     },
     {
       "n": 66,
@@ -2766,32 +2753,10 @@
       "n": 117,
       "id": "703117",
       "part": "C",
-      "stem": "T4 phages were plated on three E. coli bacterial plates labelled I, II and III. The phenotypes obtained are depicted in the picture below. The black spots represent plaques.\n\n[[figure]]\n\nThe following combination of conditions were given to explain the results obtained:\n\n| Plate | Bacterial strain | rII locus |\n| I | i. either B or K-12 | a. Wild type |\n| II | ii. B | b. mutant |\n| III | iii. K-12 | |\n\nFrom the options listed below, select the one that accurately lists the E. coli strain type and the corresponding rII locus type.",
-      "optionText": [
-        "I-iii-a, II-ii-b, III-iii-a",
-        "I-ii-b, II-i-a, III-iii-b",
-        "I-i-b, II-iii-b, III-ii-a",
-        "I-ii-b, II-ii-a, III-ii-b"
-      ],
-      "options": [
-        "703117-local-1",
-        "703117-local-2",
-        "703117-local-3",
-        "703117-local-4"
-      ],
-      "sourcePages": [
-        127,
-        128
-      ],
-      "reviewStatus": "source-checked",
-      "figureRegion": [
-        127,
-        231.923,
-        79.231,
-        424.615,
-        170.385
-      ],
-      "figureAlt": "Three labelled E. coli plates with large, small, and no plaques, respectively."
+      "options": [],
+      "optionText": [],
+      "withheld": true,
+      "stem": "This question is not displayed or scored."
     },
     {
       "n": 118,

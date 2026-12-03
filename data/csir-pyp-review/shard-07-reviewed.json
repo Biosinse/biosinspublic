@@ -1,0 +1,576 @@
+[
+  {
+    "id": "2024/december/shift-2:q73",
+    "contentSha256": "9ae5f43af1c11e230b4b593d7100ab630c6868436d752e38d8eaa2b5ff39f79c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Nuclease sensitivity across developmental states distinguishes facultative heterochromatin."
+  },
+  {
+    "id": "2024/december/shift-2:q74",
+    "contentSha256": "3d48c113d9fd2ae3173c80883d25745e0b4190078fc895d651f0b321672d597b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Connects maternal Gurken signaling to dorsal–ventral patterning in flies."
+  },
+  {
+    "id": "2024/december/shift-2:q75",
+    "contentSha256": "e8bcf3390fd33832561de4f2be3f0629214339c8aeb8a3bb3586b7df5a9af167",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-02"
+    },
+    "related": [],
+    "topicRationale": "Converts standard Gibbs energy dependence into the temperature dependence of equilibrium."
+  },
+  {
+    "id": "2024/december/shift-2:q76",
+    "contentSha256": "de2ceb250e8532197b376d5bfad07b41b02ad5927064631b851bed8ed9a00fa2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Uses near- and far-UV circular dichroism to infer folding and secondary structure."
+  },
+  {
+    "id": "2024/december/shift-2:q77",
+    "contentSha256": "6d0edcb43ffa56ac35e3d14e602ebe1ae0c6d1c60195088c744e6c4e6cc9df63",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Compares recombination fraction with genetic distance across mapping functions."
+  },
+  {
+    "id": "2024/december/shift-2:q78",
+    "contentSha256": "4e06a080bcfdf7f4f9ca064842922a3a86084b5e4f85de80008a078eba8b932d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-02"
+    },
+    "related": [],
+    "topicRationale": "Uses localization and protease protection to identify mitochondrial matrix targeting."
+  },
+  {
+    "id": "2024/december/shift-2:q79",
+    "contentSha256": "6e8d241f7baad113090b7bba9c08ef596426a9b1de1991b04bdd31c2427bae5c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Uses breast tumour cell markers and stemness-associated expression to identify a tumour subpopulation."
+  },
+  {
+    "id": "2024/december/shift-2:q80",
+    "contentSha256": "cba05bfea8e38a812930be8fdc4d7042ce653bf41f9affe286e9a49fcc015e4a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Uses a family pedigree to distinguish plausible inheritance models."
+  },
+  {
+    "id": "2024/december/shift-2:q81",
+    "contentSha256": "64955ca52c57bef7a1bb05e2914c475411f0a04ca79340718c3e0ac4dcb3b184",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Computes central tendency for a set of biological measurements."
+  },
+  {
+    "id": "2024/december/shift-2:q82",
+    "contentSha256": "df4cec6c408cc526a979b755eda07349ff62fc10d75e7c50b44ea4b1c8334ac2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes upstream mitochondrial events from caspase-9 function in intrinsic apoptosis."
+  },
+  {
+    "id": "2024/december/shift-2:q83",
+    "contentSha256": "b40652bb3896c732fa66f1bfde561f66644fed418ad34619dc230ac5641c8677",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies amino-acid biosynthetic products from metabolic intermediates."
+  },
+  {
+    "id": "2024/december/shift-2:q84",
+    "contentSha256": "828225ea12cb7ef832fd8b9e05f865e261e8f6fb99ffb2d6d7fa47f0f6ab6b17",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Compares density-dependent growth using logistic parameters."
+  },
+  {
+    "id": "2024/december/shift-2:q85",
+    "contentSha256": "7199e03aae5ede514517b67e5f91ca6e2bae636fe3cf7e4a503517d17e4e3277",
+    "status": "withheld"
+  },
+  {
+    "id": "2024/december/shift-2:q86",
+    "contentSha256": "63424385f731d12dc3f74daea804b69d35f00546a6e49a7f57da37772e2e91e0",
+    "status": "withheld"
+  },
+  {
+    "id": "2024/december/shift-2:q87",
+    "contentSha256": "6832f043fea90a0d43c4285684bd0a5d301c2d75431bfecb0f5fa7b9699b5d71",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes anatomical and physiological respiratory dead space."
+  },
+  {
+    "id": "2024/december/shift-2:q88",
+    "contentSha256": "88cb7fa8b2f515976a94f9244e96b94e1443570c49f8b83500b7209dee66f9b1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Tracks gametic and somatic ploidy in apomictic seed formation."
+  },
+  {
+    "id": "2024/december/shift-2:q89",
+    "contentSha256": "d10de179d59b874b9cd1566e5453906336d2deb48e28e6c1ac6741ebfd81552b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Derives the absorbed-minus-emitted photon energy from fluorescence wavelengths."
+  },
+  {
+    "id": "2024/december/shift-2:q90",
+    "contentSha256": "3a7bccdcb47ac9a03d05f8387ab3ccf529ff182137b54be59131e5603e6d7a10",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Uses epistasis in planarian regeneration to locate a regulator relative to β-catenin."
+  },
+  {
+    "id": "2024/december/shift-2:q91",
+    "contentSha256": "76a6977a09cc90af64e35f4fdaf95b1cbfd3a55bbc4c29df91e36547fc622198",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Evaluates ecological and historical explanations of broad geographic distribution patterns."
+  },
+  {
+    "id": "2024/december/shift-2:q92",
+    "contentSha256": "21db00e801518b4c49eab967da0476f114a3a656f43c9ad925e73f2757b3cffb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Predicts cell-cycle and cytokinesis outcomes from selective perturbations in synchronized cells."
+  },
+  {
+    "id": "2024/december/shift-2:q93",
+    "contentSha256": "4bc305d4e299b34cff7292297f2286aadc54c74d9ee7eb07ab22828df53901db",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Matches structural specializations to representative plant genera."
+  },
+  {
+    "id": "2024/december/shift-2:q94",
+    "contentSha256": "9e9000053099a6e06da9beb239c51fb9417a80ec6f6b06ffb7ce43b144752d56",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Locates a replication origin using bubble- and Y-shaped DNA intermediates."
+  },
+  {
+    "id": "2024/december/shift-2:q95",
+    "contentSha256": "b042bd245b86c250ccf43b90b6d2aea42a829f94d5406f48acdd3c0c37f86653",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Predicts between-site species turnover from dispersal, habitat heterogeneity and regional richness."
+  },
+  {
+    "id": "2024/december/shift-2:q96",
+    "contentSha256": "62b7bb30fa8caacc94b5b6567ba3001c56fb52e9136c50be7b3ab6cd5e26ef8b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes tumour microenvironment contributions to progression."
+  },
+  {
+    "id": "2024/december/shift-2:q97",
+    "contentSha256": "55c2b51f279cc60db02cbe3fd1794c9e2ded8be838d1c886c37d38ece8b30244",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "Infers transmission through gametes from a sex-specific lethal allele."
+  },
+  {
+    "id": "2024/december/shift-2:q98",
+    "contentSha256": "c7b54bcc8c8970da2fa00117c797e9f22b4359880ac12e37565fa82c618dedc0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Connects chloroplast positioning with weak- and strong-light responses."
+  },
+  {
+    "id": "2024/december/shift-2:q99",
+    "contentSha256": "62bffbf4e67cec0fbd071212931052edf83662d9a041e77d4846ecb726a564ab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-d",
+      "subsectionId": "u09-d-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes major algal groups by their characteristic storage products."
+  },
+  {
+    "id": "2024/december/shift-2:q100",
+    "contentSha256": "45843d7ca484cb6a02277ebd5ea69d225b9d0ab5689d642d7b979852268445e7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Applies inclusive fitness and relatedness to helping behavior in a social insect."
+  },
+  {
+    "id": "2024/december/shift-2:q101",
+    "contentSha256": "ee872f5ef0cfff83bbf55aab63442e554dbe4460f97288a8adb5a873dc200231",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets molecular components of canonical Wnt signaling in development."
+  },
+  {
+    "id": "2024/december/shift-2:q102",
+    "contentSha256": "14ca5f17f5bae180f23a631999dc7097e515a944474ab20efb87cc20a681626c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies conditions for a Levins-type metapopulation."
+  },
+  {
+    "id": "2024/december/shift-2:q103",
+    "contentSha256": "2dbfd840860a2b80ebcbd80b1b5bae1654fa1d5feb1b8bb3b224f8ce4f6fdd4f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes thyroid hormone biosynthesis and processing steps."
+  },
+  {
+    "id": "2024/december/shift-2:q104",
+    "contentSha256": "c10d288db9b338ccf90f06b26a2166b0d5d73de7cd68bbbeb4d1a4b496cc9683",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Uses the pH change to quantify a liberated acid and infer initial substrate amount."
+  },
+  {
+    "id": "2024/december/shift-2:q105",
+    "contentSha256": "95394208ce83ee26c3da01c01240aab6cb71b52efd5ef58a868019bc814e0321",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Matches soil-forming processes to drainage and climatic conditions."
+  },
+  {
+    "id": "2024/december/shift-2:q106",
+    "contentSha256": "bb57950c6f17db2f1f3fc2e19d57ca4ecb6fec45bfe81952017d3497d7518d27",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes carrier-mediated auxin transport and its polarity."
+  },
+  {
+    "id": "2024/december/shift-2:q107",
+    "contentSha256": "cabe5dd183afaededdb1285f7d4e5767a134eebd53d175cbe56cef5aee15ff49",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a nuclear maternal effect from reciprocal crosses and progeny phenotypes."
+  },
+  {
+    "id": "2024/december/shift-2:q108",
+    "contentSha256": "0f96375352b917b70fb928e8524802ae7e1f6bc3d574ee4bcbf4b531def3f60f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Explains the repolarizing phase of a neuronal action potential."
+  },
+  {
+    "id": "2024/december/shift-2:q109",
+    "contentSha256": "390bcbc956f128e2ffa07625e0c911f79a6a70058992ba93818b88eb532f3e52",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes translation and ER targeting by signal recognition particle."
+  },
+  {
+    "id": "2024/december/shift-2:q110",
+    "contentSha256": "8f394480da2bd8dceb39e73d5099d17b02f6cc7448632ce4d7b17957a932df8f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes recruitment, sorting and delivery during endocytosis."
+  },
+  {
+    "id": "2024/december/shift-2:q111",
+    "contentSha256": "1ef6e9c2a0a83d874d62def47bcf10d142aff19ee614402aa4bae43c913b3522",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets relationships between independent loss-of-function mutant alleles."
+  },
+  {
+    "id": "2024/december/shift-2:q112",
+    "contentSha256": "5370bed5640e4bc16ef6f3179c9a5b0cdb73dd501e0289627e1d7221a1390045",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies immunoassay controls and binding events in a serum ELISA."
+  },
+  {
+    "id": "2024/december/shift-2:q113",
+    "contentSha256": "d35c459391555e3dc6fd5bceab5e4291163118ce5f55b9940890b8182a8bffb1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Infers organizing roles and developmental timing from chick limb transplantation."
+  },
+  {
+    "id": "2024/december/shift-2:q114",
+    "contentSha256": "dcf0423d1145b553cfa652a652399cefcec6e013a97e9204197280282905fe2c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Uses variant interactions in a multimeric protein to distinguish mutant allele effects."
+  },
+  {
+    "id": "2024/december/shift-2:q115",
+    "contentSha256": "bd763e591c202d31e3e091b6e9f841e25c48ad06916c7203c09fca29bde42730",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Reads a bipartite trophic network to compare interactions across species."
+  },
+  {
+    "id": "2024/december/shift-2:q116",
+    "contentSha256": "84f925c0ba8e300b683966f30ec533d7e06620bd9cd867eee4b390f5d43d3f06",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Compares PEP carboxylase function in C4 and CAM carbon assimilation."
+  },
+  {
+    "id": "2024/december/shift-2:q117",
+    "contentSha256": "959049884141fe10ebc6f998c5712ce88bf453a27cacf9ee091e6d5466ee6bc3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes mating systems from sex-specific variation in mating success."
+  },
+  {
+    "id": "2024/december/shift-2:q118",
+    "contentSha256": "21d2e9879ca01c0c2a99e761b439f3eeead49cb4227192bb67c3e8550f1c66e3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Selects appropriate marker properties, mapping populations and genetic mapping methods."
+  },
+  {
+    "id": "2024/december/shift-2:q120",
+    "contentSha256": "b1f0a3d6fc8e86436f9c8a2a237175bc7a7f63fd6c67e8eaa1a502a29e5f9d74",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes the opposing and reversible reactions of plant central carbohydrate metabolism."
+  },
+  {
+    "id": "2024/december/shift-2:q121",
+    "contentSha256": "e8a8af672dc7794c25f56f50224ffbc37b4857bf26f18da6cd2d8ff6629b1690",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies components and activation logic of the alternative complement pathway."
+  },
+  {
+    "id": "2024/december/shift-2:q122",
+    "contentSha256": "07a89ff440b29e3395f583910c94918073f03cd0ab5689f3395df3debc6965b1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets a cellular reporter to distinguish double-strand break repair routes."
+  }
+]

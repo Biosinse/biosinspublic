@@ -1,0 +1,567 @@
+[
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q23",
+    "contentSha256": "b167d6202f0770d70ee2cb0131c8b215845ccdadde02ac05589bba82563863e4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "In standard protein kinase signaling, serine, threonine and tyrosine are common phosphoacceptors, unlike lysine."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q24",
+    "contentSha256": "7ba04e9969c345684670ed39714564325551802aea84727002cd8eb3b5a4a333",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-03"
+    },
+    "related": [],
+    "topicRationale": "Osmolarity depends on the number of solute particles rather than on total mass of covalently linked subunits."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q25",
+    "contentSha256": "b2ef5225c45ff1ff3ba5d1879e5077650c485f5d35643ab3ba048bafa5e06b82",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "A mutation in an upstream operon cistron can have a polar effect on expression of downstream cistrons."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q26",
+    "contentSha256": "024632a00c9161e0b86ef555ae4b3683c8c0300cf6be39eee8e1a344dd1f1433",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "A membrane lipid bilayer is only a few nanometers thick."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q28",
+    "contentSha256": "ef8a842f9652c46981a3f5038e6666102954962097cc467c77aaae9e090e0ef7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "An imprinting disorder can arise from inheriting both chromosome 15 copies maternally, leaving no active paternal expression at the critical locus."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q29",
+    "contentSha256": "49cb5a46143a7818181197cea40e08b096f525602107754b95519198b9089c77",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Eukaryotic promoter elements may occur upstream or within the transcribed region, as seen especially for some RNA polymerase III genes."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q30",
+    "contentSha256": "5f8dfa5b69175a70bac6388242bf71f9f1b5408712f274520bb20eba99c483db",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Eukaryotic introns occur in some rRNA and tRNA genes as well as protein-coding genes."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q31",
+    "contentSha256": "78f2345e838142e1cc8cfcc71ae5bb28e41c334874617c594229e2025f739f13",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Classic cloning vectors illustrate that replication-origin regulation influences plasmid copy number."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q32",
+    "contentSha256": "c8de0eef5dd0f8247b3a1ed57e195eea64a0ad1fd689a140390c99c71f89027b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "TATA-binding protein binds in the minor groove and bends the promoter DNA."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q33",
+    "contentSha256": "cb05d04d9d931b6b033f1ce85364df9df88d3b31905721bd4b1c53eed2944dc9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "In canonical Wnt signaling, nuclear beta-catenin switches TCF/LEF from corepressor association to transcriptional activation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q34",
+    "contentSha256": "4bc9b9b6d4cad59c5dc8c38d44e22bc4cbf6a8477791c72bb7f4cc49b7aca614",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-03"
+    },
+    "related": [],
+    "topicRationale": "Signal concentrations can be encoded in temporal features of downstream effector activity rather than simple on/off response."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q35",
+    "contentSha256": "15d57d7ff816a3ec3e3759104b089faa0fc0cb177d82161202c9d1406fe158fc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Alternative RNA processing yields membrane-bound and secreted immunoglobulin heavy chains without changing antigen specificity by recombination."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q36",
+    "contentSha256": "c457c707de0480ba7fbda89c4f9e3f52b578a85639f81c27b198f981ffddbce6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "The Arabidopsis defense marker distinguishes ethylene-associated responses from salicylate-associated responses."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q37",
+    "contentSha256": "ad284166e62e58489a21d5ce99cc8f5e8e302c01a4fb551640406f03bda1cfae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "The avian bilaminar blastoderm defines a fluid-filled space between its upper and lower cell sheets."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q38",
+    "contentSha256": "4acb345797689660617d069672948106017b23a4e4c5eaa24683e39c28b631f3",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q39",
+    "contentSha256": "87b8f73554147cbdebfee62d1b5f305009477c139dbf694ec084c9469d07c49e",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q40",
+    "contentSha256": "f70988c9519a718b3fbec85037ad24f27a4c55a07d739f4496f527de686ceabf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-02"
+    },
+    "related": [],
+    "topicRationale": "The vernalization requirement involves a flowering repressor silenced by prolonged cold."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q41",
+    "contentSha256": "656022ae2d3ac3bc17b229efb67df72ae3eee3f9bbd70eadb7dab4839b29afc4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Oxidative metabolism inactivates ABA through conversion into breakdown products including phaseic acid."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q42",
+    "contentSha256": "fe91926129304b558f9c36c837d95ba56d7ffd60c5dd6893707a1de910785296",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Aquaporins act as selective membrane channels, and conserved NPA motifs occur in both halves of many family members."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q43",
+    "contentSha256": "4889cc33fd01b250e6e2f00ff103b0ca01b022add8a7da68c10fd86852fdf104",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Glucosinolates are characteristic specialized metabolites of Brassicales, unlike the more widespread broad classes listed."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q44",
+    "contentSha256": "b3e8776a78132bbd0783d22639526e639908d6eef367e156be663e8cefd34235",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "The official key accepts both incorrect statements; light reactions drive ATP and NADPH formation on the stromal side, and carbon reduction consumes NADPH."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q45",
+    "contentSha256": "4e183ca458469bb88f200691c6dc04be6d234e071d2919ee3a52a430002e1c7f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-01"
+    },
+    "related": [],
+    "topicRationale": "Platelet morphology and megakaryocyte origin are distinguished from the overstated lifespan in the options."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q46",
+    "contentSha256": "40f6e1e7e6f98e667fc7eb8f94989b71b81d82962cbb07de520b6115b3001724",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Prostacyclin tends to relax blood vessels, whereas the other listed mediators can constrict them."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q47",
+    "contentSha256": "c28c223cfc9b4ce7dad6d9c5c8bc3ee1276d9e8e201290320424f3a1df71ab61",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Small dense-core synaptic vesicles are classically associated with catecholamine storage."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q48",
+    "contentSha256": "031899b6c5e47409df5393cef0dad065ae75333a59b7585dae081472cb36ee98",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-02"
+    },
+    "related": [],
+    "topicRationale": "Endogenous circadian rhythms can persist in constant conditions and can be synchronized by environmental cues."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q49",
+    "contentSha256": "4ee1871b74155efc25946e56a794f2b3204fdcd7a58c249d0228fbe96d48a79f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "Duplicate dominant gene action predicts a 15:1 ratio; comparison of observed and expected counts gives the stated chi-square value."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q51",
+    "contentSha256": "1e373d869ea21f907c08133604be4e330437037db4db51c9ca68b662aca02aa0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "In reciprocal translocation heterozygotes, homologous pairing at meiosis can generate a cruciform quadrivalent."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q52",
+    "contentSha256": "16bf58333d53bd94731d79bce84bb056427256b78348a99e68167d71b259f3a7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "A color-blind daughter with a single X can inherit the mutant paternal X when the egg contributes no X chromosome."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q53",
+    "contentSha256": "bb019f16987800549db219980b87ae3c9dafe881d8d0749cc8ee9063db2e6b49",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "The Melbourne nomenclature update renamed the former International Code of Botanical Nomenclature."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q54",
+    "contentSha256": "645e9a81ec87325f53f6b769e3d6ae791831a3580795650af58a8d2d26f5533b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Ordinary vascular cambium adds xylem and phloem in many eudicots and gymnosperms; this differs from unusual monocot thickening."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q55",
+    "contentSha256": "c5d4896b91aaa803b64330bcc416dc82030e7d17ed6d29c360ea741c2e86f29a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "The giant honeybee is the native Indian subcontinent species among the listed options."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q56",
+    "contentSha256": "771759b256ce1780322d6128418ef616c28c112b5591f4e6352d2e3a767dabb1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Reserve design favors lower edge exposure and greater connectivity; a high edge-to-area ratio limits core habitat."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q57",
+    "contentSha256": "5a72bf7a8b2b1f90e738f008933a6d0d34a203c332269b56a91a26332f2bbca9",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q58",
+    "contentSha256": "2cdecd27e099557a87b34484b88329b5bda0d50f51c5451350b2d02b76b7f3b8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Facilitation, tolerance and inhibition are distinct models for how established species affect later colonists."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q59",
+    "contentSha256": "c9b54020845a75c23ad99df600f708000d217871aed57f85805615fdd009929f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Local inhibition of neighboring recruits can produce greater spacing and a more uniform spatial pattern."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q60",
+    "contentSha256": "94959827f65973e2f51af4870eecf8de12e1e74fb960a064a7282d42c707c683",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "The requested comparison is a broad ordering of recorded richness among Indian taxa, not an estimate of population sizes."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q61",
+    "contentSha256": "fcbebf9d7d769bd603fb05b8160ae9fa63f3e4408e812722d0ddea03562785ad",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Higher survival in a social group can favor helpers remaining in their natal area."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q62",
+    "contentSha256": "b3e95ad4692013c334ccd8a694d93147e48ccace5df6cc989ea092514f4d7b8d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Introgression requires hybridization followed by backcrossing and retention of transferred variation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q63",
+    "contentSha256": "3eb6740f8878746ee860b6e36f4ece7d26cd9c1fe7f7c472222ea54618533b34",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Spatial distribution is assessed with defined sampling designs, unlike opportunistic ad libitum records."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q64",
+    "contentSha256": "f56cb258e507fa879b06601f27349fca98b65c0a6a83113a0f95ddccc6ba0fde",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Fossil plant classification separates true vascular lineages from fossils whose conducting cells lack characteristic tracheid wall thickening."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q65",
+    "contentSha256": "01b3b9808be52b3141d048017c470afa5348dfd3cf999ad0e9f7013410fd7eaa",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q66",
+    "contentSha256": "86674d3ef06cfb9a4a2de01333f20b17ce5c4ebcdda161d069c95d103c2dd339",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "A sandwich immunoassay uses separate capture and detection epitopes so both antibodies can bind their target independently."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q67",
+    "contentSha256": "5f9cee1d2e0141e8c868a984e97e5657eda155158d2a18329fc8f3dc7b764e69",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u12",
+      "sectionId": "u12-d",
+      "subsectionId": "u12-d-01"
+    },
+    "related": [],
+    "topicRationale": "Continuous fermentation can maintain a controlled growth state but does not inherently reduce contamination risk relative to a short batch run."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q68",
+    "contentSha256": "2ec2e33e1aacaed43c27dcfea1ac9abfb23399d1aa1c28e8a9ed72a77873e73d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u12",
+      "sectionId": "u12-e",
+      "subsectionId": "u12-e-01"
+    },
+    "related": [],
+    "topicRationale": "The item uses conventional food-processing terminology: green tea is unfermented; oxidation of black tea is traditionally called fermentation in tea manufacture."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q69",
+    "contentSha256": "7a5a849c5f826db2e2a49f78a60b37cea00fa55a8530f6765fc447bef8d4c679",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Internal leaf structure governs scattering in near-infrared reflectance, unlike wavelength regions dominated by pigment absorption."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q70",
+    "contentSha256": "bc12925b3ce861eb1233217adfafd682a65e75847a4d9fbea54d76d35446ce12",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Colocalization requires labels with separable emission channels; 488 and far-red channels are spectrally distinct."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q71",
+    "contentSha256": "424edfc87a3ff5a0e1e3cabe0802f93e293d5073e8244890b8bdaab1806fea9a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Amino-acid stereochemical notation distinguishes L/D configuration, absolute configuration, and the direction of optical rotation."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q72",
+    "contentSha256": "c813138abf4301f8e1951198f56c2f9f9d99dd09a0709ffa123785f585d8aba3",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q73",
+    "contentSha256": "2eeff35c9387bfe0ec6ec65f7f1f829b6cf49ed29f537047ca3cb1850031ef62",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "The elementary reaction scheme distinguishes the substrate dissociation constant from the Michaelis constant, which also includes catalysis."
+  },
+  {
+    "id": "2023/december-2022-june-2023/shift-2:q74",
+    "contentSha256": "eba77e9eb22244d12aff5c5b64e45cca340481a414bf4334599a188c93cee69e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "The figure contrasts hyperbolic myoglobin binding with cooperative, sigmoidal hemoglobin binding."
+  }
+]

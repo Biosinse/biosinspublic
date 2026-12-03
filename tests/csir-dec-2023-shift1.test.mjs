@@ -18,7 +18,9 @@ test('December 2023 Shift 1 serves 145 native questions, 14 native tables and 29
  assert.equal(paths.size,29);
  assert.equal(p.questions.filter(q=>q.image).length,21);
  assert.deepEqual(p.questions.filter(q=>q.optionFigures).map(q=>q.n),[10,134]);
+ assert.deepEqual(p.questions.filter(q=>q.withheld).map(q=>q.n),[115]);
  for(const q of p.questions){
+  if(q.withheld){assert.deepEqual(q.options,[]);assert.deepEqual(q.optionText,[]);assert.equal(q.image,undefined);assert.equal(q.optionFigures,undefined);assert.match(q.stem,/not displayed or scored/u);continue;}
   assert.equal(q.optionText.length,4);assert.equal(new Set(q.optionText).size,4);
   assert.ok(q.stem.trim());assert.ok(q.optionText.every(o=>o.trim()));
   assert.doesNotMatch(q.stem+' '+q.optionText.join(' '),/Save & Print|Application No|Chosen Option|https?:\/\//i);
@@ -42,13 +44,16 @@ test('December 2023 Shift 1 matches NTA alternatives and credits the dropped que
  assert.deepEqual(p.answerKey['703070'],['703070-local-1','703070-local-3']);
  assert.deepEqual(p.answerKey['703098'],['703098-local-2','703098-local-4']);
  assert.equal(p.answerKey['703092'],'dropped');
+ assert.equal(p.answerKey['703105'],'excluded');
+ assert.equal(summarise(p,{'703105':'703105-local-1'}).score,0);
+ assert.equal(choose(p,{},p.questions[114],0),false);
  for(const [id,opts,marks] of [['703070',[1,3],2],['703098',[2,4],4]])
   for(const i of opts)assert.equal(summarise(p,{[id]:id+'-local-'+i}).score,marks);
  for(const i of [1,2,3,4])assert.equal(summarise(p,{'703092':'703092-local-'+i}).score,4);
  assert.equal(summarise(p,{}).score,0);
  const answers={};
  for(const part of p.parts){
-  const qs=p.questions.filter(q=>q.part===part.id).slice(0,part.limit);
+  const qs=p.questions.filter(q=>q.part===part.id&&!q.withheld).slice(0,part.limit);
   for(const q of qs)assert.equal(choose(p,answers,q,p.answerKey[q.id]==='dropped'?0:q.options.indexOf(p.answerKey[q.id][0])),true);
  }
  assert.equal(summarise(p,answers).score,200);

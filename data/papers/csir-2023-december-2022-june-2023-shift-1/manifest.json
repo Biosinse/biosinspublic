@@ -2,7 +2,7 @@
   "format": "native-v2",
   "reviewStatus": "approved",
   "figurePolicy": "original-crops-only",
-  "nativeBlobSha": "d95e0fa4492d4617a54e38d642ebe0c6df667c67",
+  "nativeBlobSha": "40a47040ceae9746f126bcaca33f856859fa41bf",
   "keySource": "https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20251007135952022Final_Answer_Keys_All_Subjects_Dec-2022_June-2023_07Oct2025.pdf#page=3",
   "source": "Original NTA December 2022–June 2023 merged-cycle Life Sciences Shift 1 question paper preserved by the National Digital Library of India, 6 June 2023, 9 AM–12 PM. English question text and all original printed question IDs preserved. Figure assets use bounded original crops from the checksum-verified examination pages.",
   "answerKeyType": "official-source-copy",
@@ -199,9 +199,7 @@
     "703064": [
       "703064-local-1"
     ],
-    "703065": [
-      "703065-local-1"
-    ],
+    "703065": "excluded",
     "703066": [
       "703066-local-1"
     ],
@@ -355,9 +353,7 @@
     "703116": [
       "703116-local-2"
     ],
-    "703117": [
-      "703117-local-2"
-    ],
+    "703117": "excluded",
     "703118": [
       "703118-local-2"
     ],
@@ -442,5 +438,9 @@
     "703145": [
       "703145-local-3"
     ]
+  },
+  "answerNotes": {
+    "703065": "Question not available for attempts or scoring.",
+    "703117": "Question not available for attempts or scoring."
   }
 }
