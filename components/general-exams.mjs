@@ -7,29 +7,38 @@ const card=(title,description,url,mark='book',meta='Study pathway')=>{
  const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+escape(meta)+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p><span class="text-link">'+(url?'Explore '+icon('arrow'):'Planned · not yet available')+'</span>';
  return url?'<a class="directory-card" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
 };
-const page=(url,title,description,crumbs,body)=>({path:url,title,description,pillar:'',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>',indexable:true});
+const page=(url,title,description,crumbs,body)=>({path:url,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>',indexable:false});
 const section=(title,body)=>'<section class="directory-group"><h2>'+escape(title)+'</h2>'+body+'</section>';
 const notice=copy=>'<div class="directory-notice"><strong>Content status</strong><p>'+escape(copy)+'</p></div>';
 const entryList=entries=>'<ul class="ge-entry-list">'+entries.map(t=>'<li><span>'+escape(t)+'</span><small>Planned</small></li>').join('')+'</ul>';
+export function generalCatalogueSection(){
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue">'+section('Browse the complete catalogue',notice(catalogueEntryCount+' editorial catalogue entries including cross-listed recruitment, subjects and practice resources. Planned does not mean applications are open.')+grid(groups.map(g=>card(g.title,g.description,path(g.slug),'book','Explore category'))))+'</div>';
+}
 export function makeGeneralExamPages(){
  const pages=[];
  const stateRoot=path('state'),ka=path('state','karnataka'),fda=path('state','karnataka','fda-sda'),p2=fda+'paper-2/',kn=p2+'kannada/';
- pages.push(page(root,'General Competitive Examinations','Find your examination, explore the subject library and prepare with purpose.',[['General Competitive Exams']],notice(catalogueEntryCount+' catalogue entries across examination, subject and practice directories. Entries may overlap; planned does not mean currently open.')+section('Find your pathway',grid(groups.map(g=>card(g.title,g.description,path(g.slug),g.icon,'Explore category'))))+section('Featured pathway',grid([card('Karnataka FDA & SDA','Paper and subject navigation for the first planned study collection.',fda,'book','Karnataka · outline')]))));
  for(const g of groups){
    const url=path(g.slug);
    if(g.slug==='state'){
-     pages.push(page(url,g.title,g.description,[...base,[g.title]],['State','Union territory'].map(kind=>section(kind==='State'?'States':'Union territories',grid(states.filter(s=>s.kind===kind).map(s=>card(s.title,stateExamNames[s.title].length+' planned recruitment pathways.',path('state',s.slug),'globe',s.kind)))).join('')));
+     const stateSections=['State','Union territory'].map(kind=>{
+       const cards=states.filter(s=>s.kind===kind).map(s=>card(s.title,stateExamNames[s.title].length+' planned recruitment pathways.',path('state',s.slug),'globe',s.kind));
+       return section(kind==='State'?'States':'Union territories',grid(cards));
+     }).join('');
+     pages.push(page(url,g.title,g.description,[...base,[g.title]],stateSections));
    }else{
-     pages.push(page(url,g.title,g.description,[...base,[g.title]],notice('Editorial roadmap; names and selection methods require official verification before publishing study material.')+grid(g.families.map(f=>card(f.title,f.entries.length+' planned entries.',path(g.slug,f.slug),'book','Explore directory')))));
-     for(const f of g.families) pages.push(page(path(g.slug,f.slug),f.title,'Browse proposed study and recruitment pathways.',[...base,[g.title,url],[f.title]],notice('Planned directory only. Some entries are not standalone written examinations or regular recruitment cycles.')+entryList(f.entries)));
+     const cards=g.families.map(f=>card(f.title,f.entries.length+' planned entries.',path(g.slug,f.slug),'book','Explore directory'));
+     pages.push(page(url,g.title,g.description,[...base,[g.title]],notice('Editorial roadmap; names and selection methods require official verification before publishing study material.')+grid(cards)));
+     for(const f of g.families){
+       pages.push(page(path(g.slug,f.slug),f.title,'Browse proposed study and recruitment pathways.',[...base,[g.title,url],[f.title]],notice('Planned directory only. Some entries are not standalone written examinations or regular recruitment cycles.')+entryList(f.entries)));
+     }
    }
  }
  for(const s of states){
    const url=path('state',s.slug);
    const entries=stateExamNames[s.title];
-   pages.push(page(url,s.title+' examinations','Browse proposed state and territorial recruitment pathways.',[...base,['State government exams',stateRoot],[s.title]],notice('Editorial roadmap. Check the official recruitment authority for current notices.')+(s.slug==='karnataka'?section('Featured pathway',grid([card('FDA & SDA','First and Second Division Assistant study outline.',fda,'book','Outline available')])):'')+section('Examination and recruitment directory',entryList(entries))));
+   const featured=s.slug==='karnataka'?section('Featured pathway',grid([card('FDA & SDA','First and Second Division Assistant study outline.',fda,'book','Outline available')])):'';
+   pages.push(page(url,s.title+' examinations','Browse proposed state and territorial recruitment pathways.',[...base,['State government exams',stateRoot],[s.title]],notice('Editorial roadmap. Check the official recruitment authority for current notices.')+featured+section('Examination and recruitment directory',entryList(entries))));
  }
-
  const fdaCrumbs=[...base,['State government exams',stateRoot],['Karnataka',ka],['FDA & SDA',fda]];
  pages.push(page(fda,'Karnataka FDA & SDA','First and Second Division Assistant study pathway.',[...fdaCrumbs.slice(0,-1),['FDA & SDA']],notice('Preparation outline only. Exam pattern, eligibility and dates must be verified against the applicable official recruitment notice before publication.')+section('Study by paper',grid([card('Paper I','General Knowledge; outline in preparation.',null),card('Paper II','General Kannada, English and Computer Knowledge.',p2,'book','Outline available'),card('Compulsory Kannada','Qualifying language pathway in preparation.',null)]))));
  pages.push(page(p2,'Paper II','Explore the proposed language and computer knowledge study subjects.',[...fdaCrumbs,['Paper II']],grid([card('General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · Chapter directory',kn,'book','Outline available'),card('General English','Grammar, vocabulary and comprehension.',null),card('Computer Knowledge','Computer fundamentals and applications.',null)])));

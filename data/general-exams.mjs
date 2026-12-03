@@ -1,5 +1,5 @@
 // General competitive exams only. Entries are editorial navigation, not official notices.
-export const root='/general-exams/';
+export const root='/exams/general/';
 export {groups,stateExamNames,catalogueEntryCount} from './general-exam-catalogue.mjs';
 const names=['Andhra Pradesh','Arunachal Pradesh','Assam','Bihar','Chhattisgarh','Goa','Gujarat','Haryana','Himachal Pradesh','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Manipur','Meghalaya','Mizoram','Nagaland','Odisha','Punjab','Rajasthan','Sikkim','Tamil Nadu','Telangana','Tripura','Uttar Pradesh','Uttarakhand','West Bengal','Andaman and Nicobar Islands','Chandigarh','Dadra and Nagar Haveli and Daman and Diu','Delhi','Jammu and Kashmir','Ladakh','Lakshadweep','Puducherry'];
 export const states=names.map((title,i)=>({title,slug:title.toLowerCase().replaceAll(' ','-'),kind:i<28?'State':'Union territory'}));
