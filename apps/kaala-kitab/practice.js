@@ -211,9 +211,9 @@ function buildQuestions(){
   let requested;
   if(state.countMode==='all') requested=total;
   else requested=Number(state.count)||0;
-  if(total===0) return {questions:[], total, requested:0, warnings:[...warnings,'No eligible questions for '+state.mode+'.'], allocation:[]};
+  if(total===0) return {questions:[], total, requested:0, warnings:[...warnings,'No questions available for '+state.mode+'.'], allocation:[]};
   if(!Number.isInteger(requested)||requested<=0) return {questions:[], total, requested, warnings:[...warnings,'Choose a question count.'], allocation:[]};
-  if(requested>total) return {questions:[], total, requested, warnings:[...warnings,'Only '+total+' eligible question(s) in this scope. Use \u201CUse all eligible\u201D or reduce the count.'], allocation:[]};
+  if(requested>total) return {questions:[], total, requested, warnings:[...warnings,'Only '+total+' question(s) available in this scope. Use \u201CUse all\u201D or reduce the count.'], allocation:[]};
   const {alloc}=allocationFor(requested, groups);
   const seed=(Date.now()%2147483647)+Math.floor(Math.random()*100000);
   const rand=mulberry(seed);
@@ -374,7 +374,7 @@ function visibleLeaves() {
 }
 function renderBuilder() {
   const view=document.getElementById('view-builder');
-  view.innerHTML=`<div class="builder-intro"><div class="builder-copy"><span class="eyebrow">SSC ENGLISH · PRACTICE STUDIO</span><h2>Create a mock test</h2><p>Choose what you have studied. Build a test around your own pace and goals.</p><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div><div class="builder-art">${studioArt.book}</div></div>
+  view.innerHTML=`<div class="builder-intro"><div class="builder-copy"><h2>Master Your Vocabulary</h2><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div><div class="builder-art">${studioArt.book}</div></div>
     <div class="builder-layout"><section class="topic-panel"><div class="panel-heading"><h3><span class="step-index">01</span> Study topics</h3>
     <button class="text-action" type="button" id="clearSelBtn">Clear selection</button></div>
     <label class="search-field"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
@@ -461,7 +461,7 @@ function updateLeafCount(leaf) {
   const cfg=perLeafCfg(leaf.id);
   const total=filteredPool(leaf,state.mode).length;
   const range=cfg.from!=null||cfg.to!=null?' · '+(cfg.from??1)+'–'+(cfg.to??metadata(leaf).max):'';
-  node.textContent=total.toLocaleString('en-IN')+' eligible entries'+range;
+  node.textContent=total.toLocaleString('en-IN')+' questions'+range;
 }
 function renderConfig() {
   const el=document.getElementById('configCard');
@@ -475,7 +475,7 @@ function renderConfig() {
       '</div></section>' : '')+
     group('countMode','Questions',[...[10,20,25,50,100,200].map(n=>['preset-'+n,n]),['all','All'],['custom','Custom']],state.countMode)+
     (state.countMode==='custom'?'<label class="custom-field">Number of questions<input id="customCount" type="number" inputmode="numeric" min="1" step="1" value="'+esc(state.count||'')+'"></label>':'')+
-    group('order','Question order',[['source','Source order'],['shuffled','Random order']],state.order)+
+    group('order','Question order',[['source','Alphabetical order'],['shuffled','Random order']],state.order)+
     (state.mode==='drills'?'<details class="advanced"><summary>Answer options</summary><label><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'>Use only words from my selected range</label><p class="small muted">Narrow ranges can use typed recall.</p></details>':'');
   function selectLetter(letter) {
     toggleBookLetter(letter);
@@ -512,7 +512,7 @@ function renderSummary(){
   const mixed=valid && groups.length>1?allocationFor(count,groups).alloc:[];
   const single=state.selected.size===1?leafById([...state.selected][0]):null;
   const replay=state.mode==='original' && single && perLeafCfg(single.id).set!=='ALL' && total>0;
-  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No eligible questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
+  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No questions available in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
   el.innerHTML=`<h3><span class="step-index">03</span> Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · '+esc(letter):''}</p>
     <dl class="summary-metrics"><div><dt>Available</dt><dd>${total.toLocaleString('en-IN')}</dd></div>
     <div><dt>Questions</dt><dd>${valid?count:'—'}</dd></div><div><dt>Duration</dt><dd>${valid?fmtClock(count*20):'—'}</dd></div></dl>
@@ -520,7 +520,7 @@ function renderSummary(){
     ${dups?'<p class="small muted">'+dups+' duplicate questions excluded.</p>':''}
     ${issue?'<p role="status" class="scope-warning">'+esc(issue)+'</p>':''}
     <button class="btn start" id="startBtn" type="button" ${valid?'':'disabled'}>Start test</button>
-    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' eligible questions</button>':''}
+    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' questions</button>':''}
     ${replay?'<button class="btn secondary" id="replayBtn" type="button">Replay this set in printed order</button>':''}
     <p class="small muted">20 seconds per question. The timer continues while you are away.</p>`;
   el.querySelector('#startBtn').onclick=()=>startTest(false);
