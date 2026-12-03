@@ -79,3 +79,20 @@ test('three sourced Kannada chapters retain complete lessons and original quizze
   assert.equal((html.match(/data-kg-pair data-first=/g)||[]).length,c.number===4?24:0);
  }
 });
+
+test('numbered alphabet legends stay in native HTML and existing controls remain available',()=>{
+ const html=kannadaAlphabetBody();
+ assert.match(html,/ಉಚ್ಚಾರಣಾ ಸ್ಥಾನಗಳು/);
+ assert.match(html,/ka-legend-en/);
+ assert.match(html,/ಮೂರು ಅಥವಾ ಹೆಚ್ಚು ಮಾತ್ರೆಗಳು/);
+ assert.equal((html.match(/data-ge-art="/g)||[]).length,5);
+ assert.equal((html.match(/data-ge-explanation="/g)||[]).length,30);
+});
+test('grammar chapters reuse alphabet square tiles and preserve bilingual content',()=>{
+ for(const c of grammarChapters){
+  const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
+  assert.match(html,/kg-category-tiles/);
+  assert.match(html,/ಕನ್ನಡ \+ ಇಂಗ್ಲಿಷ್/);
+  assert.ok(c.sections.every(s=>s.english.length>100));
+ }
+});

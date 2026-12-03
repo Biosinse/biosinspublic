@@ -87,3 +87,11 @@
 .ka-editorial .ge-lesson .ka-concept [lang=kn] [lang=kn],.ka-editorial .ge-lesson .ka-kannada [lang=kn]{font-size:inherit;line-height:inherit}
 .ka-editorial .ge-lesson .ka-concept p[lang=kn]{font-size:inherit}
 }
+
+/* Numbered artwork: explanation remains native, selectable HTML in both reading modes. */
+@layer responsive{
+.ka-numbered-figure{margin:20px auto;max-width:900px}
+.ka-numbered-figure img{display:block;width:100%;height:auto;border-radius:12px}
+.ka-editorial .ka-legend-en{display:block;font-size:.85em;color:var(--muted);line-height:1.6}
+.ka-editorial .ka-legend-en[hidden]{display:none!important}
+}

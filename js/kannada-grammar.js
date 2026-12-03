@@ -2,7 +2,7 @@ const root=document.querySelector('[data-kg-chapter]');
 if(root){
  const langKey='biosins.general.kannada.language.v1';
  const key='biosins.general.kannada.'+root.dataset.kgChapter+'.checks.v1';
- let mode='kn';try{if(localStorage.getItem(langKey)==='bilingual')mode='bilingual';}catch{}
+ let mode='bilingual';try{if(localStorage.getItem(langKey)==='kn')mode='kn';}catch{}
  const setMode=m=>{mode=m;root.dataset.kaLanguage=m;root.querySelectorAll('.kg-english').forEach(el=>el.hidden=m!=='bilingual');root.querySelectorAll('[data-kg-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kgMode===m)));try{localStorage.setItem(langKey,m);}catch{}};
  root.querySelectorAll('[data-kg-mode]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.kgMode)));setMode(mode);
  const fields=[...root.querySelectorAll('[data-kg-question]')];
