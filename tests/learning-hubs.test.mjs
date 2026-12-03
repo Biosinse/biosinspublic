@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {shell} from '../components/ui.mjs';
 import {premiumHome} from '../components/home.mjs';
 import {generalExamHub,generalHubPath,generalSubjects} from '../components/general-exam-hub.mjs';
 import {makePages} from '../components/pages.mjs';
@@ -31,3 +32,20 @@ test('general exam category cards feature eight unique original gold emblems',()
 });
 
 test('Biology landing provides exactly three independent learning destinations',()=>{const page=makePages().find(p=>p.path==='/biology/');assert.ok(page);const cards=[...page.content.matchAll(/class="hub-item biology-pathway-card" href="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(cards,['/academics/','/exams/','/explore/']);for(const label of ['Academics','Competitive Examinations','Explore'])assert.ok(page.content.includes('<h2>'+label+'</h2>'));});
+
+test('shared navigation represents both learning worlds, not only biology',()=>{
+ for(const [path,pillar,current] of [['/','',''],['/biology/','','/biology/'],['/academics/','academics','/biology/'],['/exams/','exams','/biology/'],['/explore/','explore','/biology/'],['/exams/general/','exams','/exams/general/'],['/exams/general/subjects/','exams','/exams/general/'],['/exams/english-practice/','exams','/exams/general/'],['/exams/static-gk/','exams','/exams/general/']]){
+  const html=shell({title:'Test',description:'Test',content:'',path,pillar});
+  const desktop=html.match(/<nav class="desktop-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  const mobile=html.match(/<nav id="mobile-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  for(const nav of [desktop,mobile]){
+   assert.match(nav,/href="\/biology\/"[^>]*>Biology &amp; Life Sciences/);
+   assert.match(nav,/href="\/exams\/general\/"[^>]*>General Competitive Exams/);
+   assert.doesNotMatch(nav,/href="\/(academics|explore|exams)\/"|>Academics<|>Competitive Exams<|>Explore</);
+   const active=[...nav.matchAll(/href="([^"]+)" aria-current="(?:page|location)"/g)].map(m=>m[1]);
+   assert.deepEqual(active,current?[current]:[]);
+  }
+  assert.match(html,/class="search-link"|aria-label="Search BioSins"/);
+  assert.match(html,/aria-label="My learning"/);
+ }
+});
