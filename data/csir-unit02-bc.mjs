@@ -73,13 +73,13 @@ export const unit02BC={
  ['Glycosome','A glycosome is a peroxisome-related compartment that houses several glycolytic enzymes in some unicellular eukaryotes.','Its contents support metabolism, so it is not a storage, digestive or water-expelling vacuole.']
  ],'Identify a specialized compartment by what it contains and whether it stores, digests, expels or metabolizes that material.')],
  B10:[t('Actin assembly and cell mechanics',[
- ['Polarity','Barbed (+) and pointed (−) ends','Defined by subunit orientation, not cell movement direction.'],
- ['Treadmilling','Growth at one end balances loss at the other under appropriate conditions','Constant length does not imply stationary subunits.'],
- ['Arp2/3','Nucleates branches','Common in branched protrusive networks.'],
- ['Formins','Often elongate unbranched filaments','Mechanical role differs from branching.'],
- ['Myosin','Actin-based motors mediate transport or force','Most move barbed-ward; myosin VI is an exception.'],
- ['Cortex and ring','Actomyosin shapes cortex and constricts animal cleavage furrows','Plant cytokinesis builds a cell plate.']
- ],'Resolve filament polarity, turnover and motor direction separately.')],
+ ['Polarity','Actin subunits assemble with a common orientation. The barbed (+) and pointed (−) ends therefore have different assembly properties.','The end labels describe molecular polarity, not electrical charge or the direction in which the cell is moving.'],
+ ['Treadmilling','At appropriate free-actin concentrations, subunits add at the barbed end while others leave the pointed end at a matching rate.','Average length stays constant despite continued subunit turnover. The filament does not have to slide as a whole.'],
+ ['Arp2/3 complex','Arp2/3 can nucleate a daughter filament from the side of an existing filament, typically at about 70 degrees.','The junction anchors the daughter pointed end; its barbed end can grow away from the branch.'],
+ ['Formins','Many formins nucleate unbranched filaments and stay associated with the growing barbed end while new subunits are added.','This supports continued linear growth and differs from creating a branch on the side of an existing filament.'],
+ ['Myosins','These ATP-powered motors generate force or move cargo along actin. Most move toward the barbed end of their track.','Myosin VI is a well-known exception: it moves toward the pointed end of the actin filament.'],
+ ['Cortex and contractile ring','Cortical actin helps support animal cell shape. In cytokinesis, an actin–myosin II ring contributes to constriction of the cleavage furrow.','Animal cells typically pinch inward. Plant cells instead assemble a cell plate that expands outward.']
+ ],'Track end polarity, exchange of subunits and motor direction as separate properties.')],
  B11:[t('Microtubules, motors and axonemes',[
  ['Microtubule wall','Usually 13 α/β-tubulin protofilaments in cytoplasmic microtubules','Exchangeable GTP is on β-tubulin.'],
  ['Dynamic instability','Switches between growth and shortening at individual ends','Catastrophe is growth-to-shrinkage; rescue is the reverse.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B10:['Cytoskeleton - Actine filament -- Smart-Servier.png','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'The structure of an actin filament.'],
  B11:['Microtubule structure.png','Thomas Splettstoesser','CC BY-SA 4.0',sa('4.0'),'Tubulin subunits assembled into a hollow microtubule.'],
  B12:['Cytoskeleton - Actine filament Microtubule Intermediate filament -- Smart-Servier.jpg','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'Actin, intermediate filaments and microtubules compared.'],
  C1:['Gene structure eukaryote 2 annotated.svg','Thomas Shafee','CC BY 4.0',by('4.0'),'Gene landmarks and the relationship between DNA and RNA.'],

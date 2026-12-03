@@ -89,3 +89,8 @@ unit02Extended.B9[0].originalFigure={
  caption:'The cutaway locates the tonoplast around the central vacuole, inside the separate plasma membrane of a mature plant cell. The lower panels compare four representative vacuolar roles: degradation, protein storage, removal of excess water, and digestion of ingested particles. They are comparisons from different cell contexts, not a set of compartments in the same plant cell. Not to scale.',
  width:1000,height:950,blended:true
 };
+unit02Extended.B10[0].originalFigure={
+ src:'/assets/csir/unit02/original/actin-assembly-and-mechanics-biosins.svg',
+ caption:'A helical actin filament has distinct barbed and pointed ends. During treadmilling, balanced addition and loss can leave average length unchanged. Below, Arp2/3 nucleates a daughter branch, while a formin illustrates unbranched growth at the barbed end. Motor arrows identify movement along actin, not movement of the filament. Not to scale.',
+ width:1000,height:915,blended:true
+};
