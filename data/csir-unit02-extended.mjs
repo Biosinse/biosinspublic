@@ -90,9 +90,9 @@ unit02Extended.B9[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B10[0].originalFigure={
- src:'/assets/csir/unit02/original/actin-assembly-and-mechanics-biosins.svg',
- caption:'A helical actin filament has distinct barbed and pointed ends. During treadmilling, balanced addition and loss can leave average length unchanged. Below, Arp2/3 nucleates a daughter branch, while a formin illustrates unbranched growth at the barbed end. Motor arrows identify movement along actin, not movement of the filament. Not to scale.',
- width:1000,height:915,blended:true
+ src:'/assets/csir/unit02/original/actin-assembly-and-mechanics-biosins.webp',
+ caption:'At a suitable actin monomer concentration, addition at the barbed end can balance loss at the pointed end, preserving average filament length. Arp2/3 nucleates a branch from the side of an existing filament. Formin associates with a growing barbed end to support unbranched assembly. See the native table for myosin transport. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B11[0].originalFigure={
  src:'/assets/csir/unit02/original/microtubules-and-axonemes-biosins.svg',
