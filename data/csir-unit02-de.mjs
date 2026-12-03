@@ -13,15 +13,15 @@ export const unit02DE = {
   ['Cytokinesis','The cytoplasm divides. In this normal diploid example, each daughter cell ends with a 2n, 2C nucleus.','Nuclear division and cytoplasmic division are distinct. If the former occurs without the latter, one cell can contain multiple nuclei.'],
   ['Endoreduplication','Successive rounds of DNA synthesis without intervening mitosis can raise nuclear DNA content beyond the usual diploid cycle.','High DNA content alone does not prove that a cell is in mitosis; consider how the DNA accumulated.']
  ],'Track n for chromosome sets and C for DNA amount. In a typical diploid mitotic cycle only C doubles during S phase.')],
- D2: [table('Cyclin–CDK control and checkpoint logic',['Control','Effect','Predict the consequence'],[
-  ['Cyclin D–CDK4/6','In a typical mammalian cell, mitogenic inputs promote Cyclin D and phosphorylation of RB.','Active RB restrains E2F-dependent expression; release of repression favours entry into S phase.'],
-  ['Cyclin E–CDK2 and Cyclin A–CDK2','Cyclin E-associated activity drives the G₁/S transition; Cyclin A-associated activity supports S phase.','Cyclin abundance and kinase activity are different measurements; inhibitors and phosphorylation also matter.'],
-  ['Cyclin B–CDK1','Drives entry into mitosis. Wee1 adds inhibitory phosphorylation and Cdc25 removes it.','Blocking Cdc25 can delay mitotic entry even when Cyclin B has accumulated.'],
-  ['p53 and p21','One DNA-damage response can increase p53-dependent p21 expression and suppress cyclin–CDK activity.','Arrest creates an opportunity for repair; damage need not lead immediately to apoptosis.'],
-  ['Replication licensing','Replication origins are licensed before S phase; the cell prevents renewed licensing during S phase and after.','Once-per-cycle replication depends on separating licensing from origin activation.'],
-  ['Spindle assembly checkpoint','Unattached kinetochores signal against APC/C–CDC20 activity.','The checkpoint delays anaphase rather than repairing attachments directly.'],
-  ['APC/C and separase','APC/C-dependent securin destruction frees separase; separase cleaves cohesin to allow separation.','APC/C is a ubiquitin ligase, not the protease that cleaves cohesin; Cyclin B destruction helps mitotic exit.']
- ],'To predict arrest, identify the immediate downstream transition that the disrupted regulator normally permits.')],
+ D2: [table('Cyclin–CDK control and checkpoint logic',['Control','Effect','Exam distinction'],[
+  ['Cyclin D–CDK4/6','In a typical mammalian cell, growth signals can increase cyclin D activity. Cyclin D–CDK4/6 helps relieve RB-mediated restraint of E2F.','RB is the brake in this comparison. E2F promotes expression of many genes needed for entry into S phase.'],
+  ['Cyclin E–CDK2 and cyclin A–CDK2','Cyclin E–CDK2 helps the cell cross the G₁/S transition. Cyclin A–CDK2 supports events as S phase progresses.','The amount of cyclin is not the same as CDK activity, which also depends on other regulators.'],
+  ['Cyclin B–CDK1','Cyclin B–CDK1 helps initiate mitosis. Wee1 adds inhibitory phosphorylation, whereas Cdc25 removes that inhibitory phosphate.','The complex can accumulate before becoming active. Read the regulatory state as well as the amount of cyclin.'],
+  ['p53 and p21','DNA damage can stabilize p53, which can increase expression of the CDK inhibitor p21 and delay progression.','The p53–p21 response can give the cell time for repair. It does not mean that every damaged cell immediately dies.'],
+  ['Replication licensing','Replication origins gain the capacity to initiate before S phase. The normal cycle prevents renewed licensing once replication starts.','Licensing an origin and starting DNA synthesis at that origin are separate events controlled at different times.'],
+  ['Spindle assembly checkpoint','Unattached kinetochores generate a wait signal that restrains APC/C–CDC20 and delays anaphase.','This checkpoint buys time for proper attachment. It does not itself attach the chromosomes or separate sisters.'],
+  ['APC/C and separase','APC/C–CDC20 promotes securin destruction. Separase is then free to cleave cohesin so the sister chromatids can separate.','APC/C marks regulators for destruction; separase is the enzyme that cuts cohesin. These are different jobs.']
+ ],'For each checkpoint, identify the transition being delayed and what the cell has not yet completed.')],
  D3: [table('Mitosis: structural landmarks and segregation',['Stage or structure','What changes','Exam distinction'],[
   ['Prophase','Chromatin condenses and the spindle begins to assemble.','In a typical open mitosis, the nuclear envelope has not yet fully disassembled.'],
   ['Prometaphase','Nuclear-envelope breakdown allows spindle microtubules to contact kinetochores.','A centromere is a chromosomal region; a kinetochore is the protein assembly built there.'],
@@ -134,7 +134,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- D2:commons('Role of CDK4, cyklin D, Rb and E2F in cell cycle regulation.jpg','Rachel Conyers, Sophie Young and David M. Thomas','CC BY 3.0','https://creativecommons.org/licenses/by/3.0/','Cyclin D–CDK4 activity affects RB–E2F control at the G₁/S transition.'),
  D3:commons('Mitosis Stages.svg','Ali Zifan; spelling correction by Cmglee','CC BY-SA 4.0',bysa4,'Chromosome, spindle and nuclear changes across the stages of open mitosis.'),
  D4:commons('Meiosis Stages.svg','Ali Zifan','CC BY-SA 4.0',bysa4,'The first division separates homologs; the second separates sister chromatids.'),
  D5:commons('Nicoletti assay 2.png','Shinryuu','Public domain',publicDomain,'DNA-content histogram showing an apoptotic sub-G₁ fraction alongside the cycling population. Here the printed 2n and 4n labels refer to DNA content, not ploidy.'),
