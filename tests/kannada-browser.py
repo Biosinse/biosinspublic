@@ -36,7 +36,7 @@ def run(browser, width, height):
     page.goto(ORIGIN + ROOT + "alphabet/")
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     select_mode(page, "[data-ka-mode=kn]", "kn")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28),("idioms",28),("proverbs",28),("figures-of-speech",28),("prosody",28),("sentence-correction",28),("spelling",28),("kannada-literature",28)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28),("idioms",28),("proverbs",28),("figures-of-speech",28),("prosody",28),("sentence-correction",28),("spelling",28),("kannada-literature",28),("authors-and-works",28)]:
         print(f"{browser.browser_type.name} at {width} x {height}: {slug}", flush=True)
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
@@ -244,6 +244,20 @@ def run(browser, width, height):
             expect(page).to_have_url(ORIGIN + ROOT + "spelling/")
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "kannada-literature/")
+        if slug == "authors-and-works":
+            expect(page.locator("[data-kg-visual=author-work-map] + .ge-table table")).to_be_visible()
+            expect(page.locator("[data-kg-bank-row]")).to_have_count(100)
+            search = page.locator("[data-kg-bank-search]")
+            expect(search).to_be_enabled()
+            search.fill("ಗದುಗಿನ ಭಾರತ")
+            expect(page.locator("[data-kg-bank-count]")).to_have_text("1 / 100")
+            expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಕುಮಾರವ್ಯಾಸ")
+            page.locator("[data-kg-bank-reset]").click()
+            expect(page.locator("[data-kg-bank-count]")).to_have_text("100 / 100")
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "kannada-literature/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "authors-and-works/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
