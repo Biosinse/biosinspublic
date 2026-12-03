@@ -75,9 +75,9 @@ unit02Extended.B6[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B7[0].originalFigure={
- src:'/assets/csir/unit02/original/peroxisomal-metabolism-and-import-biosins.svg',
- caption:'The cutaway shows one enclosing membrane around an enzyme-rich matrix. Many matrix enzymes come from the cytosol, and some can enter while folded. Below, compare fatty-acid shortening in a mammalian peroxisome with the role of a plant glyoxysome in making precursors for sugars during seed germination. The entire conversion to sugars does not occur inside the glyoxysome. Not to scale.',
- width:1000,height:850,blended:true
+ src:'/assets/csir/unit02/original/peroxisomal-metabolism-and-import-biosins.webp',
+ caption:'The peroxisomal matrix lies inside a single membrane. PEX5 recognizes a C-terminal PTS1 on many matrix proteins and helps deliver cargo to the membrane; the figure illustrates recognition of folded cargo, not the complete PEX5 cycle. Catalase and other matrix enzymes are shown separately. The table compares mammalian peroxisomes and plant glyoxysomes. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B8[0].originalFigure={
  src:'/assets/csir/unit02/original/chloroplast-topology-and-plastids-biosins.svg',
