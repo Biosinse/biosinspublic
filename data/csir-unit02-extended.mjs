@@ -175,11 +175,10 @@ unit02Extended.E1[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.E2[0].originalFigure={
- src:'/assets/csir/unit02/original/population-curve-reading-biosins.svg',
- caption:'An abstract, unit-free sketch of four textbook curve regions. The small illustrations show why a cell count and total biomass can tell different stories. No plotted values or intervals represent measured data.',
- width:1000,height:870,blended:true
+ src:'/assets/csir/unit02/original/population-curve-reading-biosins.webp',
+ caption:'The curve is a unit-free illustration of four textbook regions, not measured data. Exponential growth is drawn as an approximately straight rise on a log viable-count axis. The icons distinguish counting cells from estimating their total biomass. No plotted values or time intervals are specified.',
+ width:1536,height:1024,blended:true
 };
-
 unit02Extended.E3[0].originalFigure={
  src:'/assets/csir/unit02/original/microbial-cell-division-morphology-biosins.svg',
  caption:'Original shaded cutaways of representative microbial cells. Compare a constricting outline, an attached pair with a visible septum, and separated daughters. The diagram illustrates morphology rather than species identity, elapsed time or molecular machinery. Not to scale.',
