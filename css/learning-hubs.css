@@ -57,25 +57,16 @@
 @media(max-width:680px){.hub-duo,.hub-quick-grid,.hub-beyond-grid,.hub-grid{grid-template-columns:1fr}.hub-feature{min-height:310px;border-radius:19px}.hub-feature-copy{max-width:80%}.hub-feature-art{right:-6%;width:45%;top:22%}.hub-section-heading{display:block}.hub-section-heading>p{margin-top:6px}.hub-home-intro,.hub-page .hub-intro{padding-block:36px}.hub-quick-card,.hub-quick-card.home-practice-card{padding:16px;gap:11px}.hub-quick-card h3{font-size:17px}.hub-home-heading h1,.hub-intro h1{font-size:clamp(39px,10.5vw,58px)}.hub-home-footer{padding:30px 0}}
 @media(prefers-reduced-motion:reduce){.hub-item,.hub-quick-card,.hub-primary-link>span{transition:none;transform:none}}
 
-/* Two-world homepage: compact, accessible shortcuts; scoped to home. */
+/* Clean homepage portals: each card has a single destination. */
 .home-page .hub-home-intro{padding-block:clamp(28px,4vw,56px)}
 .home-page .hub-home-paths{padding-top:12px}
-.home-page .hub-feature{min-height:0;padding:clamp(18px,2.8vw,32px);transition:box-shadow .22s ease,border-color .22s ease}
-.home-page .hub-feature-copy{max-width:77%;min-height:110px;margin:22px 0 12px}
-.home-page .hub-feature h3{font-size:clamp(30px,3.6vw,48px);margin:0;line-height:1.06}
-.home-page .hub-feature-art{top:55px;right:-3%;width:44%;opacity:.8}
-.home-page .hub-feature-copy{position:relative;z-index:1}
-.home-page .hub-mini-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 19px;position:relative;z-index:1}
-.home-page .hub-mini-link{display:flex;align-items:center;gap:8px;min-height:46px;padding:10px;border-radius:11px;border:1px solid #ffffff35;background:#ffffff12;color:inherit;font-size:13px;font-weight:600;line-height:1.3;transition:background .18s ease,border-color .18s ease}
-.home-page .hub-mini-link>span{flex:1;min-width:0;overflow-wrap:anywhere}
-.home-page .hub-mini-link .icon{width:17px;height:17px;flex:none}
-.home-page .hub-mini-link .icon:last-child{width:13px;height:13px}
-.home-page .hub-general .hub-mini-link{background:#fffaf0;border-color:#c9b99d}
-.home-page .hub-general .hub-exam-links>a{background:#f6f0e5;border-color:#ad9d7e70}
-.home-page .hub-exam-links{margin-bottom:15px}
+.home-page .hub-feature{min-height:310px;padding:clamp(22px,3vw,36px);text-decoration:none;transition:box-shadow .22s ease,border-color .22s ease}
+.home-page .hub-feature-copy{max-width:75%;margin:24px 0 16px}
+.home-page .hub-feature h3{font-size:clamp(32px,4vw,53px);margin:0;line-height:1.06}
+.home-page .hub-feature-art{top:47px;right:-3%;width:44%;opacity:.8}
+.home-page .hub-feature .hub-card-exams{position:relative;z-index:1;max-width:100%;margin:10px 0 22px;font-size:14px;font-weight:500;line-height:1.85}
 .home-page .hub-primary-link{border-color:#ffffff40;margin-top:auto}
 .home-page .hub-general .hub-primary-link{border-color:#9c886c66}
-@media(hover:hover) and (pointer:fine){.home-page .hub-feature:hover{box-shadow:0 16px 40px #173b3226}.home-page .hub-mini-link:hover{background:#ffffff29;border-color:#d5e7c6}.home-page .hub-general .hub-mini-link:hover,.home-page .hub-general .hub-exam-links>a:hover{background:#e1d4b8;border-color:#a18b65}}
-@media(max-width:680px){.home-page .hub-feature-copy{min-height:92px;max-width:78%;margin-top:18px}.home-page .hub-feature-art{top:52px;right:-3%;width:43%}.home-page .hub-mini-link{font-size:12px}.home-page .hub-feature h3{font-size:clamp(30px,7vw,42px)}}
-@media(max-width:350px){.home-page .hub-mini-grid{grid-template-columns:1fr}.home-page .hub-feature-copy{max-width:87%}}
-@media(prefers-reduced-motion:reduce){.home-page .hub-feature,.home-page .hub-mini-link{transition:none}}
+@media(hover:hover) and (pointer:fine){.home-page .hub-feature:hover{box-shadow:0 16px 40px #173b3226}.home-page .hub-feature:hover .hub-primary-link>span{transform:translateX(3px);background:#ffffff26}}
+@media(max-width:680px){.home-page .hub-feature{min-height:275px}.home-page .hub-feature-copy{max-width:76%;margin-top:18px}.home-page .hub-feature-art{top:52px;right:-3%;width:43%}.home-page .hub-feature h3{font-size:clamp(30px,7vw,42px)}}
+@media(prefers-reduced-motion:reduce){.home-page .hub-feature,.home-page .hub-primary-link>span{transition:none;transform:none}.home-page .hub-feature:hover .hub-primary-link>span{transform:none}}
