@@ -155,3 +155,26 @@ export const genderAgreement=`<figure class="kg-visual" data-kg-visual="gender-a
  </g>
 </g><rect x="1" y="1" width="518" height="202" rx="20" fill="none" stroke="#d8dfd2"/>
 </svg><figcaption>ಕರ್ತೃ ಬದಲಾದಂತೆ ಕ್ರಿಯಾರೂಪ ಹೇಗೆ ಬದಲಾಗುತ್ತದೆ? ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
+
+export const numberOrchard=`<figure class="kg-visual" data-kg-visual="number-orchard">
+<svg viewBox="0 0 520 184" width="520" height="184" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="no-sky" x2="0" y2="1"><stop stop-color="#ddecf0"/><stop offset="1" stop-color="#f9f2db"/></linearGradient>
+ <linearGradient id="no-leaf" x2="1" y2="1"><stop stop-color="#a7be82"/><stop offset="1" stop-color="#5c8b62"/></linearGradient>
+ <g id="no-tree"><ellipse cy="52" rx="38" ry="7" fill="#637b55" opacity=".21"/><path d="M-6 51q4-25 1-53l11-3q2 37 7 55z" fill="#8a6950"/><path d="M-43-7q-4-20 18-24 5-24 26-20 18-3 25 13 22 1 24 22 1 25-26 27h-45q-18-2-22-18z" fill="url(#no-leaf)"/><g fill="#d99551"><circle cx="-22" cy="-12" r="4"/><circle cx="4" cy="-25" r="4"/><circle cx="27" cy="-10" r="4"/></g></g>
+</defs>
+<rect x="1" y="1" width="518" height="182" rx="20" fill="url(#no-sky)" stroke="#d5ded0"/>
+<circle cx="418" cy="40" r="21" fill="#ecd197"/>
+<path d="M30 51q10-13 26-8 14-17 32-6 9 0 16 13 11-1 17 7H30z" fill="#fffdf3"/>
+<path d="M15 128q130-35 247-12t241-10v36H15z" fill="#cedcbb"/>
+<path d="M15 147q139-31 264-10t224-12v34H15z" fill="#adc49b"/>
+<path d="M205 45v107" stroke="#a3b597" stroke-width="1.5" stroke-dasharray="5 7"/>
+<use href="#no-tree" transform="translate(111 93) scale(1.12)"/>
+<use href="#no-tree" transform="translate(264 100) scale(.76)"/>
+<use href="#no-tree" transform="translate(350 93) scale(.84)"/>
+<use href="#no-tree" transform="translate(438 102) scale(.76)"/>
+<g font-family="system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#30493c">
+ <circle cx="112" cy="161" r="12" fill="#f6e4b8"/><text x="112" y="166">1</text>
+ <circle cx="350" cy="161" r="12" fill="#e2edf0"/><text x="350" y="166">2</text>
+</g>
+</svg><figcaption>ಒಂದು ಮರ ಮತ್ತು ಹಲವು ಮರಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
