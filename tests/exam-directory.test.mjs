@@ -28,7 +28,9 @@ test('CUET UG and PG are distinct and GATE 2027 sections have current codes',()=
 });
 test('archive placeholders are not described as published papers',()=>{
  const page=byPath.get('/exams/gate-xl/zoology/previous-year-papers/2026/');
- assert.match(page.content,/No paper is claimed/);
+ assert.match(page.content,/BioSins has not imported full GATE XL papers here/);
+ assert.match(page.content,/Open official GATE downloads/);
+ assert.doesNotMatch(page.content,/data-paper-exam/);
  assert.equal(page.indexable,false);
 });
 
@@ -36,12 +38,18 @@ test('every subject dashboard offers exactly four modes and no duplicate unit gr
  for(const e of examDirectory)for(const p of e.papers){
   const root='/exams/'+e.slug+'/'+p.slug+'/';
   const html=byPath.get(root).content;
-  assert.equal((html.match(/class="directory-card"/g)||[]).length,4,root);
+  const gateXL=e.slug==='gate-xl';
+  if(gateXL){
+   const modes=html.match(/<nav class="gate-xl-mode-nav"[^>]*>(.*?)<\/nav>/s)?.[1];
+   assert.ok(modes,root);
+   assert.equal((modes.match(/<li>/g)||[]).length,4,root);
+  }else assert.equal((html.match(/class="directory-card"/g)||[]).length,4,root);
   assert.doesNotMatch(html,/Units and topics/);
   for(const route of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+root+route+'"'));
   const practice=byPath.get(root+'practice/').content;
   const csirPYQ=e.slug==='csir-net'&&p.slug==='life-sciences';
-  assert.match(practice,csirPYQ?/data-csir-pace/:/data-biology-practice/);
+  if(gateXL) assert.match(practice,/data-gate-xl="practice"/);
+  else assert.match(practice,csirPYQ?/data-csir-pace/:/data-biology-practice/);
   assert.doesNotMatch(practice,csirPYQ?/data-biology-practice/:/data-csir-pace/);
  }
 });
