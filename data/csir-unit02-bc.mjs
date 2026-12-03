@@ -57,13 +57,13 @@ export const unit02BC={
  ['Glyoxysome','In germinating oil-rich seeds, specialized peroxisomes called glyoxysomes help convert carbon from stored lipids into precursors used to make sugars.','The glyoxylate cycle bypasses the two carbon dioxide-releasing steps of the citric acid cycle, conserving carbon for sugar production.']
  ],'Identify peroxisomes by their single membrane, peroxide metabolism and fatty-acid shortening, not by a resident genome.')],
  B8:[t('Chloroplast topology and plastid identities',[
- ['Envelope','Two membranes surround stroma','The thylakoid is a distinct third membrane system.'],
- ['Thylakoid membrane','Photosystems and ATP synthase reside here','Protons accumulate in lumen; ATP is produced on stromal side.'],
- ['Stroma','Calvin–Benson cycle and genetic machinery','Carbon fixation is not in the thylakoid lumen.'],
- ['Grana and lamellae','Stacked and connecting thylakoid regions','Complexes need not be distributed uniformly.'],
- ['Chromoplast','Accumulates carotenoid pigments','Pigmentation does not imply carbon fixation.'],
- ['Amyloplast','Stores starch; some serve as statoliths','A plastid type, not a vacuole.']
- ],'Separate envelope, stroma and thylakoid lumen before tracing a pathway.')],
+ ['Envelope','Outer and inner envelope membranes surround the stroma; a narrow intermembrane space lies between the two membranes.','The thylakoid membrane is a separate internal system, not a third layer of the chloroplast envelope.'],
+ ['Thylakoid membrane','Photosystems, electron carriers and ATP synthase are embedded in thylakoid membranes. Light-driven electron transport builds a proton gradient across them.','Protons accumulate in the thylakoid lumen, then return through ATP synthase to the stroma, where ATP is made.'],
+ ['Stroma','The aqueous space inside the inner envelope and outside the thylakoids contains Calvin–Benson cycle enzymes, plastid DNA and ribosomes.','Carbon fixation occurs in the stroma, whereas the light reactions take place at the thylakoid membrane.'],
+ ['Grana and stroma lamellae','Grana are thylakoid stacks. Unstacked stroma lamellae connect them into one continuous internal membrane system.','Photosystem II is enriched in appressed grana, while photosystem I and ATP synthase are enriched in unstacked regions.'],
+ ['Chromoplast','This plastid accumulates carotenoid pigments and gives color to structures such as many flowers and ripening fruits.','Bright carotenoid pigmentation does not by itself imply active photosynthesis or a chloroplast-like thylakoid network.'],
+ ['Amyloplast','This nonphotosynthetic plastid synthesizes and stores starch. Specialized amyloplasts in gravity-sensing cells can sediment and act as statoliths.','An amyloplast is a double-envelope plastid, not a starch-filled vacuole or a free starch grain.']
+ ],'Locate the membrane first: light reactions use thylakoids, and carbon fixation uses the surrounding stroma.')],
  B9:[t('Vacuoles and specialized compartments',[
  ['Plant central vacuole','Turgor, storage, ion and pH balance','Its membrane is the tonoplast.'],
  ['Lytic vacuole','Acidic macromolecule degradation','Analogous to lysosomes in function, not every vacuole is lytic.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B8:['Chloroplast (borderless version)-en.svg',kelvin,'CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Chloroplast envelope, stroma, grana and thylakoids.'],
  B9:['Plant cell structure-en.svg',lady,'Public domain',p,'A plant central vacuole in its cellular context.'],
  B10:['Cytoskeleton - Actine filament -- Smart-Servier.png','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'The structure of an actin filament.'],
  B11:['Microtubule structure.png','Thomas Splettstoesser','CC BY-SA 4.0',sa('4.0'),'Tubulin subunits assembled into a hollow microtubule.'],

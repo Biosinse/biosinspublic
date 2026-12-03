@@ -79,3 +79,8 @@ unit02Extended.B7[0].originalFigure={
  caption:'The cutaway shows one enclosing membrane around an enzyme-rich matrix. Many matrix enzymes come from the cytosol, and some can enter while folded. Below, compare fatty-acid shortening in a mammalian peroxisome with the role of a plant glyoxysome in making precursors for sugars during seed germination. The entire conversion to sugars does not occur inside the glyoxysome. Not to scale.',
  width:1000,height:850,blended:true
 };
+unit02Extended.B8[0].originalFigure={
+ src:'/assets/csir/unit02/original/chloroplast-topology-and-plastids-biosins.svg',
+ caption:'The chloroplast cutaway shows two envelope membranes around the stroma. Thylakoids stack into grana, and unstacked lamellae connect them. Below, a magnified thylakoid shows proton return from its lumen toward the stroma, where ATP forms. The lower plastid views distinguish carotenoid-rich chromoplasts from starch-storing amyloplasts. Not to scale.',
+ width:1000,height:970,blended:true
+};
