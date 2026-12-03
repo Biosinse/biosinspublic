@@ -97,3 +97,15 @@ test('Withheld December 2015 Booklet A questions cannot take attempts, score or 
   assert.ok(a);assert.doesNotMatch(a,/paper-native-options|Correct answer/);
  }
 });
+
+test('December 2015 Booklet A Q115 preserves its own original pathway, crossing signs, and scoring',()=>{
+ const p=select(), q=p.questions[114], row=load('native-questions.json')[114];
+ assert.equal(q.part,'C');assert.match(q.stem,/\[\[figure\]\]/);
+ assert.equal(row.figure.page,35);assert.deepEqual(row.figure.box,[678,156,924,324]);
+ assert.equal(row.figure.blobSha,'7b9b8f643910c294003da23dbd437f1b04840bc6');
+ assert.equal(q.image,prefix+'figure-115.png');
+ assert.deepEqual(q.optionText,['Aahh × BbHH','AaHh × BBHh','AaHh × BBHH','AAHH × BbHh']);
+ assert.deepEqual(p.answerKey[q.id],['2']);
+ const b=originalPaper('csir-net','life-sciences',2015,cycle,'set-b');
+ assert.match(b.questions[117].image,/set-b\/figure-118\.png$/);
+});
