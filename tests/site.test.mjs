@@ -42,9 +42,15 @@ test('all generated pages have working local links, assets and fragment targets'
  }
  assert.deepEqual(failures,[]);
 });
-test('academic homepage keeps exam-only support areas within the exam pathway',async()=>{
+test('homepage links to separate exam hubs without placing exam support inside academics',async()=>{
  const homepage=await readFile(new URL('index.html',root),'utf8');
- assert.doesNotMatch(homepage,/Static GK|Teaching Aptitude|UPESSC/);
+ assert.match(homepage,/href="\/exams\/general\/"/);
+ assert.match(homepage,/href="\/exams\/upessc\/"/);
+ assert.match(homepage,/href="\/exams\/static-gk\/"/);
+ const academics=await readFile(new URL('academics/index.html',root),'utf8');
+ assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
+ const general=await readFile(new URL('exams/general/index.html',root),'utf8');
+ assert.match(general,/KPSC/);assert.match(general,/SSC/);assert.match(general,/Static GK/);
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
  assert.match(examPage,/Static GK/);assert.match(examPage,/UPESSC/);
 });
