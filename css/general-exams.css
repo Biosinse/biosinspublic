@@ -1,0 +1,15 @@
+@layer responsive {
+.general-exams-page .ge-portal{padding-bottom:72px}
+.ge-portal .ge-mark{width:52px;height:52px;padding:12px;border-radius:14px;background:var(--green);color:var(--forest)}
+.ge-portal .directory-card p{font-size:16px;line-height:1.7}
+.ge-portal .ge-planned{box-shadow:none}
+.ge-portal .ge-planned .text-link{color:var(--muted)}
+.ge-portal .ge-planned:hover{transform:none;box-shadow:none;border-color:var(--line)}
+.ge-chapters{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ge-chapters li{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;padding:15px 18px;background:var(--surface)}
+.ge-number{flex:none;display:grid;place-items:center;min-width:46px;min-height:46px;background:var(--green);color:var(--forest);border-radius:10px;font-variant-numeric:tabular-nums}
+.ge-chapters li div{flex:1;min-width:0;display:grid;gap:4px;font-size:18px;overflow-wrap:anywhere}
+.ge-chapters [lang=kn]{font-family:'Noto Sans Kannada','Nirmala UI',sans-serif;font-size:20px;line-height:1.65;color:var(--body)}
+.ge-chapters small{color:var(--muted);font-size:13px}
+@media(max-width:700px){.general-exams-page .ge-portal{width:calc(100% - 32px)}.ge-chapters li{gap:10px;padding:12px}.ge-chapters li div{font-size:17px}.ge-chapters [lang=kn]{font-size:19px}}
+}
