@@ -2,7 +2,7 @@
   "format": "native-v2",
   "reviewStatus": "approved",
   "figurePolicy": "original-crops-only",
-  "nativeBlobSha": "018875fae668a2369df370fef513f1cf5a6be32d",
+  "nativeBlobSha": "a6f724e6be568a5a083583a0d33a789ad6697866",
   "source": "User-supplied CSIR NET December 2024 Shift 2 paper, 1 March 2025, 3–6 PM; 145 original question IDs and numbered choice order preserved. Original figure crops from exact checksum-matched source PDF. Q79 joins the two original scientific panels with intervening question text removed. Q20 stacked letters rendered as native option text. Original option IDs are not printed; stable local IDs retain original option positions. Editorial correction of source text and visual crop checks completed; not a second independent line-by-line audit.",
   "answerKey": {
     "703501": [
@@ -268,9 +268,7 @@
     "703588": [
       "703588-local-4"
     ],
-    "703589": [
-      "703589-local-3"
-    ],
+    "703589": "excluded",
     "703590": [
       "703590-local-3"
     ],
@@ -443,6 +441,7 @@
   "answerKeyType": "official-source-copy",
   "answerNotes": {
     "703549": "Dropped in the final answer key printed in the supplied source.",
-    "703554": "The printed final answer key accepts options 3 or 4."
+    "703554": "The printed final answer key accepts options 3 or 4.",
+    "703589": "Question not available for attempts or scoring."
   }
 }

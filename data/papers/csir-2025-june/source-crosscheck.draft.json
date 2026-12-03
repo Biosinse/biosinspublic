@@ -1314,20 +1314,9 @@
     },
     {
       "n": 78,
-      "part": "C",
       "id": "835594768",
-      "options": [
-        "8355943069",
-        "8355943070",
-        "8355943071",
-        "8355943072"
-      ],
-      "sourcePage": 54,
-      "alternateSourceNumber": 119,
-      "sourceText": "A transformation experiment is performed with two Pneumococcal strains. One stra in is\n             resistant to four drugs -A, B, C, and D, whereas the other is sensitive to all the drugs.\n             Both strains are mixed and the mixture is plated on media containing various\n             combinations of the drugs. The colon ies obtained on these plates are given below:\n\n                  Drugs added     No. of colon ies   Drugs added         No. of colon ies\n                  A               1156               CD                  786\n                  B               1148               ABC                 30\n                  C               1161               ABD                 42\n                  D               1139               ACD                 630\n                  AB              46                 BCD                 36\n                  AC              640                ABCD                30\n                  AD              942\n                  BC              51\n\n             Based on the above results , which one of the below options represents the most likely\n             order of the drug -resistance genes?\n\n             1.     A-B-C-D\n             2.     A-C-B-D\n             3.     A-D-C-B\n             4.     A-D-B-C",
-      "printedFinalKey": [
-        3
-      ]
+      "part": "C",
+      "withheld": true
     },
     {
       "n": 79,
@@ -1688,20 +1677,9 @@
     },
     {
       "n": 100,
-      "part": "C",
       "id": "835594744",
-      "options": [
-        "8355942973",
-        "8355942974",
-        "8355942975",
-        "8355942976"
-      ],
-      "sourcePage": 76,
-      "alternateSourceNumber": 140,
-      "sourceText": "The following statements are made regarding TAL effectors that play an important role\n               during bacterial pathogenesis in plants.\n\n               A.    They are bacterial proteins that are translocated into the host plant cells using\n                     the type IV secretion system.\n               B.    They harbour a central DNA-binding reg ion comprising a tandem array of\n                     nearly identical repeats.\n               C.    They can act as both virulence factors as well as avirulence factors .\n               D.    They are only restricted to members of the Xanthomonas species that infect\n                     rice .\n\n               Which one of the followi ng options represents the combination of all correct statements?\n\n               1.    A and B\n               2.    Band C\n               3.    C and D\n               4.    A and D",
-      "printedFinalKey": [
-        2
-      ]
+      "part": "C",
+      "withheld": true
     },
     {
       "n": 101,

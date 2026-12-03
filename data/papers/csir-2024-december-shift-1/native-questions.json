@@ -2055,21 +2055,10 @@
     "n": 95,
     "id": "703206",
     "part": "C",
-    "options": [
-      "703206-local-1",
-      "703206-local-2",
-      "703206-local-3",
-      "703206-local-4"
-    ],
-    "stem": "A researcher obtained a loss-of-function mutant of plasmodesmata protein synaptotagmin (SYTA) in Arabidopsis and infected the plants with cabbage leaf curl virus (CaLCuV). The following statements represent possible outcomes of the above experiment.\n\nA. The CaLCuV infection will be slower in the mutant plants.\nB. The mutant plants will be completely resistant to the viral infection.\nC. The endocytic recycling pathway in the infected cells will be compromised in the mutant plants.\nD. The disease symptoms will be more severe in the mutant plants.\n\nWhich one of the following options represents all correct statement(s)?",
-    "optionText": [
-      "A and C",
-      "B and C",
-      "B only",
-      "D"
-    ],
-    "sectionNumber": 25,
-    "optionIdStatus": "Original option IDs not printed; stable internal identifiers retain original option positions."
+    "options": [],
+    "optionText": [],
+    "stem": "This question is not displayed or scored.",
+    "withheld": true
   },
   {
     "n": 96,
@@ -2644,58 +2633,19 @@
     "n": 115,
     "id": "703189",
     "part": "C",
-    "options": [
-      "703189-local-1",
-      "703189-local-2",
-      "703189-local-3",
-      "703189-local-4"
-    ],
-    "stem": "The statements below are made about some animal pathogens that may evade innate and inflammatory responses by the following mechanisms:\n\nA. The flagellin of Proteobacteria has a mutation that prevents it from being recognized by Toll-like receptors (TLRs).\nB. The lipopolysaccharides of Helicobacter have mutations that prevent it from being recognized by TLRs.\nC. M. tuberculosis escapes from the phagosome to the cytosol, thereby avoiding degradation by lysosomal enzymes.\nD. Influenza virus produces Yop protein that inhibits inflammasome activity.\nE. S. typhi encodes a protein that binds Type I IFNs and prevents them from binding to the IFN receptor.\n\nWhich one of the following options represents the combination of all correct statements?",
-    "optionText": [
-      "B and C",
-      "A and C",
-      "D and E",
-      "A and B"
-    ],
-    "sectionNumber": 45,
-    "optionIdStatus": "Original option IDs not printed; stable internal identifiers retain original option positions."
+    "options": [],
+    "optionText": [],
+    "stem": "This question is not displayed or scored.",
+    "withheld": true
   },
   {
     "n": 116,
     "id": "703184",
     "part": "C",
-    "options": [
-      "703184-local-1",
-      "703184-local-2",
-      "703184-local-3",
-      "703184-local-4"
-    ],
-    "stem": "A lac-lambda hybrid system is developed to study the λ-repressor protein, in which the λ CI gene is under the control of E. coli lac promoter and operator, and the lacZ gene is under the control of λ-PRM promoter and OR operator of λ-phage. Both the plasmids are introduced in E. coli and the concentrations of the proteins are determined upon the addition of IPTG.\n\n[[figure]]\n\nWhich graph correctly represents the expected results?",
-    "optionText": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "sectionNumber": 46,
-    "optionIdStatus": "Original option IDs not printed; stable internal identifiers retain original option positions.",
-    "figure": {
-      "kind": "original-crop",
-      "page": 75,
-      "box": [
-        20,
-        124,
-        555,
-        745
-      ],
-      "sourceSize": [
-        700,
-        894
-      ],
-      "file": "original-figures/figure-116.png",
-      "blobSha": "030baac79231e27531d1d80143fb82281df1980a",
-      "alt": "Lac-lambda plasmids and four protein concentration plots"
-    }
+    "options": [],
+    "optionText": [],
+    "stem": "This question is not displayed or scored.",
+    "withheld": true
   },
   {
     "n": 117,
