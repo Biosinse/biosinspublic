@@ -65,9 +65,9 @@ unit02Extended.B4[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B5[0].originalFigure={
- src:'/assets/csir/unit02/original/endosome-maturation-and-lysosomal-routes-biosins.svg',
- caption:'The diagram separates early sorting, endosome maturation and lysosomal degradation. Selected material can return to the cell surface through a recycling endosome. An autophagosome delivers cytoplasmic material into the same degradative system by fusion. The cutaways show a representative late endosome with internal vesicles and an unfused double-membrane autophagosome. Not to scale.',
- width:1000,height:810,blended:true
+ src:'/assets/csir/unit02/original/endosome-maturation-and-lysosomal-routes-biosins.webp',
+ caption:'Early endosomes can return selected cargo to the surface or mature into late endosomes with intraluminal vesicles. The fusion arrow leads to the lysosomal degradative system, which can include endolysosome intermediates. The autophagosome contributes cytoplasmic cargo; its two membranes are drawn before fusion. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments-and-energetics-biosins.svg',
