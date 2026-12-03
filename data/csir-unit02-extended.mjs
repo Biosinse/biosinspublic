@@ -110,9 +110,9 @@ unit02Extended.C1[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.C2[0].originalFigure={
- src:'/assets/csir/unit02/original/unique-tandem-and-interspersed-dna-biosins.svg',
- caption:'Matching colors and shapes represent related copies, not specific DNA sequences. Read the four strips by copy number, placement and size. A tandem array has adjacent units, while interspersed copies are separated by other DNA. The duplicated segments represent longer blocks with shared internal features. Not to scale.',
- width:1000,height:860,blended:true
+ src:'/assets/csir/unit02/original/unique-tandem-and-interspersed-dna-biosins.webp',
+ caption:'The colored blocks stand for related DNA segments, not real base sequences. A tandem repeat places copies next to one another; interspersed copies are separated by intervening DNA. A segmental duplication copies a larger block, shown here by the matching order of marks in both blocks. Distances and lengths are schematic.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.C3[0].originalFigure={
  src:'/assets/csir/unit02/original/nucleosomes-and-chromatin-states-biosins.svg',
