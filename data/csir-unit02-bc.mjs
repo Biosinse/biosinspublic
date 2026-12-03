@@ -128,13 +128,13 @@ export const unit02BC={
  ['Centromere position','A metacentric chromosome has nearly equal arms. Submetacentric and acrocentric chromosomes have progressively shorter p arms relative to q.','These categories describe proportions, not the underlying DNA sequence or whether genes in an arm are active.']
  ],'Separate the centromere from its kinetochore, and the two sisters from a pair of homologs.')],
  C5:[t('Transposable element classes and effects',[
- ['Class I','RNA intermediate copied back into DNA','Often leaves donor copy in place.'],
- ['LTR elements','Long terminal repeats around retroelement','LTRs are not terminal inverted repeats.'],
- ['LINEs and SINEs','Some LINEs encode machinery; SINEs rely on factors supplied in trans','Many individual copies of either class are inactive.'],
- ['Class II','DNA intermediate; many move using transposase','Cut-and-paste is common, not universal.'],
- ['Target-site duplication','Short direct repeats may flank an insertion','They are host flanks, distinct from element terminal repeats.'],
- ['Genomic consequences','Insertions can alter gene function or regulation, and similar copies can recombine','Not all repeats remain mobile.']
- ],'Identify the intermediate and the terminal structure separately.')]
+ ['Class I: Retrotransposons','In this natural class, RNA is the intermediate. A typical outcome leaves the original genomic copy in place and adds another elsewhere.','The RNA intermediate defines the class. Finding several related copies does not, by itself, identify the class.'],
+ ['Class II: DNA transposons','This natural class has a DNA rather than an RNA intermediate. In one common pattern, an element changes position without increasing copy number.','Changing position without gaining a copy fits many Class II elements, but it is not a rule for every family.'],
+ ['Position versus copy count','A related element at a new genomic position can coexist with the original or be present instead of it.','Count positions before and after. An extra position and an increase in copy number are not always the same event.'],
+ ['Recognizing past activity','Related copies at different places in a genome can reflect earlier activity over evolutionary time.','A repeated pattern is evidence of shared ancestry, not proof that any particular copy is still active.'],
+ ['Inactive copies','Many copies have accumulated changes over time and are no longer able to change genomic position.','A copy can still be identified as part of a transposable-element family even when it is no longer mobile.'],
+ ['Effects on genomes','A naturally occurring insertion may affect a nearby gene, alter its regulation, or have little detectable effect.','The effect depends on the genomic location and context; not all insertions are harmful or beneficial.']
+ ],'Classify by the natural RNA or DNA intermediate, then consider location, copy number and effects separately.')]
 };
 
 // Individually attributed supporting media; never branded as BioSins originals.
@@ -143,7 +143,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- C5:['Transposable elements (2).png','Arvid Ågren and Andrew G. Clark','CC BY 2.5',by('2.5'),'Conceptual comparison of RNA-intermediate and DNA-intermediate mobility.']
 };
 for(const [code,figure] of Object.entries(visuals))unit02BC[code][0].figure=figure;
 const connections={
