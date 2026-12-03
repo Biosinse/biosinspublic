@@ -61,3 +61,15 @@ Restored 28 source-supported practice positions. Preserved immutable source, sou
 - C9: 11, 23, 30, 32, 33, 34, 69, 71, 90, 106, 113, 141, 160, 165, 183, 184, 191, 192, 194, 195
 
 Cumulative recovery: 255/745; 490 remain quarantined. Full website and browser regression required before merge.
+
+### Checkpoint 7 supplement — source-supported contextual drills
+
+Restored 7 newly authored practice rows from identifiable source expressions and neighboring OCR evidence. The original source bank is unchanged. Source scan not consulted. Bear up sense: https://dictionary.cambridge.org/dictionary/english/bear-up .
+
+- A2: 128
+- B1: 132, 251
+- B3-EXAM: 18
+- C2: 157
+- F-i: 71, 72
+
+Cumulative recovery: 262/745; 483 remain quarantined. Fresh full validation required.
