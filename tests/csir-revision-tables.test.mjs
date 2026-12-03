@@ -205,7 +205,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.B6[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const b7=byPath.get(unit+'section-b/subsection-b7/table-01/').content;
  assert.match(b7,/hy-original-figure hy-blended-plate/);
- assert.match(b7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*peroxisomal-metabolism-and-import-biosins\.svg" target="_blank"/);
+ assert.match(b7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*peroxisomal-metabolism-and-import-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(b7,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.B7[0].rows.length,5);
  assert.ok(unit02Extended.B7[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
