@@ -46,6 +46,6 @@ export function makeGeneralExamPages(){
  pages.push(page(p2,'Paper II','Explore the proposed language and computer knowledge study subjects.',[...fdaCrumbs,['Paper II']],grid([card('General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · Chapter directory',kn,'book','Outline available'),card('General English','Grammar, vocabulary and comprehension.',null),card('Computer Knowledge','Computer fundamentals and applications.',null)])));
  pages.push(page(kn,'General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · A chapter-wise grammar and language study plan.',[...fdaCrumbs,['Paper II',p2],['General Kannada']],notice('Chapter 1 is available. Remaining lessons are in preparation.')+'<ol class="ge-chapters">'+kannadaChapters.map(c=>'<li><span class="ge-number">'+String(c.number).padStart(2,'0')+'</span><div>'+(c.status==='available'?'<a href="'+alphabet+'"><strong>'+escape(c.title)+'</strong></a>':'<strong>'+escape(c.title)+'</strong>')+'<span lang="kn">'+escape(c.kn)+'</span></div><small>'+(c.status==='available'?'Study':'Planned')+'</small></li>').join('')+'</ol>'));
  const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody());
- pages.push({...lesson,indexable:true,scripts:['/js/kannada-alphabet.js']});
+ pages.push({...lesson,indexable:true,scripts:['/js/kannada-alphabet.js'],styles:[...lesson.styles,'/css/kannada-editorial.css']});
  return pages;
 }
