@@ -21,12 +21,12 @@ export const unit02BC={
  ['Nucleolus','This membrane-free compartment processes pre-rRNA and assembles early ribosomal subunits. In mammals, RNA polymerase I makes the precursor for 18S, 5.8S and 28S rRNAs.','Mammalian 5S rRNA is transcribed by RNA polymerase III outside the nucleolus, then joins the assembling large subunit.']
  ],'In the nucleus, Ran–GTP promotes classical import cargo release and typical export cargo loading.')],
  B3:[t('Rough ER, smooth ER and quality control',[
- ['Rough ER','Surface ribosomes synthesize many secreted and membrane proteins','A signal sequence recruits SRP; ribosomes are not permanently specialized.'],
- ['Smooth ER','Lipid synthesis, detoxification and calcium storage in specialized tissue','Sarcoplasmic reticulum is smooth ER specialized for calcium handling.'],
- ['Lumen','An oxidizing environment favors disulfide bonds','Cytosol is generally more reducing.'],
- ['N-linked glycosylation','Many suitable Asn sequons receive a preassembled oligosaccharide in ER','Later remodeling does not mean glycosylation starts in Golgi.'],
- ['Quality control','ERAD directs many persistently misfolded proteins toward degradation','The unfolded protein response adjusts folding capacity, rather than itself degrading cargo.']
- ],'Rough and smooth ER are connected domains, not separately sealed organelles.',em)],
+ ['Rough ER','Ribosomes on the cytosolic surface make many secreted and membrane proteins. Signal recognition particle (SRP) helps bring translating ribosomes to the ER.','A ribosome can shift between free and ER-bound states depending on the protein it is making.'],
+ ['Smooth ER','Ribosome-poor ER tubules support lipid synthesis and, in specialized cells, detoxification or calcium storage.','The sarcoplasmic reticulum is specialized smooth ER that stores and releases calcium in muscle cells.'],
+ ['ER lumen','This generally oxidizing compartment supports the formation of disulfide bonds as many secretory proteins fold.','The ER lumen and the more reducing cytosol are chemically distinct, even though ribosomes sit just outside the ER membrane.'],
+ ['N-linked glycosylation','In the ER lumen, a preassembled carbohydrate is transferred to suitable asparagine residues of many proteins.','The initial addition occurs in the ER. The Golgi can later remodel the same N-linked carbohydrate chains.'],
+ ['Quality control','Chaperones aid folding. ER-associated degradation (ERAD) sends many persistently misfolded proteins to the cytosolic proteasome.','The unfolded protein response adjusts folding capacity and incoming protein load; it does not itself digest misfolded proteins.']
+ ],'Rough and smooth ER are connected regions of one membrane network, not separately sealed organelles.')],
  B4:[t('Golgi polarity and cargo sorting',[
  ['Cis face','Receives ER cargo','Cis is entry; trans is exit.'],
  ['Medial cisternae','Compartmentalized enzymes remodel many N-linked glycans','Ordering reflects enzyme localization.'],
