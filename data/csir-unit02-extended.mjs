@@ -35,9 +35,9 @@ unit02Extended.A7[0].originalFigure={
  width:1753,height:897,blended:true
 };
 unit02Extended.A8[0].originalFigure={
- src:'/assets/csir/unit02/original/vesicle-coats-and-fusion-biosins.svg',
- caption:'Compare common coat directions and the distinct jobs of budding, tethering and fusion. A coat supports carrier formation, tethering aids target recognition, and SNARE pairing promotes merger. The colored cargo remains on the lumen-facing side in this simplified example.',
- width:1000,height:800,blended:true
+ src:'/assets/csir/unit02/original/vesicle-coats-and-fusion-biosins.webp',
+ caption:'The upper panels show representative routes, not the fate of every coated carrier. The bottom shows an uncoated vesicle before membrane merger. A tether helps capture the vesicle, while pairing between vesicle and target SNAREs draws the bilayers together. The cargo shown remains on the lumenal side.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.A8[1].originalFigure={
  src:'/assets/csir/unit02/original/endosomal-recycling-and-degradation-biosins.svg',

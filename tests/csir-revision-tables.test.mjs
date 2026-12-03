@@ -159,7 +159,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.A7[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const a8=byPath.get(unit+'section-a/subsection-a8/table-01/').content;
  assert.match(a8,/hy-original-figure hy-blended-plate/);
- assert.match(a8,/class="hy-figure-media hy-enlarge-figure" href="[^"]*vesicle-coats-and-fusion-biosins\.svg" target="_blank"/);
+ assert.match(a8,/class="hy-figure-media hy-enlarge-figure" href="[^"]*vesicle-coats-and-fusion-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(a8,/hy-brand-underlay|hy-published-figure/);
  const a8end=byPath.get(unit+'section-a/subsection-a8/table-02/').content;
  assert.match(a8end,/hy-original-figure hy-blended-plate/);
