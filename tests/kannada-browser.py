@@ -1,0 +1,71 @@
+"""Cross-browser regression for Kannada grammar lessons using generated static files."""
+from pathlib import Path
+import mimetypes
+from urllib.parse import urlsplit
+from playwright.sync_api import sync_playwright, expect
+
+DIST = Path(__file__).resolve().parents[1] / "dist"
+ORIGIN = "https://kannada.test"
+ROOT = "/exams/general/state/karnataka/fda-sda/paper-2/kannada/"
+
+def serve(route):
+    file = (DIST / urlsplit(route.request.url).path.lstrip("/")).resolve()
+    if file.is_dir():
+        file = file / "index.html"
+    if DIST not in file.parents or not file.is_file():
+        route.fulfill(status=404, body="Missing fixture")
+    else:
+        route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
+
+def run(browser, width, height):
+    ctx = browser.new_context(viewport={"width": width, "height": height})
+    ctx.route("**/*", lambda r: serve(r) if r.request.url.startswith(ORIGIN+"/") else r.abort())
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(ORIGIN + ROOT + "alphabet/")
+    expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
+    page.locator("[data-ka-mode=kn]").click()
+    expect(page.locator("[data-ka-mode=kn]")).to_have_attribute("aria-pressed","true")
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24)]:
+        page.goto(ORIGIN + ROOT + slug + "/")
+        expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
+        expect(page.locator(".kg-english").first).to_be_hidden()
+        page.locator("[data-kg-mode=bilingual]").click()
+        expect(page.locator(".kg-english").first).to_be_visible()
+        expect(page.locator("[data-kg-question]")).to_have_count(count)
+        expect(page.locator("[data-kg-progress]")).to_have_attribute("max",str(count))
+        first = page.locator("[data-kg-question]").first
+        correct = first.get_attribute("data-correct")
+        first.locator("input[value='"+correct+"']").check()
+        expect(first.locator(".ge-explanation")).to_be_visible()
+        expect(page.locator("[data-kg-progress]")).to_have_js_property("value",1)
+        expect(page.locator("[data-kg-score]")).to_contain_text("1")
+        page.locator(".kg-reset").click()
+        expect(first.locator(".ge-explanation")).to_be_hidden()
+        expect(page.locator("[data-kg-progress]")).to_have_js_property("value",0)
+        if slug == "tadbhava-tatsama":
+            pair = page.locator("[data-kg-pair]").first
+            expect(pair.locator("[data-kg-prompt]")).to_have_text("ಆಕಾಶ")
+            page.locator("[data-kg-direction]").select_option("1")
+            expect(pair.locator("[data-kg-prompt]")).to_have_text("ಆಗಸ")
+            pair.locator("summary").click()
+            expect(pair.locator("[data-kg-answer]")).to_be_visible()
+        if slug == "nouns":
+            expect(page.locator(".kg-compass .ka-letter")).to_have_count(9)
+            check=page.locator("[data-kg-check]").first
+            check.check()
+            page.reload()
+            expect(page.locator("[data-kg-check]").first).to_be_checked()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
+        page.locator("[data-kg-mode=kn]").click()
+    assert not errors, errors
+    ctx.close()
+
+with sync_playwright() as p:
+    for name in ("chromium","firefox","webkit"):
+        browser = getattr(p,name).launch()
+        for width,height in [(390,844),(1280,900)]:
+            run(browser,width,height)
+            print(f"{name}: Kannada lessons passed at {width} x {height}")
+        browser.close()

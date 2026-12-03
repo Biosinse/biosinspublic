@@ -1,0 +1,32 @@
+name: Kannada notes cross-browser QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'components/kannada-*.mjs'
+      - 'components/general-exams.mjs'
+      - 'data/kannada-*.mjs'
+      - 'data/general-exams.mjs'
+      - 'css/kannada-*.css'
+      - 'js/kannada-*.js'
+      - 'tests/kannada-browser.py'
+      - '.github/workflows/kannada-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium firefox webkit
+      - run: python tests/kannada-browser.py

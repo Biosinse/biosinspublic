@@ -7,13 +7,13 @@ test('general exam routes are unique, scoped, registered and internally linked',
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,85);
+ assert.equal(pages.length,86);
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
    for(const [,link] of p.content.matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
    assert.ok(p.styles.includes('/css/general-exams.css'));
-   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama)\/$/.test(p.path));
+   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama|nouns)\/$/.test(p.path));
  }
  for(const [,link] of generalCatalogueSection().matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
 });
@@ -28,7 +28,7 @@ test('all states and territories are represented and Kannada outline is ordered'
  assert.equal(kannadaChapters.length,26);
  assert.deepEqual(kannadaChapters.map(c=>c.number),Array.from({length:26},(_,i)=>i+1));
  assert.equal(kannadaChapters[0].status,'available');
- assert.ok(kannadaChapters.slice(0,4).every(c=>c.status==='available'));assert.ok(kannadaChapters.slice(4).every(c=>c.status==='planned'));
+ assert.ok(kannadaChapters.slice(0,5).every(c=>c.status==='available'));assert.ok(kannadaChapters.slice(5).every(c=>c.status==='planned'));
 });
 test('each state and category family has a browseable directory',()=>{
  const routes=new Set(makeGeneralExamPages().map(p=>p.path));
@@ -65,16 +65,16 @@ test('simple Kannada preserves study content and exam facts',()=>{
 
 import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from '../components/kannada-grammar.mjs';
-test('three sourced Kannada chapters retain complete lessons and original quizzes',()=>{
- assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4]);
- assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12]);
- assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7]);
+test('Kannada grammar chapters retain complete lessons and original quizzes',()=>{
+ assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4,5]);
+ assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12,24]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7,11]);
  assert.equal(grammarChapters[2].sections.flatMap(s=>s.pairs).length,24);
- assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4,4]);
  for(const c of grammarChapters){
   assert.ok(c.quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why&&q.english));
   const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
-  assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,12);
+  assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,c.quiz.length);
   assert.match(html,/data-kg-mode="kn"/);assert.match(html,/data-kg-mode="bilingual"/);
   assert.equal((html.match(/data-kg-pair data-first=/g)||[]).length,c.number===4?24:0);
  }
@@ -105,4 +105,20 @@ test('focus catalogue contains only selected examination stages inside the agree
  for(const category of ['recruitment','entrance','eligibility']){const page=get(category);assert.ok(page.focusDirectory);assert.equal((page.content.match(/class="directory-card ge-focus-card"/g)||[]).length,focusExams.filter(e=>e.category===category).length);}
  for(const slug of ['state/bihar','central/railways','judiciary','central/insurance','technical/psu-recruitment']){const p=get(slug);assert.ok(p.libraryHidden);assert.equal(p.indexable,false);assert.doesNotMatch(p.content,/ge-entry-list|ge-focus-card/);}
  assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);assert.match(get('state/karnataka/fda-sda/paper-2/kannada/alphabet').content,/ವರ್ಣಮಾಲೆ/);
+});
+
+test('noun lesson has 9 categories, 24 original questions, native tables and dynamic progress',()=>{
+ const c=grammarChapters.find(c=>c.slug==='nouns');
+ assert.equal(c.categories.length,9);
+ assert.equal(c.quiz.length,24);
+ assert.equal(c.sections.length,11);
+ assert.equal(c.sections.flatMap(s=>s.checks).length,5);
+ const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
+ assert.match(html,/data-kg-progress max="24"/);
+ assert.match(html,/kg-compass/);
+ assert.match(html,/ನಾಮಪ್ರಕೃತಿ/);
+ assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,24);
+ assert.ok(c.refs.every(r=>r.url.startsWith('https://')));
+ assert.equal(new Set(c.quiz.map(q=>q.q)).size,24);
+ assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
 });
