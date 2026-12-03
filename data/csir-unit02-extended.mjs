@@ -170,9 +170,9 @@ unit02Extended.D8[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.E1[0].originalFigure={
- src:'/assets/csir/unit02/original/microbial-nutrition-classification-biosins.svg',
- caption:'Read each classification axis independently. The first names the source of energy, the second names the type of electron donor, and the third names the source of carbon used to build cellular material. The symbols are conceptual.',
- width:1000,height:880,blended:true
+ src:'/assets/csir/unit02/original/microbial-nutrition-classification-biosins.webp',
+ caption:'Read the three classification axes independently: energy source, electron donor and carbon source. The same organism can be described by one category from each axis. Symbols illustrate categories, not particular species, compound structures or methods.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.E2[0].originalFigure={
  src:'/assets/csir/unit02/original/population-curve-reading-biosins.svg',

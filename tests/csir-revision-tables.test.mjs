@@ -320,7 +320,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.D8[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const e1=byPath.get(unit+'section-e/subsection-e1/table-01/').content;
  assert.match(e1,/hy-original-figure hy-blended-plate/);
- assert.match(e1,/class="hy-figure-media hy-enlarge-figure" href="[^"]*microbial-nutrition-classification-biosins\.svg" target="_blank"/);
+ assert.match(e1,/class="hy-figure-media hy-enlarge-figure" href="[^"]*microbial-nutrition-classification-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(e1,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.E1[0].rows.length,6);
  assert.ok(unit02Extended.E1[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
