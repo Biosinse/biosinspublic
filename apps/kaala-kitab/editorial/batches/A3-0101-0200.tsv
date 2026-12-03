@@ -90,12 +90,12 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 189	@reuse	A1:815	sense-reviewed
 190	@reuse	A3:75	sense-reviewed
 191	@reuse	A1:993	sense-reviewed
-192	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-193	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-194	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+192	Sacrilege	An act that treats a sacred object or place with deliberate disrespect.	Blasphemy	Heresy	Apostasy	Sacrilege concerns violation of something sacred. Blasphemy usually concerns irreverent speech or expression. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+193	Posthumous	Published, awarded or occurring after the death of the person concerned.	Premature	Retrospective	Contemporary	Posthumous describes an event or publication after the relevant person's death. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+194	Morgue	A facility where bodies are temporarily kept for examination or identification.	Cemetery	Crematorium	Mausoleum	A morgue holds bodies pending identification or examination rather than final burial. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
 195	@reuse	A1:550	exact
-196	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-197	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+196	Verbatim	Using precisely the words of the original statement, without paraphrasing.	Succinctly	Approximately	Figuratively	Verbatim means word for word, rather than merely preserving the gist. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+197	Autobiography	A written account of an individual's life composed by that same individual.	Biography	Bibliography	Obituary	An autobiography is a person's account of their own life, unlike a biography written by someone else. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
 198	Bohemian	A person who adopts an unconventional lifestyle, often associated with artistic pursuits.	Conformist	Bureaucrat	Puritan	A bohemian lives unconventionally. A conformist follows established social expectations.
 199	Philistine	In its figurative sense, a person who is indifferent or hostile to artistic and intellectual culture.	Aesthete	Connoisseur	Patron	A philistine is someone regarded as lacking appreciation for culture. An aesthete values beauty and art.
 200	@reuse	A1:26	exact

@@ -1,12 +1,12 @@
 position	answer	stem	distractor1	distractor2	distractor3	explanation
 201	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-202	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-203	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-204	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-205	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-206	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-207	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-208	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+202	Ameliorate	To make an adverse or unsatisfactory situation less severe.	Aggravate	Perpetuate	Anticipate	Ameliorate means to improve a bad condition. Aggravate means to make it worse. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+203	Matinee	A theatrical or cinema performance scheduled in the afternoon.	Premiere	Rehearsal	Encore	A matinee is an afternoon performance. A premiere is the first performance regardless of time. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+204	Navigation	The process of determining one's position and planning a route to a destination.	Cartography	Surveying	Excursion	Navigation concerns finding and following a route. Cartography concerns making maps. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+205	Calligrapher	A practitioner skilled in producing aesthetically formed handwritten lettering.	Cartographer	Typographer	Stenographer	A calligrapher practices beautiful handwriting. A stenographer records speech using shorthand. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+206	Equilibrium	A condition in which opposing influences are balanced so there is no net change.	Disequilibrium	Oscillation	Acceleration	Equilibrium denotes balance between opposing influences. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+207	Anthology	A collection of selected poems, stories or other literary works by different writers.	Monograph	Bibliography	Autobiography	An anthology collects selected literary works. A bibliography lists sources rather than reproducing their contents. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+208	Fable	A brief fictional narrative that teaches a moral lesson, often through animal characters.	Elegy	Chronicle	Epigram	A fable presents a moral through a short story. An elegy is a poem of mourning. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
 209	@reuse	A1:671	sense-reviewed
 210	@reuse	A1:1371	exact
 211	@reuse	A1:1201	exact
@@ -27,11 +27,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 226	@reuse	A1:807	exact
 227	@reuse	A1:731	sense-reviewed
 228	@reuse	A1:143	exact
-229	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-230	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-231	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-232	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-233	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+229	Aquatic	Living or growing primarily in water, as opposed to on land.	Terrestrial	Arboreal	Fossorial	Aquatic organisms live in water. Terrestrial organisms live on land. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+230	Fragile	Easily broken or damaged when handled.	Pliable	Malleable	Durable	Fragile means easily damaged or broken. Pliable means easily bent or shaped. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+231	Frailty	A condition of physical weakness, especially associated with poor health or old age.	Vitality	Dexterity	Resilience	Frailty denotes physical weakness or vulnerability. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+232	Confess	To acknowledge one's own wrongdoing or admit that an allegation about oneself is true.	Conceal	Allege	Refute	To confess is to admit something, especially wrongdoing. To allege is to claim it without necessarily proving it. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+233	Infallible	Incapable of being mistaken or making an error.	Invincible	Inviolable	Indefatigable	Infallible concerns freedom from error. Invincible concerns inability to be defeated. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
 234	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
 235	Cartographer	A specialist who prepares maps showing geographical features and locations.	Cartoonist	Calligrapher	Cryptographer	A cartographer makes maps. A cryptographer works with codes and secure communications.
 236	@reuse	A1:1397	exact
@@ -66,11 +66,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 265	@reuse	A1:1454	exact
 266	@reuse	A1:364	sense-reviewed
 267	@reuse	A1:511	exact
-268	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-269	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+268	Upsurge	A sudden marked increase in the level or amount of something.	Decline	Plateau	Stagnation	An upsurge is a sudden increase rather than a period of little change. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+269	Chauffeur	A person employed to drive a private car for another person.	Conductor	Mechanic	Dispatcher	A chauffeur is a hired driver of a private vehicle. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
 270	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-271	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
-272	@quarantine	The extracted headword or definition is damaged, displaced, ambiguous or requires source-register verification. Check the original printed row before release.
+271	Malevolence	An attitude characterized by the desire to cause harm to another person.	Benevolence	Indifference	Complacency	Malevolence is ill will. Benevolence is goodwill. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
+272	Protagonist	The principal character around whom the action of a narrative revolves.	Antagonist	Narrator	Spectator	The protagonist is the central character, who need not be a narrator or a hero. Newly authored practice from the readable definition or neighboring OCR evidence, not a verified printed question.
 273	@reuse	A1:87	sense-reviewed
 274	@reuse	A1:208	sense-reviewed
 275	@reuse	A1:1418	exact
