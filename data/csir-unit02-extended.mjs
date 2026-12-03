@@ -39,6 +39,11 @@ unit02Extended.A8[0].originalFigure={
  caption:'Compare common coat directions and the distinct jobs of budding, tethering and fusion. A coat supports carrier formation, tethering aids target recognition, and SNARE pairing promotes merger. The colored cargo remains on the lumen-facing side in this simplified example.',
  width:1000,height:800,blended:true
 };
+unit02Extended.A8[1].originalFigure={
+ src:'/assets/csir/unit02/original/endosomal-recycling-and-degradation-biosins.svg',
+ caption:'A sorting endosome can send selected material back to the surface, toward the Golgi, or along a degradative route. The lower cutaway shows an inward bud enclosing cytosol-facing domains inside an intraluminal vesicle. Arrows show possible routes, not the fate of every cargo.',
+ width:1000,height:805,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
