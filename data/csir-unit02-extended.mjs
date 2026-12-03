@@ -134,3 +134,8 @@ unit02Extended.D1[0].originalFigure={
  caption:'In a typical diploid cycle, each G₁ cell starts with 2C DNA, reaches 4C during S phase, and retains 4C before mitosis. Each daughter receives 2C DNA after division; DNA is partitioned rather than destroyed. The chromosome symbols show one representative homologous pair. Phase lengths and DNA rise are schematic.',
  width:1000,height:885,blended:true
 };
+unit02Extended.D2[0].originalFigure={
+ src:'/assets/csir/unit02/original/cyclin-cdk-and-checkpoints-biosins.svg',
+ caption:'Three gates compare where a typical mammalian cell can pause: before S phase, before mitosis, and before anaphase. The tiles distinguish the pending event from normal progression. The diagram is a conceptual comparison, not a complete list of cell-cycle controls.',
+ width:1000,height:860,blended:true
+};
