@@ -270,4 +270,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.equal(unit02Extended.C5[0].rows.length,6);
  assert.ok(unit02Extended.C5[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  assert.doesNotMatch(unit02Extended.C5[0].rows.flat().join(' '),/transposase|reverse transcriptase|endonuclease|target-site duplication|vector|plasmid/i);
+ const d1=byPath.get(unit+'section-d/subsection-d1/table-01/').content;
+ assert.match(d1,/hy-original-figure hy-blended-plate/);
+ assert.match(d1,/class="hy-figure-media hy-enlarge-figure" href="[^"]*cell-cycle-ploidy-and-dna-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(d1,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.D1[0].rows.length,7);
+ assert.ok(unit02Extended.D1[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-d/subsection-d2/table-01/').content,/hy-published-figure/);
 });

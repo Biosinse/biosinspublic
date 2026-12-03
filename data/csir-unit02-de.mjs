@@ -5,14 +5,14 @@ const bysa3='https://creativecommons.org/licenses/by-sa/3.0/';
 const bysa4='https://creativecommons.org/licenses/by-sa/4.0/';
 export const unit02DE = {
  D1: [table('Cell-cycle phases, ploidy and DNA content',['State','Events and readout','Exam distinction'],[
-  ['G₀','Quiescent cells remain metabolically active but are outside the proliferating cycle.','Many can re-enter; quiescence is distinct from terminal differentiation or senescence.'],
-  ['G₁','Growth and preparation for DNA replication; a typical diploid cell is 2n, 2C.','A 2C peak includes both G₀ and G₁ unless another marker distinguishes them.'],
-  ['S','DNA content increases from 2C to 4C as chromosomes replicate.','A replicated chromosome has two sister chromatids but is still one chromosome before separation.'],
-  ['G₂','The diploid cell has 2n chromosomes, 4C DNA, and prepares for division.','Neither DNA replication nor an increase in ploidy defines G₂.'],
-  ['Mitosis','Duplicated chromosomes are apportioned into two daughter nuclei.','During anaphase separated sister chromatids count as individual chromosomes; each future nucleus receives 2n.'],
-  ['Cytokinesis','The cytoplasm partitions; each normal daughter returns to 2n, 2C.','Nuclear division can occur without cytokinesis, producing a multinucleate cell.'],
-  ['Endoreduplication','Repeated DNA replication without intervening mitosis can increase nuclear DNA content.','High DNA content alone does not identify a cell as mitotic.']
- ],'Track chromosome sets (n) and DNA mass (C) separately; replication doubles C, not the number of homologous sets.',commons('The Cell Cycle.svg','George Weller','CC BY-SA 3.0',bysa3,'Phase order of an illustrative cell cycle. Relative phase lengths vary by cell type.'))],
+  ['G₀','A quiescent cell is outside the proliferating cycle but can remain metabolically active. Some quiescent cells can re-enter the cycle.','A resting diploid cell may contain 2C DNA, just like a G₁ cell. DNA content alone cannot distinguish them.'],
+  ['G₁','After division and before DNA synthesis, a typical diploid cell contains two chromosome sets (2n) and 2C DNA.','A 2C DNA-content peak may include both cycling G₁ cells and noncycling G₀ cells.'],
+  ['S phase','DNA synthesis raises the DNA content from 2C to 4C. Each fully copied chromosome now has two sister chromatids.','Replication doubles DNA content, not the number of homologous chromosome sets. Joined sisters are still counted as one chromosome.'],
+  ['G₂','Replication is complete. The cell prepares for mitosis with 2n chromosomes made up of sister pairs and 4C DNA.','A 2n, 4C cell is still diploid. Calling it tetraploid confuses chromosome sets with DNA content.'],
+  ['Mitosis','The sister chromatids separate and are partitioned into two daughter nuclei. At anaphase, each separated chromatid counts as a chromosome.','Count per future nucleus: each receives a diploid set. Counting all chromosomes in the undivided anaphase cell gives a different total.'],
+  ['Cytokinesis','The cytoplasm divides. In this normal diploid example, each daughter cell ends with a 2n, 2C nucleus.','Nuclear division and cytoplasmic division are distinct. If the former occurs without the latter, one cell can contain multiple nuclei.'],
+  ['Endoreduplication','Successive rounds of DNA synthesis without intervening mitosis can raise nuclear DNA content beyond the usual diploid cycle.','High DNA content alone does not prove that a cell is in mitosis; consider how the DNA accumulated.']
+ ],'Track n for chromosome sets and C for DNA amount. In a typical diploid mitotic cycle only C doubles during S phase.')],
  D2: [table('Cyclin–CDK control and checkpoint logic',['Control','Effect','Predict the consequence'],[
   ['Cyclin D–CDK4/6','In a typical mammalian cell, mitogenic inputs promote Cyclin D and phosphorylation of RB.','Active RB restrains E2F-dependent expression; release of repression favours entry into S phase.'],
   ['Cyclin E–CDK2 and Cyclin A–CDK2','Cyclin E-associated activity drives the G₁/S transition; Cyclin A-associated activity supports S phase.','Cyclin abundance and kinase activity are different measurements; inhibitors and phosphorylation also matter.'],

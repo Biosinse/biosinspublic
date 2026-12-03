@@ -129,3 +129,8 @@ unit02Extended.C5[0].originalFigure={
  caption:'These abstract examples compare natural positions and copy counts, not how movement occurs. In the upper example the original copy remains and a second copy is present elsewhere. In the lower example the same number of copies is found at a different position. The lower pattern is common among DNA transposons but does not describe every Class II family.',
  width:1000,height:790,blended:true
 };
+unit02Extended.D1[0].originalFigure={
+ src:'/assets/csir/unit02/original/cell-cycle-ploidy-and-dna-biosins.svg',
+ caption:'In a typical diploid cycle, each G₁ cell starts with 2C DNA, reaches 4C during S phase, and retains 4C before mitosis. Each daughter receives 2C DNA after division; DNA is partitioned rather than destroyed. The chromosome symbols show one representative homologous pair. Phase lengths and DNA rise are schematic.',
+ width:1000,height:885,blended:true
+};
