@@ -53,7 +53,16 @@ test('homepage links to separate exam hubs without placing exam support inside a
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
  assert.match(general,/KPSC/);assert.match(general,/SSC/);assert.match(general,/Static GK/);
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
- assert.match(examPage,/Static GK/);assert.match(examPage,/UPESSC/);
+ assert.doesNotMatch(examPage,/Alongside the science|Aptitude & exam support|href="\/exams\/english-practice\/"|href="\/exams\/static-gk\/"/);
+ assert.match(examPage,/UPESSC/);
+ for(const route of ['/exams/english-practice/','/exams/static-gk/'])assert.ok(general.includes('href="'+route+'"'),route);
+ assert.ok(!general.includes('href="/exams/ugc-net-paper-1/"'));
+ const ugc=await readFile(new URL('exams/ugc-net-biosciences/index.html',root),'utf8');
+ assert.ok(ugc.includes('href="/exams/ugc-net-paper-1/"'));
+ const paperOne=await readFile(new URL('exams/ugc-net-paper-1/index.html',root),'utf8');
+ assert.ok(paperOne.includes('href="/exams/ugc-net-biosciences/"'));
+ const csir=await readFile(new URL('exams/csir-net/life-sciences/index.html',root),'utf8');
+ assert.ok(csir.includes('href="/exams/csir-net-part-a/"'));
 });
 test('public sitemap exposes readable reference pages and excludes unfinished or personal views',async()=>{
  const sitemap=await readFile(new URL('sitemap.xml',root),'utf8');
