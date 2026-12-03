@@ -185,3 +185,9 @@ unit02Extended.E3[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.E3[0].reading=[['Bacterial cell division at a glance','https://pmc.ncbi.nlm.nih.gov/articles/PMC7157936/'],['Division site positioning in bacteria','https://pmc.ncbi.nlm.nih.gov/articles/PMC3910319/']];
+
+unit02Extended.E4[0].originalFigure={
+ src:'/assets/csir/unit02/original/microbial-stress-evidence-biosins.webp',
+ caption:'A single observation documents a state, not its cause or whether it is inherited. The middle panel illustrates a return to baseline. The right panel illustrates a trait shared by descendants as a separate kind of evidence. These are abstract concepts, not a test or procedure.',
+ width:1536,height:1024,blended:true
+};
