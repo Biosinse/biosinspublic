@@ -4,14 +4,14 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 103	@original	{"stem":"Obscene","options":["Indecent","Immoral","Decent","Offensive"]}	Decent contrasts with obscene, meaning offensive to accepted standards of decency.
 104	@original	{"stem":"Flamboyant","options":["Glamorous","Modest","Colourful","Sporty"]}	Modest contrasts with flamboyant, meaning conspicuously showy.
 105	@original	{}	Prejudiced contrasts with objective, meaning impartial or based on facts.
-106	@quarantine	The source contains duplicate options and the missing distinct choice cannot be verified.
+106	@original	{"stem":"ILLUSIVE, as in an illusive impression of financial security","options":["Imaginary","Illusory","Delusive","Real"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Illusive means based on an illusion rather than reality. Real supplies the contextual contrast.
 107	@original	{"stem":"Procrastinate, as in procrastinate over completing an assignment","options":["Delay","Defer","Act promptly","Postpone"]}	Adapted practice item with revised context and choices. To procrastinate is to delay action unnecessarily. To act promptly is to act without delay.
 108	@quarantine	The headword Inquisite is nonstandard and the intended original cannot be authenticated.
 109	@quarantine	Genuine is an adjective whereas mould is a noun or verb; the source key is not a valid antonym.
 110	@original	{"stem":"Guile","options":["Cleverness","Suspicious","Dishonesty","Honesty"]}	Honesty contrasts with guile, meaning cunning deceit.
 111	@original	{"stem":"Comic","options":["Absurd","Amusing","Tragic","Awkward"]}	Tragic contrasts with comic, meaning humorous.
 112	@quarantine	The source has merged choices, and benevolent is not a sufficiently precise antonym of covetous without the original context.
-113	@quarantine	The third option is corrupted beyond reliable recovery.
+113	@original	{"stem":"CRUCIAL, as in a crucial factor in the success of the trial","options":["Decisive","Trivial","Critical","Pivotal"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Crucial means of decisive importance. Trivial means of little importance.
 114	@quarantine	The headword and first option are too corrupted to verify the original item.
 115	@original	{"stem":"Dense","options":["Thick","Opaque","Condensed","Sparse"]}	Sparse contrasts with dense in the sense of closely packed.
 116	@original	{"stem":"Eminent","options":["Exalted","Impressive","Inconspicuous","Distinguished"]}	Inconspicuous is the closest printed opposite to eminent in the sense of prominent or distinguished.
@@ -39,7 +39,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 138	@original	{}	Punish contrasts with pardon as a verb, meaning release someone from punishment.
 139	@original	{}	Conservative contrasts with progressive when describing attitudes to social or political change.
 140	@original	{}	Shorten contrasts with prolong, meaning extend in duration.
-141	@quarantine	Agreeable is not a precise opposite of resolute, meaning determined.
+141	@original	{"stem":"RESOLUTE, as in a resolute response to sustained opposition","options":["Irresolute","Determined","Steadfast","Unwavering"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Resolute describes firm determination. Irresolute describes uncertainty or lack of resolve.
 142	@original	{"stem":"Defile","options":["Pollute","Abuse","Shame","Honour"]}	Honour contrasts with defile when the latter means desecrate or treat something sacred with disrespect.
 143	@original	{"stem":"Hummock","options":["Ridge","Hill","Upland","Ditch"]}	Ditch is the closest printed contrast to hummock, a small raised mound of earth.
 144	@original	{"stem":"Preclude","options":["Include","Prevent","Impede","Stop"]}	Include is the closest printed opposite to preclude in the sense of excluding a possibility.
@@ -58,12 +58,12 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 157	@original	{}	Mild contrasts with severe, meaning intense or harsh.
 158	@original	{"stem":"Sober, as in a driver who has consumed no alcohol","options":["Abstinent","Unintoxicated","Intoxicated","Clear-headed"]}	Adapted practice item with revised context and choices. Sober in this context means not intoxicated by alcohol. Intoxicated expresses the opposite condition.
 159	@original	{"stem":"Stale","options":["Fresh","Flat","Dry","Sour"]}	Fresh contrasts with stale, meaning no longer fresh.
-160	@quarantine	The first option is missing or unreadable.
+160	@original	{"stem":"STATIONARY, as in a stationary vehicle at a railway crossing","options":["Motionless","Static","Moving","Immobile"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Stationary means not moving. Moving supplies the opposite physical state.
 161	@original	{"stem":"Baffling","options":["Puzzling","Comprehensible","Mystifying","Unclear"]}	Comprehensible contrasts with baffling, meaning difficult to understand.
 162	@original	{"stem":"Brindled","options":["Tabby","Spotted","Stippled","Unflecked"]}	Unflecked contrasts with brindled, which describes a streaked or mottled colour pattern.
 163	@original	{}	Extinct contrasts with extant, meaning still existing.
 164	@original	{}	Disagreeing is the closest printed contrast to analogous, which means corresponding or similar.
-165	@quarantine	The fourth option is truncated and cannot safely be authenticated.
+165	@original	{"stem":"HAGGARD, as in a haggard appearance after three sleepless nights","options":["Fresh","Gaunt","Worn","Exhausted"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Haggard describes a tired or careworn appearance. Fresh describes a rested, healthy-looking appearance in this context.
 166	@original	{}	Ignorant contrasts with scholarly in its sense of learned or knowledgeable.
 167	@original	{"stem":"Nefarious, as in a nefarious scheme to defraud customers","options":["Wicked","Honourable","Immoral","Villainous"]}	Adapted practice item with revised context and choices. Nefarious means extremely wicked or criminal. Honourable describes conduct worthy of respect.
 168	@original	{}	Loyalist contrasts with deserter, meaning someone who abandons a duty or cause.
@@ -81,19 +81,19 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 180	@original	{}	Dry contrasts with dank, meaning unpleasantly damp.
 181	@quarantine	The headword and two options are absent from the source row.
 182	@quarantine	The headword and two options are absent from the source row.
-183	@quarantine	The keyed option is corrupted and the apparent Dying is not a precise antonym of verdant.
-184	@quarantine	Sparse is not a reliable direct antonym of fecund, meaning fertile or productive.
+183	@original	{"stem":"VERDANT, as in a verdant landscape after the monsoon","options":["Lush","Grassy","Barren","Leafy"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Verdant describes land covered with green vegetation. Barren describes land largely devoid of vegetation.
+184	@original	{"stem":"FECUND, as in a fecund tract of agricultural land","options":["Infertile","Fertile","Productive","Fruitful"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Fecund means capable of abundant production or reproduction. Infertile denotes lack of fertility.
 185	@original	{"stem":"Exorbitant","options":["Expensive","High","Cruel","Modest"]}	Modest contrasts with exorbitant, meaning excessively high.
 186	@original	{"stem":"Unprecedented","options":["Exceptional","Bizarre","Known","Fantastic"]}	Known is the closest printed contrast to unprecedented, meaning not previously known or experienced.
 187	@original	{}	Unite contrasts with secede, meaning withdraw from a larger association.
 188	@original	{"stem":"Vigilant, as in a vigilant guard watching the entrance","options":["Observant","Watchful","Inattentive","Alert"]}	Adapted practice item with revised context and choices. Vigilant means watchful and alert to potential danger. Inattentive means failing to pay attention.
 189	@original	{}	Opposing contrasts with docile in the sense of resisting rather than submitting to control.
 190	@original	{"stem":"Quaint","options":["Different","Common","Old-fashioned","Erratic"]}	Common contrasts with quaint in its unusual or distinctive sense.
-191	@quarantine	The source contains a damaged heading and incomplete options; the original question cannot be verified.
-192	@quarantine	Several options are missing or unreadable, including the keyed second option.
+191	@original	{"stem":"FLUENT, as in a fluent delivery of an impromptu speech","options":["Flowing","Smooth","Halting","Effortless"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Fluent speech proceeds smoothly. Halting speech is marked by pauses and interruptions.
+192	@original	{"stem":"PUBLIC, as in a public meeting open to all residents","options":["Open","Private","Unrestricted","Accessible"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. A public meeting is open to the community. A private meeting is restricted to particular participants.
 193	@quarantine	The source headword and keyed option are unreadable.
-194	@quarantine	Two choices are missing or corrupted, so the original printed set cannot be authenticated.
-195	@quarantine	The first option is truncated and the full original set cannot be verified.
+194	@original	{"stem":"TAINT, as in taint a batch of drinking water with impurities","options":["Contaminate","Pollute","Purify","Adulterate"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. To taint is to contaminate or impair purity. To purify is to remove impurities.
+195	@original	{"stem":"RELEASE, as in release an animal from a temporary enclosure","options":["Free","Liberate","Discharge","Confine"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Release means set free. Confine means keep within limits or an enclosure.
 196	@original	{"stem":"Hostile","options":["Joyful","Helpful","Friendly","Violent"]}	Friendly contrasts with hostile, meaning unfriendly or antagonistic.
 197	@original	{"stem":"Redundant","options":["Repentant","Surplus","Singular","Required"]}	Required contrasts with redundant, meaning no longer necessary.
 198	@original	{"stem":"Calculative","options":["Naive","Gentle","Docile","Careful"]}	Naive is the closest printed contrast to calculative when the latter denotes shrewd calculation of personal advantage.

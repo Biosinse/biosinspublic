@@ -52,3 +52,12 @@ Cumulative recovery: 204/745; 541 remain quarantined.
 ## Checkpoint 6 — A3 recoverable one-word substitutions
 
 Reviewed the remaining 32 A3 holds against extracted source definitions and neighboring row evidence. Restored 23 independently authored practice items, not authenticated SSC reproductions. Source bank unchanged; original scan not consulted. Recovered positions: 192, 193, 194, 196, 197, 202, 203, 204, 205, 206, 207, 208, 229, 230, 231, 232, 233, 268, 269, 271, 272, 347, 348. Ambiguous, multi-target or insufficiently attested remaining entries stay quarantined. Cumulative recovery: 227/745; 518 remain. Fresh full regression and browser validation required before release.
+
+## Checkpoint 7 — adapted idiom and antonym practice
+
+Restored 28 source-supported practice positions. Preserved immutable source, source position and source answer index. Replaced faulty keyed choices only with explicit adaptation notice; no printed-question fidelity claimed. Source scan not consulted. References for uncommon senses: https://dictionary.cambridge.org/dictionary/english/shoot-through ; https://dictionary.cambridge.org/us/dictionary/english/illusive .
+
+- B3-PRACTICE: 9, 71, 111, 115, 125, 126, 184, 188
+- C9: 11, 23, 30, 32, 33, 34, 69, 71, 90, 106, 113, 141, 160, 165, 183, 184, 191, 192, 194, 195
+
+Cumulative recovery: 255/745; 490 remain quarantined. Full website and browser regression required before merge.
