@@ -5,16 +5,16 @@
   "totalSourceEntries": 20389,
   "completedEntries": 20389,
   "pendingEntries": 0,
-  "correctedEntries": 18656,
-  "reconstructedQuestions": 18836,
+  "correctedEntries": 18695,
+  "reconstructedQuestions": 18847,
   "preservedEntries": 495,
-  "repairedEntries": 540,
-  "verifiedDistractors": 59613,
+  "repairedEntries": 568,
+  "verifiedDistractors": 59730,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 54348,
+  "authoredDistractors": 54381,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 518,
+  "quarantinedEntries": 479,
   "legacyExcludedPendingReview": 0,
   "workstreams": {
     "editorialReconstruction": "in_progress",
@@ -45,12 +45,12 @@
       "id": "A2",
       "total": 200,
       "completed": 200,
-      "quarantined": 1,
+      "quarantined": 0,
       "pending": 0,
       "percentage": 100,
       "reused": 193,
-      "eligibleSourceRows": 199,
-      "uniqueFullScopeQuestions": 199,
+      "eligibleSourceRows": 200,
+      "uniqueFullScopeQuestions": 200,
       "automatedFlags": 0
     },
     {
@@ -81,12 +81,12 @@
       "id": "B1",
       "total": 1580,
       "completed": 1580,
-      "quarantined": 20,
+      "quarantined": 18,
       "pending": 0,
       "percentage": 100,
       "reused": 1,
-      "eligibleSourceRows": 1560,
-      "uniqueFullScopeQuestions": 1559,
+      "eligibleSourceRows": 1562,
+      "uniqueFullScopeQuestions": 1561,
       "automatedFlags": 0
     },
     {
@@ -105,24 +105,24 @@
       "id": "B3-EXAM",
       "total": 626,
       "completed": 626,
-      "quarantined": 5,
+      "quarantined": 4,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 621,
-      "uniqueFullScopeQuestions": 621,
+      "eligibleSourceRows": 622,
+      "uniqueFullScopeQuestions": 622,
       "automatedFlags": 0
     },
     {
       "id": "B3-PRACTICE",
       "total": 200,
       "completed": 200,
-      "quarantined": 13,
+      "quarantined": 5,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 187,
-      "uniqueFullScopeQuestions": 187,
+      "eligibleSourceRows": 195,
+      "uniqueFullScopeQuestions": 195,
       "automatedFlags": 0
     },
     {
@@ -141,12 +141,12 @@
       "id": "C2",
       "total": 1339,
       "completed": 1339,
-      "quarantined": 16,
+      "quarantined": 15,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 1323,
-      "uniqueFullScopeQuestions": 1323,
+      "eligibleSourceRows": 1324,
+      "uniqueFullScopeQuestions": 1324,
       "automatedFlags": 0
     },
     {
@@ -213,24 +213,24 @@
       "id": "C8",
       "total": 575,
       "completed": 575,
-      "quarantined": 41,
+      "quarantined": 37,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 534,
-      "uniqueFullScopeQuestions": 534,
+      "eligibleSourceRows": 538,
+      "uniqueFullScopeQuestions": 538,
       "automatedFlags": 0
     },
     {
       "id": "C9",
       "total": 200,
       "completed": 200,
-      "quarantined": 44,
+      "quarantined": 24,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 156,
-      "uniqueFullScopeQuestions": 156,
+      "eligibleSourceRows": 176,
+      "uniqueFullScopeQuestions": 176,
       "automatedFlags": 0
     },
     {
@@ -297,12 +297,12 @@
       "id": "F-i",
       "total": 112,
       "completed": 112,
-      "quarantined": 14,
+      "quarantined": 12,
       "pending": 0,
       "percentage": 100,
       "reused": 0,
-      "eligibleSourceRows": 98,
-      "uniqueFullScopeQuestions": 98,
+      "eligibleSourceRows": 100,
+      "uniqueFullScopeQuestions": 100,
       "automatedFlags": 0
     },
     {
@@ -661,7 +661,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "3ea9caac852ee0b08bea9826b53836ab32dc76b9"
+      "contentCommit": "876ec6437281c2487a83c8083aa2d4d0ecc5f5eb"
     },
     {
       "id": "A3-0001-0100",
@@ -749,7 +749,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "45f5c66d3c17c58639cb5a51969f27323cf8ea4d"
+      "contentCommit": "876ec6437281c2487a83c8083aa2d4d0ecc5f5eb"
     },
     {
       "id": "B1-0201-0300",
@@ -757,7 +757,7 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "847ea95386b617d482b6ebb6c58ab7ec027b724a"
+      "contentCommit": "876ec6437281c2487a83c8083aa2d4d0ecc5f5eb"
     },
     {
       "id": "B1-0301-0400",
@@ -885,7 +885,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "3500123401bd7c451219f64da9e107b351f2152a"
+      "contentCommit": "876ec6437281c2487a83c8083aa2d4d0ecc5f5eb"
     },
     {
       "id": "B3-EXAM-0101-0200",
@@ -941,7 +941,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "0c6321e742cdc110e14d0caf8d6b21d3f3b18923"
+      "contentCommit": "55e4625fa546781e6a6dfa1e2067fa728e2d5d39"
     },
     {
       "id": "B3-PRACTICE-0101-0200",
@@ -949,7 +949,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "c501db3e90fdc330cb8467b2b820c12dff669"
+      "contentCommit": "55e4625fa546781e6a6dfa1e2067fa728e2d5d39"
     },
     {
       "id": "C1-0001-0100",
@@ -1021,7 +1021,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "778da421e472b029d1c1b93f10251529760420c8"
+      "contentCommit": "876ec6437281c2487a83c8083aa2d4d0ecc5f5eb"
     },
     {
       "id": "C2-0201-0300",
@@ -1317,7 +1317,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "a9ca91311b616944316848da2a87c2d0359423d0"
+      "contentCommit": "cc715b22e4da18447e609a150ec9e460e0a2d03d"
     },
     {
       "id": "C8-0201-0300",
@@ -1333,7 +1333,7 @@
       "to": 400,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1077373fc143dc73c0af0ad4071364ae43a9722b"
+      "contentCommit": "cc715b22e4da18447e609a150ec9e460e0a2d03d"
     },
     {
       "id": "C8-0401-0500",
@@ -1341,7 +1341,7 @@
       "to": 500,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "17546919679bba39e220d7fb2f108b300cf9ff1d"
+      "contentCommit": "cc715b22e4da18447e609a150ec9e460e0a2d03d"
     },
     {
       "id": "C8-0501-0575",
@@ -1357,7 +1357,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "698e08dcd5270795df94c32c83a64b2b3d89deae"
+      "contentCommit": "55e4625fa546781e6a6dfa1e2067fa728e2d5d39"
     },
     {
       "id": "C9-0101-0200",
@@ -1365,7 +1365,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "38c07a4c685828db461387b1d1fc2b9b05196beb"
+      "contentCommit": "55e4625fa546781e6a6dfa1e2067fa728e2d5d39"
     },
     {
       "id": "D1-0001-0100",
@@ -1949,7 +1949,7 @@
       "to": 100,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "2b680918c5bb3c0cae3beadcb441b38a87015eb8"
+      "contentCommit": "876ec6437281c2487a83c8083aa2d4d0ecc5f5eb"
     },
     {
       "id": "F-i-0101-0112",
