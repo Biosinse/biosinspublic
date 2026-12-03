@@ -60,13 +60,13 @@ export const unit02DE = {
   ["Reading common markers", "Annexin V binding with dye exclusion is compatible with early apoptosis; DNA fragmentation can accompany it.", "Neither observation alone establishes the initiating route. Other processes can also produce DNA breaks or expose phosphatidylserine."]
  ],'Distinguish the initiating signal and complex from shared execution and clearance. A downstream marker alone cannot separate the two routes.')],
  D7: [table('Necrotic morphology and regulated death',['Mode or observation','Core feature','Do not confuse with'],[
-  ['Accidental cell death','Severe physical or chemical injury can cause rapid failure that is not governed by a specific regulated programme.','Necrotic morphology need not imply accidental death; several regulated pathways also end in membrane rupture.'],
-  ['Necroptosis','A regulated death involving RIPK3 and activation of MLKL, which disrupts membrane integrity.','RIPK1 involvement is context-dependent. Swelling alone is not enough to identify necroptosis.'],
-  ['Ferroptosis','Regulated death driven by iron-dependent phospholipid peroxidation.','Lipid oxidation is central; neither total ROS nor iron detection alone is diagnostic.'],
-  ['Pyroptosis','Gasdermin pores can drive lytic death, often with inflammatory signalling.','Caspase use and upstream signals vary; a pore-forming executor, not just inflammation, distinguishes the mode.'],
-  ['Apoptosis','Typically features shrinkage, chromatin condensation and early preservation of the plasma membrane.','Late membrane rupture after failed clearance does not retroactively make the initiating mechanism necroptosis.'],
-  ['Membrane permeabilization','An impermeant dye entering a cell is evidence of lost barrier function.','A common endpoint shared across modes; time course and molecular dependence are needed to classify them.']
- ],'Classify death using causal pathway evidence with morphology and timing, not the appearance of a single terminal snapshot.')],
+  ["Accidental cell death", "Severe injury can destroy essential cell structures without requiring a dedicated signaling pathway. The resulting cell may swell and rupture.", "A ruptured cell is not necessarily an example of accidental death. Several regulated routes can give a similar appearance."],
+  ["Necroptosis", "This regulated route is characterized by RIPK3 signaling and activation of MLKL, which disrupts the plasma membrane.", "RIPK1 is not required in every context. Swelling or rupture on its own does not establish necroptosis."],
+  ["Ferroptosis", "Iron-dependent accumulation of oxidized membrane phospholipids is central to this regulated form of cell death.", "Iron or reactive oxygen detection alone is not specific. The critical distinction is damage from phospholipid peroxidation."],
+  ["Pyroptosis", "Gasdermin pores in the plasma membrane can lead to lytic cell death, often alongside inflammatory signaling.", "Inflammation alone is not diagnostic. Gasdermin pore formation distinguishes this route from other lytic forms in the comparison."],
+  ["Apoptosis", "A typical apoptotic cell shrinks and condenses chromatin while retaining its outer membrane barrier early on.", "An uncleared apoptotic cell can rupture later. A late image of rupture does not identify the initial death pathway."],
+  ["Barrier loss", "Entry of a normally excluded dye shows that the cell membrane barrier failed at the time observed.", "The same readout can occur across several routes. Use timing and independent pathway evidence before naming a mechanism."]
+ ],'Treat swelling, rupture and dye entry as observations. Classify a death pathway using its distinguishing molecular evidence and the timing of those changes.')],
  D8: [table('Autophagy pathways and flux interpretation',['Feature','Core process','Exam distinction'],[
   ['Macroautophagy','A phagophore grows around cytoplasmic cargo and closes to form a double-membrane autophagosome.','An autophagosome is distinct from an autolysosome formed after lysosomal fusion.'],
   ['Delivery and recycling','Autophagosomal cargo is delivered to the lysosome for degradation and reuse of building blocks.','Cargo sequestration alone is not successful clearance.'],
@@ -134,7 +134,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- D7:commons('Structural changes of cells undergoing necrosis or apoptosis.png','National Institute on Alcohol Abuse and Alcoholism (NIAAA)','Public domain',publicDomain,'Classic morphological comparison of apoptotic shrinkage with necrotic swelling. The image does not classify specific regulated necrotic pathways.'),
  D8:{...commons('Autophagy diagram PLoS Biology.jpg','Gábor Juhász and Thomas P. Neufeld; original images by Ryan Scott and Noboru Mizushima','CC BY 2.5','https://creativecommons.org/licenses/by/2.5/','The schematic and electron micrographs connect phagophore enclosure with double-membrane autophagosomes.'),source:'https://doi.org/10.1371/journal.pbio.0040036'},
  E1:{...commons('Plphys v161 3 1334 f2C.jpg','Anindita Bandyopadhyay, Thanura Elvitigala, Michelle Liberton and Himadri B. Pakrasi','CC BY 4.0',ccby4,'Published cyanobacterial micrograph: thylakoids illustrate a light-energy system and carboxysomes illustrate compartments supporting CO₂ fixation.'),source:'https://doi.org/10.1104/pp.112.208231'},
  E2:commons('Bacterial growth en.svg','M. Komorniczak','CC BY-SA 3.0',bysa3,'Conceptual batch growth curve showing lag, exponential, stationary and decline phases.'),
