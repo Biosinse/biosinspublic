@@ -99,3 +99,8 @@ unit02Extended.B11[0].originalFigure={
  caption:'The hollow tube represents a typical cytoplasmic microtubule. The trace illustrates switching from growth to shortening (catastrophe) and back to growth (rescue). The lower cross sections show nine doublets with or without a central pair, compared with nine triplets in a basal body. Drawings are schematic and not to scale.',
  width:1000,height:925,blended:true
 };
+unit02Extended.B12[0].originalFigure={
+ src:'/assets/csir/unit02/original/three-cytoskeletal-systems-biosins.svg',
+ caption:'Compare the relative widths and shapes of actin filaments, intermediate filaments and microtubules. Actin and microtubules have two different ends and serve as tracks for different motors; intermediate filaments are nonpolar and help resist stretching. Thicknesses are approximate and the lengths are schematic.',
+ width:1000,height:805,blended:true
+};

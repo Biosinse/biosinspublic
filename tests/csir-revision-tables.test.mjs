@@ -233,5 +233,11 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(b11,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.B11[0].rows.length,6);
  assert.ok(unit02Extended.B11[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
- assert.match(byPath.get(unit+'section-b/subsection-b12/table-01/').content,/hy-published-figure/);
+ const b12=byPath.get(unit+'section-b/subsection-b12/table-01/').content;
+ assert.match(b12,/hy-original-figure hy-blended-plate/);
+ assert.match(b12,/class="hy-figure-media hy-enlarge-figure" href="[^"]*three-cytoskeletal-systems-biosins\.svg" target="_blank"/);
+ assert.doesNotMatch(b12,/hy-brand-underlay|hy-published-figure/);
+ assert.equal(unit02Extended.B12[0].rows.length,6);
+ assert.ok(unit02Extended.B12[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(byPath.get(unit+'section-c/subsection-c1/table-01/').content,/hy-published-figure/);
 });
