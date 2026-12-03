@@ -93,3 +93,10 @@ html[data-reading-dark=true] .biology-pathway-card{background:var(--surface);col
 html[data-reading-dark=true] .biology-pathway-card :is(p,.hub-item-link,.eyebrow){color:var(--body)}
 @media(max-width:900px){.biology-pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.biology-pathway-grid{grid-template-columns:1fr;gap:12px;padding-bottom:36px}.biology-pathways .biology-pathway-card{min-height:0}.biology-pathway-symbol{width:46px;height:46px}}
+
+/* The general hub has three entry choices and reuses the shared subject library. */
+.general-hub-page .general-hub-search{max-width:680px;margin-top:24px}
+.general-hub-page .ge-home-catalogue .directory-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.general-hub-page .general-prep-card{min-height:200px}
+@media(max-width:900px){.general-hub-page .ge-home-catalogue .directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.general-hub-page .ge-home-catalogue .directory-grid{grid-template-columns:1fr}.general-hub-page .general-prep-card{min-height:0}}

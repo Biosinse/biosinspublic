@@ -29,15 +29,59 @@ const categoryIcon=slug=>{
  const id='ge-gold-'+slug;
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
-const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.slug)+'<span class="eyebrow">Explore category</span><h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p><span class="text-link">Explore '+icon('arrow')+'</span></a>';
+export const purposeCategories=[
+ {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'UPSC, SSC, Railways, Banking, KPSC and other state services, defence, teaching jobs and technical recruitment.'},
+ {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, KCET, CAT, CLAT, CUET and other admissions pathways.'},
+ {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, State TET, SET, CA, CS, CMA and professional or skill qualifications.'}
+];
+const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.emblem||g.slug)+'<span class="eyebrow">Explore category</span><h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p><span class="text-link">Explore '+icon('arrow')+'</span></a>';
 export function generalCatalogueSection(){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories">'+grid(groups.filter(g=>!['subjects','practice'].includes(g.slug)).map(categoryCard))+'</section></div>';
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories"><h2>Choose your examination</h2>'+grid(purposeCategories.map(categoryCard))+'</section></div>';
 }
+
+// These are navigation views, not separate copies of examination or subject content.
+const recruitmentLinks=[
+ ['Central recruitment','UPSC, SSC, Railways, Banking, insurance and other national organisations.','central','landmark'],
+ ['State & UT recruitment','Choose your state or union territory, including Karnataka.','state','globe'],
+ ['Defence & security','Armed forces, police and intelligence recruitment.','defence-police','shield'],
+ ['Teaching recruitment','School and higher-education recruitment; shared eligibility pathways are cross-linked.','teaching/central-teaching','book'],
+ ['Judiciary & legal recruitment','Judicial services and court recruitment, alongside the existing legal directory.','judiciary','scale'],
+ ['Engineering & technical recruitment','Engineering services, PSUs and technical organisations; some exams serve more than one purpose.','technical','settings']
+];
+const eligibilityLinks=[
+ ['Teacher eligibility','CTET and state TET pathways.','teaching','book'],
+ ['State teacher eligibility','Browse state-level teacher eligibility tests.','teaching/state-teacher-eligibility','book'],
+ ['Higher education eligibility','SET and other non-biology eligibility pathways.','teaching/higher-education','book'],
+ ['Professional qualifications','CA, CS, CMA, banking and other professional credentials.','professional/professional-qualifications','check'],
+ ['Skills and proficiency','Computer, language and departmental proficiency tests.','professional/skills-and-departmental-tests','check'],
+ ['Legal qualifications','AIBE and the shared legal directory.','judiciary/judicial-and-legal','book'],
+ ['Engineering eligibility','GATE engineering and related technical pathways.','technical/engineering','flask']
+];
+const purposeCards=items=>grid(items.map(([title,description,slug,mark])=>card(title,description,path(...slug.split('/')),mark,'Browse directory')));
+export const preparationModes=[
+ {slug:'previous-year-papers',title:'Previous-year papers',description:'Browse authentic papers by examination and year as they are verified.',mark:'book'},
+ {slug:'mock-tests',title:'Mock tests',description:'Practise under timed conditions and review your performance.',mark:'check'},
+ {slug:'topic-practice',title:'Topic practice',description:'Work on one subject or concept at a time, at your own pace.',mark:'branch'}
+];
+const preparationCards=()=>grid(preparationModes.map(t=>card(t.title,t.description,path('practice',t.slug),t.mark,'Preparation tool')));
+
 export function makeGeneralExamPages(){
  const pages=[];
  const stateRoot=path('state'),ka=path('state','karnataka'),fda=path('state','karnataka','fda-sda'),p2=fda+'paper-2/',kn=p2+'kannada/';
+ pages.push(page(path('recruitment'),'Recruitment Examinations','Find employment pathways by recruiting authority, region or sector.',[...base,['Recruitment Examinations']],section('Choose your recruitment pathway',purposeCards(recruitmentLinks))));
+ pages.push(page(path('eligibility'),'Eligibility & Professional Examinations','Browse qualification, licensing and proficiency pathways.',[...base,['Eligibility & Professional Examinations']],section('Choose your qualification',purposeCards(eligibilityLinks))));
+ const practiceRoot=path('practice');
+ const practiceCrumbs=[...base,['Test your preparation',practiceRoot]];
+ const practiceBodies={
+  'previous-year-papers':notice('Verified general-exam papers have not yet been published in this collection. Papers will be listed only when their source and permitted use are established.')+section('Find your examination',purposeCards([['Recruitment exams','Find UPSC, SSC, state recruitment and other pathways.','recruitment','book'],['Entrance exams','Find admission tests.','entrance','book'],['Eligibility exams','Find qualification tests.','eligibility','book']])),
+  'mock-tests':section('Available practice',grid([card('English vocabulary mock tests','Customisable timed vocabulary practice with performance analysis.','/exams/english-practice/','check','Available')]))+notice('Full-length exam-specific mock tests will be added when reviewed and available.'),
+  'topic-practice':section('Available topic practice',grid([card('English vocabulary','Choose alphabetical or other supported vocabulary practice settings.','/exams/english-practice/','book','Available'),...kannadaChapters.filter(c=>c.status==='available').map(c=>card(c.title,'General Kannada lesson and original topic exercises.',kn+c.slug+'/','book','Available'))]))+section('Browse shared subjects',grid([card('Shared subject library','Find common subjects for multiple examinations.',path('subjects'),'book','Browse topics')]))
+ };
+ for(const t of preparationModes)pages.push(page(path('practice',t.slug),t.title,t.description,[...practiceCrumbs,[t.title]],practiceBodies[t.slug]));
  for(const g of groups){
    const url=path(g.slug);
+   if(g.slug==='practice'){pages.push(page(url,'Test your preparation','Previous-year papers, mock tests and topic practice.',[...base,['Test your preparation']],preparationCards()));for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Choose a preparation tool.',[...practiceCrumbs,[f.title]],preparationCards()));}
+   else
    if(g.slug==='state'){
      const stateSections=['State','Union territory'].map(kind=>{
        const cards=states.filter(s=>s.kind===kind).map(s=>card(s.title,stateExamNames[s.title].length+' planned recruitment pathways.',path('state',s.slug),'globe',s.kind));
