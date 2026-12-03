@@ -55,7 +55,12 @@ test('homepage links to separate exam hubs without placing exam support inside a
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
  assert.doesNotMatch(examPage,/Alongside the science|Aptitude & exam support|href="\/exams\/english-practice\/"|href="\/exams\/static-gk\/"/);
  assert.match(examPage,/UPESSC/);
- for(const route of ['/exams/english-practice/','/exams/static-gk/','/exams/ugc-net-paper-1/'])assert.ok(general.includes('href="'+route+'"'),route);
+ for(const route of ['/exams/english-practice/','/exams/static-gk/'])assert.ok(general.includes('href="'+route+'"'),route);
+ assert.ok(!general.includes('href="/exams/ugc-net-paper-1/"'));
+ const ugc=await readFile(new URL('exams/ugc-net-biosciences/index.html',root),'utf8');
+ assert.ok(ugc.includes('href="/exams/ugc-net-paper-1/"'));
+ const paperOne=await readFile(new URL('exams/ugc-net-paper-1/index.html',root),'utf8');
+ assert.ok(paperOne.includes('href="/exams/ugc-net-biosciences/"'));
  const csir=await readFile(new URL('exams/csir-net/life-sciences/index.html',root),'utf8');
  assert.ok(csir.includes('href="/exams/csir-net-part-a/"'));
 });
