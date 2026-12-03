@@ -160,9 +160,9 @@ unit02Extended.D6[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.D7[0].originalFigure={
- src:'/assets/csir/unit02/original/cell-death-morphology-biosins.svg',
- caption:'Illustrative snapshots compare early apoptotic shrinkage and an intact outer barrier with a swollen, ruptured cell showing necrotic morphology. These are different shapes, not a test for a specific pathway. Uncleared apoptotic cells can lose membrane integrity later.',
- width:1000,height:820,blended:true
+ src:'/assets/csir/unit02/original/cell-death-morphology-biosins.webp',
+ caption:'These snapshots contrast a smaller early apoptotic cell with an intact boundary and a swollen cell with a ruptured boundary. Morphology alone does not establish a molecular pathway. Apoptotic cells that are not cleared can lose membrane integrity later. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D8[0].originalFigure={
  src:'/assets/csir/unit02/original/macroautophagy-and-flux-biosins.svg',
