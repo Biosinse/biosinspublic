@@ -81,3 +81,15 @@
 .home-page .hub-illustrated-heading h2{max-width:22ch;margin:0}
 
 @media(max-width:680px){.home-page .hub-illustrated-heading{gap:10px;margin-bottom:15px}.home-page .hub-illustrated-heading h2{font-size:clamp(25px,5.7vw,34px)}}
+
+/* Biology entry: three independent learning destinations. */
+.biology-pathway-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:6px 0 58px}
+.biology-pathways .biology-pathway-card{padding:clamp(20px,3vw,32px);min-height:255px;gap:12px}
+.biology-pathway-symbol{display:grid;place-items:center;width:58px;height:58px;border-radius:15px;background:#e8efe1;color:#376447;margin-bottom:8px}
+.biology-pathway-symbol .icon{width:32px;height:32px}
+.biology-pathways .biology-pathway-card h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,35px);line-height:1.15;margin:0;color:inherit;overflow-wrap:anywhere}
+.biology-pathways .biology-pathway-card:focus-visible{outline:3px solid #718e53;outline-offset:4px}
+html[data-reading-dark=true] .biology-pathway-card{background:var(--surface);color:var(--ink);border-color:var(--line)}
+html[data-reading-dark=true] .biology-pathway-card :is(p,.hub-item-link,.eyebrow){color:var(--body)}
+@media(max-width:900px){.biology-pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.biology-pathway-grid{grid-template-columns:1fr;gap:12px;padding-bottom:36px}.biology-pathways .biology-pathway-card{min-height:0}.biology-pathway-symbol{width:46px;height:46px}}
