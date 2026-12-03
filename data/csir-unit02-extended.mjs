@@ -74,3 +74,8 @@ unit02Extended.B6[0].originalFigure={
  caption:'The cutaway distinguishes the matrix, the intermembrane space and the two membranes. A crista is a fold of the inner membrane, and its interior opens into the intermembrane space. The lower inset compares respiratory complexes that move protons out of the matrix with ATP synthase, which uses proton return to make ATP. Complex II feeds electrons into the chain but does not pump protons. Not to scale.',
  width:1000,height:900,blended:true
 };
+unit02Extended.B7[0].originalFigure={
+ src:'/assets/csir/unit02/original/peroxisomal-metabolism-and-import-biosins.svg',
+ caption:'The cutaway shows one enclosing membrane around an enzyme-rich matrix. Many matrix enzymes come from the cytosol, and some can enter while folded. Below, compare fatty-acid shortening in a mammalian peroxisome with the role of a plant glyoxysome in making precursors for sugars during seed germination. The entire conversion to sugars does not occur inside the glyoxysome. Not to scale.',
+ width:1000,height:850,blended:true
+};

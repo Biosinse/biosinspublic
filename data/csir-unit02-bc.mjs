@@ -50,12 +50,12 @@ export const unit02BC={
  ['Uncoupling','Proton return that bypasses ATP synthase dissipates the gradient and reduces ATP made per unit of electron transport.','Electron transport and oxygen consumption can continue even as ATP yield falls, unlike when the respiratory chain is blocked.']
  ],'The chain moves protons out of the matrix. Their return through ATP synthase drives ATP production.')],
  B7:[t('Peroxisomal metabolism and import',[
- ['Peroxide handling','Oxidases may make peroxide; catalase decomposes it','Lysosomes use acidic hydrolases, not catalase as their defining activity.'],
- ['Fatty-acid shortening','Mammalian peroxisomes shorten very-long-chain substrates','First oxidation step is not coupled to the mitochondrial respiratory chain.'],
- ['Matrix import','Targeting signals direct some proteins that can enter already folded','Unfolding is not universally required as in many mitochondrial import pathways.'],
- ['Biogenesis','Growth/division and, in some cases, ER membrane contribution','No resident genome supplies their enzymes.'],
- ['Glyoxysome','Specialized peroxisome in plants; contributes to lipid-to-sugar conversion','Glyoxylate cycle bypasses the two CO₂-releasing TCA steps.']
- ],'Peroxide metabolism and very-long-chain fatty-acid shortening are key clues.')],
+ ['Peroxide handling','Peroxisomal oxidases can produce hydrogen peroxide. Catalase helps break it down into water and oxygen.','Catalase is a classic marker for peroxisomes. Lysosomes instead use acid hydrolases to digest material.'],
+ ['Fatty-acid shortening','Mammalian peroxisomes shorten many very-long-chain fatty acids by β-oxidation. The shortened products can undergo further metabolism elsewhere.','The first oxidation can produce peroxide rather than transfer electrons to the mitochondrial respiratory chain.'],
+ ['Matrix protein import','Peroxisomal enzymes are made in the cytosol and selectively imported across one enclosing membrane. Some proteins can enter while folded.','Do not assume that protein import into every organelle requires unfolding. Many proteins enter the mitochondrial matrix unfolded.'],
+ ['Biogenesis','Peroxisomes can grow and divide, and membranes from other compartments, including the ER, can contribute to new peroxisomes.','Unlike mitochondria, peroxisomes have no resident genome. Their proteins are encoded by nuclear genes.'],
+ ['Glyoxysome','In germinating oil-rich seeds, specialized peroxisomes called glyoxysomes help convert carbon from stored lipids into precursors used to make sugars.','The glyoxylate cycle bypasses the two carbon dioxide-releasing steps of the citric acid cycle, conserving carbon for sugar production.']
+ ],'Identify peroxisomes by their single membrane, peroxide metabolism and fatty-acid shortening, not by a resident genome.')],
  B8:[t('Chloroplast topology and plastid identities',[
  ['Envelope','Two membranes surround stroma','The thylakoid is a distinct third membrane system.'],
  ['Thylakoid membrane','Photosystems and ATP synthase reside here','Protons accumulate in lumen; ATP is produced on stromal side.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B7:['Peroxisome.svg','Agateller (original); Qef (vector)','Public domain',p,'A peroxisome and its internal matrix enclosed by one membrane.'],
  B8:['Chloroplast (borderless version)-en.svg',kelvin,'CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Chloroplast envelope, stroma, grana and thylakoids.'],
  B9:['Plant cell structure-en.svg',lady,'Public domain',p,'A plant central vacuole in its cellular context.'],
  B10:['Cytoskeleton - Actine filament -- Smart-Servier.png','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'The structure of an actin filament.'],
