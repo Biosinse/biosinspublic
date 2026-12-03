@@ -36,7 +36,7 @@ def run(browser, width, height):
     page.goto(ORIGIN + ROOT + "alphabet/")
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     select_mode(page, "[data-ka-mode=kn]", "kn")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28)]:
         print(f"{browser.browser_type.name} at {width} x {height}: {slug}", flush=True)
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
@@ -167,6 +167,20 @@ def run(browser, width, height):
             expect(page).to_have_url(ORIGIN + ROOT + "synonyms/")
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "antonyms/")
+        if slug == "multiple-meanings":
+            expect(page.locator("[data-kg-visual=meaning-fork] + .ge-table table")).to_be_visible()
+            expect(page.locator("[data-kg-bank-row]")).to_have_count(79)
+            search = page.locator("[data-kg-bank-search]")
+            expect(search).to_be_enabled()
+            search.fill("ಆರೋಗ್ಯ ಖಾತೆ")
+            expect(page.locator("[data-kg-bank-count]")).to_have_text("1 / 79")
+            expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಖಾತೆ")
+            page.locator("[data-kg-bank-reset]").click()
+            expect(page.locator("[data-kg-bank-count]")).to_have_text("79 / 79")
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "antonyms/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "multiple-meanings/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
