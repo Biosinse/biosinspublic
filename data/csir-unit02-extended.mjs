@@ -154,3 +154,8 @@ unit02Extended.D5[0].originalFigure={
  caption:'An idealized DNA-content histogram of a diploid population. The peak heights are illustrative, not measured counts. The lower cards show two possible interpretations of a single 4C nucleus: chromosome appearance and a mitotic marker provide information that DNA amount alone cannot.',
  width:1000,height:860,blended:true
 };
+unit02Extended.D6[0].originalFigure={
+ src:'/assets/csir/unit02/original/apoptosis-routes-biosins.svg',
+ caption:'Two common routes to apoptosis. The mitochondrial route signals through an apoptosome and caspase-9, while a classical death-receptor route signals through a receptor-associated DISC and caspase-8. Both can activate executioner caspases. The simplified diagram omits context-dependent signals between the routes.',
+ width:1000,height:850,blended:true
+};
