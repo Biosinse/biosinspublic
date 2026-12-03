@@ -32,15 +32,15 @@ export const unit02DE = {
   ['Cytokinesis','In many animal cells a contractile ring narrows the cleavage furrow. In plants, a cell plate grows toward the existing wall.','Animal cleavage usually progresses inward from the surface. The plant cell plate typically grows outward from the center.']
  ],'Track attachment, alignment, chromosome-to-pole distance and pole-to-pole distance as separate observations.')],
  D4: [table('Meiosis I versus meiosis II',['Event','Meiosis I','Meiosis II or exam contrast'],[
-  ['Before division','One premeiotic S phase produces a diploid 2n, 4C cell.','No second S phase precedes meiosis II.'],
-  ['Prophase','Homologs pair; synapsis and recombination occur during prophase I.','Homolog synapsis is not a normal feature of prophase II.'],
-  ['Prophase I substages','Leptotene: axes form; zygotene: synapsis begins; pachytene: homologs are fully synapsed.','Diplotene: synaptonemal complex disassembles and chiasmata become apparent; diakinesis: further condensation.'],
-  ['Metaphase orientation','Sister kinetochores generally co-orient while homologous chromosomes face opposite poles.','Sister kinetochores face opposite poles in meiosis II.'],
-  ['Anaphase separation','Homologs separate; arm cohesin is released while centromeric cohesion is protected.','Centromeric cohesion is released and sister chromatids separate in meiosis II.'],
-  ['Products','Each product is haploid in sets, n, but has 2C DNA.','Each final nucleus is normally n, 1C; asymmetrical cytokinesis can yield oocytes and polar bodies.'],
-  ['Nondisjunction','A homolog pair goes to one pole; all four products are abnormal for that chromosome in the simple model.','If only one meiosis II spindle is affected, two normal and two abnormal products generally result.'],
-  ['Sources of variation','Independent orientation of homolog pairs and recombination between nonsister chromatids.','Crossing over changes linked allele combinations, not ploidy.']
- ],'Meiosis I is reductional because homolog sets separate; meiosis II is equational because sister chromatids separate.')],
+  ["DNA replication", "One premeiotic S phase leaves the starting cell diploid (2n) with 4C DNA.", "No second S phase occurs. Each nucleus starts this division at n, 2C."],
+  ["Pairing and crossing over", "Homologs pair in prophase I. Crossing over between nonsister chromatids can reshuffle linked alleles without changing ploidy.", "Homolog pairing and crossing over are not normal features of the second division."],
+  ["Prophase I landmarks", "Chromosome axes form in leptotene, synapsis begins in zygotene, and homologs are fully synapsed in pachytene.", "In diplotene the synaptonemal complex disassembles and chiasmata become apparent. Diakinesis brings further condensation."],
+  ["Metaphase arrangement", "A homolog pair forms a bivalent. Sister kinetochores usually face the same pole, while the two homologs face opposite poles.", "Individual duplicated chromosomes align. Sister kinetochores face opposite poles so that each daughter nucleus receives one sister."],
+  ["Anaphase separation", "Homologs separate as arm cohesion is released. Cohesion around each centromere keeps the two sisters together.", "The remaining centromeric cohesion is released. Sister chromatids separate and count as individual chromosomes."],
+  ["Products and DNA content", "Each nucleus has one set of chromosomes (n), but each chromosome still has two chromatids (2C total DNA).", "Each final nucleus is normally n, 1C. Four nuclei do not necessarily mean four equally sized or functional gametes."],
+  ["Nondisjunction", "If one homolog pair goes to one pole and everything else segregates normally, all four products are abnormal for that chromosome.", "If sisters fail to separate on just one of the two spindles, two products are unaffected and two are abnormal."],
+  ["Independent assortment", "Different homolog pairs orient independently at metaphase I, producing different combinations of maternal and paternal chromosomes.", "The second division partitions sisters that may already differ because of crossing over; it does not reshuffle whole homolog pairs."]
+ ],'After one premeiotic S phase, follow DNA per nucleus: 2n, 4C → n, 2C → n, 1C. Only the first division reduces the number of chromosome sets.')],
  D5: [table('Reading cell-cycle experiments',['Readout','What an observation supports','What it cannot establish alone'],[
   ['DNA-content histogram','A typical diploid population shows a 2C peak, intermediate S-phase signal and a 4C peak.','2C does not distinguish G₀ from G₁; 4C does not distinguish G₂ from M.'],
   ['EdU or BrdU pulse','Label marks nuclei synthesizing DNA during the pulse; pulse–chase can follow the labelled cohort.','A labelled cell is not necessarily still in S phase later; DNA repair synthesis can complicate the readout.'],
@@ -134,7 +134,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- D4:commons('Meiosis Stages.svg','Ali Zifan','CC BY-SA 4.0',bysa4,'The first division separates homologs; the second separates sister chromatids.'),
  D5:commons('Nicoletti assay 2.png','Shinryuu','Public domain',publicDomain,'DNA-content histogram showing an apoptotic sub-G₁ fraction alongside the cycling population. Here the printed 2n and 4n labels refer to DNA content, not ploidy.'),
  D6:{...commons('Schematic illustration of extrinsic and intrinsic pathways of apoptosis.webp','Lei Zhong, Yueshan Li, Liang Xiong and Wenjing Wang','CC BY 4.0',ccby4,'Intrinsic and death-receptor routes to executioner caspases; this overview is broader than a single tissue.'),source:'https://doi.org/10.1038/s41392-021-00572-w'},
  D7:commons('Structural changes of cells undergoing necrosis or apoptosis.png','National Institute on Alcohol Abuse and Alcoholism (NIAAA)','Public domain',publicDomain,'Classic morphological comparison of apoptotic shrinkage with necrotic swelling. The image does not classify specific regulated necrotic pathways.'),
