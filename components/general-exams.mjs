@@ -321,5 +321,5 @@ export function makeGeneralExamPages(){
  const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody());
  pages.push({...lesson,indexable:true,scripts:['/js/kannada-alphabet.js'],styles:[...lesson.styles,'/css/kannada-editorial.css']});
  for(const c of grammarChapters){const lesson=page(kn+c.slug+'/',c.title,'ಕರ್ನಾಟಕ ಎಫ್‌ಡಿಎ / ಎಸ್‌ಡಿಎ · ಸಾಮಾನ್ಯ ಕನ್ನಡ · '+c.title,[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],[c.title]],grammarBody(c,kn,grammarChapters));pages.push({...lesson,indexable:true,scripts:['/js/kannada-grammar.js'],styles:[...lesson.styles,'/css/kannada-editorial.css','/css/kannada-grammar.css']});}
- return pages;
+ return pages.map(p=>p.title==='Examination outside current focus'?{...p,libraryHidden:true}:p.content.includes('class="ge-focus-grid"')?{...p,focusDirectory:true}:p);
 }
