@@ -65,13 +65,13 @@ export const unit02BC={
  ['Amyloplast','This nonphotosynthetic plastid synthesizes and stores starch. Specialized amyloplasts in gravity-sensing cells can sediment and act as statoliths.','An amyloplast is a double-envelope plastid, not a starch-filled vacuole or a free starch grain.']
  ],'Locate the membrane first: light reactions use thylakoids, and carbon fixation uses the surrounding stroma.')],
  B9:[t('Vacuoles and specialized compartments',[
- ['Plant central vacuole','Turgor, storage, ion and pH balance','Its membrane is the tonoplast.'],
- ['Lytic vacuole','Acidic macromolecule degradation','Analogous to lysosomes in function, not every vacuole is lytic.'],
- ['Protein storage vacuole','Stores reserves in tissues such as seeds','Storage and degradation are distinct dominant fates.'],
- ['Contractile vacuole','Collects and expels water in many freshwater protists','Osmoregulation rather than digestion.'],
- ['Food vacuole','Contains ingested material for digestion','Different origin and cargo than a contractile vacuole.'],
- ['Glycosome','Peroxisome-related compartment of kinetoplastids concentrating glycolytic enzymes','Metabolic organelle, not a storage vacuole.']
- ],'Identify a specialized compartment by the function of its cargo.')],
+ ['Plant central vacuole','A large vacuole stores solutes and water and helps maintain turgor in many mature plant cells.','The tonoplast encloses the vacuole. It is distinct from the plasma membrane at the cell perimeter.'],
+ ['Lytic vacuole','Its acidic lumen contains hydrolases that break down macromolecules and recycle cellular material.','A lytic vacuole is functionally analogous to a lysosome. Not all plant vacuoles have degradation as their main role.'],
+ ['Protein storage vacuole','In developing seeds, these vacuoles accumulate reserve proteins that the seedling can use after germination starts.','Storage dominates at one developmental stage, but the reserves can later be mobilized by degradation.'],
+ ['Contractile vacuole','In many freshwater protists, this compartment repeatedly fills and expels excess water, helping regulate cell volume.','A contractile vacuole removes excess water. Its primary role is osmoregulation, not the digestion of food.'],
+ ['Food vacuole','A food vacuole encloses ingested particles. It can receive digestive enzymes, and breakdown products can then be absorbed.','It begins with ingested material and is distinct from a contractile vacuole that fills with excess water.'],
+ ['Glycosome','A glycosome is a peroxisome-related compartment that houses several glycolytic enzymes in some unicellular eukaryotes.','Its contents support metabolism, so it is not a storage, digestive or water-expelling vacuole.']
+ ],'Identify a specialized compartment by what it contains and whether it stores, digests, expels or metabolizes that material.')],
  B10:[t('Actin assembly and cell mechanics',[
  ['Polarity','Barbed (+) and pointed (−) ends','Defined by subunit orientation, not cell movement direction.'],
  ['Treadmilling','Growth at one end balances loss at the other under appropriate conditions','Constant length does not imply stationary subunits.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B9:['Plant cell structure-en.svg',lady,'Public domain',p,'A plant central vacuole in its cellular context.'],
  B10:['Cytoskeleton - Actine filament -- Smart-Servier.png','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'The structure of an actin filament.'],
  B11:['Microtubule structure.png','Thomas Splettstoesser','CC BY-SA 4.0',sa('4.0'),'Tubulin subunits assembled into a hollow microtubule.'],
  B12:['Cytoskeleton - Actine filament Microtubule Intermediate filament -- Smart-Servier.jpg','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'Actin, intermediate filaments and microtubules compared.'],

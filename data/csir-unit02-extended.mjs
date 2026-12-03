@@ -84,3 +84,8 @@ unit02Extended.B8[0].originalFigure={
  caption:'The chloroplast cutaway shows two envelope membranes around the stroma. Thylakoids stack into grana, and unstacked lamellae connect them. Below, a magnified thylakoid shows proton return from its lumen toward the stroma, where ATP forms. The lower plastid views distinguish carotenoid-rich chromoplasts from starch-storing amyloplasts. Not to scale.',
  width:1000,height:970,blended:true
 };
+unit02Extended.B9[0].originalFigure={
+ src:'/assets/csir/unit02/original/vacuoles-and-specialized-compartments-biosins.svg',
+ caption:'The cutaway locates the tonoplast around the central vacuole, inside the separate plasma membrane of a mature plant cell. The lower panels compare four representative vacuolar roles: degradation, protein storage, removal of excess water, and digestion of ingested particles. They are comparisons from different cell contexts, not a set of compartments in the same plant cell. Not to scale.',
+ width:1000,height:950,blended:true
+};
