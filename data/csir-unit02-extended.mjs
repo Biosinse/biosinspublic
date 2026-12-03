@@ -159,3 +159,8 @@ unit02Extended.D6[0].originalFigure={
  caption:'Two common routes to apoptosis. The mitochondrial route signals through an apoptosome and caspase-9, while a classical death-receptor route signals through a receptor-associated DISC and caspase-8. Both can activate executioner caspases. The simplified diagram omits context-dependent signals between the routes.',
  width:1000,height:850,blended:true
 };
+unit02Extended.D7[0].originalFigure={
+ src:'/assets/csir/unit02/original/cell-death-morphology-biosins.svg',
+ caption:'Illustrative snapshots compare early apoptotic shrinkage and an intact outer barrier with a swollen, ruptured cell showing necrotic morphology. These are different shapes, not a test for a specific pathway. Uncleared apoptotic cells can lose membrane integrity later.',
+ width:1000,height:820,blended:true
+};
