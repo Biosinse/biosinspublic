@@ -120,9 +120,9 @@ unit02Extended.C3[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.C4[0].originalFigure={
- src:'/assets/csir/unit02/original/chromosome-structure-and-landmarks-biosins.svg',
- caption:'The upper illustration shows one replicated chromosome with two sister chromatids. The short p and long q arms lie on opposite sides of the centromere; telomeres cap all four chromatid ends. Kinetochores form on the sister chromatids at the centromere. The lower diagrams compare typical arm proportions. Schematic and not to scale.',
- width:1000,height:890,blended:true
+ src:'/assets/csir/unit02/original/chromosome-structure-and-landmarks-biosins.webp',
+ caption:'One replicated chromosome contains two sister chromatids. Each has a short p arm and a long q arm on opposite sides of the centromere. Telomeres cap all four tips; the kinetochores are distinct structures assembled at the centromeres. The smaller models compare arm proportions rather than chromosome size. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.C5[0].originalFigure={
  src:'/assets/csir/unit02/original/transposable-element-patterns-biosins.svg',
