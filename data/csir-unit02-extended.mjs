@@ -15,9 +15,9 @@ unit02Extended.A3[0].originalFigure={
  width:1752,height:897,blended:true
 };
 unit02Extended.A4[0].originalFigure={
- src:'/assets/csir/unit02/original/passive-transport-tonicity-biosins.svg',
- caption:'The upper cutaway distinguishes direct bilayer passage, a carrier that changes access and an open channel. Below, representative animal cells in hypotonic, isotonic and hypertonic surroundings illustrate net water movement and relative volume. Schematic; arrows indicate net tendencies, not molecular paths.',
- width:1000,height:815,blended:true
+ src:'/assets/csir/unit02/original/passive-transport-tonicity-biosins.webp',
+ caption:'Above: passive passage directly through the bilayer, through a carrier shown in one binding state, or through an open channel. Below: representative red blood cells in hypotonic, isotonic and hypertonic media. The arrows show net water movement; isotonic conditions have no net change in cell volume, not an absence of water exchange.',
+ width:1774,height:887,blended:true
 };
 unit02Extended.A5[0].originalFigure={
  src:'/assets/csir/unit02/original/active-transport-pumps-biosins.svg',
