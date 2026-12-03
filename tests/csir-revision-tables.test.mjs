@@ -331,6 +331,8 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.equal(unit02Extended.E2[0].rows.length,6);
  assert.ok(unit02Extended.E2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const e3=byPath.get(unit+'section-e/subsection-e3/table-01/').content;
+ const e5Figure=byPath.get(unit+'section-e/subsection-e5/table-01/').content;
+ assert.match(e5Figure,/class="hy-figure-media hy-enlarge-figure" href="[^"]*antimicrobial-resistance-prevention-biosins\.webp" target="_blank"/);
  const e4Figure=byPath.get(unit+'section-e/subsection-e4/table-01/').content;
  assert.match(e4Figure,/class="hy-figure-media hy-enlarge-figure" href="[^"]*microbial-stress-evidence-biosins\.webp" target="_blank"/);
  assert.match(e3,/hy-original-figure hy-blended-plate/);

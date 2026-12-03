@@ -191,3 +191,9 @@ unit02Extended.E4[0].originalFigure={
  caption:'A single observation documents a state, not its cause or whether it is inherited. The middle panel illustrates a return to baseline. The right panel illustrates a trait shared by descendants as a separate kind of evidence. These are abstract concepts, not a test or procedure.',
  width:1536,height:1024,blended:true
 };
+
+unit02Extended.E5[0].originalFigure={
+ src:'/assets/csir/unit02/original/antimicrobial-resistance-prevention-biosins.webp',
+ caption:'The image illustrates three complementary public-health responses: infection prevention, antimicrobial stewardship and surveillance. Hand hygiene, review of prescribing and comparable reporting are representative examples. The table separately explains the terminology and evidence used to interpret antimicrobial resistance.',
+ width:1536,height:1024,blended:true
+};
