@@ -3,7 +3,7 @@ const searchableText=v=>clean(String(v??'').replace(/<(?:script|style|svg)\b[^>]
 const studyPath=p=>/^\/(academics|exams|explore)\//.test(p);
 export function buildLibraryData(pages,csir,bank,examDirectory,releases){
  const map=new Map(pages.map(p=>[p.path,p]));
- const index=pages.filter(p=>studyPath(p.path)).map(p=>({url:p.path,title:clean(p.title),detail:clean(p.description),kind:p.indexable?'Study resource':'Pathway or outline',keywords:p.path.replace(/[-/]/g,' ')+(p.indexable&&!p.path.includes('/previous-year-papers/')?' '+searchableText(p.content):'')}));
+ const index=pages.filter(p=>studyPath(p.path)&&!p.libraryHidden).map(p=>({url:p.path,title:clean(p.title),detail:clean(p.description),kind:p.indexable?'Study resource':'Pathway or outline',keywords:p.path.replace(/[-/]/g,' ')+((p.indexable||p.focusDirectory)&&!p.path.includes('/previous-year-papers/')?' '+searchableText(p.content):'')}));
  const questions=[];
  for(const r of csir){const href=r.origins?.[0]?.readerUrl;if(!href||!map.has(href.split('#')[0]))continue;questions.push({url:href,title:clean(r.question.stem),detail:'CSIR NET · Part '+r.part+' · reviewed previous-year question',kind:'Question',keywords:clean(r.question.optionText?.join(' '))});}
  let englishReviewed=0;

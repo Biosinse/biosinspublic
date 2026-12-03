@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {makeGeneralExamPages,generalCatalogueSection} from '../components/general-exams.mjs';
+import {makeGeneralExamPages,generalCatalogueSection,focusWindow,focusExams} from '../components/general-exams.mjs';
 import {makePages} from '../components/pages.mjs';
 import {states,kannadaChapters,groups,root,stateExamNames,catalogueEntryCount} from '../data/general-exams.mjs';
 test('general exam routes are unique, scoped, registered and internally linked',()=>{
@@ -95,4 +95,14 @@ test('grammar chapters reuse alphabet square tiles and preserve bilingual conten
   assert.match(html,/ಕನ್ನಡ \+ ಇಂಗ್ಲಿಷ್/);
   assert.ok(c.sections.every(s=>s.english.length>100));
  }
+});
+
+test('focus catalogue contains only selected examination stages inside the agreed window and hides inactive directories',()=>{
+ const pages=makeGeneralExamPages();const get=slug=>pages.find(p=>p.path===root+slug+'/');
+ assert.equal(focusWindow.through,'2027-08-31');assert.equal(focusWindow.from,'2026-12-03');
+ assert.equal(focusExams.length,22);assert.equal(new Set(focusExams.map(e=>e.title)).size,22);
+ for(const e of focusExams){assert.ok(e.start>=focusWindow.from&&e.end<=focusWindow.through,e.title);assert.ok(e.start<=e.end);assert.match(e.source,/^https:\/\//);assert.ok(e.status&&e.dates);}
+ for(const category of ['recruitment','entrance','eligibility']){const page=get(category);assert.ok(page.focusDirectory);assert.equal((page.content.match(/class="directory-card ge-focus-card"/g)||[]).length,focusExams.filter(e=>e.category===category).length);}
+ for(const slug of ['state/bihar','central/railways','judiciary','central/insurance','technical/psu-recruitment']){const p=get(slug);assert.ok(p.libraryHidden);assert.equal(p.indexable,false);assert.doesNotMatch(p.content,/ge-entry-list|ge-focus-card/);}
+ assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);assert.match(get('state/karnataka/fda-sda/paper-2/kannada/alphabet').content,/ವರ್ಣಮಾಲೆ/);
 });
