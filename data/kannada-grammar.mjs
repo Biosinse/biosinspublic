@@ -9,6 +9,7 @@ import {tenseChapter} from './kannada-tenses.mjs';
 import {indeclinableChapter} from './kannada-indeclinables.mjs';
 import {synonymChapter} from './kannada-synonyms.mjs';
 import {antonymChapter} from './kannada-antonyms.mjs';
+import {multipleMeaningsChapter} from './kannada-multiple-meanings.mjs';
 // Source-based study lessons; English explanations expanded from the supplied Kannada text. Not official previous-year exam questions.
 export const grammarChapters=[
   {
@@ -835,4 +836,4 @@ export const grammarChapters=[
     "source": "FDA_SDA_04_Kannada_Tadbhava_Tatsama.pdf"
   }
 ];
-grammarChapters.push(nounChapter,pronounChapter,verbChapter,adjectiveChapter,genderChapter,numberChapter,caseChapter,tenseChapter,indeclinableChapter,synonymChapter,antonymChapter);
+grammarChapters.push(nounChapter,pronounChapter,verbChapter,adjectiveChapter,genderChapter,numberChapter,caseChapter,tenseChapter,indeclinableChapter,synonymChapter,antonymChapter,multipleMeaningsChapter);

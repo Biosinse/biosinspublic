@@ -305,3 +305,26 @@ export const antonymAxis=`<figure class="kg-visual" data-kg-visual="antonym-axis
  <circle cx="414" cy="146" r="12" fill="#f4e4ba"/><text x="414" y="151">3</text>
 </g>
 </svg><figcaption>ಗಾತ್ರದ ಎರಡು ತುದಿಗಳು ಮತ್ತು ಮಧ್ಯದ ಗಾತ್ರ · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
+
+export const meaningFork=`<figure class="kg-visual" data-kg-visual="meaning-fork">
+<svg viewBox="0 0 520 195" width="520" height="195" aria-hidden="true" focusable="false">
+<defs><linearGradient id="mf-bg" x2="1" y2="1"><stop stop-color="#e0ebe9"/><stop offset="1" stop-color="#f9edda"/></linearGradient><linearGradient id="mf-paper" x2="0" y2="1"><stop stop-color="#fff7df"/><stop offset="1" stop-color="#e9d4a8"/></linearGradient><marker id="mf-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4 0 8z" fill="#658375"/></marker></defs>
+<rect x="1" y="1" width="518" height="193" rx="20" fill="url(#mf-bg)" stroke="#d8dfd2"/>
+<path d="M25 148q70-27 144-5t160-5 166 0v33H25z" fill="#b7c8a6" opacity=".55"/>
+<rect x="219" y="25" width="82" height="39" rx="10" fill="#f9f5e6" stroke="#7b9b8a" stroke-width="2"/>
+<path d="M236 44h47m-39 8h31" stroke="#738e80" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M250 66q-22 21-98 27m117-27q29 24 104 26" fill="none" stroke="#658375" stroke-width="2.5" marker-end="url(#mf-arrow)"/>
+<ellipse cx="119" cy="143" rx="64" ry="9" fill="#708870" opacity=".21"/>
+<path d="M82 75h56l18 18v45H82z" fill="url(#mf-paper)" stroke="#ad9165" stroke-width="2"/>
+<path d="M138 75v18h18m-58 8h38m-38 11h42m-42 12h29" fill="none" stroke="#967f59" stroke-width="2" stroke-linecap="round"/>
+<path d="M149 118l25-26 5 5-25 26-9 4z" fill="#70958a" stroke="#5c7767"/>
+<ellipse cx="393" cy="144" rx="63" ry="9" fill="#708870" opacity=".21"/>
+<circle cx="392" cy="112" r="35" fill="#dceae7" stroke="#668775" stroke-width="3"/>
+<path d="M392 84l12 29-12-5-12 5z" fill="#ac735c"/>
+<path d="M392 139l-11-23 11 5 11-5z" fill="#72928c"/>
+<path d="M365 113h8m38 0h8" stroke="#718b7d" stroke-width="2" stroke-linecap="round"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" font-size="14" font-weight="700" fill="#365045">
+ <circle cx="119" cy="162" r="12" fill="#f7e4bd"/><text x="119" y="167">1</text>
+ <circle cx="393" cy="162" r="12" fill="#e0edef"/><text x="393" y="167">2</text>
+</g>
+</svg><figcaption>ಒಂದೇ ಪದದಿಂದ ಎರಡು ಸಂದರ್ಭಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
