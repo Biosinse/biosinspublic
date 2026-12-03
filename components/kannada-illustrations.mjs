@@ -360,3 +360,27 @@ export const proverbDrops=`<figure class="kg-visual" data-kg-visual="proverb-dro
 <g fill="#f7e5c5"><circle cx="86" cy="144" r="13"/><circle cx="378" cy="145" r="13"/></g>
 <g fill="#345044" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="86" y="149">1</text><text x="378" y="150">2</text></g>
 </svg><figcaption>ಸಣ್ಣ ಹನಿಗಳು ಮತ್ತು ಅವು ಸೇರಿ ಉಂಟಾಗುವ ಹರಿವು.</figcaption></figure>`;
+
+export const figuresRiver=`<figure class="kg-visual" data-kg-visual="figures-river">
+<svg viewBox="0 0 520 196" width="520" height="196" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="fr-air" x2="0" y2="1"><stop stop-color="#647f95"/><stop offset="1" stop-color="#d5c4b1"/></linearGradient>
+ <linearGradient id="fr-river" x2="0" y2="1"><stop stop-color="#9fb7ba"/><stop offset="1" stop-color="#476c82"/></linearGradient>
+ <linearGradient id="fr-silver" x2="0" y2="1"><stop stop-color="#f8f6e2"/><stop offset=".54" stop-color="#c8d3d7"/><stop offset="1" stop-color="#8da1ad"/></linearGradient>
+ <radialGradient id="fr-moon"><stop stop-color="#fffbdc"/><stop offset="1" stop-color="#f2dfa3"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="518" height="194" rx="20" fill="#f3efe5" stroke="#d9dfd6"/>
+<rect x="12" y="13" width="322" height="166" rx="13" fill="url(#fr-air)"/>
+<circle cx="163" cy="51" r="20" fill="url(#fr-moon)"/>
+<path d="M13 111q32-24 62-30 31 4 52 20 27-12 52-10 22 3 40 13 35-22 65-26 25 9 49 30v38H13z" fill="#627b70"/>
+<path d="M13 124q58-24 128-10 44 9 88-2 61-13 104 3v49q0 14-12 14H25q-12 0-12-14z" fill="url(#fr-river)"/>
+<path d="m161 111 7 1 7 8-12 4 22 7-18 4 33 9-28 6 47 11-90-1 28-10-19-5 17-8-13-4 17-9-7-3z" fill="url(#fr-silver)" opacity=".88"/>
+<path d="M31 144h48m12 11h27m107-19h35m17 16h31" stroke="#a9c4c5" stroke-width="2" opacity=".62" stroke-linecap="round"/>
+<path d="M236 141l-28 12" stroke="#f8e2b6" stroke-width="1.7"/>
+<rect x="346" y="13" width="162" height="166" rx="13" fill="#e0e5d8"/>
+<ellipse cx="428" cy="128" rx="53" ry="14" fill="#657267" opacity=".22"/>
+<path d="m368 101 100-32 20 22-101 38z" fill="url(#fr-silver)" stroke="#879b9b" stroke-width="1.5"/>
+<path d="m375 104 96-31m-81 49 92-32" stroke="#f7f7ed" stroke-width="1.6" opacity=".8"/>
+<path d="m421 137-7-22" stroke="#59756d" stroke-width="1.7"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#345044"><circle cx="246" cy="137" r="13" fill="#fae4bb"/><text x="246" y="142">1</text><circle cx="424" cy="150" r="13" fill="#fae4bb"/><text x="424" y="155">2</text></g>
+</svg><figcaption>ನದಿಯ ಮೇಲಿನ ಬೆಳಕಿನ ಹಾದಿ ಮತ್ತು ಅದಕ್ಕೆ ಹೋಲಿಸಿದ ಬೆಳ್ಳಿಯ ಪಟ್ಟಿ.</figcaption></figure>`;
