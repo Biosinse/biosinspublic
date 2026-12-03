@@ -1,7 +1,6 @@
 // BioSins original revision comparisons for organelles, cytoskeleton and chromosomes.
 const t=(title, rows, takeaway, figure)=>({title,headers:['Concept','Core mechanism or organization','Exam distinction'],rows,takeaway,...(figure?{figure}:{})});
 const em=['Endomembrane system diagram en.svg','Mariana Ruiz Villarreal (LadyofHats)','Public domain','https://commons.wikimedia.org/wiki/File:Endomembrane_system_diagram_en.svg#Licensing','The rough and smooth ER, Golgi, nuclear envelope and transport vesicles in spatial context.'];
-const mi=['Mitochondrion (borderless version)-en.svg','Kelvinsong','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Outer and inner membranes, cristae, intermembrane space and matrix.'];
 const nu=['Nucleosome structure.png','Richard Wheeler (Zephyris)','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','Assembly of the nucleosome core and its associated DNA.'];
 export const unit02BC={
  B1:[t('Compare cellular compartments',[
@@ -43,13 +42,13 @@ export const unit02BC={
  ['Autophagosome','This double-membrane carrier encloses cytoplasmic material and delivers it to the late endosome–lysosome system.','The autophagosome packages the material; most breakdown occurs after fusion in the resulting degradative compartment.']
  ],'Follow the receptor and its ligand separately: sorting can send them to different destinations.')],
  B6:[t('Mitochondrial compartments and energetics',[
- ['Outer membrane','Porins allow passage of many small solutes','More permeable than inner membrane.'],
- ['Inner membrane and cristae','Host respiratory chain and ATP synthase','Complexes I, III, IV pump protons in the canonical mammalian chain; II does not.'],
- ['Intermembrane space','Receives protons during respiration','Protons return toward matrix through ATP synthase.'],
- ['Matrix','Contains most TCA-cycle enzymes and nucleoids','Succinate dehydrogenase is membrane-associated complex II.'],
- ['Protein import','Most mitochondrial proteins are nuclear encoded','The organelle genome does not specify its entire proteome.'],
- ['Uncoupling','Proton-gradient energy is dissipated apart from ATP synthesis','Electron flow may continue as ATP yield falls.']
- ],'Track which side accumulates protons and their return route.',mi)],
+ ['Outer membrane','Porin channels let many small solutes cross the outer membrane, making it substantially more permeable than the inner membrane.','The proton gradient that drives ATP synthesis is across the inner membrane, not across the outer membrane.'],
+ ['Inner membrane and cristae','The inner membrane houses the respiratory chain and ATP synthase. Its folds, called cristae, increase the available membrane surface.','In the canonical mammalian chain, complexes I, III and IV support net proton movement outward; complex II supplies electrons without pumping protons.'],
+ ['Intermembrane space','Respiratory-chain activity moves protons out of the matrix into the intermembrane space. Crista interiors are continuous with that space.','During ATP synthesis, protons move back through ATP synthase from the intermembrane-space side toward the matrix.'],
+ ['Matrix','The matrix contains mitochondrial DNA and most enzymes of the citric acid cycle. The catalytic head of ATP synthase faces the matrix.','Succinate dehydrogenase is the citric acid cycle exception: it sits in the inner membrane as respiratory complex II.'],
+ ['Protein import','Most mitochondrial proteins are encoded by nuclear genes, made on cytosolic ribosomes and then imported into the organelle.','Having its own DNA and ribosomes does not give a mitochondrion an independent supply of all its proteins.'],
+ ['Uncoupling','Proton return that bypasses ATP synthase dissipates the gradient and reduces ATP made per unit of electron transport.','Electron transport and oxygen consumption can continue even as ATP yield falls, unlike when the respiratory chain is blocked.']
+ ],'The chain moves protons out of the matrix. Their return through ATP synthase drives ATP production.')],
  B7:[t('Peroxisomal metabolism and import',[
  ['Peroxide handling','Oxidases may make peroxide; catalase decomposes it','Lysosomes use acidic hydrolases, not catalase as their defining activity.'],
  ['Fatty-acid shortening','Mammalian peroxisomes shorten very-long-chain substrates','First oxidation step is not coupled to the mitochondrial respiratory chain.'],
