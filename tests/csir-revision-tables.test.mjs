@@ -163,7 +163,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.doesNotMatch(a8,/hy-brand-underlay|hy-published-figure/);
  const a8end=byPath.get(unit+'section-a/subsection-a8/table-02/').content;
  assert.match(a8end,/hy-original-figure hy-blended-plate/);
- assert.match(a8end,/class="hy-figure-media hy-enlarge-figure" href="[^"]*endosomal-recycling-and-degradation-biosins\.svg" target="_blank"/);
+ assert.match(a8end,/class="hy-figure-media hy-enlarge-figure" href="[^"]*endosomal-recycling-and-degradation-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(a8end,/hy-brand-underlay|hy-published-figure/);
  assert.ok(unit02Extended.A8[1].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  assert.ok(unit02Extended.A8[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
