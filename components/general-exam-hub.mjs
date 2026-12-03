@@ -16,6 +16,7 @@ export const generalExamTracks=[
 ];
 export const generalSubjects=[
  {name:'English vocabulary',detail:'Timed, customisable practice and performance analysis',href:'/exams/english-practice/',symbol:'book'},
+ {name:'UGC NET Paper I',detail:'Teaching aptitude, research aptitude and general paper preparation',href:'/exams/ugc-net-paper-1/',symbol:'book',outline:true},
  {name:'Static GK',detail:'History, geography, polity, economy and general science',href:'/exams/static-gk/',symbol:'globe',outline:true},
  {name:'English grammar',detail:'Rules, usage and exam-oriented practice',href:null,symbol:'book'},
  {name:'Quantitative aptitude',detail:'Arithmetic, mathematics and data interpretation',href:null,symbol:'spark'},
