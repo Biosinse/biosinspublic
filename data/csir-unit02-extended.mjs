@@ -34,6 +34,11 @@ unit02Extended.A7[0].originalFigure={
  caption:'Three routes compared: an intact folded protein can pass through a nuclear pore, a polypeptide can cross an organelle membrane through a translocation channel, and cargo inside a vesicle stays membrane-enclosed while it moves between compartments. The panels show representative routes, not instructions or a complete list of destinations.',
  width:1000,height:795,blended:true
 };
+unit02Extended.A8[0].originalFigure={
+ src:'/assets/csir/unit02/original/vesicle-coats-and-fusion-biosins.svg',
+ caption:'Compare common coat directions and the distinct jobs of budding, tethering and fusion. A coat supports carrier formation, tethering aids target recognition, and SNARE pairing promotes merger. The colored cargo remains on the lumen-facing side in this simplified example.',
+ width:1000,height:800,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
