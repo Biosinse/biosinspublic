@@ -63,13 +63,13 @@ def run(browser, width, height):
     expect(page).to_have_url(ORIGIN+FIRST)
     page.locator(".hy-reference summary").click()
     expect(page.get_by_role("link",name="Prokaryotic cells: structure and nucleoid",exact=True)).to_be_visible()
-    for route, asset in [(SUB+"table-07/","surface-coats-and-matrix"),(SECTION+"subsection-a2/table-01/","fluid-mosaic-bilayer")]:
+    for route, asset, w, h in [(SUB+"table-02/","gram-envelopes",1774,887),(SUB+"table-03/","cell-coverings",861,928),(SUB+"table-07/","surface-coats-and-matrix",1448,1086),(SECTION+"subsection-a2/table-01/","fluid-mosaic-bilayer",1448,1086)]:
         page.goto(ORIGIN+route)
         raster = page.locator(".hy-original-figure img")
         expect(raster).to_have_attribute("src",f"/assets/csir/unit02/original/{asset}-biosins.webp")
         raster.scroll_into_view_if_needed()
         expect(raster).to_be_visible()
-        assert raster.evaluate("(e)=>e.decode().then(()=>e.naturalWidth===1448 && e.naturalHeight===1086)")
+        assert raster.evaluate("(e)=>e.decode().then(()=>e.naturalWidth===%d && e.naturalHeight===%d)" % (w,h))
         no_overflow(page)
     page.goto(ORIGIN+SECTION)
     first_subsection = page.locator(f' .hy-ready .hy-btn[href="{SUB}"]'.strip())
