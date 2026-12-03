@@ -332,7 +332,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.E2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const e3=byPath.get(unit+'section-e/subsection-e3/table-01/').content;
  assert.match(e3,/hy-original-figure hy-blended-plate/);
- assert.match(e3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*microbial-cell-division-morphology-biosins\.svg" target="_blank"/);
+ assert.match(e3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*microbial-cell-division-morphology-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(e3,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.E3[0].rows.length,9);
  assert.ok(unit02Extended.E3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
