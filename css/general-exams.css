@@ -143,3 +143,36 @@
 .ge-focus-grid .ge-focus-card h3{font-size:clamp(20px,2.3vw,26px);line-height:1.25}
 .ge-focus-grid .ge-focus-card .text-link{display:flex;width:fit-content;min-height:36px;text-decoration:underline;text-underline-offset:4px}
 .ge-focus-period{margin:8px 0 20px;color:var(--body);line-height:1.6}
+
+/* Kannada topic cards: full-width native links and right-to-left glare. */
+@layer responsive {
+.ge-chapters .ge-chapter-available{display:block;padding:0;border:0;background:none}
+.ge-chapters .ge-chapter-link{display:flex;align-items:center;gap:16px;padding:15px 18px;min-height:76px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);text-decoration:none;cursor:pointer}
+.ge-chapters .ge-chapter-link:hover,.ge-chapters .ge-chapter-link:focus-visible{text-decoration:none}
+.ge-chapter-copy{flex:1;min-width:0;display:grid;gap:4px;font-size:18px;overflow-wrap:anywhere}
+.ge-chapter-action{display:flex;align-items:center;gap:6px;flex:none}
+.ge-chapter-action .icon{width:16px;height:16px}
+.ge-sweep{position:relative;isolation:isolate;overflow:hidden;transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.ge-sweep::after{content:"";position:absolute;inset:-50%;pointer-events:none;opacity:0;transform:translateX(90%);background:linear-gradient(110deg,transparent 42%,#d3b36c38 49%,#fff8dc80 50%,transparent 58%)}
+.ge-sweep:focus-visible{outline:3px solid #a27a32;outline-offset:3px}
+.ge-sweep:hover,.ge-sweep:focus-visible{border-color:#ad8645;box-shadow:0 5px 18px #263e2419}
+.ge-topic-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:32px 0 12px}
+.ge-topic-button{display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:104px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink);overflow-wrap:anywhere;line-height:1.5}
+.ge-topic-button:hover,.ge-topic-button:focus-visible{text-decoration:none}
+.ge-topic-next{text-align:right}
+.ge-topic-label{font-size:13px;font-weight:650;color:var(--muted)}
+.ge-topic-button strong{font-size:18px}
+.ge-topic-button [lang=kn]{font-size:17px;line-height:1.6}
+.ge-topic-unavailable{color:var(--muted);background:transparent;border-style:dashed;font-size:14px}
+.ge-topic-nav>.ge-topic-unavailable:last-child{text-align:right}
+.ge-chapter-index{display:inline-block;padding:8px 0;min-height:44px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+@keyframes ge-topic-glare{0%{opacity:0;transform:translateX(90%)}15%,80%{opacity:1}100%{opacity:0;transform:translateX(-90%)}}
+@media(prefers-reduced-motion:no-preference){
+.ge-sweep:focus-visible::after,.ge-sweep:active::after{animation:ge-topic-glare .65s ease-out}
+.ge-sweep:active{transform:scale(.99)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.ge-sweep:hover::after{animation:ge-topic-glare .65s ease-out}.ge-sweep:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.ge-sweep{transition:none}.ge-sweep::after{animation:none}}
+@media(max-width:700px){.ge-chapters .ge-chapter-link{gap:10px;padding:12px}.ge-chapter-copy{font-size:17px}}
+@media(max-width:480px){.ge-topic-nav{gap:8px}.ge-topic-button{padding:12px;min-height:108px}.ge-topic-button strong{font-size:16px}.ge-topic-button [lang=kn]{font-size:15px}}
+}
