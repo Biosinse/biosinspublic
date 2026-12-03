@@ -93,15 +93,14 @@ export const unit02DE = {
   ["Decline region", "A falling curve means that the measured quantity becomes lower across the observations shown.", "A decrease in one readout does not prove that every other population measure declines in the same way."],
   ["Cell count versus biomass", "Cell count describes how many cells are present. Biomass describes the total amount of biological material.", "The same number of larger cells can represent more biomass. These readouts are not interchangeable."]
  ],'Name the readout before interpreting a curve. A plateau or decline describes the measured quantity, not every process in the population.')],
- E3: [table('Bacterial division and alternatives',['Event or model','Conceptual role','Exam distinction'],[
-  ['Binary fission','Chromosome duplication, segregation and septation produce two descendants in the common model.','Binary fission does not involve a mitotic spindle or eukaryotic mitosis.'],
-  ['FtsZ','A GTPase related to tubulin, commonly assembles near the future septum.','The Z ring helps organise division; it does not duplicate DNA.'],
-  ['Divisome','A coordinated set of proteins builds and remodels the division site.','Division machinery and elongation machinery can be distinct but must be coordinated.'],
-  ['Min positioning','In a well-studied model, Min proteins restrict divisome assembly near the poles.','This is one solution for selecting midcell, not a universal mechanism in all bacteria.'],
-  ['Nucleoid occlusion','Chromosome-associated systems can discourage division across unsegregated DNA.','Not the same system as Min and not a replacement for chromosome segregation.'],
-  ['Septation and separation','A septum partitions daughter compartments; wall remodelling can then separate them.','Incomplete separation may produce chains even though division occurred.'],
-  ['Across domains','Some bacteria do not use the standard fission pattern; diverse archaea use FtsZ- or ESCRT-related division machinery.','Do not infer one universal division apparatus from a single model organism.']
- ],'Distinguish positioning the division site, building a septum and physically separating daughter cells.')],
+ E3: [table('Bacterial division and alternatives',['Visible form','What you can observe','Exam distinction'],[
+  ["Binary fission", "In a representative fission form, one cell divides into two daughters that can have broadly similar outlines.", "Fission is not the same as eukaryotic mitosis. This sketch compares visible outlines, not internal division mechanisms."],
+  ["Constriction", "A continuous cell outline may narrow at the middle where the two future daughter portions meet.", "A waist in the cell outline does not by itself show that the two internal compartments are separate."],
+  ["Septum", "The septum is the partition visible between the daughter compartments in many dividing microbial cells.", "A completed internal partition and the physical separation of the daughters are not the same observation."],
+  ["Daughter arrangement", "The descendants may appear as separate cells, or may remain attached in pairs or chains after division.", "Attached cells are not necessarily one undivided cell. Look for visible boundaries between adjacent compartments."],
+  ["Budding as a contrast", "An initially smaller outgrowth on an existing cell marks the characteristic asymmetry of a budding form.", "A bud grows out from one side; it does not resemble two similarly sized portions divided by a central waist."],
+  ["Limits of a still image", "Several cell outlines in one image can illustrate different forms or possible stages of division.", "A single snapshot does not establish how long a stage lasts or identify the molecular machinery involved."]
+ ],'Read the visible shape first: narrowing of one outline, a partition between compartments, and separation of the daughter outlines are distinct observations.')],
  E4: [table('Microbial stress responses: interpret the evidence',['Stress or state','General cellular response','Exam distinction'],[
   ['Heat stress','Chaperones and proteolytic systems help manage destabilised and misfolded proteins.','Chaperones do not change the primary sequence of a damaged protein.'],
   ['Osmotic upshift','Water initially tends to leave the cell; solute balance can be adjusted during adaptation.','An immediate physical effect and a later regulatory response are different stages.'],
@@ -132,7 +131,6 @@ export const unit02DESources = {
 const ccby4='https://creativecommons.org/licenses/by/4.0/';
 const publicDomain='https://creativecommons.org/publicdomain/mark/1.0/';
 const figureBySubsection={
- E3:commons('Binary Fission 2.svg','Ecoddington14','CC BY-SA 3.0',bysa3,'Illustrated sequence of chromosome duplication, partitioning and division in a representative bacterium.'),
  E4:{...commons('Chaperonin 1AON.png','Thomas Splettstoesser','CC BY-SA 3.0',bysa3,'Structure of the GroEL–GroES folding complex, illustrating one type of cellular defence against protein misfolding.'),source:'https://www.rcsb.org/structure/1AON'},
  E5:commons('Antibiotic Resistance Spread.jpg','Centers for Disease Control and Prevention (CDC)','U.S. public domain',publicDomain,'CDC overview of how resistance can spread and why infection prevention and responsible antimicrobial use matter.')
 };
