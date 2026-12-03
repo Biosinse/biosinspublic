@@ -1,7 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
-export const editorial = new URL('../apps/kaala-kitab/editorial/', import.meta.url);
+export const editorial = new URL('../apps/english-practice/editorial/', import.meta.url);
 export const sourceDigest = '9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8';
 const normalise = text => text.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 

@@ -3,11 +3,11 @@ name: English practice browser regression
 on:
   pull_request:
     paths:
-      - 'apps/kaala-kitab/**'
+      - 'apps/english-practice/**'
       - 'scripts/english-*.mjs'
       - 'scripts/build.mjs'
       - 'tests/english-browser.py'
-      - 'tests/kaala-kitab.test.mjs'
+      - 'tests/english-practice.test.mjs'
       - '.github/workflows/english-practice-qa.yml'
 
 permissions:

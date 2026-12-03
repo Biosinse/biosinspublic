@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { compileEnglishBank, editorial, sourceDigest } from './english-editorial.mjs';
 
 const bank = await compileEnglishBank();
-const script = await readFile(new URL('../apps/kaala-kitab/practice.js',import.meta.url), 'utf8');
+const script = await readFile(new URL('../apps/english-practice/practice.js',import.meta.url), 'utf8');
 const engine = new Function('document', script.split('const LS_KEYS=')[0] +
   '\nreturn {state, rowEligible, filteredPool, buildQuestions, isPracticeKind, qualityHold};'
 )({ getElementById: () => ({ textContent: JSON.stringify(bank) }) });
