@@ -169,3 +169,8 @@ unit02Extended.D8[0].originalFigure={
  caption:'A simplified macroautophagy sequence follows cargo from a membrane cup into a closed double-membrane vesicle and finally into an autolysosome. A larger pool of closed vesicles is ambiguous: material can enter the pool faster or leave it more slowly. Diagram not to scale.',
  width:1000,height:840,blended:true
 };
+unit02Extended.E1[0].originalFigure={
+ src:'/assets/csir/unit02/original/microbial-nutrition-classification-biosins.svg',
+ caption:'Read each classification axis independently. The first names the source of energy, the second names the type of electron donor, and the third names the source of carbon used to build cellular material. The symbols are conceptual.',
+ width:1000,height:880,blended:true
+};
