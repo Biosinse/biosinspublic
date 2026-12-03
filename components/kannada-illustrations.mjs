@@ -214,3 +214,24 @@ export const caseLibrary=`<figure class="kg-visual" data-kg-visual="case-library
  <circle cx="454" cy="151" r="12" fill="#f3e1ba"/><text x="454" y="156">4</text>
 </g>
 </svg><figcaption>ರವಿ ಶಾಲೆಯಲ್ಲಿ ಮಗುವಿಗೆ ಪುಸ್ತಕವನ್ನು ಕೊಟ್ಟನು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
+
+export const tenseTimeline=`<figure class="kg-visual" data-kg-visual="tense-timeline">
+<svg viewBox="0 0 520 184" width="520" height="184" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="tl-bg" x2="1" y2="0"><stop stop-color="#e6e6ee"/><stop offset=".52" stop-color="#e2eeec"/><stop offset="1" stop-color="#f6ead2"/></linearGradient>
+ <linearGradient id="tl-field" x2="0" y2="1"><stop stop-color="#c8d8b5"/><stop offset="1" stop-color="#a2bd90"/></linearGradient>
+ <marker id="tl-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#536f62"/></marker>
+</defs>
+<rect x="1" y="1" width="518" height="182" rx="21" fill="url(#tl-bg)" stroke="#d8dfd2"/>
+<path d="M16 97q62-20 134 0 79-28 162 0 77-21 192-2v33H16z" fill="url(#tl-field)"/>
+<path d="M76 111q58-15 126-1 53-11 119-1 66-16 129-4" fill="none" stroke="#d5ddbd" stroke-width="11" stroke-linecap="round"/>
+<circle cx="97" cy="69" r="22" fill="#c6bdd7"/><path d="M107 49q-27 6-23 27 12 15 29 9-12 13-29 6-21-12-10-29 13-16 33-13z" fill="#ece4d4"/>
+<circle cx="260" cy="62" r="23" fill="#efbe68"/><path d="M260 29v-8m27 18 6-6m-66 6-6-6m69 29h9m-75 0h-9" fill="none" stroke="#bd9a54" stroke-width="2" stroke-linecap="round"/>
+<circle cx="423" cy="79" r="24" fill="#ebc284"/><path d="M390 86q32-15 65 0v19h-65z" fill="#b2c093"/>
+<path d="M62 135h410" fill="none" stroke="#536f62" stroke-width="2.5" marker-end="url(#tl-arrow)"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" font-size="14" font-weight="700" fill="#314438">
+ <circle cx="97" cy="135" r="13" fill="#eee6f4" stroke="#8a819c"/><text x="97" y="140">1</text>
+ <circle cx="260" cy="135" r="13" fill="#e6eee0" stroke="#819885"/><text x="260" y="140">2</text>
+ <circle cx="423" cy="135" r="13" fill="#f5e2bd" stroke="#a58b5e"/><text x="423" y="140">3</text>
+</g>
+</svg><figcaption>ಸಮಯದ ದಿಕ್ಕು · ೧ ರಿಂದ ೩ ರವರೆಗಿನ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
