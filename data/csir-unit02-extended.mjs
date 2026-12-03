@@ -115,9 +115,9 @@ unit02Extended.C2[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.C3[0].originalFigure={
- src:'/assets/csir/unit02/original/nucleosomes-and-chromatin-states-biosins.svg',
- caption:'A single DNA duplex wraps the histone octamer. H1 sits outside the core near the DNA entry and exit region; linker DNA extends beyond the core. The lower panels contrast adding a chemical mark to a histone tail with moving a nucleosome to a new position along the same DNA. The artwork is schematic and not to scale.',
- width:1000,height:855,blended:true
+ src:'/assets/csir/unit02/original/nucleosomes-and-chromatin-states-biosins.webp',
+ caption:'DNA wraps around the histone octamer. Linker histone H1 associates outside the core, near the entry and exit region. At bottom left a chemical mark sits on a histone tail. At bottom right the faint core represents the former position of the same nucleosome along the DNA. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.C4[0].originalFigure={
  src:'/assets/csir/unit02/original/chromosome-structure-and-landmarks-biosins.svg',

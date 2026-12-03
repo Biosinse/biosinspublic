@@ -253,7 +253,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.C2[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const c3=byPath.get(unit+'section-c/subsection-c3/table-01/').content;
  assert.match(c3,/hy-original-figure hy-blended-plate/);
- assert.match(c3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*nucleosomes-and-chromatin-states-biosins\.svg" target="_blank"/);
+ assert.match(c3,/class="hy-figure-media hy-enlarge-figure" href="[^"]*nucleosomes-and-chromatin-states-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(c3,/hy-brand-underlay|hy-published-figure/);
  assert.equal(unit02Extended.C3[0].rows.length,6);
  assert.ok(unit02Extended.C3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
