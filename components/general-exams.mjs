@@ -16,6 +16,9 @@ const notice=copy=>'<div class="directory-notice"><strong>Content status</strong
 const entryList=entries=>'<ul class="ge-entry-list">'+entries.map(t=>'<li><span>'+escape(t)+'</span><small>Planned</small></li>').join('')+'</ul>';
 // Eight original vector emblems, scoped to the general examination landing page.
 const categoryGlyphs={
+  "ssc":"<rect x=\"7\" y=\"4\" width=\"18\" height=\"24\" rx=\"2\"/><path d=\"M11 10h10M11 15h10M11 20h5m3 3 2 2 4-5\"/>",
+  "banking":"<ellipse cx=\"16\" cy=\"7\" rx=\"10\" ry=\"4\"/><path d=\"M6 7v6c0 5 20 5 20 0V7M6 13v6c0 5 20 5 20 0v-6M6 19v6c0 5 20 5 20 0v-6\"/>",
+  "railways":"<rect x=\"6\" y=\"4\" width=\"20\" height=\"21\" rx=\"5\"/><path d=\"M6 15h20M16 4v11M11 25l-4 5m14-5 4 5M9 29h14\"/><circle cx=\"11\" cy=\"20\" r=\"1.5\"/><circle cx=\"21\" cy=\"20\" r=\"1.5\"/>",
   "central": "<path d=\"M3 12 16 4l13 8v2H3zM5 27h22M3 30h26M7 16v9m6-9v9m6-9v9m6-9v9\"/><circle cx=\"16\" cy=\"10\" r=\"1.5\"/>",
   "state": "<circle cx=\"16\" cy=\"16\" r=\"12\"/><ellipse cx=\"16\" cy=\"16\" rx=\"5.5\" ry=\"12\"/><path d=\"M4 16h24M7 9.5c5 3 13 3 18 0M7 22.5c5-3 13-3 18 0\"/><path d=\"m22 5 2-2 2 2\" stroke-width=\"1.2\"/>",
   "defence-police": "<path d=\"M16 3 5 7v8c0 7 4.5 11.5 11 14 6.5-2.5 11-7 11-14V7zM16 7l-7 2.5v5.7c0 4.5 2.8 8 7 10\"/><path d=\"m12 16 3 3 6-7\"/>",
@@ -269,6 +272,56 @@ const activeExams=focusExams.filter(e=>e.end>=focusWindow.from&&e.start<=focusWi
 const focusNotice='<div class="directory-notice"><strong>Preparation focus: 3 December 2026 – 31 August 2027</strong><p>Selected major examinations with a published or reported examination schedule. Dates can change. Sources are linked; this is not a complete national calendar. Exam dates, not notification dates, determine inclusion. Last checked 3 December 2026.</p></div>';
 const examRows=items=>'<div class="ge-focus-grid">'+items.map(e=>'<article class="directory-card ge-focus-card"><span class="eyebrow">'+escape(e.status)+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p><a class="text-link" href="'+escape(e.source)+'">Check '+(e.status.startsWith('Reported')?'reported':'official')+' schedule '+icon('arrow')+'</a><a class="text-link" href="'+(e.study?path(...e.study.split('/')):path('subjects'))+'">'+(e.study?'Study material':'Shared study subjects')+' '+icon('arrow')+'</a></article>').join('')+'</div>';
 const focusView=items=>focusNotice+examRows(items);
+// One route per major recruitment family; the same dated records are reused below.
+export const recruitmentGroups=[
+ {slug:'central/ssc',emblem:'ssc',title:'SSC',description:'Staff Selection Commission examinations.',matches:e=>e.route==='central/ssc'},
+ {slug:'central/banking',emblem:'banking',title:'Banking',description:'IBPS and other selected banking examinations.',matches:e=>e.route==='central/banking'},
+ {slug:'central/upsc',emblem:'central',title:'UPSC',description:'Civil services, forest service, defence and engineering services.',matches:e=>e.title.startsWith('UPSC ')},
+ {slug:'central/railways',emblem:'railways',title:'Railways',description:'Railway Recruitment Board examinations.',matches:e=>e.route==='central/railways'},
+ {slug:'state',emblem:'state',title:'State Recruitment',description:'Karnataka examinations and community requests for other states.',matches:e=>e.route==='state/karnataka'}
+];
+const recruitmentExams=activeExams.filter(e=>e.category==='recruitment');
+const recruitmentGroupExams=g=>recruitmentExams.filter(g.matches);
+const recruitmentGroupCards=()=>'<div class="ge-home-catalogue ge-recruitment-categories">'+grid(recruitmentGroups.map(g=>categoryCard({...g,description:g.description})))+'</div>';
+const recruitmentCrumbs=[...base,['Recruitment Examinations',path('recruitment')]];
+
+// Major exam families are browseable preparation pathways. A missing date is not an announced exam.
+export const recruitmentSubgroups={
+ 'central/ssc':[
+  ['cgl','SSC CGL','Combined Graduate Level',/^SSC CGL/],
+  ['chsl','SSC CHSL','Combined Higher Secondary Level',/^SSC CHSL/],
+  ['mts','SSC MTS & Havaldar','Multi-Tasking Staff and Havaldar',/^SSC MTS/],
+  ['gd','SSC GD Constable','General Duty Constable',/^SSC GD/],
+  ['cpo','SSC CPO','Sub-Inspector recruitment',/^SSC CPO/],
+  ['je','SSC JE','Junior Engineer',/^SSC JE/],
+  ['selection-post','SSC Selection Post','Matriculation, Higher Secondary and Graduate levels',/^SSC Selection Post/],
+  ['stenographer','SSC Stenographer','Grade C and Grade D',/^SSC Stenographer/],
+  ['cht','SSC Combined Hindi Translators','Hindi translation recruitment',/^SSC (CHT|Combined Hindi Translators)/],
+  ['delhi-police','SSC Delhi Police','Constable and other direct recruitment',/^SSC Delhi Police/]
+ ],
+ 'central/banking':[
+  ['ibps','IBPS','PO / MT, Customer Service Associate (Clerk), Specialist Officer',/^IBPS (?!RRB)/],
+  ['ibps-rrb','IBPS RRB','Office Assistant, Officer Scale I, II and III',/^IBPS RRB/],
+  ['sbi','SBI','Probationary Officer, Junior Associate and Specialist Cadre Officer',/^SBI /]
+ ],
+ 'central/railways':[
+  ['ntpc-graduate','RRB NTPC Graduate','Graduate-level non-technical posts',/^RRB NTPC Graduate/],
+  ['ntpc-undergraduate','RRB NTPC Undergraduate','Undergraduate-level non-technical posts',/^RRB NTPC Undergraduate/],
+  ['group-d','RRB Group D','Level 1 posts',/^RRB (Group D|Level 1)/],
+  ['alp','RRB ALP','Assistant Loco Pilot',/^RRB ALP/],
+  ['technician','RRB Technician','Technician recruitment',/^RRB Technician/],
+  ['je','RRB JE','Junior Engineer and related technical posts',/^RRB JE/],
+  ['rpf','RPF','Constable and Sub-Inspector',/^RPF /]
+ ]
+};
+const subgroupRecords=([slug,title,detail,pattern])=>recruitmentExams.filter(e=>pattern.test(e.title));
+const subgroupCards=group=>section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window'))));
+const preparationLinks=()=>section('Start with shared preparation',grid([card('English vocabulary','Customisable vocabulary practice.','/exams/english-practice/','book','Available'),card('Shared study subjects','General studies, reasoning and aptitude.',path('subjects'),'book','Browse topics'),card('Test your preparation','Previous-year papers, mocks and topic practice.',path('practice'),'check','Practice tools')]));
+// Set only to the public contact address supplied by the website owner.
+export const stateExamRequestEmail='hellobiogig@gmail.com';
+const stateRequestBox=()=>'<section class="ge-state-request" aria-labelledby="state-request-title"><span class="eyebrow">Community requests</span><h2 id="state-request-title">Want your state’s exam on BioSins?</h2><p>Tell us the state, examination name, official notification link (if available), and the notes or practice material you need. We will consider requests based on demand and available resources.</p>'+(stateExamRequestEmail?'<a class="button button-primary" href="mailto:'+escape(stateExamRequestEmail)+'?subject='+encodeURIComponent('Request a state examination on BioSins')+'&amp;body='+encodeURIComponent('State: \nExamination: \nOfficial link: \nRequested study material: ')+'">Email your request '+icon('arrow')+'</a><p class="small">'+escape(stateExamRequestEmail)+'</p>':'<p class="small muted">Email requests are not open yet. The dedicated contact address is being prepared.</p>')+'</section>';
+const stateFocus=()=>focusNotice+section('Choose your state',grid([card('Karnataka','FDA & SDA and Karnataka-specific study resources.',path('state','karnataka'),'globe','Current focus')]))+stateRequestBox();
+
 const purposeCards=items=>grid(items.map(([title,description,slug,mark])=>card(title,description,path(...slug.split('/')),mark,'Browse directory')));
 export const preparationModes=[
  {slug:'previous-year-papers',title:'Previous-year papers',description:'Browse authentic papers by examination and year as they are verified.',mark:'book'},
@@ -280,7 +333,7 @@ const preparationCards=()=>grid(preparationModes.map(t=>card(t.title,t.descripti
 export function makeGeneralExamPages(){
  const pages=[];
  const stateRoot=path('state'),ka=path('state','karnataka'),fda=path('state','karnataka','fda-sda'),p2=fda+'paper-2/',kn=p2+'kannada/';
- pages.push(page(path('recruitment'),'Recruitment Examinations','Find employment pathways by recruiting authority, region or sector.',[...base,['Recruitment Examinations']],focusView(activeExams.filter(e=>e.category==='recruitment'))));
+ pages.push(page(path('recruitment'),'Recruitment Examinations','Find employment pathways by recruiting authority, region or sector.',[...base,['Recruitment Examinations']],focusNotice+section('Choose your recruitment group',recruitmentGroupCards())));
  pages.push(page(path('eligibility'),'Eligibility & Professional Examinations','Browse qualification, licensing and proficiency pathways.',[...base,['Eligibility & Professional Examinations']],focusView(activeExams.filter(e=>e.category==='eligibility'))));
  const practiceRoot=path('practice');
  const practiceCrumbs=[...base,['Test your preparation',practiceRoot]];
@@ -300,11 +353,20 @@ export function makeGeneralExamPages(){
    }else{
      const items=g.slug==='entrance'?activeExams.filter(e=>e.category==='entrance'):activeExams.filter(e=>e.route.startsWith(g.slug+'/'));
      const inactive=()=>page(url,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>');
-     pages.push(items.length?page(url,g.title,'Selected upcoming exams in the current preparation window.',[...base,[g.title]],focusView(items)):inactive());
+     pages.push(g.slug==='state'?page(url,'State Recruitment','Karnataka examinations and requests for other states.',[...recruitmentCrumbs,['State Recruitment']],stateFocus()):items.length?page(url,g.title,'Selected upcoming exams in the current preparation window.',[...base,[g.title]],focusView(items)):inactive());
      for(const f of g.families){
-       const familyItems=activeExams.filter(e=>e.route===g.slug+'/'+f.slug);
+       const familyGroup=recruitmentGroups.find(r=>r.slug===g.slug+'/'+f.slug);
+       const familyItems=familyGroup?recruitmentGroupExams(familyGroup):activeExams.filter(e=>e.route===g.slug+'/'+f.slug);
        const familyUrl=path(g.slug,f.slug);
-       pages.push(familyItems.length?page(familyUrl,f.title,'Selected upcoming exams in the current preparation window.',[...base,[g.title,url],[f.title]],focusView(familyItems)):page(familyUrl,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>'));
+       const familyKey=g.slug+'/'+f.slug;
+       if(recruitmentSubgroups[familyKey]){
+         pages.push(page(familyUrl,f.title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[f.title]],focusNotice+subgroupCards(familyKey)));
+         for(const t of recruitmentSubgroups[familyKey]){
+           const records=subgroupRecords(t);
+           const body=focusNotice+(records.length?examRows(records):'<div class="directory-notice"><strong>Schedule not verified</strong><p>No examination date within the current preparation window has been established in this catalogue. This page is a study pathway, not an announcement of an upcoming examination.</p></div>')+preparationLinks();
+           pages.push(page(path(g.slug,f.slug,t[0]),t[1],t[2],[...recruitmentCrumbs,[f.title,familyUrl],[t[1]]],body));
+         }
+       }else pages.push(familyItems.length?page(familyUrl,f.title,'Selected upcoming exams in the current preparation window.',familyGroup?[...recruitmentCrumbs,[f.title]]:[...base,[g.title,url],[f.title]],focusView(familyItems)):page(familyUrl,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>'));
      }
    }
  }
@@ -321,5 +383,5 @@ export function makeGeneralExamPages(){
  const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody());
  pages.push({...lesson,indexable:true,scripts:['/js/kannada-alphabet.js'],styles:[...lesson.styles,'/css/kannada-editorial.css']});
  for(const c of grammarChapters){const lesson=page(kn+c.slug+'/',c.title,'ಕರ್ನಾಟಕ ಎಫ್‌ಡಿಎ / ಎಸ್‌ಡಿಎ · ಸಾಮಾನ್ಯ ಕನ್ನಡ · '+c.title,[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],[c.title]],grammarBody(c,kn,grammarChapters));pages.push({...lesson,indexable:true,scripts:['/js/kannada-grammar.js'],styles:[...lesson.styles,'/css/kannada-editorial.css','/css/kannada-grammar.css']});}
- return pages.map(p=>p.title==='Examination outside current focus'?{...p,libraryHidden:true}:p.content.includes('class="ge-focus-grid"')?{...p,focusDirectory:true}:p);
+ return pages.map(p=>p.title==='Examination outside current focus'?{...p,libraryHidden:true}:(p.content.includes('class="ge-focus-grid"')||p.content.includes('ge-recruitment-categories')||p.content.includes('Choose your examination</h2>')||p.content.includes('ge-state-request'))?{...p,focusDirectory:true}:p);
 }
