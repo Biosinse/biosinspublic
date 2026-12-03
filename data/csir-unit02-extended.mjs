@@ -144,3 +144,8 @@ unit02Extended.D3[0].originalFigure={
  caption:'Three snapshots of representative open mitosis contrast early condensation, alignment at the spindle equator, and re-forming daughter nuclei. The lower sketches isolate two components of anaphase: in A, chromosomes move closer to their own poles; in B, the poles move farther apart. These movements can overlap. Not to scale.',
  width:1000,height:900,blended:true
 };
+unit02Extended.D4[0].originalFigure={
+ src:'/assets/csir/unit02/original/meiotic-divisions-and-dna-biosins.svg',
+ caption:'Follow one illustrative homolog pair. In meiosis I, each duplicated homolog stays intact. In meiosis II, each sister separates. C measures DNA per nucleus. Crossing over and unequal cytokinesis are omitted to isolate the counting rule; not to scale.',
+ width:1000,height:820,blended:true
+};
