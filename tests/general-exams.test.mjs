@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {makeGeneralExamPages,generalCatalogueSection,focusWindow,focusExams,recruitmentGroups} from '../components/general-exams.mjs';
+import {makeGeneralExamPages,generalCatalogueSection,focusWindow,focusExams,recruitmentGroups,recruitmentSubgroups,stateExamRequestEmail} from '../components/general-exams.mjs';
 import {makePages} from '../components/pages.mjs';
 import {states,kannadaChapters,groups,root,stateExamNames,catalogueEntryCount} from '../data/general-exams.mjs';
 test('general exam routes are unique, scoped, registered and internally linked',()=>{
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,85);
+ assert.equal(pages.length,85+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
@@ -107,7 +107,7 @@ test('focus catalogue contains only selected examination stages inside the agree
  assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);assert.match(get('state/karnataka/fda-sda/paper-2/kannada/alphabet').content,/ವರ್ಣಮಾಲೆ/);
 });
 
-test('recruitment opens five group cards, each with its own dated examination list',()=>{
+test('recruitment opens five group cards and preserves the dated exam records',()=>{
  const pages=makeGeneralExamPages();const get=slug=>pages.find(p=>p.path===root+slug+'/');
  const recruitment=get('recruitment');
  assert.ok(recruitment.focusDirectory);
@@ -119,14 +119,33 @@ test('recruitment opens five group cards, each with its own dated examination li
  for(const g of recruitmentGroups){
   assert.ok(recruitment.content.includes('href="'+root+g.slug+'/"'),g.title);
   const p=get(g.slug);assert.ok(p,g.title);
-  assert.equal((p.content.match(/class="directory-card ge-focus-card"/g)||[]).length,entries.filter(g.matches).length,g.title);
   assert.ok(p.content.includes('href="'+root+'recruitment/"'),g.title);
  }
- assert.match(get('central/railways').content,/No railway examination dates have been verified/);
+ for(const [group,subgroups] of Object.entries(recruitmentSubgroups)){
+  const parent=get(group);
+  assert.doesNotMatch(parent.content,/class="directory-card ge-focus-card"/);
+  for(const [slug,title,description,pattern] of subgroups){
+   const route=group+'/'+slug;
+   assert.ok(parent.content.includes('href="'+root+route+'/"'),route);
+   const child=get(route);
+   assert.equal(child.title,title);
+   const matching=entries.filter(e=>pattern.test(e.title));
+   assert.equal((child.content.match(/class="directory-card ge-focus-card"/g)||[]).length,matching.length,title);
+   if(!matching.length)assert.match(child.content,/Schedule not verified/);
+   assert.match(child.content,/href="\/exams\/english-practice\/"/);
+  }
+ }
  assert.match(get('central/upsc').content,/UPSC NDA &amp; NA I 2027/);
  assert.match(get('central/upsc').content,/UPSC Engineering Services 2027/);
  assert.doesNotMatch(get('central/upsc').content,/SSC CHSL|IBPS CSA/);
- assert.match(get('central/ssc').content,/SSC CHSL 2026/);
- assert.match(get('central/banking').content,/IBPS CSA/);
- assert.match(get('state').content,/KEA FDA &amp; SDA 2026/);
+ assert.match(get('central/ssc/chsl').content,/SSC CHSL 2026/);
+ assert.match(get('central/banking/ibps').content,/IBPS CSA/);
+ assert.match(get('central/banking/ibps-rrb').content,/IBPS RRB Office Assistant/);
+ assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);
+ const state=get('state').content;
+ assert.ok(state.includes('href="'+root+'state/karnataka/"'));
+ assert.doesNotMatch(state,/href="[^"]*state\/(bihar|tamil-nadu|kerala)\//);
+ assert.match(state,/Want your state’s exam on BioSins/);
+ if(stateExamRequestEmail)assert.ok(state.includes('mailto:'+stateExamRequestEmail));
+ else {assert.match(state,/Email requests are not open yet/);assert.doesNotMatch(state,/mailto:/);}
 });
