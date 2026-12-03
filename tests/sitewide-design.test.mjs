@@ -9,7 +9,8 @@ test('homepage exposes a single prominent English Practice card',()=>{
  assert.match(html,/class="hub-quick-card home-practice-card" href="\/exams\/english-practice\/"/);
  assert.equal((html.match(/href="\/exams\/english-practice\/"/g)||[]).length,1);
  assert.ok(html.indexOf('hub-home-paths')<html.indexOf('home-practice-card'));
- assert.ok(html.indexOf('home-practice-card')<html.indexOf('hub-beyond'));
+ assert.ok(html.indexOf('home-practice-card')<html.indexOf('hub-home-footer'));
+ assert.doesNotMatch(html,/class="hub-beyond-grid"/);
 });
 test('shared navigation distinguishes current page and current section',()=>{
  const html=shell({title:'Test',description:'Test',content:'Test',pillar:'exams',path:'/exams/example/'});

@@ -45,7 +45,8 @@ test('all generated pages have working local links, assets and fragment targets'
 test('homepage links to separate exam hubs without placing exam support inside academics',async()=>{
  const homepage=await readFile(new URL('index.html',root),'utf8');
  assert.match(homepage,/href="\/exams\/general\/"/);
- assert.match(homepage,/href="\/exams\/upessc\/"/);
+ assert.match(homepage,/class="hub-feature hub-science" href="\/exams\/"/);
+ assert.doesNotMatch(homepage,/href="\/exams\/upessc\/"/);
  assert.match(homepage,/href="\/exams\/static-gk\/"/);
  const academics=await readFile(new URL('academics/index.html',root),'utf8');
  assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
