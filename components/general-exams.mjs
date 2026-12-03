@@ -277,6 +277,18 @@ export const preparationModes=[
 ];
 const preparationCards=()=>grid(preparationModes.map(t=>card(t.title,t.description,path('practice',t.slug),t.mark,'Preparation tool')));
 
+const publishedKannada=kannadaChapters.filter(c=>c.status==='available'&&c.slug);
+const chapterCard=(c,base)=>{
+ const inner='<span class="ge-number">'+String(c.number).padStart(2,'0')+'</span><span class="ge-chapter-copy"><strong>'+escape(c.title)+'</strong><span lang="kn">'+escape(c.kn)+'</span></span>';
+ return publishedKannada.includes(c)?'<li class="ge-chapter-available"><a class="ge-chapter-link ge-sweep" href="'+escape(base+c.slug+'/')+'">'+inner+'<small class="ge-chapter-action">Study '+icon('arrow')+'</small></a></li>':'<li class="ge-chapter-planned">'+inner+'<small>Planned</small></li>';
+};
+const chapterNavigation=(base,slug)=>{
+ const i=publishedKannada.findIndex(c=>c.slug===slug);
+ if(i<0)return '';
+ const item=(c,dir)=>c?'<a class="ge-topic-button ge-sweep ge-topic-'+dir+'" rel="'+(dir==='previous'?'prev':'next')+'" href="'+escape(base+c.slug+'/')+'"><span class="ge-topic-label">'+(dir==='previous'?'← Previous topic':'Next topic →')+'</span><strong>'+escape(c.title)+'</strong><span lang="kn">'+escape(c.kn)+'</span></a>':'<span class="ge-topic-button ge-topic-unavailable"><span class="ge-topic-label">'+(dir==='previous'?'← Previous topic':'Next topic →')+'</span><span>'+(dir==='previous'?'First chapter':'More chapters coming soon')+'</span></span>';
+ return '<nav class="ge-topic-nav" aria-label="Chapter navigation">'+item(publishedKannada[i-1],'previous')+item(publishedKannada[i+1],'next')+'</nav><a class="ge-chapter-index" href="'+escape(base)+'">All Kannada chapters</a>';
+};
+
 export function makeGeneralExamPages(){
  const pages=[];
  const stateRoot=path('state'),ka=path('state','karnataka'),fda=path('state','karnataka','fda-sda'),p2=fda+'paper-2/',kn=p2+'kannada/';
@@ -317,9 +329,9 @@ export function makeGeneralExamPages(){
  const fdaCrumbs=[...base,['State government exams',stateRoot],['Karnataka',ka],['FDA & SDA',fda]];
  pages.push(page(fda,'Karnataka FDA & SDA','First and Second Division Assistant study pathway.',[...fdaCrumbs.slice(0,-1),['FDA & SDA']],notice('Preparation outline only. Exam pattern, eligibility and dates must be verified against the applicable official recruitment notice before publication.')+section('Study by paper',grid([card('Paper I','General Knowledge; outline in preparation.',null),card('Paper II','General Kannada, English and Computer Knowledge.',p2,'book','Outline available'),card('Compulsory Kannada','Qualifying language pathway in preparation.',null)]))));
  pages.push(page(p2,'Paper II','Explore the proposed language and computer knowledge study subjects.',[...fdaCrumbs,['Paper II']],grid([card('General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · Chapter directory',kn,'book','Outline available'),card('General English','Grammar, vocabulary and comprehension.',null),card('Computer Knowledge','Computer fundamentals and applications.',null)])));
- pages.push(page(kn,'General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · A chapter-wise grammar and language study plan.',[...fdaCrumbs,['Paper II',p2],['General Kannada']],notice('Chapters 1–4 are available. Remaining lessons are in preparation.')+'<ol class="ge-chapters">'+kannadaChapters.map(c=>'<li><span class="ge-number">'+String(c.number).padStart(2,'0')+'</span><div>'+(c.status==='available'?'<a href="'+kn+c.slug+'/"><strong>'+escape(c.title)+'</strong></a>':'<strong>'+escape(c.title)+'</strong>')+'<span lang="kn">'+escape(c.kn)+'</span></div><small>'+(c.status==='available'?'Study':'Planned')+'</small></li>').join('')+'</ol>'));
- const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody());
+ pages.push(page(kn,'General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · A chapter-wise grammar and language study plan.',[...fdaCrumbs,['Paper II',p2],['General Kannada']],notice('Chapters 1–4 are available. Remaining lessons are in preparation.')+'<ol class="ge-chapters">'+kannadaChapters.map(c=>chapterCard(c,kn)).join('')+'</ol>'));
+ const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody(chapterNavigation(kn,'alphabet')));
  pages.push({...lesson,indexable:true,scripts:['/js/kannada-alphabet.js'],styles:[...lesson.styles,'/css/kannada-editorial.css']});
- for(const c of grammarChapters){const lesson=page(kn+c.slug+'/',c.title,'ಕರ್ನಾಟಕ ಎಫ್‌ಡಿಎ / ಎಸ್‌ಡಿಎ · ಸಾಮಾನ್ಯ ಕನ್ನಡ · '+c.title,[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],[c.title]],grammarBody(c,kn,grammarChapters));pages.push({...lesson,indexable:true,scripts:['/js/kannada-grammar.js'],styles:[...lesson.styles,'/css/kannada-editorial.css','/css/kannada-grammar.css']});}
+ for(const c of grammarChapters){const lesson=page(kn+c.slug+'/',c.title,'ಕರ್ನಾಟಕ ಎಫ್‌ಡಿಎ / ಎಸ್‌ಡಿಎ · ಸಾಮಾನ್ಯ ಕನ್ನಡ · '+c.title,[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],[c.title]],grammarBody(c,kn,grammarChapters,chapterNavigation(kn,c.slug)));pages.push({...lesson,indexable:true,scripts:['/js/kannada-grammar.js'],styles:[...lesson.styles,'/css/kannada-editorial.css','/css/kannada-grammar.css']});}
  return pages.map(p=>p.title==='Examination outside current focus'?{...p,libraryHidden:true}:p.content.includes('class="ge-focus-grid"')?{...p,focusDirectory:true}:p);
 }
