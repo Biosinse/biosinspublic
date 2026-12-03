@@ -73,3 +73,7 @@ Restored 7 newly authored practice rows from identifiable source expressions and
 - F-i: 71, 72
 
 Cumulative recovery: 262/745; 483 remain quarantined. Fresh full validation required.
+
+### Checkpoint 7 supplement — contextual antonym drills
+
+Restored C8 positions 106, 148, 371, 456 with independent sense-specific contexts, matching parts of speech and three non-antonym distractors. Source bank unchanged, printed page not consulted. Cumulative recovery: 266/745; 479 remain quarantined. Full validation required.
