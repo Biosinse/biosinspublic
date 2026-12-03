@@ -179,3 +179,8 @@ unit02Extended.E2[0].originalFigure={
  caption:'An abstract, unit-free sketch of four textbook curve regions. The small illustrations show why a cell count and total biomass can tell different stories. No plotted values or intervals represent measured data.',
  width:1000,height:870,blended:true
 };
+unit02Extended.E3[0].originalFigure={
+ src:'/assets/csir/unit02/original/microbial-cell-division-morphology-biosins.svg',
+ caption:'Original cutaways of generic, unnamed microbial cells. The three representative shapes distinguish a narrowing outline, a visible partition (septum), and two separated daughter outlines. This is a visual comparison, not a timing scale or a description of the underlying machinery.',
+ width:1000,height:1000,blended:true
+};
