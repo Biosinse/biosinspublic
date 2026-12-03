@@ -55,9 +55,9 @@ unit02Extended.B2[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B3[0].originalFigure={
- src:'/assets/csir/unit02/original/rough-and-smooth-er-biosins.svg',
- caption:'Ribosomes sit on the cytosolic surface of rough ER sheets. A connecting tubule continues into ribosome-poor smooth ER, with a continuous lumen. The lower strip distinguishes lumenal folding from ER-associated degradation, in which many persistently misfolded proteins reach the cytosolic proteasome. Not to scale.',
- width:1000,height:805,blended:true
+ src:'/assets/csir/unit02/original/rough-and-smooth-er-biosins.webp',
+ caption:'Ribosomes dock on the cytosolic side of rough ER. A connecting tubule continues into ribosome-poor smooth ER, sharing the same lumen. The foreground shows one growing polypeptide entering the lumen through a translocon and separate proteins already folded there. The table also covers ER-associated degradation. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B4[0].originalFigure={
  src:'/assets/csir/unit02/original/golgi-polarity-and-sorting-biosins.svg',
