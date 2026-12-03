@@ -45,8 +45,11 @@ test('all generated pages have working local links, assets and fragment targets'
 test('homepage links to separate exam hubs without placing exam support inside academics',async()=>{
  const homepage=await readFile(new URL('index.html',root),'utf8');
  assert.match(homepage,/href="\/exams\/general\/"/);
- assert.match(homepage,/href="\/exams\/upessc\/"/);
- assert.match(homepage,/href="\/exams\/static-gk\/"/);
+ assert.match(homepage,/CSIR NET/);
+ const biology=await readFile(new URL('biology/index.html',root),'utf8');
+ for(const path of ['/academics/','/exams/','/biology/notes/','/explore/'])assert.ok(biology.includes('href="'+path+'"'),path);
+ for(const path of ['/academics/','/exams/','/explore/'])assert.ok(homepage.includes('href="'+path+'"'),path);
+ assert.doesNotMatch(homepage,/Your next study session|START LEARNING TODAY/);
  const academics=await readFile(new URL('academics/index.html',root),'utf8');
  assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
