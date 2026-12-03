@@ -1,0 +1,574 @@
+[
+  {
+    "id": "2015/june/set-a:q82",
+    "contentSha256": "ef56aa7cf32fd7fa4c63cb6ceb26370fb18205a595a5fe235debb7065dc83dd1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Lac repressor acts in trans while the operator acts in cis."
+  },
+  {
+    "id": "2015/june/set-a:q83",
+    "contentSha256": "efa5d239746e3e55f89e67c5a00f8f25149c73b2d067c5e379dabba9a437b175",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "TFIIH participates in nucleotide excision repair and transcription."
+  },
+  {
+    "id": "2015/june/set-a:q84",
+    "contentSha256": "1aedb15667587951be091abcd03098b0042da2786a0593bdf2088a986d0712cf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Polyadenylation defines the mature messenger RNA three-prime tail."
+  },
+  {
+    "id": "2015/june/set-a:q85",
+    "contentSha256": "4a6d37bfaa3783451e7be0be9fe3a396b4bbf692a39e6f441c1575d4117270b9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-02"
+    },
+    "related": [],
+    "topicRationale": "Stage-specific cDNAs can identify transcripts absent from a reference database."
+  },
+  {
+    "id": "2015/june/set-a:q86",
+    "contentSha256": "7b1b2b4a4b1cfe67b98ae14eab269fda1f266b415f8b0efe551a95d97c0a0c29",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q88",
+    "contentSha256": "05f249ad4756bba1de14c14ac5ea9bedc52807a4fe95d6675f7ff20eb20ca2bd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Cytoskeletal and adhesion pathways differ from the illustrated kinase cascade."
+  },
+  {
+    "id": "2015/june/set-a:q89",
+    "contentSha256": "fa7fac492ddd2d266726cc2f75c2812ab77f6701fec046aa0f708ebdee2baf34",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q90",
+    "contentSha256": "df7fa770b84bc602dc748da85130d118e08f394dbfbd03629d167f82d8a1afa5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Malignant cells can disseminate and generate distant tumors after treatment."
+  },
+  {
+    "id": "2015/june/set-a:q91",
+    "contentSha256": "720175d50e92bb65f35eafd0d2fd0de9227965f8a8963b7ec66638b07883b73f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Cohesin holds sister chromatids together while condensin organizes chromosomes."
+  },
+  {
+    "id": "2015/june/set-a:q92",
+    "contentSha256": "7b722b070c5e3c99a2d22430324069eaf4ce302e081df020d0899bb5926aeb6d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "A hapten needs carrier conjugation to elicit a strong specific response."
+  },
+  {
+    "id": "2015/june/set-a:q93",
+    "contentSha256": "b3915b2486f4f551152e58bf4abb5ca7479d1ae084a422767d41d956ce242835",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Orthodox seeds acquire desiccation tolerance and may enter dormancy."
+  },
+  {
+    "id": "2015/june/set-a:q94",
+    "contentSha256": "c955368da47c92bf03908573400a6451cd1c7d95ce607c772c7a455199d94a62",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Short-range anchor-cell signals initiate nematode vulval cell induction."
+  },
+  {
+    "id": "2015/june/set-a:q95",
+    "contentSha256": "07b0c14c32e5abce895f2cf17d90dd29f436d2b1728df832f4f0c5fcba4cd2fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Early sea-urchin blastomeres can produce smaller complete larvae."
+  },
+  {
+    "id": "2015/june/set-a:q96",
+    "contentSha256": "da875062c80f1fc69170a0fe513d955c1417d1c00f7ca6673aad9fcc66a3f458",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Wingless loss disrupts maintenance of segment polarity."
+  },
+  {
+    "id": "2015/june/set-a:q97",
+    "contentSha256": "ac96cbd81556cfe5c9b0a988b9bcaefcfea59d49b2424f9ee8677d37cb10d4e4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Coordinated cell movements create embryonic germ-layer arrangements."
+  },
+  {
+    "id": "2015/june/set-a:q98",
+    "contentSha256": "f6ead057d761ae4dd42c8ddb3b15dd076fe637662da6c542c28abfcd46bfefd3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-e",
+      "subsectionId": "u05-e-01"
+    },
+    "related": [],
+    "topicRationale": "Interdigital cell death sculpts developing limbs."
+  },
+  {
+    "id": "2015/june/set-a:q99",
+    "contentSha256": "8032495332550aed7a55580a698ef736f9ada341c17a95affa634bdd557ffa8b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Photoreceptor classes perceive distinct wavelengths and regulate plant growth."
+  },
+  {
+    "id": "2015/june/set-a:q100",
+    "contentSha256": "b6fc1ff50ad3e063da7b4d423dd1f5d538a0e1d3d4a3bb1486ba12217d22aa3f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-01"
+    },
+    "related": [],
+    "topicRationale": "NADH and acetyl-CoA inhibit pyruvate dehydrogenase."
+  },
+  {
+    "id": "2015/june/set-a:q101",
+    "contentSha256": "a2ef9e6e4dc20d212ce0b3098741c3cef97a542672d7dd4016848ecbb32b7edf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Sucrose loading supplies pressure-flow translocation to sinks."
+  },
+  {
+    "id": "2015/june/set-a:q102",
+    "contentSha256": "ac5a9c862631cc05c6c132af0ab302fdae28bab93e42fe8d3c527a8513e7ca58",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Legume flavonoids and bacterial Nod signals coordinate nodule symbiosis."
+  },
+  {
+    "id": "2015/june/set-a:q103",
+    "contentSha256": "a082eb8bb1478589db448710cc5df236cadf7c10bdc6edbb45ac1a4cd356270b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "The Z scheme specifies photosystem electron-carrier paths."
+  },
+  {
+    "id": "2015/june/set-a:q104",
+    "contentSha256": "b6a612cb7061012864a11fd1ee4016825ceaed534c6ee089ee086373850deae2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Water potential and osmotic adjustment govern dehydration responses."
+  },
+  {
+    "id": "2015/june/set-a:q105",
+    "contentSha256": "58bc04d6ec17d2dfbe6c87b9998d17ff0f0e3d5d7e3348483e61a6237e1fac02",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Recovery of flanking markers without the middle marker takes extra recombination."
+  },
+  {
+    "id": "2015/june/set-a:q106",
+    "contentSha256": "94f17f30cd3591c3d4fada8a86e1e68b7ae11305a6d746d5d1932e5406e8ff55",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Testcross marker classes reveal linkage phase and map distance."
+  },
+  {
+    "id": "2015/june/set-a:q107",
+    "contentSha256": "755ca212d5ac3b52d80d2bf79e516ca404cb6a14c113f22e8d0a0b698c4d894f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Incomplete penetrance allows an unaffected individual to transmit a dominant allele."
+  },
+  {
+    "id": "2015/june/set-a:q108",
+    "contentSha256": "aa603e3c3e61ff9c60ec38a5c9cc83e389ba5ec17de746da767a18b0db9e5115",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "Segregation ratios help distinguish recessive epistasis."
+  },
+  {
+    "id": "2015/june/set-a:q109",
+    "contentSha256": "27f4e6be2fafd68346e51599fe310f5cfb58c8effd786bda9f4f7ebc27d6adc2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-02"
+    },
+    "related": [],
+    "topicRationale": "Mitotic recombination can create homozygous sectors."
+  },
+  {
+    "id": "2015/june/set-a:q110",
+    "contentSha256": "fec446da34674d0f34758250190bdd10729e6395430b009aed6e989302645d58",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q111",
+    "contentSha256": "74ede722a9052573ed48bbe501521b3260c952db875db433250b24bfd135858c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-h",
+      "subsectionId": "u07-h-01"
+    },
+    "related": [],
+    "topicRationale": "Hypoxia-driven HIF and erythropoietin raise red-cell production."
+  },
+  {
+    "id": "2015/june/set-a:q112",
+    "contentSha256": "b15ed9280953624ebe6b5a2c2c6ccc225539af3b783b4f7ce2dd928a0ed6eb4c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Horizontal sound localization uses binaural timing and phase differences."
+  },
+  {
+    "id": "2015/june/set-a:q113",
+    "contentSha256": "725186793cdaf70ec72a7bcdd4e5b68dc591144d23d19bf738ffb0ac46773a57",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Active-muscle conditions reduce hemoglobin affinity and promote oxygen unloading."
+  },
+  {
+    "id": "2015/june/set-a:q114",
+    "contentSha256": "7a0bbe9908aa2cfb9bd69cd0de5f1ed471903fa01a35a3dc4b3e65347abb829f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Charge and size affect passage across the glomerular filtration barrier."
+  },
+  {
+    "id": "2015/june/set-a:q115",
+    "contentSha256": "069bc0b593457bf369ba965cb661ae8ce691a7ed01c4a68428a21acb8a3f1d34",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Theca-cell androgens supply FSH-responsive granulosa aromatase."
+  },
+  {
+    "id": "2015/june/set-a:q116",
+    "contentSha256": "ff6d6bfcb6b7afdd9eba5e668e3c0b6be2320b12ea6a283bd4a68f39a15ebcd6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Protected sites fall under distinct statutory and international categories."
+  },
+  {
+    "id": "2015/june/set-a:q117",
+    "contentSha256": "103491d80167e243e48fc30a9b0675daa4c3f6e72209ff42586f230cefa356a3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Vascular tissue, wood and reproductive organs distinguish plant taxa."
+  },
+  {
+    "id": "2015/june/set-a:q118",
+    "contentSha256": "97d4958121f6846d528fd860e1087526c221cbaafcabfc0a7e22d37196a22705",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Dentition and appendage structure distinguish mammalian orders."
+  },
+  {
+    "id": "2015/june/set-a:q119",
+    "contentSha256": "d694223d458b5348bbd77e2b334f1e94c7873576369bab8700ba23e95fcec007",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Different vascular cell types conduct water or assimilates."
+  },
+  {
+    "id": "2015/june/set-a:q120",
+    "contentSha256": "6ea2f92bca039d43a718756af880f905b136e3af6b6574220244630dbfa6dae8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-01"
+    },
+    "related": [],
+    "topicRationale": "Clinical syndromes are associated with characteristic microbial causes."
+  },
+  {
+    "id": "2015/june/set-a:q121",
+    "contentSha256": "d35b48c845cdad4f26b52c21afe7eed863318ae704bfcc3ae2db8738ca7cde32",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "Nomenclature distinguishes domain, family, order and other ranks."
+  },
+  {
+    "id": "2015/june/set-a:q122",
+    "contentSha256": "591f6521a0a92ae806276898de6f94dbfd5256d042ddc160f38244efab012d49",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "The idealized r strategy emphasizes rapid development and early reproduction."
+  },
+  {
+    "id": "2015/june/set-a:q123",
+    "contentSha256": "6a61df52a5de02b07b8c3d434e1a6133348f0a0fdbe8aa7b3bd101df3b13974b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Assimilation and conversion efficiencies measure different energy transfers."
+  },
+  {
+    "id": "2015/june/set-a:q124",
+    "contentSha256": "ecf6d4863fafd0efd7ef818c20f93cb3256b83ac3d9822a25c4644e43d62dd7d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "A trophic cascade propagates indirect effects between trophic levels."
+  },
+  {
+    "id": "2015/june/set-a:q125",
+    "contentSha256": "b1a08cae1d0a9d16142228b301ba31e29ed5839d443b631167d04ae693baac47",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Interaction names depend on positive, neutral and negative effects."
+  },
+  {
+    "id": "2015/june/set-a:q126",
+    "contentSha256": "c4c78bc5cc85d32cb9e03e3501f364ff82f6ab321dfed1caceeece909e573287",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Area, history and species interactions affect community richness."
+  },
+  {
+    "id": "2015/june/set-a:q127",
+    "contentSha256": "ddbff4c737a7881a4896fc9a9b700864e2aa366de870fc8f47821d74e0e1b177",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Shannon diversity combines richness and evenness."
+  },
+  {
+    "id": "2015/june/set-a:q129",
+    "contentSha256": "1cad055e6d0941cca0fea071d66ae115e689e70da9adfe893b09519d519f6d97",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Navigational cue experiments separate sun and magnetic information."
+  },
+  {
+    "id": "2015/june/set-a:q130",
+    "contentSha256": "ab44b6b21c83f90a3fefa2b27f6c0dca9bf37daa160104a8defb0b84725d86a2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Half-sibling relatedness sets the threshold in Hamilton's rule."
+  },
+  {
+    "id": "2015/june/set-a:q131",
+    "contentSha256": "6c404cce57e20fb30c4bd2793fa01ca722eab77458769f04b68169c2cf26666d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Predator defenses differ in warning, concealment and deception."
+  },
+  {
+    "id": "2015/june/set-a:q132",
+    "contentSha256": "51e7afb0942ae60030a195947d8e9df273ba5b0683ec7d8e2e761a9799836a2c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinct faunal and floral radiations characterize Cenozoic epochs."
+  },
+  {
+    "id": "2015/june/set-a:q133",
+    "contentSha256": "1f1835aaa797e2ecd5eef0eab5da3575728d7760af2b0c56d2781cfdea57dee7",
+    "status": "unverified"
+  }
+]

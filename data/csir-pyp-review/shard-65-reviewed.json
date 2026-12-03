@@ -1,0 +1,595 @@
+[
+  {
+    "id": "2013/june/set-a:q38",
+    "contentSha256": "a48f3d2fed2271902fe08009885af048b486d853c92b69d90372cc66eb8d3fae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Organizer-derived Noggin inhibits BMP and promotes neural induction."
+  },
+  {
+    "id": "2013/june/set-a:q39",
+    "contentSha256": "651cadd3cfc2c0f3c162e79725b42a3def9f52a0271c643b3d81fb23c153e8d3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Armadillo is the fly homolog of beta-catenin."
+  },
+  {
+    "id": "2013/june/set-a:q40",
+    "contentSha256": "815455742adfc195413c577484789d40ccad1269981ec9d3d5ac03914d7ab5cb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Class-B homeotic genes specify petal and stamen identity."
+  },
+  {
+    "id": "2013/june/set-a:q41",
+    "contentSha256": "51fb4bffc6c56f57dd6ab952f75f7723eb7446c223838af4e03132383ea8bcf2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-01"
+    },
+    "related": [],
+    "topicRationale": "The oxidative pentose phosphate pathway produces NADPH."
+  },
+  {
+    "id": "2013/june/set-a:q42",
+    "contentSha256": "ff073998eeb0e0df09b8f590afddae5b8f91c8e5a4856d6a97d6881fd9cbc21a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Net triose-phosphate synthesis consumes ATP and NADPH in defined proportions."
+  },
+  {
+    "id": "2013/june/set-a:q43",
+    "contentSha256": "a9e34de5089c6f8fa22c84a91cafbfe8f10bb86491e67de5dc376745283369fc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-01"
+    },
+    "related": [],
+    "topicRationale": "Nickel is the catalytic micronutrient of plant urease."
+  },
+  {
+    "id": "2013/june/set-a:q44",
+    "contentSha256": "3ef09dc48bf36d8006b7ca93a44bbe763bc66e96396ba49379e4adee2a566fb4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Photoreceptor genes differ from regulators of systemic defense."
+  },
+  {
+    "id": "2013/june/set-a:q45",
+    "contentSha256": "5cedbb7decaa809642c9017c8d20d5f395c455030d7c75f6b9baa305b65e501b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Light closes cyclic-nucleotide-gated channels and reduces rod dark current."
+  },
+  {
+    "id": "2013/june/set-a:q46",
+    "contentSha256": "9628e106c11b0f244a304b2b9aa4f6380461fbf40e82b61459c24f2bda85f1be",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Myeloid cytokines differ in support of mast-cell development."
+  },
+  {
+    "id": "2013/june/set-a:q47",
+    "contentSha256": "633e0535964a22bbc3fe9552e80364a024f78016ccc960102f1af6027b33512d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Thecal androgens provide substrate for granulosa estrogen synthesis."
+  },
+  {
+    "id": "2013/june/set-a:q48",
+    "contentSha256": "448d48bfb3ad497d51a937112766f51d3044f5b3835e8695da6374c9135d3f40",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Carbon dioxide uptake and chloride shift affect red-cell osmotic load."
+  },
+  {
+    "id": "2013/june/set-a:q49",
+    "contentSha256": "6314c045d79d49033328f43d8442323dff35d1999a721773207bed9a4c8c0a3a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Inversions alter gene order without moving loci to another linkage group."
+  },
+  {
+    "id": "2013/june/set-a:q50",
+    "contentSha256": "1263835cc13276e5f9ddecce3e0ba6581e59cbe53c93bc43e50001aab31bc5f7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-02"
+    },
+    "related": [],
+    "topicRationale": "Classical fine-structure genetics defines the smallest recombinational units."
+  },
+  {
+    "id": "2013/june/set-a:q51",
+    "contentSha256": "0e96de04a8e2eeda3769eb6741cb9a03e8cce1416112bf0d240cc1dbebe7b354",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Adenine-to-cytosine substitution is a purine-to-pyrimidine transversion."
+  },
+  {
+    "id": "2013/june/set-a:q52",
+    "contentSha256": "c49c55d92719cad52184027f0d6425484d4b2463d3310317a0372cccb76cded6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Recessive mutants in different genes may complement and restore pigment."
+  },
+  {
+    "id": "2013/june/set-a:q53",
+    "contentSha256": "da2879f4e60af06f3962da99e811792bd947e8b75e4598779b193c08f2c68f77",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "Cladistics classifies taxa by inferred branching histories."
+  },
+  {
+    "id": "2013/june/set-a:q54",
+    "contentSha256": "d62297b9a434361978853f41674f52a2f9c6ededd341c448bd409b3a0f262609",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "A zoological tautonym repeats the genus name as the epithet."
+  },
+  {
+    "id": "2013/june/set-a:q55",
+    "contentSha256": "3dfdb74c3a1e2e638ffadd142869de631e1e74845718ebc99c5d3e6aa2d1a030",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q56",
+    "contentSha256": "408c3dcb6dc7f5f28060fdac44f103267cbd13808c68d333f1ea58e9736b53b2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Captive breeding is an ex situ conservation strategy."
+  },
+  {
+    "id": "2013/june/set-a:q57",
+    "contentSha256": "a77268bc322546ca5457a94548662479c27d554113a97c92381a6d5c3c0ef563",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Mark–recapture abundance depends on the recaptured marked fraction."
+  },
+  {
+    "id": "2013/june/set-a:q58",
+    "contentSha256": "cb5b57adbc88b604727e13f10fc0dd8eecaddd9d9e3c534fef54712fe1ffbbfb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Free-living nitrogen fixers differ in soil tolerance."
+  },
+  {
+    "id": "2013/june/set-a:q59",
+    "contentSha256": "84add98c91064e6cee4610192d3a763db42d2557c841e3ab3979afa462ec98f9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-f",
+      "subsectionId": "u13-f-01"
+    },
+    "related": [],
+    "topicRationale": "Fungal pollutant degradation is called mycoremediation."
+  },
+  {
+    "id": "2013/june/set-a:q60",
+    "contentSha256": "a1aeb12ceda5111a8411d37eb0e577bd19cd95f52620d38e043826550778f677",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Industrial melanism reflects selection on existing color variation."
+  },
+  {
+    "id": "2013/june/set-a:q61",
+    "contentSha256": "c3df8ab6d6eebf1d85dbbb616934595ce322d8063750b7bf8b81879b04d4f2be",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Allopatric divergence follows geographic isolation."
+  },
+  {
+    "id": "2013/june/set-a:q62",
+    "contentSha256": "dcbaba9a880cbe4216a102f5a97ec1a87b4a1fb3fea1669dff7d65c3db04c9c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-03"
+    },
+    "related": [],
+    "topicRationale": "Duplication and unequal crossing over expand gene families."
+  },
+  {
+    "id": "2013/june/set-a:q63",
+    "contentSha256": "70b6d2e0ecd74fade415b4e9b76d84ff28e5cbaa7848dd566551c4f04a8c048a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-c",
+      "subsectionId": "u13-c-01"
+    },
+    "related": [],
+    "topicRationale": "Lineage-enriched promoters can target reporter expression in mouse tissue."
+  },
+  {
+    "id": "2013/june/set-a:q64",
+    "contentSha256": "9f0f0d771e1355a0e199415bfd623d1773358c12f8eef8cad79a82893a004afd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "The Flavr Savr trait altered expression of a cell-wall degradation enzyme."
+  },
+  {
+    "id": "2013/june/set-a:q65",
+    "contentSha256": "8804b7c4bc40ac95ad8b00a0fd4c2fb2f3ec38e854d661aec32048f56c9708e9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-c",
+      "subsectionId": "u13-c-01"
+    },
+    "related": [],
+    "topicRationale": "Drug-resistance markers select engineered embryonic stem cells in mouse models."
+  },
+  {
+    "id": "2013/june/set-a:q66",
+    "contentSha256": "e122136f028f6d7c6027ff95a2e57498f78d7d6c6763eaeabbf41feb878a156c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-f",
+      "subsectionId": "u13-f-01"
+    },
+    "related": [],
+    "topicRationale": "Acidophilic microorganisms oxidize minerals during bioleaching."
+  },
+  {
+    "id": "2013/june/set-a:q67",
+    "contentSha256": "c41d786937f50b5a0b71a9c214cd53215f11c11e48d2a5ba36b6edf5c5a379f4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Absorbance and molar mass convert spectroscopic concentration to mass per volume."
+  },
+  {
+    "id": "2013/june/set-a:q68",
+    "contentSha256": "f7c22a7a6470cc267768de224795f36b0f25f8b818bf43d23291cccee5f18425",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "NMR detectability requires a nucleus with nonzero spin."
+  },
+  {
+    "id": "2013/june/set-a:q69",
+    "contentSha256": "ed88bc53ca78ed16cbc9fe08b15d2b316bc65016c77838ebb4777c6830f19383",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-02"
+    },
+    "related": [],
+    "topicRationale": "Completing 75 percent of a first-order reaction takes two half-lives."
+  },
+  {
+    "id": "2013/june/set-a:q70",
+    "contentSha256": "379fd95d66dae1305a9f84d0a3ac24452fa9fce67f81e5689173f8231912355f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "HAT selection blocks de novo synthesis and favors functional salvage in hybridomas."
+  },
+  {
+    "id": "2013/june/set-a:q71",
+    "contentSha256": "164deaa5328776ade52f87cb258b4d8c805c108cc8992dce086531d85008d41c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Equimolar enantiomers cancel circular dichroism signals."
+  },
+  {
+    "id": "2013/june/set-a:q72",
+    "contentSha256": "a506ba66316e78cc488c80f87cffdfade60615e716738e0744d234e3b01eb9ff",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Substrate preference depends on catalytic efficiency and individual kinetic parameters."
+  },
+  {
+    "id": "2013/june/set-a:q73",
+    "contentSha256": "ba5c0b1aee4dd96f2bbd62ed883a141ee82d232e898d02485fd96f5718aad76c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Henderson–Hasselbalch predicts the bicarbonate-to-acid ratio."
+  },
+  {
+    "id": "2013/june/set-a:q74",
+    "contentSha256": "ddfc893dcdffcb20754ba64a59caeec49516982f0a336c01e1d07d049a6ff031",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-01"
+    },
+    "related": [],
+    "topicRationale": "Protein size and B-DNA base-pair rise estimate coding-segment length."
+  },
+  {
+    "id": "2013/june/set-a:q75",
+    "contentSha256": "fcbc9b67e97af4dcb7900868c719d790ecca4efa2f36279c1a52d5e4e71aad9f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Overlapping cleavage fragments reveal peptide primary structure."
+  },
+  {
+    "id": "2013/june/set-a:q76",
+    "contentSha256": "eb1a8c346f05361b20a19fa2c260c6828a671abbb6b989e32e72e4a3034b3c06",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "A pulse-chased membrane protein moves from the ER to the cell surface."
+  },
+  {
+    "id": "2013/june/set-a:q77",
+    "contentSha256": "a93c532fdd528cdad92ae9d6725c1099c4f5ed8997bd3e77467287e503771d2d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Endosomal acidity releases hydrolases and recycles mannose-6-phosphate receptors."
+  },
+  {
+    "id": "2013/june/set-a:q78",
+    "contentSha256": "717d85d532d331d99a082e834a16de3d515934ee31810ab5db8b3d3d4afddf58",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Base-pair count and helical rise determine linear DNA length."
+  },
+  {
+    "id": "2013/june/set-a:q79",
+    "contentSha256": "9376cc08c18f5b35cdbfd2d6929c476fcd82502342994c830a8665b83af43a14",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Histone tail modifications change interactions with negatively charged DNA."
+  },
+  {
+    "id": "2013/june/set-a:q80",
+    "contentSha256": "e795d212e5b2be4f819c12ea4665b6aaa05cbbfd89fb665477930cbcf36e82fe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "S-phase DNA labeling tracks subsequent progression into mitosis."
+  },
+  {
+    "id": "2013/june/set-a:q81",
+    "contentSha256": "9db17f9feb82462ae3c7e161a13a779dc05743c9fcfea5d026c19d4874b19dc8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-e",
+      "subsectionId": "u02-e-01"
+    },
+    "related": [],
+    "topicRationale": "Culture yield depends on lag duration and exponential doubling time."
+  },
+  {
+    "id": "2013/june/set-a:q82",
+    "contentSha256": "94d55649e28e1db37b82f7764c5a97c42eebfcb04c3c0607fb87280cd4a1a104",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Long telomeres allow some continued divisions after telomerase loss."
+  },
+  {
+    "id": "2013/june/set-a:q83",
+    "contentSha256": "55403fe4bf6798271dc63f88b567172e2a64df4dc673b93e910b272991001464",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "The five-prime cap facilitates splicing and three-prime processing."
+  },
+  {
+    "id": "2013/june/set-a:q84",
+    "contentSha256": "d7efd270de1aa837fd7ef3baf00f2a2e9249c2a02191d4a28b15561860972f77",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "A regulator may associate with a promoter through a DNA-binding partner."
+  },
+  {
+    "id": "2013/june/set-a:q85",
+    "contentSha256": "5803d46dfd47a9485e8e4f6c822990abcd41876b07d89f775da8ac18a0781f5a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Elongation factors favor productive ribosome translocation."
+  },
+  {
+    "id": "2013/june/set-a:q86",
+    "contentSha256": "8b823c041dd64f44cd5fa9878af05dedaae408401c4d37578bb3afc80c7f5b9f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "DNA methylation can repress transcription."
+  },
+  {
+    "id": "2013/june/set-a:q87",
+    "contentSha256": "e63ad4b2e3bf8fd4e0944b6ace271447cc6d9070c36b64c940fd451a20361051",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "cAMP cannot bypass loss of a required downstream protein kinase."
+  }
+]

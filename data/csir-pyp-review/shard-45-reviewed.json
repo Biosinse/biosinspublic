@@ -1,0 +1,595 @@
+[
+  {
+    "id": "2018/december/set-a:q132",
+    "contentSha256": "9f6f9317111c3d07f0ff0bde572012e99859e24ddb6df80c17516e88cd94c877",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Analogous ecological roles evolved in unrelated continental mammals."
+  },
+  {
+    "id": "2018/december/set-a:q133",
+    "contentSha256": "36c4e8073ad6a55915dfdd8697d87f2a72458d8ce0588927e77e7cdf42d46222",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Predator recognition can be learned through experience or social cues."
+  },
+  {
+    "id": "2018/december/set-a:q134",
+    "contentSha256": "3fffd81961c2392b1d8d4bcd231d8977831a78c63bbee10912729bdc3e99db6a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Avian beak form and diet illustrate adaptation."
+  },
+  {
+    "id": "2018/december/set-a:q136",
+    "contentSha256": "4c969c9ac1279185c1be4e3693f226ec4fd31a0c4a1bc4810e95c5215681e41a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-c",
+      "subsectionId": "u13-c-01"
+    },
+    "related": [],
+    "topicRationale": "Cre recognizes loxP directly, unlike RNA-guided editing."
+  },
+  {
+    "id": "2018/december/set-a:q137",
+    "contentSha256": "51cb088e4b7a5aa70408b4dfd58d25d8b66d4fa92001a0af4e33eb05539f60f9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-b",
+      "subsectionId": "u13-b-01"
+    },
+    "related": [],
+    "topicRationale": "Antibody engineering formats have distinct therapeutic and research uses."
+  },
+  {
+    "id": "2018/december/set-a:q138",
+    "contentSha256": "a8f6fdf61a3b5d269e6589194f4308a748cb46bc578e3c767625fd8acb044b19",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Plant culture assays distinguish hormones, protoplasts and embryogenesis."
+  },
+  {
+    "id": "2018/december/set-a:q139",
+    "contentSha256": "243e42892c27ee92f2750d747db9f3858d011f31ed6e2684a5d0f30154714b7a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u12",
+      "sectionId": "u12-e",
+      "subsectionId": "u12-e-01"
+    },
+    "related": [],
+    "topicRationale": "Industrial enzyme yield depends on production conditions and strain traits."
+  },
+  {
+    "id": "2018/december/set-a:q140",
+    "contentSha256": "9390be69bcf22cb9167e3281920a504c0da1f7f535b8cd6426057d988a24bd68",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-02"
+    },
+    "related": [],
+    "topicRationale": "Hybridoma, mass spectrometry and electrophoresis serve distinct purposes."
+  },
+  {
+    "id": "2018/december/set-a:q141",
+    "contentSha256": "f7b84c60d6377ffeba39ae9364fbbe026e2cdba1a47d73a1cbb46792e8e943da",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Chromatin enrichment distinguishes break-localized and spreading factors."
+  },
+  {
+    "id": "2018/december/set-a:q142",
+    "contentSha256": "e77b7d188c27c22a32499d0f69a0194237e058578b47a565fc410278d602d6e7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Shorter wavelengths improve resolution at fixed numerical aperture."
+  },
+  {
+    "id": "2018/december/set-a:q143",
+    "contentSha256": "8f2b5c8699ee729c168a892e3390630952201e686c625a2b9aff94bd82968dcf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Proton NOEs and scalar couplings report helical conformation."
+  },
+  {
+    "id": "2018/december/set-a:q144",
+    "contentSha256": "9ce1ff432086e5f6cf3ad0dad96e9a4fafb6c970dbc883984eafa5b2333c3598",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Binomial, normal and other distributions have distinct features."
+  },
+  {
+    "id": "2018/december/set-a:q145",
+    "contentSha256": "5b658a6788e9815f62e4422aabf4691030467654527e7f22e100b10af2d79b19",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-02"
+    },
+    "related": [],
+    "topicRationale": "Mass and fragment shifts distinguish oxidation, phosphorylation and dimerization."
+  },
+  {
+    "id": "2018/june/set-a:q21",
+    "contentSha256": "da1d310bd3905473a37acd57929a86b49a489347a56760f071b37eedf38a4cb6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-02"
+    },
+    "related": [],
+    "topicRationale": "An X–Pro peptide bond can populate cis and trans conformers."
+  },
+  {
+    "id": "2018/june/set-a:q22",
+    "contentSha256": "319710d1082a5cd2816562aafacf10d0e27e8a37bd8dca5d36b64675f5bce963",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Competitive and noncompetitive inhibitors yield distinct kinetic signatures."
+  },
+  {
+    "id": "2018/june/set-a:q23",
+    "contentSha256": "19eb69d42a08d9ed3f803fdf7f30b2c293db733fa75557554420f0cd566334bc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Some amino acids produce both glucogenic and ketogenic catabolites."
+  },
+  {
+    "id": "2018/june/set-a:q24",
+    "contentSha256": "f4c9b0d157d5eec1d48876e752d10872842a3d5e47891fa10efc6f9bda269d96",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Strong acid concentration and water ionization determine hydroxide concentration."
+  },
+  {
+    "id": "2018/june/set-a:q26",
+    "contentSha256": "1428095fd12303fe7a022e5ac47ab1bd27cc1d2f308a93c85b0c3e5ac21aa4e2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-04"
+    },
+    "related": [],
+    "topicRationale": "P-type ATPases transport cations through a phosphorylated intermediate."
+  },
+  {
+    "id": "2018/june/set-a:q27",
+    "contentSha256": "771b446a1bb95a4fae314f9943f19cddb36ba63919b0e6b14e1f83f7b3c258e5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-04"
+    },
+    "related": [],
+    "topicRationale": "Lysosomal proton ATPase maintains an acidic lumen."
+  },
+  {
+    "id": "2018/june/set-a:q28",
+    "contentSha256": "d044d9b64c383541eb2b16410844814f49a8325cae421f18190355b7ac6be22c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-03"
+    },
+    "related": [],
+    "topicRationale": "Repeated and mobile elements contribute to genome-size differences."
+  },
+  {
+    "id": "2018/june/set-a:q29",
+    "contentSha256": "a1ed0f8706dd34e744177db714a1b14283a7150fceaa1567ac6adcb52972e5a0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Uracil DNA glycosylase reduces recovery of uracil-containing DNA."
+  },
+  {
+    "id": "2018/june/set-a:q30",
+    "contentSha256": "1f21121c848ae6b045a7261868c3009d8e5e574a7935f61b2f18c68b77f31821",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "One replication fork takes twice as long as two equivalent forks."
+  },
+  {
+    "id": "2018/june/set-a:q31",
+    "contentSha256": "7c47f252be8cde77aacee08fe65223f414f464e27dac5b82ced85a6c15bfc252",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Tryptophan acts as a corepressor in bacterial operon transcription."
+  },
+  {
+    "id": "2018/june/set-a:q32",
+    "contentSha256": "577f3a0d9661b8dbbbcfeeaf08c4b14c94ed4161926540f05f4ee0e48fcce6aa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Phosphorylated eIF2 binds and sequesters its exchange factor."
+  },
+  {
+    "id": "2018/june/set-a:q33",
+    "contentSha256": "e122aec31576f828a615e8ff0d4c256f07a3efa4a814a977b41e02ff8213e57f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "Macrophage activation can strengthen defense against intracellular infection."
+  },
+  {
+    "id": "2018/june/set-a:q34",
+    "contentSha256": "ad93b8342488049d4779f579d8ed45c13a5b3efb63bb5ae3c5cd5a5e3b59d4af",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Papillomaviral oncogene products disrupt major tumor suppressors."
+  },
+  {
+    "id": "2018/june/set-a:q35",
+    "contentSha256": "e901c481945236377733627e614d1f66ebf8166b93483095913a0bc8271e423f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Gap junctions allow small solutes to pass between cells."
+  },
+  {
+    "id": "2018/june/set-a:q36",
+    "contentSha256": "a4487c3093d7daf9c23196b7b019342881801cbe624c82f59949fc36413367fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Complement pathways use distinct initiation machinery."
+  },
+  {
+    "id": "2018/june/set-a:q37",
+    "contentSha256": "c0dced151ef1b404b666f2a7c5e91f241c25d4442fbd004b8906816eba89f4d3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "IP3-dependent calcium release triggers cortical granules at fertilization."
+  },
+  {
+    "id": "2018/june/set-a:q38",
+    "contentSha256": "b30391e92eaa0de4eb85c96f8a718294423f804ba69ded86c227b86e88802756",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Loss of Ultrabithorax transforms third-thoracic identity."
+  },
+  {
+    "id": "2018/june/set-a:q39",
+    "contentSha256": "5ba5f14830d55bf29ca6d4505a8c286b492391a01eb9445deb40509d37353010",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Wnt and beta-catenin contribute to regional neural patterning."
+  },
+  {
+    "id": "2018/june/set-a:q40",
+    "contentSha256": "edf2460f2a87ac1afbe6fd10db28b11e45dfc01d5db80f044e01cb2409f06c86",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-e",
+      "subsectionId": "u05-e-02"
+    },
+    "related": [],
+    "topicRationale": "Cytokinins generally delay plant senescence."
+  },
+  {
+    "id": "2018/june/set-a:q41",
+    "contentSha256": "9a0cb09a6b79ebe301657ce893fd1e56f276db75640cd6aaeb28f5ebca3a2f70",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Glucosinolates have characteristic thioglucose and sulfated oxime groups."
+  },
+  {
+    "id": "2018/june/set-a:q42",
+    "contentSha256": "e96c0d675709eb7c8fb0b2ac65c46f188a247e1601a8c85f8b5899a977544ea9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Ethylene induces reduced elongation, swelling and a stronger apical hook."
+  },
+  {
+    "id": "2018/june/set-a:q43",
+    "contentSha256": "6da376103967b72c743faae8ef9eeef54fdf3c6b1de7ad06701ffcff65b4c1ab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "BKI1 suppresses basal brassinosteroid receptor activity."
+  },
+  {
+    "id": "2018/june/set-a:q44",
+    "contentSha256": "f7493f73d4e25b3265191ad9b877adba647784d296a3adf6a3861ae0d1b2d95a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-02"
+    },
+    "related": [],
+    "topicRationale": "Photorespiratory serine travels from mitochondrion to peroxisome."
+  },
+  {
+    "id": "2018/june/set-a:q45",
+    "contentSha256": "98987167a7838577ddafdb8c96476f9f63522e83039580ffa3be954e25910b9c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-02"
+    },
+    "related": [],
+    "topicRationale": "Sweat glands receive cholinergic sympathetic postganglionic signals."
+  },
+  {
+    "id": "2018/june/set-a:q46",
+    "contentSha256": "59fbe01884c61e2cf5207da3e0e8cf2ea3a6708bdaeec00e54a9fff3167661cd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Melanopsin mediates light sensitivity in some retinal ganglion cells."
+  },
+  {
+    "id": "2018/june/set-a:q47",
+    "contentSha256": "58f86d15a278558ab91886f72d4680eef1b5fcc7e6a88418afa5de92dd5224b0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Prestin drives outer hair-cell electromotility."
+  },
+  {
+    "id": "2018/june/set-a:q48",
+    "contentSha256": "191bb6ed34b2ffcaaa6411e0504f2e3c595fd9f8b20eef027eb8a7f7f6bd2fdc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Alcohol can transiently suppress vasopressin control of water retention."
+  },
+  {
+    "id": "2018/june/set-a:q49",
+    "contentSha256": "3e2c60065f425ca5591e43780199586753ddb2c21a28e5c3d114414575c5580b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Intron loss during mobilization supports an RNA intermediate."
+  },
+  {
+    "id": "2018/june/set-a:q50",
+    "contentSha256": "7763e4799189c5a02961cddb8bac5643c6b0304f963476070b5e22a90b27645b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Reciprocal inheritance patterns identify the heterogametic sex."
+  },
+  {
+    "id": "2018/june/set-a:q51",
+    "contentSha256": "8ac21c3ee7aa17b68a5d023b742088af0ff05429a80d21bff8058c9e989a528c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Diploid allele frequency follows allele counts across genotypes."
+  },
+  {
+    "id": "2018/june/set-a:q52",
+    "contentSha256": "3357c65d3b44ecc4ba9288128e58c5ba7ee16c0e5f898618b5a8e3679bcad876",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Snail-shell coiling reflects the maternal nuclear genotype."
+  },
+  {
+    "id": "2018/june/set-a:q53",
+    "contentSha256": "1798cde8da1ffe9d6aab2e6b0ae917b2eef91cb7670c6a216cbc857d8d28075e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Bipinnaria and brachiolaria are asteroid larvae."
+  },
+  {
+    "id": "2018/june/set-a:q54",
+    "contentSha256": "7f3f2cb6195b652c93c1beb7c423044a0094695e74cb989e89d35161d2eed350",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Onychophorans have traits historically associated with annelids and arthropods."
+  },
+  {
+    "id": "2018/june/set-a:q55",
+    "contentSha256": "86908249fc9447976359feadee1f05ca5483f385d6f9f50f5fd0f7f390b3a85c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "Phenotypic bacterial grouping differs from rRNA classification."
+  },
+  {
+    "id": "2018/june/set-a:q56",
+    "contentSha256": "1a131558487c178fc909ca93dbd3a2bd43a25efc85f04a3522dd26a9bf5e1197",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-d",
+      "subsectionId": "u09-d-01"
+    },
+    "related": [],
+    "topicRationale": "Brown algae, foraminifera and radiolarians exemplify SAR lineages."
+  },
+  {
+    "id": "2018/june/set-a:q57",
+    "contentSha256": "51a3b40d685bf5ef08c58079c468d00e74e55d8fec712b66272002d37869bcda",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Endemic plant counts support hotspot comparisons."
+  },
+  {
+    "id": "2018/june/set-a:q58",
+    "contentSha256": "747a70988212d750a40844c8a13fa55b25d36ecf59407f470687c2601a3bf371",
+    "status": "unverified"
+  }
+]

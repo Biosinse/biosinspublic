@@ -1,0 +1,588 @@
+[
+  {
+    "id": "2019/june/set-a:q102",
+    "contentSha256": "7a6649a4b7307d7360093030aad4b1d8da3edd805dea6be4996f4191da045c89",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-01"
+    },
+    "related": [],
+    "topicRationale": "Respiratory pathways differ in reducing equivalents and terminal transfer."
+  },
+  {
+    "id": "2019/june/set-a:q103",
+    "contentSha256": "07bd40e34f17a621ac07dc658f148883d7182d6532f519a4863c5636ab0de44c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "A blue-light receptor regulates COP1–SPA and photomorphogenesis."
+  },
+  {
+    "id": "2019/june/set-a:q104",
+    "contentSha256": "d456a5048b7e14636506117bd8fc403d032d6f43fb308762c2ecb7f6806a82e3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Chlorophyll excited states differ in lifetime and transfer."
+  },
+  {
+    "id": "2019/june/set-a:q105",
+    "contentSha256": "1858e84463fe6ac3bdff0bf00501bca483d217d84f047b93cec5bc78fd316cb5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-01"
+    },
+    "related": [],
+    "topicRationale": "Nitrate reduction precedes incorporation into amino acids."
+  },
+  {
+    "id": "2019/june/set-a:q106",
+    "contentSha256": "7e72df1f1a2033cc0b6b5bdd6844c6b84a7d1e742e7755aabe547c718ff102d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-01"
+    },
+    "related": [],
+    "topicRationale": "Plant effectors can promote colonization or trigger recognition."
+  },
+  {
+    "id": "2019/june/set-a:q107",
+    "contentSha256": "81d2f972474d3c9912c65a26c47b3aafc9dff51e77138aeabcbe83a6847b0684",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Deoxygenated blood carries more carbon dioxide at equivalent partial pressure."
+  },
+  {
+    "id": "2019/june/set-a:q108",
+    "contentSha256": "7b6ed86f2180a94e82e2dd416e15bbaee5a392a714aa3bf4cc3932e2564d6afd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "ECG intervals follow conduction and depolarization."
+  },
+  {
+    "id": "2019/june/set-a:q109",
+    "contentSha256": "14b050ef9541d1dde4152c8df0b2445d059c0bc3c5d526f70620a97ac427588a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Aldosterone synthesis alternates mitochondrial and smooth-ER steps."
+  },
+  {
+    "id": "2019/june/set-a:q110",
+    "contentSha256": "f9dad87b97351722cfd263219ad02c950104334cff7af2f990b4b247a51446d4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Alternative processing of POMC produces distinct hormones."
+  },
+  {
+    "id": "2019/june/set-a:q111",
+    "contentSha256": "2f484246bdc6c3c87d95848cf780b42dcace75aae0284b00983fde5cae2bef32",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Rhodopsin phosphorylation and arrestin terminate signaling."
+  },
+  {
+    "id": "2019/june/set-a:q112",
+    "contentSha256": "2498f06b0ad3e2890d92c9cbb02155de2c8b8954e5b0495ef193de0b113729b4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Suppressed steroidogenesis interrupts estrous-cycle progression."
+  },
+  {
+    "id": "2019/june/set-a:q114",
+    "contentSha256": "f7178a06a09100067b40de6d48e6f2bae22e4ac0c4050a6ec0b3e01ca0ab7ad0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "A lethal genotype modifies Mendelian coat and hair ratios."
+  },
+  {
+    "id": "2019/june/set-a:q115",
+    "contentSha256": "9e961552323b6decdb6a61b8082e62a71b89c5ac2c8ab291b5e0d368414b6626",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Maternal transmission and variable expression support cytoplasmic inheritance."
+  },
+  {
+    "id": "2019/june/set-a:q116",
+    "contentSha256": "a2cdec8e624dba491eba054063c78cdac2724e0de7f6f1983867dd4c8bb08aa8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Complementation patterns define mutation order."
+  },
+  {
+    "id": "2019/june/set-a:q117",
+    "contentSha256": "6fb2216ffde2db43144cb434eabe95f8f196e814b5f2b93d476d6a42a51b5810",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Carrier probability and recessive transmission determine offspring risk."
+  },
+  {
+    "id": "2019/june/set-a:q118",
+    "contentSha256": "b7f007966998466c9a6f71666e126ac6ae737cf15794ea9a6b9b20ecb2a0b496",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Mammalian ossicles are homologous to ancestral skeletal elements."
+  },
+  {
+    "id": "2019/june/set-a:q119",
+    "contentSha256": "5e1f81194a201108a47c670c6764d0f448c7d85537add8c18d288d52cffb14ab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Air-breathing fishes have distinct accessory respiratory organs."
+  },
+  {
+    "id": "2019/june/set-a:q120",
+    "contentSha256": "b0f7fc72517567f3d26c4b87020fe5573a4bf1137b9a60252a71cec41ea0bafc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Animal phyla differ in developmental movements and anatomy."
+  },
+  {
+    "id": "2019/june/set-a:q121",
+    "contentSha256": "ffb8111de1c4c3cc3b1cc388ccaf6700256869c9fd2bba995261625c709d3f7c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Vascular-cylinder arrangements distinguish plant groups."
+  },
+  {
+    "id": "2019/june/set-a:q122",
+    "contentSha256": "9371001619cb2d60616a71e855a4b850f1baa82818b38b8374da355444c03551",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Female gametophytes differ by spore origin and nuclear number."
+  },
+  {
+    "id": "2019/june/set-a:q123",
+    "contentSha256": "4ffa961aeadf733f64948f80ea454c3292696417f1c2b4696d20a6513ba1e637",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Axial and ray anatomy distinguish angiosperm and conifer wood."
+  },
+  {
+    "id": "2019/june/set-a:q124",
+    "contentSha256": "4a3698ca05dece72eee435a2f46daf0d1fd3f12f640541c8fba806989bb845c1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Richness and relative abundance distinguish community diversity."
+  },
+  {
+    "id": "2019/june/set-a:q125",
+    "contentSha256": "dd7256c30a24cdc327e00fb73478c4c61d6dd49641cd4e5773a47bb5012f80bf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Plant life-form spectra reflect characteristic biome conditions."
+  },
+  {
+    "id": "2019/june/set-a:q126",
+    "contentSha256": "8d8834022d2fd7d67385382ec8629b2cb7250c0de652e8eaee30b10b38f01d95",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Energy transfer varies with trophic assimilation and consumption."
+  },
+  {
+    "id": "2019/june/set-a:q127",
+    "contentSha256": "2702d521cec9a5a68f041ce1a9b4ebe416aafed0d302e042cc025aa9d3ee570f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-02"
+    },
+    "related": [],
+    "topicRationale": "Multiyear data link carbon dioxide and nitrogen fixation patterns."
+  },
+  {
+    "id": "2019/june/set-a:q128",
+    "contentSha256": "208414bda9f6fc635dc17324c3eee0fe3315af3734b6b2cb6c46172fbb4446db",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-e",
+      "subsectionId": "u10-e-01"
+    },
+    "related": [],
+    "topicRationale": "Invasive plants differ in their habitat associations."
+  },
+  {
+    "id": "2019/june/set-a:q129",
+    "contentSha256": "31104ef1127c43a3097303a3c474fa19337fabafbdff4d134c4758bbc4c280d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Ecological constraints shift predator–prey zero-growth isoclines."
+  },
+  {
+    "id": "2019/june/set-a:q130",
+    "contentSha256": "4a5cac179490f31dc55d4561e0a7641141b70d50f120b42033dcc94d3c0429f1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Negative frequency-dependent selection stabilizes equally fit phenotypes."
+  },
+  {
+    "id": "2019/june/set-a:q131",
+    "contentSha256": "aa8ccbbcdfb9c925bd37f148c44da4c6bebd020a8a0795ff0da289d0effc3d67",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Grouping can yield sex-specific patterns of predation risk."
+  },
+  {
+    "id": "2019/june/set-a:q132",
+    "contentSha256": "749932843129b00f0ba28aaa2dc0a006ee4774d689ca8f9fea8862de53fef579",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Protected areas support distinguishable mammal assemblages."
+  },
+  {
+    "id": "2019/june/set-a:q133",
+    "contentSha256": "541213d1449a9f9b98aa071e2371c2df8ef3009996b1bb107ff45997bfea5f17",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Selection, finite populations and mate choice can violate equilibrium assumptions."
+  },
+  {
+    "id": "2019/june/set-a:q134",
+    "contentSha256": "af9ec575d9db2bb93005890dda18e6528bfa566cb602e01e9fae726f39cddc4d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Warning, basking and hunting have different behavioral functions."
+  },
+  {
+    "id": "2019/june/set-a:q135",
+    "contentSha256": "1de43f105a75a1862c4af3f4b4bc3637cbf9ccb093675b9c005271728756c6b2",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/june/set-a:q136",
+    "contentSha256": "0369cdde37f517dd912340c73225a0efeb382ac6f51ada3fd797d623c5ee5bd6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-01"
+    },
+    "related": [],
+    "topicRationale": "Phenotype-based mapping can identify an unknown trait locus."
+  },
+  {
+    "id": "2019/june/set-a:q137",
+    "contentSha256": "8489b589642fd3f2d8316c70fa4c27679f0bbbd0c3e76c97c23cd1b30cde2485",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Only the expressed segregating copy determines the scored phenotype."
+  },
+  {
+    "id": "2019/june/set-a:q138",
+    "contentSha256": "2e973b0331048f60df47dcb7c78aa93e9fc49b2ebf69728c673c41178e9fa631",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-b",
+      "subsectionId": "u13-b-01"
+    },
+    "related": [],
+    "topicRationale": "Tissue-associated markers distinguish cardiac from pancreatic pathology."
+  },
+  {
+    "id": "2019/june/set-a:q139",
+    "contentSha256": "493f3a9989bfd258c435839c3de154c450913020011d219271d30f5f0000088c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Recapture frequency supports mark–recapture abundance estimates."
+  },
+  {
+    "id": "2019/june/set-a:q140",
+    "contentSha256": "aa52774972b15a7b03703101bc9fffa87ac0ae4e260ff6ff6c32a3ad60b26f3f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-g",
+      "subsectionId": "u14-g-01"
+    },
+    "related": [],
+    "topicRationale": "Patch clamp measures current and channel gating."
+  },
+  {
+    "id": "2019/june/set-a:q141",
+    "contentSha256": "d5e9dca7b9657fcc732ef56ce99a00179c2d7a1a056c62a09893c350093f64da",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Electrophoretic globulin and albumin shifts can accompany inflammation."
+  },
+  {
+    "id": "2019/june/set-a:q142",
+    "contentSha256": "7188ee8c7874aba668598e2f034f52b8596db922fb3bb12b88c2d9a07b264a55",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Insertion site or copy number may alter expression between lines."
+  },
+  {
+    "id": "2019/june/set-a:q143",
+    "contentSha256": "e2f8d510c4686fe7189dc573286d5de2ecebcf7fce2ebe89be6c67b4dfac34cf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Aromatic emission maxima reflect residue identity and polarity."
+  },
+  {
+    "id": "2019/june/set-a:q144",
+    "contentSha256": "26175286bd5c7c4c894d7809dd4c3bfa381e6b0ca5933dd7775b0601c90ed288",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Microscopy fixation distinguishes crosslinking from precipitation."
+  },
+  {
+    "id": "2019/june/set-a:q145",
+    "contentSha256": "73a4d1c17b0801fe2bc6280ba08f19ba77eaf89a0031c68958dca2e389eeea01",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Runoff RNA lengths reveal sigma-factor promoter specificity."
+  },
+  {
+    "id": "2018/december/set-a:q21",
+    "contentSha256": "ec00bcf14655a56db986e48059c855d93fda9852c250771675fd6cdd25470277",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes first-order rate units and temperature-dependent water ionization."
+  },
+  {
+    "id": "2018/december/set-a:q22",
+    "contentSha256": "dc5816bcdac292f5c8c1a1eaef9663a1dab17909c5703c97336289511f81bf2a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Ramachandran plots describe backbone rather than side-chain torsions."
+  },
+  {
+    "id": "2018/december/set-a:q23",
+    "contentSha256": "60f37539f10da0771a67d4aa3352d7757fd36f99d016e6afc691f3c31a2e2c87",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Microbial amino-acid families derive from different central metabolites."
+  },
+  {
+    "id": "2018/december/set-a:q24",
+    "contentSha256": "2e3a3c823144dc17fbdad018154cd150a14bde25be43486efb2b2035b5df7c1f",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/december/set-a:q25",
+    "contentSha256": "c2f2e352058ef93fd67e744257dfc381cc355148c4d25500ff46ed76798d2296",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Loss of one acyl chain changes lipid shape and favors micelles."
+  },
+  {
+    "id": "2018/december/set-a:q26",
+    "contentSha256": "1c2cd30ce7f88387ac4dfe73d5b1986463b4cd440f70932b74929f8ca7c2ac1b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "APC/C and cyclin-dependent kinase regulate entry into anaphase."
+  },
+  {
+    "id": "2018/december/set-a:q27",
+    "contentSha256": "1a14548fcccaf822f8e224c37f45c457ea810cd3973aeb5e754d75bfbf89a73c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Gene density is associated with chromosome territory position."
+  }
+]

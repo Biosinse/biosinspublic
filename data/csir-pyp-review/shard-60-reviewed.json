@@ -1,0 +1,546 @@
+[
+  {
+    "id": "2015/june/set-a:q32",
+    "contentSha256": "2fd8f71072f58ff686998d4cce8dfff817c1d27d86dfaf1b048cc273b26087f7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Polymerase proofreading removes a terminal mismatch by exonuclease activity."
+  },
+  {
+    "id": "2015/june/set-a:q33",
+    "contentSha256": "312345a1a3c44aec8faf9bbd8ac6bc6077b041e948ffb27c092fd520e4b54860",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "GTP hydrolysis powers steps in aminoacyl-tRNA selection and ribosome translocation."
+  },
+  {
+    "id": "2015/june/set-a:q34",
+    "contentSha256": "5d0c1a6b83b6537c1195606dc024279556add04bbd2500277926bcc3d3e43eca",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Matrix proteolysis remodels collagen during repair and development."
+  },
+  {
+    "id": "2015/june/set-a:q35",
+    "contentSha256": "2cf36d59c67936191ab056fa9d21e4cf5911a0bab59f2948402add83392391a4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes receptor-triggered intracellular calcium signaling from cell-cycle events."
+  },
+  {
+    "id": "2015/june/set-a:q36",
+    "contentSha256": "70189e9af90b818a2a7ca539534c5c7bd53f96aee7dae35a69711938ede639d7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Transformation is associated with immortalization and altered contact inhibition."
+  },
+  {
+    "id": "2015/june/set-a:q37",
+    "contentSha256": "91a99983322479c779e5bc9f2ee295947ba647088155e56f278f387b12a3449b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Increased saturation and chain length counter temperature-driven membrane fluidity."
+  },
+  {
+    "id": "2015/june/set-a:q38",
+    "contentSha256": "f978af3c76ab6c8d8998edd116a6beb99ffefd7ddd69cb67f73591d9cde808f6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Wnt signaling re-establishes polarity during Hydra regeneration."
+  },
+  {
+    "id": "2015/june/set-a:q39",
+    "contentSha256": "b12c4f958e86b3fc57f6e215a3299023bb0c05ed3e65dc720f01c1ee934313a5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "The pre-fertilization mammalian oocyte is arrested in the second meiotic division."
+  },
+  {
+    "id": "2015/june/set-a:q40",
+    "contentSha256": "14e1288de4b88affdf721c408b0260dd4e578622cd1ad72b86aeae6b91b9637f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Core transcription factors maintain pluripotency of the embryonic inner cell mass."
+  },
+  {
+    "id": "2015/june/set-a:q41",
+    "contentSha256": "fca85c0a4e269bacdaef8616d5bb0b595a634a5370d6bcb75ea02fc3eac0cf73",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "LEAFY establishes floral meristem identity."
+  },
+  {
+    "id": "2015/june/set-a:q42",
+    "contentSha256": "43b28543fa4ef3c8afb2416cbf00e277e9b11c16a95b040cfcf5e6670c710141",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Far-red illumination decreases the quantum yield of oxygen evolution."
+  },
+  {
+    "id": "2015/june/set-a:q43",
+    "contentSha256": "2bbd2bdae7bc94d2c4538a92634d5c136bf40c8d416e0692f453932563017145",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "The ethylene triple response changes elongation, swelling and hook curvature."
+  },
+  {
+    "id": "2015/june/set-a:q44",
+    "contentSha256": "d428d190f5da0719b80a203507e893b136496ee3c5be832047dcf90ad4834a1c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Sucrose is a principal long-distance carbohydrate in phloem."
+  },
+  {
+    "id": "2015/june/set-a:q45",
+    "contentSha256": "c1142beae3fbec9453acc51c6367dde3d78a1c53f1166a7ef4d56f614f88e859",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Nitrogenase depends on ATP to drive nitrogen reduction."
+  },
+  {
+    "id": "2015/june/set-a:q46",
+    "contentSha256": "b0fa4913bf3e0cf6f797838fedae58b4caea43ee3860ebe26b9b110bd28896e1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "The ventricular depolarization sequence produces the terminal S wave."
+  },
+  {
+    "id": "2015/june/set-a:q47",
+    "contentSha256": "53e00913f75f3369c7e686579e15ee5edc6d921f3272895e8c026121ccc4d2f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-02"
+    },
+    "related": [],
+    "topicRationale": "Large motor units contain more fibers than units specialized for fine control."
+  },
+  {
+    "id": "2015/june/set-a:q48",
+    "contentSha256": "8357526b7600a35c535b8265cb15cde14130c18c17673231965ae418498b2e35",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-02"
+    },
+    "related": [],
+    "topicRationale": "Prolonged energy deficit lowers basal energy expenditure."
+  },
+  {
+    "id": "2015/june/set-a:q49",
+    "contentSha256": "5625338e01926d16095639d23aa8fa97360c44c19af64377dbe891ec7a809fd5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Nuclear localization and zinc-finger DNA binding support steroid receptor function."
+  },
+  {
+    "id": "2015/june/set-a:q50",
+    "contentSha256": "cdcc2ee01e96aa8143cd9e2cf6b08886c420b0fbd61de664f5c49b97943be98c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-02"
+    },
+    "related": [],
+    "topicRationale": "Ordered fungal tetrads reveal which meiotic division separated alleles."
+  },
+  {
+    "id": "2015/june/set-a:q51",
+    "contentSha256": "7236a10e79cf4a02795e4a3cd5977a468243468ce3de0a0a91a490e71c0b370a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "The complement is the probability of three recessive phenotypes in an independent cross."
+  },
+  {
+    "id": "2015/june/set-a:q52",
+    "contentSha256": "22e118c7cadb820c08cb8ce2ee724820d60c1bf1349a209ccf23db27f553f6b4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Maternal inheritance of transposon suppression determines the direction of hybrid dysgenesis."
+  },
+  {
+    "id": "2015/june/set-a:q53",
+    "contentSha256": "20f3ff56743ffb28fd8205c05fe7af1e1f0485fe6671ddde8233a0f5228f3c78",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Phenotypic variance among genetically identical plants can reflect environmental variation."
+  },
+  {
+    "id": "2015/june/set-a:q54",
+    "contentSha256": "1818f1b652252268b2d47f2bbd0f8cc7d8506e630ab75636d2b5337e17925d4d",
+    "status": "withheld"
+  },
+  {
+    "id": "2015/june/set-a:q55",
+    "contentSha256": "c071f79fc2e9f30fe8480e74e9fdcc4c6bb39fff747b52368e73498c7bd9fbd5",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q56",
+    "contentSha256": "e92b2c9d529a8886fd9e191414355d0efa98e59312ed5daf54e1017464e98e08",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-e",
+      "subsectionId": "u09-e-01"
+    },
+    "related": [],
+    "topicRationale": "Septate hyphae and asexual reproductive traits distinguish fungal groups."
+  },
+  {
+    "id": "2015/june/set-a:q57",
+    "contentSha256": "8935af0042e23c45f40b45c605f7ad7e2c5b0e0ead5c5a6552a6bced4cda50d8",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q58",
+    "contentSha256": "687fe22ca38bb0b17aa3032a944052506248bec8dfbe5be9e9e5468eb6a8e245",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Movement among patches distinguishes subpopulation dynamics in a metapopulation."
+  },
+  {
+    "id": "2015/june/set-a:q59",
+    "contentSha256": "f051d6b701f9fc545483e74d725b6e285c973b74d19f14728bcd6d1cd3aa4d84",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Semelparity denotes one reproductive episode rather than repeated reproduction."
+  },
+  {
+    "id": "2015/june/set-a:q60",
+    "contentSha256": "3d47fc46dd06a70b91431b316b3f1233ff2ba6225ec9fb4f8e3176c843748ba4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Generation time and intrinsic growth can be expressed as a log-linear scaling."
+  },
+  {
+    "id": "2015/june/set-a:q61",
+    "contentSha256": "617d7381283b3a7fab32bebcf4459eb8ce5b6e3dee06dede2a06f8fa7f8144a6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Omnivory alters food-web structure and can influence ecosystem stability."
+  },
+  {
+    "id": "2015/june/set-a:q62",
+    "contentSha256": "6dcc102d7116f0abf965b7a6ff12495a886e57b6946c52f7e7266bcf6d083fd1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Haplodiploidy changes relatedness among sisters and to their offspring."
+  },
+  {
+    "id": "2015/june/set-a:q63",
+    "contentSha256": "475c20090bc11cf4ce78196a5c86dd5278e42c883e59c1e063ee5bad8a9e4881",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Elephants communicate with and detect sound below ordinary human hearing frequencies."
+  },
+  {
+    "id": "2015/june/set-a:q64",
+    "contentSha256": "965316a013748abd7b3f78ac5bf6d5283838b28fcfac9f23b44aaeb9cd1d80c7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Punctuated equilibrium contrasts long stasis with short intervals of evolutionary change."
+  },
+  {
+    "id": "2015/june/set-a:q65",
+    "contentSha256": "37c8ab241e0b337f614506ffc25ad15dba97458f48405822e151676252222385",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Stabilizing selection reduces variation without shifting the trait mean."
+  },
+  {
+    "id": "2015/june/set-a:q66",
+    "contentSha256": "827461368a2e20633bdd915cba0e116a13ec4bb7f44d813cf30a8029a6d533f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "An antibody assay can quantify serial changes in abundance of a serum protein."
+  },
+  {
+    "id": "2015/june/set-a:q67",
+    "contentSha256": "7251713f24b2e2dc1fbefbe3dbec34b34c9be434947b7d092177ba452be5f965",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Ultraviolet absorbance provides label-free quantification among the named methods."
+  },
+  {
+    "id": "2015/june/set-a:q68",
+    "contentSha256": "74ee1d8821faf8a62323922907cda83d4c24876f5977f84f49c15bf720f57076",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distributed labels remove the simple end-origin relationship needed to order footprint fragments."
+  },
+  {
+    "id": "2015/june/set-a:q69",
+    "contentSha256": "9726dda7b6a5758f889b19a37eb85297502fc0d1ffe6d57585f2cdb3d2b46413",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Beer–Lambert behavior relates absorbance to the summed extinction coefficients."
+  },
+  {
+    "id": "2015/june/set-a:q70",
+    "contentSha256": "e8191843e09e833928c3062f8812e0b982c4e4359d1397412a15eaaaa5e864f1",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q71",
+    "contentSha256": "f53c4d075133cbf71ecfe8da71549de7ad305ce5a7b6c2dbb748e9e7fa52e279",
+    "status": "withheld"
+  },
+  {
+    "id": "2015/june/set-a:q72",
+    "contentSha256": "7dd8f6b61eecec845c193063c11f645868a3f5ca7e382695ef9ca8da2197c41b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "Reduced cofactors generated by central metabolism feed respiratory ATP production."
+  },
+  {
+    "id": "2015/june/set-a:q73",
+    "contentSha256": "000ea00c667cee280bb19e98eb1ad1e93b517e7f53aab8f6e2d18f280c1e7b35",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q74",
+    "contentSha256": "cb12a8b062ab598089e128c3bd4bf5b4b6a12fca319267f8921bfa66a2609ff8",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q75",
+    "contentSha256": "e20745db235adb813917d2b2ad32238c0c31cee446369d47a1a832fbc1fb590e",
+    "status": "unverified"
+  },
+  {
+    "id": "2015/june/set-a:q76",
+    "contentSha256": "c1070ac4d636aba69485cacded6c0848e0d6537353c75fdcdfd8cf3f722b9e79",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Combining molecular areas and stoichiometry gives a lipid count for the membrane domain."
+  },
+  {
+    "id": "2015/june/set-a:q77",
+    "contentSha256": "12461bf28dcf9a7c6c82977485a94ebf35f0ce6ec5fc167c22c00b9dde061d5d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Transbilayer movement and vesicle fusion account for membrane leaflet orientation."
+  },
+  {
+    "id": "2015/june/set-a:q78",
+    "contentSha256": "68ef898b576ea3328110c445ddc71832daba44bc7fbaed0b18ff153d21d4b163",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Disrupting microtubules blocks vesicle movement along their tracks."
+  },
+  {
+    "id": "2015/june/set-a:q79",
+    "contentSha256": "6ff5bb237097964f9994dac034700f5ee22b41cd121552a725521e04e6ae6733",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Telomeric sequences stabilize the ends of a linear chromosome."
+  },
+  {
+    "id": "2015/june/set-a:q80",
+    "contentSha256": "4e50a4ebf0e342e188c8be2573eb7296c66ba49debae45d740e24843bb29a472",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "Meiosis-specific cohesion ensures proper reductional segregation."
+  },
+  {
+    "id": "2015/june/set-a:q81",
+    "contentSha256": "5e3505e7c2ace4f74663026efd614f15655ad08d381ebf6cf64b243e61940903",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Polymerase switching follows primase-dependent initiation at each strand."
+  }
+]

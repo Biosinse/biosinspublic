@@ -1,0 +1,504 @@
+[
+  {
+    "id": "2019/december/2019-12-15:q124",
+    "contentSha256": "5bf08390463b3dc6b15ea4313334b2a31d20d3326ad39d8f1152854314e4c497",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Compares conditions favoring carbon assimilation in C3 and C4 plants."
+  },
+  {
+    "id": "2019/december/2019-12-15:q125",
+    "contentSha256": "5f1c7103327ea5f4e55c133212adc24e69b9c83bd7519ee9f58f514045962542",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q126",
+    "contentSha256": "ca2fb8f0ec95158ec3078e56c18bc1b0bfb61135b29a26d2237b129c818c185c",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q127",
+    "contentSha256": "18e7631b5e105db462abc31c7b18e0bb505765308b26784b568188d7b8af4ee6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "The benefit of mimicry depends on relative frequencies and predator learning."
+  },
+  {
+    "id": "2019/december/2019-12-15:q128",
+    "contentSha256": "4113d7a7fc9b544858cbcc6fb2ae36f3fc6f753fc4ef92e07c7e8bb33a2fa169",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Resource overlap tends to intensify competition rather than promote coexistence."
+  },
+  {
+    "id": "2019/december/2019-12-15:q129",
+    "contentSha256": "9ceac82439283ff1a52585d3e810a5c11f23be933bd7c4ba1180757c936bdc9a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Logistic growth has its maximum absolute rate at half the carrying capacity."
+  },
+  {
+    "id": "2019/december/2019-12-15:q130",
+    "contentSha256": "fbc44958bc677d2fa5e1500c4386aaa8686dbe773e3ea5a786e2fe89fe69eb27",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Ideal-free allocation relates expected abundance to total resources in each patch."
+  },
+  {
+    "id": "2019/december/2019-12-15:q131",
+    "contentSha256": "97d574cfb27f1207611133b72e4a4367a4eb409d7494b8e7ed6cb77d37e33a11",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Relates diversification and extinction events to geological intervals."
+  },
+  {
+    "id": "2019/december/2019-12-15:q132",
+    "contentSha256": "35ecda47d1a944dd3ad2f809416ca5ba9113f445be175b5b5b3c0e0d3811e68b",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q133",
+    "contentSha256": "c90a95f6ba2a4e68333bedb0bb2d197a09b0aa7521361ffac1577e8a2a97441d",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q134",
+    "contentSha256": "da768dfa86f2a0ecddd697ba00095ad6706cc3167e8cf09b0b54259dae53fc2a",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q135",
+    "contentSha256": "704acb838031db866f19ba340862ddd85caca6de07f355a0ba4eee604579b640",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Molecular marker classes differ in locus specificity, allelic diversity and dominance."
+  },
+  {
+    "id": "2019/december/2019-12-15:q136",
+    "contentSha256": "fb9272e59581d9f378f4cba3487ff9ca34de739e26d4d34a3f20515a16093477",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Associates medicinal plant secondary metabolites with their known sources and uses."
+  },
+  {
+    "id": "2019/december/2019-12-15:q137",
+    "contentSha256": "6134f434c7aa07f0363f157cdc0a45f6267c6f5e48e565e99d72e98271cbbf34",
+    "status": "withheld"
+  },
+  {
+    "id": "2019/december/2019-12-15:q138",
+    "contentSha256": "4724fb6157e4d73a9921f8f886b434cc5a545e149846656523b18ef3484fbe23",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Germplasm variation and marker-assisted selection support plant breeding."
+  },
+  {
+    "id": "2019/december/2019-12-15:q139",
+    "contentSha256": "a9ee3057df23a2b4dc89e2ea1de2f025a4b0b3305512fc723ebbd4eb89947428",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q140",
+    "contentSha256": "ce42ffc8f4b2a460094d3f3ef84d4e0a952ce0292461347b07f26707df236d8c",
+    "status": "withheld"
+  },
+  {
+    "id": "2019/december/2019-12-15:q141",
+    "contentSha256": "b298c66c3f388adab550cb201b93e3c2034bdf1abd1ac0da09767d42bae69bea",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "ECG records cardiac electrical activity rather than directly measuring volume or pressure."
+  },
+  {
+    "id": "2019/december/2019-12-15:q142",
+    "contentSha256": "2e02ffd3264e5e1cc19ad204fb4b229d884d0f4912145b065c301461eed49f4c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes molecular analysis methods by what they measure or their characteristic readout."
+  },
+  {
+    "id": "2019/december/2019-12-15:q143",
+    "contentSha256": "88cc06a66e02848b9a925bac2cc856b2c557c955497478f61642dcca722c54eb",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q144",
+    "contentSha256": "eb5c5ca9a8245927a527fa18226111379386dba9967a5545c7f9cf664a9824b9",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/december/2019-12-15:q145",
+    "contentSha256": "f94bc0219a1b81952c61edd756c99280f1cdce7a0bc1170c1d8b2d4fceb879ee",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/june/set-a:q21",
+    "contentSha256": "bfa63d8e777ab5d564ebcf46eaf0a3502a5a062f6f48a3e8abc869a70bf0a514",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Protein backbone dihedral angles are not limited to positive values in unfolded states."
+  },
+  {
+    "id": "2019/june/set-a:q22",
+    "contentSha256": "0a3d768c30a88dbe6f769028e5e801cc96b6f6af6d1372257f0164535eceb4a3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Cooperative allosteric kinetics can differ from the Michaelis-Menten model."
+  },
+  {
+    "id": "2019/june/set-a:q23",
+    "contentSha256": "0f740f06cee63dbc8db2657c9478153749b5bd0f0e937f2d4252df8312f0e0de",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-04"
+    },
+    "related": [],
+    "topicRationale": "Complementary base composition constrains the combined adenine and thymine fraction."
+  },
+  {
+    "id": "2019/june/set-a:q24",
+    "contentSha256": "4d2bbd5b65736c5e8baf95020aa566c6d1dbe8173f5cee909434ccce6b180b43",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-01"
+    },
+    "related": [],
+    "topicRationale": "Glycogen phosphorolysis releases glucose 1-phosphate."
+  },
+  {
+    "id": "2019/june/set-a:q25",
+    "contentSha256": "1cc4ae997f0430619a297ce027631cb668963fb7643b07a93be85ecc6336278f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-04"
+    },
+    "related": [],
+    "topicRationale": "The pump phosphorylation cycle is required for coupled movement of both ions."
+  },
+  {
+    "id": "2019/june/set-a:q26",
+    "contentSha256": "f0fd9761d346b1ec69a9490dba64b88ae403e3f940bad68b69869718975f5238",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "The central spindle supplies positional information for the cytokinetic division plane."
+  },
+  {
+    "id": "2019/june/set-a:q27",
+    "contentSha256": "106552e1d2a02e56b1ff90ad38d58a37567ec3738956f5bd52e2a2ad23eeaf3f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Tissue dissociation disrupts cell adhesion rather than cohesin-mediated chromosome attachment."
+  },
+  {
+    "id": "2019/june/set-a:q28",
+    "contentSha256": "f76b358d274b3bbc881b8b2da61faa680bdb90c0ac3a29b301758c231691d593",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Histone tails extend from the nucleosome and are not rigidly ordered."
+  },
+  {
+    "id": "2019/june/set-a:q29",
+    "contentSha256": "3ed6347673de1d09399a38b500372decdd270958f79d71b3ecfcd6b95f23d042",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "RNA primer removal depends on substrate specificity at the RNA–DNA junction."
+  },
+  {
+    "id": "2019/june/set-a:q30",
+    "contentSha256": "33a0886082cf9c9d04a035d9e06d9b8f6476510aa38d8952964cf706c8a26727",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "End processing prepares damaged DNA termini for joining."
+  },
+  {
+    "id": "2019/june/set-a:q31",
+    "contentSha256": "7a4fb8cec4fbc753e99fdae54a062a7b2c509c826343e21babb56c2115f6db10",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/june/set-a:q32",
+    "contentSha256": "01981df683eb12a82a0c38adaf5411574049fd96e41cf8e8e944ce49ea95c83b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes supported cap functions from an incorrect mechanism of nuclease protection."
+  },
+  {
+    "id": "2019/june/set-a:q33",
+    "contentSha256": "87fd11d9b3073ad7de2258d4a4bbe08896ba1c18bc79413ff33fa25eb0bbbb71",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Epithelial innate defense includes antimicrobial effectors rather than a structural filament marker."
+  },
+  {
+    "id": "2019/june/set-a:q34",
+    "contentSha256": "988b0c9a90030b4cda002609d94aaf2ad882708a7ae2d7651e6d33a8f43c68dc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Loss of matrix attachment can trigger a specific form of apoptosis."
+  },
+  {
+    "id": "2019/june/set-a:q35",
+    "contentSha256": "d3da7762a0fffe768f1e3ef00a03663e34c2582afd71fc82b76dcc7a5b240de5",
+    "status": "withheld"
+  },
+  {
+    "id": "2019/june/set-a:q36",
+    "contentSha256": "e138993730e781a7f41f162f2f1081572916d40faf14554137faced003160116",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Inflammatory lipid mediators prolong bronchoconstriction in immediate hypersensitivity."
+  },
+  {
+    "id": "2019/june/set-a:q37",
+    "contentSha256": "45fb56a7ac96a827be8bfb5e8d4d66905285522a834c68062ed1a9f31017b49d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Temporal separation of male and female floral maturity discourages self-pollination."
+  },
+  {
+    "id": "2019/june/set-a:q38",
+    "contentSha256": "277d96d257efe881ceaa5d75ff368bd5607a760f456c2a30d20c402ae894531d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Ventral stabilization of a dorsal determinant can induce an additional embryonic axis."
+  },
+  {
+    "id": "2019/june/set-a:q39",
+    "contentSha256": "0461c9ad11549f5f3ae114b381261306b1503def604a2c57b0211572a58dc08d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Regional Hox expression contributes to distal limb and digit patterning."
+  },
+  {
+    "id": "2019/june/set-a:q40",
+    "contentSha256": "421bb4f664f47dbeee9e90064508e5cae56ebc3765065e81b44da7417bab61f0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Silicon contributes to plant tissue mechanical properties."
+  },
+  {
+    "id": "2019/june/set-a:q41",
+    "contentSha256": "61ee25720ab020159046730295b185f7c9ea860ebc2cb3ab7b7335071790437c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Leucine-rich repeats are common in plant immune recognition proteins."
+  },
+  {
+    "id": "2019/june/set-a:q42",
+    "contentSha256": "8984668107dafd7918504e330901ed1e6637a3b108afdfb21540fb4af16dd502",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes bioactive gibberellins from a biosynthetic precursor."
+  },
+  {
+    "id": "2019/june/set-a:q43",
+    "contentSha256": "14544980088c7933aa56484d47f32b9e168690d7c98ef332d893df62bdcef045",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Nitrogen fixation requires metallocofactors with particular elemental constituents."
+  },
+  {
+    "id": "2019/june/set-a:q44",
+    "contentSha256": "b0b2a0bcb171435b174ce3418f52bafeda52e04489a43ef7ec82d8d3f02401f5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Mesangial tone influences the filtration surface in the glomerulus."
+  },
+  {
+    "id": "2019/june/set-a:q45",
+    "contentSha256": "0a4b656dea493d4147be8ad022e799c6b6c2538f095796fa12a4e25c51f30d50",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-01"
+    },
+    "related": [],
+    "topicRationale": "Coupled intestinal uptake of glucose and sodium supports fluid absorption."
+  },
+  {
+    "id": "2019/june/set-a:q46",
+    "contentSha256": "51f3317ec8322cafefa33c332997415a013a24ab737b2535432f48e742fea8d9",
+    "status": "unverified"
+  },
+  {
+    "id": "2019/june/set-a:q47",
+    "contentSha256": "a8564727c393c2a71684b7a2e74fb1873f78a3eefac72e24d1920e37bbb7b35f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Rhodopsin activation decreases cGMP and closes the cyclic nucleotide-gated channels."
+  },
+  {
+    "id": "2019/june/set-a:q48",
+    "contentSha256": "3d46de16fa2a568e56de2723d42b76185a1af453731cad1ee49a14176bfd146b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "The base-ten log odds score expresses evidence for linkage relative to no linkage."
+  }
+]

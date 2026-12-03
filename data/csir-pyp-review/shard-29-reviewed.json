@@ -1,0 +1,546 @@
+[
+  {
+    "id": "2021/june/shift-1:q54",
+    "contentSha256": "64d39a2cc90f20ebd6cb687f2ad24d2cd0d8cd1626cc0ee16b1aa5f378db2a80",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies agglutination as the immunochemical principle underlying the named serology test."
+  },
+  {
+    "id": "2021/june/shift-1:q55",
+    "contentSha256": "805273e0614d132f866f0240c8e7d404eb3ad68de4d2c51161ba98d755c5db02",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Associates cyclin E–CDK2 activation with G1/S transition and entry into S phase."
+  },
+  {
+    "id": "2021/june/shift-1:q56",
+    "contentSha256": "e79b3af73a5b05f02889c30954b64346923ae0cb031b708c5a381ddbc4b60128",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes receptor-mediated nuclear protein import from passive pore diffusion."
+  },
+  {
+    "id": "2021/june/shift-1:q57",
+    "contentSha256": "45fecfd678b2256ff957208731c8df4d6e3125a0a46faefa65b3691b78c57193",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes a DNA sequencing platform from methods for identifying protein primary structure."
+  },
+  {
+    "id": "2021/june/shift-1:q58",
+    "contentSha256": "52d40eea8cace5646a481762086afa7bafb61256aefc1c942479e0ee6c209f84",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies a replisome factor used at both replication initiation and elongation."
+  },
+  {
+    "id": "2021/june/shift-1:q59",
+    "contentSha256": "39e14f5ff6bbcf8e22128de08609031982c76b607b1d7347f106f09a0059b6ed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies ATP-consuming steps of carbon reduction and acceptor regeneration in the Calvin cycle."
+  },
+  {
+    "id": "2021/june/shift-1:q60",
+    "contentSha256": "50b653d918fde0756dabe0bfac1054b52ed729d544609bb137a6d3ce46285ff3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Compares intrinsic growth under the idealized trajectories of four populations."
+  },
+  {
+    "id": "2021/june/shift-1:q61",
+    "contentSha256": "30f9aebc6db743c25023decbe065d2beddd9d1e61413da94288bfd3d8c9e0873",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the chemical form of iodine used during synthesis of thyroid hormones."
+  },
+  {
+    "id": "2021/june/shift-1:q62",
+    "contentSha256": "d924c41321123cb7e950e34e9a87a2d2f7804170d7f435803afd21918de1cbb7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-e",
+      "subsectionId": "u10-e-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes the ozone-enriched stratosphere from the lower atmospheric layer."
+  },
+  {
+    "id": "2021/june/shift-1:q63",
+    "contentSha256": "cfa1e0af6792eb5b77f4232657c6b524cc7309fae99b58793db3e73c0bbf71ad",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies rotational cleavage as the characteristic early mammalian pattern."
+  },
+  {
+    "id": "2021/june/shift-1:q64",
+    "contentSha256": "1327793c1981c4477baf52ebd6f5d68d729bda8bd0968160afb5f3c65d29d6fc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Infers locus order from which adjacent marker pairs are inherited together."
+  },
+  {
+    "id": "2021/june/shift-1:q65",
+    "contentSha256": "a122fa304e3310bd965da1ece43473d0d90ca01844551eda70196c8a6ebc7cb2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Relates inward ionic flow to the resting dark response of vertebrate photoreceptors."
+  },
+  {
+    "id": "2021/june/shift-1:q66",
+    "contentSha256": "fbc137d36e246736aa9bc88e297ca96ab492c4f18f5c8d841fa8be0dd3333439",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates lysine isoelectric point using the dissociation constants bracketing neutrality."
+  },
+  {
+    "id": "2021/june/shift-1:q67",
+    "contentSha256": "0b792956034268b2efecdd56b77aeb3ec729ae4e87f37bd26e3c06c2debee94f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Estimates penetrance from phenotype frequency among individuals carrying the causal allele."
+  },
+  {
+    "id": "2021/june/shift-1:q68",
+    "contentSha256": "27e9937ac89cbbcef8d57ccc0223d891ae8a5ba963ebd3a2137e9c8d922f2685",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes representatives of contrasting eukaryotic phylogenetic supergroups."
+  },
+  {
+    "id": "2021/june/shift-1:q69",
+    "contentSha256": "f9f546e25f2f76d246b0576c981ac98bb611388183ecf6359ee228ab4937e87c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies when tissue polarity becomes anatomically visible in Arabidopsis embryogenesis."
+  },
+  {
+    "id": "2021/june/shift-1:q70",
+    "contentSha256": "f5b662705a28fe262de7cc30cd3a77a2c9febdfe05db9f3daa53c013655da84c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes template-independent addition of the mature tRNA acceptor-end sequence."
+  },
+  {
+    "id": "2021/june/shift-1:q72",
+    "contentSha256": "9ce07ad0d270de0f83a884a5aec30dcfd61ef45a97107bb30c9a8462ac234fe7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Uses protein isoelectric points to choose selective binding in ion-exchange chromatography."
+  },
+  {
+    "id": "2021/june/shift-1:q73",
+    "contentSha256": "0ea4a7ad5fd3d57ec004f86adf93536d77ac6d84373c1bcb2813da022ce59b57",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q74",
+    "contentSha256": "f3e3a3dc53c5efeec83b88b3e29bd33262da2090df59929b1fb1e0a9fbcc7d46",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-03"
+    },
+    "related": [],
+    "topicRationale": "Interprets branch-specific and concerted feedback regulation in a bifurcating metabolic pathway."
+  },
+  {
+    "id": "2021/june/shift-1:q75",
+    "contentSha256": "1e8fa7a6c343dfd615a4a7c510d6ed6cd720ef24dd8b973f6f3b5a7cfe665d5d",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q76",
+    "contentSha256": "64cd7c36ac12596404196d2ab7bf406a07e897aa301a1d0fa17f6601a64edd45",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Matches optical remote-sensing bands with measurable properties of vegetation."
+  },
+  {
+    "id": "2021/june/shift-1:q77",
+    "contentSha256": "252b8632fabf3535ccc9bf0daf421a4009519f5cf37638e6647e86182c694966",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes hormone-dependent expression programs in plant defense signaling."
+  },
+  {
+    "id": "2021/june/shift-1:q78",
+    "contentSha256": "092386dc7c10f25d4b7759cc66c78b54e34a91c1203703bc049d30dee684db98",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q79",
+    "contentSha256": "44d7fb91a76315210027adcfd0ce290b54fb35ab01122d662798e3d57f77918b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies prior, posterior, likelihood and evidence in a Bayesian probability expression."
+  },
+  {
+    "id": "2021/june/shift-1:q80",
+    "contentSha256": "fe359d38e46af8c8ba59c5245d0a6facd596f1f9e6911fc7f805498f9446e8da",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Computes the dominant homozygote frequency under Hardy–Weinberg equilibrium."
+  },
+  {
+    "id": "2021/june/shift-1:q81",
+    "contentSha256": "89c857d7f84b57252ebc3e38e061645e265e7fd802bf8ae4767a4850c74f7dfc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Identifies representative LTR and non-LTR retroelements."
+  },
+  {
+    "id": "2021/june/shift-1:q82",
+    "contentSha256": "87b959bd97bd0f6e25702a347f4908a887e998f562f5785f9847bd03cf82e011",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Integrates fluorescence and circular dichroism evidence for native, molten-globule and unfolded protein states."
+  },
+  {
+    "id": "2021/june/shift-1:q83",
+    "contentSha256": "1d7a99119953de6153b9f566cb4dbe61a02da7f7572d566a91ce7a997e248f04",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Uses the Bohr effect to relate pH changes to hemoglobin oxygen affinity."
+  },
+  {
+    "id": "2021/june/shift-1:q84",
+    "contentSha256": "fcbfaa364ec0a3cc3284b26312633b39d9250b7cd0ef7bfd8c43057643811b0b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Matches Indian conservation areas with representative protected organisms."
+  },
+  {
+    "id": "2021/june/shift-1:q85",
+    "contentSha256": "84be3c45b0aeb7467f9b104498aad35b94e974c60429e2ebfedc98b8149829eb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-e",
+      "subsectionId": "u02-e-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates cell abundance under ideal synchronous population doubling."
+  },
+  {
+    "id": "2021/june/shift-1:q86",
+    "contentSha256": "9611bfa3cbfb07ccbf24960deaed2dc66c46af0af6f923c9e30e4cbaadbf1928",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes legitimate roles of BMP signaling in vertebrate limb differentiation and cell death."
+  },
+  {
+    "id": "2021/june/shift-1:q87",
+    "contentSha256": "ff30dd6a72b28eb4ab861b1eb7bce54e017fafc4f24c504c9f82ff7fe91d0874",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Matches extracellular matrix, membrane adhesion and filament proteins with diagnostic properties."
+  },
+  {
+    "id": "2021/june/shift-1:q88",
+    "contentSha256": "75187ea7a867032ed38ce0d91a6ad1fe60fa1effe166cd876810d2c105949ec2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-f",
+      "subsectionId": "u13-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes plant metal-exclusion and hyperaccumulation strategies in phytoremediation."
+  },
+  {
+    "id": "2021/june/shift-1:q89",
+    "contentSha256": "b5a2e60ecb43050867590d3d10ebeba9e9a9ca20af1ef614cf90e9c22b6fe645",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Relates the Michaelis constant to substrate binding and catalytic rate constants."
+  },
+  {
+    "id": "2021/june/shift-1:q90",
+    "contentSha256": "472e43e6f6c5e4ab2d5889d02c6f93b02f2af917e7de975d0441b0e70efd6f1a",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q91",
+    "contentSha256": "92c8e1266e9adf12eb0918b880477ba59eb4c88529d54505815ad70f3989401e",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q92",
+    "contentSha256": "4ebb8cee72e066e20d6bf233dd27c5c081ee8dfe737b7727e7f6734081e31365",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Identifies proteins that inhibit actin polymerization by binding monomers or filament ends."
+  },
+  {
+    "id": "2021/june/shift-1:q93",
+    "contentSha256": "4f5b218845dd4a1a61925e576fe81472d2e5ccd3c01cb898964ff3f0018b8968",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q94",
+    "contentSha256": "e99be92e0fd756ace16d3fb0560ecf5f3bcf699ff9e1f0a86e8496583ce131b6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes Ran-dependent protein and small RNA transport from bulk mRNA export."
+  },
+  {
+    "id": "2021/june/shift-1:q95",
+    "contentSha256": "e2c6dfe9e034564e6e25ece4e9b64b82db9ca73b5b58d8855ad19fe0b9547560",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q96",
+    "contentSha256": "b18b2e70dd1a0041f752453bd0b93f26bdd41f45b20180e67d5890b27098a849",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates developmental zones, epidermal cell fates and root-hair differentiation in plants."
+  },
+  {
+    "id": "2021/june/shift-1:q97",
+    "contentSha256": "b608b101aa5c8e896a7467b16e015491436722c84dab73e65630f3113d0c869e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Uses island size and isolation to distinguish extinction and immigration curves."
+  },
+  {
+    "id": "2021/june/shift-1:q98",
+    "contentSha256": "c92b375bd6cfa2c7b5219fe2588c69dd899f6826e4d5a11ac5aea43caea15b69",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Matches classes of plant secondary metabolites with their basic structural motifs."
+  },
+  {
+    "id": "2021/june/shift-1:q99",
+    "contentSha256": "30e02453fadfe4140b4720cffbacfb6cbcfa3c523b9f19fe20bb1429488e0bac",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets succession graphs showing replacement, convergence and suppression of two species."
+  },
+  {
+    "id": "2021/june/shift-1:q100",
+    "contentSha256": "aa45edf92f51a92f7017d66d86aa1337a25ff69d05196c52404f71386bec2520",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes dark transcriptional responses and light-triggered turnover of phytochrome-associated factors."
+  },
+  {
+    "id": "2021/june/shift-1:q101",
+    "contentSha256": "bc0560ffe8772d2372558bb161efe5bcef01d6380548fa0a20ed74e583fd3d89",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u12",
+      "sectionId": "u12-e",
+      "subsectionId": "u12-e-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes secretion and protein-folding capabilities of a yeast biotechnology host from human glycosylation."
+  },
+  {
+    "id": "2021/june/shift-1:q102",
+    "contentSha256": "00cecbf88dc40c9a2d849754098993bb31e326093e15f4e99faaa3399386661e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Recognizes glucocorticoid intracellular signaling, negative feedback and prolonged adrenal suppression."
+  },
+  {
+    "id": "2021/june/shift-1:q103",
+    "contentSha256": "c29da34de5a52ef48ba38b655400879345992ff68eb7608d8afcaa03c07c078d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes the roles of antibody-producing cells and fusion partners in a hybridoma selection assay."
+  },
+  {
+    "id": "2021/june/shift-1:q104",
+    "contentSha256": "8e381a69b7aa766c1beaf6d745fd6703c301c44974d0af3625e214271e02c147",
+    "status": "unverified"
+  }
+]

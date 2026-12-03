@@ -1,0 +1,581 @@
+[
+  {
+    "id": "2018/december/set-a:q81",
+    "contentSha256": "0d636c098f1029bb0ffc1bdc72d363a1e781da59b660e7f38523286d376efaa0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Independent knockdown and rescue help identify target-specific effects."
+  },
+  {
+    "id": "2018/december/set-a:q82",
+    "contentSha256": "249ef80a99091d8ca9e1c8c25a1b59b436631076273dc7448d818fc1d895d5f2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Selenocysteine derives from modifying serine on a specialized tRNA."
+  },
+  {
+    "id": "2018/december/set-a:q83",
+    "contentSha256": "6f67bcecabf28a88c6afa3f5988fe3bff470541c959e785de3af3afef437c038",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Self-splicing intron removal can restore reporter expression."
+  },
+  {
+    "id": "2018/december/set-a:q84",
+    "contentSha256": "9f9c043d515b796bef7a38d734dc96c2ab5d00a532836f2a15b350305381bba9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "U2 snRNA recognizes a spliceosomal branch point."
+  },
+  {
+    "id": "2018/december/set-a:q85",
+    "contentSha256": "1a1f78a39dd57ce4939e246f329e2fa3d7b2a3adcc5d45461bf711f549d532d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "An enhancer assay requires a functional promoter and transcribed reporter."
+  },
+  {
+    "id": "2018/december/set-a:q86",
+    "contentSha256": "eca6f39b097621f41481c16c612d01ed74027f9b26fd6a550c0ea43336c435a3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Yeast autonomous replication sequences permit episomal maintenance."
+  },
+  {
+    "id": "2018/december/set-a:q87",
+    "contentSha256": "0ee6d509b390264b05296ca7087248b5cc9a372d9689a7c6f796368864133854",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Multiple crossovers can separate recombination frequency from map distance."
+  },
+  {
+    "id": "2018/december/set-a:q89",
+    "contentSha256": "d39b4766f14c6c52053d483385717f113188f2a2df327dba4e69c4d871a9d495",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Chemotaxis receptors couple ligand sensing to two-component signaling."
+  },
+  {
+    "id": "2018/december/set-a:q90",
+    "contentSha256": "f4b26e1226e93df341a8347b3d06296b5b328533dde54e9d0d6a618d07f04ea8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Connexins and adhesion molecules mediate different cell contacts."
+  },
+  {
+    "id": "2018/december/set-a:q91",
+    "contentSha256": "1429ceabae2694947b3a06619d9734cf98ddb413a8abe2bda28468365b97519d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Treatment alters proliferation signals and markers of apoptotic cleavage."
+  },
+  {
+    "id": "2018/december/set-a:q92",
+    "contentSha256": "15dd4dca1307696cae7f193a90be4f5c341aab1712318a8bac29ce1cd5ba7ba4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Clonal selection depends on shared antigen specificity of receptors on a cell."
+  },
+  {
+    "id": "2018/december/set-a:q93",
+    "contentSha256": "0acd2b5bdf744a94268505934a41c3c1c1c3ae66809cfcb46bdac75c86120f88",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Immune recall and existing antibodies differ in speed of protection."
+  },
+  {
+    "id": "2018/december/set-a:q94",
+    "contentSha256": "2dc2a11acacd8683cc0e5b5b750ed4a912fac8a0e07a0558c8c860c6e2a678f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Ovastacin-mediated zona pellucida modification helps prevent polyspermy."
+  },
+  {
+    "id": "2018/december/set-a:q95",
+    "contentSha256": "c8050ecd8c51353cf15b1e6d4e944e45043187904da1e7ae0422cdb345d96c65",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "N-cadherin promotes mesenchymal condensation in skeletal development."
+  },
+  {
+    "id": "2018/december/set-a:q96",
+    "contentSha256": "ec8018d7b9f90457d824735158629778af9c825016a9d7106b00c09e59543c62",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Nematode blastomeres differ in autonomous and conditional specification."
+  },
+  {
+    "id": "2018/december/set-a:q97",
+    "contentSha256": "206448da5d79a52e2262733db00845629b5fe55dd8511d4313f64caaf504d7a2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Regeneration can rely on compensation, resident stem cells or pattern restoration."
+  },
+  {
+    "id": "2018/december/set-a:q98",
+    "contentSha256": "23daea4d14052e0ef48e1f01806f20fa7ce2a26c51c7ce45c7973d377750c293",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Apomixis can preserve maternal genotype without embryo fertilization."
+  },
+  {
+    "id": "2018/december/set-a:q99",
+    "contentSha256": "51660aa25607f61715130feac999307a4467a4920849eb93f3e92fac9d44b19b",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/december/set-a:q100",
+    "contentSha256": "c573a6f26f115742a69878127fa135b4bcfb6e85a903068fad073c38dafa4b02",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Rhizobial Nod factors are regulated lipochitooligosaccharide symbiosis signals."
+  },
+  {
+    "id": "2018/december/set-a:q101",
+    "contentSha256": "e97cbc1a52929066d72c142c649b2cd5a00a29089431761940d7f66c83500d81",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "Matching host resistance and avirulence determinants define a gene-for-gene model."
+  },
+  {
+    "id": "2018/december/set-a:q102",
+    "contentSha256": "e6992835076a53105f842a83c334f8ea3651eb014866bacfb346408106ded501",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/december/set-a:q103",
+    "contentSha256": "b0e6ba085537d201e6d93bde0220c8107173aa47a70ef906f5e083cc169a2515",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-01"
+    },
+    "related": [],
+    "topicRationale": "Respiratory quotient relates carbon dioxide production to oxygen use."
+  },
+  {
+    "id": "2018/december/set-a:q104",
+    "contentSha256": "0e431bea3c1f6908b25d065729abeb2fd388a41dea25f8cbd91949d8fe889d87",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Angiosperm sieve tubes and gymnosperm sieve cells differ anatomically."
+  },
+  {
+    "id": "2018/december/set-a:q105",
+    "contentSha256": "dba2c2802f97454bce0dfa890d7b78302e7581aac1d4e84b5d1fbd47619ff8e4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Auxin and cytokinin regulate apical dominance and bud outgrowth."
+  },
+  {
+    "id": "2018/december/set-a:q106",
+    "contentSha256": "5f0f462b53c0b5b42211ad50720e095952017a37849787e9d5d28622b2161118",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Myelination alters membrane properties to accelerate nerve conduction."
+  },
+  {
+    "id": "2018/december/set-a:q107",
+    "contentSha256": "d4bcb220a92cb437d4bdb1e73b0f5363d90f27dcd5f3aa32f0310187c4d65162",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Activation of vitamin D supports calcium homeostasis."
+  },
+  {
+    "id": "2018/december/set-a:q108",
+    "contentSha256": "8e1b47791c6327b0b841d2cf11cf320e2f1ed6a8f26b0123048f7f2959333d4d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Cooperative oxygen binding yields a sigmoidal hemoglobin saturation curve."
+  },
+  {
+    "id": "2018/december/set-a:q109",
+    "contentSha256": "07650fa505a1e3c0e46f25e31b5ba3f2c1de15d135d6407fc0a1eb1f6ae6f9d8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "Pressure crossovers open and close cardiac valves."
+  },
+  {
+    "id": "2018/december/set-a:q110",
+    "contentSha256": "8520b387f1ea727e3ce72bfcbdb332c4beb30fbe6b29d320626d803be2431d07",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Reflex and volume compensation restore circulation after blood loss."
+  },
+  {
+    "id": "2018/december/set-a:q111",
+    "contentSha256": "1833e64167bf6aaeb44d9f046dceb3a072beeaf3bbaca9aac51c14058afaba06",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Immersion shifts central blood volume and affects renal hormone signals."
+  },
+  {
+    "id": "2018/december/set-a:q112",
+    "contentSha256": "ec9e014ce3ca0d1544516bf3ae977f0f71d699ec7e9cd01b8f288f748d3b0413",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Metabolite rescue places auxotrophic blocks in biosynthetic order."
+  },
+  {
+    "id": "2018/december/set-a:q113",
+    "contentSha256": "756ce4a99e870e8e7e590fc07bc38568b1a1666613bfa717cc30d5fd650f97af",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Crossing over in an inversion loop yields characteristic rearrangements."
+  },
+  {
+    "id": "2018/december/set-a:q114",
+    "contentSha256": "4e3e4b2bcda2acb4e1719840c477d59d822b460d9773139d1f079a5ad75f031b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-01"
+    },
+    "related": [],
+    "topicRationale": "Autosomal and uniparental genome markers distinguish genetic relationships."
+  },
+  {
+    "id": "2018/december/set-a:q115",
+    "contentSha256": "66455b408520d2f7fd4f8557381379d5c0f79e859672a0f80971fd211b8ea93e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Rare recessive prevalence estimates carrier frequency under equilibrium assumptions."
+  },
+  {
+    "id": "2018/december/set-a:q116",
+    "contentSha256": "8e5c68eb06d8fb9a25260a92cd8aa9f31bd51eb466ab68854e4d7e4639efe160",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Imprinting distinguishes maternal and paternal chromosome 15 phenotypes."
+  },
+  {
+    "id": "2018/december/set-a:q117",
+    "contentSha256": "132dc4caffa834b4ef893005b4250f399d61491fb88119d9eda5941cfeb04ca4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Interrupted mating order reveals bacterial chromosome arrangement."
+  },
+  {
+    "id": "2018/december/set-a:q118",
+    "contentSha256": "f0e65e2476b233aecaa6214dd66de37570da49a9f2e0c544347554c23b58e269",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-c",
+      "subsectionId": "u09-c-01"
+    },
+    "related": [],
+    "topicRationale": "Methanogens produce methane while methanotrophs oxidize it."
+  },
+  {
+    "id": "2018/december/set-a:q119",
+    "contentSha256": "5f3f5aa2ac5be7ce6f8fe511f150c2291eef32395c33ee72b14be0c9db3256ea",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Diagnostic anatomy distinguishes arthropods from related onychophorans."
+  },
+  {
+    "id": "2018/december/set-a:q120",
+    "contentSha256": "ea6d96b7cf292d2e4241dc98691484c3bc80999a06c717b7b91de7e333e80694",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Conservation assessments distinguish levels of extinction risk."
+  },
+  {
+    "id": "2018/december/set-a:q121",
+    "contentSha256": "7284643251b0669642672a0c5f8735fc0e40b989f6fb622768fb5e0434c17bae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Vascular tissue, flowers and seeds distinguish plant taxa."
+  },
+  {
+    "id": "2018/december/set-a:q122",
+    "contentSha256": "2760173005aa75edc4e04c258054647b15078a8cba1188f3e52fb440c9d8948c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Domesticated crops have distinct centers of origin."
+  },
+  {
+    "id": "2018/december/set-a:q123",
+    "contentSha256": "87e0e6952f57ca7f98c0d620aa0699d9a20073e5beef26ff0c71e782f2b6d75c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Floral formulas distinguish organ number and fusion."
+  },
+  {
+    "id": "2018/december/set-a:q124",
+    "contentSha256": "9aa988895bb888adb97a55c6d1a0b41c746f3690d388f90fe6604d66a99dbbf9",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/december/set-a:q125",
+    "contentSha256": "af81c874892882c1f667b2fdd8708ccab28c4f1fa8d73a19f8c1ddc646de81c2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Longer leaf lifespan correlates with lower mass-based resource acquisition."
+  },
+  {
+    "id": "2018/december/set-a:q126",
+    "contentSha256": "a96470b5295a7ce33f4565117660f12612fd6fb55be656f7c874089274c94c5f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Island richness generally rises with area and falls with isolation."
+  },
+  {
+    "id": "2018/december/set-a:q127",
+    "contentSha256": "f8b329aa125c78e8cb56507f7a899d1e370f4c985a39c8ae9906ddb94f52c29b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Lincoln–Petersen estimation uses marked, captured and recaptured individuals."
+  },
+  {
+    "id": "2018/december/set-a:q128",
+    "contentSha256": "13f59c1ec393187a57480d989f366eb648bb356da898c4ef4626542a79ff5580",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Grime integrates stress, disturbance and competitive ability."
+  },
+  {
+    "id": "2018/december/set-a:q129",
+    "contentSha256": "2b522a81daa0cfcc4e23d1eb8700062e7241ea450df7df05a5b6fd8a87e64169",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Dispersal, rapid reproduction and asexual founding facilitate colonization."
+  },
+  {
+    "id": "2018/december/set-a:q130",
+    "contentSha256": "306ac352a3cbcbb1e44e364a53507d1579b5a95211e0f43f9e46915ef3d09b2d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-h",
+      "subsectionId": "u07-h-01"
+    },
+    "related": [],
+    "topicRationale": "Experimental rhythms differ in amplitude, period, phase and damping."
+  },
+  {
+    "id": "2018/december/set-a:q131",
+    "contentSha256": "4022e1ae4282f1d3652612d56cd35bce6290e1f28671c223496cac1aeeb2e95d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u11",
+      "sectionId": "u11-c",
+      "subsectionId": "u11-c-02"
+    },
+    "related": [],
+    "topicRationale": "Parsimony minimizes character changes on a phylogeny."
+  }
+]

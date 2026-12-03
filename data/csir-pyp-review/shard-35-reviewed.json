@@ -1,0 +1,569 @@
+[
+  {
+    "id": "2020/june/shift-1:q114",
+    "contentSha256": "43661c5068eda315ba690002dc327ef755ee81eaabfa62f5d9fe6c08b80789c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "LOD scores express the log likelihood ratio for linkage."
+  },
+  {
+    "id": "2020/june/shift-1:q115",
+    "contentSha256": "76752c13496a861d94d31556dd231812a8c5b8692ee893ee387e4b29cadffb90",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Parent-of-origin expression accounts for reciprocal transmission differences."
+  },
+  {
+    "id": "2020/june/shift-1:q116",
+    "contentSha256": "074421dd28e8d7d8d6dc9aba73dc8179b14ef2372ae4dd0bf4b620872e119534",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "A second coat-color locus alters expression of the first."
+  },
+  {
+    "id": "2020/june/shift-1:q118",
+    "contentSha256": "77e7d26321c9b3dbffd688d0ffb91f47d9fe4cde80a1d500463ae04908ac3fd2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Characteristic anther and filament arrangements distinguish plant families."
+  },
+  {
+    "id": "2020/june/shift-1:q119",
+    "contentSha256": "61a41c495d67ddf26fce06bd8d265be9018d849f9ea30f9aa3a2ed7da62500d5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Temporal openings distinguish classical reptilian skull morphotypes."
+  },
+  {
+    "id": "2020/june/shift-1:q120",
+    "contentSha256": "47a95687bac4c6118dc793accb4f4aae6e1e8a45f9896e79a3b8d959458d6cb8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Distinctive larval stages identify major invertebrate groups."
+  },
+  {
+    "id": "2020/june/shift-1:q121",
+    "contentSha256": "cb109b3247fed90d4f30a714464841618c12e98bea5ff00384b804b46c4ba50d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Apomixis types differ in the source of clonal embryos."
+  },
+  {
+    "id": "2020/june/shift-1:q122",
+    "contentSha256": "fcc5e88dc155e6b13b8b13be87d701105d5595f7db14bd6e8cf81dda9a0c255c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Food-web linkage density counts trophic links per species."
+  },
+  {
+    "id": "2020/june/shift-1:q123",
+    "contentSha256": "3f54ec8b8bd6fa5bee5de98febaa8bfea6026cabcb3303a66b6f14df5587ad69",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-e",
+      "subsectionId": "u10-e-01"
+    },
+    "related": [],
+    "topicRationale": "Latitude and ozone concentrations identify Antarctic ozone depletion."
+  },
+  {
+    "id": "2020/june/shift-1:q124",
+    "contentSha256": "d3c3773beff450fe78ba9a1c5831ab655c5ce206334183ef119df05fbdf4b7b7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Population overshoot can be followed by crash and depressed abundance."
+  },
+  {
+    "id": "2020/june/shift-1:q125",
+    "contentSha256": "7dba8ec408892451b7831f1f805616c0672d1ae5b5c33444b065345c48d6a14f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Relative abundance of life forms reflects climatic stresses."
+  },
+  {
+    "id": "2020/june/shift-1:q126",
+    "contentSha256": "32587aa581150194ef7eb34eb0c125f34329a2bdeed2dd2ccc5337a9219ae100",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Population dynamics and survivorship distinguish idealized life histories."
+  },
+  {
+    "id": "2020/june/shift-1:q127",
+    "contentSha256": "a4448731d1b2a8ba63d28b8dc8f69aabc0044556d1a9b1d4e51dd896f97b8b86",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Annual temperature and rainfall patterns distinguish climatic biomes."
+  },
+  {
+    "id": "2020/june/shift-1:q129",
+    "contentSha256": "6c2a3049960546091afee417060dd3261e17654aa5797e7bfda266b1cf46b626",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes historical evolutionary ideas by proponents and claims."
+  },
+  {
+    "id": "2020/june/shift-1:q130",
+    "contentSha256": "84f7f068f80a4435ba65f9fc042fcbef6790f090fe3c8534112180899d5c83cb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "A recessive phenotype predicts other genotype frequencies under equilibrium."
+  },
+  {
+    "id": "2020/june/shift-1:q131",
+    "contentSha256": "531037c8695d01bddac02b5caa5d9765ff08e97d3a846f8720ba511fa0cf2379",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-01"
+    },
+    "related": [],
+    "topicRationale": "Miller–Urey experiments model an early water cycle in prebiotic chemistry."
+  },
+  {
+    "id": "2020/june/shift-1:q132",
+    "contentSha256": "c12f362be7d1a0115827b797dce5f84f8198501085e84ff5beb70212c2b9ebfe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-01"
+    },
+    "related": [],
+    "topicRationale": "Organellar genes and introns provide evidence in genome evolution models."
+  },
+  {
+    "id": "2020/june/shift-1:q133",
+    "contentSha256": "d6bd98586fe3f9745c326e77d8cc41efd917da9e11385627f8341e487e585197",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Competitive exclusion and coexistence produce contrasting growth patterns."
+  },
+  {
+    "id": "2020/june/shift-1:q134",
+    "contentSha256": "6c628057a84d39e9583b3f551381c7c4f65d38283f35fc194361639a1325cdf4",
+    "status": "withheld"
+  },
+  {
+    "id": "2020/june/shift-1:q136",
+    "contentSha256": "daf520eb9baff69f20d6006c8d20a6f8bfef4690186996789cb88e38a55f51ca",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-d",
+      "subsectionId": "u14-d-01"
+    },
+    "related": [],
+    "topicRationale": "Observed count rate equals decay rate multiplied by efficiency."
+  },
+  {
+    "id": "2020/june/shift-1:q137",
+    "contentSha256": "50c68c321dd0d665c717eda62e81acdcdd34c19584a1822204cebf695a4de978",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Inbreeding, environment and additive effects influence quantitative traits differently."
+  },
+  {
+    "id": "2020/june/shift-1:q138",
+    "contentSha256": "2fb0c559d1156d892abe0f7c01e47768448dd84c0d384dad72376d34c057ff80",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes cisgenics, targeting, synteny and linkage disequilibrium."
+  },
+  {
+    "id": "2020/june/shift-1:q139",
+    "contentSha256": "a6b41d865a35920a987009b3105311a9e6a5f60f8a9c94eb35cf8816cf5688f6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Uses scatter gating and fluorescence quadrants to distinguish lymphocytes."
+  },
+  {
+    "id": "2020/june/shift-1:q140",
+    "contentSha256": "1ff347944f9f6d36d0e8c09528e20b5ef3d3c4289e86df3b47a12ad070be9bb9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-02"
+    },
+    "related": [],
+    "topicRationale": "Nuclease protection maps boundaries without measuring full transcript length."
+  },
+  {
+    "id": "2020/june/shift-1:q141",
+    "contentSha256": "6884fbe40981e168aa1a0f8a79adfd76a744bd05698e5da7420673ef90e0a550",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Restriction cut geometry determines compatible insert and vector ends."
+  },
+  {
+    "id": "2020/june/shift-1:q142",
+    "contentSha256": "d69e0ba0c662f9bafb9707f8714dc957c456785f218f409dc199e5c5da7c879d",
+    "status": "withheld"
+  },
+  {
+    "id": "2020/june/shift-1:q143",
+    "contentSha256": "027813480b187c93e553766fb21864c5ba2b6c8f988780e2446221f9643cbd70",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Fragment lengths from paired restriction digests reveal plasmid site order."
+  },
+  {
+    "id": "2020/june/shift-1:q144",
+    "contentSha256": "8c9c0db5c6a432b4f78d1fc5f83c091f7f05ac89bf814a685b9e7897d39164df",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Spin coupling gives characteristic NMR multiplets and intensity ratios."
+  },
+  {
+    "id": "2020/june/shift-1:q145",
+    "contentSha256": "bceb6e723db4bd9cac35435f20d8957fab680ff8d444d0c4e31e5afde0d83513",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Standard deviation and survey methods have distinct statistical roles."
+  },
+  {
+    "id": "2020/june/shift-2:q21",
+    "contentSha256": "9db8385bf6b75bb120d0c85db549b4c1cf4e3c47be6b04512e192afeba642c39",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "A Dixon plot graphs reciprocal rate against inhibitor concentration."
+  },
+  {
+    "id": "2020/june/shift-2:q22",
+    "contentSha256": "6c19861f642084d8b869b7d489d8176b7cba2100367a5e7c8fba96cbcb6dda1e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-02"
+    },
+    "related": [],
+    "topicRationale": "The erythrocyte bisphosphoglycerate shunt bypasses ATP production."
+  },
+  {
+    "id": "2020/june/shift-2:q23",
+    "contentSha256": "db1888f6c7fab24b1786b22c2691174585c07b6c1dd6d8a0cd2ac7af9a413387",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "The proline ring restricts backbone phi-angle conformations."
+  },
+  {
+    "id": "2020/june/shift-2:q24",
+    "contentSha256": "2fde8436fa29c4c5758bda488bddabe570c5b6b2914942a9c2e5558619ccbb3c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-03"
+    },
+    "related": [],
+    "topicRationale": "Foundational studies distinguish helices, globular folds and sequence-driven folding."
+  },
+  {
+    "id": "2020/june/shift-2:q25",
+    "contentSha256": "ad6ab7778384d2a70d807f83c0e3960e8ad0407b96e51e4f520bc42dab8b99ea",
+    "status": "unverified"
+  },
+  {
+    "id": "2020/june/shift-2:q26",
+    "contentSha256": "bc42466ea7fd116dd43cc08aabcb7a38ef438370b23d828c6d7730b4dcff3ef1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-03"
+    },
+    "related": [],
+    "topicRationale": "DNA reassociation kinetics distinguish abundance fractions and Cot scaling."
+  },
+  {
+    "id": "2020/june/shift-2:q27",
+    "contentSha256": "68a73848ebd4617e1970b73b91ca7e6a3ddf7f861a88b60c441803bb0cbfb9e1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-02"
+    },
+    "related": [],
+    "topicRationale": "Glycerophospholipids differ in their head-group alcohols."
+  },
+  {
+    "id": "2020/june/shift-2:q28",
+    "contentSha256": "034d1e523488c3690577e3864958a0abc802143856283c0f0d81bdf0bc0e532f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Many lysosomal hydrolases use a carbohydrate-based targeting tag."
+  },
+  {
+    "id": "2020/june/shift-2:q29",
+    "contentSha256": "8dc98cdd875f0e8b002e78a949edbe6e6920132aedc22155ba078a22786efd35",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Trypanosome trans-splicing yields a branched Y-shaped intermediate."
+  },
+  {
+    "id": "2020/june/shift-2:q30",
+    "contentSha256": "8eeea02afe5c1db681eb8ec49df26952978b1e09d01c6a7ce2d505d6b882218f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Sigma factor enables bacterial RNA polymerase promoter recognition."
+  },
+  {
+    "id": "2020/june/shift-2:q31",
+    "contentSha256": "e30cda3ee6d706d566bc96e3aeb2de925c5c0d20ec26beba5aa1a87abe657e57",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Macrolides act at the large bacterial ribosomal subunit."
+  },
+  {
+    "id": "2020/june/shift-2:q32",
+    "contentSha256": "83bc2520cd3bc806aa658aaa87784be64a545dea0f2fe69b38a0b74f134b148f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Lac operon induction requires lactose and glucose repression relief."
+  },
+  {
+    "id": "2020/june/shift-2:q33",
+    "contentSha256": "371ab3d7296990ebcbf1e0a049453c52009203873d055b833d210f6e0d0b459b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Surrogate light chain pairs with heavy chain in the pre-B-cell receptor."
+  },
+  {
+    "id": "2020/june/shift-2:q34",
+    "contentSha256": "31659c2270cc34a11cb5e1bd2cd5031a850f88c69be908fb17814fb2d73bd63d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Type I interferon, NK cells and adaptive cytotoxic lymphocytes peak in sequence."
+  },
+  {
+    "id": "2020/june/shift-2:q35",
+    "contentSha256": "edac98f99848a4b62724f66c3b22e0345a7f9810ca37eb3a80b19733a4336406",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Dendritic cells initiate adaptive responses by priming lymphocytes."
+  },
+  {
+    "id": "2020/june/shift-2:q36",
+    "contentSha256": "dfb94fd1a0b4ed26ba163d7c6e919520a253a0b12fd11aded993e7318465bacb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Bradykinin is a mediator of inflammatory pain."
+  },
+  {
+    "id": "2020/june/shift-2:q37",
+    "contentSha256": "de3e6da25201e078e712015df278b518e779fbcc41e07dda855d37d5413fe000",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "HOXD disruption alters digit patterning and separation."
+  },
+  {
+    "id": "2020/june/shift-2:q38",
+    "contentSha256": "aa35a0a99287f727c3f5e1136cab379760a2d9101b33c9bb7238ff630586a030",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Angiosperm double fertilization fuses sperm with egg and central cell."
+  },
+  {
+    "id": "2020/june/shift-2:q39",
+    "contentSha256": "154eca3c1425b8a6593cc259687c176957df9d052cac79e0162c253704acf8e8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Dorsal beta-catenin helps establish the Nieuwkoop center."
+  },
+  {
+    "id": "2020/june/shift-2:q40",
+    "contentSha256": "ba63d9b3a7aea1228cb5d395879e6a9df9cdbf86f85ec11bc443b8d8918ce0c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Duration and concentration of limb Shh contribute to digit specification."
+  }
+]
