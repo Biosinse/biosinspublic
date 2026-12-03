@@ -1,0 +1,588 @@
+[
+  {
+    "id": "2017/june/set-a:q120",
+    "contentSha256": "fb10e9aea75f10aaaa9451a306a532e6c9cd8b6d5a5297a68bf156c8c5b272ce",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Jawless hagfishes and lampreys are included with vertebrates in modern phylogenetic classification despite differences in vertebral structures."
+  },
+  {
+    "id": "2017/june/set-a:q121",
+    "contentSha256": "dfd858cc1b3b2c9a7a386451bd496ceca0137ca8b26cf3342b7d2d882fa458fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-c",
+      "subsectionId": "u09-c-01"
+    },
+    "related": [],
+    "topicRationale": "Comparing the three domains highlights differences in initiator amino acids, chromatin proteins and occurrence of introns."
+  },
+  {
+    "id": "2017/june/set-a:q122",
+    "contentSha256": "a74ccd7f79fcab9514a310c2cda007f4254125e29ef0a34ab9cc5b434f24c53b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "Matching a disease to its causal organism tests recognition of etiologic categories, not transmission or manipulation."
+  },
+  {
+    "id": "2017/june/set-a:q123",
+    "contentSha256": "4b4d1a06af56c49c51159c138adaa8c86b71f64244d7b358642c40278dafcb95",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "The historical conservation item matches named taxa with the categories used in the exam's official 2017 key."
+  },
+  {
+    "id": "2017/june/set-a:q124",
+    "contentSha256": "1cb2bcd9011563981cf505c4ae2ac8b15dcbf9116085c4e712cff70fd01f5f6a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Archegonia, the megaspore lineage and pollen are associated with the gametophyte phase rather than sporophyte floral or vegetative structures."
+  },
+  {
+    "id": "2017/june/set-a:q125",
+    "contentSha256": "e749e84f57ed4de2f2f0b32eab95ffdcd49a8225f6da22f2c036a6c7a9d3e533",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "In a discrete-generation model, the initial population is multiplied by the net reproduction rate once per generation."
+  },
+  {
+    "id": "2017/june/set-a:q126",
+    "contentSha256": "3d237c224f911e7d9c71a401fbce3ec70a7ee27033cf7030283a3ce0081bb5d5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Growth direction at a given density pair is established by which side of each zero-growth isocline the point occupies."
+  },
+  {
+    "id": "2017/june/set-a:q127",
+    "contentSha256": "c8a5dbb598ed748057618bacfe9dae3e818371a8839c681d845d967d1b6a28ad",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Ecological consumption efficiency contrasts the relatively large share of marine primary production grazed with smaller shares in many terrestrial systems."
+  },
+  {
+    "id": "2017/june/set-a:q128",
+    "contentSha256": "aa2e37b83b769e3fd2a58c106c4de2d22512a9f757502b659b5f99306e2364a7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Keystone, indicator, umbrella and flagship describe different ecological or conservation functions, not different taxonomic ranks."
+  },
+  {
+    "id": "2017/june/set-a:q129",
+    "contentSha256": "a65ce22cba3d9eccad33e67b285f73506836a9d06e90dc2a41390a109cf54a29",
+    "status": "unverified"
+  },
+  {
+    "id": "2017/june/set-a:q130",
+    "contentSha256": "b4e41fd5ed8453d116ff71d6f600071e84418d5f6b5a9252f711b8f79939969a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Floral syndromes can combine traits compatible with multiple pollinator groups, including both nocturnal bats and diurnal birds."
+  },
+  {
+    "id": "2017/june/set-a:q131",
+    "contentSha256": "36006ae1f499f63f3ddde53744d2985221aad1310ecc7787828546679ef7a4e5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "An ultimate hypothesis explains behavior by its evolutionary history or fitness function, rather than immediate mechanisms."
+  },
+  {
+    "id": "2017/june/set-a:q132",
+    "contentSha256": "919e4a81e8d6f36e77161c1435122af8c11b2c35335e35594e066fc345b323d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Match historical evolutionary proposals by the roles they assign to variation, inheritance and selection."
+  },
+  {
+    "id": "2017/june/set-a:q133",
+    "contentSha256": "7b5be8fb7cfb4a26e60a7db03d37e05ebe4cf2fd25bb77adb5da090e295b613e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "The diagrams distinguish shared derived characters, independent character origins and uniquely derived terminal characters."
+  },
+  {
+    "id": "2017/june/set-a:q134",
+    "contentSha256": "5bb79583394e0e746f76dea276d997c825347e2b12603c06a2bf1df10867622d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-02"
+    },
+    "related": [],
+    "topicRationale": "Light intensity influences circadian entrainment, and even dim light can have effects compared with darkness."
+  },
+  {
+    "id": "2017/june/set-a:q135",
+    "contentSha256": "573f903ba16d7e036dacdb0243b8cd9735dc50c4928595fe70ae3bdeb0fa7fa1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-01"
+    },
+    "related": [],
+    "topicRationale": "Mitochondrial endosymbiosis preceded primary plastid establishment in the lineages described; later plastid transfers can be secondary."
+  },
+  {
+    "id": "2017/june/set-a:q136",
+    "contentSha256": "99a3f6f26867f41c9dac69516dc415c26676b3f1f719fe83c0b33f257fa4a67e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "The temporal song-rate pattern is consistent with both mate attraction and territorial functions, though the plot alone does not prove causation."
+  },
+  {
+    "id": "2017/june/set-a:q137",
+    "contentSha256": "776c0c34e97e4f6a5e7b61e139ba1380376a1ee41fe74aab2f7d287bbffe5815",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Affinity tags are paired with their specific ligands, which distinguish them from size-based or charge-based purification handles."
+  },
+  {
+    "id": "2017/june/set-a:q139",
+    "contentSha256": "9473dc8515569ef1b9c2632204e982cf83e6c4886af3c5dfb8146ccbf12fbd54",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Differences between independent insertions can result from gene copy number or chromosomal position, without implying direct marker effects."
+  },
+  {
+    "id": "2017/june/set-a:q140",
+    "contentSha256": "f50d0cbbf16af0e869f7f65489285fb83f75466d21caf53cde42aca027206f64",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "A hybrid with codominant markers displays the combined band patterns of the intended parental lines."
+  },
+  {
+    "id": "2017/june/set-a:q141",
+    "contentSha256": "7da3b3cb0b45f352105aa38267038304dfed97c79a9e621554942a5cc519c067",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Characteristic sequential nuclear Overhauser contacts inform the peptide's backbone conformation."
+  },
+  {
+    "id": "2017/june/set-a:q142",
+    "contentSha256": "22a5c8bacaba88994a6176947d2559ffdea35a183a8b444ba2001b4cc0023ad4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Statistical methods and parameters must be chosen for the question being asked, from measuring dispersion to comparing groups."
+  },
+  {
+    "id": "2017/june/set-a:q143",
+    "contentSha256": "9f25f6bfdaff8d8335f161083195fa02a7c51b6a90b8bfd6ce12babc2a0a4af1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Compatible cohesive ends need not come from the same enzyme, and blunt ends are compatible independently of their original sequences."
+  },
+  {
+    "id": "2017/june/set-a:q144",
+    "contentSha256": "46df7e12511f96fa7928e2fa46d69f0c3a54ab2f9b24d1568adfd65a635213e4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "A mobility shift identifies DNA association, and a supershift in a mixed-protein lane supports formation of a larger complex."
+  },
+  {
+    "id": "2017/june/set-a:q145",
+    "contentSha256": "bffa6b9cf034966dcd6fec8577b7d8d60e68b5c73c9b42219340244e939272e9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Mirror and inversion operations transform a chiral molecule into its opposite enantiomer rather than reproducing the same protein."
+  },
+  {
+    "id": "2016/december/set-a:q21",
+    "contentSha256": "b5705788e93515cb64217ec7f9b0fe78e8bac79f2b0b9776902c33ed767619f8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-01"
+    },
+    "related": [],
+    "topicRationale": "Read the two pKa values flanking the net-neutral form in the ionization diagram and average them to get the isoelectric point."
+  },
+  {
+    "id": "2016/december/set-a:q22",
+    "contentSha256": "e3b2b4a947a046045b5b79e10cd2a548f28b1981b3b24445791df1c5fc5a2459",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Residue backbone angles can support recognition of conformations such as turns without revealing the primary sequence."
+  },
+  {
+    "id": "2016/december/set-a:q23",
+    "contentSha256": "88328a4393a0c4f3d67093b75f06aac974839a3d2b72037ca16b703f3785c9b6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-d",
+      "subsectionId": "u01-d-02"
+    },
+    "related": [],
+    "topicRationale": "Standard free energy becomes more negative as the equilibrium constant increases because of the negative logarithmic relationship."
+  },
+  {
+    "id": "2016/december/set-a:q24",
+    "contentSha256": "6562a155a30e6dcbb6dd98d403a5f37f3fb973fd0627885e8a28be370768e1c0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-02"
+    },
+    "related": [],
+    "topicRationale": "Oxygen consumption during recovery supplies ATP for processes such as gluconeogenesis and replenishment of depleted stores."
+  },
+  {
+    "id": "2016/december/set-a:q25",
+    "contentSha256": "94c4432f9916801fc93ad408d65539a586519185a04185b785976544cf0871c3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-04"
+    },
+    "related": [],
+    "topicRationale": "Flippases catalyze movement of particular membrane lipids between leaflets, helping maintain asymmetry."
+  },
+  {
+    "id": "2016/december/set-a:q26",
+    "contentSha256": "7ae93f97b80471ab51f4cd298067e666e839d729bdd8090b5e6f83a0142cfd0b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Mitotic CDK activity reflects removal of inhibitory phosphate in addition to association with cyclin."
+  },
+  {
+    "id": "2016/december/set-a:q27",
+    "contentSha256": "b1b986f7efa604626fca2f2aa8f883a0bd5711cf8722153048f3c6741b523e90",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Longer saturated acyl chains increase transition temperature, while cis unsaturation reduces packing and lowers it."
+  },
+  {
+    "id": "2016/december/set-a:q28",
+    "contentSha256": "1dbd7f49363b0107c4303bf40e19c85a1edb056868fe83c4b3943ab961207925",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "Vesicles transport material from ER to Golgi without the cargo itself traversing a bilayer during that transfer."
+  },
+  {
+    "id": "2016/december/set-a:q29",
+    "contentSha256": "5fbc31b6cc9c980dfaf9eeff2cb18e9fe1e8f5fe2612bcf3dc45b39ef4acf246",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "RNA polymerase III transcribes tRNA and 5S rRNA, unlike most protein-coding transcripts made by polymerase II."
+  },
+  {
+    "id": "2016/december/set-a:q30",
+    "contentSha256": "c37ba62ea3e5eb957a9091b7e73c2abbbd174e1ea643316c37679b76d849cf2d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Classical guide-RNA-dependent editing refers to uridine insertion and deletion in kinetoplast transcripts."
+  },
+  {
+    "id": "2016/december/set-a:q31",
+    "contentSha256": "1f630573ee3d4749d4e987b7884489dec37846bd51a49d57abf03957b92d9f0f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Telomerase copies an internal RNA template into DNA at chromosome termini."
+  },
+  {
+    "id": "2016/december/set-a:q32",
+    "contentSha256": "e0bc34bebe41639d3ad3978cf1ba79bfc2633ae30f3c799f33dd0249c55c2412",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-01"
+    },
+    "related": [],
+    "topicRationale": "Closing a relaxed double helix without introducing writhe preserves the ten complete turns as the linking number."
+  },
+  {
+    "id": "2016/december/set-a:q33",
+    "contentSha256": "3341d067d14b10cfc0721e9bc57d22ecd79e4f08af7fd711ba84e9796137f00e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Activin signaling through receptor-activated Smads recruits co-Smad4 for nuclear transcriptional regulation."
+  },
+  {
+    "id": "2016/december/set-a:q34",
+    "contentSha256": "af07fc99870f46ad30f089f88aea983e963c6c4347c80abdff4919f4f5b5f359",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "A broadly useful secondary antibody recognizes the immunoglobulin class of the primary antibody rather than its individual antigen-binding site."
+  },
+  {
+    "id": "2016/december/set-a:q35",
+    "contentSha256": "422d389f8c7d0356181b0f9ed89d29d085c22bd50ba9527452b23a60efb30847",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Increased DNA repair is distinct from activating oncogenes or disabling mechanisms that restrain tumor formation."
+  },
+  {
+    "id": "2016/december/set-a:q36",
+    "contentSha256": "5763b4b71c1707b67e58a14ebd147a1d04565f967b83297a8ab4be18b40e9f94",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-b",
+      "subsectionId": "u13-b-01"
+    },
+    "related": [],
+    "topicRationale": "The question tests recognition of the foodborne intoxication category, without production or exposure methods."
+  },
+  {
+    "id": "2016/december/set-a:q37",
+    "contentSha256": "f4771114b41024a57124ac1763898f4a30561a476dab11c70ecb62808ee70447",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Most angiosperms develop the embryo sac from a single functional megaspore rather than all four meiotic products."
+  },
+  {
+    "id": "2016/december/set-a:q38",
+    "contentSha256": "6246b0ff9eff66d5a0b8c4d0d1334f912b8bf3986172fac5992299a4d1dd0b9c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Localized maternal RNAs and proteins act as cytoplasmic determinants of early developmental fate."
+  },
+  {
+    "id": "2016/december/set-a:q39",
+    "contentSha256": "5d7a6287e6371f650b324c80d26023a8d28389c465d6939d4bdca012e8325213",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Competence is the ability of a recipient tissue to respond to a particular inductive signal."
+  },
+  {
+    "id": "2016/december/set-a:q40",
+    "contentSha256": "0908ec1e53efb2bf5b0d8f3bd6adc0dfc3271cb8b5d85e33d8719b18f72dc598",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Limb development depends on patterning signals and programmed tissue remodeling, not the listed androgen metabolite."
+  },
+  {
+    "id": "2016/december/set-a:q41",
+    "contentSha256": "048599e2875f6df2841a52f3023395a35a6cfb1e227d0912d0864f4c9f4e401e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Symplastic movement passes between cell cytoplasms through plasmodesmata rather than following the extracellular wall space."
+  },
+  {
+    "id": "2016/december/set-a:q42",
+    "contentSha256": "e44293c652d01132f5aec0017030d1478a0f68acdf4caf46cf137214e6d79d7f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "DCMU interrupts electron transport downstream of photosystem II and before photosystem I."
+  },
+  {
+    "id": "2016/december/set-a:q43",
+    "contentSha256": "dd81dadde561c2c18114577a7030393c13d536b73eb41b38c140f40fb5ec0050",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Lignin is a phenylpropanoid-derived structural polymer rather than an alkaloid class."
+  },
+  {
+    "id": "2016/december/set-a:q44",
+    "contentSha256": "2f22bce142ea86fa2778e4033c242a8770b42cb1ca929f81d6e3ade7a1e555c3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Strigolactones participate in root communication with arbuscular mycorrhizal fungi before symbiotic establishment."
+  },
+  {
+    "id": "2016/december/set-a:q45",
+    "contentSha256": "c4f48b9fd8b742163ad3e1ad89f5669601779e3053802c1370124388d666fb43",
+    "status": "unverified"
+  }
+]

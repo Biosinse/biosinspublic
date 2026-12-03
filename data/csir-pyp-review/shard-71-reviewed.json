@@ -1,0 +1,511 @@
+[
+  {
+    "id": "2012/june/set-a:q96",
+    "contentSha256": "2c53de5139ca08950353310ea48a914649d7ea652ac1a66d84835784c11347c9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Primary and lateral meristems account for branching and secondary growth."
+  },
+  {
+    "id": "2012/june/set-a:q97",
+    "contentSha256": "1460e1cd0e8590f4f604bfb9485e29879a3694bb8a06d3d7254a2e5ad6b8027d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Even yolk distribution permits cleavage through the entire egg."
+  },
+  {
+    "id": "2012/june/set-a:q98",
+    "contentSha256": "ab96f967faca1c71ff119c5f836ab6bbf7e8f3b5c1c3363eab48afe75fcb9685",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Specification is reflected by autonomous differentiation in a neutral environment."
+  },
+  {
+    "id": "2012/june/set-a:q99",
+    "contentSha256": "18e6191fe8713eeda51c435915a7ba31c572347dbf06bdd9d77dd2acbd38d75a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "The apical ectodermal ridge maintains distal growth while mesenchyme supplies limb identity."
+  },
+  {
+    "id": "2012/june/set-a:q100",
+    "contentSha256": "bff4de9ab2d89913fb7a45ccf387c6c5b6334ac819f60b156e74b68060ad6405",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q101",
+    "contentSha256": "2d8fe0c90e585cdbfdc178d3b4c3b19e1bd7671010a0b9a391d4f216547b1904",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Chlorophyll is excited when absorbed photon energy matches an accessible transition."
+  },
+  {
+    "id": "2012/june/set-a:q102",
+    "contentSha256": "77c0c0644b0fe8df23b16fca204facdc341f34a47be0fb02f9c1e952347c86e3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Abscisic acid regulates maturation, senescence and antagonism of gibberellin responses."
+  },
+  {
+    "id": "2012/june/set-a:q103",
+    "contentSha256": "4275612e4c686b96dc586e4e48567db5fecfbf7cdb845692aaf3ba08e685ba71",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Red light converts phytochrome toward its far-red-absorbing active state."
+  },
+  {
+    "id": "2012/june/set-a:q104",
+    "contentSha256": "2476758fc0dbdd63821af0c9b93f54f739326654b4f48b3037d722983d4cecb4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Freezing, salt and drought can all impose cellular dehydration."
+  },
+  {
+    "id": "2012/june/set-a:q105",
+    "contentSha256": "2dab9cd23f7ca65bc0c723df2cb9bae9eacc19845771b37119df4113fbdb63ec",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Two enzymes contribute distinct steps in plant phenolic biosynthesis."
+  },
+  {
+    "id": "2012/june/set-a:q106",
+    "contentSha256": "c3d39df8b329a1c1fabd575bcdcdd683901266e033c2f0c18491a450de4711e8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-01"
+    },
+    "related": [],
+    "topicRationale": "The basolateral sodium pump maintains the gradient needed for intestinal glucose uptake."
+  },
+  {
+    "id": "2012/june/set-a:q107",
+    "contentSha256": "afb293c73362451507834c580d1e25f7b68339dbb0e3da2a0947e2d8752d7408",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Deflection toward taller stereocilia opens mechanosensitive channels and depolarizes hair cells."
+  },
+  {
+    "id": "2012/june/set-a:q108",
+    "contentSha256": "4ceeed481e0abaeb38bc507bc4ce12f4f301aeaa00a11fcda3c45fc3ba35831b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "A gonadotropin response to administered GnRH indicates pituitary responsiveness before puberty."
+  },
+  {
+    "id": "2012/june/set-a:q109",
+    "contentSha256": "51aa50181a6a318a25b001ef2e4344c8365b25ae49aac217edef578551fe3191",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Retinoid conversion is necessary for the chromophore used in dim-light vision."
+  },
+  {
+    "id": "2012/june/set-a:q110",
+    "contentSha256": "b58f89c782501935767418b73dd8b69ac922a11ed14fe4173861b53c959b501b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Thyroid-stimulating antibodies can activate the thyroid receptor independently of pituitary feedback."
+  },
+  {
+    "id": "2012/june/set-a:q111",
+    "contentSha256": "ff322e459362c4b2799ce9173b4d026a645f99eddce6e28e2fe67baa6cc228f9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-03"
+    },
+    "related": [],
+    "topicRationale": "Water channels vary in substrate specificity and some pass small neutral solutes."
+  },
+  {
+    "id": "2012/june/set-a:q112",
+    "contentSha256": "f5eda6d558f2b82aeb98b6228592baeffcfa1e27fe518da5e3110a2e583bc16f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "Two functional loci are required for purple pigment, giving a nine-to-seven segregation ratio."
+  },
+  {
+    "id": "2012/june/set-a:q113",
+    "contentSha256": "90a2a4c25822a62b6564a0216aa71a610e9f0e3cfbeb916d65d4bb775c679863",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Nondisjunction of one sister chromatid pair during meiosis II leaves two normal products."
+  },
+  {
+    "id": "2012/june/set-a:q114",
+    "contentSha256": "acc9deee8add8192e67edcf260b3fc0cb2ae8d97df3245072e977afc0adbc181",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Growth rescue by successive intermediates reveals pathway order."
+  },
+  {
+    "id": "2012/june/set-a:q115",
+    "contentSha256": "85445101a014666af5de23d27a798ddfbcc5c958efa8dce01f7ee1d0fb4afe42",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q116",
+    "contentSha256": "58368816d92eb3da7072f3bff82027d7fb0bc3aba9cdac6de259b605cb3632c8",
+    "status": "withheld"
+  },
+  {
+    "id": "2012/june/set-a:q117",
+    "contentSha256": "ba348d923a4130b1f65f91b1e2bb37a55d8f1b97855ad5a2070185b9819c9d37",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Mutants that fail to complement form one functional group distinct from the complementing line."
+  },
+  {
+    "id": "2012/june/set-a:q118",
+    "contentSha256": "cce9ddd33458107ea65385089c5ae61815dfa527cffd9e15b43fbbb5b691b5ad",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Extreme decline, small range and high estimated extinction risk identify a conservation risk category."
+  },
+  {
+    "id": "2012/june/set-a:q119",
+    "contentSha256": "7fe0398de33448fc5033dfb7fc4e4f1930fdde91cb8930013d3aa3077ccfd2d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Historical climate shifts provide a biogeographic explanation for the vegetation disjunction."
+  },
+  {
+    "id": "2012/june/set-a:q120",
+    "contentSha256": "8c11dcee4dfa66940ce5f4727fc4a01f97538318124b4fbfcee77a56645fef6e",
+    "status": "withheld"
+  },
+  {
+    "id": "2012/june/set-a:q121",
+    "contentSha256": "fbba2a1e7d61ac403a33a5bf6afd1a346c8b073fa0afca1107f3539e165db34f",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q122",
+    "contentSha256": "6997b55ed87bea8f9bf05fbc6fc95175e891f316a0e81cdb7c6f231d991c82bf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Limbless lineages occur independently within amphibians and reptiles."
+  },
+  {
+    "id": "2012/june/set-a:q123",
+    "contentSha256": "9923e9b0ea815bdab309f50b9ead62df4047a9cdf0fcf39367450ab8144e02f1",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q124",
+    "contentSha256": "f29ad9ace4e4be105831f92d3c20cd147ee4ba895b61fc5e0e2302518db9a1f2",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q125",
+    "contentSha256": "9067017be41fd4bc247902f3ece610928398e08904fdfd854a4a5bd3c157f6ba",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Evenness reaches one when all observed species are equally abundant."
+  },
+  {
+    "id": "2012/june/set-a:q126",
+    "contentSha256": "e8a249997bba385ccc3d02717c6e5c442afa8a596236b1194fdfe600605e450e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Climatic combinations distinguish major terrestrial biomes."
+  },
+  {
+    "id": "2012/june/set-a:q127",
+    "contentSha256": "2d6754b977bcc43ed2ab925f912e2de51e556b8110c15c6a0fd6d70a97cc44b6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "A normalized near-infrared and visible reflectance contrast estimates vegetation cover."
+  },
+  {
+    "id": "2012/june/set-a:q128",
+    "contentSha256": "593806e712b1099e01ab6f2183b55623206adb74e815e774dd963be10ebb11f0",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q129",
+    "contentSha256": "bb99d114667f5fb3b42c1f46c88e23205716193982fef1fd005ea04815819daa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "A coefficient below one means a competitor has less per capita effect than a conspecific."
+  },
+  {
+    "id": "2012/june/set-a:q130",
+    "contentSha256": "3d936234a50acc6c342f0c0e502518b5f92732adc1e509793725f7cc1e3573a0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "The test distinguishes an environment-specific mutational bias from selection on preexisting variants."
+  },
+  {
+    "id": "2012/june/set-a:q131",
+    "contentSha256": "1830dcc6fcfebce8338068c9d6ecbd6a8e69b5b4f526c9a2b61fe524cae33c5f",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q132",
+    "contentSha256": "2b4c20f572babcf4da010216ed5b0cd9fb592638de580c6986f4dcc0db6deea9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "A severe demographic bottleneck permits drift to remove genetic diversity."
+  },
+  {
+    "id": "2012/june/set-a:q133",
+    "contentSha256": "5043fd88de11e2267322f28bb40a8ca2af6fd03fd53d6b84a69d2528fc376260",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "The sum of squared allele frequencies is minimized when alleles are equally frequent."
+  },
+  {
+    "id": "2012/june/set-a:q134",
+    "contentSha256": "2b1e1c99b87d42dcbd3446716ea85aae5670a025cd764c0d390716887fc135ac",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Sequences under weak functional constraint can accumulate more divergence than coding sequences."
+  },
+  {
+    "id": "2012/june/set-a:q135",
+    "contentSha256": "6b7780bbd60cd2bb41e169fb2c3417165785dfb99242cb10bfccaa2827f64a06",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q136",
+    "contentSha256": "d66be5efe92d384b2497f5aa668eb599aa759d87d82939461111b6e0687f6dcb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Tests explanations for absent bound-label signal in a competitive assay."
+  },
+  {
+    "id": "2012/june/set-a:q137",
+    "contentSha256": "5e2540d163845cfdb8307c131d36ab70093ee5e27e5dcf4f05cf5ea515c5d023",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q138",
+    "contentSha256": "f39637016614efe5798ea09bb80e4f38a4c215b16636cecc700247403a2f62df",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Silencing can account for reduced expression in some otherwise comparable plant lines."
+  },
+  {
+    "id": "2012/june/set-a:q139",
+    "contentSha256": "36cc86abefc3132113262888bc614cd7b372221d8833a0ed5a0732b62fd6b099",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "Inherited MHC differences can account for recognition of different processed peptides."
+  },
+  {
+    "id": "2012/june/set-a:q140",
+    "contentSha256": "759f481b475c1de57a74cfdbe33fcbd5310ffa89c4a8da5de9f05c6f64ac9f94",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q141",
+    "contentSha256": "737a6d287229932e0ff325257ec8d580f33d31929882cb561a7cdddbf681ee3d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-02"
+    },
+    "related": [],
+    "topicRationale": "Transcript-specific regions are used to reduce cross-hybridization in expression profiling."
+  },
+  {
+    "id": "2012/june/set-a:q142",
+    "contentSha256": "629606e98889e6f992977b86bd9c10b4d8a927d8e7f52fa0497bf9e608016a0b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-d",
+      "subsectionId": "u14-d-01"
+    },
+    "related": [],
+    "topicRationale": "End-labeling efficiency depends on the reaction requirements of the labeling enzyme."
+  },
+  {
+    "id": "2012/june/set-a:q143",
+    "contentSha256": "6bf78641be168b6c259a967d7697ff62f942705b85adc2597c17b24068b9c743",
+    "status": "unverified"
+  },
+  {
+    "id": "2012/june/set-a:q144",
+    "contentSha256": "8584668fdb19eceb58a1b3b8794e19fbd113167d43dde8079c3b553359203c19",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-h",
+      "subsectionId": "u14-h-01"
+    },
+    "related": [],
+    "topicRationale": "Transect density estimates account for differences in detection distance as well as sightings."
+  },
+  {
+    "id": "2012/june/set-a:q145",
+    "contentSha256": "2de30198448cce50848e4bc993dbfd6f38bdeca5e9ca93f7b971089604a244ea",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Protein absorbance is estimated by weighting aromatic chromophore contributions at the specified concentration."
+  }
+]

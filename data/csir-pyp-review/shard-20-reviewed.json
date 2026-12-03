@@ -1,0 +1,527 @@
+[
+  {
+    "id": "2023/december/shift-1:q101",
+    "contentSha256": "94cb94bed98ffd9445d025aba12083c78ab5eeabf3a5def9cc9ccd0dafa50472",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Renal vascular tone reflects local and circulating signals; dopamine and acetylcholine can dilate, while angiotensin II constricts."
+  },
+  {
+    "id": "2023/december/shift-1:q102",
+    "contentSha256": "4c6eead5f3db9486b5d7f673c3914e8ce7d58d7b01ff4c9adcefc12c77487539",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-02"
+    },
+    "related": [],
+    "topicRationale": "ATP and AMP provide opposite signals of energy status at glycolysis control points."
+  },
+  {
+    "id": "2023/december/shift-1:q103",
+    "contentSha256": "0f22670bfe2070d9cdc0cb84b790b390125b7734659445d10c35fc952d1b0774",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-e",
+      "subsectionId": "u10-e-01"
+    },
+    "related": [],
+    "topicRationale": "The FAO forest-area chart distinguishes positive and negative net forest-area changes across continents and decades."
+  },
+  {
+    "id": "2023/december/shift-1:q104",
+    "contentSha256": "48d70aff691a01edbda240b8d968ec31e2e5642125bfb49740eeceb6f27edc68",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-1:q105",
+    "contentSha256": "7fc0482aabb83bdf434f246aa07634e2f3d0184140653fe7042725bc7208ba7e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "The match table associates each phytohormone with a characteristic precursor in its biosynthetic pathway."
+  },
+  {
+    "id": "2023/december/shift-1:q106",
+    "contentSha256": "21d6d95ef16ebbf8a062f23ec7e50b9b4e4f740cc1a21a9790fc2d9984ac50de",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Sensory fiber classes correspond to distinct proprioceptors and to nociceptive or thermosensory modalities."
+  },
+  {
+    "id": "2023/december/shift-1:q107",
+    "contentSha256": "f4e300a49b73b860183189e2d3bbb1e67374c4d357163b39d2df8e4c3df83689",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-02"
+    },
+    "related": [],
+    "topicRationale": "ABO antigens differ in the sugar added to the H precursor, and type O ordinarily lacks transferase activity for the A or B modification."
+  },
+  {
+    "id": "2023/december/shift-1:q108",
+    "contentSha256": "89cb9c504cf0b45cb45c3b63f57afcb7f0434c57e73d28f5725631c2bcb60db5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Hyaluronan is unusual among glycosaminoglycans because it is unsulfated and is not covalently attached to a core protein."
+  },
+  {
+    "id": "2023/december/shift-1:q109",
+    "contentSha256": "6cd860ff294ab7c0a3940ea5a28f63d58523237a557ab326d37d864da0ea927d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Rapid diversification into different ecological niches exemplifies adaptive radiation."
+  },
+  {
+    "id": "2023/december/shift-1:q110",
+    "contentSha256": "0f8402c258472c7d125c0664777ae022bb03478ca851acaf31d20007e13cbb40",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-1:q111",
+    "contentSha256": "7343d8c726d1e584f2fdd71e5bbce015ca1ed091eea737cec3a05316fd46103c",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-1:q112",
+    "contentSha256": "db0adc93c00b32112cc166a7eb7f7124988bb9e1054e345a9435f9b4cbe99a5a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Asymmetric division can partition fate determinants unequally, while surrounding niche cues influence stem-cell maintenance."
+  },
+  {
+    "id": "2023/december/shift-1:q113",
+    "contentSha256": "eb6971111337196b2f17ba03f43d49010c3c503ce3456d632761ae11a4b015cb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "The Sørensen index compares twice the shared species with the sum of both community richness counts; apply that ratio to the original table."
+  },
+  {
+    "id": "2023/december/shift-1:q114",
+    "contentSha256": "779ba0b2f4667e2e330412ced587aae5942c625289089fa1aae9ff0ff92c5a7e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "The table associates historical contributors with the ecosystem concept, trophic dynamics, and quantitative or graphical treatment of ecological energy relationships."
+  },
+  {
+    "id": "2023/december/shift-1:q116",
+    "contentSha256": "6db171c949bd4a0240b9c1e9cd96697fc9ffc519f43c37ca9ef67a298ec98cbb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Resource defense is favored only where the benefits of access exceed energetic and opportunity costs."
+  },
+  {
+    "id": "2023/december/shift-1:q117",
+    "contentSha256": "968853cc1ad469bca0234a386775bc26ab81772631b5a6cc8b26175ae849b8d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Wind pollination and separation of sexes generally incur higher pollen export requirements per successful fertilization."
+  },
+  {
+    "id": "2023/december/shift-1:q118",
+    "contentSha256": "48ccea549999f738e0013869829fa2745ccf63af1c1e7ad4264ea7a479ac3975",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Stabilizing selection typically narrows trait spread, whereas disruptive selection can widen it or favor contrasting phenotypes."
+  },
+  {
+    "id": "2023/december/shift-1:q119",
+    "contentSha256": "ed35114e99b3873dd4c7ed47c4b34d638b3d2f7fa4e14c8d07975029d83e19cf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Photon absorption, nonradiative relaxation and fluorescence are different outcomes of transitions between pigment energy states."
+  },
+  {
+    "id": "2023/december/shift-1:q120",
+    "contentSha256": "8451f2fe6d1b6d2530a1b417619acbf4ba5bb806cbb1ceaf0774f604f02b1a6e",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-1:q121",
+    "contentSha256": "84d3e6efd2ad05316f4e77484553c454c9433b2bfcd026ab7cac2d08e4da2858",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Comparative embryology distinguishes model-organism cleavage, axis signaling and the maternal versus embryonic contribution to early patterning."
+  },
+  {
+    "id": "2023/december/shift-1:q122",
+    "contentSha256": "1bd46aa1ee0f3d338e91f5d9a349db4bb3d8eee9f1ef1326683e391ceba59a1b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "Heart sounds arise from valve closure and rapid blood or ventricular wall movement at characteristic phases."
+  },
+  {
+    "id": "2023/december/shift-1:q123",
+    "contentSha256": "fbce68a40d1a26a6e54f72ba1756923d71fedb061a3d36b60300448ea1e4aff3",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-1:q125",
+    "contentSha256": "17c4c16734d921c8cff0fcaabcca67e198c03d00bf2f4543aa8752d67a12af5c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-02"
+    },
+    "related": [],
+    "topicRationale": "RNA hairpins require sequences that can pair in an antiparallel stem around a sufficiently flexible loop."
+  },
+  {
+    "id": "2023/december/shift-1:q126",
+    "contentSha256": "e3cdb1143e585ba75bd1cc7367efe6aa893033f8467cbdc8e599a5ca07697d4d",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-1:q127",
+    "contentSha256": "2d51ea6086e02e00081a5db9e2767483fba5a922af85aacbf40044c3f7d97eae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-03"
+    },
+    "related": [],
+    "topicRationale": "The mitochondrial apoptotic pathway is regulated by Bcl-2 family members and differs from death-receptor-triggered signaling."
+  },
+  {
+    "id": "2023/december/shift-1:q128",
+    "contentSha256": "701b2a5b9ffd62645850c74fee6c22c6d6746805b35caaf8919ebda58493dcaf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "The Southern pattern contrasts maternal and paternal transmissions by offspring sex and supports a heterogametic female in the illustrated system."
+  },
+  {
+    "id": "2023/december/shift-1:q129",
+    "contentSha256": "f2f34d991d1c59084c64331eba14e7c788d4965c0962ee0d66996b2299157552",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Rolling-circle replication is a distinct mechanism in which unidirectional synthesis can generate linked sequence repeats."
+  },
+  {
+    "id": "2023/december/shift-1:q130",
+    "contentSha256": "ede09f36247f4053e120c944d4241e227ffe2b954c4c3ef90bf9789259197bf8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "A codominant banding marker in the gel distinguishes alleles carrying or lacking an insertion and predicts band classes in the hypothetical cross."
+  },
+  {
+    "id": "2023/december/shift-1:q131",
+    "contentSha256": "2a0bcbba9d276bb70ec84c81af81a842e0bd3fcd018dfd502dc24d8dcecde7ab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Red and blue light influence stomatal opening through distinguishable mechanisms, so blue light can add to the red-light response."
+  },
+  {
+    "id": "2023/december/shift-1:q132",
+    "contentSha256": "61a5394724d96b76eaac8808bc0f666fa73425f86e1c72b99134cb04acbbdfed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "The transcript lengths test whether an intrinsic terminator retains the RNA stem and downstream uridine tract; restoring stem base pairing can restore termination."
+  },
+  {
+    "id": "2023/december/shift-1:q133",
+    "contentSha256": "ac382bf061b01c36e80c58c61b554a1f6d58b93a9ca866cd4ebb025797a5f3fc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-02"
+    },
+    "related": [],
+    "topicRationale": "Combine an N-terminal sequence with cleavage fragments to reconstruct peptide order rather than treating composition alone as a sequence."
+  },
+  {
+    "id": "2023/december/shift-1:q134",
+    "contentSha256": "35aa83c0135a29d21965ab3573e0e5799a50c480cb1b34e8c888fce6fb219ba0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "The illustrated fern and lycophyte branching patterns are distinguished by whether horsetails cluster outside the whisk fern–adder's tongue pair."
+  },
+  {
+    "id": "2023/december/shift-1:q135",
+    "contentSha256": "d3875bc527419e339e72e811ebfe25b8fec057625a5858c69d3128364f40f978",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "During apoplastic phloem loading, sugar-export carriers and proton-coupled uptake carriers act at different membrane locations."
+  },
+  {
+    "id": "2023/december/shift-1:q136",
+    "contentSha256": "ba31bd1c5990b153583b51f9f7d4ab9dfed48246f2f009a13c8bc279973cb7a7",
+    "status": "withheld"
+  },
+  {
+    "id": "2023/december/shift-1:q137",
+    "contentSha256": "bb238ffb50bd76b40f2c314cabcd0d003aa0136e32fb00533439e705a0b039b3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "T-independent antigens can activate B-cell responses without conventional thymus-derived helper T-cell support."
+  },
+  {
+    "id": "2023/december/shift-1:q138",
+    "contentSha256": "a855e33125b5d14afb4c1252170306f8b5dc17e1b538acef6240bef9261bd9ed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Glycosylase and AP endonuclease are characteristic base excision repair functions, followed by repair synthesis and DNA sealing."
+  },
+  {
+    "id": "2023/december/shift-1:q139",
+    "contentSha256": "b6180855762bd72f33c224bafe51aafbb2c2738529567ef207a72fd5eba86d8a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "End-labeling and high-resolution fragment separation allow a protein-protected DNA region to be identified as a footprint."
+  },
+  {
+    "id": "2023/december/shift-1:q140",
+    "contentSha256": "86a5673a6eaf41b84c4a5931b6e8bf870be5fcc0b84d6421c40e71e4e5d5acb9",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-1:q141",
+    "contentSha256": "260a7f5e08efc686c0883cb0cde28c5cad086836be8ca2c2f160515a01dcc283",
+    "status": "unverified"
+  },
+  {
+    "id": "2023/december/shift-1:q142",
+    "contentSha256": "8b86e1f9ce75bbe99ca25e4ba168b8060dbbd1e8e51e231b0001f15f8ffc3309",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "In the inversion model, heterochromatin proximity creates a position effect; silencing the farther locus without affecting the closer locus is not predicted by the simplified model."
+  },
+  {
+    "id": "2023/december/shift-1:q143",
+    "contentSha256": "11e9f118641745dbb52abad4dc33acc582cfae0ed89871447f0d9ea88cbd59bd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-03"
+    },
+    "related": [],
+    "topicRationale": "Denaturing gel bands give subunit masses; the native total mass constrains their stoichiometry."
+  },
+  {
+    "id": "2023/december/shift-1:q144",
+    "contentSha256": "ca1412292f655cebc5b67ed9cf58c4874d92e7b4e5a39136a225ebda30ec9077",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-d",
+      "subsectionId": "u14-d-01"
+    },
+    "related": [],
+    "topicRationale": "PET uses a positron-emitting tracer and detects coincident photons produced by annihilation, not positrons themselves."
+  },
+  {
+    "id": "2023/december/shift-1:q145",
+    "contentSha256": "5705696bbfa6cfeb44b7e7b942e5bfd9cabbcd786e8418cf65ffec516671624b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-02"
+    },
+    "related": [],
+    "topicRationale": "The photorespiratory salvage pathway shuttles metabolites across three organelles and couples ammonia reassimilation to energy and reductant use."
+  },
+  {
+    "id": "2023/december/shift-2:q21",
+    "contentSha256": "e5e97f5cb2bbce57da24616d9ece6b065ce12bdd4fa17beeada4f4562a9894ab",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-02"
+    },
+    "related": [],
+    "topicRationale": "Vernalization shifts flowering competence through durable gene-regulatory changes without altering DNA sequence."
+  },
+  {
+    "id": "2023/december/shift-2:q22",
+    "contentSha256": "7d36e2aa594e9032a5385a9ce5ba3f044efe82b8ec5a7cb31a53fcf62a6a8e91",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Under the question's approximation, full positive interference prevents double crossovers that would otherwise lower the apparent outer-marker recombinant fraction."
+  },
+  {
+    "id": "2023/december/shift-2:q23",
+    "contentSha256": "2ff19c7bd42a932e14c3c632b7ba4c5e8f809da82a2b60a3505421c5fcee1ca8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Twin concordance compares the occurrence of the same trait among relatives with different average genetic relatedness."
+  },
+  {
+    "id": "2023/december/shift-2:q24",
+    "contentSha256": "20a8c01cdf77f9ce892a2fae033ba8f405e8d8e9a5c63637cc6649ba49107f18",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-02"
+    },
+    "related": [],
+    "topicRationale": "The universal red-cell donor label concerns the absence of A and B antigens, not the absence of corresponding plasma antibodies."
+  },
+  {
+    "id": "2023/december/shift-2:q25",
+    "contentSha256": "3a61b09a75f1e5ba0b4fb6d27a052b7d6fcd70ad6ee8994bc87908f864175988",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "TIRF limits excitation to a thin region near the surface, reducing background in single-molecule measurements."
+  },
+  {
+    "id": "2023/december/shift-2:q26",
+    "contentSha256": "1afdf8022e71faec8ef8fb8206fb718c79a30a52f28f820db669fe279b9b0ab5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "IgM usually dominates the early primary response before class-switched antibodies accumulate."
+  }
+]

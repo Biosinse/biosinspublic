@@ -1,0 +1,546 @@
+[
+  {
+    "id": "2013/june/set-a:q88",
+    "contentSha256": "cac5cb06bd546883e3f689f96e330d481e256f32f59bf248e31c011fca56e6d9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-03"
+    },
+    "related": [],
+    "topicRationale": "Kinase scaffolding changes pathway specificity, propagation and possible amplification."
+  },
+  {
+    "id": "2013/june/set-a:q89",
+    "contentSha256": "c2ec217d859b4df7ad5ebd9f9a67e8b71beaaa9794a969ed5cc3ce939d7f7d10",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Expression measurements distinguish differentiation-associated changes in an erythroid lineage."
+  },
+  {
+    "id": "2013/june/set-a:q90",
+    "contentSha256": "3fac784a14a36eda4106b63c5f47a005b2c342b3dda2a153744b70c5656b4f40",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q91",
+    "contentSha256": "e6eeca180bb972999fe8a2b77196bc5bc6e0b1ab09fdefa907aa612e3b0d60a5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "MHC I presentation depends on beta-2 microglobulin and enables antigen-specific CD8 recognition."
+  },
+  {
+    "id": "2013/june/set-a:q92",
+    "contentSha256": "a94432a510b96fd48bbf12df2a3aa051476f03e49876116e9b01209680e12b19",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Fertilization blocks to polyspermy differ in timing and mechanism."
+  },
+  {
+    "id": "2013/june/set-a:q93",
+    "contentSha256": "6e6fb95be0fcbfd7613923e422818388cb7b7790e3eb490b20a0f245be8dd8b2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Positional cues can respecify a location within a committed appendage fate."
+  },
+  {
+    "id": "2013/june/set-a:q94",
+    "contentSha256": "71a90aad29233de9f365812ed36fa581d289cd8c2e0a6f1ed0bb231d9b469b9f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Early and late transplant responses distinguish plasticity from commitment."
+  },
+  {
+    "id": "2013/june/set-a:q95",
+    "contentSha256": "522006b855341ae6e21e1830add27b194cc7a0e52342bfebb158f00d8e7e362b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Gap, pair-rule and segment-polarity genes act in a developmental hierarchy."
+  },
+  {
+    "id": "2013/june/set-a:q96",
+    "contentSha256": "3d5837274b2a98b6910d791b86b9b0a4aeb3fc7417c520bb6fc6cf7cbb7450f4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Experimental observations distinguish uterine attachment support from circulating hormone function."
+  },
+  {
+    "id": "2013/june/set-a:q97",
+    "contentSha256": "1116bf09ef4e4566567d143b9706969a8879127e15bf8529113b1be884246d74",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Pollen development and embryo-sac cells participate in angiosperm reproduction."
+  },
+  {
+    "id": "2013/june/set-a:q98",
+    "contentSha256": "3bb745258e149c90e8aa4133016eaf78e94816abcb19160fb0f5eeb6052106e4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "Altered glycosylation can test sperm recognition of the egg's extracellular coat."
+  },
+  {
+    "id": "2013/june/set-a:q99",
+    "contentSha256": "2e04001d00ab111e319d07fa61266e38f52eaa86bcd49199c63c40552d3726c3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Carotenoids protect the photosynthetic apparatus from excess-light oxidative damage."
+  },
+  {
+    "id": "2013/june/set-a:q100",
+    "contentSha256": "7595bb3d5604cfd8cbec3fdaa1b165333f3bb579d90359ed6238071d81af277e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-01"
+    },
+    "related": [],
+    "topicRationale": "Organic acids and cold influence regulation of the plant alternative respiratory pathway."
+  },
+  {
+    "id": "2013/june/set-a:q101",
+    "contentSha256": "b07520635d33b4510047b3568ad281024adec52c97db3a1e2cb8f9085d2b9ceb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-01"
+    },
+    "related": [],
+    "topicRationale": "Plastid nitrogen assimilation uses reducing power and imported carbon skeletons."
+  },
+  {
+    "id": "2013/june/set-a:q102",
+    "contentSha256": "afc2db80fe0099308d714e50fba7b28275f0ef45b26cd10a0efc773e80b10547",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Blue-light perception alters elongation and guard-cell opening."
+  },
+  {
+    "id": "2013/june/set-a:q103",
+    "contentSha256": "5c63968f52bcbe3fd5d1630f6793dfde7d91a3db085f6b8c0a9027e61cca0e87",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q104",
+    "contentSha256": "16285dc92c4684b3c87eb449b6c172a7225e1c971ffd41ec3d72365ff4798585",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Plant alkaloid classes originate from specific biosynthetic precursors."
+  },
+  {
+    "id": "2013/june/set-a:q105",
+    "contentSha256": "5896ac24d48e4ceec6c9a9fbe8ad2397a4e72350bcd5c28dcbe03fc7427d757b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "The triple response provides a diagnostic phenotype for ethylene signaling."
+  },
+  {
+    "id": "2013/june/set-a:q106",
+    "contentSha256": "23c28b3c09938a182757635df77839a40141390253947e5ee20d6b6ee5fdc54e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-01"
+    },
+    "related": [],
+    "topicRationale": "Colony stimulating factors differentially support hematopoietic lineages."
+  },
+  {
+    "id": "2013/june/set-a:q107",
+    "contentSha256": "2d87923c3c8385a21006a3404f7d70562354886de4a5488d361fda9571dad331",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-01"
+    },
+    "related": [],
+    "topicRationale": "Chloride secretion through CFTR contributes to luminal hydration."
+  },
+  {
+    "id": "2013/june/set-a:q108",
+    "contentSha256": "ed673827138ae7e6169af7a7465bf70364639ed8a8690e76b695abcf4fe25471",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Lower extracellular sodium reduces the driving force contributing to the spike."
+  },
+  {
+    "id": "2013/june/set-a:q109",
+    "contentSha256": "71befdf803821cb1af5114738ef169391fa61b1ba7a8829f23e2b2a725120966",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Glomerular filtration depends on both particle size and charge."
+  },
+  {
+    "id": "2013/june/set-a:q110",
+    "contentSha256": "611ca0aac4f2be35e8a26fde30cf702000992aac2744e59f1cad416ea5ef657c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Chromosome-specific methods identify where the enzyme's gene resides."
+  },
+  {
+    "id": "2013/june/set-a:q111",
+    "contentSha256": "e57974f2f0270631613475064323b40b4d2489aabf65da170c1e598275f902e4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Loss of an intron during movement indicates an RNA intermediate."
+  },
+  {
+    "id": "2013/june/set-a:q112",
+    "contentSha256": "a2dadd728a78dfbef047b18f289ecdc340f401a8ceae677a2f8e0ce2435cf99c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "Successive selfing reduces heterozygosity by half per generation."
+  },
+  {
+    "id": "2013/june/set-a:q113",
+    "contentSha256": "35c49e827c427d8f26eec37d1c5af4926778a5516820b27cbc75192dec2a1516",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Noncomplementing mutations are grouped into the same functional unit."
+  },
+  {
+    "id": "2013/june/set-a:q114",
+    "contentSha256": "ecf1ea0c63ffdf5e424bd776552169b97de68c8c361bba1b1c9c3b9aa754cdc5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "ABO crosses constrain parentage but do not uniquely assign all infants."
+  },
+  {
+    "id": "2013/june/set-a:q115",
+    "contentSha256": "d08daaa0263698c22a11436f9c811d77fc5188ba52f3c0bec688b95e4335d8d1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "The combined phenotype exceeds the effects of the separate mutations."
+  },
+  {
+    "id": "2013/june/set-a:q116",
+    "contentSha256": "7b5143415d66359f42a754127d7e40c5c25c5cfcd31e6ea968983011875801cd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Vascular tissue structure is compared across terrestrial plant divisions."
+  },
+  {
+    "id": "2013/june/set-a:q117",
+    "contentSha256": "d1cac0076065923ff9b075bac4aa85e9af3975c726b74405f6c4622ca38394ff",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Seed formation provides protective investment rather than reducing it below the cost of a spore."
+  },
+  {
+    "id": "2013/june/set-a:q118",
+    "contentSha256": "142e048e261d2ad96c8f919b7a1b2aa1401a8a531abcb7448a4932353fe87e2a",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q119",
+    "contentSha256": "f88e27d81deb3ebf7d73724715700c14e6bb35c48332c41ee219132e66b719ae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-01"
+    },
+    "related": [],
+    "topicRationale": "Botanical hybrid notation identifies a named or expressed interspecific cross."
+  },
+  {
+    "id": "2013/june/set-a:q120",
+    "contentSha256": "714b344aef8099fc0cb4d7c79b4fc05a1c60403848e150c9778aad3f93beec8e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "A single functional wing pair characterizes the listed flies."
+  },
+  {
+    "id": "2013/june/set-a:q121",
+    "contentSha256": "9da5d76fc0fd86835f14996a92b2f8693c792b81d9739627221c97682a2e2e90",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Biosphere reserves integrate ecological conservation with zoned human uses."
+  },
+  {
+    "id": "2013/june/set-a:q122",
+    "contentSha256": "c07551a49c2d09232d099bc15f00b569fdd33d9c1b0ba24bd2574da8025454ca",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q123",
+    "contentSha256": "68de0185c6a9a3e0d14be3489e22693a84ce962cf2bbd6a42c80fadcb8f7c9ac",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q124",
+    "contentSha256": "95799cfa775e947b34780c5d9c44b3c4f261d916c159371672db8133f4a4a555",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "A rewardless flower can attract pollinators by resembling a rewarding species."
+  },
+  {
+    "id": "2013/june/set-a:q125",
+    "contentSha256": "93b78fe5109993078a98db91057c319acf0635c08031e43d121f3bcf60a0c953",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Similar coexistence and single-species densities indicate relatively weak interspecific competition."
+  },
+  {
+    "id": "2013/june/set-a:q126",
+    "contentSha256": "898037ace6bdfaa0e00385c795fddcfb92a54ff4edbcef294ae95bb5c4de803e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Population oscillations are examined in relation to feedback and demographic traits."
+  },
+  {
+    "id": "2013/june/set-a:q127",
+    "contentSha256": "1689766b99c60f2371f60eb6d31bb1ea086d7447c4b54f727a4f4fd3725baed5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Conflict arises when a replicating symbiont's fitness gain burdens the host."
+  },
+  {
+    "id": "2013/june/set-a:q128",
+    "contentSha256": "2c2b4ffefe5efc977067b2ae575d77946d4aca28c5e10348099a97c6c3373a08",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-01"
+    },
+    "related": [],
+    "topicRationale": "Increasing cellular organization is connected to constraints on size."
+  },
+  {
+    "id": "2013/june/set-a:q129",
+    "contentSha256": "df28b773e605cb4bc22ed5c096f062cf149c1c21dc71ea7869054a93872dd14e",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q130",
+    "contentSha256": "2937142bbad984935cd5371cab5654f42735e9c30fc8653c9133d389a3ead441",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Sustained selection acts on heritable quantitative variation in seed composition."
+  },
+  {
+    "id": "2013/june/set-a:q131",
+    "contentSha256": "bff4959973fe746bddd915f5f781f0a730bede37009857a8e871148ac3f63fcf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Diversification of related finches into different feeding niches illustrates adaptive radiation."
+  },
+  {
+    "id": "2013/june/set-a:q132",
+    "contentSha256": "fe9e1e01b333b1a479faeb8169f8596753e6d1925c9de108453276fe7b55e3ba",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "The controls separate handling effects from female responses to altered male traits."
+  },
+  {
+    "id": "2013/june/set-a:q133",
+    "contentSha256": "96679a364322739d94e5c08cdc3de4b803aafea881e22a1eba318c28f0fc9611",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q135",
+    "contentSha256": "4a7ea894d995ad64802abd390dabd9db8d08fb35001f8bf1a2cacc5ac4f13cf8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Fusion of plant cells without walls permits combinations of parental genetic material."
+  },
+  {
+    "id": "2013/june/set-a:q136",
+    "contentSha256": "f91d6ecb05f0f91068d2af0b8757f5cb2458f3fbcfe3f7872ac00eecf0cd2239",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Contrasts pharmacologically active natural compounds with their plant sources."
+  },
+  {
+    "id": "2013/june/set-a:q137",
+    "contentSha256": "2bb136b8b23b6896e6cc7d494adecd26270b71cd97fb7f812f32437ade88fc7b",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q138",
+    "contentSha256": "654f02df1a79f622733925daab389b857a9fb3df7a6cf993bb337e8d7fd5ba5d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "A suitable heterozygote-to-wild-type cross avoids dependence on infertile homozygotes."
+  }
+]

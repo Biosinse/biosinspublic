@@ -1,0 +1,581 @@
+[
+  {
+    "id": "2020/june/shift-1:q63",
+    "contentSha256": "445c113473568902af0010eea6e4f01b1be520e77f5ad11a096d70234464eb5c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-c",
+      "subsectionId": "u14-c-01"
+    },
+    "related": [],
+    "topicRationale": "Genotyping by sequencing discovers polymorphisms between crop accessions."
+  },
+  {
+    "id": "2020/june/shift-1:q64",
+    "contentSha256": "2ab815d054fc171680892b21c514fa0edc1b70b6bcf9195600866a03c10edf59",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Independent phenotype and DNA assays verify a plant transgene."
+  },
+  {
+    "id": "2020/june/shift-1:q65",
+    "contentSha256": "edbc4d5b52b870bf9c677d58a0682b3cd09a979d117d345621f6d8e0c156c76b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Qualitative traits form classes whereas quantitative traits usually vary continuously."
+  },
+  {
+    "id": "2020/june/shift-1:q66",
+    "contentSha256": "0063ebfbf0ec2ac68048af146f25fa31880a8c97b2ec00b1c1f4c9a6ebde8d13",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-e",
+      "subsectionId": "u02-e-01"
+    },
+    "related": [],
+    "topicRationale": "Dilution and aliquot volume determine the seeded cell count."
+  },
+  {
+    "id": "2020/june/shift-1:q67",
+    "contentSha256": "978c212c9a910fc058547441995a92c6abb98f2ab6c3b9f0a17f8fa5b39cb15c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Equally sized cloning fragments can comigrate as a single band."
+  },
+  {
+    "id": "2020/june/shift-1:q68",
+    "contentSha256": "6c095e651817007de53492da5a973e9a710c12900947f47dbfbb4721276318da",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Rapid amplification of cDNA ends recovers terminal transcript sequence."
+  },
+  {
+    "id": "2020/june/shift-1:q69",
+    "contentSha256": "90fcfe133a92d83c75ad76b8b3afcf9c6dddb9138c68e53e303323c7ae040948",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Alkaline phosphatase converts chromogenic substrates to a localized precipitate."
+  },
+  {
+    "id": "2020/june/shift-1:q70",
+    "contentSha256": "93d5d6aea4bcab1bc68439cc9865be54f518d731225898df40f086c315768a8c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Confocal illumination and detection apertures reject out-of-focus light."
+  },
+  {
+    "id": "2020/june/shift-1:q71",
+    "contentSha256": "93cfe74233e576ab523af46f840521505563d674e786f1a31e17323e05346d6d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Substrate dependence and saturation support enzyme-substrate complex formation."
+  },
+  {
+    "id": "2020/june/shift-1:q72",
+    "contentSha256": "2433605746d5f7acf984b3e94ccb117656eaf5476131737fef83b5ba5ba92081",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Catalytic efficiencies and isotope effects follow turnover and Michaelis constants."
+  },
+  {
+    "id": "2020/june/shift-1:q73",
+    "contentSha256": "b0cd6201b53905086b883c6cb55d205ccd5ee0d5e85bb21dd86caeb5f54d317c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-03"
+    },
+    "related": [],
+    "topicRationale": "Pyruvate-derived methyl groups determine valine-labeling distribution."
+  },
+  {
+    "id": "2020/june/shift-1:q74",
+    "contentSha256": "bb2d72abbe6f703e549f769eb2b8c9568cc13838215fa38830c3d1e3b2f32ed4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Trypsin cleavage and intact disulfides determine the distinct fragment count."
+  },
+  {
+    "id": "2020/june/shift-1:q75",
+    "contentSha256": "bbeb24c2a47b2aedcb6c56afe6f54b0545166df5622a95ebca8b2b9f5c82bb51",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Spectral pH response of tyrosine reports its protein environment."
+  },
+  {
+    "id": "2020/june/shift-1:q76",
+    "contentSha256": "6f8e4b385d9cc6b033ee0bbcc09f42477ad6fd3308d02d58e084845122522eac",
+    "status": "unverified"
+  },
+  {
+    "id": "2020/june/shift-1:q77",
+    "contentSha256": "eb510344de96e6e09f7138fa120adc4e7a3aec47db9374a34b06d2191c2e9157",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Drosophila sex determination follows X-to-autosome balance."
+  },
+  {
+    "id": "2020/june/shift-1:q78",
+    "contentSha256": "001d2bb159a39673c3df68bb5a0e236a57629d8884e4aa57728bc6ad8af9432e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-03"
+    },
+    "related": [],
+    "topicRationale": "KDEL retrieval cycles through the ER and Golgi via COPI vesicles."
+  },
+  {
+    "id": "2020/june/shift-1:q79",
+    "contentSha256": "8a6344d5c402eb5cbcc23a1c289475aeb9020dad6578b316d257fd70a85ffb91",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "cAMP-dependent catabolite repression accounts for diauxic growth."
+  },
+  {
+    "id": "2020/june/shift-1:q80",
+    "contentSha256": "8e1b7d02d528a7d75f7142d86fa65d57fbcb47247db3ef54b31148f34a6f475e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-02"
+    },
+    "related": [],
+    "topicRationale": "Mitochondrial D-loop structure and transcription differ from nuclear regulation."
+  },
+  {
+    "id": "2020/june/shift-1:q81",
+    "contentSha256": "3ea6aa813a83f54659c7e9ad70d8b77eb317682eef4f4bd6914f63e62a772991",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Mitogens, kinases and Rb coordinate cell-cycle progression."
+  },
+  {
+    "id": "2020/june/shift-1:q82",
+    "contentSha256": "1dc0d846317040930460e377277cd441f00d1ecf2e815e0727752d20f97e1448",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Group I and II introns differ in self-splicing chemistry and protein dependence."
+  },
+  {
+    "id": "2020/june/shift-1:q83",
+    "contentSha256": "3bba3f9b28d4fcc5b6906c9d258941361cd3a77727a2907e7a89a0fb540438e0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-03"
+    },
+    "related": [],
+    "topicRationale": "Mitotic ubiquitin-associated banding can coexist with glycosidase-sensitive modification."
+  },
+  {
+    "id": "2020/june/shift-1:q84",
+    "contentSha256": "6f553d8b6ca19960ca24e466ac9488969a93fdf52154dfbda2af6f7e0b483875",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Chromatin architecture and insulators shape transcription domains."
+  },
+  {
+    "id": "2020/june/shift-1:q85",
+    "contentSha256": "e63fc905554f6b17ef18878d92fcaa00227947818aac2f8225ee245c49ce580a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Bacterial expression uses regulators including cAMP, attenuation and riboswitches."
+  },
+  {
+    "id": "2020/june/shift-1:q86",
+    "contentSha256": "99ac97bea53fcb069b5ddac99dfbfea47485d8f634baab628eea5f8a9118ef93",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Cleavage at a polyadenylation site does not coincide with polymerase termination."
+  },
+  {
+    "id": "2020/june/shift-1:q87",
+    "contentSha256": "08fff9af1fc05f4c309bfd6a02c3353edeba012efa58e5b3c8e4f2fc82c28c6e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Ribothymidine in tRNA is formed by post-transcriptional uridine modification."
+  },
+  {
+    "id": "2020/june/shift-1:q89",
+    "contentSha256": "580aee488a7988f088eba670e032fe7ade2ca408451b641f271ff5a590333e55",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Receptor tyrosine kinases phosphorylate each other following activation."
+  },
+  {
+    "id": "2020/june/shift-1:q90",
+    "contentSha256": "b2e5f2cbde9225376b6795c751815032798b279a79120c95510d168e71803157",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Glycosaminoglycans attach to core proteins by characteristic linkages."
+  },
+  {
+    "id": "2020/june/shift-1:q91",
+    "contentSha256": "d4f0e5c01e7ceaca03a8d806ff9ffc36a6d1530765d1a5c30d9462a036fba637",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Treatment-marker profiles distinguish signaling suppression from apoptosis induction."
+  },
+  {
+    "id": "2020/june/shift-1:q92",
+    "contentSha256": "445636609ca5d036a62f1720e58e8d4ad35c70acada8809f20063d586e25d564",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "B-cell receptor recognition of self establishes tolerance."
+  },
+  {
+    "id": "2020/june/shift-1:q93",
+    "contentSha256": "ad8a3ca293c2ab8456cf169d00d4b8966d51e2633ab392918bbf78941eb2876b",
+    "status": "unverified"
+  },
+  {
+    "id": "2020/june/shift-1:q94",
+    "contentSha256": "000dd08f1d3f770bda03808498d05be3ec8b0e9b579aa9e559234bf9131d33bf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "SKN-1 controls early EMS lineage specification in C. elegans."
+  },
+  {
+    "id": "2020/june/shift-1:q95",
+    "contentSha256": "fd8127bf3d141dc89e1e8223f83d121cdcadc7712fd889766879ec15d337f79a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Maternal-effect mutations produce anterior–posterior pattern defects."
+  },
+  {
+    "id": "2020/june/shift-1:q96",
+    "contentSha256": "75ca220806051507adfa362a01b5a757d03c23667250bdab22f736120fa29171",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-02"
+    },
+    "related": [],
+    "topicRationale": "Sonic hedgehog establishes the midline and separates developing eye fields."
+  },
+  {
+    "id": "2020/june/shift-1:q97",
+    "contentSha256": "6f756d9348a5f6346b7d8f654cc272462c9ff770e5d9d5dba8568d8fa7b2bd82",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Noggin can restore dorsal embryonic induction by antagonizing BMP signaling."
+  },
+  {
+    "id": "2020/june/shift-1:q98",
+    "contentSha256": "0db32c1e97f5276b0544984c53042f03c9a215786954453b530da909cc1fcd63",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Ectopic Hox expression homeotically transforms antenna identity."
+  },
+  {
+    "id": "2020/june/shift-1:q99",
+    "contentSha256": "78947478922e44436123f701bc4fe8966c149ef743792583a2c855d8d878c482",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Pollen development proceeds from microsporogenesis to gametophytic divisions."
+  },
+  {
+    "id": "2020/june/shift-1:q100",
+    "contentSha256": "77279c1fc32a6cb26c1317640ae0fd6f3aaaaffc49b015b482db6a78d4fc82c1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "C3, C4, CAM and C2 photosynthesis differ in carbon assimilation."
+  },
+  {
+    "id": "2020/june/shift-1:q101",
+    "contentSha256": "7b3b2131c92d1d174d7f5dc2b7d53d84f75942241e0e33ec55d0d8c1f04fb1ac",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-c",
+      "subsectionId": "u06-c-02"
+    },
+    "related": [],
+    "topicRationale": "Rhizobial signaling triggers ordered root-hair responses during symbiosis."
+  },
+  {
+    "id": "2020/june/shift-1:q102",
+    "contentSha256": "8130b473f525637ce6de61dc3e2ab70122dcba7557b3c17eb1526ba28df5486b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "COI1 and PYL receptors mediate jasmonate and abscisic acid signaling."
+  },
+  {
+    "id": "2020/june/shift-1:q103",
+    "contentSha256": "7e8fd22779e4aacb3aeb59013c7dc52b486f18f202a8af151db8d84cc5d564f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Light regulates phytochrome stability and nuclear signaling."
+  },
+  {
+    "id": "2020/june/shift-1:q104",
+    "contentSha256": "0880fb5d47159273d6d9bea30b57925969c64d6f851257aa78a5a9fec82c4033",
+    "status": "unverified"
+  },
+  {
+    "id": "2020/june/shift-1:q105",
+    "contentSha256": "5be8cd7ecebb431e33b5074ceaab489cea758917faeabdcd5f0bd78b10750b3a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "Plant immune perception elicits early ionic fluxes and defense responses."
+  },
+  {
+    "id": "2020/june/shift-1:q106",
+    "contentSha256": "d9a7bd44be27d9cb12ebb2bd231a74bbbdb9480bcdc50e9f1a77ec674538e752",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "Ion conductance changes generate nodal depolarization and action potentials."
+  },
+  {
+    "id": "2020/june/shift-1:q107",
+    "contentSha256": "9524fa2bd28ae7ad0310fe265519f5be34a7dc5c722e6425e2d416b9ef2f2e6d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-01"
+    },
+    "related": [],
+    "topicRationale": "Erythrocyte glycolysis and the pentose phosphate pathway maintain redox homeostasis."
+  },
+  {
+    "id": "2020/june/shift-1:q108",
+    "contentSha256": "4ac176c739418b139b13255ba0a5ab4e43f37dcd242345741fedff152737500c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Insulin contains one intrachain and two interchain disulfide bonds."
+  },
+  {
+    "id": "2020/june/shift-1:q109",
+    "contentSha256": "0eee585cfa36d703a826240d82c8fd6e60aa945ced186eb19a92d52c99b0b6ba",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-02"
+    },
+    "related": [],
+    "topicRationale": "Fibrinogen is a six-chain plasma precursor cleaved during clot formation."
+  },
+  {
+    "id": "2020/june/shift-1:q110",
+    "contentSha256": "87b0849b5f75dcafc9dbab146dbfedecdfd3e401aaf6054ac0d4dff833732ada",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Leydig-cell testosterone limits pituitary LH by feedback."
+  },
+  {
+    "id": "2020/june/shift-1:q111",
+    "contentSha256": "b3c8f8b7693abd64d0890426937ca9bf0e1fb7ff52978cc195f623506aaf8b3e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Reversion patterns discriminate transitions, transversions, deletions and frameshifts."
+  },
+  {
+    "id": "2020/june/shift-1:q112",
+    "contentSha256": "ff5b2e66712357dfe78a2cdc195444f8f38193747887f44d4e6043928799eec0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "A crossover inside a pericentric inversion yields two unbalanced chromatids."
+  },
+  {
+    "id": "2020/june/shift-1:q113",
+    "contentSha256": "3c19e207b1df74ce3690acdbd3fe26176935ef9f4237a0a9b782665f996b26b3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Three-point testcross classes reveal gene order and interval recombination."
+  }
+]

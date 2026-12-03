@@ -1,0 +1,532 @@
+[
+  {
+    "id": "2021/june/shift-1:q105",
+    "contentSha256": "33fa56c1d954d8c4d49621245d46521c4d2a994037c3457cf287aed2fefe3cd1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes estrogen steroid structure, natural forms and ovarian site of synthesis."
+  },
+  {
+    "id": "2021/june/shift-1:q106",
+    "contentSha256": "5e1762ecce4e34219e58c4f93fa92ed2ff44ba39491171f47b499e32121762b2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Reconstructs likely parental haplotypes using marker phase in a multigeneration pedigree."
+  },
+  {
+    "id": "2021/june/shift-1:q107",
+    "contentSha256": "b2fd36e5b9d4fb45931547bfdf6e22ec6a304a70ef429becc72428b6bc6368e6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Calculates ingestion, assimilation, respiration and production from trophic transfer efficiencies."
+  },
+  {
+    "id": "2021/june/shift-1:q109",
+    "contentSha256": "d46f0ca7c47ce71e51c55362c7cd1d9827691d4b6b0dc0397c2530dceda7f8aa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies calculations and decision procedure for a chi-square goodness-of-fit test."
+  },
+  {
+    "id": "2021/june/shift-1:q110",
+    "contentSha256": "9b37d438f3e164e645025bde91dd16683695043f59b229a68e3996cf745e48c5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "Associates equatorial RhoA activation with regulators of the cytokinetic apparatus."
+  },
+  {
+    "id": "2021/june/shift-1:q111",
+    "contentSha256": "b9e063f80a6622a5277b9177eb13f896737eb5cb5c0879ff1063a2bd6c2ba0e8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes parent-of-origin gene expression and an example of a human imprinting control region."
+  },
+  {
+    "id": "2021/june/shift-1:q112",
+    "contentSha256": "9686ca971c5add7cf63191d99e71930a65e22ff3a9b1e133f458dc07bc9b9ec0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-03"
+    },
+    "related": [],
+    "topicRationale": "Matches protein cleavage agents with representative sequence preferences."
+  },
+  {
+    "id": "2021/june/shift-1:q113",
+    "contentSha256": "3a1f03c0e9e41cf9210c2e813c59b231ca3e433ddace4f8e8b84ff521f4dc920",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q114",
+    "contentSha256": "c889b53c114b6218849f82253fd9db6bd32723259ece77897a9c3737f732d354",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes xylem tracheids and vessel elements by morphology and plant group occurrence."
+  },
+  {
+    "id": "2021/june/shift-1:q115",
+    "contentSha256": "984254816b886202c4268bfaa2771b21f402136758a26ff0564cb4a342acaca3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Ranks habitat biodiversity using species richness and the distribution of their abundances."
+  },
+  {
+    "id": "2021/june/shift-1:q116",
+    "contentSha256": "0d573e3a44530c77659f9402800d4b1ee6bbb478a7d35b747634b200ce1b240e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets the action of a nuclear morphogen gradient in fly dorsoventral patterning."
+  },
+  {
+    "id": "2021/june/shift-1:q117",
+    "contentSha256": "d3c7a1c4dad8df0e3c50f6122df4abf0ae47a2f68fb417b5c05406d2e000fbac",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates nucleotide discrimination and daughter-strand disentanglement during DNA replication."
+  },
+  {
+    "id": "2021/june/shift-1:q118",
+    "contentSha256": "5ff413d254419fdf88dee1c598f92e0539a0ebb3547a9ceca5d71b7a1f9e4f11",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-g",
+      "subsectionId": "u07-g-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies mitochondrial uncoupling and substrate oxidation in brown-fat thermogenesis."
+  },
+  {
+    "id": "2021/june/shift-1:q119",
+    "contentSha256": "e1f237e0f08d54b4392cc422dd6a38f850ec4b9ae1b4f99447a55f17a8129cb5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-03"
+    },
+    "related": [],
+    "topicRationale": "Uses membrane integrity and protease protection controls to infer ER compartmentalization."
+  },
+  {
+    "id": "2021/june/shift-1:q120",
+    "contentSha256": "9e950b250e4695e29bff9b70e5d868bbfc91b8093b4666f81f075a4c882bc861",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q121",
+    "contentSha256": "0361fa5663b248ab5cd83e928f844fb07abb92a4c5cc6973c0fe18bf636070c4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes primary and secondary vertebrate neurulation and a consequence of failed closure."
+  },
+  {
+    "id": "2021/june/shift-1:q122",
+    "contentSha256": "f0c514c50d4d8cd08cf017702f1a836de99508d899f09deceef24203c6f7bdfe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes bryophyte groups by rhizoid structure, sporophyte stomata and dominant life stage."
+  },
+  {
+    "id": "2021/june/shift-1:q123",
+    "contentSha256": "46d063f859e6040e92fb9b792b7b484c5f362966e34384cf601c90af8b6ecc20",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Explains the direction of intrapleural pressure change during quiet breathing."
+  },
+  {
+    "id": "2021/june/shift-1:q124",
+    "contentSha256": "af47d5e7308220fad1861a62b545dea560179ef94b8449f5c730f60df0912091",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-1:q125",
+    "contentSha256": "8a9fafe3a23b8f8ae09deecad1be569e1e4306731b8a9c323651a11941228cf7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Matches protein characteristics to structural, electrochemical and binding measurements."
+  },
+  {
+    "id": "2021/june/shift-1:q126",
+    "contentSha256": "3a72b140874d7e35462e3e22b6d4657f4edc6fe2f4044dcf33144d5d3c193953",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q127",
+    "contentSha256": "24425f062b9c0f263f9d78de87ba3dd54df8c650e46ba470f0122f0729104c45",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies carbon dioxide binding sites and stabilization in hemoglobin carbamate formation."
+  },
+  {
+    "id": "2021/june/shift-1:q128",
+    "contentSha256": "182435997bfda0ff3bb43cf2f07ba8694ef3d346335372f8f258a3c62972ff06",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets changing allocation of tree biomass among stem, branches and foliage with size."
+  },
+  {
+    "id": "2021/june/shift-1:q129",
+    "contentSha256": "e082f284ef41f85b74095aae0d164dce4c434f2555bdee5d198a99689a5ade0c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-01"
+    },
+    "related": [],
+    "topicRationale": "Classifies responses to sensory gradients, wind, magnetic cues and learned spatial cues."
+  },
+  {
+    "id": "2021/june/shift-1:q130",
+    "contentSha256": "2b1cb50307a6eb90edc850ba3ea7673b48776a79f2caf5e9f58c522546a3537f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Uses fly complementation cross phenotypes to identify recessive mutations at the same locus."
+  },
+  {
+    "id": "2021/june/shift-1:q131",
+    "contentSha256": "f83118346fc8c327cc18883a107cdee2e12645fcffe67e37f4e7fa97984509aa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Matches limb bud signaling regions and developmental processes with their descriptions."
+  },
+  {
+    "id": "2021/june/shift-1:q132",
+    "contentSha256": "5a470cbceebc8760548222405f204c0c0af519c991bf6e46b496e63af7e20bd0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes photosynthetic acclimation traits of shade and sun leaves."
+  },
+  {
+    "id": "2021/june/shift-1:q133",
+    "contentSha256": "101fd0a1d22794ef2c455cce8229cd32634f60f7ca82d8d0177efef3a592aa1d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-c",
+      "subsectionId": "u09-c-01"
+    },
+    "related": [],
+    "topicRationale": "Matches classes of extremophilic microbes with their characteristic physical environments."
+  },
+  {
+    "id": "2021/june/shift-1:q134",
+    "contentSha256": "960dfcff7dde86dcecf801673ca3e61fb7401cf83f5f58b194a612c08aced21f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates timing and regulation of cohesin and segregation in mitosis and meiosis."
+  },
+  {
+    "id": "2021/june/shift-1:q135",
+    "contentSha256": "78972c82ee3d7fe14137e40e14a6979b28b0a5d1336c2e4b2c0e7ca71f6592a5",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q136",
+    "contentSha256": "2bdf2324757a2c299a14187f3cdec0630322e490b9e9f4c4bb9a2713c7c1c341",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "Identifies class I antigen processing components for presentation of endogenous peptides."
+  },
+  {
+    "id": "2021/june/shift-1:q137",
+    "contentSha256": "19d3a2371f6f2cf3cc21ac4e45095a22d6cb8b1663d3547f785251d752c8b8f4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes calmodulin calcium-binding stoichiometry from an incorrect claim."
+  },
+  {
+    "id": "2021/june/shift-1:q138",
+    "contentSha256": "5f6b36ed9023bc213e6960bca5d193202244052a871106abeda0136db4acb769",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Compares structural and compositional properties of bacterial and mammalian mitochondrial ribosomes."
+  },
+  {
+    "id": "2021/june/shift-1:q139",
+    "contentSha256": "42c6aa85870f8b4d0320671fcc466c9d8297d04492ae4896ff827733d18a324a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates photosynthetic electron flow, proton coupling and production of reducing equivalents."
+  },
+  {
+    "id": "2021/june/shift-1:q140",
+    "contentSha256": "55272e0ffa6852b6d1152a2aa17da3d31d6a07e214a39c0985244df4a6dd1dd9",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-1:q141",
+    "contentSha256": "3854aaddf58324093fe9e8aee0cf39610753921dac8ad5f5c3a8a3a9af798f27",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-03"
+    },
+    "related": [],
+    "topicRationale": "Interprets gain and subsequent loss of duplicated gene pairs across genome evolution."
+  },
+  {
+    "id": "2021/june/shift-1:q142",
+    "contentSha256": "e25b2adb74d0bf0afe07d10151d9835850c31f33788951d73a5200dd6bfbe630",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-e",
+      "subsectionId": "u08-e-01"
+    },
+    "related": [],
+    "topicRationale": "Infers an additive two-locus model from a graded five-class segregation ratio."
+  },
+  {
+    "id": "2021/june/shift-1:q143",
+    "contentSha256": "1858d5483d8f20f78451b5a68515ac006bf20cff38bb7cb7c6d28c9b056079a0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Links strigolactone deficiency to branching and root-associated developmental signaling functions."
+  },
+  {
+    "id": "2021/june/shift-1:q144",
+    "contentSha256": "a4f872ecd2b2c93d6d94e756c5530d514938014e3045c0d62b18107d6e6f81a7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets a surface-marker flow-cytometry profile associated with cancer stem-cell enrichment."
+  },
+  {
+    "id": "2021/june/shift-1:q145",
+    "contentSha256": "be932067fb3028f8694d1956a72c73e2c8d2f985e65c9c5ae470f778cdd6deee",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q21",
+    "contentSha256": "c8a884d450ac6d394001692d96c9e2fca3f951bff47d4b2c8e3d8071575c5d1c",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-2:q22",
+    "contentSha256": "11dccfdafa81ed6ea1184fc308d9c56122a5d2a6fde62ff748f59d0f3dc842f0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes epiboly as epithelial sheet movement over deeper embryonic layers."
+  },
+  {
+    "id": "2021/june/shift-2:q23",
+    "contentSha256": "7b4606750d5fc4f5e7d6d02f80dd719a276eb72dbb5495045b746e3844d91088",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes normal ghrelin-producing tissues from the reported exception."
+  },
+  {
+    "id": "2021/june/shift-2:q24",
+    "contentSha256": "f3ccdc5b312870fc315899e595fc525b4cbe3de00d6cbc64e78ecbcf6dc0aefe",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "Combines codominant ABO alleles and separate Rh inheritance to infer compatible offspring phenotypes."
+  },
+  {
+    "id": "2021/june/shift-2:q25",
+    "contentSha256": "9b17ede579032ceccf1020c2883bdce382c0912632d8fc48472754f34fe0dc23",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-i",
+      "subsectionId": "u01-i-02"
+    },
+    "related": [],
+    "topicRationale": "Ranks short generic DNA duplexes by overall GC contribution to thermal stability."
+  },
+  {
+    "id": "2021/june/shift-2:q26",
+    "contentSha256": "6164b96008460c605df0a2f5d12aea37a0c47698422b62660771a38c383b9718",
+    "status": "withheld"
+  },
+  {
+    "id": "2021/june/shift-2:q27",
+    "contentSha256": "88421df991e9c5e3f493659b4bc49894c48467ce484a7588df7bdded76cba173",
+    "status": "unverified"
+  },
+  {
+    "id": "2021/june/shift-2:q28",
+    "contentSha256": "02e69d025e4d1c8f278afef0a5e926ed9f517999c96bb22344d83952a2e658dd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies interacting demographic and genetic processes underlying an extinction vortex."
+  },
+  {
+    "id": "2021/june/shift-2:q29",
+    "contentSha256": "098ea6bec3f2e04d5212cc64b1dd44b859f829c87e23743ceefca407fa57bac8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the adaptor, exchange factor and downstream kinase in canonical RTK–MAPK signaling."
+  },
+  {
+    "id": "2021/june/shift-2:q30",
+    "contentSha256": "eaaaec4e43e1710637bb0bb83cbbfc50da5037e11995df1113e0a016510f2e4e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies the mountain carnivore referred to by the conservation nickname."
+  }
+]

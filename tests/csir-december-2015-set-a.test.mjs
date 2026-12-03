@@ -109,3 +109,9 @@ test('December 2015 Booklet A Q115 preserves its own original pathway, crossing 
  const b=originalPaper('csir-net','life-sciences',2015,cycle,'set-b');
  assert.match(b.questions[117].image,/set-b\/figure-118\.png$/);
 });
+
+test('December 2015 A Q126 retains the scientifically exact English original glyphs, not the preceding translation block',()=>{
+ const q=select().questions[125];assert.match(q.optionText[3],/Nitrosomonas/u);
+ assert.doesNotMatch(q.optionText[3],/Nitrosomnonas/u);
+ assert.deepEqual(select().answerKey[q.id],['3']);
+});

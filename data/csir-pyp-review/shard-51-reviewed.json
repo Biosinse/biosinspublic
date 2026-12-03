@@ -1,0 +1,574 @@
+[
+  {
+    "id": "2017/june/set-a:q67",
+    "contentSha256": "697978e5085217b35ae6db9fe82a1bd929248c858081fd63c6cd0b63a1a15b12",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "In the usual normal-error model, the given interval extends one standard deviation on each side of the mean."
+  },
+  {
+    "id": "2017/june/set-a:q68",
+    "contentSha256": "268417e3c8b0ce822ca87fda19f8243f30699a3f3941bd66f4dffd2ab6c729c7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Density-gradient centrifugation and cell sorting discriminate populations by physical properties and measured cell signals."
+  },
+  {
+    "id": "2017/june/set-a:q69",
+    "contentSha256": "1a15a64476c0b059084520d071f8a166d213d5c35518429718e616fd58537b4f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "The common co-translational lipidation example modifies a newly exposed N-terminal glycine."
+  },
+  {
+    "id": "2017/june/set-a:q70",
+    "contentSha256": "ea15bbcd1f4f4dca878eec1ac62de7158418749c86f1bb0293fda84871efced9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "A Western blot using a modification-sensitive readout can detect phosphorylation of a specific protein."
+  },
+  {
+    "id": "2017/june/set-a:q71",
+    "contentSha256": "16675ff90251f6d3a89ab1d1b58c6be57db39dd336124ead06f68a4900cfd52c",
+    "status": "unverified"
+  },
+  {
+    "id": "2017/june/set-a:q72",
+    "contentSha256": "6c7d6b5bb1f03c7e7b2bbf9789f8661227ba582535b9541f108a2e5206fa7207",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-01"
+    },
+    "related": [],
+    "topicRationale": "Backbone conformational distributions, preservation of protein fold, and denaturation without chemical reduction are separable structural concepts."
+  },
+  {
+    "id": "2017/june/set-a:q73",
+    "contentSha256": "2b8b9a9b8d2d4b06f6e094b1be6f222aad54fa1576aa0fa3644be3de6ab67232",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-02"
+    },
+    "related": [],
+    "topicRationale": "Natural nucleic acid chemistry includes multiple methylated or sulfur-containing modified nucleosides, with distinct substitution positions."
+  },
+  {
+    "id": "2017/june/set-a:q74",
+    "contentSha256": "5d55f4d30b6cbcd55fa23484da71bce2a8a754d831a6135fdae5606097da99ae",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-01"
+    },
+    "related": [],
+    "topicRationale": "Metabolic control depends on allosteric effects and on the ability of amino-acid carbon skeletons to enter central pathways."
+  },
+  {
+    "id": "2017/june/set-a:q75",
+    "contentSha256": "8a961260ea9d0700a21f861c6517d52cd5abbff8417d24a1a1e7c2b8108aeddd",
+    "status": "unverified"
+  },
+  {
+    "id": "2017/june/set-a:q76",
+    "contentSha256": "a8fbbbdaa2b42fec3b375aec253dcfecf88ece488afd9bf254e8b8ac95182cea",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Comparing catalytic efficiency requires dividing turnover by the Michaelis constant, not comparing either parameter alone."
+  },
+  {
+    "id": "2017/june/set-a:q77",
+    "contentSha256": "accd3a1372bc130085ed46aef7fa4d68d42546086d9b576cd139b8dd60e53622",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Multiple long hydrophobic helices together with resistance to high-salt extraction support integral membrane topology."
+  },
+  {
+    "id": "2017/june/set-a:q79",
+    "contentSha256": "89ddd2b67a22e0dcb42c66bd133d053a2dcba64fed4e781cd243aff29db422d3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Affinity chromatography exploits recognition of the receptor by a selective binding ligand."
+  },
+  {
+    "id": "2017/june/set-a:q80",
+    "contentSha256": "f151121f782e0011b5746a83964f66fe2abbad66df38eb8dd4be956cdc4a811d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Opposing cell-size phenotypes signal premature versus delayed mitotic entry, reflecting distinct effects on CDK regulation."
+  },
+  {
+    "id": "2017/june/set-a:q81",
+    "contentSha256": "3a0deadf67c66581f0b87e4047a5d5742a1308b487baed33da1de3c1f7237b20",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-c",
+      "subsectionId": "u09-c-01"
+    },
+    "related": [],
+    "topicRationale": "The table distinguishes microbial lineages and ecological groups by morphology, lifestyle, and metabolic properties."
+  },
+  {
+    "id": "2017/june/set-a:q82",
+    "contentSha256": "4e005896abcb1dd878bd82fe83e0284b5ea20e1ee392e1e6e7d695c8ef0df787",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-04"
+    },
+    "related": [],
+    "topicRationale": "Tay–Sachs is a lysosomal storage disorder involving impaired ganglioside breakdown."
+  },
+  {
+    "id": "2017/june/set-a:q84",
+    "contentSha256": "4cd6a5069f4a28d36a6410871f670fc165796daab165b6f5e23c789ec36a798a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "The antibiotic acts at the large ribosomal subunit's peptidyl-transferase center rather than by blocking the exit site."
+  },
+  {
+    "id": "2017/june/set-a:q85",
+    "contentSha256": "e48c93b6ff5e1a10eb3a26d3b72d496f3c63a3064d8001674afc33d45b1fdf65",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "A cis-acting operator mutation does not make a separate functional reporter gene constitutive; induction and catabolite control shape the plotted response."
+  },
+  {
+    "id": "2017/june/set-a:q86",
+    "contentSha256": "07522bac15167e23ae60438ab3006cc6e837d7ae8976ebabb1dcec95c9420d19",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "With a bidirectional bacterial replication origin, both parental strands serve as lagging-strand templates at different forks."
+  },
+  {
+    "id": "2017/june/set-a:q87",
+    "contentSha256": "acb4f6ba81a1c23084108b97384bb2374ffd7af455e8dfc670360c7b2c34ff71",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Capping removes the terminal gamma phosphate and adds a guanosine through an unusual triphosphate linkage."
+  },
+  {
+    "id": "2017/june/set-a:q88",
+    "contentSha256": "a2601a755cef2e89a7fb1d34038468d0c53f1baacae6e7aa66ba6d1a4cb7f649",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-e",
+      "subsectionId": "u02-e-01"
+    },
+    "related": [],
+    "topicRationale": "Overlapping rounds of chromosome replication explain cell divisions occurring more frequently than one complete replication interval."
+  },
+  {
+    "id": "2017/june/set-a:q89",
+    "contentSha256": "de261c0d9b20a0df9d4c506f214d3407451f985198f86293152f109e53495914",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-01"
+    },
+    "related": [],
+    "topicRationale": "Pattern-recognition receptors have characteristic ligand specificity and link innate recognition to downstream signaling."
+  },
+  {
+    "id": "2017/june/set-a:q90",
+    "contentSha256": "5a63a9a37fc090bba6074aa5f29e97d69473aa8d23b26aaf5f25f065fcef524b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Targeting Smoothened interrupts Hedgehog signaling downstream of Patched regulation."
+  },
+  {
+    "id": "2017/june/set-a:q91",
+    "contentSha256": "b53ea9b4b8757de02e9c7ec31cd45854d142b93ee4cb5b008d7a7e21fb34e1da",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-02"
+    },
+    "related": [],
+    "topicRationale": "cAMP binding to PKA regulatory subunits relieves inhibition of catalytic subunits rather than tightening the inhibitory association."
+  },
+  {
+    "id": "2017/june/set-a:q92",
+    "contentSha256": "9bf5d3c04bb1bc64a768a4343e93865e792a9f797a9455bd9730cb0b1409ef04",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-03"
+    },
+    "related": [],
+    "topicRationale": "Apoptosis proteins can be organized by localization and by where they act within the protease and mitochondrial pathways."
+  },
+  {
+    "id": "2017/june/set-a:q93",
+    "contentSha256": "3b8d32aff7d22ea7d4a92cfdc298d0d0c11af06c6cc5c5d7d4c1d7569f1f1152",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Extracellular matrix proteins differ in subunit organization, assembly pattern and adhesive or structural roles."
+  },
+  {
+    "id": "2017/june/set-a:q95",
+    "contentSha256": "b3927f28fc02ab7ce5ed229fd41cdde3b7a68246691a600962a4bf9b6e8d5c08",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Stem-cell potency ranges from relatively narrow multipotency to broader developmental potential and is not equivalent to totipotency."
+  },
+  {
+    "id": "2017/june/set-a:q96",
+    "contentSha256": "ae479eb8c86b75ed2f28ce6b755b7f85b7189127fda4317956dcc3a56355b7f3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Tunicate blastomeres illustrate how autonomous developmental information coexists with cell–cell induction for selected tissues."
+  },
+  {
+    "id": "2017/june/set-a:q97",
+    "contentSha256": "97987b7f371130275c270821ffc49326e9c894ddd23b54999834418948f19a77",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Inhibiting GSK3 in ventral blastomeres can stabilize beta-catenin and permit formation of a second axis."
+  },
+  {
+    "id": "2017/june/set-a:q98",
+    "contentSha256": "e86c845e7c158d16ceca3737b1e9b7bf6baf51eef714745060464ee68f87314f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "The regulatory network and time curves contrast declining juvenile repressors with increasing adult and flowering-promoting activities."
+  },
+  {
+    "id": "2017/june/set-a:q99",
+    "contentSha256": "80a475837fd85897144fd91a7668770bfcf8b78d253b0bf9088c2615fe0618a1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "A secreted organizer factor can inhibit ventralizing BMP signals and induce a secondary axis in a competent field."
+  },
+  {
+    "id": "2017/june/set-a:q100",
+    "contentSha256": "738c2c344fc4c1407524f5606a6685ccc9244d9da4c27a1006c1d7c64e4413cd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Ectopic Hox gene expression changes appendage identity, whereas loss of normal Hox function can cause reciprocal transformations."
+  },
+  {
+    "id": "2017/june/set-a:q101",
+    "contentSha256": "268f1f9a2403972583740d08a0dbace3685aeee7b8647d55577fd612956a0c67",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Blocking the two photosystems at different points produces distinct consequences for downstream electron flow."
+  },
+  {
+    "id": "2017/june/set-a:q102",
+    "contentSha256": "97888f33f28ce4b611b83e0a62949a22810157ef8d6c25081687694ca9979259",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Plant-cell water potential combines pressure and solute terms and drives net movement down its gradient."
+  },
+  {
+    "id": "2017/june/set-a:q103",
+    "contentSha256": "4e7d8dd0e942e9dde3f1c110a5e5585521caa61ef7adcf7d13ba50f73ce41b79",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-02"
+    },
+    "related": [],
+    "topicRationale": "The flowering outcomes identify a short-day plant that responds to a sufficiently long uninterrupted night."
+  },
+  {
+    "id": "2017/june/set-a:q104",
+    "contentSha256": "bd391c9420b02f10a1bc2e0a63177cbf6fa6aa32913ca31f36a139f54c33a765",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "The final red or far-red treatment in the original figure reversibly determines the active phytochrome state and germination."
+  },
+  {
+    "id": "2017/june/set-a:q105",
+    "contentSha256": "980e35d679d54ce62f78cd7f131e2d3ccb7bf7bbc079a199c74130c4cba2c7f1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-g",
+      "subsectionId": "u06-g-01"
+    },
+    "related": [],
+    "topicRationale": "Terpene classes are distinguished by carbon number and the number of isoprenoid units in their precursors or products."
+  },
+  {
+    "id": "2017/june/set-a:q106",
+    "contentSha256": "fbd58fdb07204aa98169f76524c1345ea3019dcba619e250a840298e1a017fa9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Genetic perturbations support a meristem size circuit in which CLAVATA signaling restricts WUS-supported stem-cell activity."
+  },
+  {
+    "id": "2017/june/set-a:q107",
+    "contentSha256": "5f6053f66d8597ec0469a09dc01561dd4ab7d22b03094d02e03171ae6e03ba02",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-f",
+      "subsectionId": "u07-f-01"
+    },
+    "related": [],
+    "topicRationale": "Late proximal chloride diffusion can make the tubular lumen positive and drive secondary paracellular sodium reabsorption."
+  },
+  {
+    "id": "2017/june/set-a:q108",
+    "contentSha256": "309d18899f293b6b1d7bc6444dcb68de092e4b54b63b35e85686dc18adadc1c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Delayed potassium conductance moves the membrane near the potassium equilibrium potential during after-hyperpolarization."
+  },
+  {
+    "id": "2017/june/set-a:q109",
+    "contentSha256": "9e556caa3aaee30ef481a2972b4d5bff0fe14077c0433fb21191f961986dab17",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "The autonomic blockade curves separate vagal restraint of resting rate from sympathetic drive."
+  },
+  {
+    "id": "2017/june/set-a:q110",
+    "contentSha256": "eb93550152a3fdc2a888aa029b06529b785d7c06cd05bf6c560a03ad716bf821",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Increased acidity, carbon dioxide and temperature favor oxygen unloading; elevated 2,3-BPG also decreases affinity."
+  },
+  {
+    "id": "2017/june/set-a:q111",
+    "contentSha256": "97224d789a31bbbf6c4196599341945c5100e376cc55a54b28e795c9959d4a2c",
+    "status": "unverified"
+  },
+  {
+    "id": "2017/june/set-a:q112",
+    "contentSha256": "9521464c8ecf170d8de1b421b68facb8827840f4237f91142b3a6a8071824576",
+    "status": "unverified"
+  },
+  {
+    "id": "2017/june/set-a:q113",
+    "contentSha256": "933d4fb42a14353f3607a145c21959aeda51174b47cf30dc9acf540546829f18",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "With cis linkage at 10 cM, parental gametes each occur at 45 percent and recombinant ones each at 5 percent; map these to the pigment pathways."
+  },
+  {
+    "id": "2017/june/set-a:q114",
+    "contentSha256": "08237f797172d7fe5710b55102c7bba44e35779f5516f9c0bad8768f384aa86f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-03"
+    },
+    "related": [],
+    "topicRationale": "Intramolecular recombination between inverted repeats flips the intervening segment rather than deleting it."
+  },
+  {
+    "id": "2017/june/set-a:q115",
+    "contentSha256": "0233af5f190e4e59fbd64639b14a242786edde923655a71eb64c7f694e731e00",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "The responsible chromosome must be present in every positive hybrid and absent from every negative one."
+  },
+  {
+    "id": "2017/june/set-a:q116",
+    "contentSha256": "faf0b7062934d0059db628ee0fdbfb4ba66580db8d47a1656e45b9342bfff1f5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-03"
+    },
+    "related": [],
+    "topicRationale": "The offspring marginals support a testcross-type ratio at the body-color locus and a heterozygote cross at the wing locus."
+  },
+  {
+    "id": "2017/june/set-a:q117",
+    "contentSha256": "ef055f320e7e80aa0c9bc801feaa8c08bbd1cbce6296318e746ca834c0a82312",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Loss of a restriction site can track an autosomal recessive allele across a family."
+  },
+  {
+    "id": "2017/june/set-a:q118",
+    "contentSha256": "817a078bb64be0bb14a6971a7d0531d777b072058d81b0a669e87d67915918f0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Cotransduction frequencies come from counting cosegregating markers among the selected progeny."
+  },
+  {
+    "id": "2017/june/set-a:q119",
+    "contentSha256": "4adf660b9f447870efd02c4b336a93eb13756fc5170c9a02afb404e3c73bc6ce",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Early embryological characters distinguish major animal lineages and the developmental modes by which body cavities form."
+  }
+]

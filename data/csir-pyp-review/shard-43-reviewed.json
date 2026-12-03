@@ -1,0 +1,588 @@
+[
+  {
+    "id": "2018/december/set-a:q28",
+    "contentSha256": "18c87c46f92064c0d7dc282e044120195601f2ba5d6786fa28bf4b64dee4e6ee",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-02"
+    },
+    "related": [],
+    "topicRationale": "ER protein folding depends on processing and chaperones."
+  },
+  {
+    "id": "2018/december/set-a:q29",
+    "contentSha256": "3a3887a6f39471a442520cf55253d3f1643823dcf585561e30653997d7087d64",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "DNA and RNA polymerization both proceed five-prime to three-prime."
+  },
+  {
+    "id": "2018/december/set-a:q30",
+    "contentSha256": "75b1d8430400882c306f5c82097e1db4a04a22ca915b543c6e50a446a7ee9779",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Template complementarity and codon assignments determine a translated peptide."
+  },
+  {
+    "id": "2018/december/set-a:q31",
+    "contentSha256": "ed7814d0f975b22c106d201dfc07a06d39feafa110b3f0c3ab3a27c684fbee54",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "RNA polymerase II produces mRNA and selected noncoding RNAs."
+  },
+  {
+    "id": "2018/december/set-a:q32",
+    "contentSha256": "74c0b779af7318b6ae54614b8312413ede8a2785fe7d5aa34c2c345b8c8d9e22",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-01"
+    },
+    "related": [],
+    "topicRationale": "Viruses vary in their interactions with host immune cells."
+  },
+  {
+    "id": "2018/december/set-a:q33",
+    "contentSha256": "0f78b45338671d3ce42939f3e9a380a778e5f4d407bb20e32f4f0193d477b4ff",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Rapamycin inhibits the mTOR growth-signaling pathway."
+  },
+  {
+    "id": "2018/december/set-a:q34",
+    "contentSha256": "7ad45fd5d6aae2ce93f10084946d3d235e7e288d90f4fff0acd07f3f46e13edc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Tumor categories distinguish developmental origins of malignant cells."
+  },
+  {
+    "id": "2018/december/set-a:q35",
+    "contentSha256": "53b5f99342ad7e35e4aaec6f9bcb7cf4b2d59af0ac0bff060c6d2f47f8775a76",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Cytotoxic lymphocytes use granzymes to initiate cell death."
+  },
+  {
+    "id": "2018/december/set-a:q36",
+    "contentSha256": "3dd1d5d62df43398846ed8893ebc6c22fc4dbe2e4b995a8fd319a03de288a3e1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-01"
+    },
+    "related": [],
+    "topicRationale": "The sperm acrosome is a Golgi-derived enzyme-containing vesicle."
+  },
+  {
+    "id": "2018/december/set-a:q37",
+    "contentSha256": "b7ad3793acdcc20a8a9dcf4b8dc9cb06c66d8844441364d135c2c99a14222a12",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Ectopic Wnt signaling induces extra Hydra organizer structures."
+  },
+  {
+    "id": "2018/december/set-a:q38",
+    "contentSha256": "26595efb5e9e723d701b881a3fc9af70af0ef68f6ad878cbe0f4b396adc46568",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "BMP concentration influences neural versus epidermal specification."
+  },
+  {
+    "id": "2018/december/set-a:q39",
+    "contentSha256": "b75f2bd68eb79718018e4c650548e5923aae50173f0ec332d589a290b9ed2c21",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "The embryonic hypophysis contributes to the root meristem."
+  },
+  {
+    "id": "2018/december/set-a:q40",
+    "contentSha256": "8a966f4d8ccd47368046d15dc7d4e4184dca0fbf43b0a069d2fd4975ac2d413c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Low calcium mobility makes deficiencies affect young tissue first."
+  },
+  {
+    "id": "2018/december/set-a:q41",
+    "contentSha256": "4a5dbffb11e2e7160c3b0bb519a3b2a7f5e5501d41cb0f15b7c19130cd429b23",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-02"
+    },
+    "related": [],
+    "topicRationale": "Photorespiration raises the carbon dioxide compensation point in C3 plants."
+  },
+  {
+    "id": "2018/december/set-a:q42",
+    "contentSha256": "023a2c7084f2c94b1f8afd39a9e9de64a501e9920be7aea7297c9b0841bc2dd2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "The Casparian strip blocks uncontrolled apoplastic transport."
+  },
+  {
+    "id": "2018/december/set-a:q43",
+    "contentSha256": "7bde9a70648c42647747133abe7b1da67de032950d23f7de669e2da7aec3066a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Phloem transports photosynthate as sugars."
+  },
+  {
+    "id": "2018/december/set-a:q44",
+    "contentSha256": "e995ecab52f29751aa203cac5ed19b82912bb65d7512b19423a4ba5f2913c322",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Vascular endothelium releases characteristic paracrine signals."
+  },
+  {
+    "id": "2018/december/set-a:q45",
+    "contentSha256": "8af8478eb2664c0c29bc5ce979915775b4468ffcf2f3a783e3c110a66ce1466b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Mayer waves relate to oscillatory neural control of arterial pressure."
+  },
+  {
+    "id": "2018/december/set-a:q46",
+    "contentSha256": "46e47e6ba4a89af906bc496c04c590345c2b3b9c24b147866418f7e888c302d8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-a",
+      "subsectionId": "u07-a-01"
+    },
+    "related": [],
+    "topicRationale": "Erythrocyte maturation depends on specific nutrients."
+  },
+  {
+    "id": "2018/december/set-a:q47",
+    "contentSha256": "e02c1fa9342dec6171990385eee6ebfb86c0428c36a900b6232171b4292ec2d8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-02"
+    },
+    "related": [],
+    "topicRationale": "Angiotensin II influences blood pressure and baroreflex control."
+  },
+  {
+    "id": "2018/december/set-a:q48",
+    "contentSha256": "f456d8f58abff3318ce722c1be9904f80321cd73e0b0a3c790e8c5fb027ebcc2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "An unaffected sibling of an affected child has a conditional carrier probability."
+  },
+  {
+    "id": "2018/december/set-a:q49",
+    "contentSha256": "f4357491124da1ef6e3c33ee49d9f42f38ae717566cc15c86b8938196e9e6bda",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-01"
+    },
+    "related": [],
+    "topicRationale": "An X-linked lethal allele changes the surviving sex ratio."
+  },
+  {
+    "id": "2018/december/set-a:q50",
+    "contentSha256": "f9fea0b30388b30f7a2bf971648864017e021b2d3432c36d3f4e9a5e4e4d79d4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Deamination of methylcytosine generates thymine."
+  },
+  {
+    "id": "2018/december/set-a:q51",
+    "contentSha256": "c0d71200adaffb59f6bf986857a7c97af5d572ba53a54d6bf9138df2a198c811",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Allele frequency follows genotype counts in a diploid population."
+  },
+  {
+    "id": "2018/december/set-a:q52",
+    "contentSha256": "2e64848a9ad2767abbd01e5705843ab9100869cc3433c398d51a9bf1c75b27ca",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-b",
+      "subsectionId": "u09-b-02"
+    },
+    "related": [],
+    "topicRationale": "Standard plastid barcode loci support plant identification."
+  },
+  {
+    "id": "2018/december/set-a:q53",
+    "contentSha256": "7449da3dfbbcd8f6a86e439d717dddad0a801818d2fcad901e0ac065899d36c5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Ctenophores and placozoans differ in symmetry and tissue organization."
+  },
+  {
+    "id": "2018/december/set-a:q56",
+    "contentSha256": "a33b8d41d85e608d9f2a38e72f6dfd8fabe2b24c8ffdb5c9fd40155338c42f9e",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/december/set-a:q57",
+    "contentSha256": "9b19da27f69dd57d1b0463747fc73a987c623946d1b03371c5d00bf63287a059",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Island richness equilibrates when colonization matches extinction."
+  },
+  {
+    "id": "2018/december/set-a:q58",
+    "contentSha256": "7ad85c5bb1ed405a4e319674c678c955ae55994b616c3c93138e076386ac7847",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Absolute logistic growth peaks at half the carrying capacity."
+  },
+  {
+    "id": "2018/december/set-a:q59",
+    "contentSha256": "54c4d82f794432fd906fb91c4efbba0a77c81fdcddf47a3a2891b531b5a3f139",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Upwelling replenishes surface nutrients and supports primary production."
+  },
+  {
+    "id": "2018/december/set-a:q60",
+    "contentSha256": "65c58060d07038b09d26593b846dbd8c14316f27211835bc0b422828d70d259f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Direct, shared-resource and apparent competition differ mechanistically."
+  },
+  {
+    "id": "2018/december/set-a:q61",
+    "contentSha256": "a5fba3381035a521406f54ed79507f5fbdab6f42103d5783db884a51cc7113f2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Hardy–Weinberg homozygote frequencies determine heterozygote frequency."
+  },
+  {
+    "id": "2018/december/set-a:q62",
+    "contentSha256": "83f6b574aa453908984fa44e26982ea1b2925328aced459e3cf6dab1f7574b61",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "Polyandry can generate female-biased mating competition."
+  },
+  {
+    "id": "2018/december/set-a:q63",
+    "contentSha256": "70efccb246db53372323d0eec708abb8ce59eedaa987589825b681a604e3f7aa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Random mating changes genotype proportions but not allele frequencies."
+  },
+  {
+    "id": "2018/december/set-a:q64",
+    "contentSha256": "98ff4b8147fd7c0dd649550f671693218e675f9f4f508ceca0676d59be1efc6b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Dominant presence–absence bands distinguish marker classes."
+  },
+  {
+    "id": "2018/december/set-a:q65",
+    "contentSha256": "3ff712f82a719818d0b13965a6d08b6c1a0a92a2e93295eae24f9aeceef63e56",
+    "status": "withheld"
+  },
+  {
+    "id": "2018/december/set-a:q66",
+    "contentSha256": "5e819af8d026d94c9ed1ddfed63329fbe5fddebc51e8468518138526dcb3697e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-c",
+      "subsectionId": "u13-c-01"
+    },
+    "related": [],
+    "topicRationale": "Complementary selection markers distinguish homologous targeting events in mouse cells."
+  },
+  {
+    "id": "2018/december/set-a:q67",
+    "contentSha256": "7fc4b5a8941ba4aef25e88719f662cc914e1dba688fa86864a35ec06e629fa81",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-a",
+      "subsectionId": "u14-a-01"
+    },
+    "related": [],
+    "topicRationale": "Nonionic detergent can solubilize membrane proteins without strong denaturation."
+  },
+  {
+    "id": "2018/december/set-a:q68",
+    "contentSha256": "ed8eed482c8790aa7b77134633e1f7614bef7b97dc2b0930e02ffdda72d081cd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Parametric inference can be sensitive to extreme observations."
+  },
+  {
+    "id": "2018/december/set-a:q69",
+    "contentSha256": "c5325baaae4a650a6f305b020e9ec19eb016a18d172b1e1b890b601e34cd1772",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-a",
+      "subsectionId": "u13-a-01"
+    },
+    "related": [],
+    "topicRationale": "Type II restriction enzymes can produce blunt or staggered fragments."
+  },
+  {
+    "id": "2018/december/set-a:q70",
+    "contentSha256": "01607d9fc259da65eb72c384d72ba82067f05a629d4d7095de0a3291c7f6d821",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-f",
+      "subsectionId": "u14-f-01"
+    },
+    "related": [],
+    "topicRationale": "Laser light provides excitation in confocal microscopy."
+  },
+  {
+    "id": "2018/december/set-a:q71",
+    "contentSha256": "3249f896bb89080cf1569d5fd86a36dd22fab2b1116a0c3dd7ef73ff8a9d6132",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-02"
+    },
+    "related": [],
+    "topicRationale": "Proline and glycine have characteristic beta-turn propensities."
+  },
+  {
+    "id": "2018/december/set-a:q72",
+    "contentSha256": "e108224ad9a621165fec7fa847058a27db63feff0d430eff2f68e922e3fc8309",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-i",
+      "subsectionId": "u01-i-02"
+    },
+    "related": [],
+    "topicRationale": "At melting, enthalpy divided by absolute temperature gives entropy change."
+  },
+  {
+    "id": "2018/december/set-a:q73",
+    "contentSha256": "b78e7a4e52151b2b5dc28491f2e0b76feaff5e2fe6880f2a28f3982b1360a94b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-a",
+      "subsectionId": "u01-a-02"
+    },
+    "related": [],
+    "topicRationale": "Interatomic interactions differ in characteristic energy scales."
+  },
+  {
+    "id": "2018/december/set-a:q75",
+    "contentSha256": "c9ebe0e667865f3a2d708816ae2b1d6b55f2da3dba7aeb2565edaeae679b58d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Noncompetitive inhibition preserves the reciprocal plot x-intercept."
+  },
+  {
+    "id": "2018/december/set-a:q76",
+    "contentSha256": "506d76eda8436658ee6dbabb26064b7de1ac863b7d0534e5ab71fcc5d3dbc814",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-03"
+    },
+    "related": [],
+    "topicRationale": "Microtubule disruption changes pericentrosomal Golgi distribution."
+  },
+  {
+    "id": "2018/december/set-a:q77",
+    "contentSha256": "e3461316c3500c046f02bd2f43114e23cb859c44ddc1c840e37007c545e8c75f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-02"
+    },
+    "related": [],
+    "topicRationale": "Cell fusion reveals phase-specific controls of replication competence."
+  },
+  {
+    "id": "2018/december/set-a:q78",
+    "contentSha256": "fcc2bf4c123050ccb6956316d7bf3f5bff680d7c9a2304d7eee95eed49df0662",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Nuclease sensitivity distinguishes accessible and compact chromatin."
+  },
+  {
+    "id": "2018/december/set-a:q79",
+    "contentSha256": "29d4e2cf74fd2ce5c8af742a5515e7937e6835b0ba94e6d50c5ce867e0cbde5a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-05"
+    },
+    "related": [],
+    "topicRationale": "A cleavable stop-transfer signal can direct proteins to the mitochondrial intermembrane space."
+  },
+  {
+    "id": "2018/december/set-a:q80",
+    "contentSha256": "99e34309b818f81b37d1e7696e161f172bce30ca75ed1e141681edaa02c3663c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-06"
+    },
+    "related": [],
+    "topicRationale": "Microtubule incorporation scales with protofilament count and length."
+  }
+]

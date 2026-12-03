@@ -1,0 +1,525 @@
+[
+  {
+    "id": "2016/june/set-a:q78",
+    "contentSha256": "c5ef61a34621ca5c09bd445cd5dc86e0a8046898e4ecd05b322e73fa70cb0c4a",
+    "status": "withheld"
+  },
+  {
+    "id": "2016/june/set-a:q79",
+    "contentSha256": "901d4297640a4064b5675e6cb0dd24d2284cb1c7a60093e11a5659d641cfafca",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q80",
+    "contentSha256": "203430815e9f72c12b417ed52ebda455f09db8f04920f042f1d8f6b86533c6a1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-03"
+    },
+    "related": [],
+    "topicRationale": "Anion exchange and inhibition explain loading and retention of a membrane-impermeant probe."
+  },
+  {
+    "id": "2016/june/set-a:q82",
+    "contentSha256": "b38817245616e4a61776d84c96babf9bcd30b148ad94f16c85d8c7ee93dfcd33",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Antibody accessibility before and after permeabilization tests membrane protein topology."
+  },
+  {
+    "id": "2016/june/set-a:q83",
+    "contentSha256": "649ff9d50eec832c35101dad1167a5637f31711918bce7e2a37efdb118776489",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Indirect aminoacylation converts glutamate already attached to a glutamine-specific tRNA."
+  },
+  {
+    "id": "2016/june/set-a:q84",
+    "contentSha256": "0997487c3d697a10622c42a2a1be9b661bf37eb1bfcbb82cb7f291086aed74b8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Topoisomerase targeting can harm both tumor cells and normal proliferative cells."
+  },
+  {
+    "id": "2016/june/set-a:q85",
+    "contentSha256": "99fa62291977e33140d4fd69efd7d8833a036df1e0d38edf948477826de87816",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-04"
+    },
+    "related": [],
+    "topicRationale": "Compares cut-and-paste DNA movement with RNA-mediated transposon mobility."
+  },
+  {
+    "id": "2016/june/set-a:q86",
+    "contentSha256": "2ab0da0b290338948778fc555c8c99fabbea863c1403fc931b261ef0295ff8b2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-02"
+    },
+    "related": [],
+    "topicRationale": "Mismatch repair corrects errors remaining after replication proofreading."
+  },
+  {
+    "id": "2016/june/set-a:q87",
+    "contentSha256": "daeb0ff7e51e7dc8466d8c75aa93a051a714c9f571e97cd84870f24c9c8c2a21",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "RNA cap formation preserves a diagnostic phosphate only at the initiating nucleotide."
+  },
+  {
+    "id": "2016/june/set-a:q88",
+    "contentSha256": "6d34654cc124bb89b8ac8d30c2d7b21da83eb52a40bc51dc153269fcf2fad2a7",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q89",
+    "contentSha256": "8b2df2c1b6e760fa90f5f09c9a23266146aaae7590167af18e1a0569c02caca7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-04"
+    },
+    "related": [],
+    "topicRationale": "Antibody fragments retain antigen binding but lose Fc-dependent functions."
+  },
+  {
+    "id": "2016/june/set-a:q90",
+    "contentSha256": "bcf004e61d77e7aa014fa6682444a8e397ad6c18fe4548fbb642bb7fb9a27f9a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-03"
+    },
+    "related": [],
+    "topicRationale": "T-cell responses to processed antigen require compatible presenting molecules."
+  },
+  {
+    "id": "2016/june/set-a:q91",
+    "contentSha256": "f5e4212ffb5ce3e1e759c2c3ee3fa869c035e88bab2632eac2a05f9cf00fbf08",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-01"
+    },
+    "related": [],
+    "topicRationale": "Cadherins and neural adhesion molecules contribute unequally to developmental tissue integrity."
+  },
+  {
+    "id": "2016/june/set-a:q92",
+    "contentSha256": "1b505eeeed09a529f5508f565d4b72e601ae2f601dd7132cd5d8f73888c85cbf",
+    "status": "withheld"
+  },
+  {
+    "id": "2016/june/set-a:q93",
+    "contentSha256": "31b3c08b96d6db36728b7098af462f7f8f7326fd291b995fa60396d1f738613a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "FGF, Hedgehog and Wnt signal through distinct receptor families."
+  },
+  {
+    "id": "2016/june/set-a:q94",
+    "contentSha256": "045333d01c2f716da18579f4e8427b9e441b9cced2211ff30fb59188d37ad625",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Tests how proliferative stem cells can accumulate tumor-promoting alterations."
+  },
+  {
+    "id": "2016/june/set-a:q95",
+    "contentSha256": "254cddd0b01ea8e446d38adeebde2b03c37610f4bc6c5cd8bc4725d1a7903962",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Determination is commitment to a differentiation program."
+  },
+  {
+    "id": "2016/june/set-a:q96",
+    "contentSha256": "cd7a6270ca14aa43f7e38b78fd91ddd36bc02b9679241a366bd74e6e4a7fcede",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-03"
+    },
+    "related": [],
+    "topicRationale": "Limb mesenchyme retains regional identity while responding to signals from an ectodermal ridge."
+  },
+  {
+    "id": "2016/june/set-a:q97",
+    "contentSha256": "87a5f62a928f96d93f3327e8ed84baebd771ad70db0a8916b6850db13789d50e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-01"
+    },
+    "related": [],
+    "topicRationale": "Loss of the structure after cell ablation indicates autonomous specification."
+  },
+  {
+    "id": "2016/june/set-a:q98",
+    "contentSha256": "ed8c25e95534a01ee904c1f29c7128546a6acb7ef2338ccb3713b67d4188e780",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Dose-dependent morphogen effects change positional identity during limb development."
+  },
+  {
+    "id": "2016/june/set-a:q99",
+    "contentSha256": "5a4e907ce0817d4ed59d52188083a820fd57c6ce4f1f69484f60c01c00d85905",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes asexual seed formation, clonal propagation and embryo-sac origins."
+  },
+  {
+    "id": "2016/june/set-a:q100",
+    "contentSha256": "65bba95f259bdeca9d83107dfe85fd166b981a49e05eedd4d848d0775e722fc7",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q101",
+    "contentSha256": "425ef2c869d1637dbb212a2d0f493ca946b110dfd005c5cd229ede50d998cb92",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Contrasts plant pathogen lifestyles and stages of tissue damage."
+  },
+  {
+    "id": "2016/june/set-a:q102",
+    "contentSha256": "3bff06796566ec23cdd6b3068ab181d4b2b89722df793ea949975e74ae537aee",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Light changes ubiquitin-dependent turnover of regulators of photomorphogenesis."
+  },
+  {
+    "id": "2016/june/set-a:q103",
+    "contentSha256": "0fb7e3cffc164c6d524877f6a3d27447f5dde116736e6a5e045eb3c3d2c60f6c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-d",
+      "subsectionId": "u06-d-01"
+    },
+    "related": [],
+    "topicRationale": "Auxin-dependent removal of repressors alters ARF-controlled transcription."
+  },
+  {
+    "id": "2016/june/set-a:q104",
+    "contentSha256": "1cd7d2ee9dd51723741de566df6543ca69683ca4c0805505130438e219d57da4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-a",
+      "subsectionId": "u06-a-01"
+    },
+    "related": [],
+    "topicRationale": "Photosystem I distribution and electron transfer are components of light reactions."
+  },
+  {
+    "id": "2016/june/set-a:q105",
+    "contentSha256": "e6a74732ea4f52d819f14a360eb5beda80abb4de01be11337d2970c5fb2e9c0f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-02"
+    },
+    "related": [],
+    "topicRationale": "Rubisco oxygenation initiates photorespiratory carbon salvage."
+  },
+  {
+    "id": "2016/june/set-a:q106",
+    "contentSha256": "8121ad7faebfdb3800765fe4efef1b1da60d7d425f986cb8881ed504aab2b4be",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-02"
+    },
+    "related": [],
+    "topicRationale": "Photosynthate is exported from chloroplasts and partitioned into transportable carbohydrates."
+  },
+  {
+    "id": "2016/june/set-a:q107",
+    "contentSha256": "6a91a248222e713e6c8dc67dfa5c545cc32c94a556b486d5dad44cb01c622415",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Rayleigh matching primarily tests differences in medium- and long-wave cone sensitivity."
+  },
+  {
+    "id": "2016/june/set-a:q108",
+    "contentSha256": "84738b3c03ca370a1998db8d7deabb4a416d82670be400334ae5cc781ec9e6f1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-d",
+      "subsectionId": "u07-d-01"
+    },
+    "related": [],
+    "topicRationale": "Ion conductances account for voltage overshoot in an axonal action potential."
+  },
+  {
+    "id": "2016/june/set-a:q109",
+    "contentSha256": "7e8342bb29f83d232445d7ef947e46481dbfeac1442ada8eae5cb826d79fa5c3",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-i",
+      "subsectionId": "u07-i-01"
+    },
+    "related": [],
+    "topicRationale": "Lactose handling and fermentation can account for different tolerance of milk and curd."
+  },
+  {
+    "id": "2016/june/set-a:q110",
+    "contentSha256": "92229dcc1acce383f4f86142b405f7ce477ca1efd65dfcb1e84910ae80ea3c1e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-l",
+      "subsectionId": "u07-l-01"
+    },
+    "related": [],
+    "topicRationale": "Insulin-responsive uptake differs from intestinal absorptive glucose transport."
+  },
+  {
+    "id": "2016/june/set-a:q111",
+    "contentSha256": "3647de06e1d7e6fb885e3dc16bfde1ed3ccaafa9a3d56575d0e5e50a41c0248d",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q112",
+    "contentSha256": "05f869b6ca9d6e1a9dcc39509f767b7430fd95e8fe5d8cc798ffdfe820e2dc69",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Vasopressin released by the posterior pituitary increases distal nephron water recovery."
+  },
+  {
+    "id": "2016/june/set-a:q113",
+    "contentSha256": "c4841855b48545387c5c2c8d422b5bd46aa9e345d8dffad5f6459dec08aeb07e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Recombinant classes from a three-point testcross estimate interlocus distances."
+  },
+  {
+    "id": "2016/june/set-a:q114",
+    "contentSha256": "5831a9e0a1350354fc3ff06864b51040ae228a449e90a29466c79e74aaa1227b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Allele frequencies in a tetraploid give expected genotype classes via binomial expansion."
+  },
+  {
+    "id": "2016/june/set-a:q116",
+    "contentSha256": "88465771f08defb871f1de1da27f7689e20ffcb89f98b9af1736c2133ed1b77d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "Both independently segregating gene functions are required to produce the end product."
+  },
+  {
+    "id": "2016/june/set-a:q117",
+    "contentSha256": "f3d8d3cc92f88d23676ccc988539f3198a8af517c748852b8a7b0062ad154b6e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Silencing associated with an X-chromosomal segment reflects dosage compensation."
+  },
+  {
+    "id": "2016/june/set-a:q118",
+    "contentSha256": "89127eb1f9c9880e3fbca9d701a6b9a9cceddc20747b4154f093c6a0e5812e8a",
+    "status": "withheld"
+  },
+  {
+    "id": "2016/june/set-a:q119",
+    "contentSha256": "fa3763d5826f813f2caacf85d50f2c01d7591680d58fd2eb135400fa77c14824",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-f",
+      "subsectionId": "u10-f-01"
+    },
+    "related": [],
+    "topicRationale": "Matches example plant species with conservation and invasion classifications."
+  },
+  {
+    "id": "2016/june/set-a:q120",
+    "contentSha256": "bfc37c70ef1faa0e76108d117982680e2a647df9381c0b12a415be9a652fdb7e",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q121",
+    "contentSha256": "9b312eddf69f41dc08702d1443558037e13e76d62e597c322866a9b75d45cd2a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Compares taxon-specific structures for feeding, prey capture and excretion."
+  },
+  {
+    "id": "2016/june/set-a:q122",
+    "contentSha256": "efff3a53091ecef4a0c7cd057c03c7ec5865bbb321a0f60b4b0bd5d95999d75f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Assigns early vertebrate and human appearances to geological periods."
+  },
+  {
+    "id": "2016/june/set-a:q123",
+    "contentSha256": "4a9638930a799e81fe313bd3a6cbd76354d2e8e785156c0e2559b40928f81027",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q124",
+    "contentSha256": "ec86c6041390dee0819fa0d63edff8640ae4eed60f8308fd265d42687c4a8a20",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-d",
+      "subsectionId": "u04-d-02"
+    },
+    "related": [],
+    "topicRationale": "Matches named human diseases with their causative organisms."
+  },
+  {
+    "id": "2016/june/set-a:q125",
+    "contentSha256": "7d7609591f88be3fb3c2687c7c5da98e0727c6d73d4b0237ba84a6ae314af4f4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-01"
+    },
+    "related": [],
+    "topicRationale": "Repeated multiplication by the observed density ratio estimates future abundance."
+  },
+  {
+    "id": "2016/june/set-a:q126",
+    "contentSha256": "12d7a90efbb80f6cdc9090317e17e1094a712a0c131a6b18bd5d6398b1061edb",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-01"
+    },
+    "related": [],
+    "topicRationale": "Production-to-biomass ratios distinguish turnover rates in aquatic and terrestrial systems."
+  },
+  {
+    "id": "2016/june/set-a:q127",
+    "contentSha256": "9ce8f5a826e96cc707defb56b9adf42886f0ffda5b16ed54814e431afa71c6d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "The variance-to-mean relationship distinguishes random, regular and clustered distributions."
+  },
+  {
+    "id": "2016/june/set-a:q128",
+    "contentSha256": "1adb28a00d1549f2373584262268e336d6fb517eb4b2939ae7a73485d5979a08",
+    "status": "unverified"
+  },
+  {
+    "id": "2016/june/set-a:q129",
+    "contentSha256": "0ded20b810b6bda0fdbb6db69a3abcfdc56c7e0039e0c8e0de059a5dc7401ade",
+    "status": "unverified"
+  }
+]

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import {readFileSync} from 'node:fs';
 import { createCsirAudit } from '../data/csir-pyp-audit.mjs';
 import { assembleCsirPractice,csirPracticeReviewDigest,csirPracticeCoverage,csirPracticeRecords,csirPracticeTaxonomy,csirPracticeSyllabus } from '../data/csir-pyp-practice-bank.mjs';
 import { originalPaper } from '../data/past-papers.mjs';
@@ -62,4 +63,23 @@ test('practice publishing fails closed on stale, duplicated, malformed or unsafe
  assert.throws(()=>assembleCsirPractice(audit,[['held content',[{...s,status:'withheld'}]]]),/cannot include/u);
  const {id,contentSha256}=s;
  assert.equal(assembleCsirPractice(audit,[['held',[{id,contentSha256,status:'withheld'}]]]).records.length,0);
+});
+
+test('initial review closes the canonical queue without treating editorial or alias holds as published questions',()=>{
+ if(csirPracticeCoverage.canonicalCandidates===3541){
+  assert.equal(csirPracticeCoverage.untagged,0);
+  assert.equal(csirPracticeCoverage.reviewed,csirPracticeCoverage.canonicalCandidates);
+ }
+ const held=JSON.parse(readFileSync(new URL('../data/csir-pyp-review/unresolved-variant-holds.json',import.meta.url),'utf8'));
+ assert.equal(new Set(held.map(r=>r.aliasId)).size,held.length);
+ const unresolved=new Set(audit.duplicateReview.map(r=>r.id));
+ assert.ok(held.every(row=>unresolved.has(row.aliasId)));
+ if(csirPracticeCoverage.canonicalCandidates===3541)assert.equal(held.length,unresolved.size);
+ assert.ok(csirPracticeCoverage.safetyOmitted>0&&csirPracticeCoverage.reviewOmitted>0);
+ const id='2015/december/set-a:q126';
+ const n=csirPracticeRecords.find(r=>r.id===id);
+ assert.match(n.question.optionText[3],/Nitrosomonas/u);
+ assert.deepEqual(n.grading.acceptedChoices,[3]);
+ assert.ok(n.origins.some(o=>o.entry==='set-b'&&o.questionNumber===125));
+ assert.ok(n.origins.some(o=>o.entry==='set-c'&&o.questionNumber===125));
 });

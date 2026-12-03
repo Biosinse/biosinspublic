@@ -1,0 +1,574 @@
+[
+  {
+    "id": "2014/december/set-a:q112",
+    "contentSha256": "599b68df368a4681b482fd2ee136ea9ca1606484749107990a2aef04e9009819",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Loss of pituitary trophic signals may require downstream hormone replacement."
+  },
+  {
+    "id": "2014/december/set-a:q113",
+    "contentSha256": "3db97d7bd2aa0087c485dda9654924efaa05857d9b7d0d1315fa6ac786ae7943",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-f",
+      "subsectionId": "u08-f-01"
+    },
+    "related": [],
+    "topicRationale": "Balanced tetraploid gametes arise through distinct meiotic pairing configurations."
+  },
+  {
+    "id": "2014/december/set-a:q114",
+    "contentSha256": "b192b2ba78bedd972eaaf0f345683252894114c0ca87b1ed3352dea6ecfb2865",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-b",
+      "subsectionId": "u08-b-01"
+    },
+    "related": [],
+    "topicRationale": "Intercalation-induced frameshifts alter downstream amino-acid sequence."
+  },
+  {
+    "id": "2014/december/set-a:q116",
+    "contentSha256": "be78bba9d9b45598b66d192d4db3dc3c5a28940c1e3544b6941360d20b31ac80",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-c",
+      "subsectionId": "u08-c-01"
+    },
+    "related": [],
+    "topicRationale": "Cotransduction frequencies reveal genetic marker order and proximity."
+  },
+  {
+    "id": "2014/december/set-a:q117",
+    "contentSha256": "69dc0ec368141df57c45a0fbaf5c99ab1969e92fe88cce1053fc6535de18fccf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-a",
+      "subsectionId": "u08-a-02"
+    },
+    "related": [],
+    "topicRationale": "Separate pigment pathways can generate four phenotype classes."
+  },
+  {
+    "id": "2014/december/set-a:q118",
+    "contentSha256": "467d37c30203e61d81741470259dbeff2a2ee493bde65d21c98bfae27e3bc145",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u08",
+      "sectionId": "u08-d",
+      "subsectionId": "u08-d-01"
+    },
+    "related": [],
+    "topicRationale": "Marker cosegregation in a pedigree identifies linkage to a disease locus."
+  },
+  {
+    "id": "2014/december/set-a:q119",
+    "contentSha256": "7a12445d5ced2b7e4ef59571de6ec90cbbe82ddc033bae4af729bc8c92943ace",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Diagnostic insect morphology distinguishes earwigs, mayflies and other groups."
+  },
+  {
+    "id": "2014/december/set-a:q120",
+    "contentSha256": "2d6bf7e318d6c05245ca37caf8be8831503bcdfd139e53c0859706a37f64958b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-g",
+      "subsectionId": "u09-g-01"
+    },
+    "related": [],
+    "topicRationale": "Larval, body-plan and symmetry features distinguish invertebrate groups."
+  },
+  {
+    "id": "2014/december/set-a:q121",
+    "contentSha256": "a158cd264a9ea42859f1eed8596429b45b5ddb0944b42ccc4ec721c48cca56c7",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Amborella combines carpels with vesselless xylem as an early angiosperm."
+  },
+  {
+    "id": "2014/december/set-a:q122",
+    "contentSha256": "d27c1d93400160d556ecaed91c9a041f4f65f84ebfa069663dc5a984ca7b718d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-f",
+      "subsectionId": "u09-f-01"
+    },
+    "related": [],
+    "topicRationale": "Monocot and eudicot pollen commonly differ in aperture count."
+  },
+  {
+    "id": "2014/december/set-a:q123",
+    "contentSha256": "39fb0622e9edd0d2800da3874dd6ff19f3e973f19e5b85a0e037f4f06695fecd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-e",
+      "subsectionId": "u09-e-01"
+    },
+    "related": [],
+    "topicRationale": "Septation, motile spores and symbiosis distinguish classical fungal groups."
+  },
+  {
+    "id": "2014/december/set-a:q124",
+    "contentSha256": "ca3fbf10b72285c6f8469b089a0f1b98982bca532d5886a74e90f82638367faa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-d",
+      "subsectionId": "u09-d-01"
+    },
+    "related": [],
+    "topicRationale": "Euglenid flagella contain characteristic paraflagellar rods."
+  },
+  {
+    "id": "2014/december/set-a:q125",
+    "contentSha256": "6b3a6609a32cdbb36116cf13a35563336b49c8d7545e30a13667bce189d3011d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Food and parental care affect offspring size–number trade-offs."
+  },
+  {
+    "id": "2014/december/set-a:q126",
+    "contentSha256": "b55ef233924f78353f7e826fc874189e42c7e44e8965c54639b8716dd695ed58",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Community diversity responds to disturbance in several distinct ways."
+  },
+  {
+    "id": "2014/december/set-a:q127",
+    "contentSha256": "925323ebe205a2afbdbc2a1a2e5e8f6d142d380671afb3c19656ae2e3e111411",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-01"
+    },
+    "related": [],
+    "topicRationale": "Crossing competition isoclines may imply an unstable interior equilibrium."
+  },
+  {
+    "id": "2014/december/set-a:q128",
+    "contentSha256": "33b15ac81b7fa248ce9020bf570d1ddf6733370b3865dcb00a4a67fb201e2dce",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Dominant, keystone, indicator and flagship species describe distinct roles."
+  },
+  {
+    "id": "2014/december/set-a:q129",
+    "contentSha256": "5821fbb26f3e3827f39a4c353bd4f48c998cbd950e8e9291ccefad8eeaddef6f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-b",
+      "subsectionId": "u10-b-02"
+    },
+    "related": [],
+    "topicRationale": "Net reproduction combines age-specific survivorship and fecundity."
+  },
+  {
+    "id": "2014/december/set-a:q130",
+    "contentSha256": "24f3d317b4588d520c9447dc2c16e9a1b8cd461393c8a949c1970b58b1aee27b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-d",
+      "subsectionId": "u10-d-02"
+    },
+    "related": [],
+    "topicRationale": "Litter chemistry affects decomposition and nutrient turnover."
+  },
+  {
+    "id": "2014/december/set-a:q131",
+    "contentSha256": "61f55d9f3a9e965129346d6af252080b92e4e35fd073670ad99caac41a53c225",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-02"
+    },
+    "related": [],
+    "topicRationale": "Polyandry may yield genetic benefits beyond offspring number."
+  },
+  {
+    "id": "2014/december/set-a:q132",
+    "contentSha256": "9596e1490a025f35f8cf775cb3199c743ce1e93032ebe15b85ed6f21c8fc3504",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Kin selection favors helping when weighted benefit exceeds cost."
+  },
+  {
+    "id": "2014/december/set-a:q133",
+    "contentSha256": "c15d0128ad48d082648d6f61d3053c22c10d02b27bccb91e3b70d79e40669c5e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-h",
+      "subsectionId": "u10-h-03"
+    },
+    "related": [],
+    "topicRationale": "Behavior categories reflect fitness effects on actors and recipients."
+  },
+  {
+    "id": "2014/december/set-a:q134",
+    "contentSha256": "6a85fcea86cec99d158d79a78cd7f45230ea45cc2c25d1710d84199947bd8495",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-03"
+    },
+    "related": [],
+    "topicRationale": "Subtracting recessive homozygotes gives the count carrying a dominant allele."
+  },
+  {
+    "id": "2014/december/set-a:q135",
+    "contentSha256": "ae707763d6686387e12449a78b5d31115b1ff5741c2393c102a08846aa344479",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Stabilizing selection narrows distributions while disruptive selection favors extremes."
+  },
+  {
+    "id": "2014/december/set-a:q136",
+    "contentSha256": "1a95e2e475d447c011c86816e4e887e59b8a287bd485a4d2a50b8c1c80356c3b",
+    "status": "unverified"
+  },
+  {
+    "id": "2014/december/set-a:q137",
+    "contentSha256": "6ee63c540eeb1508471651c1d87dc75132b1c014c3a96e5a186c26ffc1110880",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u12",
+      "sectionId": "u12-e",
+      "subsectionId": "u12-e-01"
+    },
+    "related": [],
+    "topicRationale": "Facultative yeast can sustain fermentation under low oxygen."
+  },
+  {
+    "id": "2014/december/set-a:q138",
+    "contentSha256": "eb9652c71d556fcf87cef9c2fabf217cf908a318a87dffc7bb7919bf0fe45adc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-c",
+      "subsectionId": "u13-c-01"
+    },
+    "related": [],
+    "topicRationale": "Tissue-specific recombinase expression restricts deletion to selected mouse tissue."
+  },
+  {
+    "id": "2014/december/set-a:q139",
+    "contentSha256": "0a8adcb1be97fcc238de50529a29c82ed0d2609d2c24bcb4a11c92caf58faa90",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u13",
+      "sectionId": "u13-d",
+      "subsectionId": "u13-d-01"
+    },
+    "related": [],
+    "topicRationale": "Protoplast fusion can combine plant genomes without sexual compatibility."
+  },
+  {
+    "id": "2014/december/set-a:q140",
+    "contentSha256": "2efd39a159e08564d17c89f67ade94feaab86badb4ccdd38934f5b34c125e18d",
+    "status": "unverified"
+  },
+  {
+    "id": "2014/december/set-a:q141",
+    "contentSha256": "0afbe15a961fd6b226640cb485b591e5ab4264144e61d920b6d17d182533e1e2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Unlabeled and single-color controls clarify flow-cytometry gating."
+  },
+  {
+    "id": "2014/december/set-a:q142",
+    "contentSha256": "4d2d6a9b8f3b08a2931c61f163b6032c36d3f1292d4cf0b14292e6b18caa91ec",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-g",
+      "subsectionId": "u14-g-01"
+    },
+    "related": [],
+    "topicRationale": "Extracellular recordings can weaken from electrode–tissue interface changes."
+  },
+  {
+    "id": "2014/december/set-a:q143",
+    "contentSha256": "1bb8791d0ecec1d0fd364ede15da19f26e9e4557b65a811f65e3d0940f8bcad4",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "Stripping and reprobing distinguishes similar-sized membrane-bound proteins."
+  },
+  {
+    "id": "2014/december/set-a:q144",
+    "contentSha256": "466d9c941dfb9a55be91f3759f5bed837888c603a11e7bd1436cccfb62be269c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-e",
+      "subsectionId": "u14-e-01"
+    },
+    "related": [],
+    "topicRationale": "ChIP enrichment is interpreted against positive and negative controls."
+  },
+  {
+    "id": "2014/december/set-a:q145",
+    "contentSha256": "09669e350d3d2210be71e62fb6254672efa6b1ab64d0f3f774d734f6aa1c2025",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q21",
+    "contentSha256": "913cda6e0869ffa18d69820cd3919f3b516f47c6205805c7782c5f06c945436a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-c",
+      "subsectionId": "u01-c-03"
+    },
+    "related": [],
+    "topicRationale": "Short-range repulsion rises more sharply than many attractions."
+  },
+  {
+    "id": "2013/june/set-a:q22",
+    "contentSha256": "7caae0196ec4b34c03c8f819e3ff20ff61f0979b2d44194ec33f2dd6c4a8947c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-03"
+    },
+    "related": [],
+    "topicRationale": "Alpha and epsilon amino groups have distinct characteristic pKa values."
+  },
+  {
+    "id": "2013/june/set-a:q23",
+    "contentSha256": "004d912f62267dc1dc35a3f04eb24a3f9a01438d1c4f8c89365400e43ea3d77a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-03"
+    },
+    "related": [],
+    "topicRationale": "A protonophore uncouples phosphorylation from electron transport."
+  },
+  {
+    "id": "2013/june/set-a:q24",
+    "contentSha256": "64c386e1c9183047d37e5fb9e48bcfd2ae9b053f8545d2834facb4bb0dea0dcc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-02"
+    },
+    "related": [],
+    "topicRationale": "Glycine increases backbone flexibility and often reduces alpha helicity."
+  },
+  {
+    "id": "2013/june/set-a:q25",
+    "contentSha256": "47581b4414aaf17e0c7b9b3506caee2f21a5aced366638a695cced92bc0b0001",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Acyl-chain unsaturation lowers lipid phase-transition temperature."
+  },
+  {
+    "id": "2013/june/set-a:q26",
+    "contentSha256": "0cb5c12752c2208f6165648027384caa292073cc12c5f6764098e2604aae18d1",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-01"
+    },
+    "related": [],
+    "topicRationale": "Transferred coding sequence follows regulation by its new promoter."
+  },
+  {
+    "id": "2013/june/set-a:q27",
+    "contentSha256": "d3898527930392d9722c9c8807d19eb77847e6da66ce2745bfc93f788928b19e",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-b",
+      "subsectionId": "u02-b-02"
+    },
+    "related": [],
+    "topicRationale": "Outer mitochondrial membrane porins permit small-solute equilibration."
+  },
+  {
+    "id": "2013/june/set-a:q28",
+    "contentSha256": "5868f1ee58f314ed56bbfc8321a0e3dbe5194a8b00a7ec6db1572baf8245e0c8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-01"
+    },
+    "related": [],
+    "topicRationale": "Changes in kinetochore microtubule dynamics allow movement in anaphase."
+  },
+  {
+    "id": "2013/june/set-a:q29",
+    "contentSha256": "be2bae8d290d2ef9b3f682fdc472acd30ef203eb3b90c8d48c1bb0de57aec69b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "AT-rich DNA can facilitate local origin unwinding."
+  },
+  {
+    "id": "2013/june/set-a:q30",
+    "contentSha256": "db5af9a85f0b25b82f2e0a1bad93b4f56064a78e4eb558cc19703ae514789a61",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Sigma confers promoter specificity on bacterial RNA polymerase."
+  },
+  {
+    "id": "2013/june/set-a:q31",
+    "contentSha256": "50112d74439ff648b75fbcb1c38c96b162ef4bf5278adde769da438f69d59bdc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-01"
+    },
+    "related": [],
+    "topicRationale": "Deregulated cap-dependent translation can promote neoplastic transformation."
+  },
+  {
+    "id": "2013/june/set-a:q32",
+    "contentSha256": "cc89311fa1c2f8f6fef290c09d48bb95650d4655fb46a1f6ac165f1099b4f479",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Natural phage–host polymerase interactions alter stage-specific transcription."
+  },
+  {
+    "id": "2013/june/set-a:q33",
+    "contentSha256": "09847fa331fb03c2df37ec335046f4cb07f2022de2ce30a7fd0147c581429986",
+    "status": "unverified"
+  },
+  {
+    "id": "2013/june/set-a:q34",
+    "contentSha256": "42d5cee8f3d444129de14e40a61e060ec5c9f2a19b7f35aac7f55158401d044b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-j",
+      "subsectionId": "u07-j-01"
+    },
+    "related": [],
+    "topicRationale": "Insulin promotes storage and inhibits adipose lipid breakdown."
+  },
+  {
+    "id": "2013/june/set-a:q35",
+    "contentSha256": "bffc1163c0d923437a6751d405572b19d668c6c091287a7fd5603ec1ddb98a54",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Invasion requires degradation of basement membrane components."
+  },
+  {
+    "id": "2013/june/set-a:q36",
+    "contentSha256": "ee8dd217473f8a390d1cc5882ca25715eb9714d4f3d5984bd9f5098254b0201b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Severe combined immunodeficiency impairs cellular and humoral immunity."
+  },
+  {
+    "id": "2013/june/set-a:q37",
+    "contentSha256": "b6eb0bb02865728a63018e08fe4c114608a1d0bfc95881b6d6c25b7af9ab5e62",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-02"
+    },
+    "related": [],
+    "topicRationale": "Chick epiblast contributes to all three germ layers."
+  }
+]

@@ -1,0 +1,567 @@
+[
+  {
+    "id": "2018/june/set-a:q59",
+    "contentSha256": "925099daa4f9d529fd60c58c39225bea089a15d3d8b50a4023ac5b116307d5d0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-a",
+      "subsectionId": "u10-a-02"
+    },
+    "related": [],
+    "topicRationale": "Recognizes the geographic body-size cline described by Bergmann’s rule."
+  },
+  {
+    "id": "2018/june/set-a:q60",
+    "contentSha256": "19f5a7ed5d9f96a8678f0f627434009e94dc8f5ceee50514d84292cd763d194f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u10",
+      "sectionId": "u10-c",
+      "subsectionId": "u10-c-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes ruderal strategies in open, frequently disturbed environments."
+  },
+  {
+    "id": "2018/june/set-a:q61",
+    "contentSha256": "cbfb6ef59b217f5ab9edba6d5bf7bbfce9b72ccf0dc335bd152f26c3ff9339d2",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u11",
+      "sectionId": "u11-c",
+      "subsectionId": "u11-c-01"
+    },
+    "related": [],
+    "topicRationale": "Assesses comparative genomic evidence for duplicated gene regions in related plants."
+  },
+  {
+    "id": "2018/june/set-a:q62",
+    "contentSha256": "730df88c1c94d521c0527102748816b91398d75d32a7cb23b20a34f7cdffb6a9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes radiometric timescales for archaeological and deep geological contexts."
+  },
+  {
+    "id": "2018/june/set-a:q63",
+    "contentSha256": "686e8d91fd77f2f3ad57e0ef33a32817e3059e95e2d23fab530dacc3a634bce9",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-04"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes competing models of modern human origins from earlier hominin dispersal."
+  },
+  {
+    "id": "2018/june/set-a:q64",
+    "contentSha256": "10d1649dc882e0359d6b62be33175a4d9b8aea6a9a0016c50a8f451343f2f078",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u09",
+      "sectionId": "u09-a",
+      "subsectionId": "u09-a-02"
+    },
+    "related": [],
+    "topicRationale": "Defines the direction of the fitness effect under positive frequency dependence."
+  },
+  {
+    "id": "2018/june/set-a:q65",
+    "contentSha256": "126966ff06deafd5682616257a60c79bd5f07b892c9914f1720c2829b1cbd81a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-02"
+    },
+    "related": [],
+    "topicRationale": "Explains multiple charge states in electrospray versus a predominantly singly charged MALDI spectrum."
+  },
+  {
+    "id": "2018/june/set-a:q66",
+    "contentSha256": "8e9e0da6587c89bfbc8394390f13200f9d69ff83480176c5c4397c7ba67a3349",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-b",
+      "subsectionId": "u14-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes thermal-transition calorimetry from methods that probe conformational dynamics."
+  },
+  {
+    "id": "2018/june/set-a:q67",
+    "contentSha256": "aafbfa632b0000b03162f58078d15d1215a84a41e8c7a4b932f36aca050cdc94",
+    "status": "withheld"
+  },
+  {
+    "id": "2018/june/set-a:q68",
+    "contentSha256": "757d6f0c1a1340cf8880215625c85fd5dab059db5dea901e6a8db899d718ef6d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-03"
+    },
+    "related": [],
+    "topicRationale": "Recognizes phosphatidylserine exposure as a cytometric marker of apoptosis."
+  },
+  {
+    "id": "2018/june/set-a:q69",
+    "contentSha256": "f72d09e5d6f80e7e407878c8a143014cce2047e37e12d564316f0721aca10d47",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes transcript-end mapping from simply sequencing a genomic region."
+  },
+  {
+    "id": "2018/june/set-a:q70",
+    "contentSha256": "c11aa9ac4cadd4d734bbae58b8a7bc94134286b03e1d0cda2438f762b7e82d0c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u14",
+      "sectionId": "u14-i",
+      "subsectionId": "u14-i-01"
+    },
+    "related": [],
+    "topicRationale": "Matches conventional mean, median and mode order to skew direction."
+  },
+  {
+    "id": "2018/june/set-a:q71",
+    "contentSha256": "83002225f2c3139fabbe26543925cde76df4da6c7aa746ab97c17683c4d76d9a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-b",
+      "subsectionId": "u01-b-01"
+    },
+    "related": [],
+    "topicRationale": "Identifies aldohexose epimers by comparing individual stereocenters in Fischer projections."
+  },
+  {
+    "id": "2018/june/set-a:q72",
+    "contentSha256": "cd3d654198ba6231fa0fdbad0f4c19ec3788a933346a58ad5615ee097b88af59",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-g",
+      "subsectionId": "u01-g-02"
+    },
+    "related": [],
+    "topicRationale": "Evaluates backbone hydrogen bonding and structural features in turns and helices."
+  },
+  {
+    "id": "2018/june/set-a:q73",
+    "contentSha256": "609fd5004b0b8d1f52c19e4d23ad407d14d95f35a4669adc78a90d3bc515d495",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-01"
+    },
+    "related": [],
+    "topicRationale": "Relates characteristic sugar puckers to duplex nucleic-acid conformations."
+  },
+  {
+    "id": "2018/june/set-a:q74",
+    "contentSha256": "1f903ca865c9d222bec5007323d3c1d4caa3f44e999ef4421c031c21c0aa01ef",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-f",
+      "subsectionId": "u01-f-02"
+    },
+    "related": [],
+    "topicRationale": "Calculates maximum velocity and Michaelis constant from reciprocal plot intercepts."
+  },
+  {
+    "id": "2018/june/set-a:q75",
+    "contentSha256": "6f48132e921659da34c18390787a45851b05350d6cb07a7c5e17dff3e9efc0e0",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-e",
+      "subsectionId": "u01-e-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes energetic coupling, sources of reducing power and proton-motive-force components."
+  },
+  {
+    "id": "2018/june/set-a:q76",
+    "contentSha256": "b2825d03d41a3b02384ee3570c6b0d3ed5f17e508796b4010b6156577b3e2fdf",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-j",
+      "subsectionId": "u01-j-02"
+    },
+    "related": [],
+    "topicRationale": "Matches lipid-metabolism and membrane-remodeling enzymes with their substrate transformations."
+  },
+  {
+    "id": "2018/june/set-a:q78",
+    "contentSha256": "3873cd94e3cce64a712e57caacbe907b92465d7d003a5dcb890429baba55707b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-06"
+    },
+    "related": [],
+    "topicRationale": "Computes membrane electric-field magnitude from voltage across its thickness."
+  },
+  {
+    "id": "2018/june/set-a:q79",
+    "contentSha256": "ba90d4a6601d8a03295b897cb20f2ce923f7b06ab536fa4505ff27648acb308b",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Infers membrane topology from accessibility of a lipid-associated surface group."
+  },
+  {
+    "id": "2018/june/set-a:q80",
+    "contentSha256": "3547938e7f0863a0a9cb3822d82ded418e4cd7bdeae74d355241bcb1685a6219",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-d",
+      "subsectionId": "u03-d-02"
+    },
+    "related": [],
+    "topicRationale": "Connects centromeric heterochromatin and its regulatory factors with position-dependent gene silencing."
+  },
+  {
+    "id": "2018/june/set-a:q81",
+    "contentSha256": "bc2e9b72e4b9a0a823f00fc81713eff25bdd16e486b1bae2723ba7e2e8d132cc",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-a",
+      "subsectionId": "u02-a-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets fluorescent receptor redistribution after cell fusion as evidence of lateral mobility."
+  },
+  {
+    "id": "2018/june/set-a:q82",
+    "contentSha256": "1873c8ed79c6691e3b09c00dc3842371ee35ad9b20864c19fa2771f821d73156",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/june/set-a:q83",
+    "contentSha256": "6fcb02f6f799093f4e8602fd44bc78d564e7fa399009aeb547dd6c69fc86a409",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes how actinomycin inhibits transcription from claims about RNA polymerase activity."
+  },
+  {
+    "id": "2018/june/set-a:q84",
+    "contentSha256": "761d151f9a5b148f217a14fbf0c7a753f127cd3f5014fe6ee8e509320c12997a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-b",
+      "subsectionId": "u03-b-02"
+    },
+    "related": [],
+    "topicRationale": "Identifies RNA splicing reactions proceeding through a branched phosphodiester intermediate."
+  },
+  {
+    "id": "2018/june/set-a:q85",
+    "contentSha256": "2c363af7dd0ade9d0521e9b31a2c23f705ad2eb3b3f9764322762f54102bc055",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-c",
+      "subsectionId": "u02-c-02"
+    },
+    "related": [],
+    "topicRationale": "Applies the linking, twist and writhe relationship to circular DNA topology."
+  },
+  {
+    "id": "2018/june/set-a:q86",
+    "contentSha256": "94a0342117caa51d6d3d78eab2ad970c9ddc2247a1a3dc8833577780a8c17508",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u01",
+      "sectionId": "u01-h",
+      "subsectionId": "u01-h-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes base–sugar glycosidic orientations in A- and B-form DNA."
+  },
+  {
+    "id": "2018/june/set-a:q87",
+    "contentSha256": "fe84e6239179fbcc2fef1d1cc03aa74d3140eafe03bfbcd92a56cee816f19792",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-c",
+      "subsectionId": "u03-c-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates nucleotide binding and release-factor roles in bacterial translation termination."
+  },
+  {
+    "id": "2018/june/set-a:q88",
+    "contentSha256": "0370d2829ef14b2db18e94d85b28394e17bd6fcc4652fefca65490ec404a0658",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u03",
+      "sectionId": "u03-a",
+      "subsectionId": "u03-a-01"
+    },
+    "related": [],
+    "topicRationale": "Orders the intermediate reactions by which ligase seals a DNA strand break."
+  },
+  {
+    "id": "2018/june/set-a:q89",
+    "contentSha256": "2d6631db4af1eb2a70e10456203f95b27366c6377d26835a46a66ee659e6fee8",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Relates vaccine platform classes to immunological properties and standard examples."
+  },
+  {
+    "id": "2018/june/set-a:q90",
+    "contentSha256": "b48160e2acb4c8b0a15d45f230293a0e05545f186c829fb3af51db604accad08",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-a",
+      "subsectionId": "u04-a-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes nucleotide exchange, G-protein activation and regulation of downstream effectors."
+  },
+  {
+    "id": "2018/june/set-a:q91",
+    "contentSha256": "ded12b3b3dbef959d15641676cd0a753180d308c87ef0336d3061e82886fd717",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u02",
+      "sectionId": "u02-d",
+      "subsectionId": "u02-d-03"
+    },
+    "related": [],
+    "topicRationale": "Recognizes starvation-associated autophagosome maturation and fusion with a degradative compartment."
+  },
+  {
+    "id": "2018/june/set-a:q92",
+    "contentSha256": "68448893fe765d71b6d9fa9f51ebdb087482eb5e341b00a67ba6963c280287af",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-b",
+      "subsectionId": "u04-b-02"
+    },
+    "related": [],
+    "topicRationale": "Evaluates extracellular matrix composition and glycosaminoglycan structural claims."
+  },
+  {
+    "id": "2018/june/set-a:q93",
+    "contentSha256": "265f82b21af6a7bd261a481522f1bb13f0ef99753f7f55d343816bd42d71ae78",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-e",
+      "subsectionId": "u04-e-02"
+    },
+    "related": [],
+    "topicRationale": "Associates established anticancer drug classes with their general cellular targets."
+  },
+  {
+    "id": "2018/june/set-a:q94",
+    "contentSha256": "231ec8fdf17ed931bebc4f3402330fc7a96edbec3985d80b210bc6d968e3a243",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u04",
+      "sectionId": "u04-c",
+      "subsectionId": "u04-c-02"
+    },
+    "related": [],
+    "topicRationale": "Interprets antibody isotype responses when class-switch recombination is impaired."
+  },
+  {
+    "id": "2018/june/set-a:q95",
+    "contentSha256": "1bacf4b54eba70c1d7149d4ba8a7ca0df973234f54dda6c881ec2f8489414d49",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/june/set-a:q96",
+    "contentSha256": "f46fccf5595284ea853b513444851331ef97b5b38ffdf6db74cd52c42ca57d5a",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-b",
+      "subsectionId": "u05-b-03"
+    },
+    "related": [],
+    "topicRationale": "Links localized Disheveled and beta-catenin to early vegetal fate specification."
+  },
+  {
+    "id": "2018/june/set-a:q97",
+    "contentSha256": "c0f49562a7c54441a105c5a867862a611211fcef45b53e41fc3f2c2571ad7c8f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-03"
+    },
+    "related": [],
+    "topicRationale": "Uses amputation-level examples to distinguish positional information in limb regeneration."
+  },
+  {
+    "id": "2018/june/set-a:q98",
+    "contentSha256": "af30d9f87c7614e332ca617a8331c1092ce1cc48ed4898772a66a9ea8126ddc5",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-d",
+      "subsectionId": "u05-d-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets reproductive-phase leaf changes as developmental regulation rather than changes in genome content."
+  },
+  {
+    "id": "2018/june/set-a:q99",
+    "contentSha256": "cd06c6a48e2f54b416da99977043b077faeafe9ab2fcf48da95aee67c258b60d",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-a",
+      "subsectionId": "u05-a-02"
+    },
+    "related": [],
+    "topicRationale": "Evaluates intercellular cAMP signaling during aggregation and development in a slime mold."
+  },
+  {
+    "id": "2018/june/set-a:q100",
+    "contentSha256": "b6a55faefcbfafc688c89064de8ce0096411ad4cce9dcac24cea6bbf8bf99eed",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u05",
+      "sectionId": "u05-c",
+      "subsectionId": "u05-c-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets germline transplantation to localize a developmental signaling requirement in fly embryos."
+  },
+  {
+    "id": "2018/june/set-a:q101",
+    "contentSha256": "dd1d9e3364c060c57d89d64c89663113852a0a9a4482188b3afbd95ad22dc67c",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-e",
+      "subsectionId": "u06-e-01"
+    },
+    "related": [],
+    "topicRationale": "Reads the additional effect of blue light on stomatal aperture after red-light exposure."
+  },
+  {
+    "id": "2018/june/set-a:q102",
+    "contentSha256": "1c03b878acbf1291620dce3c50257569988fe444b1afa26b1aa063b2e4a027fd",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-b",
+      "subsectionId": "u06-b-02"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes Rubisco oxygenation products and ATP-dependent reactivation of inhibited enzyme."
+  },
+  {
+    "id": "2018/june/set-a:q103",
+    "contentSha256": "2758648661686536dd9141c4d043c37ea3a22d29c0f2da18b1a891426deeeed9",
+    "status": "withheld"
+  },
+  {
+    "id": "2018/june/set-a:q104",
+    "contentSha256": "f17575f88e5e8ffdc707a4f3a96ed063760fc438174090d23d0c1c863fe896d6",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-h",
+      "subsectionId": "u06-h-01"
+    },
+    "related": [],
+    "topicRationale": "Interprets reporter responses to identify plant defects in heat-stress sensing."
+  },
+  {
+    "id": "2018/june/set-a:q105",
+    "contentSha256": "08afaf88d6a0ec54261b92f4d93b3f822c95e696718b4986c32f389b40a9eb63",
+    "status": "unverified"
+  },
+  {
+    "id": "2018/june/set-a:q106",
+    "contentSha256": "2b0d12f49c8bf9bf02fe64ac0844631fffe9284218c6de3d5520cf4fce175f85",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u06",
+      "sectionId": "u06-f",
+      "subsectionId": "u06-f-01"
+    },
+    "related": [],
+    "topicRationale": "Matches apoplastic, symplastic and membrane-crossing pathways for movement through plant tissues."
+  },
+  {
+    "id": "2018/june/set-a:q107",
+    "contentSha256": "28791e6680da1e4a64cf58787a90671354b2fe2ce662adff85408cd2e3e73703",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-c",
+      "subsectionId": "u07-c-01"
+    },
+    "related": [],
+    "topicRationale": "Explains erythrocyte chloride shifts accompanying transport of carbon dioxide as bicarbonate."
+  },
+  {
+    "id": "2018/june/set-a:q108",
+    "contentSha256": "e2450f189bf973775beaf9a76d08a63c24ab65c7b0661a3e84f5f264750adc5f",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-b",
+      "subsectionId": "u07-b-01"
+    },
+    "related": [],
+    "topicRationale": "Distinguishes the cardiac electrical events represented by ECG waves and intervals."
+  },
+  {
+    "id": "2018/june/set-a:q109",
+    "contentSha256": "f5800bec09b956691c2fe5294b718c3302cef17b8ce0419ed0801651bc5aeaaa",
+    "status": "reviewed",
+    "primary": {
+      "unitId": "u07",
+      "sectionId": "u07-e",
+      "subsectionId": "u07-e-01"
+    },
+    "related": [],
+    "topicRationale": "Evaluates how stereocilium displacement changes auditory hair-cell membrane potential."
+  }
+]
