@@ -154,7 +154,7 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.A6[0].rows.some(row=>row[1].includes('zero net current at its reversal')));
  const a7=byPath.get(unit+'section-a/subsection-a7/table-01/').content;
  assert.match(a7,/hy-original-figure hy-blended-plate/);
- assert.match(a7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*intracellular-protein-sorting-biosins\.svg" target="_blank"/);
+ assert.match(a7,/class="hy-figure-media hy-enlarge-figure" href="[^"]*intracellular-protein-sorting-biosins\.webp" target="_blank"/);
  assert.doesNotMatch(a7,/hy-brand-underlay|hy-published-figure/);
  assert.ok(unit02Extended.A7[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  const a8=byPath.get(unit+'section-a/subsection-a8/table-01/').content;

@@ -30,9 +30,9 @@ unit02Extended.A6[0].originalFigure={
  width:1774,height:887,blended:true
 };
 unit02Extended.A7[0].originalFigure={
- src:'/assets/csir/unit02/original/intracellular-protein-sorting-biosins.svg',
- caption:'Three routes compared: an intact folded protein can pass through a nuclear pore, a polypeptide can cross an organelle membrane through a translocation channel, and cargo inside a vesicle stays membrane-enclosed while it moves between compartments. The panels show representative routes, not instructions or a complete list of destinations.',
- width:1000,height:795,blended:true
+ src:'/assets/csir/unit02/original/intracellular-protein-sorting-biosins.webp',
+ caption:'Three representative routes: many folded cargos pass through the nuclear pore without penetrating a bilayer; an unfolded polypeptide can thread through a translocation channel into an organelle lumen; and lumenal cargo remains inside its transport vesicle. Cutaways show boundaries and topology, not individual molecular structures.',
+ width:1753,height:897,blended:true
 };
 unit02Extended.A8[0].originalFigure={
  src:'/assets/csir/unit02/original/vesicle-coats-and-fusion-biosins.svg',
