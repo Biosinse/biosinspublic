@@ -81,3 +81,9 @@
 .ka-editorial .ka-section-number{margin-top:3px}
 @media(max-width:520px){.ka-editorial .ka-language-control{bottom:calc(10px + env(safe-area-inset-bottom));right:10px}.ka-editorial .ka-language-control button{font-size:14px;padding:7px 11px}.ka-editorial .ge-lesson,.ka-editorial[data-ka-language=kn] .ge-lesson{font-size:17px}}
 }
+
+/* Keep a consistent Kannada reading size even inside nested language spans. */
+@layer responsive {
+.ka-editorial .ge-lesson .ka-concept [lang=kn] [lang=kn],.ka-editorial .ge-lesson .ka-kannada [lang=kn]{font-size:inherit;line-height:inherit}
+.ka-editorial .ge-lesson .ka-concept p[lang=kn]{font-size:inherit}
+}

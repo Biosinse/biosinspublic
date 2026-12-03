@@ -53,3 +53,12 @@ test('Kannada localisation has complete 22-section translations and expanded con
  assert.equal((html.match(/data-ge-check="/g)||[]).length,14);
  assert.match(html,/class="ka-kannada" lang="kn" hidden/);
 });
+
+test('simple Kannada preserves study content and exam facts',()=>{
+ assert.match(expansions[3][0],/ಅ ಗಿಂತ ಆ ಉಚ್ಚರಿಸಲು ಹೆಚ್ಚು ಸಮಯ/);
+ assert.match(expansions[13][0],/ಕಾ, ಇ ಸ್ವರವನ್ನು ಸೇರಿಸಿದರೆ ಕಿ/);
+ assert.match(expansions[14][0],/ಕ್ \+ ಕ = ಕ್ಕ/);
+ assert.match(kannadaSections.find(s=>s[0]==='kagunita')[2],/34 × 15 = 510/);
+ assert.equal(whyKn.length,quiz.length);
+ assert.ok(expansions.every(([kn,en])=>!/[A-Za-z]/.test(kn)&&/[A-Za-z]/.test(en)));
+});
