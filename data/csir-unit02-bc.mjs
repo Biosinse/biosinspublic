@@ -89,13 +89,13 @@ export const unit02BC={
  ['Primary cilium and basal body','Most primary cilia have nine outer doublets and no central pair. A basal body has nine peripheral triplets.','Count tubules per group as well as groups. Some motile cilia, including many nodal cilia, have a 9+0 axoneme.']
  ],'Separate the single microtubule, the axonemal cross section and the basal body before counting structures.')],
  B12:[t('Compare the three cytoskeletal systems',[
- ['Actin','Polar ∼7 nm filament; cortex and contraction','Myosin track; ATP-actin assembly.'],
- ['Intermediate filaments','Nonpolar ∼10 nm ropes; tensile strength','Not tracks for kinesin or myosin.'],
- ['Microtubules','Polar ∼25 nm tubes; spindle, transport, cilia','Tracks for kinesin and dynein; tubulin uses GTP.'],
- ['Keratins and vimentin','Common in many epithelia and mesenchymal cells, respectively','Intermediate-filament identity varies across tissues.'],
- ['Lamins','Support inner nuclear envelope','Distinct from cytoplasmic keratin.'],
- ['Junction anchoring','Desmosomes link intermediate filaments; adherens junctions link actin','Name a junction by its intracellular linkage, not by its appearance alone.']
- ],'Match the track or linkage to the phenotype before selecting a mechanism.')],
+ ['Actin filaments','These polar filaments are about 7 nm wide. They form networks at the cell cortex and help generate contractile force.','Actin binds ATP, and actin filaments are tracks for myosin. Kinesin and dynein instead travel along microtubules.'],
+ ['Intermediate filaments','These nonpolar, rope-like filaments are typically about 10 nm wide and help cells and tissues withstand stretching.','Intermediate filaments provide mechanical support rather than serving as tracks for myosin, kinesin or dynein.'],
+ ['Microtubules','These polar, hollow tubes are about 25 nm wide. They help form the mitotic spindle and cilia and support long-range cargo transport.','Microtubules are built from α/β-tubulin dimers. Exchangeable GTP on β-tubulin helps regulate assembly dynamics.'],
+ ['Keratins and vimentin','Keratins are common in epithelial cells. Vimentin is widespread in mesenchymal cells and many cells derived from them.','Both are intermediate filament proteins. Their expression patterns differ by cell type and can overlap.'],
+ ['Lamins','Lamins form an intermediate-filament meshwork on the nuclear side of the inner nuclear membrane and help support nuclear shape.','Lamins are nuclear intermediate filament proteins, not the cytoplasmic keratins that anchor at desmosomes.'],
+ ['Junction anchoring','Desmosomes connect intermediate filament networks of neighboring cells. Adherens junctions connect their actin networks through associated proteins.','Both junctions help couple cells mechanically. Their cytoskeletal attachments distinguish them even when both use cadherins.']
+ ],'Match the filament to its diameter, polarity and motor or junction before deciding what it does.')],
  C1:[t('Read a gene map without mixing landmarks',[
  ['Promoter versus +1','Promoter recruits transcription machinery; +1 marks RNA initiation','The transcription start need not be the start codon.'],
  ['UTRs','Transcribed regions on either side of the coding sequence','Untranslated does not mean untranscribed.'],
@@ -144,7 +144,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B12:['Cytoskeleton - Actine filament Microtubule Intermediate filament -- Smart-Servier.jpg','Servier Medical Art','CC BY-SA 3.0',sa('3.0'),'Actin, intermediate filaments and microtubules compared.'],
  C1:['Gene structure eukaryote 2 annotated.svg','Thomas Shafee','CC BY 4.0',by('4.0'),'Gene landmarks and the relationship between DNA and RNA.'],
  C2:['Tandem and interspersed repeat schematic.png','Raspberry Neuron','CC BY-SA 4.0',sa('4.0'),'Tandem repeat copies contrasted with dispersed copies.'],
  C4:['Chromosome.svg','Magnus Manske, Dietzel65 and Tryphon','CC BY-SA 3.0',sa('3.0'),'Sister chromatids, chromosome arms and the centromere.'],
