@@ -456,3 +456,23 @@ export const literatureTimeline=`<figure class="kg-visual" data-kg-visual="liter
 <g fill="#f9ecd0" stroke="#a9b597"><circle cx="90" cy="155" r="13"/><circle cx="260" cy="155" r="13"/><circle cx="427" cy="155" r="13"/></g>
 <g fill="#3d5648" font-family="system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle"><text x="90" y="160">1</text><text x="260" y="160">2</text><text x="427" y="160">3</text></g>
 </svg><figcaption>ಶಾಸನ, ಹಸ್ತಪ್ರತಿ ಮತ್ತು ಮುದ್ರಿತ ಪುಸ್ತಕ ಸಾಹಿತ್ಯದ ಅಧ್ಯಯನಕ್ಕೆ ಬೇರೆ ಬೇರೆ ಆಕರಗಳನ್ನು ನೆನಪಿಸುತ್ತವೆ.</figcaption></figure>`;
+
+export const authorWorkMap=`<figure class="kg-visual" data-kg-visual="author-work-map">
+<svg viewBox="0 0 520 174" width="520" height="174" aria-hidden="true" focusable="false">
+<defs><linearGradient id="aw-back" x2="0" y2="1"><stop stop-color="#e8efe7"/><stop offset="1" stop-color="#f7ebd5"/></linearGradient><linearGradient id="aw-book" x2="1" y2="1"><stop stop-color="#829d96"/><stop offset="1" stop-color="#4d756c"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="172" rx="20" fill="url(#aw-back)" stroke="#d7dfd0"/>
+<path d="M45 119q90-10 180 0t250 0" fill="none" stroke="#9cac99" stroke-width="2" stroke-dasharray="5 7"/>
+<ellipse cx="100" cy="106" rx="43" ry="8" fill="#4e6f62" opacity=".16"/>
+<path d="M58 94q4-36 43-36t43 36z" fill="#8faea1" stroke="#648a7c" stroke-width="2"/>
+<circle cx="101" cy="43" r="16" fill="#d9ac86" stroke="#aa795e" stroke-width="2"/>
+<ellipse cx="259" cy="108" rx="52" ry="8" fill="#4e6f62" opacity=".16"/>
+<path d="M222 33h64q7 0 7 8v55h-69q-9 0-9-9V42q0-9 7-9z" fill="url(#aw-book)" stroke="#486e64" stroke-width="2"/>
+<path d="M224 89h65v12h-65q-7 0-7-6t7-6z" fill="#f4e8cd" stroke="#849585" stroke-width="1.5"/>
+<path d="M235 50h43m-43 10h26m-26 10h36" stroke="#e0e4d1" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="419" cy="107" rx="48" ry="8" fill="#4e6f62" opacity=".16"/>
+<path d="M377 56h51l32 23-32 23h-51z" fill="#e6c99e" stroke="#a78660" stroke-width="2"/>
+<circle cx="441" cy="79" r="6" fill="#f6f0db" stroke="#a78660"/>
+<path d="M387 70h29m-29 10h25m-25 10h21" stroke="#a6875e" stroke-width="2" stroke-linecap="round"/>
+<g fill="#faf1d5" stroke="#9aaa91"><circle cx="100" cy="135" r="13"/><circle cx="259" cy="135" r="13"/><circle cx="419" cy="135" r="13"/></g>
+<g fill="#3c594c" font-family="system-ui,sans-serif" font-weight="700" font-size="14" text-anchor="middle"><text x="100" y="140">1</text><text x="259" y="140">2</text><text x="419" y="140">3</text></g>
+</svg><figcaption>ಕರ್ತೃ, ಕೃತಿ ಮತ್ತು ಪ್ರಕಾರ: ಮೂರು ಸುಳಿವುಗಳನ್ನು ಜೋಡಿಸಿ.</figcaption></figure>`;
