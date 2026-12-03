@@ -346,3 +346,17 @@ export const idiomHorizon=`<figure class="kg-visual" data-kg-visual="idiom-horiz
 <path d="M415 115l24-32 7 5-24 32-12 7z" fill="#6f9290" stroke="#587876"/>
 <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#344a3f"><circle cx="126" cy="155" r="13" fill="#f7e2b8"/><text x="126" y="160">1</text><circle cx="385" cy="155" r="13" fill="#e2edf1"/><text x="385" y="160">2</text></g>
 </svg><figcaption>ಒಂದೇ ಪದಗುಚ್ಛಕ್ಕೆ ನೇರ ಮತ್ತು ಸೂಚ್ಯಾರ್ಥದ ಬಳಕೆ.</figcaption></figure>`;
+
+export const proverbDrops=`<figure class="kg-visual" data-kg-visual="proverb-drops">
+<svg viewBox="0 0 520 179" width="520" height="179" aria-hidden="true" focusable="false">
+<defs><linearGradient id="pd-sky" x2="0" y2="1"><stop stop-color="#e1eeed"/><stop offset="1" stop-color="#f6efdf"/></linearGradient><linearGradient id="pd-water" x2="1" y2="1"><stop stop-color="#c8e0dd"/><stop offset="1" stop-color="#769ba6"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="177" rx="19" fill="url(#pd-sky)" stroke="#d8dfd2"/>
+<path d="M24 134q65-20 138-14t144-4 191-6v44H24z" fill="#aec3a1" opacity=".47"/>
+<path d="M44 49q5-13 20-10 10-22 28-16 9 1 17 11 14-4 21 7 11 1 15 11z" fill="#f6f9e9" stroke="#b1c4bd" stroke-width="2"/>
+<path d="M61 76q8-13 10-20 7 11 8 19a9 9 0 1 1-18 1zm25 19q7-13 9-19 7 11 8 19a9 9 0 1 1-17 0zm28-23q8-13 10-19 6 10 8 18a9 9 0 1 1-18 1z" fill="#88aebb"/>
+<path d="M172 127q54-30 125-26 68 4 125-16 72-27 75-42v84q-50 13-107 23-66 15-141 4z" fill="url(#pd-water)" stroke="#96b3b4" stroke-width="2"/>
+<path d="M205 130q54-18 97-12m15 12q41 1 71-9m41-16q37-10 51-19" fill="none" stroke="#e2eee4" stroke-width="3" stroke-linecap="round"/>
+<g fill="#e9c588"><circle cx="228" cy="43" r="17"/></g>
+<g fill="#f7e5c5"><circle cx="86" cy="144" r="13"/><circle cx="378" cy="145" r="13"/></g>
+<g fill="#345044" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="86" y="149">1</text><text x="378" y="150">2</text></g>
+</svg><figcaption>ಸಣ್ಣ ಹನಿಗಳು ಮತ್ತು ಅವು ಸೇರಿ ಉಂಟಾಗುವ ಹರಿವು.</figcaption></figure>`;
