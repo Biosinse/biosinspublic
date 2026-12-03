@@ -7,13 +7,13 @@ test('general exam routes are unique, scoped, registered and internally linked',
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,76);
+ assert.equal(pages.length,77);
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
    for(const [,link] of p.content.matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
    assert.ok(p.styles.includes('/css/general-exams.css'));
-   assert.equal(p.indexable,false);
+   assert.equal(p.indexable,p.path.endsWith('/alphabet/'));
  }
  for(const [,link] of generalCatalogueSection().matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
 });
@@ -27,10 +27,14 @@ test('all states and territories are represented and Kannada outline is ordered'
  assert.equal(catalogueEntryCount,808);
  assert.equal(kannadaChapters.length,26);
  assert.deepEqual(kannadaChapters.map(c=>c.number),Array.from({length:26},(_,i)=>i+1));
- assert.ok(kannadaChapters.every(c=>c.status==='planned'));
+ assert.equal(kannadaChapters[0].status,'available');
+ assert.ok(kannadaChapters.slice(1).every(c=>c.status==='planned'));
 });
 test('each state and category family has a browseable directory',()=>{
  const routes=new Set(makeGeneralExamPages().map(p=>p.path));
  for(const s of states) assert.ok(routes.has(root+'state/'+s.slug+'/'));
  for(const g of groups) for(const f of g.families) assert.ok(routes.has(root+g.slug+'/'+f.slug+'/'));
 });
+
+import {vowels,vargas,ungrouped,quiz,combine,scoreQuiz} from '../data/kannada-alphabet.mjs';
+test('Kannada alphabet inventory and original quiz',()=>{assert.equal(vowels.length,13);assert.equal(vargas.length,5);assert.equal(vargas.flatMap(v=>v[3].split(' ')).length,25);assert.equal(ungrouped.length,9);assert.equal(quiz.length,30);assert.ok(quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why));assert.equal(combine('ಕ','ೀ'),'ಕೀ');assert.deepEqual(scoreQuiz(quiz.map(q=>q.a)),{correct:30,wrong:0,skipped:0,score:30});assert.deepEqual(scoreQuiz([]),{correct:0,wrong:0,skipped:30,score:0});assert.equal(scoreQuiz(quiz.map(q=>(q.a+1)%4)).score,-7.5);});

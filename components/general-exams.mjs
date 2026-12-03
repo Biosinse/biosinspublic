@@ -1,3 +1,4 @@
+import {kannadaAlphabetBody} from './kannada-alphabet.mjs';
 import {root,groups,states,kannadaChapters,stateExamNames,catalogueEntryCount} from '../data/general-exams.mjs';
 import {escape,pageIntro,icon} from './ui.mjs';
 const base=[['General Competitive Exams',root]];
@@ -39,9 +40,12 @@ export function makeGeneralExamPages(){
    const featured=s.slug==='karnataka'?section('Featured pathway',grid([card('FDA & SDA','First and Second Division Assistant study outline.',fda,'book','Outline available')])):'';
    pages.push(page(url,s.title+' examinations','Browse proposed state and territorial recruitment pathways.',[...base,['State government exams',stateRoot],[s.title]],notice('Editorial roadmap. Check the official recruitment authority for current notices.')+featured+section('Examination and recruitment directory',entryList(entries))));
  }
+ const alphabet=kn+'alphabet/';
  const fdaCrumbs=[...base,['State government exams',stateRoot],['Karnataka',ka],['FDA & SDA',fda]];
  pages.push(page(fda,'Karnataka FDA & SDA','First and Second Division Assistant study pathway.',[...fdaCrumbs.slice(0,-1),['FDA & SDA']],notice('Preparation outline only. Exam pattern, eligibility and dates must be verified against the applicable official recruitment notice before publication.')+section('Study by paper',grid([card('Paper I','General Knowledge; outline in preparation.',null),card('Paper II','General Kannada, English and Computer Knowledge.',p2,'book','Outline available'),card('Compulsory Kannada','Qualifying language pathway in preparation.',null)]))));
  pages.push(page(p2,'Paper II','Explore the proposed language and computer knowledge study subjects.',[...fdaCrumbs,['Paper II']],grid([card('General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · Chapter directory',kn,'book','Outline available'),card('General English','Grammar, vocabulary and comprehension.',null),card('Computer Knowledge','Computer fundamentals and applications.',null)])));
- pages.push(page(kn,'General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · A chapter-wise grammar and language study plan.',[...fdaCrumbs,['Paper II',p2],['General Kannada']],notice('Chapter outline only; detailed lessons and tests are not yet published.')+'<ol class="ge-chapters">'+kannadaChapters.map(c=>'<li><span class="ge-number">'+String(c.number).padStart(2,'0')+'</span><div><strong>'+escape(c.title)+'</strong><span lang="kn">'+escape(c.kn)+'</span></div><small>Planned</small></li>').join('')+'</ol>'));
+ pages.push(page(kn,'General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · A chapter-wise grammar and language study plan.',[...fdaCrumbs,['Paper II',p2],['General Kannada']],notice('Chapter 1 is available. Remaining lessons are in preparation.')+'<ol class="ge-chapters">'+kannadaChapters.map(c=>'<li><span class="ge-number">'+String(c.number).padStart(2,'0')+'</span><div>'+(c.status==='available'?'<a href="'+alphabet+'"><strong>'+escape(c.title)+'</strong></a>':'<strong>'+escape(c.title)+'</strong>')+'<span lang="kn">'+escape(c.kn)+'</span></div><small>'+(c.status==='available'?'Study':'Planned')+'</small></li>').join('')+'</ol>'));
+ const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody());
+ pages.push({...lesson,indexable:true,scripts:['/js/kannada-alphabet.js']});
  return pages;
 }

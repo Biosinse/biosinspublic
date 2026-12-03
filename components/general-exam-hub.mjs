@@ -19,7 +19,7 @@ export const generalSubjects=[
  {name:'English grammar',detail:'Rules, usage and exam-oriented practice',href:null,symbol:'book'},
  {name:'Quantitative aptitude',detail:'Arithmetic, mathematics and data interpretation',href:null,symbol:'spark'},
  {name:'Reasoning',detail:'Verbal, non-verbal and analytical reasoning',href:null,symbol:'branch'},
- {name:'Kannada',detail:'Language preparation for Karnataka examinations',href:'/exams/general/state/karnataka/fda-sda/paper-2/kannada/',symbol:'book'},
+ {name:'Kannada',detail:'Language preparation for Karnataka examinations',href:'/exams/general/state/karnataka/fda-sda/paper-2/kannada/',symbol:'book',outline:true},
  {name:'Computer awareness',detail:'Computer fundamentals and digital literacy',href:null,symbol:'cell'},
  {name:'Current affairs',detail:'Organised national, international and Karnataka updates',href:null,symbol:'globe'}
 ];
