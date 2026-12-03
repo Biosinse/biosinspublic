@@ -434,3 +434,25 @@ export const spellingSigns=`<figure class="kg-visual" data-kg-visual="spelling-s
 <g fill="#faf7ec" stroke="#abb99f"><circle cx="98" cy="148" r="13"/><circle cx="260" cy="148" r="13"/><circle cx="422" cy="148" r="13"/></g>
 <g fill="#3e564b" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="98" y="153">1</text><text x="260" y="153">2</text><text x="422" y="153">3</text></g>
 </svg><figcaption>ಸ್ವರಚಿಹ್ನೆ, ದ್ವಿತ್ವ, ಅನುಸ್ವಾರ ಮತ್ತು ವಿಸರ್ಗವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಹೋಲಿಸಿ.</figcaption></figure>`;
+
+export const literatureTimeline=`<figure class="kg-visual" data-kg-visual="literature-timeline">
+<svg viewBox="0 0 520 190" width="520" height="190" aria-hidden="true" focusable="false">
+<defs><linearGradient id="lt-air" x2="0" y2="1"><stop stop-color="#e6ece5"/><stop offset="1" stop-color="#f8eed9"/></linearGradient><linearGradient id="lt-stone" x2="1" y2="1"><stop stop-color="#a5ad93"/><stop offset="1" stop-color="#6f846f"/></linearGradient><linearGradient id="lt-leaf" x2="1" y2="1"><stop stop-color="#e7c799"/><stop offset="1" stop-color="#a47850"/></linearGradient><linearGradient id="lt-paper" x2="1" y2="1"><stop stop-color="#faf2df"/><stop offset="1" stop-color="#d9c7a4"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="188" rx="20" fill="url(#lt-air)" stroke="#d9e0d0"/>
+<path d="M20 153q76-33 165-9t153-9 162 2v34H20z" fill="#bbceaa" opacity=".46"/>
+<path d="M83 155q86-14 176 0t181-2" fill="none" stroke="#9baa92" stroke-width="2" stroke-dasharray="5 7"/>
+<ellipse cx="92" cy="130" rx="58" ry="10" fill="#576d5e" opacity=".18"/>
+<path d="m56 111 6-51 9-20 29-9 27 21 13 61-12 12H64z" fill="url(#lt-stone)" stroke="#627967" stroke-width="2"/>
+<path d="m73 66 45-3m-49 15 49-4m-51 16 45-4m-45 16 41-3" stroke="#dbe1c6" opacity=".8" stroke-linecap="round" stroke-width="2"/>
+<ellipse cx="261" cy="131" rx="66" ry="10" fill="#576d5e" opacity=".18"/>
+<path d="M195 91l115-33 22 25-112 39z" fill="url(#lt-leaf)" stroke="#a3734d" stroke-width="2"/>
+<path d="M189 83l115-33 22 25-112 39z" fill="#e2bd8c" stroke="#a3734d" stroke-width="2"/>
+<path d="m207 84 87-26m-78 34 91-28m-85 36 91-28" stroke="#997955" stroke-width="1.7" opacity=".75" stroke-linecap="round"/>
+<path d="M253 62q-8 35 16 45" fill="none" stroke="#735b44" stroke-width="3"/>
+<ellipse cx="429" cy="127" rx="59" ry="11" fill="#576d5e" opacity=".18"/>
+<path d="M366 60q45-9 62 15 17-25 62-15v54q-37-4-62 14-22-18-62-14z" fill="#7f9a92" stroke="#5c7d73" stroke-width="2"/>
+<path d="M374 52q35-6 54 14 19-22 54-14v56q-31-3-54 17-22-20-54-17z" fill="url(#lt-paper)" stroke="#ae9d7f" stroke-width="1.5"/>
+<path d="M428 67v57m-46-54 34 10m-34 2 34 10m-34 2 34 10m26-24 31-11m-31 22 31-10m-31 22 31-11" stroke="#ad9c7b" stroke-width="1.8" stroke-linecap="round"/>
+<g fill="#f9ecd0" stroke="#a9b597"><circle cx="90" cy="155" r="13"/><circle cx="260" cy="155" r="13"/><circle cx="427" cy="155" r="13"/></g>
+<g fill="#3d5648" font-family="system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle"><text x="90" y="160">1</text><text x="260" y="160">2</text><text x="427" y="160">3</text></g>
+</svg><figcaption>ಶಾಸನ, ಹಸ್ತಪ್ರತಿ ಮತ್ತು ಮುದ್ರಿತ ಪುಸ್ತಕ ಸಾಹಿತ್ಯದ ಅಧ್ಯಯನಕ್ಕೆ ಬೇರೆ ಬೇರೆ ಆಕರಗಳನ್ನು ನೆನಪಿಸುತ್ತವೆ.</figcaption></figure>`;

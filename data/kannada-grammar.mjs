@@ -1,3 +1,4 @@
+import {literatureChapter} from './kannada-literature.mjs';
 import {spellingChapter} from './kannada-spelling.mjs';
 import {sentenceCorrectionChapter} from './kannada-sentence-correction.mjs';
 import {prosodyChapter} from './kannada-prosody.mjs';
@@ -842,4 +843,4 @@ export const grammarChapters=[
     "source": "FDA_SDA_04_Kannada_Tadbhava_Tatsama.pdf"
   }
 ];
-grammarChapters.push(nounChapter,pronounChapter,verbChapter,adjectiveChapter,genderChapter,numberChapter,caseChapter,tenseChapter,indeclinableChapter,synonymChapter,antonymChapter,multipleMeaningsChapter,idiomChapter,proverbChapter,figuresOfSpeechChapter,prosodyChapter,sentenceCorrectionChapter,spellingChapter);
+grammarChapters.push(nounChapter,pronounChapter,verbChapter,adjectiveChapter,genderChapter,numberChapter,caseChapter,tenseChapter,indeclinableChapter,synonymChapter,antonymChapter,multipleMeaningsChapter,idiomChapter,proverbChapter,figuresOfSpeechChapter,prosodyChapter,sentenceCorrectionChapter,spellingChapter,literatureChapter);
