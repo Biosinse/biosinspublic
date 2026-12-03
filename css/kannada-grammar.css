@@ -44,3 +44,14 @@
 .kg-study .kg-adjacent span,.kg-study .kg-adjacent small{font-size:.86rem;color:var(--muted)}
 .kg-study .kg-adjacent>.kg-pending{font-size:inherit}
 }
+
+@layer responsive {
+.kg-study .kg-bank-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0 8px}
+.kg-study .kg-bank-controls label{display:grid;gap:4px;min-width:0;flex:1 1 170px;font-weight:650}
+.kg-study .kg-bank-controls input,.kg-study .kg-bank-controls button{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.kg-study .kg-bank-controls input,.kg-study .kg-bank-controls select{min-width:0;width:100%}
+.kg-study .kg-bank [hidden]{display:none!important}
+.kg-study .kg-bank h3{margin-top:23px}
+.kg-study .kg-bank h3 small{font-size:.8em;color:var(--muted)}
+.kg-study .kg-bank-en{display:block;margin-top:5px!important;margin-bottom:0!important}
+}

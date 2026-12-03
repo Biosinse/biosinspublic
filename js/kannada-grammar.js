@@ -25,4 +25,28 @@ if(root){
  update();
  const checks=[...root.querySelectorAll('[data-kg-check]')];let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||'[]');}catch{}if(!Array.isArray(saved))saved=[];checks.forEach((c,i)=>{c.checked=saved.includes(i);c.addEventListener('change',()=>{try{localStorage.setItem(key,JSON.stringify(checks.flatMap((x,j)=>x.checked?[j]:[])));}catch{}});});
  root.querySelector('[data-kg-direction]')?.addEventListener('change',event=>{const rev=event.target.value==='1';root.querySelectorAll('[data-kg-pair]').forEach(d=>{d.open=false;d.querySelector('[data-kg-prompt]').textContent=rev?d.dataset.second:d.dataset.first;d.querySelector('[data-kg-answer]').textContent=rev?d.dataset.first:d.dataset.second;});});
+
+ const bank=root.querySelector('[data-kg-bank]');
+ if(bank){
+  const search=bank.querySelector('[data-kg-bank-search]'),filter=bank.querySelector('[data-kg-bank-filter]'),reset=bank.querySelector('[data-kg-bank-reset]');
+  const normalize=value=>value.normalize('NFC').toLowerCase().trim();
+  const groups=[...bank.querySelectorAll('[data-kg-bank-block]')].map(group=>({group,rows:[...group.querySelectorAll('[data-kg-bank-row]')].map(row=>({row,text:normalize([...row.cells].map(cell=>cell.textContent).join(' '))}))}));
+  const total=groups.reduce((count,g)=>count+g.rows.length,0);
+  const apply=()=>{
+   const tokens=normalize(search.value).split(/\s+/).filter(Boolean);let visible=0;
+   for(const {group,rows} of groups){
+    let inGroup=0;
+    const selected=filter.value==='all'||filter.value===group.dataset.kgBankBlock;
+    for(const {row,text} of rows){row.hidden=!(selected&&tokens.every(token=>text.includes(token)));if(!row.hidden)inGroup++;}
+    group.hidden=inGroup===0;visible+=inGroup;
+   }
+   bank.querySelector('[data-kg-bank-count]').textContent=visible+' / '+total;
+   bank.querySelector('[data-kg-bank-empty]').hidden=visible!==0;
+  };
+  search.addEventListener('input',apply);filter.addEventListener('change',apply);
+  reset.addEventListener('click',()=>{search.value='';filter.value='all';apply();search.focus();});
+  for(const control of [search,filter,reset])control.disabled=false;
+  apply();
+ }
+
 }

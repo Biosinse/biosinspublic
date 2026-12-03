@@ -264,3 +264,21 @@ export const indeclinableRain=`<figure class="kg-visual" data-kg-visual="indecli
  <circle cx="414" cy="181" r="12" fill="#f0e4be"/><text x="414" y="186">3</text>
 </g>
 </svg><figcaption>ನೀರಿನ ಧ್ವನಿ, ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ನಡೆಯುವ ರೀತಿ · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
+
+export const synonymPaths=`<figure class="kg-visual" data-kg-visual="synonym-paths">
+<svg viewBox="0 0 520 184" width="520" height="184" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="sy-sky" x2="0" y2="1"><stop stop-color="#e2edef"/><stop offset="1" stop-color="#f9f1dd"/></linearGradient>
+ <linearGradient id="sy-sea" x2="0" y2="1"><stop stop-color="#adcbcb"/><stop offset="1" stop-color="#709ba5"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="518" height="182" rx="20" fill="url(#sy-sky)" stroke="#d8ded2"/>
+<circle cx="262" cy="48" r="22" fill="#ebcd8c"/>
+<path d="M18 99q65-33 136-14 95 29 176-2 91-27 172 18v53H18z" fill="#becda5"/>
+<path d="M18 98q103 9 179-1 75-10 147 1 95 9 158-4v64H18z" fill="url(#sy-sea)" opacity=".78"/>
+<path d="M47 116q48-10 112 1m22 6q48-7 99 0t117 2m-22 15q46-6 95-2" stroke="#dce9db" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M116 166q48-18 140-65m147 65q-50-22-147-65" stroke="#536f62" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="14" fill="#304b41" text-anchor="middle">
+ <circle cx="109" cy="164" r="13" fill="#e7efdc"/><text x="109" y="169">1</text>
+ <circle cx="411" cy="164" r="13" fill="#e0edf0"/><text x="411" y="169">2</text>
+</g>
+</svg><figcaption>ಒಂದೇ ಸಮುದ್ರಕ್ಕೆ ಎರಡು ಪದಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿದೆ.</figcaption></figure>`;
