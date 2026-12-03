@@ -20,3 +20,6 @@ html[data-reading-dark=true] .home-page :is(.hub-quick-card,.hub-home-footer){ba
 html[data-reading-dark=true] .content-prose{color:var(--body);background:var(--surface)}html[data-reading-dark=true] .content-prose :is(h2,h3,p,li){color:var(--ink)}
 html[data-reading-motion=true] *,html[data-reading-motion=true] *::before,html[data-reading-motion=true] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(max-width:680px){.open-stats{gap:6px}.open-stats span{font-size:11px}.open-community-mark{display:none}.open-continue{align-items:flex-start}.open-search{gap:8px}}
+
+html[data-reading-focus=true] .note-page .note-layout{grid-template-columns:minmax(0,1fr)}
+html[data-reading-dark=true] .home-page .hub-home-heading h1 em{color:#a9c79d}

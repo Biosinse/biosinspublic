@@ -1,0 +1,2 @@
+const tokens=v=>String(v).normalize('NFKC').toLocaleLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu)||[];
+export function searchRows(rows,query){const terms=tokens(query);return rows.map(r=>{const title=r.title.normalize('NFKC').toLocaleLowerCase(),hay=[title,r.detail,r.keywords].join(' ').normalize('NFKC').toLocaleLowerCase();return {r,score:terms.reduce((s,t)=>s+(title.includes(t)?4:hay.includes(t)?1:0),0),ok:terms.every(t=>hay.includes(t))};}).filter(x=>x.ok).sort((a,b)=>b.score-a.score).map(x=>x.r);}
