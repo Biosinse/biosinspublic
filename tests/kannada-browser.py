@@ -36,7 +36,7 @@ def run(browser, width, height):
     page.goto(ORIGIN + ROOT + "alphabet/")
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     select_mode(page, "[data-ka-mode=kn]", "kn")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28),("idioms",28)]:
         print(f"{browser.browser_type.name} at {width} x {height}: {slug}", flush=True)
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
@@ -181,6 +181,20 @@ def run(browser, width, height):
             expect(page).to_have_url(ORIGIN + ROOT + "antonyms/")
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "multiple-meanings/")
+        if slug == "idioms":
+            expect(page.locator("[data-kg-visual=idiom-horizon] + .ge-table table")).to_be_visible()
+            expect(page.locator("[data-kg-bank-row]")).to_have_count(72)
+            search = page.locator("[data-kg-bank-search]")
+            expect(search).to_be_enabled()
+            search.fill("ಭಗೀರಥ ಪ್ರಯತ್ನ")
+            expect(page.locator("[data-kg-bank-count]")).to_have_text("1 / 72")
+            expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಹಸ್ತಪ್ರತಿ")
+            page.locator("[data-kg-bank-reset]").click()
+            expect(page.locator("[data-kg-bank-count]")).to_have_text("72 / 72")
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "multiple-meanings/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "idioms/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
