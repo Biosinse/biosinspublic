@@ -135,3 +135,11 @@
     .ge-home-catalogue .ge-category-card,.ge-home-catalogue .ge-category-medallion,.ge-home-catalogue .ge-category-medallion::after,.ge-home-catalogue .ge-category-card .text-link .icon {animation:none!important;transition:none!important;transform:none!important;translate:none!important}
   }
 }
+
+/* Dated focus catalogue: fewer, directly useful choices. */
+.ge-focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-block:24px 44px}
+.ge-focus-grid .ge-focus-card{padding:22px;gap:12px;box-shadow:none;transform:none}
+.ge-focus-grid .ge-focus-card .eyebrow{line-height:1.5;letter-spacing:.03em}
+.ge-focus-grid .ge-focus-card h3{font-size:clamp(20px,2.3vw,26px);line-height:1.25}
+.ge-focus-grid .ge-focus-card .text-link{display:flex;width:fit-content;min-height:36px;text-decoration:underline;text-underline-offset:4px}
+.ge-focus-period{margin:8px 0 20px;color:var(--body);line-height:1.6}
