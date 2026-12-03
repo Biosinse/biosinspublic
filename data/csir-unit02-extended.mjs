@@ -80,9 +80,9 @@ unit02Extended.B7[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B8[0].originalFigure={
- src:'/assets/csir/unit02/original/chloroplast-topology-and-plastids-biosins.svg',
- caption:'The chloroplast cutaway shows two envelope membranes around the stroma. Thylakoids stack into grana, and unstacked lamellae connect them. Below, a magnified thylakoid shows proton return from its lumen toward the stroma, where ATP forms. The lower plastid views distinguish carotenoid-rich chromoplasts from starch-storing amyloplasts. Not to scale.',
- width:1000,height:970,blended:true
+ src:'/assets/csir/unit02/original/chloroplast-topology-and-plastids-biosins.webp',
+ caption:'Two envelope membranes enclose the stroma. Grana are thylakoid stacks, connected by unstacked stroma lamellae. The inset shows protons flowing from the thylakoid lumen into the stroma through ATP synthase; its stromal head makes ATP. Chromoplasts accumulate carotenoids, while amyloplasts store starch. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B9[0].originalFigure={
  src:'/assets/csir/unit02/original/vacuoles-and-specialized-compartments-biosins.svg',
