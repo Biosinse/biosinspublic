@@ -13,3 +13,9 @@
 .ge-chapters small{color:var(--muted);font-size:13px}
 @media(max-width:700px){.general-exams-page .ge-portal{width:calc(100% - 32px)}.ge-chapters li{gap:10px;padding:12px}.ge-chapters li div{font-size:17px}.ge-chapters [lang=kn]{font-size:19px}}
 }
+
+@layer responsive {
+.ge-entry-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
+.ge-entry-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface);font-size:17px;line-height:1.55;overflow-wrap:anywhere}
+.ge-entry-list small{color:var(--muted);font-size:12px;flex:none}
+}

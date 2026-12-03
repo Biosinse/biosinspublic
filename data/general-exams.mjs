@@ -1,13 +1,6 @@
 // General competitive exams only. Entries are editorial navigation, not official notices.
 export const root='/general-exams/';
-export const groups=[
- {slug:'central',title:'Central recruitment',icon:'landmark',description:'SSC, railways, banking, insurance and other recruitment.',items:['SSC','Railways','Banking','Insurance','Regulatory bodies','Other central recruitment']},
- {slug:'civil-services',title:'Civil services',icon:'scale',description:'National civil services and allied examination pathways.',items:['UPSC Civil Services','Indian Forest Service']},
- {slug:'state',title:'State government exams',icon:'map',description:'Find your state or union territory and its recruitment pathways.'},
- {slug:'defence-police',title:'Defence & police',icon:'shield',description:'Armed forces, central forces and police recruitment.',items:['NDA','CDS','AFCAT','CAPF','State police']},
- {slug:'subjects',title:'Subject library',icon:'book',description:'Shared concepts, language learning and exam-specific study.',items:['History','Geography','Indian Polity','Economics','General Science','Environment','Current Affairs','Quantitative Aptitude','Reasoning','General English','General Hindi','General Kannada','Computer Knowledge','Art & Culture','State GK']},
- {slug:'practice',title:'Practice & mock tests',icon:'check',description:'Chapter tests, revision and examination practice.',items:['Chapter tests','Timed mock tests','Previous-year papers']}
-];
+export {groups,stateExamNames,catalogueEntryCount} from './general-exam-catalogue.mjs';
 const names=['Andhra Pradesh','Arunachal Pradesh','Assam','Bihar','Chhattisgarh','Goa','Gujarat','Haryana','Himachal Pradesh','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Manipur','Meghalaya','Mizoram','Nagaland','Odisha','Punjab','Rajasthan','Sikkim','Tamil Nadu','Telangana','Tripura','Uttar Pradesh','Uttarakhand','West Bengal','Andaman and Nicobar Islands','Chandigarh','Dadra and Nagar Haveli and Daman and Diu','Delhi','Jammu and Kashmir','Ladakh','Lakshadweep','Puducherry'];
 export const states=names.map((title,i)=>({title,slug:title.toLowerCase().replaceAll(' ','-'),kind:i<28?'State':'Union territory'}));
 export const karnatakaExams=[{slug:'fda-sda',title:'FDA & SDA',description:'First and Second Division Assistant preparation.',status:'outline'},...['KPSC KAS','VAO','PDO','Group C','Karnataka Police'].map(title=>({title,status:'planned'}))];
