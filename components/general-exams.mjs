@@ -1,5 +1,5 @@
 import {kannadaAlphabetBody} from './kannada-alphabet.mjs';
-import {root,groups,states,kannadaChapters,stateExamNames,catalogueEntryCount} from '../data/general-exams.mjs';
+import {root,groups,states,kannadaChapters,stateExamNames} from '../data/general-exams.mjs';
 import {escape,pageIntro,icon} from './ui.mjs';
 const base=[['General Competitive Exams',root]];
 const path=(...parts)=>root+parts.join('/')+'/';
@@ -13,7 +13,7 @@ const section=(title,body)=>'<section class="directory-group"><h2>'+escape(title
 const notice=copy=>'<div class="directory-notice"><strong>Content status</strong><p>'+escape(copy)+'</p></div>';
 const entryList=entries=>'<ul class="ge-entry-list">'+entries.map(t=>'<li><span>'+escape(t)+'</span><small>Planned</small></li>').join('')+'</ul>';
 export function generalCatalogueSection(){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue">'+section('Browse the complete catalogue',notice(catalogueEntryCount+' editorial catalogue entries including cross-listed recruitment, subjects and practice resources. Planned does not mean applications are open.')+grid(groups.map(g=>card(g.title,g.description,path(g.slug),'book','Explore category'))))+'</div>';
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories">'+grid(groups.filter(g=>!['subjects','practice'].includes(g.slug)).map(g=>card(g.title,g.description,path(g.slug),'book','Explore category')))+'</section></div>';
 }
 export function makeGeneralExamPages(){
  const pages=[];
