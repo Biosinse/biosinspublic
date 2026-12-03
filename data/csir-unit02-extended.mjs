@@ -125,9 +125,9 @@ unit02Extended.C4[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.C5[0].originalFigure={
- src:'/assets/csir/unit02/original/transposable-element-patterns-biosins.svg',
- caption:'These abstract examples compare natural positions and copy counts, not how movement occurs. In the upper example the original copy remains and a second copy is present elsewhere. In the lower example the same number of copies is found at a different position. The lower pattern is common among DNA transposons but does not describe every Class II family.',
- width:1000,height:790,blended:true
+ src:'/assets/csir/unit02/original/transposable-element-patterns-biosins.webp',
+ caption:'Compare position and copy number. The upper pattern retains the original copy and shows a second copy elsewhere. The lower example changes position without increasing the copy count. This is a comparison of outcomes, not a depiction of the molecular steps or a universal rule for DNA transposons.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.D1[0].originalFigure={
  src:'/assets/csir/unit02/original/cell-cycle-ploidy-and-dna-biosins.svg',
