@@ -45,9 +45,9 @@ unit02Extended.A8[1].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B1[0].originalFigure={
- src:'/assets/csir/unit02/original/compartment-boundaries-biosins.svg',
- caption:'Compare representative compartments by the number of enclosing membranes. The nucleus, mitochondrion and chloroplast have two; the Golgi cisterna and peroxisome have one each. A cytosolic ribosome has none. Cristae and thylakoids are internal features, not extra envelope membranes. Cutaways are not to scale.',
- width:1000,height:970,blended:true
+ src:'/assets/csir/unit02/original/compartment-boundaries-biosins.webp',
+ caption:'The nucleus, mitochondrion and chloroplast each have an envelope of two membranes. The Golgi cisterna and peroxisome each have one membrane. The cytosolic ribosome has no membrane. Cristae are folds of the mitochondrial inner membrane; the simplified thylakoids are internal membranes that do not count toward the chloroplast envelope. Cutaways are not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B2[0].originalFigure={
  src:'/assets/csir/unit02/original/nuclear-envelope-and-pores-biosins.svg',
