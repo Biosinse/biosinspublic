@@ -41,6 +41,12 @@ rows, key = [], {}
 for q, m in zip(draft, index["rows"], strict=True):
     n, qid = q["n"], q["id"]
     assert n == m["n"] == len(rows)+1 and qid == m["questionId"] and q["part"] == m["part"]
+    if q.get("withheld"):
+        assert m.get("withheld") and m["correctSourceOptions"] == "excluded"
+        assert q["options"] == q["optionText"] == []
+        rows.append({k: q[k] for k in ("n","id","part","options","optionText","withheld","stem")})
+        key[qid] = "excluded"
+        continue
     assert len(q["optionText"]) == len(set(q["optionText"])) == 4
     assert all(t.strip() for t in [q["stem"], *q["optionText"]])
     row = {k: q[k] for k in ("n", "id", "part", "stem", "optionText", "options")}
@@ -72,7 +78,8 @@ manifest = dict(
     answerKeyType="official-source-copy", answerKey=key,
     answerNotes={"703070": "Official NTA key accepts either option 1 or option 3.",
                  "703092": "NTA dropped this question and awards full credit only if it was attempted.",
-                 "703098": "Official NTA key accepts either option 2 or option 4."},
+                 "703098": "Official NTA key accepts either option 2 or option 4.",
+                 **{id: "Question not available for attempts or scoring." for id, grade in key.items() if grade == "excluded"}},
 )
 (base / "manifest.json").write_bytes(jsonbytes(manifest))
-print("145 native questions, 580 options, 29 original crops, and 145 official scoring rows")
+print("145 native slots,", sum(len(r["options"]) for r in rows), "available options, 29 original crops, and 145 grading rows")

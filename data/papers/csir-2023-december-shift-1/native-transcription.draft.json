@@ -3456,30 +3456,10 @@
       "n": 115,
       "id": "703105",
       "part": "C",
-      "stem": "A researcher had inoculated the bottom leaves of a wild-type tobacco plant with tobacco ringspot virus (TRSV) and made the following statements regarding the disease after 23 days post-inoculation.\n\nA. Strong ringspot symptoms develop on the lower leaves.\n\nB. The ringspot symptoms are higher on the upper leaves.\n\nC. The top leaves have no viral symptoms\n\nD. The top leaves are immune to secondary infection by the same virus.\n\nChoose the option with all correct statements:",
-      "optionText": [
-        "A, C and D",
-        "B and D only",
-        "A and B only",
-        "C and D only"
-      ],
-      "options": [
-        "703105-local-1",
-        "703105-local-2",
-        "703105-local-3",
-        "703105-local-4"
-      ],
-      "sourceRegion": {
-        "page": 131,
-        "box": [
-          36.6,
-          26.69,
-          424.61,
-          278.45
-        ],
-        "fullPageScan": false
-      },
-      "reviewStatus": "first-native-editorial-pass"
+      "options": [],
+      "optionText": [],
+      "withheld": true,
+      "stem": "This question is not displayed or scored."
     },
     {
       "n": 116,

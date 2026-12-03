@@ -2,7 +2,7 @@
   "format": "native-v2",
   "reviewStatus": "approved",
   "figurePolicy": "original-crops-only",
-  "nativeBlobSha": "53c7621b0df8cf8471af6a559769763b96be86fc",
+  "nativeBlobSha": "391618f6933ed9ec7e749713c730a087f1fa7b8c",
   "keySource": "https://www.nta.ac.in/Download/Notice/Notice_20240213113136.pdf#page=3",
   "source": "User-supplied December 2023 Shift 1 paper, 26 December 2023, 9 AM–12 PM. English question order and original question IDs preserved. Figure assets are bounded, original crops from the checksum-verified PDF. Native transcription was checked against the paper; original option IDs are not printed and local IDs preserve the order.",
   "answerKeyType": "official-source-copy",
@@ -350,9 +350,7 @@
     "703130": [
       "703130-local-4"
     ],
-    "703105": [
-      "703105-local-1"
-    ],
+    "703105": "excluded",
     "703132": [
       "703132-local-2"
     ],
@@ -446,6 +444,7 @@
   "answerNotes": {
     "703070": "Official NTA key accepts either option 1 or option 3.",
     "703092": "NTA dropped this question and awards full credit only if it was attempted.",
-    "703098": "Official NTA key accepts either option 2 or option 4."
+    "703098": "Official NTA key accepts either option 2 or option 4.",
+    "703105": "Question not available for attempts or scoring."
   }
 }
