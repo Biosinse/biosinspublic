@@ -36,7 +36,7 @@ def run(browser, width, height):
     page.goto(ORIGIN + ROOT + "alphabet/")
     expect(page.locator("[data-ka-mode=kn]")).to_be_visible()
     select_mode(page, "[data-ka-mode=kn]", "kn")
-    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28),("idioms",28),("proverbs",28),("figures-of-speech",28)]:
+    for slug, count in [("sandhi",12),("samasa",12),("tadbhava-tatsama",12),("nouns",24),("pronouns",28),("verbs",28),("adjectives",28),("gender",28),("number",28),("case-suffixes",28),("tenses",28),("indeclinables",28),("synonyms",28),("antonyms",28),("multiple-meanings",28),("idioms",28),("proverbs",28),("figures-of-speech",28),("prosody",28)]:
         print(f"{browser.browser_type.name} at {width} x {height}: {slug}", flush=True)
         page.goto(ORIGIN + ROOT + slug + "/")
         expect(page.locator("[data-kg-mode=kn]")).to_have_attribute("aria-pressed","true")
@@ -216,6 +216,13 @@ def run(browser, width, height):
             expect(page).to_have_url(ORIGIN + ROOT + "proverbs/")
             page.locator("[data-kg-next]").click()
             expect(page).to_have_url(ORIGIN + ROOT + "figures-of-speech/")
+        if slug == "prosody":
+            expect(page.locator("[data-kg-visual=prosody-beats] + .ge-table table")).to_be_visible()
+            expect(page.locator("[data-kg-visual=prosody-beats] + .ge-table table tbody tr")).to_have_count(2)
+            page.locator("[data-kg-prev]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "figures-of-speech/")
+            page.locator("[data-kg-next]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + "prosody/")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
         select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
