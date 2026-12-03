@@ -48,3 +48,7 @@ Recovered positions: 2, 8, 14, 15, 18, 26, 46, 49, 50, 72, 92, 107, 124, 137, 15
 Nine newly authored practice items restored: E positions 719, 720, 781, 784, 792; C7 position 14; F-xiii positions 45, 47, 54. The E items correct identifiable OCR spellings or explicitly adapt the merged ransack label. C7 independently tests affirm versus deny in the assertion-of-truth sense. F-xiii rare historical senses were cross-checked against https://www.phrontistery.info/worship.html. The immutable source bank is unchanged. Remaining C7 accusation and unresolved source fragments stay held. The original uploaded scan was not consulted. Full regression and browser checks required before merge.
 
 Cumulative recovery: 204/745; 541 remain quarantined.
+
+## Checkpoint 6 — A3 recoverable one-word substitutions
+
+Reviewed the remaining 32 A3 holds against extracted source definitions and neighboring row evidence. Restored 23 independently authored practice items, not authenticated SSC reproductions. Source bank unchanged; original scan not consulted. Recovered positions: 192, 193, 194, 196, 197, 202, 203, 204, 205, 206, 207, 208, 229, 230, 231, 232, 233, 268, 269, 271, 272, 347, 348. Ambiguous, multi-target or insufficiently attested remaining entries stay quarantined. Cumulative recovery: 227/745; 518 remain. Fresh full regression and browser validation required before release.

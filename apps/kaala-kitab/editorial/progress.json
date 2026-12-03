@@ -5,16 +5,16 @@
   "totalSourceEntries": 20389,
   "completedEntries": 20389,
   "pendingEntries": 0,
-  "correctedEntries": 18633,
-  "reconstructedQuestions": 18813,
+  "correctedEntries": 18656,
+  "reconstructedQuestions": 18836,
   "preservedEntries": 495,
   "repairedEntries": 540,
-  "verifiedDistractors": 59544,
+  "verifiedDistractors": 59613,
   "reusedEntries": 720,
   "reusedDistractorMappings": 2160,
-  "authoredDistractors": 54279,
+  "authoredDistractors": 54348,
   "failedValidationEntries": 0,
-  "quarantinedEntries": 541,
+  "quarantinedEntries": 518,
   "legacyExcludedPendingReview": 0,
   "workstreams": {
     "editorialReconstruction": "in_progress",
@@ -57,12 +57,12 @@
       "id": "A3",
       "total": 589,
       "completed": 589,
-      "quarantined": 32,
+      "quarantined": 9,
       "pending": 0,
       "percentage": 100,
       "reused": 526,
-      "eligibleSourceRows": 557,
-      "uniqueFullScopeQuestions": 447,
+      "eligibleSourceRows": 580,
+      "uniqueFullScopeQuestions": 470,
       "automatedFlags": 0
     },
     {
@@ -677,7 +677,7 @@
       "to": 200,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "5f6508789036595c5ce8a3610632829ab57d7780"
+      "contentCommit": "5e81f4b30152d164ce6b969630acf0c23e63d8bb"
     },
     {
       "id": "A3-0201-0300",
@@ -685,7 +685,7 @@
       "to": 300,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "08b85f0238be53d95559e5b1daceada8a21dfe0e"
+      "contentCommit": "5e81f4b30152d164ce6b969630acf0c23e63d8bb"
     },
     {
       "id": "A3-0301-0400",
@@ -693,7 +693,7 @@
       "to": 400,
       "status": "validated",
       "completed": 100,
-      "contentCommit": "1bcc2ef6842cef0a059af4593fbfa2f52a3905a6"
+      "contentCommit": "5e81f4b30152d164ce6b969630acf0c23e63d8bb"
     },
     {
       "id": "A3-0401-0500",
