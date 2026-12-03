@@ -85,9 +85,9 @@ unit02Extended.B8[0].originalFigure={
  width:1536,height:1024,blended:true
 };
 unit02Extended.B9[0].originalFigure={
- src:'/assets/csir/unit02/original/vacuoles-and-specialized-compartments-biosins.svg',
- caption:'The cutaway locates the tonoplast around the central vacuole, inside the separate plasma membrane of a mature plant cell. The lower panels compare four representative vacuolar roles: degradation, protein storage, removal of excess water, and digestion of ingested particles. They are comparisons from different cell contexts, not a set of compartments in the same plant cell. Not to scale.',
- width:1000,height:950,blended:true
+ src:'/assets/csir/unit02/original/vacuoles-and-specialized-compartments-biosins.webp',
+ caption:'The tonoplast is the membrane around the central vacuole, distinct from the plasma membrane just inside the plant cell wall. The other four panels show selected roles in different cell contexts: degradation, protein storage, water removal and digestion of ingested particles. They do not all occur in the same plant cell. Not to scale.',
+ width:1536,height:1024,blended:true
 };
 unit02Extended.B10[0].originalFigure={
  src:'/assets/csir/unit02/original/actin-assembly-and-mechanics-biosins.svg',
