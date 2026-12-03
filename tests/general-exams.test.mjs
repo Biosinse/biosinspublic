@@ -38,3 +38,18 @@ test('each state and category family has a browseable directory',()=>{
 
 import {vowels,vargas,ungrouped,quiz,combine,scoreQuiz} from '../data/kannada-alphabet.mjs';
 test('Kannada alphabet inventory and original quiz',()=>{assert.equal(vowels.length,13);assert.equal(vargas.length,5);assert.equal(vargas.flatMap(v=>v[3].split(' ')).length,25);assert.equal(ungrouped.length,9);assert.equal(quiz.length,30);assert.ok(quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why));assert.equal(combine('ಕ','ೀ'),'ಕೀ');assert.deepEqual(scoreQuiz(quiz.map(q=>q.a)),{correct:30,wrong:0,skipped:0,score:30});assert.deepEqual(scoreQuiz([]),{correct:0,wrong:0,skipped:30,score:0});assert.equal(scoreQuiz(quiz.map(q=>(q.a+1)%4)).score,-7.5);});
+
+import {kannadaSections,expansions,uiKn,whyKn,articulationKn} from '../data/kannada-localisation.mjs';
+import {kannadaAlphabetBody} from '../components/kannada-alphabet.mjs';
+test('Kannada localisation has complete 22-section translations and expanded concepts',()=>{
+ assert.equal(kannadaSections.length,22);assert.equal(expansions.length,22);
+ assert.equal(whyKn.length,30);assert.equal(articulationKn.length,5);
+ for(const [id,title,body] of kannadaSections){assert.doesNotMatch(title,/[A-Za-z]/,id);for(const line of body.split('\n'))if(!line.startsWith('@'))assert.doesNotMatch(line,/[A-Za-z]/,id+' '+line);}
+ assert.ok(expansions.every(([kn,en])=>kn.length>100&&en.length>100));
+ const html=kannadaAlphabetBody();
+ assert.match(html,/data-ka-mode="kn"/);assert.match(html,/data-ka-mode="bilingual"/);
+ assert.equal((html.match(/id="ge-quiz"/g)||[]).length,1);
+ assert.equal((html.match(/id="ge-kag-series"/g)||[]).length,1);
+ assert.equal((html.match(/data-ge-check="/g)||[]).length,14);
+ assert.match(html,/class="ka-kannada" lang="kn" hidden/);
+});

@@ -59,3 +59,25 @@
 @media(max-width:900px){.ka-editorial.ge-study{display:block}.ka-editorial .ge-toc{max-height:170px;border-right:0;border-bottom:1px solid var(--line);padding-bottom:10px}.ka-editorial .ge-study-section{padding:22px 0 28px}.ka-editorial .ge-table table{min-width:360px}.ka-editorial .ge-lesson{font-size:17px}}
 @media(max-width:520px){.ka-pair{grid-template-columns:1fr}.ka-row{grid-template-columns:58px 1fr}.ka-letter{min-height:54px}.ka-row .ka-letter{padding:4px 0}.ka-branches{gap:5px}.ka-stat{padding:10px 4px}.ka-stat span{font-size:14px}.ka-subbranches{width:100%}.ka-editorial .ge-table th,.ka-editorial .ge-table td{padding:9px 8px}.ka-equations{font-size:19px}}
 }
+
+/* Continuous textbook reading; reserve panels for diagrams and exercises. */
+@layer responsive {
+.ka-editorial [hidden]{display:none!important}
+.ka-editorial .ge-study-section{padding-block:30px 34px;border-bottom:1px solid var(--line);background:transparent}
+.ka-editorial .ka-concept{margin:0 0 20px}
+.ka-editorial .ka-concept p{line-height:1.95;margin:0 0 14px}
+.ka-editorial .ge-lesson>section>p{line-height:1.9}
+.ka-editorial .ge-lesson [lang=kn]{font-family:'Noto Sans Kannada','Nirmala UI',sans-serif;font-size:1.05em;line-height:1.9}
+.ka-editorial .ge-lesson h2 [lang=kn],.ka-editorial .ge-lesson h3 [lang=kn]{font-size:1em;line-height:1.55}
+.ka-editorial .ge-toc a{gap:7px}
+.ka-editorial .ge-toc a .ka-bilingual,.ka-editorial .ge-toc a .ka-kannada{font-variant-numeric:normal;color:inherit}
+.ka-editorial .ka-language-control{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));right:calc(18px + env(safe-area-inset-right));z-index:100;display:flex;align-items:center;gap:3px;background:#fffefa;border:1px solid #c3d2b9;border-radius:999px;padding:5px;box-shadow:0 5px 24px #173e3226}
+.ka-editorial .ka-language-control button{border:0;border-radius:999px;min-height:44px;padding:8px 15px;background:transparent;color:#193c31;font:650 15px/1.5 'Noto Sans Kannada','Nirmala UI',sans-serif;cursor:pointer}
+.ka-editorial .ka-language-control button[aria-pressed=true]{background:#193c31;color:#fffefa}
+.ka-editorial .ka-language-control button:focus-visible{outline:2px solid #a47a30;outline-offset:3px}
+.ka-editorial .ge-lesson{padding-bottom:75px}
+.ka-editorial[data-ka-language=kn] .ge-lesson{font-family:'Noto Sans Kannada','Nirmala UI',sans-serif;font-size:19px}
+.ka-editorial .ge-study-section h2{align-items:flex-start}
+.ka-editorial .ka-section-number{margin-top:3px}
+@media(max-width:520px){.ka-editorial .ka-language-control{bottom:calc(10px + env(safe-area-inset-bottom));right:10px}.ka-editorial .ka-language-control button{font-size:14px;padding:7px 11px}.ka-editorial .ge-lesson,.ka-editorial[data-ka-language=kn] .ge-lesson{font-size:17px}}
+}
