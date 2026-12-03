@@ -65,3 +65,7 @@
  .gate-xl-section-pager a{width:100%}
 }
 }
+
+.gate-xl-topic-icon{flex:none;display:grid;place-items:center}
+.gate-xl-topic-icon .directory-icon{width:30px;height:30px;min-width:30px;margin:0;border-radius:7px}
+.gate-xl-topic-icon svg{width:18px;height:18px}

@@ -1,7 +1,7 @@
 import {gateXLFoundations,gateXLGeneralAptitude} from '../data/gate-xl-2027-foundations.mjs';
 import {gateXLElectives} from '../data/gate-xl-2027-electives.mjs';
 import {practiceConfig,practicePanel} from './biology-practice.mjs';
-import {paperSymbol,scientificIcon} from './scientific-icons.mjs';
+import {paperSymbol,scientificIcon,scientificSymbol} from './scientific-icons.mjs';
 import {escape,icon} from './ui.mjs';
 
 export const gateXLRoot='/exams/gate-xl/';
@@ -35,7 +35,7 @@ const actionLink=(url,label)=>link(url,label,{className:'gate-xl-action'});
 
 function subjectCard(subject){
  const href=subjectUrl(subject);
- const symbol=subject.code==='GA'?'practice':subject.code==='XL5'?'food':paperSymbol(subject.slug,subject.title);
+ const symbol=subject.code==='GA'?'practice':paperSymbol(subject.slug,subject.title);
  return '<a class="gate-xl-card" data-xl-subject="'+escape(subject.code)+'" href="'+escape(href)+'">'+
    '<span class="gate-xl-card-icon" aria-hidden="true">'+scientificIcon(symbol)+'</span>'+
    '<span class="gate-xl-card-code">'+escape(subject.code+oldHint(subject))+'</span><h3>'+escape(subject.title)+'</h3>'+
@@ -66,6 +66,7 @@ function subjectIntro(subject){
 function sectionList(subject,brief=false){
  return '<nav class="gate-xl-section-nav" aria-label="'+escape(subject.title+' syllabus sections')+'"><ol>'+
   subject.sections.map((s,i)=>'<li><a href="'+escape(gateXLSectionUrl(subject,i))+'"><span class="gate-xl-section-number" aria-hidden="true">'+number(i)+'</span>'+
+   '<span class="gate-xl-topic-icon" aria-hidden="true">'+scientificIcon(scientificSymbol(s.title,subject.code==='GA'?'practice':paperSymbol(subject.slug,subject.title)))+'</span>'+
    '<span class="gate-xl-section-name"><strong>'+escape(s.title)+'</strong>'+(brief?'':'<span>'+escape(count(s.topics.length,'topic'))+'</span>')+'</span>'+
    '<span aria-hidden="true" class="gate-xl-chevron">›</span></a></li>').join('')+'</ol></nav>';
 }

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
 import {examSymbol,paperSymbol,scientificSymbol,scientificIcon,papers,exams,unitSymbol} from '../components/scientific-icons.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
+import {gateXLSubjects} from '../components/gate-xl-2027.mjs';
 import {readFileSync} from 'node:fs';
 const pages=new Map(makePages().map(p=>[p.path,p]));
 test('subject icons are meaningful and visually distinct',()=>{
@@ -42,6 +43,17 @@ test('every examination has its own valid SVG motif and every unit renders a top
   assert.match(landing,new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
   for(const paper of exam.papers){
    const root='/exams/'+exam.slug+'/'+paper.slug+'/';
+   if(exam.slug==='gate-xl'){
+    const subject=gateXLSubjects.find(s=>s.slug===paper.slug);
+    assert.ok(subject,root);
+    const study=pages.get(root+'study/').content;
+    assert.equal((study.match(/class="gate-xl-topic-icon"/g)||[]).length,subject.sections.length);
+    for(const section of subject.sections){
+     const symbol=scientificSymbol(section.title,paperSymbol(paper.slug,paper.name));
+     assert.match(study,new RegExp('data-science-icon="'+symbol+'"'));
+    }
+    continue;
+   }
    for(const u of paper.units){
     const symbol=unitSymbol(u,paper);
     assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
