@@ -397,3 +397,26 @@ export const prosodyBeats=`<figure class="kg-visual" data-kg-visual="prosody-bea
 <g fill="#faf7ec" stroke="#a5b398"><circle cx="33" cy="55" r="14"/><circle cx="33" cy="112" r="14"/></g>
 <g fill="#304e42" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="15"><text x="33" y="60">1</text><text x="33" y="117">2</text><text x="85" y="60">3</text><text x="151" y="60">4</text><text x="217" y="60">3</text><text x="283" y="60">4</text><text x="85" y="117">3</text><text x="151" y="117">4</text><text x="217" y="117">3</text><text x="283" y="117">4</text><text x="349" y="117">3</text><text x="415" y="117">4</text><text x="473" y="117">2</text></g>
 </svg><figcaption>ಭಾಮಿನೀ ಷಟ್ಪದಿಯ ಎರಡು ಪಾದವಿನ್ಯಾಸಗಳು. ಪ್ರತಿ ಪೆಟ್ಟಿಗೆಯೊಳಗಿನ ಸಂಖ್ಯೆ ಮಾತ್ರೆಗಳ ಮೊತ್ತ.</figcaption></figure>`;
+
+export const sentenceProof=`<figure class="kg-visual" data-kg-visual="sentence-proof">
+<svg viewBox="0 0 520 202" width="520" height="202" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="sp-bg" x2="1" y2="1"><stop stop-color="#f5efdf"/><stop offset="1" stop-color="#e1e9e0"/></linearGradient>
+<linearGradient id="sp-page" x2="0" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#f0e7d3"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="518" height="200" rx="20" fill="url(#sp-bg)" stroke="#d4dfd3"/>
+<ellipse cx="253" cy="176" rx="198" ry="11" fill="#546756" opacity=".13"/>
+<path d="M88 29h308q10 0 10 10v115q0 10-10 10H88q-10 0-10-10V39q0-10 10-10z" fill="url(#sp-page)" stroke="#aab6a1" stroke-width="2"/>
+<path d="M104 49v98m9-91h26m-26 74h243m-243 11h124" fill="none" stroke="#b8b9a5" stroke-width="2" stroke-linecap="round"/>
+<rect x="116" y="67" width="61" height="28" rx="6" fill="#deead7" stroke="#93ad99"/>
+<rect x="190" y="67" width="61" height="28" rx="6" fill="#e1eaf0" stroke="#95aebe"/>
+<rect x="265" y="67" width="78" height="28" rx="6" fill="#f6e3bd" stroke="#b69d73"/>
+<path d="M128 81h36m38 0h36m39 0h54" stroke="#688177" stroke-width="3" stroke-linecap="round"/>
+<path d="M147 96v12m73-12v12m84-12v12" fill="none" stroke="#80917d" stroke-width="1.5"/>
+<path d="M357 100l8 8 18-22" fill="none" stroke="#5f9879" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m385 150 69-102 14 9-69 102-19 11z" fill="#7b9a90" stroke="#4c746b" stroke-width="1.5"/>
+<path d="m385 150 14 9-19 11z" fill="#d6ba91" stroke="#826d55" stroke-width="1.4"/>
+<path d="m454 48 8-12 14 9-8 12z" fill="#ecc0ad" stroke="#946e61" stroke-width="1.4"/>
+<g fill="#fcfaf0" stroke="#98aa95"><circle cx="147" cy="116" r="12"/><circle cx="220" cy="116" r="12"/><circle cx="304" cy="116" r="12"/></g>
+<g fill="#314b40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="147" y="121">1</text><text x="220" y="121">2</text><text x="304" y="121">3</text></g>
+</svg><figcaption>ವಾಕ್ಯ ತಿದ್ದುವ ಮೊದಲು ಕರ್ತೃ, ಕಾಲದ ಸುಳಿವು ಮತ್ತು ಕ್ರಿಯಾರೂಪವನ್ನು ಬೇರ್ಪಡಿಸಿ ನೋಡಿ.</figcaption></figure>`;
