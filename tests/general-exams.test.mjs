@@ -7,13 +7,13 @@ test('general exam routes are unique, scoped, registered and internally linked',
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,106+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
+ assert.equal(pages.length,107+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
    for(const [,link] of p.content.matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
    assert.ok(p.styles.includes('/css/general-exams.css'));
-   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama|nouns|pronouns|verbs|adjectives|gender|number|case-suffixes|tenses|indeclinables|synonyms|antonyms|multiple-meanings|idioms|proverbs|figures-of-speech|prosody|sentence-correction|spelling|kannada-literature|authors-and-works|literary-awards)\/$/.test(p.path));
+   assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama|nouns|pronouns|verbs|adjectives|gender|number|case-suffixes|tenses|indeclinables|synonyms|antonyms|multiple-meanings|idioms|proverbs|figures-of-speech|prosody|sentence-correction|spelling|kannada-literature|authors-and-works|literary-awards|comprehension)\/$/.test(p.path));
  }
  for(const [,link] of generalCatalogueSection().matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
 });
@@ -28,7 +28,7 @@ test('all states and territories are represented and Kannada outline is ordered'
  assert.equal(kannadaChapters.length,26);
  assert.deepEqual(kannadaChapters.map(c=>c.number),Array.from({length:26},(_,i)=>i+1));
  assert.equal(kannadaChapters[0].status,'available');
- assert.ok(kannadaChapters.slice(0,25).every(c=>c.status==='available'));assert.ok(kannadaChapters.slice(25).every(c=>c.status==='planned'));
+ assert.ok(kannadaChapters.every(c=>c.status==='available'&&c.slug));
 });
 test('each state and category family has a browseable directory',()=>{
  const routes=new Set(makeGeneralExamPages().map(p=>p.path));
@@ -66,11 +66,11 @@ test('simple Kannada preserves study content and exam facts',()=>{
 import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from '../components/kannada-grammar.mjs';
 test('Kannada grammar chapters retain complete lessons and original quizzes',()=>{
- assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25]);
- assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12,24,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28]);
- assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7,11,8,8,8,7,7,8,7,7,5,5,5,5,5,8,8,8,8,8,8,8]);
+ assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]);
+ assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12,24,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7,11,8,8,8,7,7,8,7,7,5,5,5,5,5,8,8,8,8,8,8,8,8]);
  assert.equal(grammarChapters[2].sections.flatMap(s=>s.pairs).length,24);
- assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5]);
+ assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5]);
  for(const c of grammarChapters){
   assert.ok(c.quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why&&q.english));
   const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
@@ -482,4 +482,21 @@ test('literary awards publishes 120 dated entries across distinct categories and
  assert.ok(content('authors-and-works/').includes('data-kg-next href="'+base+'literary-awards/"'));
  assert.ok(html.includes('data-kg-prev href="'+base+'authors-and-works/"'));
  assert.ok(content('').includes('href="'+base+'literary-awards/"'));
+});
+
+test('comprehension publishes four grouped original passages, valid reread links, and completes the 26 chapter directory',()=>{
+ const pages=makeGeneralExamPages(),base=root+'state/karnataka/fda-sda/paper-2/kannada/';
+ const content=s=>pages.find(p=>p.path===base+s).content;
+ const c=grammarChapters.find(c=>c.slug==='comprehension'),html=content('comprehension/');
+ assert.deepEqual(c.passages.map(p=>p.start),[0,7,14,21]);
+ assert.ok(c.passages.every(p=>p.body.length>400&&p.english.length>150));
+ assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
+ assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
+ assert.equal((html.match(/data-kg-passage id=/g)||[]).length,4);
+ for(let i=1;i<=4;i++) assert.equal((html.match(new RegExp('data-kg-reread href="#kg-passage-'+i+'"','g'))||[]).length,7);
+ assert.match(html,/data-kg-visual="reading-evidence"[\s\S]+?<\/figure><div class="ge-table"><table>/);
+ assert.ok(content('literary-awards/').includes('data-kg-next href="'+base+'comprehension/"'));
+ assert.ok(html.includes('data-kg-prev href="'+base+'literary-awards/"'));
+ assert.ok(html.includes('data-kg-finish href="'+base+'"'));
+ assert.ok(kannadaChapters.every(ch=>content('').includes('href="'+base+ch.slug+'/"')));
 });
