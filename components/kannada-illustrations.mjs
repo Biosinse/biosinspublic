@@ -89,3 +89,36 @@ export const verbRoles=`<figure class="kg-visual" data-kg-visual="verb-roles">
 <circle cx="432" cy="157" r="14" fill="#dfebef"/><text x="432" y="162">3</text>
 </g>
 </svg><figcaption>ಮೀನಾ ಹಣ್ಣನ್ನು ಕತ್ತರಿಸಿದಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
+
+export const adjectiveScene=`<figure class="kg-visual" data-kg-visual="adjective-scene">
+<svg viewBox="0 0 520 206" width="520" height="206" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="aj-sky" x2="0" y2="1"><stop stop-color="#dcebee"/><stop offset="1" stop-color="#f8f1df"/></linearGradient>
+ <linearGradient id="aj-green" x2="1" y2="1"><stop stop-color="#a6bb83"/><stop offset="1" stop-color="#54835e"/></linearGradient>
+ <linearGradient id="aj-rock" x2="0" y2="1"><stop stop-color="#c3bfb2"/><stop offset="1" stop-color="#817e76"/></linearGradient>
+ <clipPath id="aj-frame"><rect x="1" y="1" width="518" height="204" rx="21"/></clipPath>
+</defs>
+<g clip-path="url(#aj-frame)">
+ <rect width="520" height="206" fill="url(#aj-sky)"/><circle cx="405" cy="46" r="23" fill="#efd093"/>
+ <path d="M28 62q9-16 28-9 9-16 28-9 12 4 16 14 19-2 26 10H26z" fill="#fffdf5"/>
+ <path d="M0 130q122-39 243-12t277-16v104H0z" fill="#d2dfbd"/>
+ <path d="M0 156q136-31 249-13t271-13v76H0z" fill="#b1c79b"/>
+ <path d="M0 184q158-31 273-7t247-11v40H0z" fill="#d9dfbe"/>
+ <ellipse cx="246" cy="168" rx="54" ry="8" fill="#5c7754" opacity=".22"/>
+ <path d="M238 164q5-33 4-62l11-5q-1 39 9 66z" fill="#89674b"/>
+ <path d="M246 116l-17-22m23 16 17-22" fill="none" stroke="#89674b" stroke-width="5" stroke-linecap="round"/>
+ <path d="M191 87q-8-22 14-29 4-25 31-22 18-17 38 0 24-4 30 16 25 3 26 25 0 29-32 33h-73q-28 0-34-23z" fill="url(#aj-green)"/>
+ <path d="M111 165q-3-25-6-62m6 52q16-10 24-29m-26 27q-15-7-22-20" fill="none" stroke="#61865c" stroke-width="4" stroke-linecap="round"/>
+ <g fill="#e2a74f"><ellipse cx="104" cy="91" rx="20" ry="11" transform="rotate(25 104 91)"/><ellipse cx="104" cy="91" rx="20" ry="11" transform="rotate(85 104 91)"/><ellipse cx="104" cy="91" rx="20" ry="11" transform="rotate(145 104 91)"/></g>
+ <circle cx="104" cy="91" r="7" fill="#ac6f3a"/>
+ <ellipse cx="405" cy="167" rx="42" ry="7" fill="#627b52" opacity=".23"/>
+ <path d="M367 161q-7-20 11-30 24-14 47 0 15 9 17 28-12 11-37 11-27 0-38-9z" fill="url(#aj-rock)"/>
+ <path d="M376 145q22-15 42-11" stroke="#e5dfcc" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".65"/>
+ <g font-family="system-ui,sans-serif" text-anchor="middle" font-weight="700" font-size="14" fill="#314a3d">
+  <circle cx="110" cy="180" r="13" fill="#f5e0ae"/><text x="110" y="185">1</text>
+  <circle cx="250" cy="180" r="13" fill="#eff3e2"/><text x="250" y="185">2</text>
+  <circle cx="406" cy="180" r="13" fill="#e4eef1"/><text x="406" y="185">3</text>
+ </g>
+</g>
+<rect x="1" y="1" width="518" height="204" rx="21" fill="none" stroke="#d5ddd0"/>
+</svg><figcaption>ಒಂದು ತೋಟದಲ್ಲಿ ಮೂರು ಲಕ್ಷಣಗಳು · ಸಂಖ್ಯೆಗಳ ಅರ್ಥ ಕೆಳಗಿನ ಕೋಷ್ಟಕದಲ್ಲಿದೆ.</figcaption></figure>`;
