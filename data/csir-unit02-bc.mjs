@@ -28,13 +28,13 @@ export const unit02BC={
  ['Quality control','Chaperones aid folding. ER-associated degradation (ERAD) sends many persistently misfolded proteins to the cytosolic proteasome.','The unfolded protein response adjusts folding capacity and incoming protein load; it does not itself digest misfolded proteins.']
  ],'Rough and smooth ER are connected regions of one membrane network, not separately sealed organelles.')],
  B4:[t('Golgi polarity and cargo sorting',[
- ['Cis face','Receives ER cargo','Cis is entry; trans is exit.'],
- ['Medial cisternae','Compartmentalized enzymes remodel many N-linked glycans','Ordering reflects enzyme localization.'],
- ['Trans Golgi network','Sorts cargo among routes','Constitutive secretion differs from stimulus-triggered release.'],
- ['Mannose 6-phosphate','Routes many newly synthesized soluble lysosomal hydrolases','Sorting receptor and enzyme are distinct cargoes.'],
- ['ER retrieval','KDEL can retrieve many soluble ER residents','Retrieval is not a secretion signal.'],
- ['Cisternal maturation','Cisternae mature while resident enzymes can recycle backward','Forward cargo and backward enzyme traffic are compatible.']
- ],'Track cargo movement separately from the direction of enzyme recycling.',em)],
+ ['Cis face','The cis side receives newly synthesized proteins and lipids arriving from the ER. It is the entry side of the stack.','Cis and trans are defined by the direction of cargo traffic, not by the side drawn at the top.'],
+ ['Medial cisternae','Different resident enzymes trim and rebuild many N-linked carbohydrate chains as cargo passes through the stack.','The ER adds the initial N-linked chain; Golgi enzymes remodel that chain in a compartment-specific sequence.'],
+ ['Trans-Golgi network','This exit-side network sorts cargo into carriers for the cell surface, secretory granules in specialized cells, or endosomes.','Constitutive secretion operates without an external trigger; regulated secretion releases stored cargo when a signal arrives.'],
+ ['Mannose 6-phosphate','The trans-Golgi network uses mannose 6-phosphate receptors to direct many soluble lysosomal enzymes toward endosomes and then lysosomes.','The enzyme carries the carbohydrate tag. The receptor recognizes it and can recycle after the enzyme is released.'],
+ ['ER retrieval','The KDEL receptor retrieves many soluble ER proteins that escape to the Golgi and brings them back to the ER.','KDEL is a retrieval signal on a resident protein, not a signal for cargo to leave the cell.'],
+ ['Cisternal maturation','A cisterna can change from early to late identity while carrying cargo. Some resident Golgi enzymes recycle back to younger cisternae.','Forward cargo movement and backward recycling are compatible; they describe the traffic of different groups of molecules.']
+ ],'The cis side receives, the trans-Golgi network sorts, and selected resident proteins recycle backward.')],
  B5:[t('Endosomal maturation and lysosomal routes',[
  ['Early endosome','Receives endocytic cargo and begins sorting','Acidification can dissociate receptor from ligand; their fates can diverge.'],
  ['Recycling endosome','Returns selected membrane cargo to the surface','Recycling is not degradation.'],
@@ -145,7 +145,6 @@ const by=v=>'https://creativecommons.org/licenses/by/'+v+'/';
 const sa=v=>'https://creativecommons.org/licenses/by-sa/'+v+'/';
 const kelvin='Kelvinsong', lady='Mariana Ruiz Villarreal (LadyofHats)';
 const visuals={
- B4:['Golgi apparatus (borderless version)-en.svg',kelvin,'CC BY 3.0',by('3.0'),'Stacked cisternae and vesicular compartments of a Golgi apparatus.'],
  B5:['XBio illustration – Lysosome.png','explorebiology','CC BY 4.0',by('4.0'),'Lysosomal degradation in the wider cellular environment.'],
  B7:['Peroxisome.svg','Agateller (original); Qef (vector)','Public domain',p,'A peroxisome and its internal matrix enclosed by one membrane.'],
  B8:['Chloroplast (borderless version)-en.svg',kelvin,'CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/','Chloroplast envelope, stroma, grana and thylakoids.'],

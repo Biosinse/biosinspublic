@@ -59,6 +59,11 @@ unit02Extended.B3[0].originalFigure={
  caption:'Ribosomes sit on the cytosolic surface of rough ER sheets. A connecting tubule continues into ribosome-poor smooth ER, with a continuous lumen. The lower strip distinguishes lumenal folding from ER-associated degradation, in which many persistently misfolded proteins reach the cytosolic proteasome. Not to scale.',
  width:1000,height:805,blended:true
 };
+unit02Extended.B4[0].originalFigure={
+ src:'/assets/csir/unit02/original/golgi-polarity-and-sorting-biosins.svg',
+ caption:'Follow cargo from the ER to the cis, medial and trans sides of a schematic Golgi stack. The trans-Golgi network directs selected cargo towards the cell surface, secretory granules in specialized cells, or endosomes. A separate backward arrow depicts recycling of resident Golgi enzymes, not a reversal of overall cargo flow. Not to scale.',
+ width:1000,height:850,blended:true
+};
 unit02Extended.B6[0].originalFigure={
  src:'/assets/csir/unit02/original/mitochondrial-compartments.webp',
  caption:'A simplified cutaway: the outer membrane surrounds an inner membrane with folds called cristae. The interior enclosed by the inner membrane is the matrix; the thin gap between membranes is the intermembrane space.',
