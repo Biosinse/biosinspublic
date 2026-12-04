@@ -10,7 +10,7 @@ from pathlib import Path
 import re
 import subprocess
 from urllib.parse import quote, urlsplit
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 import time
 
@@ -103,7 +103,7 @@ def main():
         if public:
             for attempt in range(6):
                 try:
-                    with urlopen(info["url"], timeout=45) as result:
+                    with urlopen(Request(info["url"], headers={"User-Agent": "BioSins-Media-Verification/1.0", "Accept": "image/*"}), timeout=45) as result:
                         if result.status != 200 or result.read() != raw:
                             raise RuntimeError("Public byte mismatch: " + name)
                         if result.headers.get_content_type() != info["content_type"]:
@@ -111,7 +111,7 @@ def main():
                     break
                 except (HTTPError, URLError) as exc:
                     if attempt == 5 or (isinstance(exc, HTTPError) and exc.code not in {429, 500, 502, 503, 504}):
-                        raise
+                        raise RuntimeError(f"Public delivery failed for {name}: {exc}") from exc
                     time.sleep(min(60, 2 ** (attempt + 1)))
         return name
 
