@@ -22,5 +22,5 @@ export function sanitise(paper,raw){
  if(!raw||raw.id!==paper.id||!Number.isFinite(raw.deadline)||!Number.isFinite(raw.started)||!Number.isInteger(raw.index)||raw.index<0||raw.index>=paper.questions.length)return null;
  const answers={};for(const q of paper.questions){const idx=q.options.indexOf(raw.answers?.[q.id]);if(idx>=0)choose(paper,answers,q,idx);}
  const flags=paper.questions.filter(q=>!q.withheld&&Array.isArray(raw.flags)&&raw.flags.includes(q.id)).map(q=>q.id);
- return {id:paper.id,started:raw.started,deadline:raw.deadline,index:raw.index,answers,flags,submitted:raw.submitted===true,finished:Number.isFinite(raw.finished)?raw.finished:null};
+ return {id:paper.id,started:raw.started,deadline:raw.deadline,index:raw.index,answers,flags,submitted:raw.submitted===true,finished:Number.isFinite(raw.finished)?raw.finished:null,...(raw.timingMode==='flexible'?{timingMode:'flexible',pausedRemaining:Number.isFinite(raw.pausedRemaining)?Math.max(0,Math.min(paper.duration*60000,raw.pausedRemaining)):null}: {})};
 }

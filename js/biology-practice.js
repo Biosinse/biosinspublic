@@ -7,6 +7,13 @@ if(root){
  const builder=q('builder'),session=q('session'),results=q('results'),history=q('history');
  let pool=[],questions=[],answers={},index=0,deadline=0,timer=0,active=false,lastScore=null,elapsedStart=0;
  const historyKey='biosins-biology-practice-v1:'+config.key;
+ const draftKey=historyKey+':draft:'+location.pathname;
+ let elapsed=0;
+ function readDraft(){try{return JSON.parse(localStorage.getItem(draftKey)||'null');}catch{return null;}}
+ function draft(){const d=readDraft();if(!Array.isArray(d?.ids)||!d.ids.length||new Set(d.ids).size!==d.ids.length)return null;const rows=new Map(config.questions.map(q=>[q.id,q]));const restored=d.ids.map(id=>rows.get(id));return restored.every(Boolean)?{d,restored}:null;}
+ function showDraft(){q('resume').hidden=!draft();}
+ function saveDraft(){if(!active||!questions.length)return false;try{localStorage.setItem(draftKey,JSON.stringify({ids:questions.map(q=>q.id),answers,index,mode:mode.value,deadline,remaining:Math.max(0,deadline-Date.now()),elapsed:elapsed+Math.max(0,Date.now()-elapsedStart)}));return true;}catch{return false;}}
+ function clearDraft(){try{localStorage.removeItem(draftKey);}catch{}q('resume').hidden=true;}
  function selectOptions(el,items,all,keep=''){
   el.replaceChildren(new Option(all,''));
   for(const item of items)el.add(new Option(item.title,item.id));
@@ -49,35 +56,37 @@ if(root){
    btn.addEventListener('click',()=>{if(answers[question.id]===i)delete answers[question.id];else answers[question.id]=i;renderQuestion();q('options').children[i].focus();});
    q('options').append(btn);
   });
-  q('prev').disabled=index===0;q('next').disabled=index===questions.length-1;
+  q('prev').disabled=index===0;q('next').disabled=index===questions.length-1;saveDraft();
  }
  function finish(){
-  if(!active)return;active=false;clearClock();lastScore=scoreSession(questions,answers);
+  if(!active)return;active=false;clearClock();clearDraft();lastScore=scoreSession(questions,answers);
   record(lastScore);visible(session,false);visible(results,true);
-  q('score').textContent=lastScore.correct+'/'+lastScore.total+' correct · '+lastScore.wrong+' incorrect · '+lastScore.skipped+' skipped · '+lastScore.accuracy+'% accuracy · '+Math.max(1,Math.round((Date.now()-elapsedStart)/1000))+' seconds';
+  q('score').textContent=lastScore.correct+'/'+lastScore.total+' correct · '+lastScore.wrong+' incorrect · '+lastScore.skipped+' skipped · '+lastScore.accuracy+'% accuracy · '+Math.max(1,Math.round((elapsed+Date.now()-elapsedStart)/1000))+' seconds';
   q('review').replaceChildren();visible(q('review'),false);q('review-toggle').textContent='Review answers';
   for(const question of questions){const item=document.createElement('article');item.className='practice-review-item';const h=document.createElement('h3');h.textContent=question.stem;const answer=document.createElement('p');const selected=answers[question.id];answer.textContent='Your answer: '+(selected===undefined?'Skipped':question.options[selected])+' · Correct: '+question.options[question.answer];const explanation=document.createElement('p');explanation.textContent=question.explanation;item.append(h,answer,explanation);q('review').append(item);}
   renderHistory();scroll(results);
  }
- function reset(){clearClock();active=false;questions=[];answers={};index=0;visible(results,false);visible(session,false);visible(builder,true);renderHistory();refreshFilters();scroll(builder);}
+ function reset(){clearClock();clearDraft();active=false;questions=[];answers={};index=0;visible(results,false);visible(session,false);visible(builder,true);renderHistory();refreshFilters();scroll(builder);}
  selectOptions(unit,config.units,'All units',root.dataset.selectedUnit);
- refreshFilters();renderHistory();
+ refreshFilters();renderHistory();showDraft();
  unit.addEventListener('change',()=>refreshFilters(true,true));section.addEventListener('change',()=>refreshFilters(false,true));subunit.addEventListener('change',()=>refreshFilters());
  count.addEventListener('input',()=>{const n=Number(count.value);start.disabled=!Number.isInteger(n)||n<1||n>pool.length;});
  builder.addEventListener('submit',e=>{
-  e.preventDefault();if(active)return;
+  e.preventDefault();if(active)return;if(draft()&&!window.confirm('Replace your unfinished practice session?'))return;
   try{questions=chooseQuestions(pool,count.value);}catch{return;}
-  answers={};index=0;active=true;elapsedStart=Date.now();visible(builder,false);visible(results,false);visible(history,false);visible(session,true);
-  const timed=mode.value==='timed';visible(q('clock'),timed);
+  answers={};index=0;active=true;elapsed=0;elapsedStart=Date.now();visible(builder,false);visible(results,false);visible(history,false);visible(session,true);
+  const timed=mode.value!=='untimed';visible(q('clock'),timed);
   if(timed){deadline=Date.now()+questions.length*60000;tick();timer=setInterval(tick,250);}
   renderQuestion();scroll(session);
  });
  q('prev').addEventListener('click',()=>{if(index>0){index--;renderQuestion();}});
  q('next').addEventListener('click',()=>{if(index<questions.length-1){index++;renderQuestion();}});
  q('submit').addEventListener('click',finish);
+ q('pause').addEventListener('click',()=>{if(!saveDraft()){window.alert('This browser could not save your session. Keep this page open.');return;}clearClock();active=false;visible(session,false);visible(builder,true);showDraft();q('save-status').textContent='Practice saved on this device.';q('resume').focus();});
+ q('resume').addEventListener('click',()=>{const saved=draft();if(!saved)return;const {d,restored}=saved;questions=restored;index=Number.isInteger(d.index)?Math.max(0,Math.min(d.index,questions.length-1)):0;answers={};for(const question of questions){const choice=d.answers?.[question.id];if(Number.isInteger(choice)&&choice>=0&&choice<question.options.length)answers[question.id]=choice;}mode.value=['untimed','timed','flexible'].includes(d.mode)?d.mode:'untimed';elapsed=Number.isFinite(d.elapsed)?Math.max(0,d.elapsed):0;elapsedStart=Date.now();deadline=mode.value==='flexible'?Date.now()+Math.max(0,Number(d.remaining)||0):Number(d.deadline)||0;active=true;visible(builder,false);visible(results,false);visible(history,false);visible(session,true);visible(q('clock'),mode.value!=='untimed');renderQuestion();if(mode.value!=='untimed'){tick();if(active)timer=setInterval(tick,250);}if(active)scroll(session);});
  q('exit').addEventListener('click',()=>{if(confirm('Exit this session without saving a result?'))reset();});
  q('restart').addEventListener('click',reset);
  q('review-toggle').addEventListener('click',()=>{const show=q('review').hidden;visible(q('review'),show);q('review-toggle').textContent=show?'Hide answers':'Review answers';});
- window.addEventListener('pagehide',clearClock);
- window.addEventListener('pageshow',event=>{if(event.persisted&&active&&mode.value==='timed'){clearClock();tick();if(active)timer=setInterval(tick,250);}});
+ window.addEventListener('pagehide',()=>{saveDraft();clearClock();});
+ window.addEventListener('pageshow',event=>{if(event.persisted&&active&&mode.value!=='untimed'){clearClock();tick();if(active)timer=setInterval(tick,250);}});
 }

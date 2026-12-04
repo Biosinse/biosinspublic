@@ -32,8 +32,14 @@ export function setupCsirPractice(root){
  const unit=q('unit'),section=q('section'),subsection=q('subsection'),part=q('part'),count=q('count'),order=q('order');
  const builder=q('builder'),session=q('session'),results=q('results'),confirm=q('confirm');
  const historyKey='biosins-csir-pyp-practice:v1:'+location.pathname.replace(/\/?$/,'/')+':'+(root.dataset.initialUnit||'all');
+ const draftKey=historyKey+':draft';
  let bank, pool=[], selected=[], answers=new Map(), index=0, reviewPage=0, countEdited=false, confirmedAction=null, returnFocus=null;
 
+ function readDraft(){try{return JSON.parse(localStorage.getItem(draftKey)||'null');}catch{return null;}}
+ function saveDraft(){if(!selected.length)return false;try{localStorage.setItem(draftKey,JSON.stringify({ids:selected.map(r=>r.id),answers:[...answers],index,part:part.value}));return true;}catch{return false;}}
+ function clearDraft(){try{localStorage.removeItem(draftKey);}catch{}q('resume').hidden=true;}
+ function draftRecords(){const d=readDraft();if(!bank||!Array.isArray(d?.ids)||!d.ids.length||new Set(d.ids).size!==d.ids.length)return null;const rows=new Map(filterRecords(bank.records).map(r=>[r.id,r]));const restored=d.ids.map(id=>rows.get(id));return restored.every(Boolean)?{d,restored}:null;}
+ function showDraft(){q('resume').hidden=!draftRecords();}
  function setOptions(select,rows,all,keep=select.value,label=row=>row.label){
   select.replaceChildren(new Option(all,''));
   for(const row of rows)select.add(new Option(label(row),row.id));
@@ -111,7 +117,7 @@ export function setupCsirPractice(root){
    bank=data;
    setOptions(unit,bank.taxonomy,'All units',root.dataset.initialUnit,unitLabel);
    part.disabled=order.disabled=false;
-   renderCoverage();refresh();
+   renderCoverage();refresh();showDraft();
   }catch{
    q('availability').textContent='The reviewed question bank could not load. Try again or open a full previous-year paper.';
    q('retry').hidden=false;
@@ -143,7 +149,7 @@ export function setupCsirPractice(root){
   q('answer-count').textContent=answers.size+' of '+selected.length+' answered';
   q('progress-meter').max=selected.length;
   q('progress-meter').value=answers.size;
-  q('clear').disabled=!answers.has(selected[index].id);
+  q('clear').disabled=!answers.has(selected[index].id);saveDraft();
  }
  function renderQuestion({focus=false}={}){
   const record=selected[index],question=record.question;
@@ -178,7 +184,7 @@ export function setupCsirPractice(root){
  }
  function finish(){
   const score=scoreRecords(selected,answers);
-  writeHistory(score);
+  writeHistory(score);clearDraft();
   q('score').replaceChildren(
    el('p',marks(score.marks)+' / '+marks(score.maxMarks)+' marks','csir-pace-score'),
    el('p',[plural(score.correct,'correct answer'),plural(score.wrong,'incorrect answer'),score.skipped+' skipped',score.accuracy+'% accuracy on attempted questions'].join(' · '))
@@ -212,7 +218,7 @@ export function setupCsirPractice(root){
   if(focus)q('review-status').focus();
  }
  function reset(){
-  selected=[];answers=new Map();index=0;closeConfirm({focus:false});session.hidden=true;results.hidden=true;builder.hidden=false;refresh();renderHistory();unit.focus();
+  clearDraft();selected=[];answers=new Map();index=0;closeConfirm({focus:false});session.hidden=true;results.hidden=true;builder.hidden=false;refresh();renderHistory();unit.focus();
  }
  for(const select of [unit,section,subsection,part])select.addEventListener('change',refresh);
  count.addEventListener('input',()=>{countEdited=true;validateCount();});
@@ -221,6 +227,7 @@ export function setupCsirPractice(root){
  builder.addEventListener('submit',event=>{
   event.preventDefault();
   if(!bank||q('start').disabled)return;
+  if(draftRecords()&&!window.confirm('Replace your unfinished practice session?'))return;
   try{selected=selectRecords(pool,count.value,order.value);}catch{return;}
   index=0;answers=new Map();builder.hidden=true;session.hidden=false;renderHistory();renderQuestion({focus:true});
  });
@@ -233,6 +240,8 @@ export function setupCsirPractice(root){
  });
  q('confirm-yes').addEventListener('click',()=>{const action=confirmedAction;closeConfirm({focus:false});action?.();});
  q('confirm-no').addEventListener('click',()=>closeConfirm());
+ q('pause').addEventListener('click',()=>{if(!saveDraft()){window.alert('This browser could not save your session. Keep this page open to continue.');return;}closeConfirm({focus:false});session.hidden=true;builder.hidden=false;showDraft();q('save-status').textContent='Practice saved on this device.';renderHistory();q('resume').focus();});
+ q('resume').addEventListener('click',()=>{const saved=draftRecords();if(!saved)return;const {d,restored}=saved;selected=restored;index=Number.isInteger(d.index)?Math.max(0,Math.min(d.index,selected.length-1)):0;const ids=new Set(selected.map(r=>r.id));answers=new Map((Array.isArray(d.answers)?d.answers:[]).filter(a=>Array.isArray(a)&&ids.has(a[0])&&Number.isInteger(a[1])&&a[1]>=1&&a[1]<=4));part.value=['B','C','both'].includes(d.part)?d.part:'both';builder.hidden=true;results.hidden=true;session.hidden=false;renderHistory();renderQuestion({focus:true});});
  q('exit').addEventListener('click',()=>answers.size?ask('Exit and discard your answers?',reset,q('exit'),'Discard answers'):reset());
  q('finish').addEventListener('click',()=>{
   const skipped=selected.length-answers.size;
