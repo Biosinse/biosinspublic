@@ -90,5 +90,22 @@ export const unit03A={
   takeaway:'Classify DNA by where it is maintained, not by whether a schematic draws it as a ring. Local genetic information is not the same as cellular independence.',
   reading:[['Primary study: packaging of mitochondrial DNA into nucleoids','https://www.nature.com/articles/s41594-024-01225-6']],
   originalFigure:{src:'/assets/csir/unit03/original/where-cellular-dna-resides-biosins.webp',width:1536,height:1024,caption:'The DNA markers locate nuclear, mitochondrial and plastid genetic material. The ring icons do not assert a universal in-cell DNA topology or molecule count. The three cutaways are not to scale.'}
+ }],
+ A5:[{
+  title:'DNA damage and repair: match the lesion to the pathway',
+  headers:['Lesion or pathway','Core explanation','Exam distinction'],
+  rows:[
+   ['Damage versus mutation','Damage is a chemical or structural abnormality in DNA. A mutation is a change in sequence that has become fixed.','A damaged base can be removed or corrected before it leads to a permanent sequence change.'],
+   ['Base excision repair','A DNA glycosylase recognizes certain altered bases and removes the base, leaving an abasic site that is subsequently repaired.','This begins by removing a base, not by cutting out a whole stretch as the first recognition step.'],
+   ['Nucleotide excision repair','This pathway removes a short DNA segment containing a lesion. It handles many lesions that distort the double helix.','For standard exam examples, match a bulky helix-distorting lesion to nucleotide excision repair rather than base excision repair.'],
+   ['Mismatch repair','Residual base mismatches and some small insertion or deletion loops can be corrected after they escape copying safeguards.','A copying mismatch is not the same clue as a bulky covalent lesion in intact DNA.'],
+   ['Single-strand break','One backbone is interrupted while the opposite backbone remains continuous at that site.','A single-strand interruption is not itself a double-strand break; distinguish the number of interrupted backbones.'],
+   ['Double-strand break','Both backbones are interrupted close enough together to separate the duplex into broken ends.','The break may be repaired through different pathways. A broken end alone does not identify the pathway.'],
+   ['Homology-directed repair','A matching DNA molecule, often a sister chromatid in dividing eukaryotic cells, can supply information for repair.','Having a homologous template available can matter; do not assume it is equally accessible in every cell-cycle phase.'],
+   ['End joining','Broken DNA ends can be joined without using a long homologous template. Some joined ends restore the sequence; others do not.','End joining does not mean every repair must introduce a mutation, and homology-directed repair does not mean all outcomes are identical.']
+  ],
+  takeaway:'Identify the lesion before choosing the pathway: altered small base, bulky distortion, copying mismatch, or one or both backbones broken.',
+  reading:[['Primary study: DNA glycosylase recognition of an altered base','https://doi.org/10.1038/384087a0'],['Primary study: yeast end joining and homologous repair','https://pubmed.ncbi.nlm.nih.gov/8754818/']],
+  originalFigure:{src:'/assets/csir/unit03/original/dna-lesion-comparison-biosins.webp',width:1536,height:1024,caption:'The models distinguish an altered base, a bulky distortion and a break across both backbones. Colors and shapes are illustrative, not particular compounds or repair intermediates.'}
  }]
 };
