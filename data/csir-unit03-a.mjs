@@ -57,5 +57,22 @@ export const unit03A={
   takeaway:'Choose the safeguard by the clue: selecting a nucleotide, removing a newly added terminal mismatch, or repairing an error left behind.',
   reading:[['Primary study: independent contributions to replication fidelity','https://www.nature.com/articles/s41594-021-00691-6'],['Primary study: recognition of DNA mismatches in yeast','https://pubmed.ncbi.nlm.nih.gov/10347163/']],
   originalFigure:{src:'/assets/csir/unit03/original/replication-fidelity-biosins.webp',width:1536,height:1024,caption:'The left model locates a mismatch at the tip of a new strand. The right shows a mismatch left inside copied DNA. The red shapes represent unpaired bases schematically, not particular nucleotides.'}
- }]
+ },
+ {
+  title:'Chromosome ends: telomeres and telomerase',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['End-replication problem','Ordinary replicative polymerases need an existing 3′ end. At a linear end, removal of a terminal primer can leave no suitably positioned 3′ end from which to replace it.','This is an end geometry problem, not a claim that DNA polymerases copy one strand 3′ to 5′.'],
+   ['Telomere','A telomere is a specialized terminal region made of repeated DNA and associated proteins at the end of a linear chromosome.','Telomeres are not centromeres: they protect chromosome ends rather than assembling kinetochores.'],
+   ['3′ overhang','Many eukaryotic chromosome ends have a short single-stranded 3′ tail beyond the complementary strand.','The overhang is a structural feature; the end-replication problem explains a constraint on copying a linear DNA molecule.'],
+   ['Telomerase','Telomerase extends the chromosome’s 3′ end by using a template in its own RNA component.','It is an RNA-dependent DNA polymerase. Unlike primase, it does not synthesize an RNA starter.'],
+   ['Complementary strand','Extending one strand provides additional template for synthesis of complementary DNA by other replication machinery.','Telomerase does not synthesize both new strands. A terminal overhang can remain after processing.'],
+   ['End protection','In mammals, proteins of the shelterin complex help keep natural chromosome ends from being treated as ordinary DNA breaks.','Extending the terminal DNA and shielding the end from damage signaling are distinct jobs.'],
+   ['Length versus integrity','Telomeres can shorten over successive divisions in many cells, but functional end protection is not defined by an identical repeat count on every chromosome.','Distinguish loss of terminal DNA from immediate loss of all end protection.']
+  ],
+  takeaway:'Telomerase supplies extra DNA at the 3′ chromosome end; other machinery synthesizes complementary DNA. End protection is a separate issue from extension.',
+  reading:[['Primary study: discovery of telomerase activity','https://pubmed.ncbi.nlm.nih.gov/3907856/'],['Primary study: human chromosome-end 3′ tails','https://pubmed.ncbi.nlm.nih.gov/9054505/']],
+  originalFigure:{src:'/assets/csir/unit03/original/telomere-structure-biosins.webp',width:1536,height:1024,caption:'The enlarged end distinguishes the paired duplex from the unpaired 3′ overhang. The rails are schematic and represent only the end structure, not the process of telomere extension.'}
+ }
+ ]
 };
