@@ -193,5 +193,102 @@ export const unit04C={
   takeaway:'Typical recall is faster and often stronger, but keep antibody quantity, affinity, isotype and memory-cell persistence as separate variables.',
   reading:[['Classic experimental study of affinity across the immune response','https://pubmed.ncbi.nlm.nih.gov/14214095/']],
   originalFigure:{src:'/assets/csir/unit04/original/primary-secondary-immune-response-biosins.webp',width:1536,height:1024,caption:'Illustrative antibody-response curves after first and repeat exposure. The curves are conceptual, not measured data or quantitative guarantees.'}
+ }],
+ C13:[{
+  title:'Complement pathways: different starts and shared outcomes',
+  headers:['Pathway or outcome','What it contributes','Exam distinction'],
+  rows:[
+   ['Classical pathway','Often begins when an appropriate antibody bound to a target is recognized by the classical initiation complex.','The antibody helps recognition; it is not itself the protease that cleaves downstream complement components.'],
+   ['Lectin pathway','Recognition proteins can bind particular carbohydrate patterns and initiate the pathway through associated enzymes.','This route does not require antibody binding for its textbook initiation.'],
+   ['Alternative pathway','Low-level spontaneous activation can contribute to initiation, and the alternative pathway can amplify complement deposition begun by another route.','It is not only an independent start. It can also amplify a response initiated elsewhere.'],
+   ['Common C3 step','All three converge on formation of activity that cleaves C3 into fragments with different roles.','C3 cleavage is shared; the initiating recognition step differs between pathways.'],
+   ['Opsonization','C3b and related deposited fragments can mark material for recognition by phagocytes.','Marking for uptake is not the same as membrane lysis, even though both can occur downstream of complement.'],
+   ['Inflammatory signals','Soluble fragments such as C3a and C5a can promote inflammation; C5a also helps attract responding cells in many contexts.','Distinguish soluble signaling fragments from fragments deposited on a target surface.'],
+   ['Membrane attack complex','Late complement components can assemble a membrane pore on suitable targets.','Pore formation is one possible outcome, not the definition of complement. Surface context and regulation influence what happens.'],
+   ['Regulation','Host regulators act at different stages to limit excessive or misplaced complement activity.','An amplification cascade must be controlled. Loss of regulation and loss of a pathway component have different potential effects.']
+  ],
+  takeaway:'Recognize three starts, the shared C3 step, and three broad outputs: marking for uptake, inflammatory signals, and membrane pore formation.',
+  reading:[['Early experimental work on lectin-linked complement activation','https://pubmed.ncbi.nlm.nih.gov/1460414/'],['Primary evidence for amplification of C3 cleavage','https://pubmed.ncbi.nlm.nih.gov/559720/']],
+  originalFigure:{src:'/assets/csir/unit04/original/complement-convergence-biosins.webp',width:1536,height:1024,caption:'Three initiation routes converge on C3 cleavage. The three downstream symbols distinguish target marking, inflammatory signaling and membrane attack, rather than depicting a single compulsory sequence.'}
+ }],
+ C14:[{
+  title:'Pattern recognition and Toll-like receptors: sensors versus outputs',
+  headers:['Term or process','Core explanation','Exam distinction'],
+  rows:[
+   ['Pattern recognition receptors','Innate pattern-recognition receptors sense certain classes of molecular features. Their activity can help change the state of the responding cell.','Innate recognition is selective even though it does not use the same rearranged receptors as B and T cells.'],
+   ['Microbe-associated patterns','Some recurring molecular features of microbes can be recognized by innate receptors. A microbial pattern can be present on harmless as well as harmful organisms.','The presence of a pattern is not by itself proof that an organism is causing disease.'],
+   ['Damage-associated signals','Stressed or damaged host cells can release or expose changes that trigger innate signaling.','Inflammation does not prove infection. Sterile tissue injury can produce innate signals.'],
+   ['Toll-like receptors','TLRs are one family of pattern-recognition receptors. Different TLRs recognize different categories of cues and occupy different cellular locations.','TLR is a receptor-family name, not a universal receptor found in only one compartment or recognizing every molecule.'],
+   ['Surface and endosomal sensing','Some sensors operate at the cell surface; others can detect signals within intracellular compartments such as endosomes.','Where a cue is encountered helps determine which sensors can respond. Do not confuse compartment with signal type.'],
+   ['Downstream responses','Innate receptor signaling can alter expression of cytokines and other mediators. The final response depends on the cell and stimulus.','Binding a cue and making a particular cytokine are different steps. A downstream response does not uniquely identify the upstream receptor.'],
+   ['Connection to adaptive immunity','Innate sensing can influence antigen presentation and the activation context for adaptive cells.','Innate sensors do not replace the antigen recognition step of a conventional T cell or B cell.']
+  ],
+  takeaway:'Separate sensor, signal location and output. A pattern can be microbial or damage-associated, while its detection remains distinct from adaptive antigen recognition.',
+  reading:[['Nobel Prize scientific background on innate sensing and dendritic cells','https://www.nobelprize.org/prizes/medicine/2011/press-release/']],
+  originalFigure:{src:'/assets/csir/unit04/original/pattern-recognition-biosins.webp',width:1536,height:1024,caption:'Conceptual locations for innate pattern sensing: at the plasma membrane and within an endosome. The drawing represents locator examples, not a named ligand–receptor pair.'}
+ }],
+ C15:[{
+  title:'Inflammation and cellular effectors: recruitment, clearance and resolution',
+  headers:['Event or effector','What it contributes','Exam distinction'],
+  rows:[
+   ['Inflammatory initiation','Tissue stress, damage or infection can activate local cells and mediators. These signals can change the behavior of nearby blood vessels.','Inflammation can occur without infection, and not all inflammatory mediators arise from circulating leukocytes.'],
+   ['Vascular changes','Increased local blood flow and altered permeability can help deliver components of the response to affected tissue.','Vasodilation and increased permeability are distinct processes, although both may contribute to visible signs.'],
+   ['Leukocyte recruitment','A recruited leukocyte can attach transiently, adhere more stably and then pass into tissue. Local cues can bias further migration.','Rolling, firm adhesion and exit from a vessel are different events. A circulating cell and a tissue effector need not have the same state.'],
+   ['Phagocytic clearance','Neutrophils and macrophages can engulf suitable particles or cellular debris. Opsonins can make some material easier to recognize.','Engulfing a particle is different from killing an intact target cell through a cytotoxic interaction.'],
+   ['Cytotoxic effector cells','Cytotoxic T cells and NK cells can promote death of certain abnormal target cells, but their recognition differs.','Do not infer adaptive receptor use just because an effector can kill a target.'],
+   ['Resolution','A response can diminish as signals are removed, inflammatory cells are cleared and repair programs take over.','Resolution is regulated. It is not merely a synonym for loss of blood flow or total absence of all immune cells.'],
+   ['Collateral damage','Inflammatory responses can protect tissue but can also contribute to tissue injury when intense, misplaced or persistent.','Tissue damage can reflect both the initiating insult and the host response. Distinguish the two in exam reasoning.']
+  ],
+  takeaway:'Follow the tissue sequence: sense a problem, recruit, clear and resolve. Keep uptake, target-cell death and bystander injury distinct.',
+  reading:[['Direct experimental distinction between leukocyte rolling and firm adhesion','https://pubmed.ncbi.nlm.nih.gov/1710173/']],
+  originalFigure:{src:'/assets/csir/unit04/original/inflammation-and-effectors-biosins.webp',width:1536,height:1024,caption:'Representative inflammatory recruitment shows a blood vessel, rolling, stable adhesion and passage into surrounding tissue. Later clearance and resolution are described in the table.'}
+ }],
+ C16:[{
+  title:'Hypersensitivity and autoimmunity: classify the effector and the target',
+  headers:['Category','Typical mechanism','Exam distinction'],
+  rows:[
+   ['Type I','Allergen recognition can lead to rapid mediator release from sensitized mast cells through IgE-linked activation.','IgE involvement and rapid release are the classic pattern, not a label for every allergy-like symptom.'],
+   ['Type II','Antibody recognizes a cell-associated or tissue-associated target. Effects can include cell injury, clearance or altered receptor function.','Not every type II mechanism kills a cell. An antibody can change how a receptor functions instead.'],
+   ['Type III','Soluble antigen–antibody complexes can deposit in tissues and contribute to inflammation.','Distinguish deposited complexes from antibodies directed at fixed structures already in the tissue.'],
+   ['Type IV','T-cell responses can drive inflammation or target-cell injury, often with a delayed time course in the classic example.','This category is cell-mediated rather than primarily antibody-mediated. Timing is helpful but not the sole criterion.'],
+   ['Autoimmunity','A loss or breakdown of tolerance can allow responses to a person’s own molecules or tissues.','Autoimmunity describes target identity. Hypersensitivity describes mechanism of immune-mediated injury. The concepts can overlap.'],
+   ['Tolerance','Mechanisms during lymphocyte development and in peripheral tissues help restrain harmful self-reactivity.','Self-reactive recognition does not always cause clinical autoimmune disease. Activation and regulatory context matter.'],
+   ['Do not force a single label','Complex diseases can involve several immune mechanisms, and one example may change with disease stage or tissue.','Apply the named classification to the specific event in the question rather than to every feature of a disease.']
+  ],
+  takeaway:'Identify both the target and the effector. IgE, fixed-target antibody, deposited complexes and T cells point to different patterns of injury.',
+  reading:[['Experimental identification of the immunoglobulin class associated with reaginic activity','https://pubmed.ncbi.nlm.nih.gov/4162440/']],
+  originalFigure:{src:'/assets/csir/unit04/original/hypersensitivity-types-biosins.webp',width:1536,height:1024,caption:'Four textbook hypersensitivity patterns grouped by effector and target. These are mechanism categories, not clinical diagnoses.'}
+ }],
+ C17:[{
+  title:'Immune responses during infection: location and immune outcome',
+  headers:['Situation','Common host response','Exam distinction'],
+  rows:[
+   ['Extracellular challenge','Antibody, complement and phagocytes can contribute when relevant material is accessible outside host cells.','An extracellular location makes some mechanisms plausible but does not prove they act alone.'],
+   ['Intracellular challenge','T-cell responses and activated phagocytes can contribute depending on which cells contain the material and how it is encountered.','Intracellular does not mean antibody has no role anywhere. It means antibody normally cannot reach an intracellular target in the same way as an extracellular one.'],
+   ['Viral infection','Innate warning signals, adaptive antibodies and T cells can participate at different stages. Antibody can act on extracellular particles; T cells can recognize relevant infected-cell displays.','A result from one phase does not describe the entire response. Distinguish extracellular particles from infected host cells.'],
+   ['Bacterial infection','Responses can include complement, phagocytes, antibodies and T cells, with differences among bacterial species and tissue contexts.','The term bacterial infection alone does not identify whether the important target material is inside or outside a host cell.'],
+   ['Large multicellular parasites','Some helminth responses involve type 2 immunity, including eosinophils, mast cells and IgE-associated responses in particular contexts.','Do not generalize this pattern to every parasite. Protozoa and helminths differ greatly.'],
+   ['Host-mediated injury','Inflammatory or immune responses can contribute to pathology as well as defense.','A more intense response is not automatically more protective; examine the measured endpoint.'],
+   ['Interpretation','Where infection occurs, how long it has been present and the host’s immune state all affect which response predominates.','Classify the biological situation rather than trying to assign exactly one immune mechanism to every label.']
+  ],
+  takeaway:'Start with the location and size of the challenge. Then distinguish recognition, clearance and host tissue damage instead of choosing one universal response.',
+  reading:[['Nobel scientific background on innate and adaptive immune defenses','https://www.nobelprize.org/prizes/medicine/2011/press-release/']],
+  originalFigure:{src:'/assets/csir/unit04/original/infection-immune-outcomes-biosins.webp',width:1536,height:1024,caption:'Three conceptual immune contexts: accessible material outside cells, material within host cells, and a large multicellular challenge. This illustration compares immune context, not pathogen lifecycle or disease management.'}
+ }],
+ C18:[{
+  title:'Immunodeficiency and vaccines: impaired defenses versus immune protection',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['Inborn immunodeficiency','Inherited or other inborn defects can affect different parts of immunity, including antibody, lymphocyte, phagocyte or complement function.','Inborn does not necessarily mean symptoms are obvious at birth. Clinical expression depends on the pathway and context.'],
+   ['Acquired immunodeficiency','Immune impairment can arise later due to factors such as illness, malnutrition or some medical treatments.','Acquired immunodeficiency is a broad category, not a synonym for one disease.'],
+   ['Which arm is affected','Different defects can alter susceptibility or response patterns depending on the impaired arm and its normal function.','A broad infection pattern can suggest an affected pathway, but it is not enough to diagnose an individual.'],
+   ['Active immunity','An individual’s own immune system responds, can create effector cells or antibodies, and may form memory. Vaccination aims to establish such protection.','Active response generally takes time. It is not the same as receiving preformed antibody.'],
+   ['Passive immunity','Preformed antibodies can provide more immediate but generally temporary protection. Maternal antibody transfer is a natural example.','Receiving antibody does not itself create the recipient’s antigen-specific memory.'],
+   ['Vaccine categories','Different vaccine categories deliver antigenic information in different broad forms, but a common aim is to elicit a protective immune response.','A vaccine is not defined by containing a live organism. Protection does not require sterilizing immunity in every case.'],
+   ['Assessing a response','Antibody binding, immune-cell activation and clinical protection are different readouts. They can be related without being interchangeable.','A higher antibody measurement is not universal proof of better protection. Use the endpoint named in the question.']
+  ],
+  takeaway:'Active immunity trains the recipient’s response; passive immunity supplies existing antibody. Different immune deficiencies affect different arms rather than switching immunity completely off.',
+  reading:[['CDC principles of active and passive immunization','https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-1-principles-of-vaccination.html']],
+  originalFigure:{src:'/assets/csir/unit04/original/active-passive-immunity-biosins.webp',width:1536,height:1024,caption:'Active immunity is contrasted with receipt of preformed antibodies. These are broad educational concepts, not instructions for vaccination or treatment.'}
  }]
 };
