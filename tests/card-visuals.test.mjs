@@ -26,6 +26,14 @@ test('visual roles reflect navigation depth without repeating icon artwork',()=>
 });
 
 test('category studio selects a dedicated full scene without altering the destination',()=>{
- const items=[['/academics/','academics','desk-cover'],['/exams/category/ug/','ug','scene-ug-metal'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','scope-metal'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
+ const items=[['/academics/','academics','artwork-04-academics-ivy-archway.png'],['/exams/category/ug/','ug','scene-ug-metal'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','scope-metal'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
  for(const [href,kind,marker] of items){const out=decorateCards('<a class="hub-item biology-pathway-card" href="'+href+'"><h3>Example</h3></a>');assert.ok(out.includes('href="'+href+'"'));assert.ok(out.includes('data-category-studio="'+kind+'"'));assert.ok(out.includes(marker));assert.equal(decorateCards(out),out);}
+});
+
+test('approved Academics artwork preserves the school-to-university label and link',()=>{
+ const html=decorateCards('<a class="hub-item biology-pathway-card" href="/academics/"><span class="eyebrow">School to university</span><h2>Academics</h2><p>Build a foundation in biology.</p></a>');
+ assert.match(html,/href="\/academics\/"/);
+ assert.match(html,/<span class="eyebrow">School to university<\/span>/);
+ assert.match(html,/<img class="studio-academics-artwork" src="\/assets\/artwork-04-academics-ivy-archway\.png" alt="" width="1672" height="941"/);
+ assert.doesNotMatch(html,/id="desk-cover"/);
 });
