@@ -352,7 +352,7 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.doesNotMatch(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.ok(!byPath.has(unit+'section-d/subsection-d5/'));
+ assert.match(page, /26 detailed tables · 25 of 25 conceptual subsections covered/);
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -439,5 +439,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const chromatinSilencing=byPath.get(unit+'section-d/subsection-d4/table-01/').content;
  assert.match(chromatinSilencing,/chromatin-silencing-biosins[.]webp/);
  assert.match(chromatinSilencing,/Chromatin and gene silencing/);
+ const epigeneticMemory=byPath.get(unit+'section-d/subsection-d5/table-01/').content;
+ assert.match(epigeneticMemory,/epigenetic-memory-biosins[.]webp/);
+ assert.match(epigeneticMemory,/Epigenetic memory/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
