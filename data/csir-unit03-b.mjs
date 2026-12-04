@@ -64,5 +64,22 @@ export const unit03B={
   takeaway:'Remember the order and positions: the cap is at the 5′ end, while 3′ cleavage creates the end to which the tail is added. Neither defines the translation start on its own.',
   reading:[['Original study: methylated 5′ ends of human cellular mRNA','https://doi.org/10.1073/pnas.72.5.1904']],
   originalFigure:{src:'/assets/csir/unit03/original/mrna-cap-and-tail-biosins.webp',width:1536,height:1024,caption:'From left to right, the mature RNA has a 5′ cap, 5′ untranslated region, coding region, 3′ untranslated region, and poly(A) tail. The illustrated cleavage boundary separates the transcript body from the added tail.'}
+ }],
+ B5:[{
+  title:'RNA splicing and editing: distinguish the changes',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['Exon and intron','Introns are removed from the precursor in the standard splice pattern. Exons are joined in the processed RNA.','Exon does not mean entirely protein-coding: untranslated regions can also be exonic.'],
+   ['Spliceosome','Small nuclear RNAs and associated proteins form the complex that recognizes and removes many eukaryotic pre-mRNA introns.','The spliceosome acts on RNA. It does not excise the corresponding segment from genomic DNA.'],
+   ['First splice reaction','The branch-point adenosine participates in forming a looped intron intermediate when the upstream junction is cut.','Lariat formation involves an unusual branch linkage, not merely bending a linear intron.'],
+   ['Second splice reaction','The neighboring exons join, and the intron lariat is released.','The reactions change which segments are connected in the RNA, without changing which DNA segments were present.'],
+   ['Alternative splicing','Different choices of retained segments or splice junctions can produce distinct RNAs from the same precursor.','A difference in observed exon content need not imply a different gene or a DNA deletion.'],
+   ['RNA editing','Editing changes an RNA nucleotide or its interpretation after transcription. In one common eukaryotic example, adenosine is converted to inosine.','A change at a position within a retained RNA segment differs from removal of an entire intron. Neither requires a DNA mutation.'],
+   ['Same length, different message','A single-base editing event can leave RNA length unchanged while changing how one position is interpreted.','A mature RNA can have the same length as another isoform but a different base identity or segment choice.'],
+   ['Coding versus noncoding consequences','A processing change can affect a coding region or a noncoding region. Only some changes alter amino acid identity.','Do not infer a protein change merely from a difference anywhere in a transcript.']
+  ],
+  takeaway:'Splicing changes which RNA segments are joined; editing changes a feature within the RNA. Neither changes the source DNA in these examples.',
+  reading:[['Primary structure: catalytic spliceosome and intron lariat','https://pubmed.ncbi.nlm.nih.gov/26292705/'],['Primary example: natural RNA editing in brain transcripts','https://pubmed.ncbi.nlm.nih.gov/1717158/']],
+  originalFigure:{src:'/assets/csir/unit03/original/rna-splicing-and-editing-biosins.webp',width:1536,height:1024,caption:'Splicing removes gray introns and joins the colored exons in the same order. The separate editing example changes a single represented position without changing ribbon length. Shapes denote schematic segments and bases, not real sequences.'}
  }]
 };
