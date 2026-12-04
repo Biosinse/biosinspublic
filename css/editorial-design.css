@@ -59,7 +59,7 @@ a[data-card-treatment]:is([data-card-tone=language],[data-card-tone=alphabet],[d
 a[data-card-treatment]:is([data-card-tone=genome],[data-card-tone=cell],[data-card-tone=membrane],[data-card-tone=leaf],[data-card-tone=ecology]){--card-tint:var(--ed-mist)}
 a[data-card-treatment]:is([data-card-tone=math],[data-card-tone=data],[data-card-tone=circuit],[data-card-tone=chart]){--card-tint:var(--ed-blue)}
 a[data-card-treatment]:is([data-card-tone=brain],[data-card-tone=signal],[data-card-tone=practice],[data-card-tone=grammar]){--card-tint:var(--ed-violet)}
-a[data-card-treatment]:not(.ge-focus-main):not(.article-card){border-radius:var(--ed-radius);border-color:var(--ed-edge);background:var(--ed-surface);box-shadow:var(--ed-shadow);color:var(--card-ink)}
+a[data-card-treatment]:where(:not(.ge-focus-main):not(.article-card)){border-radius:var(--ed-radius);border-color:var(--ed-edge);background:var(--ed-surface);box-shadow:var(--ed-shadow);color:var(--card-ink)}
 a[data-card-treatment]:is([data-card-treatment=exam],[data-card-treatment=subject],[data-card-treatment=revision],[data-card-treatment=practice]){background:linear-gradient(145deg,var(--ed-surface) 42%,var(--card-tint))}
 a[data-card-treatment] :is(h2,h3,h4){color:var(--card-ink);line-height:1.26}
 a[data-card-treatment] p{color:var(--card-copy);line-height:1.55}
@@ -67,7 +67,7 @@ a[data-card-treatment]>.eyebrow:empty{display:none}
 a[data-card-treatment]>:is(.science-icon,.directory-icon,.ge-mark,svg.icon,.gate-xl-card-icon,.biology-pathway-symbol){flex-shrink:0;margin-bottom:3px}
 a[data-card-treatment]>.science-icon{width:44px;height:44px;border-radius:12px}
 a[data-card-treatment]>.science-icon svg{width:24px;height:24px}
-a[data-card-treatment=collection]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,104px);align-content:start;align-items:start;gap:10px}
+a[data-card-treatment=collection]:not(.ge-focus-main){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,104px);align-content:start;align-items:start;gap:10px}
 a[data-card-treatment=collection]>:not(.editorial-card-scene){grid-column:1/-1}
 a[data-card-treatment=collection]>:is(.directory-icon,.science-icon,.ge-category-medallion,.biology-pathway-symbol,svg.icon){grid-column:1;grid-row:1}
 a[data-card-treatment=collection]>.editorial-card-scene{grid-column:2;grid-row:1;align-self:center}
@@ -85,6 +85,11 @@ a[data-card-treatment=practice]{box-shadow:inset 0 1px 0 #ffffff18,var(--ed-shad
 a[data-card-treatment]:focus-visible{outline:3px solid var(--ed-focus);outline-offset:3px}
 a[data-card-treatment]::after{animation:none!important;opacity:0}
 .ge-focus-main::after{inset:0;transform:none;pointer-events:auto;background:transparent;opacity:1}
+.ge-focus-card{background:var(--ed-surface);border-color:var(--ed-edge)}
+.ge-focus-main[data-card-treatment]{overflow:visible;position:static}
+html[data-reading-dark=true] a[data-card-treatment]:not(.ge-focus-main){color:var(--ed-text);border-color:var(--ed-edge)}
+html[data-reading-dark=true] a[data-card-treatment]:is([data-card-treatment=exam],[data-card-treatment=subject],[data-card-treatment=revision],[data-card-treatment=practice]){background:linear-gradient(145deg,var(--ed-surface) 42%,var(--card-tint))}
+html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradient(150deg,var(--ed-surface),var(--ed-cream))}
 .hub-quick-card[data-card-treatment],.hub-quick-card.home-practice-card[data-card-treatment]{grid-template-columns:42px minmax(0,1fr);align-items:center;gap:12px}
 .directory-grid[data-view=list] a.directory-card[data-card-treatment]{display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 14px;min-height:0;padding:14px 16px}
 .directory-grid[data-view=list] a.directory-card[data-card-treatment]>:is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,svg.icon){grid-column:1;grid-row:1/span 4;align-self:center}
