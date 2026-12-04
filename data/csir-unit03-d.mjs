@@ -64,5 +64,21 @@ export const unit03D={
   takeaway:'Separate DNA accessibility, nucleosome position and chemical marks. Ask where a mark sits and which proteins read it before inferring repression.',
   reading:[['Structure of the nucleosome core particle','https://pubmed.ncbi.nlm.nih.gov/9305837/'],['HP1 recognition of H3K9 methylation','https://pubmed.ncbi.nlm.nih.gov/11242054/'],['H3K27 methylation in Polycomb silencing','https://pubmed.ncbi.nlm.nih.gov/12351676/']],
   originalFigure:{src:'/assets/csir/unit03/original/chromatin-silencing-biosins.webp',width:1536,height:1024,caption:'Two illustrative chromatin arrangements: greater exposed linker DNA versus more tightly packed nucleosomes. These simplified states are not universal predictors of transcriptional output.'}
+ }],
+ D5:[{
+  title:'Epigenetic memory: maintaining gene states without changing DNA letters',
+  headers:['Concept','How memory is maintained or expressed','Exam distinction'],
+  rows:[
+   ['Epigenetic memory','A regulatory state can persist through cell divisions without an alteration of the DNA base sequence. DNA methylation, chromatin proteins and other regulators can help maintain it.','A transient transcriptional response is not evidence of memory. Persistence needs to be assessed after the initiating cue is gone.'],
+   ['Maintenance DNA methylation','After DNA replication, some CpG sites are marked on the parental strand but not yet on the new strand. In mammals, UHRF1 and DNMT1 help restore matching methylation on the new strand.','Hemimethylated means one strand of a duplex carries the mark at that site. It does not mean every other nucleotide is methylated.'],
+   ['Maintenance vs. establishment','Establishment generates a new state; maintenance preserves an existing pattern. The processes may use different predominant enzymes or regulatory systems.','DNMT1 is chiefly associated with maintenance; DNMT3A and DNMT3B are chiefly associated with de novo methylation. These are broad roles rather than absolute divisions.'],
+   ['Histone-based memory','During cell division, existing and newly deposited histones contribute to chromatin restoration. Some existing marks and recruited factors can help rebuild a domain after replication.','Histone marks are not copied by simple base pairing. Not every mark persists, and marks alone need not maintain a complete gene state.'],
+   ['Genomic imprinting','Some mammalian genes are expressed differently depending on whether an allele came from the mother or the father. Imprinting depends on regulatory marks established according to parental origin.','Parent of origin matters, not whether the DNA sequence is dominant. Imprinting can be tissue- or stage-specific.'],
+   ['X chromosome inactivation','In many female mammalian somatic cells, XIST RNA associates with the X chromosome from which it is produced and helps establish silencing across much of that chromosome.','The inactive X is not physically absent, and some genes escape silencing. The general process is distinct from locus-specific parental imprinting.'],
+   ['Resetting and inheritance','Development and germline reprogramming can erase or reshape many epigenetic states. Persistence within a cell lineage does not establish inheritance across generations.','Mitotic inheritance and transgenerational inheritance are different claims. Do not infer one from the other.']
+  ],
+  takeaway:'Look for a state that persists without a DNA sequence change. Ask what preserves it, when it is reset, and whether the evidence is cellular or across generations.',
+  reading:[['UHRF1 and maintenance of mammalian DNA methylation','https://pubmed.ncbi.nlm.nih.gov/17673620/'],['Parent-of-origin expression of mouse Igf2','https://pubmed.ncbi.nlm.nih.gov/1997210/'],['XIST association with the inactive X chromosome','https://pubmed.ncbi.nlm.nih.gov/8636206/']],
+  originalFigure:{src:'/assets/csir/unit03/original/epigenetic-memory-biosins.webp',width:1536,height:1024,caption:'One daughter DNA duplex shown just after replication and after restoration of matching methyl marks. Parental and newly synthesized strands are distinguished by color; the two marks at the illustrated CpG site sit on opposing strands at adjacent base pairs.'}
  }]
 };
