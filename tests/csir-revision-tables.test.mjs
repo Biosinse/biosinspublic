@@ -352,7 +352,7 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.doesNotMatch(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.ok(!byPath.has(unit+'section-d/subsection-d3/'));
+ assert.ok(!byPath.has(unit+'section-d/subsection-d4/'));
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -433,5 +433,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const bacterialOperons=byPath.get(unit+'section-d/subsection-d2/table-01/').content;
  assert.match(bacterialOperons,/bacterial-operons-biosins[.]webp/);
  assert.match(bacterialOperons,/Bacterial gene regulation/);
+ const eukaryoticExpression=byPath.get(unit+'section-d/subsection-d3/table-01/').content;
+ assert.match(eukaryoticExpression,/eukaryotic-expression-biosins[.]webp/);
+ assert.match(eukaryoticExpression,/Eukaryotic gene expression/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });

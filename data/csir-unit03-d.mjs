@@ -31,5 +31,21 @@ export const unit03D={
   takeaway:'First find the activator or repressor, then the signal it responds to, then the output. Keep the lac repressor and CAP–cAMP branches separate.',
   reading:[['Jacob and Monod’s operon model','https://pubmed.ncbi.nlm.nih.gov/13718526/'],['Positive control by catabolite activator protein','https://pubmed.ncbi.nlm.nih.gov/4320461/']],
   originalFigure:{src:'/assets/csir/unit03/original/bacterial-operons-biosins.webp',width:1536,height:1024,caption:'Compare loss of operator occupancy in an inducible example with increased operator occupancy in a repressible example. Shapes are schematic; only the repressor branch of the lac system is pictured.'}
+ }],
+ D3:[{
+  title:'Eukaryotic gene expression: control before and after mRNA',
+  headers:['Control point','How output changes','Exam distinction'],
+  rows:[
+   ['Promoter and transcription initiation','A core promoter organizes assembly of the transcription initiation machinery. Regulatory proteins can change how often productive initiation occurs.','Promoter DNA acts before an mRNA exists. A region in the mature RNA cannot substitute for the promoter.'],
+   ['Enhancers and combinations','Enhancers bind regulators and can influence a promoter from a distance. The combination of regulators that is available differs among cell types.','Enhancer and promoter have different roles. The closest gene is not automatically the one controlled by a distant enhancer.'],
+   ['Pause release','RNA polymerase II can begin transcription and pause soon after initiation. A change in release from this pause affects full-length RNA output.','Polymerase near the promoter does not prove abundant completed RNA. Recruitment and productive elongation are distinct.'],
+   ['RNA processing','Alternative splicing and alternative 3′ end formation can yield different mature messages from one transcription unit.','A different isoform does not require a different DNA sequence. RNA processing can also alter untranslated regions.'],
+   ['mRNA abundance and lifetime','The amount of mature mRNA reflects both its production and how quickly it is removed. Regulatory proteins and RNAs can affect either side of that balance.','More steady-state mRNA does not prove increased transcription. A longer mRNA lifetime can also raise abundance.'],
+   ['Translation','Control of initiation and other translation steps can change how much protein is made per mRNA molecule.','More protein at the same mRNA level is compatible with increased translation, but also with slower protein degradation.'],
+   ['Separate the measurements','Nascent RNA reports active RNA production, mature RNA reflects processing and turnover, and protein levels reflect both synthesis and destruction.','For an exam graph, name the measured species and the time point before assigning a mechanism.']
+  ],
+  takeaway:'Follow the readout from DNA to nascent RNA to mature RNA to protein. A change at one step does not uniquely diagnose what changed upstream.',
+  reading:[['Direct evidence of promoter-proximal RNA polymerase II pausing','https://pubmed.ncbi.nlm.nih.gov/3136931/'],['Classic post-transcriptional control of lin-14','https://pubmed.ncbi.nlm.nih.gov/8252622/']],
+  originalFigure:{src:'/assets/csir/unit03/original/eukaryotic-expression-biosins.webp',width:1536,height:1024,caption:'From DNA and nascent RNA to mature mRNA and a growing peptide. These products distinguish transcript production, RNA processing and translation.'}
  }]
 };
