@@ -3,10 +3,14 @@ const $=(s,r=document)=>r.querySelector(s);
 const read=(key)=>{try{return JSON.parse(localStorage.getItem(key)||'null')}catch{return null}};
 const write=(key,v)=>{try{localStorage.setItem(key,JSON.stringify(v))}catch{}};
 const prefsKey='biosins.reading.v1',recentKey='biosins.recent-page.v1';
-const prefs={size:'normal',dark:false,focus:false,motion:false,...read(prefsKey)};
-function applyPrefs(){const el=document.documentElement;el.dataset.readingSize=['normal','large','larger'].includes(prefs.size)?prefs.size:'normal';el.dataset.readingDark=String(!!prefs.dark);el.dataset.readingFocus=String(!!prefs.focus);el.dataset.readingMotion=String(!!prefs.motion);}
-applyPrefs();
-for(const key of ['size','dark','focus','motion']){const controls=document.querySelectorAll('[data-reading-'+key+']');for(const control of controls){if(key==='size')control.value=prefs.size;else control.checked=!!prefs[key];control.addEventListener('change',()=>{prefs[key]=key==='size'?control.value:control.checked;applyPrefs();write(prefsKey,prefs);for(const other of document.querySelectorAll('[data-reading-'+key+']')){if(key==='size')other.value=prefs.size;else other.checked=!!prefs[key];}});}}
+const stored=read(prefsKey)||{};
+const prefs={size:'normal',dark:false,focus:false,motion:false,...stored,theme:['light','dark','system'].includes(stored.theme)?stored.theme:stored.dark?'dark':'light'};
+const systemDark=matchMedia('(prefers-color-scheme: dark)');
+function applyPrefs(){const el=document.documentElement;el.dataset.readingSize=['normal','large','larger'].includes(prefs.size)?prefs.size:'normal';prefs.dark=prefs.theme==='dark'||(prefs.theme==='system'&&systemDark.matches);el.dataset.readingDark=String(prefs.dark);el.dataset.readingTheme=prefs.theme;el.dataset.readingFocus=String(!!prefs.focus);el.dataset.readingMotion=String(!!prefs.motion);}
+function syncControls(){for(const key of ['size','theme','focus','motion'])for(const c of document.querySelectorAll('[data-reading-'+key+']')){if(key==='size'||key==='theme')c.value=prefs[key];else c.checked=!!prefs[key];}}
+applyPrefs();syncControls();
+document.addEventListener('change',e=>{const c=e.target,key=['size','theme','focus','motion'].find(k=>c.hasAttribute?.('data-reading-'+k));if(!key)return;if(key==='theme'&&!['light','dark','system'].includes(c.value))return;prefs[key]=(key==='size'||key==='theme')?c.value:c.checked;applyPrefs();write(prefsKey,prefs);syncControls();});
+systemDark.addEventListener?.('change',()=>{if(prefs.theme==='system')applyPrefs();});
 const safeStudyPath=p=>typeof p==='string'&&/^\/(academics|exams|explore)\/[a-z0-9/_-]*\/$/i.test(p)&&!p.includes('//');
 if(safeStudyPath(location.pathname)&&location.pathname!='/exams/'&&location.pathname!='/academics/'&&location.pathname!='/explore/'){const title=$('h1')?.textContent?.trim()||document.title;if(!document.querySelector('.preparation-banner')&&document.querySelector('.note-content,.ge-lesson,.up-note-article,.hy-table-panel,.paper-reader,.gate-xl[data-gate-xl="section"],.ecology-note'))write(recentKey,{path:location.pathname,title:title.slice(0,180)});}
 const recent=$('[data-continue]');

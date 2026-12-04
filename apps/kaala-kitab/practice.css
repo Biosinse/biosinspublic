@@ -378,3 +378,5 @@ header {background:var(--paper)}
 
 /* Use the laptop screen without stretching individual reading lines. */
 @media screen and (min-width:901px){.topbar, main{width:calc(100% - 2 * clamp(24px,2vw,40px));max-width:none}}
+
+.kk-appearance{display:flex;align-items:center;gap:.4rem;font-size:.8rem}.kk-appearance select{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-height:40px;max-width:100%;padding:6px}.kk-timing{display:grid;gap:6px;margin-block:12px}.kk-timing select{min-height:44px;max-width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}

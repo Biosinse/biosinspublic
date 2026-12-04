@@ -19,7 +19,7 @@ def serve(route):
     route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
 def check(page, path):
     expect(page).to_have_url(ORIGIN + path)
-    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (page.url, page.evaluate("[...document.querySelectorAll('main *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1&&getComputedStyle(e).position!=='fixed').slice(0,15).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right])"))
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (page.url, page.evaluate("[...document.querySelectorAll('main *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1&&getComputedStyle(e).position!=='fixed').slice(0,15).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right,e.outerHTML.slice(0,180),e.parentElement?.className])"))
 def run(browser, width):
     ctx = browser.new_context(viewport={"width": width, "height": 850}, reduced_motion="reduce")
     ctx.route("**/*", serve)
@@ -30,6 +30,14 @@ def run(browser, width):
     page.locator('a[href="/exams/"].biology-pathway-card').click()
     check(page, "/exams/")
     expect(page.locator("main a.directory-card")).to_have_count(5)
+    page.locator(".reading-preferences summary").click()
+    page.locator(".reading-preferences [data-reading-theme]").select_option("dark")
+    expect(page.locator("html")).to_have_attribute("data-reading-dark","true")
+    page.reload()
+    expect(page.locator("html")).to_have_attribute("data-reading-dark","true")
+    page.locator(".reading-preferences summary").click()
+    page.locator(".reading-preferences [data-reading-theme]").select_option("light")
+    expect(page.locator("html")).to_have_attribute("data-reading-dark","false")
     page.locator('main a[href="/exams/category/research/"]').click()
     check(page, "/exams/category/research/")
     page.locator('main a[href="'+CSIR+'"]').click()
