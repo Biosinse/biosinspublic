@@ -16,7 +16,7 @@ const unitRoot=(e,p,i)=>paperRoot(e,p)+'unit-'+String(i+1).padStart(2,'0')+'/';
 const base=[['Competitive Exams','/exams/']];
 const source=(url,label='Official syllabus / examination source')=>url?'<p class="directory-source"><a href="'+escape(url)+'" target="_blank" rel="noopener noreferrer">'+escape(label)+' ↗</a></p>':'';
 const wrap=(title,description,crumbs,body)=>'<div class="container exam-directory">'+pageIntro({eyebrow:'BioSins / Exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>';
-const card=(url,title,meta,copy,symbol=scientificSymbol(title))=>'<a class="directory-card" href="'+escape(url)+'">'+scientificIcon(symbol)+'<span class="eyebrow">'+escape(meta)+'</span><h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p><span class="text-link">Open '+icon('arrow')+'</span></a>';
+const card=(url,title,meta,copy,symbol=scientificSymbol(title))=>'<a class="directory-card" href="'+escape(url)+'">'+scientificIcon(symbol)+'<span class="eyebrow">'+escape(meta)+'</span><h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p></a>';
 const grid=cards=>'<div class="directory-grid">'+cards.join('')+'</div>';
 
 // CSIR Life Sciences archive: cycle year is not necessarily the examination date.

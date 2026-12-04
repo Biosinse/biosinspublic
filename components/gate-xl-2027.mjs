@@ -40,7 +40,7 @@ function subjectCard(subject){
    '<span class="gate-xl-card-icon" aria-hidden="true">'+scientificIcon(symbol)+'</span>'+
    '<span class="gate-xl-card-code">'+escape(subject.code+oldHint(subject))+'</span><h3>'+escape(subject.title)+'</h3>'+
    '<p>'+escape(marks(subject)+' marks · '+count(subject.sections.length,'syllabus section'))+'</p>'+
-   '<span class="gate-xl-card-link">Open subject '+icon('arrow')+'</span></a>';
+   '</a>';
 }
 
 export function gateXLHub(){

@@ -7,12 +7,12 @@ const base=[['General Competitive Exams',root]];
 const path=(...parts)=>root+parts.join('/')+'/';
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
 const card=(title,description,url,mark='book',meta='Study pathway')=>{
- const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+(url?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p><span class="text-link">'+(url?'Explore '+icon('arrow'):'')+'</span>';
+ const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+(url&&!/^(?:study\s*[·–-]?\s*available|outline available|available|explore subjects|browse topics|study pathway)$/i.test(meta)?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p>';
  return url?'<a class="directory-card" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
 };
 const page=(url,title,description,crumbs,body)=>({path:url,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>',indexable:false});
 const section=(title,body)=>'<section class="directory-group"><h2>'+escape(title)+'</h2>'+body+'</section>';
-const notice=copy=>'<div class="directory-notice"><strong>Content status</strong><p>'+escape(copy)+'</p></div>';
+const notice=copy=>''; // Empty collections have the shared preparation banner; published lessons need no status strip.
 const entryList=entries=>grid(entries.flatMap(t=>t==='General English'?[card('English vocabulary','Customisable practice.','/exams/english-practice/','book','Available'),card('English grammar','Grammar and usage.',null,'book')]:t==='General Kannada'?[card(t,'26 chapter directory.',path('state','karnataka','fda-sda','paper-2','kannada'),'book','Available')]:[card(t,'Shared preparation topic.',null,'book')]));
 const purposeFamilies={entrance:[['Law','entrance/law'],['Management','entrance/management'],['University, design & engineering','entrance/university-and-design']],eligibility:[['Teaching eligibility','teaching/central-teaching'],['Professional qualifications','professional/professional-qualifications'],['Technical eligibility','technical/engineering']]};
 const purposeDirectory=kind=>focusNotice+section('Choose your examination category',grid(purposeFamilies[kind].map(([label,route])=>card(label,'Browse scheduled examinations.',path(...route.split('/')),'book','Exam category'))));
@@ -39,9 +39,9 @@ export const purposeCategories=[
  {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, CLAT, XAT, CMAT, NIFT and CUET PG.'},
  {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, CA Foundation & Intermediate, and GATE engineering.'}
 ];
-const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.emblem||g.slug)+'<span class="eyebrow">Explore category</span><h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p><span class="text-link">Explore '+icon('arrow')+'</span></a>';
+const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.emblem||g.slug)+'<h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p></a>';
 export function generalCatalogueSection(){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories"><h2>Choose your examination</h2><p class="ge-focus-period">Current preparation window · December 2026 – August 2027. Only selected exams with a published or reported schedule.</p>'+grid(purposeCategories.map(categoryCard))+'</section></div>';
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories"><h2>Choose your examination</h2>'+grid(purposeCategories.map(categoryCard))+'</section></div>';
 }
 
 // Editorial focus: actual examination dates, not notice or application dates.
@@ -271,8 +271,8 @@ export const focusExams=[
   ]
 ].map(([category,route,title,start,end,dates,source,status,study])=>({category,route,title,start,end,dates,source,status,study}));
 const activeExams=focusExams.filter(e=>e.end>=focusWindow.from&&e.start<=focusWindow.through);
-const focusNotice='<div class="directory-notice"><strong>Preparation focus: 3 December 2026 – 31 August 2027</strong><p>Selected major examinations with a published or reported examination schedule. Dates can change. Sources are linked; this is not a complete national calendar. Exam dates, not notification dates, determine inclusion. Last checked 3 December 2026.</p></div>';
-const examRows=items=>'<div class="ge-focus-grid">'+items.map(e=>'<article class="directory-card ge-focus-card"><span class="eyebrow">'+escape(e.status)+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p><a class="text-link" href="'+escape(e.source)+'">Check '+(e.status.startsWith('Reported')?'reported':'official')+' schedule '+icon('arrow')+'</a><a class="text-link" href="'+(e.study?path(...e.study.split('/')):path('subjects'))+'">'+(e.study?'Study material':'Shared study subjects')+' '+icon('arrow')+'</a></article>').join('')+'</div>';
+const focusNotice='<p class="ge-schedule-footnote">Exam dates can change. Use the source icon to verify the published or reported dates.</p>';
+const examRows=items=>'<div class="ge-focus-grid">'+items.map(e=>'<article class="directory-card ge-focus-card"><a class="ge-focus-main" href="'+(e.study?path(...e.study.split('/')):path('subjects'))+'"><span class="eyebrow">'+escape(e.status)+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p></a><a class="ge-schedule-source" href="'+escape(e.source)+'" title="Examination date source" aria-label="Examination date source for '+escape(e.title)+'">'+icon('globe')+'</a></article>').join('')+'</div>';
 const focusView=items=>focusNotice+examRows(items);
 // One route per major recruitment family; the same dated records are reused below.
 export const recruitmentGroups=[
@@ -340,7 +340,7 @@ export function makeGeneralExamPages(){
  const practiceRoot=path('practice');
  const practiceCrumbs=[...base,['Test your preparation',practiceRoot]];
  const practiceBodies={
-  'previous-year-papers':notice('Verified general-exam papers have not yet been published in this collection. Papers will be listed only when their source and permitted use are established.')+section('Find your examination',purposeCards([['Recruitment exams','Find UPSC, SSC, state recruitment and other pathways.','recruitment','book'],['Entrance exams','Find admission tests.','entrance','book'],['Eligibility exams','Find qualification tests.','eligibility','book']])),
+  'previous-year-papers':preparationBanner(root,'Browse examinations')+section('Find your examination',purposeCards([['Recruitment exams','Find UPSC, SSC, state recruitment and other pathways.','recruitment','book'],['Entrance exams','Find admission tests.','entrance','book'],['Eligibility exams','Find qualification tests.','eligibility','book']])),
   'mock-tests':section('Available practice',grid([card('English vocabulary mock tests','Customisable timed vocabulary practice with performance analysis.','/exams/english-practice/','check','Available')]))+notice('Full-length exam-specific mock tests will be added when reviewed and available.'),
   'topic-practice':section('Available topic practice',grid([card('English vocabulary','Choose alphabetical or other supported vocabulary practice settings.','/exams/english-practice/','book','Available'),card('General Kannada','Choose a chapter for original topic exercises.',kn,'book','Available')]))+section('Browse shared subjects',grid([card('Shared subject library','Find common subjects for multiple examinations.',path('subjects'),'book','Browse topics')]))
  };
