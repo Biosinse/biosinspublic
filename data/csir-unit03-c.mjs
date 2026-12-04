@@ -82,5 +82,22 @@ export const unit03C={
   takeaway:'Identify what changes: a small group, a sugar, another protein, a bond or a segment of the chain. Then use site, compartment and outcome to rule out look-alikes.',
   reading:[['N-glycosylation site occupancy','https://pubmed.ncbi.nlm.nih.gov/25029371/'],['How ubiquitin linkages differ structurally','https://pubmed.ncbi.nlm.nih.gov/14645257/']],
   originalFigure:{src:'/assets/csir/unit03/original/protein-modifications-biosins.webp',width:1536,height:1024,caption:'Four schematic examples of how a protein can change as it matures: phosphate attachment, glycan attachment, ubiquitin tagging and proteolytic processing.'}
+ }],
+ C6:[{
+  title:'Protein trafficking: from synthesis to the right compartment',
+  headers:['Destination or route','How the protein gets there','Exam distinction'],
+  rows:[
+   ['Cytosol','Many proteins are made on free cytosolic ribosomes and stay in the cytosol if they are not directed elsewhere.','Free and ER-bound cytosolic ribosomes are not different ribosome species. They differ in their current location and cargo.'],
+   ['Entry into the ER','The signal recognition particle (SRP) can recognize an emerging signal on a nascent protein, directing that ribosome and protein to an ER translocation channel.','Many secreted and membrane proteins begin entering the ER during translation. Not every intracellular protein enters the ER first.'],
+   ['Vesicular traffic','Vesicles carry proteins between ER, Golgi and other compartments. Soluble cargo inside a vesicle stays separated from the cytosol.','When a vesicle fuses with the plasma membrane, its lumen opens to the exterior. A luminal domain can become extracellular.'],
+   ['Retrieval vs. export','An ER resident that escapes to the Golgi can be recognized and returned to the ER. Many newly made secretory proteins instead move forward through the pathway.','Retrieval is not failure to leave; it returns a protein that has already moved to another compartment.'],
+   ['Delivery to lysosomes','Many soluble lysosomal enzymes are tagged with mannose 6-phosphate. Receptors in the Golgi sort these enzymes toward endosomes and ultimately lysosomes.','The carbohydrate tag is different from the initial signal that sent the protein to the ER.'],
+   ['Nuclear import','Transport receptors recognize nuclear localization information and carry cargo through nuclear pores. The Ran system helps provide directionality.','A folded protein can pass through a nuclear pore. Nuclear import does not require entry into the ER lumen.'],
+   ['Mitochondrial import','Many mitochondrial proteins are encoded in the nucleus, made in the cytosol and imported across mitochondrial membranes by dedicated translocases.','Mitochondrial membranes are not reached by vesicles from the Golgi. Import requirements differ across mitochondrial destinations.'],
+   ['A useful topology check','A protein domain’s orientation is established as it enters or inserts across a membrane. Budding and fusion preserve the distinction between lumenal and cytosolic sides.','Membrane transport and vesicular transport answer different questions: crossing a membrane versus moving without crossing it.']
+  ],
+  takeaway:'Follow the cargo and the membrane separately. Distinguish passage through a pore, translocation across a membrane and vesicle fusion.',
+  reading:[['Selective ER targeting by the signal recognition particle','https://pubmed.ncbi.nlm.nih.gov/7309796/'],['Mannose 6-phosphate receptors and lysosomal enzymes','https://pubmed.ncbi.nlm.nih.gov/2953746/']],
+  originalFigure:{src:'/assets/csir/unit03/original/protein-trafficking-biosins.webp',width:1536,height:1024,caption:'A simplified eukaryotic cell showing vesicular traffic from ER to Golgi and the cell surface, contrasted with direct import at a nuclear pore and a mitochondrion.'}
  }]
 };
