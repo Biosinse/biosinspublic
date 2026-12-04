@@ -99,5 +99,22 @@ export const unit03C={
   takeaway:'Follow the cargo and the membrane separately. Distinguish passage through a pore, translocation across a membrane and vesicle fusion.',
   reading:[['Selective ER targeting by the signal recognition particle','https://pubmed.ncbi.nlm.nih.gov/7309796/'],['Mannose 6-phosphate receptors and lysosomal enzymes','https://pubmed.ncbi.nlm.nih.gov/2953746/']],
   originalFigure:{src:'/assets/csir/unit03/original/protein-trafficking-biosins.webp',width:1536,height:1024,caption:'A simplified eukaryotic cell showing vesicular traffic from ER to Golgi and the cell surface, contrasted with direct import at a nuclear pore and a mitochondrion.'}
+ }],
+ C7:[{
+  title:'Protein degradation: ubiquitin, proteasomes and lysosomes',
+  headers:['Part of the pathway','What it does','Exam distinction'],
+  rows:[
+   ['Ubiquitin tagging','E1 activates ubiquitin using ATP, E2 carries it, and E3 ligases typically help choose the substrate and promote transfer.','An E3 is a selector or transfer catalyst, not the compartment that degrades the tagged protein.'],
+   ['Ubiquitin linkages','A chain can be linked through different residues of ubiquitin. Lys48-linked chains often mark proteins for the proteasome; Lys63-linked chains commonly signal in other pathways.','Linkage describes how ubiquitin units are joined, not necessarily the first attachment site on the substrate.'],
+   ['26S proteasome','The 26S proteasome uses a 20S catalytic core and one or two 19S regulatory particles. The regulator recognizes eligible substrates and helps direct them into the core.','The 19S handles substrate entry; catalytic sites are inside the 20S core. Sedimentation numbers are not additive.'],
+   ['Unfold and degrade','Proteasome-associated enzymes can remove and recycle ubiquitin. ATP-driven machinery can unfold the substrate and feed it into the core, where it is cut into peptides.','ATP-dependent unfolding and peptide bond hydrolysis in the core are different steps. Ubiquitin is generally recycled.'],
+   ['Lysosomal degradation','Acidic lysosomes contain hydrolases that digest cargo from endocytosis, autophagy and other routes.','A lysosome can process cargo larger than individual proteins, unlike the narrow proteasomal entry channel.'],
+   ['Macroautophagy','A double-membrane autophagosome packages cytoplasmic material and delivers it to lysosomes after fusion. The cargo can include damaged organelles.','The autophagosome is a carrier. Most breakdown of its cargo occurs after fusion with the lysosome.'],
+   ['ER-associated degradation','Some defective ER proteins are moved or extracted into the cytosol, where ubiquitin-dependent mechanisms can target them to the proteasome.','Origin inside the ER does not imply the protein must be degraded inside the ER or in a lysosome.'],
+   ['Quality control vs. processing','Degradation eliminates a protein or damaged material. Limited proteolytic processing can instead produce a functional mature protein.','A shorter protein on a diagram is not by itself proof of wholesale degradation.']
+  ],
+  takeaway:'Think recognition, delivery and digestion. Individual tagged proteins often go to proteasomes; larger cargo can reach lysosomes. Neither rule makes all ubiquitin signals degradative.',
+  reading:[['Classic ubiquitin-conjugate degradation study','https://pubmed.ncbi.nlm.nih.gov/6324208/'],['Structures of the substrate-engaged 26S proteasome','https://pubmed.ncbi.nlm.nih.gov/30479383/'],['Autophagosome formation','https://pubmed.ncbi.nlm.nih.gov/12576635/']],
+  originalFigure:{src:'/assets/csir/unit03/original/protein-degradation-biosins.webp',width:1536,height:1024,caption:'Two degradation routes: a proteasome cutaway with a regulatory cap and catalytic core, and double-membrane autophagic cargo delivery to a lysosome. Schematic, not to scale.'}
  }]
 };
