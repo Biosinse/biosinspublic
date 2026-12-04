@@ -82,24 +82,46 @@ html[data-reading-dark=true] .home-page .studio-portals .hub-general{background:
 @media(prefers-reduced-motion:reduce){.home-page .studio-portals .hub-feature{transition:none;animation:none}}
 @media print{.studio-hero-art{display:none}}
 
-/* Approved Artwork 01, option 3: retain original raster; blend its perimeter
-   into the existing card surface rather than baking a new image. */
-.home-page .studio-hero:has(.studio-hero-landscape)::before{display:none}
+/* Approved Artwork 01: full-bleed landscape behind the entire hero.
+   Preserve the original raster and all text/search content. */
+.home-page .studio-home .studio-hero:has(.studio-hero-landscape){
+ border:0;box-shadow:none;background:#f4f2e8;
+}
 .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){
- margin-inline:clamp(-26px,-2vw,-12px);min-height:clamp(160px,17vw,285px);
+ position:absolute;inset:0;z-index:-2;display:block;min-height:0;
+ width:100%;height:100%;margin:0;pointer-events:none;
 }
 .home-page .studio-hero .studio-hero-landscape{
- display:block;width:100%;height:auto;max-width:100%;object-fit:contain;
- -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 19%,#000 82%,transparent 100%),linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);
- -webkit-mask-composite:source-in;
- mask-image:linear-gradient(to bottom,transparent 0%,#000 19%,#000 82%,transparent 100%),linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);
- mask-composite:intersect;
+ display:block;width:100%;height:100%;max-width:none;max-height:none;
+ object-fit:cover;object-position:68% center;
+ -webkit-mask-image:none;mask-image:none;
+}
+.home-page .studio-hero:has(.studio-hero-landscape)::before{
+ display:block;content:"";position:absolute;inset:0;z-index:-1;
+ pointer-events:none;-webkit-mask-image:none;mask-image:none;
+ background:linear-gradient(180deg,rgba(255,253,246,.94) 0%,rgba(255,253,246,.85) 27%,rgba(255,253,246,.18) 62%,transparent 83%),linear-gradient(90deg,rgba(255,253,246,.32),transparent 85%);
+}
+html[data-reading-dark=true] .home-page .studio-home .studio-hero:has(.studio-hero-landscape){
+ background:#14261e;border:0;box-shadow:none;
+}
+html[data-reading-dark=true] .home-page .studio-hero:has(.studio-hero-landscape)::before{
+ background:linear-gradient(180deg,rgba(16,37,27,.96),rgba(16,37,27,.86) 32%,rgba(16,37,27,.28) 73%,rgba(16,37,27,.12)),linear-gradient(90deg,rgba(16,37,27,.30),transparent 85%);
 }
 @media(min-width:581px) and (max-width:900px){
- .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){margin-inline:0;min-height:0}
+ .home-page .studio-home .studio-hero:has(.studio-hero-landscape){min-height:410px;align-content:space-between}
+ .home-page .studio-hero:has(.studio-hero-landscape)::before{
+  background:linear-gradient(90deg,rgba(255,253,246,.96) 0%,rgba(255,253,246,.87) 32%,rgba(255,253,246,.58) 53%,rgba(255,253,246,.08) 78%,transparent 100%);
+ }
+ html[data-reading-dark=true] .home-page .studio-hero:has(.studio-hero-landscape)::before{
+  background:linear-gradient(90deg,rgba(16,37,27,.97),rgba(16,37,27,.87) 32%,rgba(16,37,27,.58) 53%,rgba(16,37,27,.15) 90%);
+ }
 }
 @media(max-width:580px){
- .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){min-height:0;margin-inline:-12px}
+ .home-page .studio-home .studio-hero:has(.studio-hero-landscape){min-height:430px}
+ .home-page .studio-hero .studio-hero-landscape{object-position:72% center}
+}
+@media print{
+ .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){display:none}
 }
 
 /* Approved artwork 02 — full bleed, no separate image boundary. */
