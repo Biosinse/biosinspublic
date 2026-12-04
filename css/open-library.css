@@ -21,3 +21,8 @@ html[data-reading-motion=true] *,html[data-reading-motion=true] *::before,html[d
 
 html[data-reading-focus=true] .note-page .note-layout{grid-template-columns:minmax(0,1fr)}
 html[data-reading-dark=true] .home-page .hub-home-heading h1 em{color:#a9c79d}
+
+/* Keep the homepage's three feedback actions at a consistent visual weight. */
+.open-community .open-actions{align-items:stretch;gap:10px}
+.open-community .open-actions>.button{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;white-space:normal;font-size:13px;padding:12px 18px}
+@media(max-width:580px){.open-community .open-actions{display:grid;grid-template-columns:minmax(0,1fr)}.open-community .open-actions>.button{width:100%}}

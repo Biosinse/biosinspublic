@@ -5,7 +5,7 @@ import {premiumHome} from '../components/home.mjs';
 import {generalExamHub,generalHubPath,generalSubjects} from '../components/general-exam-hub.mjs';
 import {makePages} from '../components/pages.mjs';
 import {groups} from '../data/general-exams.mjs';
-test('homepage has two clean clickable learning portals and preserves practice access',()=>{
+test('homepage has two clean clickable learning portals and keeps shared subjects inside General Competitive Exams',()=>{
  const html=premiumHome(()=>'<form action="/search/"></form>');
  const portals=[...html.matchAll(/<a class="hub-feature (hub-science|hub-general)" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
  assert.deepEqual(portals.map(m=>[m[1],m[2]]),[['hub-science','/biology/'],['hub-general',generalHubPath]]);
@@ -20,7 +20,8 @@ test('homepage has two clean clickable learning portals and preserves practice a
  assert.doesNotMatch(html,/data-workspace-recent|data-workspace-favourites|data-continue|Recently published/);
  assert.match(portals[1][3],/<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
  assert.doesNotMatch(portals[1][3],/exam-gang\.webp/);
- for(const href of ['/exams/english-practice/','/subjects/general-kannada/'])assert.ok(html.includes('href="'+href+'"'),href);
+ assert.doesNotMatch(html,/home-shared-subjects|Aptitude &amp; Exam Support/);
+ for(const href of ['/exams/english-practice/','/subjects/general-kannada/','/subjects/state-gk/','/exams/general/study/'])assert.ok(!html.includes('href="'+href+'"'),href);
 });
 test('general exam hub offers three purposes, shared subjects and three preparation destinations',()=>{const html=generalExamHub();const [catalogue,rest]=html.split('General Study</h2>');assert.ok(rest);const [foundations,practice]=rest.split('Test your preparation</h2>');assert.ok(practice);assert.match(catalogue,/Choose your examination/);for(const slug of ['recruitment','entrance','eligibility'])assert.ok(catalogue.includes('href="'+generalHubPath+slug+'/"'));for(const slug of ['central','state','defence-police','teaching','judiciary','technical','professional'])assert.ok(!catalogue.includes('href="'+generalHubPath+slug+'/"'));assert.ok(foundations.includes('href="'+generalHubPath+'study/"'));assert.doesNotMatch(foundations,/href="\/exams\/english-practice\/"/);for(const slug of ['previous-year-papers','mock-tests','topic-practice'])assert.ok(practice.includes('href="'+generalHubPath+'practice/'+slug+'/"'));assert.doesNotMatch(practice,/Collection in preparation|Explore available practice|hub-item-link/);assert.match(html,/action="\/library\/"/);});
 test('new learning hubs are registered with their styles and link only to real paths',()=>{const pages=makePages();const paths=new Set(pages.map(p=>p.path));assert.equal(pages.filter(p=>p.path===generalHubPath).length,1);for(const path of ['/','/biology/',generalHubPath]){const page=pages.find(p=>p.path===path);assert.ok(page.styles.includes('/css/learning-hubs.css'));for(const m of page.content.matchAll(/href="(\/[^"#]*\/)"/g))assert.ok(paths.has(m[1]),m[1]);}});
