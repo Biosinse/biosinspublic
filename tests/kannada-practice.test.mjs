@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {kannadaPracticeData,kannadaPracticeRecords,kannadaVerifiedPyqs} from '../data/kannada-practice-bank.mjs';
+import {kannadaPracticeData,kannadaPracticeRecords,kannadaVerifiedPyqs,kannadaWrittenExercises} from '../data/kannada-practice-bank.mjs';
 import {quiz as alphabetQuiz} from '../data/kannada-alphabet.mjs';
 import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {makePages} from '../components/pages.mjs';
@@ -28,4 +28,12 @@ test('all Kannada chapter pages are reading-only and link to the correct practic
  const studio=pages.find(p=>p.path==='/subjects/general-kannada/practice/');assert.ok(studio);
  assert.ok(studio.scripts.includes('/js/kannada-practice.js'));
  for(const name of ['source','exam','topic','count','mode'])assert.ok(studio.content.includes('name="'+name+'"'));
+});
+
+test('written exercises are preserved outside reading pages',()=>{
+ const expected=grammarChapters.flatMap(c=>c.sections.filter(s=>s.answers.length));
+ assert.equal(kannadaWrittenExercises.length,expected.length);
+ assert.equal(kannadaWrittenExercises.reduce((n,s)=>n+s.answers.length,0),expected.reduce((n,s)=>n+s.answers.length,0));
+ const pages=makePages();assert.ok(pages.find(p=>p.path==='/subjects/general-kannada/practice/written/').content.includes('ಮಾದರಿ ಉತ್ತರಗಳು'));
+ for(const page of pages.filter(p=>p.path.startsWith('/exams/general/state/karnataka/fda-sda/paper-2/kannada/')))assert.doesNotMatch(page.content,/class="kg-written"/);
 });
