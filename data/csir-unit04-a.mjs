@@ -32,5 +32,22 @@ export const unit04A={
   takeaway:'Start with the receptor’s first job: open its own channel, activate a G protein, or use an intrinsic or associated enzyme. Later signals can converge.',
   reading:[['Nicotinic acetylcholine receptor structure','https://pubmed.ncbi.nlm.nih.gov/15701510/'],['Adrenergic receptor and G-protein complex','https://pubmed.ncbi.nlm.nih.gov/21772288/'],['Ligand and extracellular EGFR domains','https://pubmed.ncbi.nlm.nih.gov/12297050/']],
   originalFigure:{src:'/assets/csir/unit04/original/surface-receptor-families-biosins.webp',width:1536,height:1024,caption:'Three representative receptor families. A ligand-gated pore allows ion flow, a GPCR interacts with a G protein on the cytosolic side, and a receptor tyrosine kinase has intracellular catalytic domains. Models are schematic.'}
+ }],
+ A3:[{
+  title:'The GPCR switch: nucleotide exchange, effector activity and reset',
+  headers:['Stage or clue','What happens','Exam distinction'],
+  rows:[
+   ['Resting heterotrimer','The classical resting G protein has GDP bound to Gα, which associates with Gβ and Gγ on the cytoplasmic side of the membrane.','Gα, Gβ and Gγ together are the G protein. The seven-helix receptor is a separate molecule.'],
+   ['Receptor activation','An agonist can favor a receptor conformation that interacts productively with a G protein. The receptor accelerates release of GDP from Gα.','The receptor facilitates GDP–GTP exchange. It does not convert GDP to GTP by adding a phosphate.'],
+   ['GTP loading','When GTP binds Gα, the complex changes conformation, allowing Gα and Gβγ to regulate downstream partners.','Textbook figures can show separation, but complete physical dissociation is not required to illustrate every signaling system.'],
+   ['Two signaling arms','Gα-GTP can act on particular effectors, and Gβγ can also directly regulate some channels and enzymes.','Gβγ is not just a passive anchor. Which subunit controls an output depends on the effector.'],
+   ['Different Gα families','Gαs often stimulates adenylyl cyclase; Gαi can inhibit certain adenylyl cyclase isoforms; Gαq commonly activates phospholipase Cβ.','Name the G protein and target independently. Not every GPCR raises cAMP, and one receptor may couple differently in different contexts.'],
+   ['GTP hydrolysis and reset','Gα hydrolyzes bound GTP to GDP. Regulators of G-protein signaling can accelerate hydrolysis for some Gα proteins, shortening the active state.','Hydrolysis ends the Gα signal. GDP release starts the next exchange cycle. Those are different reactions.'],
+   ['Receptor desensitization','Many activated GPCRs can be phosphorylated and bind arrestins, reducing coupling to G proteins and sometimes promoting internalization.','Receptor desensitization is upstream of the Gα nucleotide cycle. It is not the same as GTP hydrolysis.'],
+   ['Interpret a pulse','Ligand removal prevents new receptor-driven activation, but an already active G protein or a downstream messenger can persist briefly.','Signal duration depends on multiple shutoff steps. The receptor, G protein and second messenger can return to baseline at different times.']
+  ],
+  takeaway:'Exchange switches Gα on; hydrolysis switches it off. Desensitization reduces receptor coupling, and second-messenger removal is a separate downstream step.',
+  reading:[['Structure of an agonist-bound GPCR–Gs complex','https://pubmed.ncbi.nlm.nih.gov/21772288/'],['Gilman’s experimental account of G proteins and adenylyl cyclase','https://www.nobelprize.org/uploads/2018/06/gilman-lecture.pdf']],
+  originalFigure:{src:'/assets/csir/unit04/original/gpcr-nucleotide-switch-biosins.webp',width:1536,height:1024,caption:'The GDP-bound and GTP-bound states of a classical heterotrimeric G protein. The schematic emphasizes nucleotide exchange and effector access; complete separation of subunits is not universal.'}
  }]
 };
