@@ -804,6 +804,35 @@ def run(browser, width, height):
     expect(page).to_have_url(ORIGIN+unit04)
     expect(page.get_by_text("50 detailed tables · 50 of 50 subsections have tables · 50 study pages")).to_be_visible()
     no_overflow(page)
+    unit09=unit04.replace("unit-04/","unit-09/")
+    page.goto(ORIGIN+unit09)
+    no_overflow(page)
+    for letter in "abcdefg":
+        section09=unit09+"section-"+letter+"/"
+        assert page.locator('a[href="'+section09+'"]').count() > 0
+        page.goto(ORIGIN+section09)
+        target=section09+"subsection-"+letter+"1/"
+        page.locator('a[href="'+target+'"]').first.click()
+        expect(page).to_have_url(ORIGIN+target)
+        expect(page.get_by_text("Study focus",exact=True)).to_be_visible()
+        table09=page.locator('a[href="'+target+'table-01/"]')
+        if letter=="a" or table09.count():
+            table09.first.click()
+            img=page.locator(".hy-original-figure img")
+            img.scroll_into_view_if_needed()
+            assert img.evaluate("(e)=>e.decode().then(()=>e.naturalWidth===1800 && e.naturalHeight===1040)")
+            expect(page.locator("table.hy-table")).to_be_visible()
+            link=img.locator("..")
+            expect(link).to_have_attribute("target","_blank")
+            if letter=="a":
+                with page.expect_popup() as popped:
+                    link.click()
+                preview=popped.value
+                preview.wait_for_load_state()
+                assert preview.url.endswith("/origin-of-life-biosins.webp")
+                preview.close()
+        no_overflow(page)
+        page.goto(ORIGIN+unit09)
     page.goto(ORIGIN+STARTER)
     expect(page.locator(".hy-view-controls")).to_be_visible()
     no_overflow(page)

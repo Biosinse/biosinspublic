@@ -1,6 +1,6 @@
 const reading={
  origin:['NASA Astrobiology: the origin of life','https://astrobiology.nasa.gov/research/astrobiology-at-nasa/'],
- geobiology:['UC Berkeley: the history of life','https://evolution.berkeley.edu/the-history-of-life-looking-at-the-patterns/'],
+ geobiology:['UC Berkeley: the history of life','https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/'],
  euk:['OpenStax: eukaryotic origins','https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins'],
  pop:['OpenStax: population genetics','https://openstax.org/books/biology-2e/pages/19-2-population-genetics'],
  select:['OpenStax: adaptive evolution','https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution'],
