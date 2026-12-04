@@ -19,7 +19,8 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.match(html,/id="my-exams"/);
  assert.match(html,/class="container studio-home"/);
  assert.match(html,/class="studio-hero-art"/);
- assert.match(portals[0][3],/id="scope-metal"/);
+ assert.match(portals[0][3],/<img class="studio-biology-artwork" src="\/assets\/home-artwork-02-dna-aquatic\.png"/);
+ assert.doesNotMatch(portals[0][3],/hub-feature-label|SCIENCE &amp; DISCOVERY|id="scope-metal"/);
  assert.match(portals[1][3],/id="exam-calculator"/);
  assert.doesNotMatch(html,/data-workspace-recent|data-workspace-favourites|data-continue|Recently published/);
  assert.match(portals[1][3],/<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
