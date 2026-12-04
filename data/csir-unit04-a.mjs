@@ -49,5 +49,22 @@ export const unit04A={
   takeaway:'Exchange switches Gα on; hydrolysis switches it off. Desensitization reduces receptor coupling, and second-messenger removal is a separate downstream step.',
   reading:[['Structure of an agonist-bound GPCR–Gs complex','https://pubmed.ncbi.nlm.nih.gov/21772288/'],['Gilman’s experimental account of G proteins and adenylyl cyclase','https://www.nobelprize.org/uploads/2018/06/gilman-lecture.pdf']],
   originalFigure:{src:'/assets/csir/unit04/original/gpcr-nucleotide-switch-biosins.webp',width:1536,height:1024,caption:'The GDP-bound and GTP-bound states of a classical heterotrimeric G protein. The schematic emphasizes nucleotide exchange and effector access; complete separation of subunits is not universal.'}
+ }],
+ A4:[{
+  title:'Adenylyl cyclase, cAMP and protein kinase A',
+  headers:['Pathway element','What it does','Exam distinction'],
+  rows:[
+   ['Gαs and Gαi','Activated Gαs stimulates suitable transmembrane adenylyl cyclases. Gαi can inhibit particular cyclase isoforms.','These G proteins act on the effector. PKA does not synthesize cAMP.'],
+   ['Adenylyl cyclase','Adenylyl cyclase converts ATP to 3′,5′-cyclic AMP. In a membrane cyclase, the catalytic site faces the cytosol.','Cyclase is the enzyme and cAMP is its small-molecule product. ATP is not the extracellular ligand in the classical hormone example.'],
+   ['cAMP as second messenger','cAMP relays information inside the cell. Local production, breakdown and compartmentalization shape which effectors respond.','cAMP need not spread uniformly or activate only one target.'],
+   ['Protein kinase A','cAMP binds regulatory subunits of PKA, relieving inhibition of the catalytic subunits. PKA can then phosphorylate proteins on serine or threonine.','cAMP is not added to the substrate. PKA uses ATP as the phosphate donor for phosphorylation.'],
+   ['Targets beyond PKA','Examples of other cAMP sensors are EPAC proteins and cyclic nucleotide-gated channels in appropriate cells.','An increase in cAMP does not establish that a measured output must require PKA.'],
+   ['Phosphodiesterases','cAMP phosphodiesterases hydrolyze cAMP to 5′-AMP, shortening or localizing the signal.','Phosphodiesterases remove the second messenger. Protein phosphatases remove phosphate groups from previously phosphorylated proteins.'],
+   ['Gene expression and rapid outputs','PKA can control existing enzymes or channels and can also influence transcription through regulators such as CREB.','Changes in fuel metabolism or channel current can precede new gene expression.'],
+   ['Perturbation logic','If cAMP synthesis drops, a cAMP-dependent output may fall. If cAMP removal slows while synthesis continues, cAMP can persist longer.','Interpret the level measured: cAMP, substrate phosphorylation and transcription are related but not identical readouts.']
+  ],
+  takeaway:'Trace GPCR → G protein → cyclase → cAMP → effector. Keep second-messenger breakdown separate from reversal of protein phosphorylation.',
+  reading:[['Gilman on G proteins and regulation of adenylyl cyclase','https://www.nobelprize.org/uploads/2018/06/gilman-lecture.pdf'],['Structure of an adrenergic receptor–Gs complex','https://pubmed.ncbi.nlm.nih.gov/21772288/']],
+  originalFigure:{src:'/assets/csir/unit04/original/camp-pka-biosins.webp',width:1536,height:1024,caption:'The stimulatory branch of cAMP signaling: a membrane receptor activates Gαs, cyclase produces cAMP, and cAMP can signal to PKA or be hydrolyzed to AMP. The inhibitory branch and other cAMP effectors are discussed in the table.'}
  }]
 };
