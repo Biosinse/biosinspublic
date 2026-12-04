@@ -14,6 +14,8 @@ on:
       - 'css/navigation-cards.css'
       - 'css/reading-theme.css'
       - 'js/open-library.js'
+      - 'js/theme-init.js'
+      - 'apps/kaala-kitab/index.html'
       - 'js/ecology-a2.js'
       - 'js/ecology-a3.js'
       - 'js/study-workspace.js'

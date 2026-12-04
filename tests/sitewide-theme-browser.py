@@ -78,6 +78,23 @@ def run(browser, width):
         light.click()
         expect(page.locator("html")).to_have_attribute("data-reading-dark","false")
         reports.append({"path":path,"theme":"light",**page.evaluate(AUDIT)})
+    # Select once and follow links without touching the appearance controls again.
+    page.goto(ORIGIN+'/')
+    page.locator('.theme-floater [data-theme-choice=dark]').click()
+    for path in PAGES:
+        page.goto(ORIGIN+path,wait_until='domcontentloaded')
+        expect(page.locator('html')).to_have_attribute('data-reading-dark','true')
+        expect(page.locator('.theme-floater [data-theme-choice=dark]')).to_have_attribute('aria-pressed','true')
+    page.go_back(wait_until='domcontentloaded')
+    expect(page.locator('html')).to_have_attribute('data-reading-dark','true')
+    page.locator('.theme-floater [data-theme-choice=light]').click()
+    page.go_forward(wait_until='domcontentloaded')
+    expect(page.locator('html')).to_have_attribute('data-reading-dark','false')
+    # No localStorage theme: root-scoped cookie still restores the selected mode.
+    page.locator('.theme-floater [data-theme-choice=dark]').click()
+    page.evaluate("localStorage.removeItem('biosins.theme.v2'); localStorage.removeItem('biosins.reading.v1')")
+    page.goto(ORIGIN+'/exams/',wait_until='domcontentloaded')
+    expect(page.locator('html')).to_have_attribute('data-reading-dark','true')
     assert not errors, errors
     print(json.dumps({"width":width,"reports":reports},ensure_ascii=False),flush=True)
     context.close()
