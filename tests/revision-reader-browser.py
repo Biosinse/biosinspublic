@@ -320,10 +320,17 @@ def run(browser, width, height):
     unit04=ROOT+"unit-04/"
     page.goto(ORIGIN+unit04)
     page.locator('a[href="'+unit04+'section-a/"]').first.click()
-    page.get_by_role("link",name="Open study page").first.click()
+    page.locator('a[href="'+unit04+'section-a/subsection-a1/"]').first.click()
     expect(page.get_by_role("heading",name="Study focus")).to_be_visible()
     assert "section-a/subsection-a1/" in page.url
-    page.get_by_role("link",name="Next subsection").click()
+    a1table=unit04+"section-a/subsection-a1/table-01/"
+    page.locator('a[href="'+a1table+'"]').first.click()
+    expect(page).to_have_url(ORIGIN+a1table)
+    receptors=page.locator(".hy-original-figure img")
+    expect(receptors.locator("..")).to_have_attribute("href","/assets/csir/unit04/original/hormone-receptor-location-biosins.webp")
+    receptors.scroll_into_view_if_needed()
+    assert receptors.evaluate("(e)=>e.decode().then(()=>e.naturalWidth===1536 && e.naturalHeight===1024)")
+    page.locator(".hy-nav-top").get_by_role("link",name="Next subsection").click()
     expect(page).to_have_url(ORIGIN+unit04+"section-a/subsection-a2/")
     expect(page.get_by_text("Table and illustration in preparation.")).to_be_visible()
     no_overflow(page)
