@@ -816,7 +816,8 @@ def run(browser, width, height):
         expect(page).to_have_url(ORIGIN+target)
         expect(page.get_by_text("Study focus",exact=True)).to_be_visible()
         table09=page.locator('a[href="'+target+'table-01/"]')
-        if letter=="a" or table09.count():
+        expect(table09).to_have_count(1)
+        if table09.count():
             table09.first.click()
             img=page.locator(".hy-original-figure img")
             img.scroll_into_view_if_needed()

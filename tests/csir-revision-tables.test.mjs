@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import {unit09Sections,unit09Previews,unit09Detailed} from '../data/csir-unit09-detailed.mjs';
 import {unit04Sections,unit04Previews,unit04Detailed} from '../data/csir-unit04-detailed.mjs';
 import {unit03Detailed} from '../data/csir-unit03-detailed.mjs';
@@ -486,6 +487,7 @@ test('Unit 09 has seven syllabus sections and navigable study pages with distinc
  assert.equal(new Set(Object.values(unit09Previews)).size,48);
  const keys=Object.keys(unit09Previews);
  const url=key=>unit+'section-'+key[0].toLowerCase()+'/subsection-'+key.toLowerCase()+'/';
+ assert.deepEqual(Object.keys(unit09Detailed),keys);
  const figures=new Set();
  for(const [key,i] of keys.map((value,index)=>[value,index])){
   const route=url(key), html=byPath.get(route).content;
@@ -502,6 +504,10 @@ test('Unit 09 has seven syllabus sections and navigable study pages with distinc
    assert.ok(table.includes(t.originalFigure.src));
    assert.ok(t.rows.length>=4&&t.rows.every(r=>r.length===t.headers.length&&r.every(c=>c.trim())));
    assert.ok(!figures.has(t.originalFigure.src));
+   const bytes=readFileSync(new URL('..'+t.originalFigure.src,import.meta.url));
+   assert.equal(bytes.toString('ascii',8,12),'WEBP');
+   assert.ok(t.reading.length);
+   assert.ok(t.rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=7)));
    figures.add(t.originalFigure.src);
   }
  }
