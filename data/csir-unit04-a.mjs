@@ -132,5 +132,22 @@ export const unit04A={
   takeaway:'Compare origin, location, sensor and shutoff. Ca²⁺ moves, cGMP is synthesized from GTP, and PIP₃ stays in the membrane.',
   reading:[['Primary evidence that nitric oxide mediates endothelium-derived relaxation','https://pubmed.ncbi.nlm.nih.gov/3495737/'],['Experimental evidence for PIP₃ recognition by a PH-domain protein','https://pubmed.ncbi.nlm.nih.gov/9072969/']],
   originalFigure:{src:'/assets/csir/unit04/original/second-messenger-comparison-biosins.webp',width:1536,height:1024,caption:'Three messenger types: calcium released across a membrane, cGMP produced by a cyclase, and PIP₃ retained in the cytosolic membrane leaflet. The panels compare location rather than showing a single pathway.'}
+ }],
+ A9:[{
+  title:'Signal integration and shutoff: where control happens',
+  headers:['Control mechanism','What changes','Exam distinction'],
+  rows:[
+   ['Amplification','One active enzyme or receptor-linked complex can generate or activate many downstream molecules.','Amplification increases a signal at a step. It does not require a change in receptor number or ligand concentration.'],
+   ['Convergence','Different receptors can affect the same kinase, transcription factor or second messenger.','A shared endpoint does not identify which input caused it. Compare upstream evidence or multiple readouts.'],
+   ['Coincidence detection','Some effectors respond strongly only when two inputs occur together. Conventional PKC integrates membrane DAG and Ca²⁺ in a familiar example.','An effector requiring two inputs is not the same as two independent parallel outputs.'],
+   ['Desensitization','A receptor can become less responsive during continued stimulation, for example through phosphorylation and arrestin recruitment in many GPCR systems.','A weakening response does not necessarily mean the ligand disappeared.'],
+   ['Internalization and return','An internalized receptor can be sorted for recycling or degradation, and some receptors can signal from internal compartments.','Internalization does not always mean irreversible receptor loss or immediate cessation of all signaling.'],
+   ['Downstream termination','GTP hydrolysis, phosphatases, messenger breakdown and ion movement can terminate signals at different levels.','Removing one type of signal does not directly remove the others. Look for the molecule targeted by the shutoff step.'],
+   ['Feedback','An output can feed back onto an earlier step. Negative feedback can reduce or adapt a response; other circuit arrangements can sustain it.','Negative feedback is not limited to a receptor. A downstream gene product can act upstream.'],
+   ['Timing and location','Signals of similar peak magnitude can differ in duration or subcellular location and lead to different downstream outcomes.','One time point cannot distinguish a short pulse from sustained activity. Check the time course as well as its amplitude.']
+  ],
+  takeaway:'Trace where the signal grows, where inputs meet and where it stops. Distinguish receptor sensitivity from messenger concentration and downstream activity.',
+  reading:[['β-arrestin and receptor regulation','https://pubmed.ncbi.nlm.nih.gov/2163110/'],['Primary comparison of transient and sustained kinase activity','https://pubmed.ncbi.nlm.nih.gov/1334404/']],
+  originalFigure:{src:'/assets/csir/unit04/original/signaling-shutoff-biosins.webp',width:1536,height:1024,caption:'Three different ways to limit a signal: reduced coupling at the receptor, breakdown of a second messenger, and reversal of phosphorylation on a target. The diagrams are parallel examples, not a required sequence.'}
  }]
 };
