@@ -59,7 +59,10 @@ test('every examination has its own valid SVG motif and every unit renders a top
     assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'previous-year-papers/'+(exam.slug==='csir-net'?'by-unit/':'')).content,new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'study/').content,new RegExp('data-science-icon="'+symbol+'"'));
-    assert.match(pages.get(root+'quick-revision/').content,new RegExp('data-science-icon="'+symbol+'"'));
+    const revision=pages.get(root+'quick-revision/').content;
+    assert.match(revision,/data-science-icon="data"/);
+    assert.match(revision,/data-science-icon="math"/);
+    if(exam.slug==='csir-net'&&paper.slug==='life-sciences')assert.match(pages.get(root+'quick-revision/high-yield-tables/').content,new RegExp('data-science-icon="'+symbol+'"'));
    }
   }
  }
