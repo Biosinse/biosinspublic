@@ -1,25 +1,14 @@
 import {resourceResponse,factorialContrast} from './ecology-a3-model.mjs';
 const root=document.querySelector('.ecology-a3');
 if(root){
- const systemTheme=matchMedia('(prefers-color-scheme: dark)');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const themeButton=root.querySelector('[data-a3-theme-toggle]');
  const pause=root.querySelector('[data-a3-pause]');
- const key='biosins.a3.theme';
- let savedTheme;
- try{const saved=localStorage.getItem(key);if(saved==='light'||saved==='dark')savedTheme=saved;}catch{}
- function applyTheme(theme){
-  document.body.dataset.a3Theme=theme;
-  const next=theme==='dark'?'light':'dark';
-  themeButton.textContent=next==='dark'?'Dark mode':'Light mode';
-  themeButton.setAttribute('aria-label','Switch to '+next+' mode');
- }
- applyTheme(savedTheme||(systemTheme.matches?'dark':'light'));
- themeButton.addEventListener('click',()=>{
-  savedTheme=document.body.dataset.a3Theme==='dark'?'light':'dark';
-  applyTheme(savedTheme);try{localStorage.setItem(key,savedTheme);}catch{}
- });
- systemTheme.addEventListener('change',()=>{if(!savedTheme)applyTheme(systemTheme.matches?'dark':'light');});
+ function applyTheme(theme){document.body.dataset.a3Theme=theme;const next=theme==='dark'?'light':'dark';themeButton.textContent=next==='dark'?'Dark mode':'Light mode';themeButton.setAttribute('aria-label','Switch to '+next+' mode');}
+ const sharedTheme=()=>document.documentElement.dataset.readingDark==='true'?'dark':'light';
+ applyTheme(sharedTheme());
+ document.addEventListener('biosins-theme-change',e=>applyTheme(e.detail));
+ themeButton.addEventListener('click',()=>document.dispatchEvent(new CustomEvent('biosins-theme-request',{detail:sharedTheme()==='dark'?'light':'dark'})));
  const setPaused=value=>{
   root.classList.toggle('motion-paused',value);pause.setAttribute('aria-pressed',String(value));
   pause.textContent=value?'Resume animations':'Pause animations';
