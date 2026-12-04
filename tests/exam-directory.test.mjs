@@ -60,3 +60,15 @@ test('KSET is a separate teaching eligibility pathway from KCET',()=>{
  assert.match(byPath.get('/exams/kset/').content,/Paper II · 28/);
  assert.match(byPath.get('/exams/kcet/').content,/UGCET Biology/);
 });
+
+test('single-paper CSIR card opens the four-mode dashboard directly, including legacy URL',()=>{
+ const root='/exams/csir-net/life-sciences/';
+ const landing=byPath.get('/exams/').content;
+ assert.match(landing,/<a class="directory-card" href="\/exams\/csir-net\/life-sciences\/"/);
+ for(const route of ['/exams/csir-net/',root]){
+  const html=byPath.get(route).content;
+  assert.equal((html.match(/class="directory-card"/g)||[]).length,4,route);
+  assert.doesNotMatch(html,/Choose your subject or examination paper/);
+  for(const mode of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+root+mode+'"'));
+ }
+});

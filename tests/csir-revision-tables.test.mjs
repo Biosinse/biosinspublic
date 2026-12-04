@@ -12,8 +12,12 @@ import {tableLibraryRoot,tableUnitUrl} from '../components/csir-revision-tables.
 const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
 const root='/exams/csir-net/life-sciences/';
 const pad=n=>String(n).padStart(2,'0');
-test('revision library is scoped to CSIR and linked from Quick Revision',()=>{
- assert.ok(byPath.get(root+'quick-revision/').content.includes(tableLibraryRoot));
+test('Quick Revision lists exactly the 14 units; the existing library remains accessible',()=>{
+ const html=byPath.get(root+'quick-revision/').content;
+ assert.equal((html.match(/class="directory-card"/g)||[]).length,14);
+ assert.doesNotMatch(html,/High-Yield Tables|Unit-wise revision/);
+ assert.ok(!html.includes('href="'+tableLibraryRoot+'"'));
+ for(let i=1;i<=14;i++)assert.ok(html.includes('href="'+root+'unit-'+pad(i)+'/quick-revision/"'));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
  assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,130+Object.keys(unit09Previews).length+Object.values(unit09Detailed).flat().length+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
