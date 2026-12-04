@@ -55,3 +55,6 @@
 .kg-study .kg-bank h3 small{font-size:.8em;color:var(--muted)}
 .kg-study .kg-bank-en{display:block;margin-top:5px!important;margin-bottom:0!important}
 }
+
+/* Keep translations as real table cells, not stacked prose. */
+.kg-study .kg-bank .kg-bank-translation{border-left:0;margin:0!important;padding:12px 14px;line-height:1.55;color:inherit;vertical-align:top;overflow-wrap:anywhere;min-width:7rem}.kg-study .kg-bank th.kg-bank-translation{font-weight:700}.kg-study .kg-bank .ge-table{overflow-x:auto;max-width:100%}.kg-study .kg-bank td,.kg-study .kg-bank th{overflow-wrap:anywhere}@media(max-width:520px){.kg-study .kg-bank .kg-bank-translation{padding:9px 8px;min-width:6.5rem}}
