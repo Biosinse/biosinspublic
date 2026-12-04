@@ -352,7 +352,10 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.match(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.ok(!byPath.has(unit+'section-b/subsection-b2/'));
+ assert.ok(!byPath.has(unit+'section-b/subsection-b3/'));
+ const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
+ assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
+ assert.match(initiation,/General transcription factors/);
  const transcript=byPath.get(unit+'section-b/subsection-b1/table-01/').content;
  assert.match(transcript,/transcription-bubble-biosins[.]webp/);
  assert.match(transcript,/RNA polymerase III/);
