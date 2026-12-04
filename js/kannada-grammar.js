@@ -16,6 +16,7 @@ if(root){
  fields.forEach((field,i)=>field.querySelectorAll('input').forEach(input=>{input.checked=Array.isArray(attempt)&&attempt[i]===input.value;}));
  const save=()=>{if(attemptKey)try{localStorage.setItem(attemptKey,JSON.stringify(fields.map(field=>field.querySelector('input:checked')?.value??null)));}catch{}};
  const update=()=>{let count=0,correct=0;for(const field of fields){const selected=field.querySelector('input:checked');const feedback=field.querySelector('.ge-explanation');feedback.hidden=!selected;for(const l of field.querySelectorAll('.ge-option')){const i=l.querySelector('input');l.classList.toggle('kg-right',!!selected&&i.value===field.dataset.correct);l.classList.toggle('kg-wrong',!!selected&&i.checked&&i.value!==field.dataset.correct);}if(selected){count++;const good=selected.value===field.dataset.correct;if(good)correct++;field.querySelector('[data-kg-result]').textContent=good?'ಸರಿಯಾದ ಉತ್ತರ!':'ಉತ್ತರವನ್ನು ಮತ್ತೊಮ್ಮೆ ಗಮನಿಸಿ.';}}root.querySelector('[data-kg-progress]').value=count;root.querySelector('[data-kg-count]').textContent=count+' / '+fields.length;root.querySelector('[data-kg-score]').textContent='ಸರಿಯಾದ ಉತ್ತರಗಳು: '+correct+' / '+fields.length+' · ಉತ್ತರಿಸಿದವು: '+count;};
+ if(quiz){
  quiz.addEventListener('change',()=>{update();save();});
  quiz.addEventListener('reset',event=>{
   event.preventDefault();
@@ -23,6 +24,7 @@ if(root){
   update();save();
  });
  update();
+ }
  const checks=[...root.querySelectorAll('[data-kg-check]')];let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||'[]');}catch{}if(!Array.isArray(saved))saved=[];checks.forEach((c,i)=>{c.checked=saved.includes(i);c.addEventListener('change',()=>{try{localStorage.setItem(key,JSON.stringify(checks.flatMap((x,j)=>x.checked?[j]:[])));}catch{}});});
  root.querySelector('[data-kg-direction]')?.addEventListener('change',event=>{const rev=event.target.value==='1';root.querySelectorAll('[data-kg-pair]').forEach(d=>{d.open=false;d.querySelector('[data-kg-prompt]').textContent=rev?d.dataset.second:d.dataset.first;d.querySelector('[data-kg-answer]').textContent=rev?d.dataset.first:d.dataset.second;});});
 
