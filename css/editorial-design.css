@@ -124,3 +124,6 @@ html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradi
 @media(max-width:360px){.home-page .hub-feature{grid-template-columns:minmax(0,1fr) minmax(0,72px);padding:16px}.home-page .hub-feature h3{font-size:25px}.home-page .hub-home-intro{padding:16px}.header-inner{gap:8px}}
 @media(prefers-reduced-motion:reduce){a[data-card-treatment],a[data-card-treatment]:hover{transition:none;transform:none}}
 @media print{.editorial-hero-art,.editorial-card-scene,.editorial-unit-number,.editorial-preparation-art{display:none!important}a[data-card-treatment]{background:white!important;box-shadow:none!important}}
+
+/* Accounts remain reachable in the mobile menu; avoid crowding narrow header rows. */
+@media(max-width:1100px){.header-actions .account-entry-link{display:none}}@media(min-width:1101px){.header-actions .account-entry-link{flex:none}}
