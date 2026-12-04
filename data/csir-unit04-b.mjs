@@ -14,5 +14,21 @@ export const unit04B={
   takeaway:'Ask three questions: Who releases the cue? How does it travel? Which cell responds? Use those answers rather than memorizing a list of molecules.',
   reading:[['Experimental evidence for Notch and Delta interactions','https://pubmed.ncbi.nlm.nih.gov/2185893/'],['The early formulation of autocrine signaling','https://pubmed.ncbi.nlm.nih.gov/7412807/']],
   originalFigure:{src:'/assets/csir/unit04/original/cellular-communication-modes-biosins.webp',width:1536,height:1024,caption:'Four schematic delivery routes: distant through blood, local to another cell, back to the releasing cell, and membrane-to-membrane contact. Arrows denote signal direction.'}
+ }],
+ B2:[{
+  title:'Cell adhesion molecules: selectins, cadherins and Ig-superfamily proteins',
+  headers:['Family or process','Typical binding and role','Exam distinction'],
+  rows:[
+   ['Cadherins','Classical cadherins mediate calcium-dependent cell–cell adhesion, commonly binding the same cadherin on another cell. Cadherins help form adherens junctions.','Calcium is important for extracellular cadherin structure. Classical cadherins do not act as integrin receptors for extracellular matrix.'],
+   ['Cadherin connections','Adherens junctions link cadherins to actin through associated proteins. Desmosomal cadherins are part of junctions that connect to intermediate filaments.','Do not confuse a desmosome between cells with a hemidesmosome that anchors a cell to a basement membrane.'],
+   ['Selectins','Selectins recognize carbohydrate features on opposing cell surfaces and can support transient interactions, such as leukocyte rolling.','Rolling is not firm adhesion. The classic first tether and later stable arrest involve different dominant molecules.'],
+   ['Ig-superfamily adhesion molecules','Ig-superfamily cell adhesion molecules have immunoglobulin-like domains. Some bind the same molecule; others have distinct ligands, including integrins in some contexts.','An Ig-like domain does not make the protein a circulating antibody. This family includes different binding modes.'],
+   ['Integrins','Integrins are α/β heterodimers. They bind extracellular matrix in many contexts and can also bind cell-surface ligands, as in leukocyte adhesion.','Cell–matrix is a common integrin role, not the only one. Many examples depend on divalent cations.'],
+   ['Homophilic vs. heterophilic','Homophilic interactions use corresponding proteins on both surfaces; heterophilic interactions use different partners.','The classification describes partners meeting across surfaces, not whether a receptor contains one or two chains.'],
+   ['Recruitment example','Selectin-mediated rolling can precede integrin-mediated stable attachment as leukocytes interact with endothelium.','Order and outcome help distinguish an initial tether from a stronger arrest.']
+  ],
+  takeaway:'Identify the binding partner, whether the cells roll or remain attached, and which compartment or cytoskeleton is linked. Distinguish cadherins, selectins and integrins by role rather than by name alone.',
+  reading:[['Early experiments on calcium-dependent cell adhesion','https://pubmed.ncbi.nlm.nih.gov/264120/'],['Experimental distinction between selectin rolling and integrin adhesion','https://pubmed.ncbi.nlm.nih.gov/1710173/']],
+  originalFigure:{src:'/assets/csir/unit04/original/cell-adhesion-families-biosins.webp',width:1536,height:1024,caption:'Three distinct adhesion situations: cadherins across neighboring membranes, selectin-mediated rolling and integrin-mediated firm attachment. Shapes represent classes of interactions, not atomic structures.'}
  }]
 };
