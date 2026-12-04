@@ -1,4 +1,5 @@
 import {examDirectory} from '../data/exam-directory.mjs';
+import {styleScienceDashboard,styleGeneralDashboard} from './dashboard-studio.mjs';
 import {csirPracticeTaxonomy,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {generalStudySubjects,generalStudyRoot} from './general-study.mjs';
 import {recruitmentSubgroups} from './general-exams.mjs';
@@ -43,6 +44,13 @@ export function addExamGuides(pages){
   if(!patternBody)patternBody='<p>Cycle-specific marking, timing, stages and qualifying rules are awaiting source verification. No figures are assumed.</p>'+source(paper?.source||exam?.source,'Official examination source');
   add(syllabus,p.title+' · Syllabus','Browse the examination syllabus in a structured study roadmap.',[...crumbs,['Syllabus']],syllabusBody);
   add(pattern,p.title+' · Exam Pattern','Question structure, scoring, timing and stages.',[...crumbs,['Exam Pattern']],patternBody);
-  append(p,'<section class="directory-group exam-guide-links"><h2>Examination guide</h2><p><a class="button button-outline" href="'+syllabus+'">Detailed Syllabus</a> <a class="button button-outline" href="'+pattern+'">Exam Pattern</a></p></section>');
+  append(p,'<section class="directory-group exam-guide-links dashboard-guide" aria-label="Examination guide"><h2>Examination guide</h2><p><a class="button button-outline" href="'+syllabus+'">Detailed Syllabus</a> <a class="button button-outline" href="'+pattern+'">Exam Pattern</a></p></section>');
+  if(exam){
+   styleScienceDashboard(p,path);
+   if(exam.papers.length===1&&!['niper-jee','set-slet'].includes(exam.slug)){
+    const alias=map.get('/exams/'+exam.slug+'/');
+    if(alias&&alias!==p)styleScienceDashboard(alias,path,{alias:true});
+   }
+  }else styleGeneralDashboard(p);
  }
 }
