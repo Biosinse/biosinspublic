@@ -39,5 +39,23 @@ export const unit03A={
   takeaway:'Find the fork movement arrow first. Leading synthesis follows it, whereas individual lagging fragments extend away from it. Both are made 5′ to 3′.',
   reading:[['Eukaryotic replisome architecture and strand assignments','https://pmc.ncbi.nlm.nih.gov/articles/PMC5800748/'],['Primary study: establishment of leading strands at origins','https://pmc.ncbi.nlm.nih.gov/articles/PMC6344338/']],
   originalFigure:{src:'/assets/csir/unit03/original/leading-and-lagging-strands-biosins.webp',width:1536,height:1024,caption:'This fork moves right. The continuous leading strand extends toward the fork, while individual lagging fragments extend left away from it. The short primers mark where fragments start. Proteins and DNA ends are omitted from the schematic.'}
+ }],
+ A3:[{
+  title:'Replication fidelity: selection, proofreading and mismatch repair',
+  headers:['Safeguard or clue','Core explanation','Exam distinction'],
+  rows:[
+   ['Nucleotide selection','An accurate polymerase favors a nucleotide that pairs correctly with the template before it is added.','Selection reduces initial misincorporation. Proofreading acts after an incorrect nucleotide has already been incorporated.'],
+   ['Terminal mismatch','A mispair at the growing 3′ end can make further extension less favorable.','A terminal mismatch is still at the active end; an internal mismatch has already been passed during synthesis.'],
+   ['Proofreading direction','A proofreading exonuclease removes from the 3′ end of the new strand toward its 5′ end.','DNA synthesis remains 5′ to 3′. The 3′ to 5′ direction describes removal, not backward DNA synthesis.'],
+   ['Resuming synthesis','After removal of the mispaired terminal nucleotide, the corrected 3′ end can be extended normally.','The original template is retained; proofreading does not replace the nucleotide on the opposite template strand.'],
+   ['Polymerase differences','Eukaryotic Pol δ and Pol ε have proofreading exonuclease activity; the priming polymerase Pol α lacks its own.','Not every polymerase that can synthesize DNA can proofread its own products.'],
+   ['Mismatch repair','A mismatch left behind after replication can be recognized in a duplex and corrected by replacing a segment of the newer strand.','Mismatch repair can correct residual errors behind a fork. This is not simply exonuclease reversal at the polymerase tip.'],
+   ['Strand choice','A base mismatch identifies a disagreement, not by itself which member is wrong. Repair must preferentially use the older strand as the reference.','Do not assume the same strand-marking signal is used in every organism.'],
+   ['Insertion or deletion loops','A short unpaired loop can arise when the copying strands slip out of register, especially in repetitive regions.','The problem can involve extra or missing nucleotides, not just replacement of one base by another.'],
+   ['Error versus mutation','A mismatch can still be corrected. If it escapes correction and is copied into a stable altered base pair, the sequence change can become fixed.','An uncorrected lesion or mispair is not equivalent to a confirmed heritable mutation.']
+  ],
+  takeaway:'Choose the safeguard by the clue: selecting a nucleotide, removing a newly added terminal mismatch, or repairing an error left behind.',
+  reading:[['Primary study: independent contributions to replication fidelity','https://www.nature.com/articles/s41594-021-00691-6'],['Primary study: recognition of DNA mismatches in yeast','https://pubmed.ncbi.nlm.nih.gov/10347163/']],
+  originalFigure:{src:'/assets/csir/unit03/original/replication-fidelity-biosins.webp',width:1536,height:1024,caption:'The left model locates a mismatch at the tip of a new strand. The right shows a mismatch left inside copied DNA. The red shapes represent unpaired bases schematically, not particular nucleotides.'}
  }]
 };

@@ -364,5 +364,10 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  assert.match(fork,/Pol α–primase/);
  assert.ok(html.includes(section+'subsection-a2/'));
  assert.ok(fork.includes(sub));
+ const fidelity=byPath.get(section+'subsection-a3/table-01/').content;
+ assert.match(fidelity,/replication-fidelity-biosins[.]webp/);
+ assert.match(fidelity,/Terminal mismatch/);
+ assert.ok(fork.includes(section+'subsection-a3/'));
+
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
