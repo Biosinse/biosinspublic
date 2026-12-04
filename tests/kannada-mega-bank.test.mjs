@@ -1,3 +1,4 @@
+import {batch02Banks} from '../data/kannada-mega-batch02.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {extraKannadaBanks} from '../data/kannada-mega-banks.mjs';
@@ -24,7 +25,7 @@ test('first mega-bank batch publishes 160 distinct nonempty reference entries',(
 
 test('all published Kannada banks have a separate, populated English column',()=>{
  const pages=makePages().filter(p=>p.path.startsWith(kannadaRoot+'reference/'));
- assert.equal(pages.length,11);
+ assert.equal(pages.length,13);
  let count=0;
  for(const p of pages){
   const rows=[...p.content.matchAll(/<tr data-kg-bank-row>([\s\S]*?)<\/tr>/g)];
@@ -35,5 +36,10 @@ test('all published Kannada banks have a separate, populated English column',()=
   }
   count+=rows.length;
  }
- assert.equal(count,829);
+ assert.equal(count,953);
+});
+
+test('batch 02 preserves 24 lesson pairs and adds 100 historical word forms',()=>{
+ const expected={'tadbhava-tatsama':74,'old-kannada':50};const pages=makePages();
+ for(const bank of batch02Banks){const rows=bank.groups.flatMap(g=>g.rows);assert.equal(rows.length,expected[bank.slug]);assert.equal(new Set(rows.map(r=>r[0])).size,rows.length);assert.ok(rows.every(r=>r.length===5&&r.every(x=>x.trim())));const page=pages.find(p=>p.path===kannadaRoot+'reference/'+bank.slug+'/');assert.ok(page);assert.equal((page.content.match(/<tr data-kg-bank-row>/g)||[]).length,rows.length);assert.ok(pages.find(p=>p.path===legacyKannada+'tadbhava-tatsama/').content.includes(page.path));}
 });
