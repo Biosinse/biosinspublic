@@ -1,3 +1,4 @@
+import {applyQuickRevisionHubs} from './quick-revision-hub.mjs';
 import {makeGeneralExamPages} from './general-exams.mjs';
 import {directoryLanding,makeDirectoryPages} from './exam-directory.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
@@ -115,6 +116,7 @@ add('/contribute/','Contribute','Suggest topics, corrections and educational con
 add('/saved/','My learning','Device-local bookmarks and completion for BioSins.','',savedPage());
 for(const [slug,p] of Object.entries(info))add('/'+slug+'/',slug[0].toUpperCase()+slug.slice(1),p.lede,'',`<div class="container narrow">${pageIntro({eyebrow:p.eyebrow,title:p.title,description:p.lede,crumbs:[[slug[0].toUpperCase()+slug.slice(1)]]})}<article class="content-prose info-content">${p.body}</article></div>`);
 add('/404/','Page not found','This page could not be found.','',`<div class="container narrow">${pageIntro({eyebrow:'404 / A small detour',title:'Let’s find your<br><em>way back.</em>',description:'This page is not in the BioSins collection. Search for a topic or return to the homepage.',crumbs:[['Page not found']]})}${button('Search the collection','/search/','outline')}${button('Return home','/')}</div>`);
+applyQuickRevisionHubs(pages);
 const unlisted=new Set(['/search/','/saved/','/404/',
  ...levels.filter(l=>l.status!=='available').map(l=>'/academics/'+l.slug+'/'),
  ...exams.filter(e=>!e.active).map(e=>'/exams/'+e.slug+'/'),

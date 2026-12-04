@@ -70,7 +70,8 @@ test('preserves legacy addresses without claiming they are numbered 2027 section
    for(const y of yearSlots)assert.ok(map.has(url+'previous-year-papers/'+y+'/'));
   }
  }
- assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/Something’s cooking!/);
+ assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/High-Yield Tables/);
+ assert.match(map.get(gateXLRoot+'chemistry/quick-revision/high-yield-tables/').content,/Something’s cooking!/);
  assert.doesNotMatch(map.get(gateXLRoot+'general-aptitude/practice/').content,/data-biology-practice/);
  assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Something’s cooking!/);
 });
