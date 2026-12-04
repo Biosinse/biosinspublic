@@ -351,7 +351,7 @@ export function makeGeneralExamPages(){
    else if(g.slug==='subjects'){
      const cards=g.families.map(f=>card(f.title,'Shared study subjects.',path(g.slug,f.slug),'book','Explore subjects'));
      pages.push(page(url,g.title,g.description,[...base,[g.title]],grid(cards)));
-     for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Shared topics for multiple examinations.',[...base,[g.title,url],[f.title]],(f.slug==='general-studies'?grid([card('Static GK','Topic outline.','/exams/static-gk/','globe','Outline available')]):'')+entryList(f.entries)));
+     for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Shared topics for multiple examinations.',[...base,[g.title,url],[f.title]],(f.slug==='general-studies'?grid([card('Static GK','Topic outline.','/exams/static-gk/','globe','Outline available')]):f.slug==='specialised-subjects'?grid([card('UGC NET Paper I','Common teaching and research aptitude outline.','/exams/ugc-net-paper-1/','book','Outline available'),card('CSIR NET Part A','General aptitude outline.','/exams/csir-net-part-a/','spark','Outline available')]):'')+entryList(f.entries)));
    }else{
      const items=g.slug==='entrance'?activeExams.filter(e=>e.category==='entrance'):activeExams.filter(e=>e.route.startsWith(g.slug+'/'));
      const inactive=()=>page(url,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>');

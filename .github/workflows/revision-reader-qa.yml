@@ -9,6 +9,11 @@ on:
       - 'css/revision-reader-v2.css'
       - 'js/revision-reader-v2.js'
       - 'tests/revision-reader-browser.py'
+      - 'tests/site-navigation-browser.py'
+      - 'css/navigation-cards.css'
+      - 'components/general-exams.mjs'
+      - 'components/general-exam-hub.mjs'
+      - 'components/gate-xl-2027.mjs'
       - '.github/workflows/revision-reader-qa.yml'
 permissions:
   contents: read
@@ -27,3 +32,5 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install playwright==1.55.0
       - run: python tests/revision-reader-browser.py
+      - run: python tests/site-navigation-browser.py
+      - run: python tests/gate-xl-2027-browser.py

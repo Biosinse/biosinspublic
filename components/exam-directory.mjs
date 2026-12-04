@@ -99,13 +99,13 @@ for(const e of examDirectory){
  if(e.existing)continue;
  if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base:[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]],yearSlots});continue;}
  const er=root(e), categoryCrumbs=[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]], ec=[...categoryCrumbs,[e.name,er]];
- if(!(directSubject(e)))add(er,e.name,e.slug==='cuet'?'Choose your examination level.':'Choose your subject or examination paper.',[...categoryCrumbs,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?grid(['ug','pg'].map(level=>cuetCard(e,level))):(['kset','ugc-net-biosciences'].includes(e.slug)?grid([card(e.slug==='kset'?er+'paper-1/':er+'paper-i/','Paper I','Common paper','Teaching and research aptitude','chalkboard'),card(er+'paper-ii/','Paper II','Subject paper','Choose a subject','book')]):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))))),e.slug==='csir-net'||e.slug==='upessc');
+ if(!(directSubject(e)))add(er,e.name,e.slug==='cuet'?'Choose your examination level.':'Choose your subject or examination paper.',[...categoryCrumbs,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?grid(['ug','pg'].map(level=>cuetCard(e,level))):(['kset','ugc-net-biosciences'].includes(e.slug)?grid([card(e.slug==='kset'?er+'paper-1/':'/exams/ugc-net-paper-1/','Paper I','Common paper','Teaching and research aptitude','chalkboard'),card(er+'paper-ii/','Paper II','Subject paper','Choose a subject','book')]):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))))),e.slug==='csir-net'||e.slug==='upessc');
  if(e.slug==='cuet')for(const level of ['ug','pg']){
   const title='CUET '+level.toUpperCase(), categoryTitle=categoryInfo[level][0];
   add(cuetLevelRoot(level),title,'Choose your subject or examination paper.',[...base,[categoryTitle,categoryRoot(level)],[title]],source(cuetPapers(e,level)[0]?.source||e.source)+grid(cuetPapers(e,level).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))),true);
  }
  if(['kset','ugc-net-biosciences'].includes(e.slug)){
- if(e.slug==='ugc-net-biosciences')add(er+'paper-i/','Paper I','Common teaching and research aptitude.',[...ec,['Paper I']],pending('Paper I')+source(e.source));
+ if(e.slug==='ugc-net-biosciences')add(er+'paper-i/','Paper I','Common teaching and research aptitude.',[...ec,['Paper I']],'<p>'+button('Open Paper I syllabus outline','/exams/ugc-net-paper-1/','outline')+'</p>'+source(e.source));
  add(er+'paper-ii/','Paper II','Choose a subject.',[...ec,['Paper II']],grid(e.papers.filter(p=>p.slug!=='paper-1').map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))));
  }
  for(const p of e.papers){
