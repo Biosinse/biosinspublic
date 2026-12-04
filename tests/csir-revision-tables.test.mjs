@@ -1,3 +1,4 @@
+import {unit04Sections,unit04Previews,unit04Detailed} from '../data/csir-unit04-detailed.mjs';
 import {unit03Detailed} from '../data/csir-unit03-detailed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -14,7 +15,7 @@ test('revision library is scoped to CSIR and linked from Quick Revision',()=>{
  assert.ok(byPath.get(root+'quick-revision/').content.includes(tableLibraryRoot));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
- assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,118+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
+ assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,123+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
  assert.equal(byPath.size,pages.length);
 });
 test('all unit, section, and subsection routes contain real native tables and valid links',()=>{
@@ -443,4 +444,36 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  assert.match(epigeneticMemory,/epigenetic-memory-biosins[.]webp/);
  assert.match(epigeneticMemory,/Epigenetic memory/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
+});
+
+test('Unit 04 opens 50 focused study pages with honest table status',()=>{
+ const unit=tableUnitUrl(3),home=byPath.get(unit).content;
+ assert.match(home,/50 study pages/);
+ assert.match(home,/Merged_Syllabus_CSIR-DBT_21Jan2026[.]pdf#page=5/);
+ assert.deepEqual(unit04Sections.map(([l,,topics])=>[l,topics.length]),[['A',13],['B',8],['C',18],['D',4],['E',7]]);
+ const seen=new Set();
+ for (const [l,,topics] of unit04Sections){
+  const section=unit+'section-'+l.toLowerCase()+'/';
+  assert.ok(home.includes(section));
+  const index=byPath.get(section).content;
+  topics.forEach((name,i)=>{
+   const code=l+(i+1),path=section+'subsection-'+code.toLowerCase()+'/';
+   assert.ok(index.includes(path),path);
+   const html=byPath.get(path).content,items=unit04Detailed[code]||[];
+   assert.match(html,/Study focus/);
+   assert.ok(unit04Previews[code]?.trim(),code);
+   assert.ok(!seen.has(unit04Previews[code]),code);
+   seen.add(unit04Previews[code]);
+   assert.equal(html.includes('Table and illustration in preparation.'),!items.length);
+   items.forEach((t,j)=>{
+    const route=path+'table-'+pad(j+1)+'/';
+    assert.ok(html.includes(route));
+    const study=byPath.get(route).content;
+    assert.match(study,/<table class="hy-table">/);
+    assert.ok(study.includes('href="'+t.originalFigure.src+'" target="_blank"'),route);
+   });
+   for (const [,href] of html.matchAll(/href="([^"]*high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
+  });
+ }
+ assert.equal(seen.size,50);
 });
