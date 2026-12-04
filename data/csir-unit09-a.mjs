@@ -1,0 +1,98 @@
+const reading={
+ origin:['NASA Astrobiology: the origin of life','https://astrobiology.nasa.gov/research/astrobiology-at-nasa/'],
+ geobiology:['UC Berkeley: the history of life','https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/'],
+ euk:['OpenStax: eukaryotic origins','https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins'],
+ pop:['OpenStax: population genetics','https://openstax.org/books/biology-2e/pages/19-2-population-genetics'],
+ select:['OpenStax: adaptive evolution','https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution'],
+ species:['OpenStax: formation of new species','https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species'],
+ coevo:['UC Berkeley: coevolution','https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/coevolution/'],
+ human:['Smithsonian Human Origins: evolutionary evidence','https://humanorigins.si.edu/evidence'],
+};
+const plate=(slug,caption)=>({src:'/assets/csir/unit09/original/'+slug+'-biosins.webp',caption,width:1800,height:1040});
+const comparison=(title,rows,takeaway,slug,caption,...refs)=>[{title,headers:['Concept or evidence','What it tells you','Exam distinction'],rows,takeaway,originalFigure:plate(slug,caption),reading:refs.map(r=>reading[r])}];
+export const unit09A={
+ A1:comparison('Origin of life: chemistry, heredity and compartments',[
+  ['Abiotic synthesis','Organic building blocks can form through nonbiological processes under some chemical conditions.','A demonstration of possible synthesis does not identify the actual setting or make a living system.'],
+  ['RNA-world hypothesis','RNA is a candidate for early heredity because it can store information and some RNA molecules catalyze reactions.','The presence of ribozymes supports plausibility; it does not prove RNA was the first replicator.'],
+  ['Compartment hypotheses','Boundaries can concentrate molecules and help link the success of an internal system to its descendants.','A self-assembling vesicle is a compartment, not automatically a self-reproducing cell.'],
+  ['Metabolism-first hypotheses','Self-sustaining chemical networks are proposed as early precursors to cellular metabolism.','Persistent reactions are not by themselves proof of heritable variation or Darwinian evolution.'],
+  ['Last universal common ancestor','LUCA refers to the last common ancestral lineage of extant cellular life. It already postdates earlier evolution.','The last common ancestor is not synonymous with the first living system.'],
+ ],'Sort each claim into chemical feasibility, compartmentation, heredity or evolutionary history. Evidence for one does not establish the others.','origin-of-life','Origin-of-life evidence map: organic building blocks, catalytic RNA, protocell compartments and inherited variation are separate questions.','origin'),
+ A2:comparison('Early life, photosynthesis and the rise of oxygen',[
+  ['Early fossil evidence','Ancient microbial structures and chemical signatures can suggest biological activity, but some have abiotic alternatives.','Look for converging independent evidence; unusual shape alone is not decisive.'],
+  ['Anoxygenic photosynthesis','Light-driven carbon metabolism need not split water or release oxygen.','Detecting photosynthesis does not necessarily indicate oxygen production.'],
+  ['Oxygenic photosynthesis','In oxygenic photosynthesis water supplies electrons and molecular oxygen is released.','Local oxygen production and sustained accumulation in the atmosphere are distinct milestones.'],
+  ['Oxygen sinks','Reduced iron and other materials consume oxygen; net accumulation changes as oxygen inputs and sinks shift.','A low atmospheric oxygen level does not rule out oxygen-producing organisms already being present.'],
+  ['Great Oxidation Event','A major sustained rise in atmospheric oxygen began around 2.4 to 2.3 billion years ago.','This is not a date for the first life or necessarily the origin of oxygenic photosynthesis.'],
+ ],'For a timeline question distinguish the evolution of a process, its local geochemical signature and its global atmospheric effect.','rise-of-oxygen','Timeline compares earlier microbial life, the established oxygenation interval and the distinction between local oxygen and net atmospheric accumulation.','geobiology'),
+ A3:comparison('Endosymbiosis: evidence, mitochondria and plastids',[
+  ['Mitochondrial ancestry','Core mitochondrial genes trace back to an alphaproteobacterial lineage.','Most mitochondrial proteins in familiar eukaryotes are encoded in the nucleus, so bacterial ancestry does not imply present-day independence.'],
+  ['Primary plastids','Primary plastids of the Archaeplastida arose from incorporation of a cyanobacterial ancestor.','A primary plastid reflects direct bacterial ancestry, not uptake of an alga with a plastid.'],
+  ['Secondary plastids','Some eukaryotes obtained a plastid by incorporating a photosynthetic eukaryote.','Extra membranes can support this history, but membrane count alone is not a universal classifier.'],
+  ['Molecular evidence','Organelle gene phylogenies and bacterial-like features are mutually informative. Gene transfer can relocate organelle-derived genes to the nucleus.','Do not treat organelle shape or membrane number in isolation as sufficient proof.'],
+  ['Remnant organelles','Mitosomes and hydrogenosomes in some lineages are mitochondrion-related organelles.','Lack of a conventional aerobic mitochondrion does not imply that a lineage split before mitochondrial acquisition.'],
+ ],'Track the identity of what was incorporated: a bacterium in a primary event; a eukaryotic alga in a secondary plastid event.','organelle-endosymbiosis','Conceptual diagram comparing a host with a bacterial symbiont, a primary plastid, and a later algal contribution to a secondary plastid.','euk'),
+ A4:comparison('Multicellularity: independent origins and organization',[
+  ['Clonal development','Cells remain together after division, so early members of a group usually share recent ancestry.','Simple cell attachment is not the same as stable division of labor.'],
+  ['Aggregation','Previously separate cells can assemble into a multicellular structure, as in cellular slime molds.','Aggregation is not an obligatory early step for clonal multicellularity.'],
+  ['Cell adhesion and communication','Adhesion keeps cells associated, while signals coordinate behavior or fate at relevant positions.','Two lineages may solve the same organizational problem with different molecular machinery.'],
+  ['Differentiation and division of labor','Specialized cells can support collective function; some organisms separate reproductive and somatic roles.','A reproductive–somatic split is one outcome, not a definition of all multicellularity.'],
+  ['Independent origins','Multicellular organization arose separately in several lineages including animals, plants and fungi.','Living simple forms are relatives, not necessarily direct ancestors of living complex forms.'],
+ ],'Ask whether the group forms by daughter cells staying together or by separate cells coming together before inferring anything about cooperation.','multicellular-origins','Clonal development and aggregation are contrasted from starting cells to a coordinated multicellular group.','euk'),
+ A5:comparison('Natural selection: forms and relative fitness',[
+  ['Relative fitness','Fitness measures relative expected genetic contribution to the next generation in a given environment.','Long survival increases fitness only to the extent that it changes reproductive contribution.'],
+  ['Directional selection','One end of the existing trait distribution has higher fitness than the other.','An increase in mean is not obligatory; the favored end could have a lower trait value.'],
+  ['Stabilizing selection','Intermediate phenotypes have higher relative fitness than both extremes.','This can reduce phenotypic variation without a large shift in the mean.'],
+  ['Disruptive selection','Both extremes have higher relative fitness than intermediate phenotypes.','This can maintain contrasting forms but does not automatically create separate species.'],
+  ['Phenotypic plasticity','One genotype can produce different phenotypes under different conditions.','A within-generation response alone does not show a population-level change in allele frequency.'],
+ ],'When reading any bell curve first identify the vertical axis: phenotype frequency and relative fitness answer different questions.','selection-and-fitness','Three fitness-versus-trait curves distinguish directional, stabilizing and disruptive selection.','select'),
+ A6:comparison('Genetic drift: sampling, founders and bottlenecks',[
+  ['Genetic drift','Allele frequencies can change as a finite sample of alleles is transmitted to the next generation.','At a neutral locus drift has no favored direction; a particular population can still change sharply.'],
+  ['Effective population size','Effective size is the size of an idealized population showing the same strength of a specified genetic process.','Uneven reproductive success can make effective size much smaller than census size.'],
+  ['Founder effect','A new population starts from a small subset of the original gene pool.','A high frequency in founders does not establish that an allele gave a survival advantage.'],
+  ['Population bottleneck','A sharp reduction leaves a small set of survivors whose alleles seed recovery.','A later increase in head count does not recreate alleles that were lost.'],
+  ['Fixation and loss','A neutral allele can reach frequency one or disappear by chance. The neutral fixation probability equals its current frequency under the standard model.','Fixation is not evidence of positive selection on its own.'],
+ ],'If the scenario changes who happened to survive or found a population, consider sampling first. If it changes expected reproductive success by genotype, consider selection.','genetic-drift','An original population is compared with a random founder sample and a bottleneck survivor sample using example allele counts.','pop'),
+ A7:comparison('Evolutionary forces: mutation, migration, selection and drift',[
+  ['Mutation','Changes in genetic information are the ultimate source of novel alleles.','A changed environment does not imply that the specific useful mutation was produced on demand.'],
+  ['Gene flow','Individuals or gametes reproduce across populations and transfer alleles into the recipient gene pool.','Travel without genetic contribution does not count. Gene flow often reduces differences between populations.'],
+  ['Recombination','Existing alleles are rearranged into new combinations during genetic exchange or sexual reproduction.','In the simple case recombination reshuffles associations; it need not create alleles or change single-locus allele frequencies.'],
+  ['Natural selection','Differences in expected reproductive contribution can change allele frequencies nonrandomly.','The outcome is environment dependent and can oppose gene flow or drift.'],
+  ['Genetic drift','Random transmission in finite populations changes frequencies without a consistent direction at neutral loci.','An observed change alone cannot distinguish drift from selection.'],
+ ],'For a simple migration calculation use p after mixing = (1−m)p resident + m p migrant, with m the migrant contribution to the recipient pool.','evolutionary-forces','Two populations exchange alleles; four distinct sources of observed evolutionary change are labeled.','pop'),
+ A8:comparison('Speciation: gene flow and reproductive barriers',[
+  ['Allopatric divergence','A geographic barrier limits gene flow between populations that can then diverge.','A barrier alone does not demonstrate that the populations now cannot interbreed.'],
+  ['Sympatric divergence','Divergence can occur within the same geographic region when effective gene flow is reduced.','Geographic overlap does not mean mating is random. Host or habitat use can structure mating.'],
+  ['Prezygotic barriers','Temporal, behavioral, habitat, mechanical or gametic differences can prevent fertilization.','An encounter or mating attempt can occur even when a prezygotic barrier stops fertilization.'],
+  ['Postzygotic barriers','Hybrid inviability, sterility or breakdown reduces success after a zygote forms.','A vigorous but sterile first-generation hybrid illustrates a postzygotic barrier.'],
+  ['Reinforcement','Selection can favor stronger prezygotic isolation when hybrids have low fitness and the populations encounter one another.','Reinforcement requires a selective cost of hybridization; it does not follow from contact alone.'],
+ ],'Locate the event relative to fertilization first, then classify the barrier. Do not infer the geography of speciation from the barrier type.','speciation-barriers','A mating-to-descendants sequence separates prezygotic barriers from postzygotic barriers, and the point at which a zygote forms.','species'),
+ A9:comparison('Extinction and recovery in the fossil record',[
+  ['Background extinction','Lineages disappear continually at rates that vary across groups, settings and intervals.','An isolated disappearance is not necessarily part of a global event.'],
+  ['Mass extinction','Many groups suffer unusually high losses across broad regions in a relatively short geological interval.','“Short” is geological; the event need not be instantaneous.'],
+  ['End-Permian crisis','The largest of the Big Five by most estimates coincides with major environmental disruption associated with Siberian Traps volcanism.','Distinguish a contributing driver from a single immediate mechanism for all losses.'],
+  ['End-Cretaceous crisis','Impact evidence at the boundary includes the Chicxulub crater and a geographically widespread geochemical signal.','Non-avian dinosaurs went extinct; birds are a surviving dinosaur lineage.'],
+  ['Recovery and record bias','Survivor lineages may diversify into vacant niches; sampling gaps can make fossil appearances and disappearances misleading.','A last fossil occurrence can precede a true extinction. Apparent recovery depends on metric and region.'],
+ ],'An extinction boundary is inferred from multiple geological and biological signals, not from one missing fossil.','extinction-and-recovery','A schematic fossil stratigraphic column contrasts normal turnover, a sharp loss interval and recovery by descendants of surviving lineages.','geobiology'),
+ A10:comparison('Adaptive radiation, convergence and homology',[
+  ['Adaptive radiation','One ancestral lineage diversifies into multiple lineages occupying different ecological roles.','Many descendant species are not sufficient evidence unless ecological diversification is also supported.'],
+  ['Convergent evolution','Similar traits evolve independently in separate lineages that face comparable functional demands.','A similar function does not establish recent common ancestry of that particular trait.'],
+  ['Homology','A feature is homologous across taxa when its shared form descends from a corresponding feature in a common ancestor.','Specify the feature: bird and bat forelimbs share skeletal ancestry, while powered flight evolved independently.'],
+  ['Analogy','Independently derived features can solve a comparable functional problem.','Do not use a convergent character alone to define a clade.'],
+  ['Reconstructing transitions','Compare close relatives and an outgroup; map the same carefully defined character on the tree.','One tree tip being closer on the page to another is not evidence of relatedness.'],
+ ],'A branching pattern answers how lineages are related; independent trait origins answer how many times a particular feature evolved.','radiation-and-convergence','A branching schematic contrasts diversification of one ancestral lineage with repeated, independent origins of a similar functional trait.','geobiology','species'),
+ A11:comparison('Coevolution, mutualism and evolutionary arms races',[
+  ['Reciprocal selection','A heritable trait in one species changes selection on a trait in its interacting partner, and the reverse relationship also occurs.','A plant affecting animal fitness without evolutionary feedback is not sufficient evidence.'],
+  ['Mutualistic coevolution','Reciprocal benefits can favor matched traits, such as complementary flower and pollinator shapes.','A close match alone can also arise from one-sided adaptation or ecological filtering.'],
+  ['Antagonistic coevolution','Defense and counter-defense may change through repeated reciprocal selection.','An arms race is one possible outcome; responses can instead stabilize, cycle or differ among sites.'],
+  ['Diffuse coevolution','Several interacting species can shape selection rather than a single exclusive pair.','Do not assume every association is a tightly coupled pairwise history.'],
+  ['Evidence for reciprocity','Compare trait-dependent fitness effects in both partners and look for an evolutionary response on both sides.','Simultaneous trait shifts can result from shared climate or other confounding changes.'],
+ ],'Look for two arrows of selection. A single arrow is adaptation to a partner, not demonstrated coevolution.','reciprocal-selection','Labeled two-way links connect example flower and pollinator traits and contrast matching traits with a one-sided effect.','coevo'),
+ A12:comparison('Human evolution: evidence and a branching family history',[
+  ['Shared ancestry','Humans and chimpanzees share an extinct common ancestor; neither living lineage descended from the other.','A tree is not a ladder from modern apes to modern humans.'],
+  ['Bipedalism','Pelvic and lower-limb anatomy and trackways give independent evidence for upright walking in early hominins.','Habitual bipedalism predates major brain expansion in the human lineage.'],
+  ['Australopiths and early Homo','Several hominin lineages overlapped in time and differed in locomotion, teeth and other traits.','A specimen can be a relative without being the direct ancestor of a later species.'],
+  ['Modern humans and archaic lineages','Genomic evidence supports ancestry contributions from Neanderthals and Denisovans in some present-day populations.','A branching history can include interbreeding; branching does not guarantee total reproductive isolation.'],
+  ['Mosaic evolution','Locomotor, dental, brain and behavioral changes did not all occur at the same rate or in the same order in every lineage.','Tools, anatomy and genetic relationships are different evidence streams; one marker does not define every transition.'],
+ ],'Read branching, overlapping lineages and occasional gene flow. Never rank living species by how evolved they are.','human-evolution','Conceptual branching depicts shared ancestry, hominin diversity and limited archaic admixture.','human'),
+};
