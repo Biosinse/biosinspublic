@@ -12,6 +12,10 @@ on:
       - 'tests/site-navigation-browser.py'
       - 'css/navigation-cards.css'
       - 'js/study-workspace.js'
+      - 'js/learning-history.mjs'
+      - 'js/csir-pyp-practice.js'
+      - 'components/csir-pyp-practice.mjs'
+      - 'tests/csir-pyp-practice-browser.py'
       - 'components/ui.mjs'
       - 'components/general-exams.mjs'
       - 'components/general-exam-hub.mjs'
@@ -36,3 +40,4 @@ jobs:
       - run: python tests/revision-reader-browser.py
       - run: python tests/site-navigation-browser.py
       - run: python tests/gate-xl-2027-browser.py
+      - run: python tests/csir-pyp-practice-browser.py

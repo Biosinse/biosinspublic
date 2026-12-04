@@ -1,3 +1,4 @@
+import {recordLearning,questionBookmarks,toggleQuestion,renderTopics,bindPresets,updatePresets} from './learning-history.mjs';
 import {appendStem,appendOptionFigure} from './paper-question-dom.mjs';
 import {filterRecords,selectRecords,gradeRecord,scoreRecords} from './csir-pyp-practice-model.mjs';
 
@@ -33,13 +34,20 @@ export function setupCsirPractice(root){
  const builder=q('builder'),session=q('session'),results=q('results'),confirm=q('confirm');
  const historyKey='biosins-csir-pyp-practice:v1:'+location.pathname.replace(/\/?$/,'/')+':'+(root.dataset.initialUnit||'all');
  const draftKey=historyKey+':draft';
+ const practicePath=location.pathname;
+ let retryRows=[];
+ const bookmarkButton=q('bookmark-question');
+ function showBookmark(){const saved=questionBookmarks(localStorage,practicePath).some(r=>r.id===selected[index]?.id);bookmarkButton.setAttribute('aria-pressed',String(saved));bookmarkButton.textContent=saved?'Difficult question saved':'Save difficult question';}
+ bookmarkButton.addEventListener('click',()=>{const r=selected[index];if(r&&toggleQuestion(localStorage,{path:practicePath,id:r.id,title:r.question.stem}))showBookmark();});
+ bindPresets(root,count);
  let bank, pool=[], selected=[], answers=new Map(), index=0, reviewPage=0, countEdited=false, confirmedAction=null, returnFocus=null;
 
  function readDraft(){try{return JSON.parse(localStorage.getItem(draftKey)||'null');}catch{return null;}}
  function saveDraft(){if(!selected.length)return false;try{localStorage.setItem(draftKey,JSON.stringify({ids:selected.map(r=>r.id),answers:[...answers],index,part:part.value}));return true;}catch{return false;}}
  function clearDraft(){try{localStorage.removeItem(draftKey);}catch{}q('resume').hidden=true;}
  function draftRecords(){const d=readDraft();if(!bank||!Array.isArray(d?.ids)||!d.ids.length||new Set(d.ids).size!==d.ids.length)return null;const rows=new Map(filterRecords(bank.records).map(r=>[r.id,r]));const restored=d.ids.map(id=>rows.get(id));return restored.every(Boolean)?{d,restored}:null;}
- function showDraft(){q('resume').hidden=!draftRecords();}
+ function bookmarkedRecords(){if(!bank)return [];const ids=new Set(questionBookmarks(localStorage,practicePath).map(r=>r.id));return filterRecords(bank.records).filter(r=>ids.has(r.id));}
+ function showDraft(){q('resume').hidden=!draftRecords();q('practise-bookmarks').hidden=!bookmarkedRecords().length;}
  function setOptions(select,rows,all,keep=select.value,label=row=>row.label){
   select.replaceChildren(new Option(all,''));
   for(const row of rows)select.add(new Option(label(row),row.id));
@@ -48,7 +56,7 @@ export function setupCsirPractice(root){
  }
  function validateCount(){
   const max=pool.length, n=count.valueAsNumber;
-  const valid=max>0&&Number.isInteger(n)&&n>=1&&n<=max;
+  const valid=max>0&&Number.isInteger(n)&&n>=1&&n<=max;updatePresets(root,count,max);
   count.disabled=max===0;count.max=String(max||1);
   q('start').disabled=!valid;q('use-max').hidden=valid||max===0;
   count.setAttribute('aria-invalid',String(max>0&&!valid));
@@ -170,7 +178,7 @@ export function setupCsirPractice(root){
   });
   originLinks(q('origins'),record);
   q('prev').disabled=index===0;q('next').disabled=index===selected.length-1;
-  updateAnswerProgress();
+  updateAnswerProgress();showBookmark();
   if(focus)q('progress').focus();
  }
  function closeConfirm({focus=true}={}){
@@ -185,6 +193,9 @@ export function setupCsirPractice(root){
  function finish(){
   const score=scoreRecords(selected,answers);
   writeHistory(score);clearDraft();
+  const rows=selected.map(r=>({topic:unitLabel(bank.taxonomy.find(u=>u.id===r.primary?.unitId))||'Unclassified',outcome:gradeRecord(r,answers.get(r.id)).outcome}));
+  retryRows=selected.filter(r=>gradeRecord(r,answers.get(r.id)).outcome!=='correct');q('retry-mistakes').hidden=!retryRows.length;renderTopics(q('topic-summary'),rows);
+  recordLearning(localStorage,{id:'csir:'+crypto.randomUUID(),path:practicePath,title:'CSIR NET · PYP practice',date:Date.now(),...score,rows});
   q('score').replaceChildren(
    el('p',marks(score.marks)+' / '+marks(score.maxMarks)+' marks','csir-pace-score'),
    el('p',[plural(score.correct,'correct answer'),plural(score.wrong,'incorrect answer'),score.skipped+' skipped',score.accuracy+'% accuracy on attempted questions'].join(' · '))
@@ -218,12 +229,13 @@ export function setupCsirPractice(root){
   if(focus)q('review-status').focus();
  }
  function reset(){
-  clearDraft();selected=[];answers=new Map();index=0;closeConfirm({focus:false});session.hidden=true;results.hidden=true;builder.hidden=false;refresh();renderHistory();unit.focus();
+  clearDraft();selected=[];answers=new Map();index=0;closeConfirm({focus:false});session.hidden=true;results.hidden=true;builder.hidden=false;refresh();renderHistory();showDraft();unit.focus();
  }
  for(const select of [unit,section,subsection,part])select.addEventListener('change',refresh);
  count.addEventListener('input',()=>{countEdited=true;validateCount();});
  q('use-max').addEventListener('click',()=>{countEdited=true;count.value=String(pool.length);validateCount();count.focus();});
  q('retry').addEventListener('click',load);
+ q('practise-bookmarks').addEventListener('click',()=>{const rows=bookmarkedRecords();if(!rows.length||draftRecords()&&!window.confirm('Replace your unfinished practice session?'))return;selected=rows;answers=new Map();index=0;part.value='both';builder.hidden=true;results.hidden=true;session.hidden=false;renderHistory();renderQuestion({focus:true});});
  builder.addEventListener('submit',event=>{
   event.preventDefault();
   if(!bank||q('start').disabled)return;
@@ -249,6 +261,7 @@ export function setupCsirPractice(root){
   else{closeConfirm({focus:false});finish();}
  });
  q('restart').addEventListener('click',reset);
+ q('retry-mistakes').addEventListener('click',()=>{if(!retryRows.length)return;selected=retryRows.slice();answers=new Map();index=0;results.hidden=true;builder.hidden=true;session.hidden=false;renderHistory();renderQuestion({focus:true});});
  q('review-prev').addEventListener('click',()=>{if(reviewPage>0){reviewPage--;renderReview({focus:true});}});
  q('review-next').addEventListener('click',()=>{if((reviewPage+1)*REVIEW_PAGE_SIZE<selected.length){reviewPage++;renderReview({focus:true});}});
  q('show-review').addEventListener('click',()=>{

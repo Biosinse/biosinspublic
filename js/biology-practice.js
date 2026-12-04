@@ -1,3 +1,4 @@
+import {recordLearning,questionBookmarks,toggleQuestion,renderTopics,bindPresets,updatePresets} from './learning-history.mjs';
 
 import {filteredQuestions,chooseQuestions,scoreSession} from './biology-practice-model.mjs';
 const root=document.querySelector('[data-biology-practice]');
@@ -8,10 +9,15 @@ if(root){
  let pool=[],questions=[],answers={},index=0,deadline=0,timer=0,active=false,lastScore=null,elapsedStart=0;
  const historyKey='biosins-biology-practice-v1:'+config.key;
  const draftKey=historyKey+':draft:'+location.pathname;
- let elapsed=0;
+ let elapsed=0,retryRows=[];
+ const practicePath=location.pathname,bookmarkButton=q('bookmark-question');
+ function showBookmark(){const saved=questionBookmarks(localStorage,practicePath).some(r=>r.id===questions[index]?.id);bookmarkButton.setAttribute('aria-pressed',String(saved));bookmarkButton.textContent=saved?'Difficult question saved':'Save difficult question';}
+ bookmarkButton.addEventListener('click',()=>{const r=questions[index];if(r&&toggleQuestion(localStorage,{path:practicePath,id:r.id,title:r.stem}))showBookmark();});
+ bindPresets(root,count);
  function readDraft(){try{return JSON.parse(localStorage.getItem(draftKey)||'null');}catch{return null;}}
  function draft(){const d=readDraft();if(!Array.isArray(d?.ids)||!d.ids.length||new Set(d.ids).size!==d.ids.length)return null;const rows=new Map(config.questions.map(q=>[q.id,q]));const restored=d.ids.map(id=>rows.get(id));return restored.every(Boolean)?{d,restored}:null;}
- function showDraft(){q('resume').hidden=!draft();}
+ function bookmarkedRecords(){const ids=new Set(questionBookmarks(localStorage,practicePath).map(r=>r.id));return config.questions.filter(r=>ids.has(r.id));}
+ function showDraft(){q('resume').hidden=!draft();q('practise-bookmarks').hidden=!bookmarkedRecords().length;}
  function saveDraft(){if(!active||!questions.length)return false;try{localStorage.setItem(draftKey,JSON.stringify({ids:questions.map(q=>q.id),answers,index,mode:mode.value,deadline,remaining:Math.max(0,deadline-Date.now()),elapsed:elapsed+Math.max(0,Date.now()-elapsedStart)}));return true;}catch{return false;}}
  function clearDraft(){try{localStorage.removeItem(draftKey);}catch{}q('resume').hidden=true;}
  function selectOptions(el,items,all,keep=''){
@@ -30,7 +36,7 @@ if(root){
   let n=Number(count.value);if(!Number.isInteger(n)||n<1)n=1;if(pool.length)n=Math.min(n,pool.length);
   count.value=String(n);
   q('availability').textContent=pool.length?pool.length+' original practice question'+(pool.length===1?'':'s')+' available for this selection.':'No reviewed questions loaded for this selection yet. Try all units or return later after new questions are published.';
-  start.disabled=!pool.length;
+  start.disabled=!pool.length;updatePresets(root,count,pool.length);
  }
  function visible(el,on){el.hidden=!on;}
  function scroll(el){el.scrollIntoView({block:'start',behavior:'instant'});}
@@ -56,21 +62,21 @@ if(root){
    btn.addEventListener('click',()=>{if(answers[question.id]===i)delete answers[question.id];else answers[question.id]=i;renderQuestion();q('options').children[i].focus();});
    q('options').append(btn);
   });
-  q('prev').disabled=index===0;q('next').disabled=index===questions.length-1;saveDraft();
+  q('prev').disabled=index===0;q('next').disabled=index===questions.length-1;saveDraft();showBookmark();
  }
  function finish(){
   if(!active)return;active=false;clearClock();clearDraft();lastScore=scoreSession(questions,answers);
-  record(lastScore);visible(session,false);visible(results,true);
+  record(lastScore);const rows=questions.map(r=>({topic:config.units.find(u=>u.id===r.unit)?.title||'General',outcome:answers[r.id]===undefined?'skipped':answers[r.id]===r.answer?'correct':'wrong'}));retryRows=questions.filter(r=>answers[r.id]!==r.answer);q('retry-mistakes').hidden=!retryRows.length;renderTopics(q('topic-summary'),rows);recordLearning(localStorage,{id:'biology:'+crypto.randomUUID(),path:practicePath,title:config.title+' · Practice',date:Date.now(),...lastScore,rows});visible(session,false);visible(results,true);
   q('score').textContent=lastScore.correct+'/'+lastScore.total+' correct · '+lastScore.wrong+' incorrect · '+lastScore.skipped+' skipped · '+lastScore.accuracy+'% accuracy · '+Math.max(1,Math.round((elapsed+Date.now()-elapsedStart)/1000))+' seconds';
   q('review').replaceChildren();visible(q('review'),false);q('review-toggle').textContent='Review answers';
   for(const question of questions){const item=document.createElement('article');item.className='practice-review-item';const h=document.createElement('h3');h.textContent=question.stem;const answer=document.createElement('p');const selected=answers[question.id];answer.textContent='Your answer: '+(selected===undefined?'Skipped':question.options[selected])+' · Correct: '+question.options[question.answer];const explanation=document.createElement('p');explanation.textContent=question.explanation;item.append(h,answer,explanation);q('review').append(item);}
   renderHistory();scroll(results);
  }
- function reset(){clearClock();clearDraft();active=false;questions=[];answers={};index=0;visible(results,false);visible(session,false);visible(builder,true);renderHistory();refreshFilters();scroll(builder);}
+ function reset(){clearClock();clearDraft();active=false;questions=[];answers={};index=0;visible(results,false);visible(session,false);visible(builder,true);renderHistory();refreshFilters();showDraft();scroll(builder);}
  selectOptions(unit,config.units,'All units',root.dataset.selectedUnit);
  refreshFilters();renderHistory();showDraft();
  unit.addEventListener('change',()=>refreshFilters(true,true));section.addEventListener('change',()=>refreshFilters(false,true));subunit.addEventListener('change',()=>refreshFilters());
- count.addEventListener('input',()=>{const n=Number(count.value);start.disabled=!Number.isInteger(n)||n<1||n>pool.length;});
+ count.addEventListener('input',()=>{const n=Number(count.value);start.disabled=!Number.isInteger(n)||n<1||n>pool.length;updatePresets(root,count,pool.length);});
  builder.addEventListener('submit',e=>{
   e.preventDefault();if(active)return;if(draft()&&!window.confirm('Replace your unfinished practice session?'))return;
   try{questions=chooseQuestions(pool,count.value);}catch{return;}
@@ -86,6 +92,8 @@ if(root){
  q('resume').addEventListener('click',()=>{const saved=draft();if(!saved)return;const {d,restored}=saved;questions=restored;index=Number.isInteger(d.index)?Math.max(0,Math.min(d.index,questions.length-1)):0;answers={};for(const question of questions){const choice=d.answers?.[question.id];if(Number.isInteger(choice)&&choice>=0&&choice<question.options.length)answers[question.id]=choice;}mode.value=['untimed','timed','flexible'].includes(d.mode)?d.mode:'untimed';elapsed=Number.isFinite(d.elapsed)?Math.max(0,d.elapsed):0;elapsedStart=Date.now();deadline=mode.value==='flexible'?Date.now()+Math.max(0,Number(d.remaining)||0):Number(d.deadline)||0;active=true;visible(builder,false);visible(results,false);visible(history,false);visible(session,true);visible(q('clock'),mode.value!=='untimed');renderQuestion();if(mode.value!=='untimed'){tick();if(active)timer=setInterval(tick,250);}if(active)scroll(session);});
  q('exit').addEventListener('click',()=>{if(confirm('Exit this session without saving a result?'))reset();});
  q('restart').addEventListener('click',reset);
+ q('practise-bookmarks').addEventListener('click',()=>{const rows=bookmarkedRecords();if(!rows.length||draft()&&!window.confirm('Replace your unfinished practice session?'))return;questions=rows;answers={};index=0;mode.value='untimed';elapsed=0;elapsedStart=Date.now();deadline=0;active=true;visible(builder,false);visible(results,false);visible(history,false);visible(session,true);visible(q('clock'),false);renderQuestion();scroll(session);});
+ q('retry-mistakes').addEventListener('click',()=>{if(!retryRows.length)return;questions=retryRows.slice();answers={};index=0;mode.value='untimed';elapsed=0;elapsedStart=Date.now();deadline=0;active=true;visible(builder,false);visible(results,false);visible(history,false);visible(session,true);visible(q('clock'),false);renderQuestion();scroll(session);});
  q('review-toggle').addEventListener('click',()=>{const show=q('review').hidden;visible(q('review'),show);q('review-toggle').textContent=show?'Hide answers':'Review answers';});
  window.addEventListener('pagehide',()=>{saveDraft();clearClock();});
  window.addEventListener('pageshow',event=>{if(event.persisted&&active&&mode.value!=='untimed'){clearClock();tick();if(active)timer=setInterval(tick,250);}});

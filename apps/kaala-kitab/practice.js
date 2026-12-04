@@ -703,7 +703,7 @@ async function submitAttempt(){
   pauseActive(); stopTimer(); att.submittedAt=new Date(Math.min(Date.now(),Date.parse(att.deadline))).toISOString(); att.status='submitted';
   // prevent duplicate: check existing
   const existing=await loadAttempts(); if(existing.some(x=>x.id===att.id && x.status==='submitted')){ await saveInProgress(null);state.current=null;location.hash='#/results/'+att.id; return; }
-  await saveAttempt(att); await saveInProgress(null); const id=att.id; state.current=null; location.hash='#/results/'+id;
+  await saveAttempt(att);try{const {recordLearning}=await import('/js/learning-history.mjs');const score=scoreAttempt(att);recordLearning(localStorage,{id:'english:'+att.id,path:'/exams/english-practice/',title:'English vocabulary · Mock test',date:Date.parse(att.submittedAt),resultHash:'#/results/'+att.id,...score,rows:att.questions.map(q=>({topic:q.leafTitle,outcome:outcomeFor(att,q)}))});}catch{} await saveInProgress(null); const id=att.id; state.current=null; location.hash='#/results/'+id;
   }finally{attemptAction=false;}
 }
 // ---------- Results ----------
