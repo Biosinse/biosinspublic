@@ -53,14 +53,14 @@ test('homepage links to separate exam hubs without placing exam support inside a
  const academics=await readFile(new URL('academics/index.html',root),'utf8');
  assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
- assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/Static GK/);
+ assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/General studies/i);
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
- assert.match(examPage,/Static GK/);
+ assert.doesNotMatch(examPage,/href="\/exams\/static-gk\/"/);
  assert.match(examPage,/href="\/exams\/category\/teaching\/"/);
  assert.doesNotMatch(examPage,/href="\/exams\/upessc\/"/);
  const teaching=await readFile(new URL('exams/category/teaching/index.html',root),'utf8');
  assert.match(teaching,/UPESSC/);
- assert.match(teaching,/href="\/exams\/upessc\/"/);
+ assert.match(teaching,/href="\/exams\/upessc\/zoology\/"/);
 });
 test('public sitemap exposes readable reference pages and excludes unfinished or personal views',async()=>{
  const sitemap=await readFile(new URL('sitemap.xml',root),'utf8');

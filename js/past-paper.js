@@ -49,6 +49,7 @@ if(exam){
  const p=JSON.parse(exam.dataset.paper), key='biosins-paper-attempt:'+p.id, q=s=>exam.querySelector('[data-'+s+']');
  let state=sanitise(p,get(key,null)), active=false, interval=0;
  const save=()=>put(key,state);
+ function pauseFlexible(){if(state?.timingMode==='flexible'&&state.pausedRemaining==null)state.pausedRemaining=Math.max(0,state.deadline-Date.now());}
  setupReading(exam,'biosins-paper-mock-preferences');
  function clock(){
   if(!active)return;
@@ -75,8 +76,8 @@ if(exam){
   for(const b of exam.querySelectorAll('[data-part]'))b.setAttribute('aria-pressed',String(b.dataset.part===item.part));palette();
  }
  function begin(fresh){
-  if(fresh){if(state&&!state.submitted&&!confirm('Start a new attempt and replace the saved attempt?'))return;const now=Date.now();state={id:p.id,started:now,deadline:now+p.duration*60000,index:0,answers:{},flags:[],submitted:false,finished:null};}
-  if(!state||state.submitted)return;active=true;show(q('intro'),false);show(q('results'),false);show(q('active'),true);save();render();stop();clock();if(active)interval=setInterval(clock,500);
+  if(fresh){if(state&&!state.submitted&&!confirm('Start a new attempt and replace the saved attempt?'))return;const now=Date.now();state={id:p.id,started:now,deadline:now+p.duration*60000,index:0,answers:{},flags:[],submitted:false,finished:null,...(q('timing-mode').value==='flexible'?{timingMode:'flexible',pausedRemaining:null}:{})};}
+  if(!state||state.submitted)return;if(state.timingMode==='flexible'&&state.pausedRemaining!=null){state.deadline=Date.now()+state.pausedRemaining;state.started=state.deadline-p.duration*60000;state.pausedRemaining=null;}active=true;show(q('intro'),false);show(q('results'),false);show(q('active'),true);save();render();stop();clock();if(active)interval=setInterval(clock,500);
  }
  function finish(){
   if(!state||state.submitted)return;active=false;stop();state.submitted=true;state.finished=Date.now();save();result();
@@ -95,9 +96,9 @@ if(exam){
  q('next').addEventListener('click',()=>{if(state.index<p.questions.length-1)state.index++;save();render();});
  for(const b of exam.querySelectorAll('[data-part]'))b.addEventListener('click',()=>{state.index=p.questions.findIndex(x=>x.part===b.dataset.part);save();render();});
  q('submit').addEventListener('click',()=>{if(confirm('Submit this examination? Your answers will be locked.'))finish();});
- q('exit').addEventListener('click',()=>{active=false;stop();save();show(q('active'),false);show(q('intro'),true);show(q('resume'),true);});
+ q('exit').addEventListener('click',()=>{pauseFlexible();active=false;stop();save();show(q('active'),false);show(q('intro'),true);show(q('resume'),true);});
  q('new').addEventListener('click',()=>{show(q('results'),false);show(q('intro'),true);show(q('resume'),false);});
  q('review-attempt').addEventListener('click',()=>{const list=q('review-list');if(!list.hidden){show(list,false);return;}if(!list.children.length){for(const item of p.questions){const a=document.createElement('article');a.className='paper-question';const h=document.createElement('h3');h.textContent='Question '+item.n+' · '+(item.withheld?'Withheld':state.answers[item.id]?'Option '+(item.options.indexOf(state.answers[item.id])+1):'Unanswered');a.append(h,questionBody(item));if(p.answerKey&&!item.withheld){const line=document.createElement('p');line.textContent=p.answerKey[item.id]==='excluded'?'Excluded from estimated score':p.answerKey[item.id]==='dropped'?'Dropped question':(p.answerKeyType==='biosins-independent'?'BioSins option: ':'Correct option: ')+p.answerKey[item.id].map(x=>item.options.indexOf(x)+1).join(' / ');a.append(line);if(p.answerNotes?.[item.id]){const note=document.createElement('p');note.textContent=p.answerNotes[item.id];a.append(note);}}if(item.explanation){const explanation=document.createElement('p');explanation.className='paper-stem';explanation.textContent=item.explanation;a.append(explanation);}list.append(a);}}show(list,true);});
- window.addEventListener('pagehide',()=>{if(active)save();stop();});window.addEventListener('pageshow',e=>{if(e.persisted&&active){stop();clock();if(active)interval=setInterval(clock,500);}});
- if(state?.submitted)result();else if(state){if(state.deadline<=Date.now()){finish();}else show(q('resume'),true);}
+ window.addEventListener('pagehide',()=>{if(active){pauseFlexible();save();}stop();});window.addEventListener('pageshow',e=>{if(e.persisted&&active){if(state.timingMode==='flexible'&&state.pausedRemaining!=null){state.deadline=Date.now()+state.pausedRemaining;state.started=state.deadline-p.duration*60000;state.pausedRemaining=null;save();}stop();clock();if(active)interval=setInterval(clock,500);}});
+ if(state?.submitted)result();else if(state){if(state.timingMode!=='flexible'&&state.deadline<=Date.now()){finish();}else show(q('resume'),true);}
 }

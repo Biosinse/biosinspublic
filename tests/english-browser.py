@@ -197,6 +197,42 @@ def reduced_motion_feedback(browser):
     ctx.close()
 
 
+def flexible_pause_and_theme(browser):
+    ctx=browser.new_context(viewport={"width":390,"height":844})
+    ctx.route("https://practice.test/**",serve)
+    page=open_page(ctx)
+    theme=page.locator("select[data-reading-theme]")
+    theme.select_option("dark")
+    expect(page.locator("html")).to_have_attribute("data-reading-dark","true")
+    page.reload()
+    expect(theme).to_have_value("dark")
+    expect(page.locator("html")).to_have_attribute("data-reading-dark","true")
+    theme.select_option("light")
+    expect(page.locator("html")).to_have_attribute("data-reading-dark","false")
+    choose(page,"countMode","preset-10")
+    page.locator("#timingMode").select_option("flexible")
+    page.locator("#startBtn").click()
+    expect(page.locator("#qCard")).to_be_visible()
+    page.locator(".opt").first.click()
+    page.locator("#nextBtn").click()
+    def seconds():
+        s=page.locator("#timerEl").inner_text()
+        return sum(int(v)*60**i for i,v in enumerate(reversed(s.split(":"))))
+    before=seconds()
+    page.locator("#saveExitBtn").click()
+    expect(page.locator("#resumeBtn")).to_be_visible()
+    page.wait_for_timeout(3500)
+    page.reload()
+    expect(page.locator("#resumeBtn")).to_be_visible()
+    page.locator("#resumeBtn").click()
+    expect(page.locator(".question-number")).to_contain_text("Question 2")
+    assert abs(seconds()-before)<=2, (seconds(),before)
+    page.locator("#prevBtn").click()
+    expect(page.locator(".opt.selected")).to_have_count(1)
+    no_overflow(page)
+    ctx.close()
+
+
 def every_subsection(browser):
     """Use a fresh browser profile per subsection and drive the real test builder."""
     leaves=json.loads((ROOT/"apps/kaala-kitab/editorial/source-bank.json").read_text())["leaves"]
@@ -232,6 +268,7 @@ if __name__ == "__main__":
             lifecycle(browser,*size)
             print("Passed lifecycle",size,flush=True)
         reduced_motion_feedback(browser)
+        flexible_pause_and_theme(browser)
         every_subsection(browser)
         browser.close()
     assert not ERRORS,ERRORS

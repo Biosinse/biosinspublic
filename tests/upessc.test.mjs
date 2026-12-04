@@ -33,7 +33,7 @@ test('each Unit 06 note has its own independent URL, with honest availability',(
    const p=pages.find(p=>p.path===noteUrl(unit,section,note));
    assert.ok(p,note.code);
    assert.equal(p.indexable,false);
-   assert.match(p.content,/Outline prepared/);
+   assert.match(p.content,/Something’s cooking!/);
   }
  }
 });

@@ -57,8 +57,8 @@ test('KSET is a separate teaching eligibility pathway from KCET',()=>{
  const kcet=examDirectory.find(e=>e.slug==='kcet'),kset=examDirectory.find(e=>e.slug==='kset');
  assert.equal(kcet.group,'ug');assert.equal(kset.group,'teaching');
  assert.equal(kset.papers.find(p=>p.slug==='life-sciences').units.length,13);
- assert.match(byPath.get('/exams/kset/').content,/Paper II · 28/);
- assert.match(byPath.get('/exams/kcet/').content,/UGCET Biology/);
+ assert.match(byPath.get('/exams/kset/paper-ii/').content,/Paper II · 28/);
+ assert.match(byPath.get('/exams/kcet/').content,/Biology/);
 });
 
 test('single-paper CSIR card opens the four-mode dashboard directly, including legacy URL',()=>{
@@ -78,7 +78,7 @@ test('biology exam landing contains only the five category directory cards',()=>
  assert.deepEqual(cardLinks(byPath.get('/exams/').content),groups.map(([key])=>'/exams/category/'+key+'/'));
  for(const [key] of groups){
   const actual=cardLinks(byPath.get('/exams/category/'+key+'/').content);
-  const expected=examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?['/exams/cuet/'+key+'/']:[]):e.group===key?[e.existing||(e.slug==='csir-net'?'/exams/csir-net/life-sciences/':'/exams/'+e.slug+'/')]:[]);
+  const expected=examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?['/exams/cuet/'+key+'/']:[]):e.group===key?[e.existing||(e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug)?'/exams/'+e.slug+'/'+e.papers[0].slug+'/':'/exams/'+e.slug+'/')]:[]);
   assert.deepEqual(actual,expected,key);
   for(const href of actual)assert.ok(byPath.has(href),href);
  }
@@ -88,4 +88,18 @@ test('CUET UG and PG each have a separate card and a level-specific subject page
  const cuet=examDirectory.find(e=>e.slug==='cuet');
  assert.deepEqual(cardLinks(byPath.get('/exams/cuet/').content),['/exams/cuet/ug/','/exams/cuet/pg/']);
  for(const level of ['ug','pg'])assert.deepEqual(cardLinks(byPath.get('/exams/cuet/'+level+'/').content),cuet.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>'/exams/cuet/'+p.slug+'/'));
+});
+
+test('single-subject exam legacy links expose the same four modes without another subject card',()=>{
+ for(const e of examDirectory.filter(e=>e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug))){
+ const path='/exams/'+e.slug+'/',subject=path+e.papers[0].slug+'/',html=byPath.get(path).content;
+ assert.equal((html.match(/class="directory-card"/g)||[]).length,4,path);
+ for(const mode of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+subject+mode+'"'),path+mode);
+ }
+});
+test('CSIR archive separates full papers and unit-tagged practice',()=>{
+ const root='/exams/csir-net/life-sciences/previous-year-papers/';
+ assert.equal((byPath.get(root).content.match(/class="directory-card"/g)||[]).length,2);
+ assert.ok(byPath.get(root+'by-year/').content.includes(root+'2024/'));
+ assert.equal((byPath.get(root+'by-unit/').content.match(/class="directory-card"/g)||[]).length,14);
 });

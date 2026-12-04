@@ -101,7 +101,7 @@ test('focus catalogue contains only selected examination stages inside the agree
  assert.equal(focusWindow.through,'2027-08-31');assert.equal(focusWindow.from,'2026-12-03');
  assert.equal(focusExams.length,22);assert.equal(new Set(focusExams.map(e=>e.title)).size,22);
  for(const e of focusExams){assert.ok(e.start>=focusWindow.from&&e.end<=focusWindow.through,e.title);assert.ok(e.start<=e.end);assert.match(e.source,/^https:\/\//);assert.ok(e.status&&e.dates);}
- for(const category of ['entrance','eligibility']){const page=get(category);assert.ok(page.focusDirectory);assert.equal((page.content.match(/class="directory-card ge-focus-card"/g)||[]).length,focusExams.filter(e=>e.category===category).length);}
+ for(const category of ['entrance','eligibility']){const page=get(category);assert.ok(page.focusDirectory);assert.equal((page.content.match(/class="directory-card"/g)||[]).length,3);assert.doesNotMatch(page.content,/ge-focus-card/);}
  for(const slug of ['state/bihar','judiciary','central/insurance','technical/psu-recruitment']){const p=get(slug);assert.ok(p.libraryHidden);assert.equal(p.indexable,false);assert.doesNotMatch(p.content,/ge-entry-list|ge-focus-card/);}
  assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);assert.match(get('state/karnataka/fda-sda/paper-2/kannada/alphabet').content,/ವರ್ಣಮಾಲೆ/);
 });

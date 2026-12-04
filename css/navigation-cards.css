@@ -1,0 +1,69 @@
+/* Shared navigation refinement; retain section palettes. */
+a:is(.directory-card,.hub-item,.hub-feature,.hub-quick-card,.level-card,.wide-collection,.up-subject-card,.up-unit-card,.up-exam-card,.up-note-row),.category-grid>a,.gate-xl-section-nav a,.gate-xl-mode-nav a{position:relative;overflow:hidden;min-width:0;overflow-wrap:anywhere;isolation:isolate}
+a:is(.directory-card,.hub-item,.hub-feature,.hub-quick-card,.level-card,.wide-collection,.up-subject-card,.up-unit-card,.up-exam-card,.up-note-row)::after,.category-grid>a::after,.gate-xl-section-nav a::after,.gate-xl-mode-nav a::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(110deg,transparent 25%,#ffffff35 48%,transparent 72%);transform:translateX(120%);opacity:0}
+@media(prefers-reduced-motion:no-preference){a:is(.directory-card,.hub-item,.hub-feature,.hub-quick-card,.level-card,.wide-collection,.up-subject-card,.up-unit-card,.up-exam-card,.up-note-row):is(:hover,:active,:focus-visible)::after,.category-grid>a:is(:hover,:active,:focus-visible)::after,.gate-xl-section-nav a:is(:hover,:active,:focus-visible)::after,.gate-xl-mode-nav a:is(:hover,:active,:focus-visible)::after{animation:nav-glare .62s ease-out both}}
+@keyframes nav-glare{0%{transform:translateX(120%);opacity:0}20%{opacity:1}100%{transform:translateX(-120%);opacity:0}}
+a:is(.directory-card,.hub-item,.hub-feature,.hub-quick-card,.level-card,.wide-collection,.up-subject-card,.up-unit-card,.up-exam-card,.up-note-row):focus-visible,.study-pager a:focus-visible{outline:3px solid #718e53;outline-offset:3px}
+.study-pager{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0;justify-content:space-between}.study-pager a{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:600px){.study-pager{display:grid;grid-template-columns:minmax(0,1fr)}.study-pager a{width:100%}}
+
+/* Fluid desktop canvas. Keep prose comfortably readable, not the whole workspace narrow. */
+@media screen and (min-width:901px){
+:root{--workspace-gutter:clamp(24px,2vw,40px)}
+.container,.header-inner,.footer-top,.footer-bottom,.hy-library-page .exam-directory{width:calc(100% - 2 * var(--workspace-gutter));max-width:none}
+.container.narrow{max-width:none!important}
+.paper-app,.gate-xl,.csir-pace,.biology-practice,.up-exam-card,.search-page{width:100%;max-width:none}
+.page-intro{max-width:none;padding-block:28px 30px}
+.page-intro .lede{max-width:75ch}
+.directory-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.directory-actions{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+}
+@media screen and (max-width:900px){
+.page-intro{padding-block:20px 26px}
+body:not(.note-page) .page-intro h1{font-size:clamp(27px,5.2vw,42px);overflow-wrap:anywhere}
+.breadcrumbs{flex-wrap:wrap;gap:5px;overflow-wrap:anywhere}
+}
+@media screen and (max-width:520px){
+.general-exams-page .ge-portal,.ka-editorial,.ka-editorial .ge-lesson,.ka-editorial .ge-study-section,.ka-editorial .ge-table,.ka-editorial .ka-chart,.ka-editorial .ka-row,.ka-editorial .ka-tiles,.ka-editorial .ka-letter,.ka-editorial .ka-pair,.ka-editorial .ka-duration{min-width:0;max-width:100%}
+.ka-editorial .ge-table{display:block;overflow-x:auto}
+.ka-editorial .ge-study-section h2,.ka-editorial .ge-toc a,.ka-editorial .ge-option,.ka-editorial .ge-lesson p{overflow-wrap:anywhere}
+.ka-editorial .ka-row{grid-template-columns:minmax(0,54px) minmax(0,1fr)}
+.ka-editorial .ka-row .ka-letter{min-width:0;overflow-wrap:anywhere}
+.ka-editorial .ka-row .ka-letter small{font-size:10px;overflow-wrap:anywhere}
+.ka-editorial .ka-duration>div{grid-template-columns:minmax(0,58px) minmax(0,1fr) minmax(0,68px)}
+.ka-editorial .ge-interact{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ka-editorial select,.ka-editorial input{min-width:0;max-width:100%}
+.ka-editorial .ka-language-control{max-width:calc(100% - 20px)}
+.study-pager a{min-width:0}
+}
+.preparation-banner{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:center;background:var(--surface,#fffefa);border:1px solid var(--line,#d6dfce);border-radius:22px;padding:clamp(18px,4vw,40px);margin:18px 0 30px;max-width:100%;min-width:0}
+.preparation-banner img{display:block;width:100%;height:auto;max-width:280px;margin-inline:auto}
+.preparation-banner h2{font:650 clamp(26px,3vw,40px)/1.2 var(--sans);color:var(--ink);margin:0 0 10px}
+.preparation-banner p{font-size:16px;line-height:1.6;color:var(--body);margin:0 0 16px}
+.preparation-banner .button{white-space:normal;max-width:100%}
+@media(max-width:640px){.preparation-banner{grid-template-columns:minmax(0,1fr);text-align:center;gap:12px}.preparation-banner img{max-width:210px}.preparation-banner h2{font-size:26px}}
+@media print{.preparation-banner{break-inside:avoid}.preparation-banner .button{display:none}}
+html[data-reading-motion=true] a::after{animation:none!important}
+
+.mobile-quick-nav{display:none}
+@media(max-width:680px){.mobile-quick-nav{display:flex;position:sticky;bottom:0;z-index:30;justify-content:space-around;align-items:center;padding:5px 8px max(5px,env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -3px 18px #163d3210}.mobile-quick-nav a{display:grid;place-items:center;gap:2px;font-size:11px;min-height:48px;min-width:48px}.mobile-quick-nav .icon{width:20px;height:20px}.general-exams-page:has(.ka-editorial) .mobile-quick-nav,.exam-directory-page:has([data-paper-exam]) .mobile-quick-nav,.exam-directory-page:has([data-csir-pace]) .mobile-quick-nav{display:none}.home-page .hub-home-intro{padding-block:22px}.home-page .hub-home-heading h1{font-size:clamp(31px,8vw,45px)}}
+.workspace-reader,.workspace-dashboard,.workspace-home{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-block:16px 24px;min-width:0}
+.workspace-reader{margin-inline:auto;width:calc(100% - 32px)}
+.workspace-reader progress{width:100%;height:8px;accent-color:#527a51;display:block;margin-top:12px}
+.workspace-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.workspace-actions button,.workspace-actions a,.workspace-actions label,.workspace-links a{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--surface);min-height:44px;color:var(--ink);font-size:14px;overflow-wrap:anywhere}
+.workspace-actions button[aria-pressed=true]{background:#d8e9cd;color:#163d32}
+.workspace-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:10px 0 18px}
+.workspace-dashboard h2,.workspace-home h2{font-size:21px;margin:8px 0}.workspace-actions input{max-width:100%}
+@media print{.workspace-reader,.mobile-quick-nav,.workspace-actions,.site-header,.site-footer{display:none!important}}
+
+/* Keep oversized Kannada tables scrollable inside their own wrappers. */
+@media(max-width:520px){.ka-editorial .ge-table{width:100%;contain:inline-size}.ka-editorial .ge-table table{min-width:0;width:100%;table-layout:fixed}.ka-editorial .ge-table :is(th,td){overflow-wrap:anywhere;word-break:normal;padding:8px 5px}.ka-editorial .ge-table th{font-size:12px}.ka-editorial .ge-table td{font-size:14px}.ka-editorial .ge-study-section{min-width:0}.workspace-actions>*{min-width:0;max-width:100%}}
+
+.workspace-prefs{margin-top:10px}.workspace-prefs summary{font-size:14px;cursor:pointer}.workspace-prefs:not([open]){display:none}.workspace-prefs .reading-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+
+/* 320px: allow long Kannada glyph groups to wrap inside diagram labels. */
+@media(max-width:520px){.ka-editorial .ka-equations{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ka-editorial .ka-equations>*{min-width:0;overflow-wrap:anywhere}.ka-editorial .ka-stat>*{min-width:0;max-width:100%;overflow-wrap:anywhere}.ka-editorial .ge-study-section h2>*{min-width:0;overflow-wrap:anywhere}.ka-editorial .ka-position-row span{min-width:0;padding:4px 0;font-size:clamp(18px,6vw,25px)!important}.ka-editorial .ka-row>strong,.ka-editorial .ka-duration small,.ka-editorial .ka-duration strong{min-width:0;overflow-wrap:anywhere}.ka-editorial .ge-option>span,.ka-editorial .ge-toc a>span{min-width:0;overflow-wrap:anywhere}.ka-editorial .ge-lesson :is(.ka-branches,.ka-subbranches,.ka-stat,.ka-chart,.ka-positions,.ka-pair,.ka-tree,.ka-equations){max-width:100%;min-width:0}.ka-editorial .ge-lesson [lang=kn]{overflow-wrap:anywhere}}
+
+/* Prevent long award records and other Kannada lesson tables from widening the page. */
+@media(max-width:680px){.ge-portal .ge-study,.ge-portal .ge-lesson,.ge-portal .ge-study-section{min-width:0;max-width:100%;overflow-wrap:anywhere}.ge-portal .ge-table{display:block;width:100%;max-width:100%;min-width:0;contain:inline-size;overflow-x:auto}.ge-portal .ge-table table{min-width:0;table-layout:fixed;width:100%}.ge-portal .ge-table :is(th,td){overflow-wrap:anywhere;word-break:normal;padding:8px 6px}.ge-portal .ge-lesson :is(figure,svg,.kg-visual,.kg-adjacent){max-width:100%;min-width:0}.ge-portal .kg-adjacent a{min-width:0;max-width:100%;overflow-wrap:anywhere}.ge-portal .ge-lesson :is(button,select,input,fieldset){min-width:0;max-width:100%}}

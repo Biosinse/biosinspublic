@@ -5,3 +5,5 @@ test('build publishes library indexes and reader preference assets',async()=>{fo
 
 test('library ranks title matches and searches Unicode text',()=>{const rows=[{title:'Biology',detail:'Cell membrane',keywords:''},{title:'Cell membrane',detail:'Biology',keywords:''},{title:'ವರ್ಣಮಾಲೆ',detail:'Kannada alphabet',keywords:''}];assert.equal(searchRows(rows,'cell membrane')[0].title,'Cell membrane');assert.equal(searchRows(rows,'ವರ್ಣಮಾಲೆ').length,1);assert.equal(searchRows(rows,'impossible topic').length,0);});
 test('homepage release feed and editorial record share the same real destinations',()=>{const pages=makePages();for(const r of releases){assert.ok(pages.some(p=>p.path===r.path),r.path);assert.ok(pages.find(p=>p.path==='/').content.includes('href="'+r.path+'"'));assert.ok(pages.find(p=>p.path==='/updates/').content.includes('href="'+r.path+'"'));}});
+
+test('library supports common exam abbreviations and Kannada script aliases',()=>{const rows=[{title:'Previous-year papers',detail:'CSIR archive'},{title:'ವರ್ಣಮಾಲೆ',detail:'ಕನ್ನಡ'}];assert.equal(searchRows(rows,'pyq').length,1);assert.equal(searchRows(rows,'Kannada alphabet').length,1);});

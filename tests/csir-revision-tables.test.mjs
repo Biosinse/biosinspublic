@@ -18,7 +18,7 @@ test('Quick Revision lists exactly the 14 units; the existing library remains ac
  assert.equal((html.match(/class="directory-card"/g)||[]).length,14);
  assert.doesNotMatch(html,/High-Yield Tables|Unit-wise revision/);
  assert.ok(!html.includes('href="'+tableLibraryRoot+'"'));
- for(let i=1;i<=14;i++)assert.ok(html.includes('href="'+root+'unit-'+pad(i)+'/quick-revision/"'));
+ for(let i=1;i<=14;i++)assert.ok(html.includes('href="'+tableUnitUrl(i-1)+'"'));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
  assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,130+Object.keys(unit09Previews).length+Object.values(unit09Detailed).flat().length+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
@@ -28,7 +28,7 @@ test('all unit, section, and subsection routes contain real native tables and va
  let tables=0,rows=0;
  revisionTables.forEach((sections,i)=>{
  const unit=tableUnitUrl(i);
- assert.ok(byPath.get(root+'unit-'+pad(i+1)+'/quick-revision/').content.includes(unit));
+ assert.equal(byPath.get(root+'unit-'+pad(i+1)+'/quick-revision/').content,byPath.get(unit).content);
  assert.ok(byPath.get(tableLibraryRoot).content.includes(unit));
  sections.forEach(([title,topics],j)=>{
  const section=unit+'section-'+pad(j+1)+'/';

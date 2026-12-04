@@ -57,7 +57,7 @@ test('every examination has its own valid SVG motif and every unit renders a top
    for(const u of paper.units){
     const symbol=unitSymbol(u,paper);
     assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
-    assert.match(pages.get(root+'previous-year-papers/').content,new RegExp('data-science-icon="'+symbol+'"'));
+    assert.match(pages.get(root+'previous-year-papers/'+(exam.slug==='csir-net'?'by-unit/':'')).content,new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'study/').content,new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'quick-revision/').content,new RegExp('data-science-icon="'+symbol+'"'));
    }

@@ -211,7 +211,7 @@ def run(browser, width, height):
             page.locator("[data-kg-finish]").click()
             expect(page).to_have_url(ORIGIN + ROOT)
             page.goto(ORIGIN + ROOT + slug + "/")
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (slug,width,page.evaluate("[...document.querySelectorAll('main *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1&&getComputedStyle(e).position!=='fixed').slice(0,15).map(e=>[e.tagName,e.className,e.outerHTML.slice(0,180)])"))
         select_mode(page, "[data-kg-mode=kn]", "kn")
     assert not errors, errors
     ctx.close()

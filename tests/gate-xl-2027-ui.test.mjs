@@ -39,7 +39,7 @@ test('official subjects, sources and study paths expose every section and a stab
   for(const [i,section] of subject.sections.entries()){
    const url=gateXLSectionUrl(subject,i), page=map.get(url);
    assert.ok(page.title===section.title);
-   assert.ok(dashboard.content.includes('href="'+url+'"'));
+   assert.ok(!dashboard.content.includes('href="'+url+'"'));
    assert.ok(study.content.includes('href="'+url+'"'));
    assert.ok(page.content.includes(subject.officialUrl));
    assert.ok(page.content.includes('href="'+root+'study/"'));
@@ -70,9 +70,9 @@ test('preserves legacy addresses without claiming they are numbered 2027 section
    for(const y of yearSlots)assert.ok(map.has(url+'previous-year-papers/'+y+'/'));
   }
  }
- assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/not yet available/);
+ assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/Something’s cooking!/);
  assert.doesNotMatch(map.get(gateXLRoot+'general-aptitude/practice/').content,/data-biology-practice/);
- assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Practice set not yet available/);
+ assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Something’s cooking!/);
 });
 
 test('keeps GATE BT and existing CSIR practice outside the GATE XL UI',()=>{
