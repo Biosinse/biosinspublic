@@ -31,7 +31,7 @@ if(root){
  }
  opener.onclick=()=>{if(!tree.length){status.textContent='Exam selector is unavailable. Use the examination directories above.';return;}stack=[];root.showModal();renderStep();};
  root.querySelector('[data-exam-select-close]').onclick=()=>root.close();
- root.addEventListener('close',()=>opener.focus());
+ root.addEventListener('close',()=>{if(location.hash==='#select-exam')history.replaceState(null,'',location.pathname+location.search+'#my-exams');opener.focus();});
  back.onclick=()=>{stack.pop();renderStep();};
  next.onclick=()=>{if(!choice)return;if(choice.children){stack.push(choice);renderStep();return;}
   if(!saved.includes(choice.id))saved.push(choice.id);
