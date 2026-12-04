@@ -5,6 +5,7 @@ import {directoryLanding,makeDirectoryPages} from './exam-directory.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
 import {makeGeneralStudyPages} from './general-study.mjs';
 import {addExamGuides} from './exam-guides.mjs';
+import {applySubjectStudio} from './subject-studio.mjs';
 import {premiumHome} from './home.mjs';
 import {libraryPage,updatesPage,contributePage} from './open-library.mjs';
 import {generalExamHub,generalHubPath} from './general-exam-hub.mjs';
@@ -121,6 +122,7 @@ for(const [slug,p] of Object.entries(info))add('/'+slug+'/',slug[0].toUpperCase(
 add('/404/','Page not found','This page could not be found.','',`<div class="container narrow">${pageIntro({eyebrow:'404 / A small detour',title:'Let’s find your<br><em>way back.</em>',description:'This page is not in the BioSins collection. Search for a topic or return to the homepage.',crumbs:[['Page not found']]})}${button('Search the collection','/search/','outline')}${button('Return home','/')}</div>`);
 applyQuickRevisionHubs(pages);
 addExamGuides(pages);
+applySubjectStudio(pages);
 const unlisted=new Set(['/search/','/saved/','/404/',
  ...levels.filter(l=>l.status!=='available').map(l=>'/academics/'+l.slug+'/'),
  ...exams.filter(e=>!e.active).map(e=>'/exams/'+e.slug+'/'),
