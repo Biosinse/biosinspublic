@@ -30,5 +30,21 @@ export const unit04B={
   takeaway:'Identify the binding partner, whether the cells roll or remain attached, and which compartment or cytoskeleton is linked. Distinguish cadherins, selectins and integrins by role rather than by name alone.',
   reading:[['Early experiments on calcium-dependent cell adhesion','https://pubmed.ncbi.nlm.nih.gov/264120/'],['Experimental distinction between selectin rolling and integrin adhesion','https://pubmed.ncbi.nlm.nih.gov/1710173/']],
   originalFigure:{src:'/assets/csir/unit04/original/cell-adhesion-families-biosins.webp',width:1536,height:1024,caption:'Three distinct adhesion situations: cadherins across neighboring membranes, selectin-mediated rolling and integrin-mediated firm attachment. Shapes represent classes of interactions, not atomic structures.'}
+ }],
+ B3:[{
+  title:'Gap junctions and plasmodesmata: direct communication between cells',
+  headers:['Feature','What it does','Exam distinction'],
+  rows:[
+   ['Gap-junction assembly','In vertebrates, six connexin subunits can form a connexon. Two connexons, one from each adjacent cell, dock to make a channel across both membranes.','One connexon is a hemichannel; a complete gap-junction channel is made from two opposed hemichannels.'],
+   ['Selective passage','Open gap junctions can pass certain ions and small molecules directly between the cytosols. Permeability depends on the channel and solute.','This does not imply unrestricted exchange of proteins or organelles, and it is not secretion into extracellular space.'],
+   ['Electrical coupling','Ion movement through gap junctions can allow adjacent cells to influence each other’s membrane voltage rapidly.','Unlike a chemical synapse, direct electrical coupling does not require transmitter release for that passage.'],
+   ['Channel regulation','Channel permeability can change with voltage, intracellular conditions and the connexins forming the channel.','Docked junctions need not be open all the time. Structure and channel state are different properties.'],
+   ['Plasmodesmata','Plant plasmodesmata are plasma-membrane-lined channels through cell walls. A central desmotubule is derived from the ER and leaves a route for exchange around it.','Plasmodesmata are not built from connexons. Compare architecture as well as shared function.'],
+   ['Symplastic regulation','Movement through plasmodesmata can be regulated, including by plant callose deposition near their openings.','A plant cell wall does not eliminate direct cytoplasmic exchange, and the connecting channel is not always equally permeable.'],
+   ['Not every junction is a channel','Tight junctions limit movement between cells; anchoring junctions mechanically connect cells or the matrix.','An adhesion junction or extracellular seal is not automatically an intercellular communication pore.']
+  ],
+  takeaway:'Animal gap junctions dock two hemichannels. Plant plasmodesmata cross a cell wall and include an ER-derived core. Both can provide direct but regulated connectivity.',
+  reading:[['Structure of the connexin-26 gap-junction channel','https://pubmed.ncbi.nlm.nih.gov/19340074/'],['Callose and symplastic traffic during plant root development','https://pubmed.ncbi.nlm.nih.gov/22172675/']],
+  originalFigure:{src:'/assets/csir/unit04/original/gap-junctions-plasmodesmata-biosins.webp',width:1536,height:1024,caption:'A docked pair of animal connexons and a plant plasmodesma with an ER-derived desmotubule. Structures are simplified; the central plant ER strand is not the same as the surrounding route for cytoplasmic passage.'}
  }]
 };
