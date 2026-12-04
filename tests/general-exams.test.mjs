@@ -1,3 +1,4 @@
+import {kannadaPracticeRecords} from '../data/kannada-practice-bank.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makeGeneralExamPages,generalCatalogueSection,focusWindow,focusExams,recruitmentGroups,recruitmentSubgroups,stateExamRequestEmail} from '../components/general-exams.mjs';
@@ -50,7 +51,7 @@ test('Kannada localisation has complete 22-section translations and expanded con
  assert.ok(expansions.every(([kn,en])=>kn.length>100&&en.length>100));
  const html=kannadaAlphabetBody();
  assert.match(html,/data-ka-mode="kn"/);assert.match(html,/data-ka-mode="bilingual"/);
- assert.equal((html.match(/id="ge-quiz"/g)||[]).length,1);
+ assert.doesNotMatch(html,/id="ge-quiz"/);assert.match(html,/data-kp-chapter-link href="\/subjects\/general-kannada\/practice\/\?topic=alphabet"/);
  assert.equal((html.match(/id="ge-kag-series"/g)||[]).length,1);
  assert.equal((html.match(/data-ge-check="/g)||[]).length,14);
  assert.match(html,/class="ka-kannada" lang="kn" hidden/);
@@ -75,7 +76,7 @@ test('Kannada grammar chapters retain complete lessons and original quizzes',()=
  for(const c of grammarChapters){
   assert.ok(c.quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why&&q.english));
   const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
-  assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,c.quiz.length);
+  assert.doesNotMatch(html,/data-kg-question/);assert.ok(html.includes('/subjects/general-kannada/practice/?topic='+c.slug));assert.equal(kannadaPracticeRecords.filter(q=>q.topic===c.slug).length,c.quiz.length);
   assert.match(html,/data-kg-mode="kn"/);assert.match(html,/data-kg-mode="bilingual"/);
   assert.equal((html.match(/data-kg-pair data-first=/g)||[]).length,c.slug==='tadbhava-tatsama'?24:0);
  }
@@ -87,7 +88,7 @@ test('numbered alphabet legends stay in native HTML and existing controls remain
  assert.match(html,/ka-legend-en/);
  assert.match(html,/ಮೂರು ಅಥವಾ ಹೆಚ್ಚು ಮಾತ್ರೆಗಳು/);
  assert.equal((html.match(/data-ge-art="/g)||[]).length,5);
- assert.equal((html.match(/data-ge-explanation="/g)||[]).length,30);
+ assert.doesNotMatch(html,/data-ge-explanation="/);assert.equal(kannadaPracticeRecords.filter(q=>q.topic==='alphabet').length,30);
 });
 test('grammar chapters reuse alphabet square tiles and preserve bilingual content',()=>{
  for(const c of grammarChapters){
@@ -158,10 +159,10 @@ test('noun lesson has 9 categories, 24 original questions, native tables and dyn
  assert.equal(c.sections.length,11);
  assert.equal(c.sections.flatMap(s=>s.checks).length,5);
  const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
- assert.match(html,/data-kg-progress max="24"/);
+ assert.match(html,/data-kp-chapter-link/);
  assert.match(html,/kg-compass/);
  assert.match(html,/ನಾಮಪ್ರಕೃತಿ/);
- assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,24);
+ assert.doesNotMatch(html,/data-kg-question/);assert.equal(kannadaPracticeRecords.filter(q=>q.topic==='nouns').length,24);
  assert.ok(c.refs.every(r=>r.url.startsWith('https://')));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,24);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
@@ -445,8 +446,8 @@ test('comprehension publishes four grouped original passages, valid reread links
  assert.ok(c.passages.every(p=>p.body.length>400&&p.english.length>150));
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
- assert.equal((html.match(/data-kg-passage id=/g)||[]).length,4);
- for(let i=1;i<=4;i++) assert.equal((html.match(new RegExp('data-kg-reread href="#kg-passage-'+i+'"','g'))||[]).length,7);
+ assert.doesNotMatch(html,/data-kg-passage id=|data-kg-reread/);
+ const passageRecords=kannadaPracticeRecords.filter(q=>q.topic==='comprehension');assert.equal(passageRecords.length,28);assert.equal(new Set(passageRecords.map(q=>q.passage.title)).size,4);for(const p of c.passages)assert.equal(passageRecords.filter(q=>q.passage.title===p.title&&q.passage.body===p.body).length,7);
  assert.match(html,/data-kg-visual="reading-evidence"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.ok(kannadaChapters.every(ch=>content('').includes('href="'+base+ch.slug+'/"')));
 });
