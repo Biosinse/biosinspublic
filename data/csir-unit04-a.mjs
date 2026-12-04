@@ -182,5 +182,21 @@ export const unit04A={
   takeaway:'Red/far-red points first to phytochrome. Blue light can point to cryptochrome or phototropin, so distinguish clock and seedling responses from directional growth.',
   reading:[['Classic reversible light response in lettuce germination','https://pmc.ncbi.nlm.nih.gov/articles/PMC1063632/'],['Early identification of a blue-light cryptochrome','https://pubmed.ncbi.nlm.nih.gov/8232555/'],['Early work on phototropin and phototropism','https://pubmed.ncbi.nlm.nih.gov/9405347/']],
   originalFigure:{src:'/assets/csir/unit04/original/plant-light-signaling-biosins.webp',width:1536,height:1024,caption:'Compare red/far-red interconversion of phytochrome, a blue-light cryptochrome response and blue-light phototropic bending. The plant drawings are illustrative and not species-specific.'}
+ }],
+ A12:[{
+  title:'Bacterial chemotaxis: a biased random walk',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['Chemotaxis','Chemotaxis is a bias in movement in response to chemical information, such as a gradient in a nutrient.','A directional bias is not simply a change in swimming speed.'],
+   ['Runs and tumbles','In the classic run-and-tumble model, a run displaces the cell and a tumble reorients it before a new run.','Tumbles do not generally point the next run exactly toward an attractant. The direction after a tumble can vary.'],
+   ['Temporal comparison','A swimming cell can respond to changes in the concentration it encounters over time. Comparing recent conditions helps it detect whether a run is favorable.','In this model the cell does not need to compare concentrations continuously at opposite ends of its body.'],
+   ['Bias in a favorable direction','If a run takes the cell into improving conditions, that run can be prolonged. Runs in other directions still occur.','Net progress can emerge from unequal run durations even though individual reorientation events are not targeted turns.'],
+   ['Adaptation','After a constant change in stimulus, sensory adaptation can bring the response closer to baseline while keeping the system sensitive to further changes.','Adaptation is not the same as the original concentration disappearing or the cell ceasing to move.'],
+   ['Sensory input and motor output','The sensing machinery controls information flow to the motility machinery. Swimming and sensory steering are experimentally distinguishable properties.','Motility can persist without a useful directional response. A nonmoving cell alone does not identify the defective step.'],
+   ['Do not generalize every trajectory','Run-and-tumble is one bacterial strategy. Other organisms can show different reorientation patterns.','Use the locomotion pattern stated in the question before applying the classic model.']
+  ],
+  takeaway:'Biased random walk: orientation remains variable, but runs in favorable conditions tend to last longer. Do not equate chemotaxis with perfect steering or mere speed.',
+  reading:[['Classic three-dimensional analysis of bacterial swimming paths','https://pubmed.ncbi.nlm.nih.gov/4563019/']],
+  originalFigure:{src:'/assets/csir/unit04/original/bacterial-chemotaxis-biosins.webp',width:1536,height:1024,caption:'Illustrative random and biased trajectories in a conceptual gradient. Reorientation can point in different directions; unequal run lengths can produce net movement.'}
  }]
 };
