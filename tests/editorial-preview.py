@@ -46,6 +46,6 @@ with sync_playwright() as p:
                     assert page.locator("body").evaluate("(e)=>e.classList.contains('dashboard-studio-page')")
                     assert page.locator("[data-dashboard-mode]").count()>=4
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),path
-                page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label=="01-home")
+                page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label in {"01-home","02-biology","03-exam-categories","04-general-exams"})
             ctx.close()
     browser.close()
