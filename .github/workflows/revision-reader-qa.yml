@@ -24,6 +24,8 @@ on:
       - 'components/csir-pyp-practice.mjs'
       - 'tests/csir-pyp-practice-browser.py'
       - 'components/ui.mjs'
+      - 'components/card-visuals.mjs'
+      - 'components/scientific-icons.mjs'
       - 'components/general-exams.mjs'
       - 'components/general-exam-hub.mjs'
       - 'components/gate-xl-2027.mjs'

@@ -30,6 +30,9 @@ def run(browser, width):
     page.locator('a[href="/exams/"].biology-pathway-card').click()
     check(page, "/exams/")
     expect(page.locator("main a.directory-card")).to_have_count(5)
+    expect(page.locator("main a.directory-card > .card-illustration")).to_have_count(5)
+    expect(page.locator("main a.directory-card > .text-link")).to_have_count(0)
+    assert page.locator("main a.directory-card").evaluate_all("cards=>cards.every(c=>{const art=c.querySelector(\x27.card-illustration\x27).getBoundingClientRect(),h=c.querySelector(\x27h3\x27).getBoundingClientRect();return art.bottom<=h.top+2||art.top>=h.bottom;})"), "Illustration overlaps card heading"
     expect(page.locator(".theme-floater")).to_be_visible()
     page.locator(".theme-floater [data-theme-choice=dark]").click()
     expect(page.locator(".theme-floater [data-theme-choice=dark]")).to_have_attribute("aria-pressed","true")
@@ -50,6 +53,8 @@ def run(browser, width):
     expect(page.locator(".workspace-favourite")).to_have_attribute("aria-pressed","true")
     page.get_by_role("button",name="List view",exact=True).click()
     expect(page.locator(".directory-actions")).to_have_attribute("data-view","list")
+    check(page, CSIR)
+    expect(page.locator(".directory-actions .card-illustration")).to_have_count(4)
     page.get_by_role("button",name="Card view",exact=True).click()
     page.locator('main a[href="'+CSIR+'quick-revision/"]').click()
     check(page, CSIR+"quick-revision/")
@@ -76,6 +81,9 @@ def run(browser, width):
     page.goto(ORIGIN+KANNADA)
     chapters = page.locator('main a.directory-card:not([href="'+KANNADA+'quick-revision/"])')
     expect(chapters).to_have_count(26)
+    expect(chapters.locator(".card-illustration")).to_have_count(26)
+    assert not page.locator("main").get_by_text("Content status",exact=True).count()
+    assert not page.locator("main").get_by_text("Study · Available",exact=True).count()
     assert chapters.first.evaluate("(e)=>getComputedStyle(e,'::after').animationName") == "none"
     chapters.first.click(position={"x":12,"y":12})
     check(page, KANNADA+"alphabet/")

@@ -9,6 +9,7 @@ export function decorateCards(html){
   const href=attrs.match(/\bhref="([^"]+)"/)?.[1]||'';
   const title=(body.match(/<h[2-4]\b[^>]*>([\s\S]*?)<\/h[2-4]>/i)?.[1]||href).replace(/<[^>]+>/g,' ').trim();
   const symbol=body.match(/data-science-icon="([^"]+)"/)?.[1]||cardSymbol(title,href);
+  if(names.includes('directory-card')&&body.startsWith('<svg')&&body.includes('class="icon ge-mark"'))body=body.replace(/^<svg\b[^>]*>[\s\S]*?<\/svg>/,scientificIcon(symbol));
   body=body.replace(new RegExp('<span class="(?:'+footerClasses+')"[^>]*>[\\s\\S]*?<\\/span>','gi'),'');
   // Remove standalone trailing arrows in compact release cards, not icons inside study content.
   if(names.includes('hub-quick-card'))body=body.replace(/<svg\b[^>]*class="icon [^"]*"[^>]*><path d="M5 12h14m-6-6 6 6-6 6"\/><\/svg>\s*$/,'');
