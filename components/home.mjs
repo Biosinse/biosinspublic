@@ -1,6 +1,6 @@
 import {objectScene,heroArt} from './editorial-art.mjs';
-import {universalForm,libraryStats,releaseCards,community} from './open-library.mjs';
-import {icon,button} from './ui.mjs';
+import {universalForm,libraryStats,community} from './open-library.mjs';
+import {button} from './ui.mjs';
 import {examSelectionHome} from './exam-selection.mjs';
 import {generalHubPath} from './general-exam-hub.mjs';
 
@@ -15,6 +15,6 @@ export function premiumHome(searchBox){
  <a class="hub-feature hub-science" href="/biology/" aria-labelledby="home-biology-title"><div class="hub-feature-top"><span class="hub-feature-label">Science &amp; discovery</span></div><div class="hub-feature-copy"><h3 id="home-biology-title">Biology &amp;<br>Life Sciences</h3></div><div class="hub-feature-art">${biologyArt}</div><p class="hub-card-exams">${scienceExams.join(' · ')}</p></a>
  <a class="hub-feature hub-general" href="${generalHubPath}" aria-labelledby="home-general-title"><div class="hub-feature-top"><span class="hub-feature-label">Careers &amp; opportunities</span></div><div class="hub-feature-copy"><h3 id="home-general-title">General<br>Competitive Exams</h3></div><div class="hub-feature-art">${generalArt}</div><p class="hub-card-exams">${generalExams.join(' · ')}</p></a>
  </div></section>${examSelectionHome()}${libraryStats()}
- <section class="container hub-section home-shared-subjects" aria-labelledby="shared-subjects-title"><p class="eyebrow">SHARED LEARNING</p><h2 id="shared-subjects-title">Aptitude &amp; Exam Support</h2><div class="hub-quick-grid"><a class="hub-item" href="/subjects/general-kannada/">${icon("book")}<h3>General Kannada</h3><p>ಸಾಮಾನ್ಯ ಕನ್ನಡ · Notes and reference banks</p></a>${releaseCards({englishOnly:true})}<a class="hub-item" href="/subjects/state-gk/">${icon("globe")}<h3>State &amp; UT GK</h3><p>All 36 regions · Andhra Pradesh reference</p></a><a class="hub-item" href="/exams/general/study/">${icon("branch")}<h3>General Study</h3><p>All shared study subjects</p></a></div></section>${community()}
+ ${community()}
  <section class="hub-home-footer"><div class="container"><div><p class="eyebrow">OUR COMMITMENT</p><h2>Help keep education free.</h2><p>Learn without paying. If you are able and wish to give back, your voluntary <a href="/support/">support</a> can help us bring more resources to more learners.</p></div>${button('About BioSins','/about/','outline')}</div></section>`;
 }
