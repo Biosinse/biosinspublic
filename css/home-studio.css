@@ -101,3 +101,10 @@ html[data-reading-dark=true] .home-page .studio-portals .hub-general{background:
 @media(max-width:580px){
  .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){min-height:0;margin-inline:-12px}
 }
+
+/* Approved artwork 02 — full bleed, no separate image boundary. */
+.home-page .studio-portals .hub-science:has(.studio-biology-artwork){background:#092f20}
+.home-page .studio-portals .hub-science:has(.studio-biology-artwork)::before{display:none}
+.home-page .studio-portals .hub-science:has(.studio-biology-artwork) .hub-feature-art{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+.home-page .studio-portals .hub-science .studio-biology-artwork{display:block;width:100%;height:100%;object-fit:cover;object-position:70% center}
+.home-page .studio-portals .hub-science:has(.studio-biology-artwork)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(4,31,20,.66),rgba(4,31,20,.34) 45%,transparent 68%)}
