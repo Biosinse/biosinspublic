@@ -1,3 +1,4 @@
+import {unit09Sections,unit09Previews,unit09Detailed} from '../data/csir-unit09-detailed.mjs';
 import {unit04Sections,unit04Previews,unit04Detailed} from '../data/csir-unit04-detailed.mjs';
 import {unit03Detailed} from '../data/csir-unit03-detailed.mjs';
 import test from 'node:test';
@@ -15,7 +16,7 @@ test('revision library is scoped to CSIR and linked from Quick Revision',()=>{
  assert.ok(byPath.get(root+'quick-revision/').content.includes(tableLibraryRoot));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
- assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,123+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
+ assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,130+Object.keys(unit09Previews).length+Object.values(unit09Detailed).flat().length+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
  assert.equal(byPath.size,pages.length);
 });
 test('all unit, section, and subsection routes contain real native tables and valid links',()=>{
@@ -476,4 +477,32 @@ test('Unit 04 opens 50 focused study pages with honest table status',()=>{
   });
  }
  assert.equal(seen.size,50);
+});
+
+test('Unit 09 has seven syllabus sections and navigable study pages with distinct learning goals',()=>{
+ const unit=tableUnitUrl(8);
+ assert.deepEqual(unit09Sections.map(([letter])=>letter),['A','B','C','D','E','F','G']);
+ assert.equal(Object.keys(unit09Previews).length,48);
+ assert.equal(new Set(Object.values(unit09Previews)).size,48);
+ const keys=Object.keys(unit09Previews);
+ const url=key=>unit+'section-'+key[0].toLowerCase()+'/subsection-'+key.toLowerCase()+'/';
+ const figures=new Set();
+ for(const [key,i] of keys.map((value,index)=>[value,index])){
+  const route=url(key), html=byPath.get(route).content;
+  assert.ok(byPath.get(unit+'section-'+key[0].toLowerCase()+'/').content.includes(route));
+  assert.match(html,/Study focus/);
+  if(i>0)assert.ok(html.includes(url(keys[i-1])));
+  if(i+1<keys.length)assert.ok(html.includes(url(keys[i+1])));
+  for(const [j,t] of (unit09Detailed[key]||[]).entries()){
+   const target=route+'table-'+pad(j+1)+'/';
+   assert.ok(html.includes(target));
+   const table=byPath.get(target).content;
+   assert.match(table,/<table class="hy-table">/);
+   assert.match(table,/Tap to enlarge/);
+   assert.ok(table.includes(t.originalFigure.src));
+   assert.ok(t.rows.length>=4&&t.rows.every(r=>r.length===t.headers.length&&r.every(c=>c.trim())));
+   assert.ok(!figures.has(t.originalFigure.src));
+   figures.add(t.originalFigure.src);
+  }
+ }
 });

@@ -8,7 +8,7 @@ const safeLink=(s)=>typeof s==='string'&&/^https:\/\//.test(s);
 const syllabus='https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20260121115025355Merged_Syllabus_CSIR-DBT_21Jan2026.pdf';
 export const detailedCount=content=>Object.values(content).reduce((n,v)=>n+v.length,0);
 function originalFigure({src,caption,width,height},code){
- if(!/^\/assets\/csir\/unit(03|04)\/original\/[a-z0-9-]+\.webp$/.test(src)||!src.startsWith('/assets/csir/unit'+code+'/')||!caption||!Number.isInteger(width)||!Number.isInteger(height))throw Error('Invalid original figure for Unit '+code);
+ if(!/^\/assets\/csir\/unit(03|04|09)\/original\/[a-z0-9-]+\.webp$/.test(src)||!src.startsWith('/assets/csir/unit'+code+'/')||!caption||!Number.isInteger(width)||!Number.isInteger(height))throw Error('Invalid original figure for Unit '+code);
  return '<figure class="hy-science-figure hy-original-figure hy-blended-plate"><a class="hy-figure-media hy-enlarge-figure" href="'+escape(src)+'" target="_blank" rel="noopener" aria-label="Enlarge diagram (opens in a new tab)"><img src="'+escape(src)+'" alt="'+escape(caption)+'" width="'+width+'" height="'+height+'" loading="lazy" decoding="async"><span class="hy-enlarge-label" aria-hidden="true">Tap to enlarge <span aria-hidden="true">↗︎</span></span></a><figcaption><p>'+escape(caption)+'</p></figcaption></figure>';
 }
 export function detailedUnit({
