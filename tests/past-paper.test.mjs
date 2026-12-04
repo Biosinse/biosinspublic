@@ -24,7 +24,7 @@ test('native year card and paper views are available, with no PDF embedding or p
  const map=new Map(makePages().map(x=>[x.path,x]));
  const year=map.get(base),reader=map.get(base+'view/'),mock=map.get(base+'attend/');
  assert.match(year.content,/Attend Mock/);assert.match(year.content,/View Paper/);
- assert.match(map.get(base.replace('2026/','')).content,/Original paper available/);
+ assert.match(map.get(base.replace('2026/','by-year/')).content,/Original paper available/);
  assert.equal((reader.content.match(/data-question-number="/g)||[]).length,145);
  assert.equal((reader.content.match(/<img /g)||[]).length,14);
  assert.equal((reader.content.match(/class="paper-stem"/g)||[]).length,145);
