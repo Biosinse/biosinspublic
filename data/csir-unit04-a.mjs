@@ -100,5 +100,21 @@ export const unit04A={
   takeaway:'Adaptor → exchange factor → small GTPase → kinase relay. Only after Ras–GTP engages the cascade do the Raf, MEK and ERK steps follow.',
   reading:[['The Grb2–SOS connection to a receptor tyrosine kinase','https://pubmed.ncbi.nlm.nih.gov/8479540/'],['Early evidence for a Ras–Raf kinase relay','https://pubmed.ncbi.nlm.nih.gov/8503013/']],
   originalFigure:{src:'/assets/csir/unit04/original/rtk-ras-mapk-biosins.webp',width:1536,height:1024,caption:'A representative growth-factor receptor connects through Grb2 and SOS to the Ras switch, followed by a Raf–MEK–ERK kinase relay. Molecules are schematic and not to scale.'}
+ }],
+ A7:[{
+  title:'JAK–STAT signaling: a receptor-associated route to transcription',
+  headers:['Step or feature','Core event','Exam distinction'],
+  rows:[
+   ['Receptor organization','Many cytokine receptors do not have an intrinsic kinase domain. JAK tyrosine kinases associate with their cytoplasmic regions.','The receptor recognizes the extracellular signal; the associated JAK catalyzes phosphorylation. Do not classify the receptor itself as an RTK just because it becomes phosphorylated.'],
+   ['Receptor rearrangement','Ligand binding brings suitable receptor chains or associated JAKs into a productive arrangement. Their kinase activity increases.','Rearrangement can activate a pre-existing receptor complex. Dimer formation from separate chains is not a universal requirement.'],
+   ['Docking sites','Active JAKs phosphorylate tyrosines on receptor tails. In the classic model, STATs dock through SH2 domains that recognize particular phosphorylated regions.','A docking phosphotyrosine and an activating phosphate on STAT are different modifications on different proteins.'],
+   ['STAT activation','Receptor-associated JAKs can phosphorylate recruited STATs. Activated STATs form dimers or larger complexes depending on the pathway.','STAT is a transcription factor, not the upstream kinase. Identical STAT dimers are only one possible assembly.'],
+   ['Nuclear response','Activated STAT complexes accumulate in the nucleus and influence transcription at responsive DNA regions.','The membrane receptor need not move into the nucleus. The information carrier in the classic model is the STAT complex.'],
+   ['Feedback and reversal','SOCS proteins can restrain signaling in several JAK–STAT pathways. Phosphatases and changes in receptor availability also affect the signal.','Negative feedback can arise from genes induced by the pathway. Dephosphorylation is not the same as removal of the original ligand.'],
+   ['Compare with Ras–MAPK','JAK–STAT can directly activate a transcription factor by tyrosine phosphorylation; Ras–MAPK includes a small GTPase and a multi-kinase relay.','Pathways are not isolated in every cell. Distinguish characteristic events rather than assuming only one route runs.']
+  ],
+  takeaway:'JAK is the associated kinase; STAT is the phosphorylated transcription factor. Keep receptor docking, STAT phosphorylation and nuclear transcription as three separate steps.',
+  reading:[['Experimental link between JAK/STAT phosphorylation and nuclear signaling','https://pubmed.ncbi.nlm.nih.gov/7504784/']],
+  originalFigure:{src:'/assets/csir/unit04/original/jak-stat-signaling-biosins.webp',width:1536,height:1024,caption:'Classical route from a receptor-associated JAK to a phosphorylated STAT complex and nuclear DNA. The depiction is schematic and does not imply that all activated STAT complexes are identical dimers.'}
  }]
 };
