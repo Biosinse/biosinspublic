@@ -15,5 +15,22 @@ export const unit03B={
   takeaway:'Identify the RNA class to choose the polymerase, then orient the template antiparallel to the RNA. Do not confuse transcript processing with transcription itself.',
   reading:[['Primary identification of multiple eukaryotic RNA polymerases','https://www.nature.com/articles/224234a0'],['Primary structure: Pol II elongation complex','https://pubmed.ncbi.nlm.nih.gov/11313499/']],
   originalFigure:{src:'/assets/csir/unit03/original/transcription-bubble-biosins.webp',width:1536,height:1024,caption:'One DNA strand serves as the template while the other passes through the locally open bubble. The single nascent RNA briefly pairs with the template before exiting the polymerase. The cutaway is schematic and not to scale.'}
+ }],
+ B2:[{
+  title:'Transcription initiation: promoters, enhancers and regulatory proteins',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['Core promoter','The core promoter is a region where basal machinery assembles around the site at which transcription starts.','A promoter is DNA, not a protein. It need not be entirely upstream of the first transcribed nucleotide.'],
+   ['Transcription start site','The start site marks the first nucleotide copied into RNA for that transcript.','It is not the first translated nucleotide, and need not coincide with a start codon.'],
+   ['General transcription factors','General factors help position Pol II, open promoter DNA and establish an initiation complex.','An activator can influence the complex, but does not replace the basal transcription machinery.'],
+   ['Activator','An activator is a protein whose action can increase transcription from a gene in a particular cellular context.','A regulatory effect can occur through recruitment or a change in chromatin accessibility; binding alone does not quantify expression.'],
+   ['Enhancer','An enhancer is a cis-regulatory DNA region that can influence transcription from a promoter on the same DNA molecule.','Enhancer and promoter are not identical. A genomic region can be linearly distant yet contact a promoter in three-dimensional chromatin.'],
+   ['Repressor','A repressor is a protein that can reduce transcription by interfering with activation or recruiting factors that restrict access, depending on the context.','Repression does not necessarily remove the promoter or change the DNA sequence.'],
+   ['Cis and trans','A cis-regulatory element is a site on DNA; a trans-acting factor is a diffusible product such as a regulatory protein.','The enhancer is cis; the activator that binds it acts in trans.'],
+   ['Recruitment versus elongation','A polymerase can associate with the promoter without immediately producing a complete RNA. Productive elongation is a later step.','Polymerase occupancy alone does not prove the whole transcript is being made.']
+  ],
+  takeaway:'Identify which terms name DNA locations and which name proteins. Promoter and enhancer are DNA; polymerase, basal factors and activators are proteins.',
+  reading:[['Primary structural study: human Pol II initiation','https://www.nature.com/articles/nature17970']],
+  originalFigure:{src:'/assets/csir/unit03/original/transcription-regulatory-landmarks-biosins.webp',width:1536,height:1024,caption:'The simplified model places an activator on an enhancer and basal factors with Pol II near a promoter on the same DNA. Positions and distances are schematic and do not show a complete molecular complex.'}
  }]
 };
