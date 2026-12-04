@@ -1,4 +1,5 @@
 import {contactEmail,emailLink} from './contact.mjs';
+import {objectScene} from './editorial-art.mjs';
 import {decorateCards} from './card-visuals.mjs';
 export const escape = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function icon(name='arrow', cls='') {
@@ -29,7 +30,7 @@ export function logo(){return `<a class="brand" href="/" aria-label="BioSins hom
 export function breadcrumbs(items){return `<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a>${items.map(([text,url])=>`<span aria-hidden="true">/</span>${url?`<a href="${url}">${escape(text)}</a>`:`<span aria-current="page">${escape(text)}</span>`}`).join('')}</nav>`;}
 export function button(label,href,kind='primary',extra=''){return `<a class="button button-${kind}" href="${href}" ${extra}>${label}${icon('arrow')}</a>`;}
 export function tag(text,kind=''){return `<span class="tag ${kind}">${escape(text)}</span>`;}
-export function preparationBanner(href='/library/',label='Explore available topics'){return `<section class="preparation-banner" aria-label="Something's cooking"><img src="/assets/something-cooking.svg" alt="A cheerful chef stirring books and study notes in a cooking pot" width="360" height="260" loading="lazy"><div><h2>Something’s cooking!</h2><p>We’re preparing this page carefully.<br>Stay tuned!</p>${button(escape(label),escape(href),'outline')}</div></section>`;}
+export function preparationBanner(href='/library/',label='Explore available topics'){return `<section class="preparation-banner" aria-label="Something's cooking"><span class="editorial-preparation-art" aria-hidden="true">${objectScene('study')}</span><div><h2>Something’s cooking!</h2><p>We’re preparing this page carefully.<br>Stay tuned!</p>${button(escape(label),escape(href),'outline')}</div></section>`;}
 export function pageIntro({eyebrow,title,description,crumbs=[],extra=''}){return `${breadcrumbs(crumbs)}<header class="page-intro"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1><p class="lede">${description}</p>${extra}</header>`;}
 export function articleCard(item,featured=false){return `<a class="article-card ${featured?'featured':''}" href="${item.url}"><div class="card-art art-${item.mode}">${icon(item.mode==='academics'?'cell':item.mode==='exams'?'flask':'compass')}<span>${item.type}</span></div><div class="article-card-body"><p class="eyebrow">${item.scopeLabel}</p><h3>${escape(item.title)}</h3><p>${escape(item.subtitle)}</p></div></a>`;}
 export function shell({title,description,content,pillar='',bodyClass='',path='/',origin='',indexable=true,styles=[],scripts=[],colorScheme='light'}){
