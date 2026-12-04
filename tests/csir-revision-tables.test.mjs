@@ -352,7 +352,7 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.doesNotMatch(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.ok(!byPath.has(unit+'section-d/subsection-d1/'));
+ assert.ok(!byPath.has(unit+'section-d/subsection-d2/'));
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -427,5 +427,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const proteinDegradation=byPath.get(unit+'section-c/subsection-c7/table-01/').content;
  assert.match(proteinDegradation,/protein-degradation-biosins[.]webp/);
  assert.match(proteinDegradation,/Protein degradation/);
+ const phageStates=byPath.get(unit+'section-d/subsection-d1/table-01/').content;
+ assert.match(phageStates,/phage-expression-states-biosins[.]webp/);
+ assert.match(phageStates,/Gene expression in viruses and phages/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
