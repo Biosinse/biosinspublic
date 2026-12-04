@@ -46,5 +46,21 @@ export const unit04B={
   takeaway:'Animal gap junctions dock two hemichannels. Plant plasmodesmata cross a cell wall and include an ER-derived core. Both can provide direct but regulated connectivity.',
   reading:[['Structure of the connexin-26 gap-junction channel','https://pubmed.ncbi.nlm.nih.gov/19340074/'],['Callose and symplastic traffic during plant root development','https://pubmed.ncbi.nlm.nih.gov/22172675/']],
   originalFigure:{src:'/assets/csir/unit04/original/gap-junctions-plasmodesmata-biosins.webp',width:1536,height:1024,caption:'A docked pair of animal connexons and a plant plasmodesma with an ER-derived desmotubule. Structures are simplified; the central plant ER strand is not the same as the surrounding route for cytoplasmic passage.'}
+ }],
+ B4:[{
+  title:'Extracellular matrix: fibers, hydrated gels and basement membranes',
+  headers:['Component or structure','Main role','Exam distinction'],
+  rows:[
+   ['Fibrillar collagens','Type I collagen and other fibrillar collagens form fibers that resist tensile loading in many tissues.','Not all collagen forms the same structures. Type IV collagen makes networks rather than the typical long type I fibrils.'],
+   ['Elastic fibers','Elastin contributes to stretch and recoil, with other components helping organize elastic fibers.','Elastic recoil is not the same as collagen’s resistance to tensile stress. Many tissues use both fiber systems.'],
+   ['Proteoglycans and GAGs','Proteoglycans carry negatively charged glycosaminoglycan chains, which help retain water and can support resistance to compression.','Hyaluronan is a GAG but is not a standard covalently attached GAG chain on a proteoglycan core protein.'],
+   ['Fibronectin','Fibronectin is an adhesive matrix glycoprotein that can connect particular matrix components with cell-surface integrins.','Fibronectin is in the extracellular matrix. Integrins are membrane receptors; they are not interchangeable.'],
+   ['Laminin','Laminins are major basement-membrane glycoproteins. They help organize cell attachment and matrix assembly.','Laminin and fibronectin are distinct adhesive proteins. Basement membrane is a specialized matrix, not a cell membrane.'],
+   ['Basement-membrane networks','Laminin and type IV collagen form associated networks in many basement membranes, together with other components such as proteoglycans.','A basement membrane has a specific molecular organization and does not simply equal dense fibrillar collagen.'],
+   ['Matrix feedback','Matrix composition and mechanical properties can affect cell polarity, migration and signaling as well as physical support.','The extracellular matrix is not inert. An adhesion-dependent change can affect intracellular signaling.']
+  ],
+  takeaway:'Match each material to its job: tensile fibers, elastic recoil, hydrated gel, adhesive connectors and basement-membrane networks.',
+  reading:[['Early identification of laminin in basement membranes','https://pubmed.ncbi.nlm.nih.gov/114518/'],['Early mapping of fibronectin’s collagen interaction','https://pubmed.ncbi.nlm.nih.gov/286301/']],
+  originalFigure:{src:'/assets/csir/unit04/original/extracellular-matrix-biosins.webp',width:1536,height:1024,caption:'Schematic fibrous and gel-like elements of an interstitial matrix, alongside a specialized basement membrane. Molecular forms and spaces are not to scale.'}
  }]
 };
