@@ -515,3 +515,16 @@ test('Unit 09 has seven syllabus sections and navigable study pages with distinc
   }
  }
 });
+
+test('replication comparisons have explicit aligned columns and no exam-distinction heading',()=>{
+ const root=tableUnitUrl(2)+'section-a/subsection-a2/';
+ const bacterial=byPath.get(root+'table-02/').content;
+ const polymerases=byPath.get(root+'table-03/').content;
+ assert.match(bacterial,/Typical eukaryotic nuclear replication/);
+ assert.match(bacterial,/DnaB/);assert.match(bacterial,/CMG/);
+ assert.equal(unit03Detailed.A2[1].rows.length,9);
+ assert.equal(unit03Detailed.A2[2].rows.length,11);
+ assert.match(polymerases,/Principal function/);
+ assert.match(polymerases,/proofreading/);
+ for(const p of pages.filter(p=>p.path.startsWith(tableLibraryRoot)))assert.doesNotMatch(p.content,/<th scope="col">Exam distinction<\/th>/i,p.path);
+});
