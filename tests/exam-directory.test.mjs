@@ -57,7 +57,7 @@ test('KSET is a separate teaching eligibility pathway from KCET',()=>{
  const kcet=examDirectory.find(e=>e.slug==='kcet'),kset=examDirectory.find(e=>e.slug==='kset');
  assert.equal(kcet.group,'ug');assert.equal(kset.group,'teaching');
  assert.equal(kset.papers.find(p=>p.slug==='life-sciences').units.length,13);
- assert.match(byPath.get('/exams/kset/').content,/Paper II · 28/);
+ assert.match(byPath.get('/exams/kset/paper-ii/').content,/Paper II · 28/);
  assert.match(byPath.get('/exams/kcet/').content,/Biology/);
 });
 
