@@ -94,5 +94,22 @@ export const unit04B={
   takeaway:'Chemical: calcium entry, vesicle fusion, transmitter, receptor. Electrical: ion current through a channel already connecting two cells.',
   reading:[['Classical quantal analysis at the motor end plate','https://pubmed.ncbi.nlm.nih.gov/13175199/'],['Classical work on an electrical synapse','https://pubmed.ncbi.nlm.nih.gov/13642302/']],
   originalFigure:{src:'/assets/csir/unit04/original/chemical-electrical-synapses-biosins.webp',width:1536,height:1024,caption:'Chemical transmission uses vesicle release into a cleft; electrical transmission uses channels joining adjacent cytosols. The drawings are schematic and the cleft widths are not to scale.'}
+ }],
+ B7:[{
+  title:'Neurotransmitter receptors and clearance: how synaptic signals end',
+  headers:['Concept','Action at or near the synapse','Exam distinction'],
+  rows:[
+   ['Ionotropic receptors','A neurotransmitter binds a receptor that itself forms an ion channel. The resulting current can change membrane voltage rapidly.','A rapid effect is consistent with a direct channel. The sign depends on the ions and driving forces, not simply on speed.'],
+   ['Metabotropic receptors','A neurotransmitter can act through an intracellular relay, commonly via a GPCR. The relay can change ion-channel activity or other cell functions.','A metabotropic receptor can still change membrane voltage; it does not do so by being the pore itself.'],
+   ['One transmitter, different receptors','Acetylcholine can activate ionotropic nicotinic receptors or metabotropic muscarinic receptors, depending on the target cell.','The transmitter name alone does not determine the receptor family or physiological response.'],
+   ['Reuptake','Transporters remove some transmitter into presynaptic cells, neighboring glia or other cells. Transmitter can then be recycled or metabolized.','A transporter clears the ligand. It is not the postsynaptic receptor that detects it.'],
+   ['Enzymatic breakdown','Acetylcholinesterase hydrolyzes acetylcholine in the extracellular space. In the motor end-plate example, choline can be taken back up.','Uptake of a breakdown product differs from reuptake of intact acetylcholine.'],
+   ['Diffusion away','Free transmitter can disperse from the cleft, lowering local occupancy of receptors.','Signal termination does not always involve an enzyme acting on every released molecule.'],
+   ['Presynaptic feedback','Receptors on a release terminal can respond to a released transmitter and change subsequent release.','An autoreceptor changes future release; a transporter removes transmitter already present.'],
+   ['Combine the possibilities','Real synapses often use more than one clearance route, and receptor desensitization can also reduce a response during continued exposure.','A decaying postsynaptic response does not prove that all transmitter was removed.']
+  ],
+  takeaway:'Keep three jobs separate: detect the transmitter, clear it, and control the next release. Receptors, transporters and degradative enzymes do not do the same work.',
+  reading:[['Nicotinic transmitter receptor as an example of an ion channel','https://pubmed.ncbi.nlm.nih.gov/15701510/'],['Molecular characterization of a transmitter uptake transporter','https://pubmed.ncbi.nlm.nih.gov/2008212/']],
+  originalFigure:{src:'/assets/csir/unit04/original/neurotransmitter-receptors-clearance-biosins.webp',width:1536,height:1024,caption:'A representative cleft distinguishes receptor binding, uptake into a cell and enzymatic breakdown. The three processes shown are comparison examples and do not imply that every neurotransmitter follows all of them.'}
  }]
 };
