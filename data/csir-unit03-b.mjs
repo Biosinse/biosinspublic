@@ -81,5 +81,22 @@ export const unit03B={
   takeaway:'Splicing changes which RNA segments are joined; editing changes a feature within the RNA. Neither changes the source DNA in these examples.',
   reading:[['Primary structure: catalytic spliceosome and intron lariat','https://pubmed.ncbi.nlm.nih.gov/26292705/'],['Primary example: natural RNA editing in brain transcripts','https://pubmed.ncbi.nlm.nih.gov/1717158/']],
   originalFigure:{src:'/assets/csir/unit03/original/rna-splicing-and-editing-biosins.webp',width:1536,height:1024,caption:'Splicing removes gray introns and joins the colored exons in the same order. The separate editing example changes a single represented position without changing ribbon length. Shapes denote schematic segments and bases, not real sequences.'}
+ }],
+ B6:[{
+  title:'RNA classes and transport: messages, adaptors and ribosomes',
+  headers:['RNA or process','Core explanation','Exam distinction'],
+  rows:[
+   ['mRNA','Messenger RNA carries a coding region and can contain untranslated regions that affect its behavior.','Coding information is not the whole molecule. The cap, UTRs and a conventional tail are separate features.'],
+   ['tRNA','Transfer RNA pairs its anticodon with an mRNA codon and carries an amino acid at a different end when charged.','The anticodon does not attach the amino acid. A cloverleaf is a secondary-structure diagram; folded tRNA is roughly L-shaped.'],
+   ['rRNA','Ribosomal RNA forms much of the ribosomal core. In the large subunit, rRNA forms the catalytic center for peptide bond formation.','A ribosome is not made solely of protein, and its catalytic core is distinct from the incoming mRNA template.'],
+   ['snRNA','Small nuclear RNAs are components of complexes that recognize sites and carry out major steps in pre-mRNA splicing.','Their name and usual location are distinct from small nucleolar RNAs.'],
+   ['snoRNA','Many small nucleolar RNAs guide steps in rRNA processing or modification.','Guiding modification does not mean they become the bulk structural rRNA of the ribosome.'],
+   ['mRNA export','Many mature eukaryotic messages leave the nucleus through nuclear pores in complexes with proteins.','RNA is not simply diffusing through the lipid bilayer, and transcription and translation remain distinct processes.'],
+   ['Different routes','Nuclear export machinery handles different RNA cargoes in different ways; mRNA packaging, tRNA export and ribosomal subunit export are not interchangeable.','Seeing a shared nuclear pore does not imply that each cargo uses the same adaptor or carrier.'],
+   ['Localization after export','Some RNAs are directed to particular regions of the cytoplasm after leaving the nucleus.','Nuclear export and subsequent delivery within the cytoplasm answer different location questions.']
+  ],
+  takeaway:'Match each RNA to its role before reasoning about its transport. A message, an amino-acid adaptor and a catalytic ribosomal component are three different types.',
+  reading:[['Primary structure: folded yeast tRNA','https://pubmed.ncbi.nlm.nih.gov/4525325/']],
+  originalFigure:{src:'/assets/csir/unit03/original/rna-classes-biosins.webp',width:1536,height:1024,caption:'The left model shows a typical capped and tailed mRNA; the central cloverleaf is a secondary-structure drawing of a charged tRNA; the right cutaway distinguishes rRNA from ribosomal proteins. Forms are schematic and not to scale.'}
  }]
 };
