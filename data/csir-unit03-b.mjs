@@ -47,5 +47,22 @@ export const unit03B={
   takeaway:'First identify the direct molecular target. Then ask whether the clue concerns starting RNA synthesis, continuing it, or losing RNA after it was made.',
   reading:[['Primary structural study: bacterial RNA polymerase inhibition','https://pubmed.ncbi.nlm.nih.gov/11290327/'],['Primary structural study: Pol II inhibition','https://pubmed.ncbi.nlm.nih.gov/11805306/']],
   originalFigure:{src:'/assets/csir/unit03/original/transcription-stage-interpretation-biosins.webp',width:1536,height:1024,caption:'The models contrast a stage before productive RNA synthesis with a polymerase stalled during elongation. They are conceptual snapshots, not tests for a particular inhibitor or experimental conditions.'}
+ }],
+ B4:[{
+  title:'RNA maturation: 5′ capping, 3′ cleavage and polyadenylation',
+  headers:['Feature','Core explanation','Exam distinction'],
+  rows:[
+   ['5′ cap','For many eukaryotic Pol II transcripts, an N7-methylated guanosine is attached to the 5′ end through a distinctive 5′–5′ triphosphate linkage.','The cap is not a stretch of adenines or a normal addition to the RNA 3′ end.'],
+   ['Capping during transcription','Capping commonly occurs early while the nascent transcript is still being made.','Not all processing waits for the entire pre-mRNA to be completed.'],
+   ['Roles of the cap','Cap-binding proteins help protect or identify the RNA and participate in processing, export and initiation of translation.','The cap is not a start codon, even though it can help a ribosome gain access to an mRNA.'],
+   ['3′ cleavage','The selected cleavage site defines where the upstream RNA is cut to create a new 3′ end.','The cleavage site is not necessarily where polymerase immediately stops moving along the DNA.'],
+   ['Poly(A) addition','After cleavage, poly(A) polymerase adds adenines to the new 3′ end without copying their order from the DNA template.','The signal that helps specify processing and the added tail are different things.'],
+   ['Untranslated regions','UTRs occur on the mRNA before the start or after the stop of the protein-coding sequence.','The 3′ UTR belongs to the transcript; the poly(A) tail is appended beyond it in the standard model.'],
+   ['Alternative 3′ ends','A gene can use different cleavage sites to produce RNA isoforms with different ends.','This can change the length of the 3′ UTR without changing the encoded protein if the coding region is unchanged.'],
+   ['Exceptions','Some eukaryotic messages, such as many animal replication-dependent histone mRNAs, end without a conventional poly(A) tail.','A 3′ poly(A) tail is common but not a universal criterion for defining an mRNA.']
+  ],
+  takeaway:'Remember the order and positions: the cap is at the 5′ end, while 3′ cleavage creates the end to which the tail is added. Neither defines the translation start on its own.',
+  reading:[['Original study: methylated 5′ ends of human cellular mRNA','https://doi.org/10.1073/pnas.72.5.1904']],
+  originalFigure:{src:'/assets/csir/unit03/original/mrna-cap-and-tail-biosins.webp',width:1536,height:1024,caption:'From left to right, the mature RNA has a 5′ cap, 5′ untranslated region, coding region, 3′ untranslated region, and poly(A) tail. The illustrated cleavage boundary separates the transcript body from the added tail.'}
  }]
 };

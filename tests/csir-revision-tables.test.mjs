@@ -352,7 +352,7 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.match(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.ok(!byPath.has(unit+'section-b/subsection-b4/'));
+ assert.ok(!byPath.has(unit+'section-b/subsection-b5/'));
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -394,5 +394,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const inhibition=byPath.get(unit+'section-b/subsection-b3/table-01/').content;
  assert.match(inhibition,/transcription-stage-interpretation-biosins[.]webp/);
  assert.match(inhibition,/Elongation block/);
+ const mrnaend=byPath.get(unit+'section-b/subsection-b4/table-01/').content;
+ assert.match(mrnaend,/mrna-cap-and-tail-biosins[.]webp/);
+ assert.match(mrnaend,/Poly\(A\) addition/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
