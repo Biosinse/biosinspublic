@@ -359,5 +359,10 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  assert.ok(t.rows.every(r=>r.length===3&&r.slice(1).every(c=>c.split(/\s+/).length>=8)));
  assert.match(html,/Exam takeaway/);
  assert.match(html,/No exact PYQ mapping verified/);
+ const fork=byPath.get(section+'subsection-a2/table-01/').content;
+ assert.match(fork,/leading-and-lagging-strands-biosins[.]webp/);
+ assert.match(fork,/Pol α–primase/);
+ assert.ok(html.includes(section+'subsection-a2/'));
+ assert.ok(fork.includes(sub));
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
