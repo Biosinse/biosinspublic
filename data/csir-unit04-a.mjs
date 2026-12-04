@@ -198,5 +198,21 @@ export const unit04A={
   takeaway:'Biased random walk: orientation remains variable, but runs in favorable conditions tend to last longer. Do not equate chemotaxis with perfect steering or mere speed.',
   reading:[['Classic three-dimensional analysis of bacterial swimming paths','https://pubmed.ncbi.nlm.nih.gov/4563019/']],
   originalFigure:{src:'/assets/csir/unit04/original/bacterial-chemotaxis-biosins.webp',width:1536,height:1024,caption:'Illustrative random and biased trajectories in a conceptual gradient. Reorientation can point in different directions; unequal run lengths can produce net movement.'}
+ }],
+ A13:[{
+  title:'Quorum sensing: how a population-level signal differs from chemotaxis',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['General idea','In quorum sensing, cells release signaling molecules and can respond as the local signal rises. A population can therefore change its behavior together.','The cells do not literally count neighbors. The signal concentration is an indirect cue.'],
+   ['Autoinducer','An autoinducer is a signaling molecule associated with the cells producing it and capable of influencing a response in responsive cells.','It is the signal, not the receptor or the entire downstream regulatory system.'],
+   ['Why local context matters','The local signal level depends on production, loss and movement through the surroundings, as well as on the number of cells.','Equal population sizes need not create identical local signals. Density and concentration are not interchangeable variables.'],
+   ['Response threshold','Cells can change expression or behavior over a particular signal range. A population-level response may be gradual or heterogeneous.','A textbook threshold is a useful simplification, not a universal fixed cell count or simultaneous all-or-none response.'],
+   ['Natural example','Light production in certain marine bacteria is a classic example of coordinated behavior associated with a population-derived cue.','The visible light is an output of the response, not the accumulated chemical signal itself.'],
+   ['Quorum sensing versus chemotaxis','Quorum sensing typically links a population-derived cue to coordinated behavior; chemotaxis links chemical information to a bias in movement.','Both involve chemical signals, but the cue source and response being measured differ.'],
+   ['Quorum sensing versus direct contact','A diffusible cue can communicate without cells physically touching. Other coordination systems can require contact.','A response shared by nearby cells does not automatically establish direct cell–cell contact.']
+  ],
+  takeaway:'Separate signal production, local accumulation, detection and coordinated output. A concentration cue is not a cell count or a direction cue.',
+  reading:[['Classic observation of coordinated bacterial light production','https://pubmed.ncbi.nlm.nih.gov/5473898/']],
+  originalFigure:{src:'/assets/csir/unit04/original/quorum-sensing-overview-biosins.webp',width:1536,height:1024,caption:'Two conceptual population states show sparse versus accumulated community signals and a possible coordinated output. Molecule and cell counts are illustrative, not thresholds.'}
  }]
 };
