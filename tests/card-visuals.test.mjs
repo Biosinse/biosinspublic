@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {decorateCards} from '../components/card-visuals.mjs';
+import {decorateCards,cardTreatment} from '../components/card-visuals.mjs';
 import {cardSymbol,cardIllustration,scientificIcon} from '../components/scientific-icons.mjs';
 test('card illustrations follow relevant subjects and preserve destinations',()=>{
  assert.equal(cardSymbol('General Kannada'), 'language');
@@ -10,10 +10,17 @@ test('card illustrations follow relevant subjects and preserve destinations',()=
  const original='<a class="directory-card" href="/exams/example/">'+scientificIcon('genome')+'<h3>DNA replication</h3><p>Replication mechanisms</p><span class="text-link">Explore →</span></a>';
  const output=decorateCards(original);
  assert.match(output,/href="\/exams\/example\/"/);
- assert.match(output,/data-card-art="genome" aria-hidden="true"/);
+ assert.match(output,/data-card-treatment="exam" data-card-tone="genome"/);
+ assert.doesNotMatch(output,/data-card-art=|class="card-illustration"/);
+ assert.equal((output.match(/data-science-icon=/g)||[]).length,1);
  assert.doesNotMatch(output,/Explore →|class="text-link"/);
  assert.equal(decorateCards(output),output);
  const link='<a class="text-link" href="/saved/">Open learning history</a>';
  assert.equal(decorateCards(link),link);
  assert.match(cardIllustration('alphabet'),/data-card-art="alphabet"/);
+});
+
+test('visual roles reflect navigation depth without repeating icon artwork',()=>{
+ const roles=[['/exams/category/research/','collection'],['/exams/csir-net/life-sciences/','exam'],['/exams/general/study/reasoning/','subject'],['/exams/csir-net/life-sciences/quick-revision/high-yield-tables/unit-02/','unit'],['/exams/csir-net/life-sciences/quick-revision/high-yield-tables/unit-02/section-a/','editorial'],['/exams/csir-net/life-sciences/quick-revision/','revision'],['/exams/csir-net/life-sciences/practice/','practice']];
+ for(const [href,role] of roles){assert.equal(cardTreatment(['directory-card'],href,'Example'),role);const output=decorateCards('<a class="directory-card" href="'+href+'"><h3>Example</h3></a>');assert.match(output,new RegExp('data-card-treatment="'+role+'"'));assert.equal(output.includes('editorial-card-scene'),role==='collection');assert.equal(output.includes('editorial-unit-number'),role==='unit');assert.equal(decorateCards(output),output);}
 });
