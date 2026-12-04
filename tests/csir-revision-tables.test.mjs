@@ -351,8 +351,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  for(const letter of ['a','b','c','d'])assert.ok(page.includes(unit+'section-'+letter+'/'));
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
- assert.match(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.ok(!byPath.has(unit+'section-b/subsection-b7/'));
+ assert.doesNotMatch(byPath.get(unit+'section-b/').content,/In preparation/);
+ assert.ok(!byPath.has(unit+'section-c/subsection-c1/'));
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -403,5 +403,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const rnaClass=byPath.get(unit+'section-b/subsection-b6/table-01/').content;
  assert.match(rnaClass,/rna-classes-biosins[.]webp/);
  assert.match(rnaClass,/Different routes/);
+ const regulatoryRna=byPath.get(unit+'section-b/subsection-b7/table-01/').content;
+ assert.match(regulatoryRna,/regulatory-rna-biosins[.]webp/);
+ assert.match(regulatoryRna,/Ribozymes, riboswitches and noncoding RNA/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });

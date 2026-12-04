@@ -98,5 +98,22 @@ export const unit03B={
   takeaway:'Match each RNA to its role before reasoning about its transport. A message, an amino-acid adaptor and a catalytic ribosomal component are three different types.',
   reading:[['Primary structure: folded yeast tRNA','https://pubmed.ncbi.nlm.nih.gov/4525325/']],
   originalFigure:{src:'/assets/csir/unit03/original/rna-classes-biosins.webp',width:1536,height:1024,caption:'The left model shows a typical capped and tailed mRNA; the central cloverleaf is a secondary-structure drawing of a charged tRNA; the right cutaway distinguishes rRNA from ribosomal proteins. Forms are schematic and not to scale.'}
+ }],
+ B7:[{
+  title:'Ribozymes, riboswitches and noncoding RNA',
+  headers:['RNA or feature','Core explanation','Exam distinction'],
+  rows:[
+   ['Ribozyme','A ribozyme is an RNA whose folded structure catalyzes a chemical reaction. A group I intron from Tetrahymena is a classic example of catalytic RNA.','The defining feature is catalysis. An RNA that only binds a molecule is not necessarily a ribozyme.'],
+   ['Catalytic RNA in the ribosome','Ribosomal RNA forms the core of the large subunit’s peptidyl-transferase center. The surrounding ribosomal proteins still matter for the functioning of the ribosome.','The catalytic center is not the mRNA template, and not all roles of rRNA are catalytic.'],
+   ['Riboswitch','A conventional metabolite-responsive riboswitch is a regulatory region within the RNA it controls. Ligand binding changes how that RNA folds and can change gene expression.','A conventional riboswitch senses and acts on the same RNA, rather than pairing with a separate target as a typical microRNA does.'],
+   ['Sensing vs. response','The aptamer is the part of a conventional riboswitch that recognizes its ligand. The expression platform connects the change in RNA structure to the regulatory outcome.','Binding the ligand is not itself activation or repression. The outcome depends on the switch.'],
+   ['microRNA','A mature microRNA is a small regulatory RNA that associates with an Argonaute protein. Target recognition through RNA pairing can reduce protein output and often promotes mRNA decay in animals.','The microRNA is the guide, not a peptide. Do not assume all targets are directly cleaved.'],
+   ['Classic developmental example','In C. elegans, lin-4 regulates lin-14 through the lin-14 mRNA’s 3′ untranslated region. This changes protein output after transcription.','A regulatory site in a 3′ UTR is not a promoter or a protein-coding site.'],
+   ['Long noncoding RNA','Long noncoding RNAs are a diverse group of transcripts commonly distinguished by a length convention of about 200 nucleotides or more. Individual RNAs can have very different roles.','Length is a class convention, not a mechanism. It does not establish that a transcript is catalytic, regulatory or even functional.'],
+   ['Compare how they work','Ask whether the RNA catalyzes a reaction, senses a ligand within the same transcript, or guides a protein complex to a separate target RNA.','These descriptions are not mutually exclusive across all biology. For example, some regulatory RNA elements combine ligand sensing and catalysis.']
+  ],
+  takeaway:'Think “catalyst, sensor, guide.” Those three jobs distinguish a textbook ribozyme, a conventional riboswitch and a typical microRNA.',
+  reading:[['Tetrahymena RNA self-splicing','https://pubmed.ncbi.nlm.nih.gov/6297745/'],['Direct metabolite binding by a riboswitch','https://www.nature.com/articles/nature01145'],['The lin-4 microRNA discovery','https://pubmed.ncbi.nlm.nih.gov/8252621/']],
+  originalFigure:{src:'/assets/csir/unit03/original/regulatory-rna-biosins.webp',width:1536,height:1024,caption:'Three schematic roles of RNA: a ribozyme’s catalytic region, a riboswitch’s ligand-binding pocket, and a short microRNA (purple) paired to a longer target RNA (blue). Argonaute is omitted; models are not to scale.'}
  }]
 };
