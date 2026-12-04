@@ -149,5 +149,21 @@ export const unit04A={
   takeaway:'Trace where the signal grows, where inputs meet and where it stops. Distinguish receptor sensitivity from messenger concentration and downstream activity.',
   reading:[['β-arrestin and receptor regulation','https://pubmed.ncbi.nlm.nih.gov/2163110/'],['Primary comparison of transient and sustained kinase activity','https://pubmed.ncbi.nlm.nih.gov/1334404/']],
   originalFigure:{src:'/assets/csir/unit04/original/signaling-shutoff-biosins.webp',width:1536,height:1024,caption:'Three different ways to limit a signal: reduced coupling at the receptor, breakdown of a second messenger, and reversal of phosphorylation on a target. The diagrams are parallel examples, not a required sequence.'}
+ }],
+ A10:[{
+  title:'Two-component signaling: sensor kinases and response regulators',
+  headers:['Element','What it does','Exam distinction'],
+  rows:[
+   ['Sensor histidine kinase','A sensor kinase adjusts its activity in response to an input such as a change in nutrient availability. A typical kinase places a phosphate on one of its own histidines.','The sensor can be membrane-associated or cytoplasmic. It is not a receptor tyrosine kinase.'],
+   ['Response regulator','In a classical two-component system, phosphate is transferred from the sensor histidine to an aspartate on the response regulator.','The usual order is His → Asp. The regulator is not simply phosphorylated on tyrosine as in a common eukaryotic signaling example.'],
+   ['Output domain','A phosphorylated response regulator can change gene expression, movement or another cellular behavior, depending on its output domain.','A response regulator does not have to be a transcription factor in every system.'],
+   ['Reset','Reduction in regulator phosphorylation helps end or tune a response. Some sensors can also help remove phosphate from their response regulators.','The sensor is not always a one-way phosphate donor. Kinase and phosphatase activities can both influence the output.'],
+   ['Multi-step phosphorelay','Some related systems use extra receiver and phosphotransfer steps rather than passing phosphate directly to the final regulator.','Two-component terminology describes a common design principle, not a claim that every pathway contains exactly two proteins.'],
+   ['Plant cytokinin signaling','Arabidopsis cytokinin receptors can initiate a multi-step phosphorelay that communicates with response regulators.','Do not assume a plant cytokinin receptor is a GPCR or that every plant hormone uses a histidine kinase relay.'],
+   ['Compare with GPCR signaling','Two-component systems communicate with protein-bound phosphate transfer; a classical heterotrimeric G protein switches state by binding GDP or GTP.','Phosphate transfer onto a protein is different from nucleotide exchange on a GTPase.']
+  ],
+  takeaway:'A typical bacterial route is sensor His → regulator Asp. Plant cytokinin signaling illustrates an extended relay, not a different name for a GPCR switch.',
+  reading:[['Classic work on nitrogen regulatory kinase and response regulator behavior','https://pubmed.ncbi.nlm.nih.gov/2839825/'],['Identification of an Arabidopsis cytokinin receptor','https://pubmed.ncbi.nlm.nih.gov/11234017/']],
+  originalFigure:{src:'/assets/csir/unit04/original/two-component-phosphorelay-biosins.webp',width:1536,height:1024,caption:'A short His-to-Asp transfer is contrasted with an extended plant phosphorelay. The arrows denote conceptual phosphate transfer, not steps for manipulating a signaling system.'}
  }]
 };
