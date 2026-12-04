@@ -1,3 +1,4 @@
+import {unit04B} from './csir-unit04-b.mjs';
 import {unit04A} from './csir-unit04-a.mjs';
 
 const sections = [
@@ -65,4 +66,4 @@ const sections = [
 
 export const unit04Sections=sections.map(([letter,title,topics])=>[letter,title,topics.map(([name])=>name)]);
 export const unit04Previews=Object.fromEntries(sections.flatMap(([letter,,topics])=>topics.map(([,preview],i)=>[letter+(i+1),preview])));
-export const unit04Detailed={...unit04A};
+export const unit04Detailed={...unit04A,...unit04B};
