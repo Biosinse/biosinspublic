@@ -128,4 +128,11 @@ html[data-reading-dark=true] .home-page .studio-hero:has(.studio-hero-landscape)
 .home-page .studio-portals .hub-science:has(.studio-biology-artwork)::before{display:none}
 .home-page .studio-portals .hub-science:has(.studio-biology-artwork) .hub-feature-art{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
 .home-page .studio-portals .hub-science .studio-biology-artwork{display:block;width:100%;height:100%;object-fit:cover;object-position:70% center}
-.home-page .studio-portals .hub-science:has(.studio-biology-artwork)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(4,31,20,.66),rgba(4,31,20,.34) 45%,transparent 68%)}
+.home-page .studio-portals .hub-science .hub-feature-art:has(.studio-biology-artwork)::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:url("/assets/home-artwork-02-dna-aquatic.png") 70% center / cover no-repeat;
+ filter:blur(7px);
+ -webkit-mask-image:linear-gradient(90deg,#000 36%,transparent 78%);
+ mask-image:linear-gradient(90deg,#000 36%,transparent 78%);
+}
+.home-page .studio-portals .hub-science:has(.studio-biology-artwork)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(4,31,20,.68),rgba(4,31,20,.40) 53%,transparent 80%)}
