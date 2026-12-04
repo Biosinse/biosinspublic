@@ -116,5 +116,21 @@ export const unit04A={
   takeaway:'JAK is the associated kinase; STAT is the phosphorylated transcription factor. Keep receptor docking, STAT phosphorylation and nuclear transcription as three separate steps.',
   reading:[['Experimental link between JAK/STAT phosphorylation and nuclear signaling','https://pubmed.ncbi.nlm.nih.gov/7504784/']],
   originalFigure:{src:'/assets/csir/unit04/original/jak-stat-signaling-biosins.webp',width:1536,height:1024,caption:'Classical route from a receptor-associated JAK to a phosphorylated STAT complex and nuclear DNA. The depiction is schematic and does not imply that all activated STAT complexes are identical dimers.'}
+ }],
+ A8:[{
+  title:'Other second messengers: calcium, cGMP and membrane lipids',
+  headers:['Messenger or example','How it relays information','Exam distinction'],
+  rows:[
+   ['Ca²⁺ is an ion','A rise in cytosolic Ca²⁺ can result from entry across the cell surface or release of Ca²⁺ already stored in an organelle.','Ca²⁺ is redistributed rather than synthesized as a new signaling molecule. Identify the source of the ion first.'],
+   ['Calcium sensors','Calmodulin binds Ca²⁺ and then alters its interaction with other proteins. Other Ca²⁺-binding proteins decode the signal in different settings.','Calmodulin is the sensor, not the calcium source or the pump that ends the signal.'],
+   ['cGMP production','Guanylyl cyclases produce cGMP from GTP. Nitric oxide can activate soluble guanylyl cyclase; natriuretic peptides use certain membrane receptor cyclases.','Do not confuse guanylyl cyclase with adenylyl cyclase, or assume that both guanylyl cyclase classes have the same ligand.'],
+   ['cGMP effectors','cGMP can regulate cGMP-dependent protein kinases, certain ion channels and some phosphodiesterases.','A cyclic nucleotide can have multiple downstream targets. cGMP does not have to signal through PKG in every cell.'],
+   ['NO as a diffusible signal','Nitric oxide can move locally between nearby cells and stimulate cGMP synthesis inside responding cells.','NO and cGMP are different molecules. In this example NO carries the intercellular signal and cGMP relays it intracellularly.'],
+   ['PIP₃ as a membrane signal','PI3K can produce PIP₃ on the cytosolic leaflet. This lipid can recruit proteins with suitable lipid-binding domains, such as the PH domain of Akt.','Membrane recruitment by a lipid is not the same as release of soluble IP₃. Do not assume every PH domain has the same lipid preference.'],
+   ['Ending each signal','Pumps and exchangers help lower cytosolic calcium, phosphodiesterases break down cyclic nucleotides, and lipid phosphatases can alter phosphoinositide levels.','Match the inactivation mechanism to the messenger’s chemistry and location.'],
+  ],
+  takeaway:'Compare origin, location, sensor and shutoff. Ca²⁺ moves, cGMP is synthesized from GTP, and PIP₃ stays in the membrane.',
+  reading:[['Primary evidence that nitric oxide mediates endothelium-derived relaxation','https://pubmed.ncbi.nlm.nih.gov/3495737/'],['Experimental evidence for PIP₃ recognition by a PH-domain protein','https://pubmed.ncbi.nlm.nih.gov/9072969/']],
+  originalFigure:{src:'/assets/csir/unit04/original/second-messenger-comparison-biosins.webp',width:1536,height:1024,caption:'Three messenger types: calcium released across a membrane, cGMP produced by a cyclase, and PIP₃ retained in the cytosolic membrane leaflet. The panels compare location rather than showing a single pathway.'}
  }]
 };
