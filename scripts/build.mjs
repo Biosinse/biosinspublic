@@ -32,7 +32,7 @@ const mockPage=mockSource
   .replace('{{BANK}}',()=>JSON.stringify(mockBank).replaceAll('<','\\u003c'))
   .replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>')
   .replace('<main>','<main id="main">')
-  .replace('</head>','<script type="module" src="/js/open-library.js"></script></head>')
+  .replace('</head>','<link rel="stylesheet" href="/css/editorial-design.css"><script type="module" src="/js/open-library.js"></script></head>')
   .replace('</head>',`<meta name="robots" content="index, follow"><link rel="canonical" href="${origin}/exams/english-practice/"></head>`);
 if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion failed');
 await writeFile(path.join(mockRoute,'index.html'),mockPage);

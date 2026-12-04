@@ -18,7 +18,8 @@ test('homepage has two clean clickable learning portals and preserves practice a
  assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|KSET|UPESSC|FDA|SDA/);
  assert.match(html,/id="my-exams"/);
  assert.doesNotMatch(html,/data-workspace-recent|data-workspace-favourites|data-continue|Recently published/);
- assert.match(portals[1][3],/src="\/assets\/exam-gang\.webp"/);
+ assert.match(portals[1][3],/<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
+ assert.doesNotMatch(portals[1][3],/exam-gang\.webp/);
  for(const href of ['/exams/english-practice/','/subjects/general-kannada/'])assert.ok(html.includes('href="'+href+'"'),href);
 });
 test('general exam hub offers three purposes, shared subjects and three preparation destinations',()=>{const html=generalExamHub();const [catalogue,rest]=html.split('General Study</h2>');assert.ok(rest);const [foundations,practice]=rest.split('Test your preparation</h2>');assert.ok(practice);assert.match(catalogue,/Choose your examination/);for(const slug of ['recruitment','entrance','eligibility'])assert.ok(catalogue.includes('href="'+generalHubPath+slug+'/"'));for(const slug of ['central','state','defence-police','teaching','judiciary','technical','professional'])assert.ok(!catalogue.includes('href="'+generalHubPath+slug+'/"'));assert.ok(foundations.includes('href="'+generalHubPath+'study/"'));assert.doesNotMatch(foundations,/href="\/exams\/english-practice\/"/);for(const slug of ['previous-year-papers','mock-tests','topic-practice'])assert.ok(practice.includes('href="'+generalHubPath+'practice/'+slug+'/"'));assert.doesNotMatch(practice,/Collection in preparation|Explore available practice|hub-item-link/);assert.match(html,/action="\/library\/"/);});
