@@ -205,5 +205,41 @@ export const andhraPhotos=[
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Stupas_Hall_at_ASI_Museum%2C_Amaravathi.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "section": 2,
+    "caption": "Blackbuck (Antilope cervicapra) — state animal",
+    "author": "Sagar735",
+    "source": "https://commons.wikimedia.org/wiki/File:BlackBuck.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/BlackBuck.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "section": 2,
+    "caption": "Rose-ringed parakeet (Psittacula krameri) — state bird",
+    "author": "Itm.ashu",
+    "source": "https://commons.wikimedia.org/wiki/File:Rose-ringed_Parakeet_at_its_nest%2C_India.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rose-ringed_Parakeet_at_its_nest%2C_India.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "section": 2,
+    "caption": "Neem (Azadirachta indica) — state tree",
+    "author": "Narmadha Murugan (Narmadhashree)",
+    "source": "https://commons.wikimedia.org/wiki/File:Neem_tree_-_Azadirachta_indica.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Neem_tree_-_Azadirachta_indica.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "section": 2,
+    "caption": "Jasmine (Jasminum officinale) — state flower",
+    "author": "B.traeger",
+    "source": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jasminum_officinale.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
   }
 ];
