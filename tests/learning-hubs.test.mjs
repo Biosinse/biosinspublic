@@ -13,7 +13,7 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.doesNotMatch(portals.map(m=>m[3]).join(" "),/hub-feature-icon/);
  assert.match(portals[0][3],/Biology &amp;<br>Life Sciences/);
  assert.match(portals[0][3],/CSIR NET · GATE · IIT JAM · NEET · SET Exams/);
- assert.match(portals[1][3],/General<br>Competitive Exams/);
+ assert.match(portals[1][3],/General<br>Competitive<br>Exams/);
  assert.match(portals[1][3],/SSC · Railways · UPSC · Banking · State PSCs/);
  assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|KSET|UPESSC|FDA|SDA/);
  assert.match(html,/id="my-exams"/);
@@ -21,9 +21,10 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.match(html,/class="studio-hero-art"/);
  assert.match(portals[0][3],/<img class="studio-biology-artwork" src="\/assets\/home-artwork-02-dna-aquatic\.png"/);
  assert.doesNotMatch(portals[0][3],/hub-feature-label|SCIENCE &amp; DISCOVERY|id="scope-metal"/);
- assert.match(portals[1][3],/id="exam-calculator"/);
+ assert.match(portals[1][3],/<img class="studio-general-artwork" src="\/assets\/home-artwork-03-appointment-order\.webp" alt="" width="1536" height="768"/);
+ assert.doesNotMatch(portals[1][3],/hub-feature-label|CAREERS &amp; OPPORTUNITIES|id="exam-calculator"/);
  assert.doesNotMatch(html,/data-workspace-recent|data-workspace-favourites|data-continue|Recently published/);
- assert.match(portals[1][3],/<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
+ assert.doesNotMatch(portals[1][3],/<svg\b/);
  assert.doesNotMatch(portals[1][3],/exam-gang\.webp/);
  assert.doesNotMatch(html,/home-shared-subjects|Aptitude &amp; Exam Support/);
  for(const href of ['/exams/english-practice/','/subjects/general-kannada/','/subjects/state-gk/','/exams/general/study/'])assert.ok(!html.includes('href="'+href+'"'),href);
