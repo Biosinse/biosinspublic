@@ -132,3 +132,10 @@ html[data-reading-dark=true] .ecology-a1 .a1-question-lab :is(h3,p,legend,label)
 html[data-reading-dark=true] .ecology-a1 .a1-question-lab button{background:#294637;color:#f0f4ea;border-color:#719d72}
 html[data-reading-dark=true] .ecology-a1 .a1-question-lab button[aria-pressed=true]{background:#356b50;color:white}
 html:not([data-reading-dark=true]) .note-deck,html:not([data-reading-dark=true]) .contents-panel nav a,html:not([data-reading-dark=true]) .ecology-a1 .a1-level-rail nav a{color:#52634e}
+
+/* Important rules in named layers outrank unlayered important rules. Match the original Kannada layer. */
+@layer responsive {
+ html[data-reading-dark=true] .ka-editorial p.ka-exam-note{color:#ffe0a6!important}
+ html[data-reading-dark=true] .ka-editorial p.ka-exam-line{color:#ffe0a6!important}
+}
+html[data-reading-dark=true] .ecology-a1 .a1-contents h2{color:#dbe5d7}
