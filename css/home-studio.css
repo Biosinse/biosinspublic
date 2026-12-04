@@ -136,3 +136,48 @@ html[data-reading-dark=true] .home-page .studio-hero:has(.studio-hero-landscape)
  mask-image:linear-gradient(90deg,#000 36%,transparent 78%);
 }
 .home-page .studio-portals .hub-science:has(.studio-biology-artwork)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(4,31,20,.68),rgba(4,31,20,.40) 53%,transparent 80%)}
+
+/* Approved artwork 03 — original appointment order, with the preview's full-bleed blend. */
+.home-page .studio-portals .hub-general:has(.studio-general-artwork),
+html[data-reading-dark=true] .home-page .studio-portals .hub-general:has(.studio-general-artwork){
+ background:#123b24;color:#fff9e8;border:0;box-shadow:none;
+}
+.home-page .studio-portals .hub-general:has(.studio-general-artwork)::before{display:none}
+.home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-feature-art{
+ position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;
+}
+.home-page .studio-portals .hub-general .studio-general-artwork{
+ display:block;width:100%;height:100%;object-fit:cover;object-position:right center;
+}
+.home-page .studio-portals .hub-general .hub-feature-art:has(.studio-general-artwork)::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:url("/assets/home-artwork-03-appointment-order.webp") right center / cover no-repeat;
+ filter:blur(6px);
+ -webkit-mask-image:linear-gradient(90deg,#000 26%,#0008 43%,transparent 69%);
+ mask-image:linear-gradient(90deg,#000 26%,#0008 43%,transparent 69%);
+}
+.home-page .studio-portals .hub-general:has(.studio-general-artwork)::after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(5,35,20,.80),rgba(5,35,20,.81) 31%,rgba(5,35,20,.32) 51%,transparent 68%);
+}
+.home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-feature-copy{width:46%;margin:0;max-width:none}
+.home-page .studio-portals .hub-general:has(.studio-general-artwork) h3{
+ font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.25vw,42px);line-height:1.05;margin:0;letter-spacing:-.045em;text-shadow:0 2px 14px #102a1e44;
+}
+.home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-card-exams{
+ width:43%;max-width:none;color:inherit;font-size:13px;font-weight:500;line-height:1.65;margin:5px 0 0;opacity:1;
+}
+@media(max-width:900px){
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork){justify-content:center}
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-feature-copy{width:68%}
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-card-exams{width:60%}
+}
+@media(max-width:580px){
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork){min-height:230px}
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-feature-copy{width:52%}
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork) h3{font-size:clamp(26px,7vw,35px)}
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-card-exams{width:49%;font-size:11px}
+ .home-page .studio-portals .hub-general:has(.studio-general-artwork)::after{
+  background:linear-gradient(90deg,rgba(5,35,20,.87),rgba(5,35,20,.78) 34%,rgba(5,35,20,.28) 57%,transparent 79%);
+ }
+}

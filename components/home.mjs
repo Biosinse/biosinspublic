@@ -1,4 +1,3 @@
-import {homeExamDesk} from './home-studio-art.mjs';
 import {universalForm,libraryStats,community} from './open-library.mjs';
 import {button} from './ui.mjs';
 import {examSelectionHome} from './exam-selection.mjs';
@@ -17,7 +16,7 @@ export function premiumHome(searchBox){
   <section class="hub-home-paths studio-paths" id="paths" aria-labelledby="hub-paths-title"><h2 id="hub-paths-title">Choose your learning path.</h2>
    <div class="hub-duo studio-portals">
     <a class="hub-feature hub-science" href="/biology/" aria-labelledby="home-biology-title"><div class="hub-feature-copy"><h3 id="home-biology-title">Biology &amp;<br>Life Sciences</h3></div><div class="hub-feature-art"><img class="studio-biology-artwork" src="/assets/home-artwork-02-dna-aquatic.png" alt="" decoding="async"></div><p class="hub-card-exams">${scienceExams.join(' · ')}</p></a>
-    <a class="hub-feature hub-general" href="${generalHubPath}" aria-labelledby="home-general-title"><div class="hub-feature-top"><span class="hub-feature-label">02 / CAREERS &amp; OPPORTUNITIES</span></div><div class="hub-feature-copy"><h3 id="home-general-title">General<br>Competitive Exams</h3></div><div class="hub-feature-art">${homeExamDesk()}</div><p class="hub-card-exams">${generalExams.join(' · ')}</p></a>
+    <a class="hub-feature hub-general" href="${generalHubPath}" aria-labelledby="home-general-title"><div class="hub-feature-copy"><h3 id="home-general-title">General<br>Competitive<br>Exams</h3></div><div class="hub-feature-art"><img class="studio-general-artwork" src="/assets/home-artwork-03-appointment-order.webp" alt="" width="1536" height="768" decoding="async"></div><p class="hub-card-exams">${generalExams.join(' · ')}</p></a>
    </div>
   </section>
  </div>${examSelectionHome()}${libraryStats()}
