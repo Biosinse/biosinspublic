@@ -15,3 +15,6 @@ The repository variable R2_PUBLIC_ORIGIN must contain the actual configured HTTP
 
 ## Public delivery staging
 The owner supplied https://pub-56f55dfe7e154704b1532f2cd4e6ec5c.r2.dev as the development URL. The transfer workflow builds and runs the existing regression suite, uploads all deployable images (including generated exam figures), checks public responses byte-for-byte and prepares a staging build with R2 URLs. This does not change the normal production build or delete files. Cloudflare's r2.dev endpoints are rate-limited and not recommended for production. Configure a production custom domain and set R2_PUBLIC_ORIGIN before production cutover. Test all URL forms and browser behavior, including client-generated paths, before removing local sources.
+
+## Production origin
+The owner has connected the custom domain media.biosins.com to the bucket. The staging verification now defaults to https://media.biosins.com. A successful public byte comparison is still required before deployment or removal of local originals.
