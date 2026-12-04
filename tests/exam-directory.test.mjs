@@ -103,3 +103,20 @@ test('CSIR archive separates full papers and unit-tagged practice',()=>{
  assert.ok(byPath.get(root+'by-year/').content.includes(root+'2024/'));
  assert.equal((byPath.get(root+'by-unit/').content.match(/class="directory-card"/g)||[]).length,14);
 });
+
+test('exam dashboard studio preserves the four modes and canonical guide destinations',()=>{
+ for(const e of examDirectory)for(const p of e.papers){
+  const root='/exams/'+e.slug+'/'+p.slug+'/',page=byPath.get(root);
+  assert.ok(page.styles.includes('/css/dashboard-studio.css'),root);
+  for(const mode of ['study','revision','papers','practice'])assert.ok(page.content.includes('data-dashboard-mode="'+mode+'"'),root+' '+mode);
+  assert.ok(page.content.includes('href="'+root+'syllabus/"'),root);
+  assert.ok(page.content.includes('href="'+root+'exam-pattern/"'),root);
+  assert.ok(!byPath.get(root+'study/').styles.includes('/css/dashboard-studio.css'),root);
+ }
+ const alias=byPath.get('/exams/csir-net/').content;
+ assert.ok(alias.includes('href="/exams/csir-net/life-sciences/syllabus/"'));
+ const cgl=byPath.get('/exams/general/central/ssc/cgl/');
+ assert.ok(cgl.styles.includes('/css/dashboard-studio.css'));
+ assert.match(cgl.content,/These are not exam-specific question banks/);
+ assert.ok(cgl.content.includes('href="/exams/general/study/"'));
+});
