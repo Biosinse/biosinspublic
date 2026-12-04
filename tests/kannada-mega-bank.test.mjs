@@ -21,3 +21,19 @@ test('first mega-bank batch publishes 160 distinct nonempty reference entries',(
   assert.ok(byPath.get(legacyKannada+lesson+'/').content.includes(kannadaRoot+'reference/'+slug+'/'));
  }
 });
+
+test('all published Kannada banks have a separate, populated English column',()=>{
+ const pages=makePages().filter(p=>p.path.startsWith(kannadaRoot+'reference/'));
+ assert.equal(pages.length,11);
+ let count=0;
+ for(const p of pages){
+  const rows=[...p.content.matchAll(/<tr data-kg-bank-row>([\s\S]*?)<\/tr>/g)];
+  assert.ok(rows.length,p.path);
+  assert.match(p.content,/class="kg-english kg-bank-translation" lang="en">English (meaning|reference notes)<\/th>/);
+  for(const row of rows){
+   assert.match(row[1],/<td class="kg-english kg-bank-translation" lang="en" data-kg-bank-english>[^<\s][^<]*<\/td>/,p.path);
+  }
+  count+=rows.length;
+ }
+ assert.equal(count,829);
+});
