@@ -117,3 +117,18 @@ html[data-reading-dark=true] .ecology-a1 :is(.a1-toolbar,.a1-mobile-contents,.a1
 html[data-reading-dark=true] .ecology-a1 [class*="text-[#1a4d2e]"],html[data-reading-dark=true] .ecology-a1 [class*="text-[#0e7490]"]{color:#c0e2b4}
 html[data-reading-dark=true] .ecology-a1 :is([class*="bg-[#e0f2f1]"],[class*="bg-[#f5e6c8]"],[class*="bg-[#fff9ec]"]){background:#294637;color:#dbe5d7}
 html[data-reading-dark=true] .ecology-a1 :is([class*="text-[#7a3a18]"],[class*="text-[#7a5a28]"],[class*="text-[#9a4a18]"]){color:#ffe0a6}
+
+/* Correct the remaining solid-background contrast failures found by browser QA. */
+@layer components{html[data-reading-dark=true] .story-opening{color:#c0e2b4!important}}
+html[data-reading-dark=true] .ka-editorial .ge-lesson p.ka-exam-note,html[data-reading-dark=true] .ka-editorial p.ka-exam-note{background:#4f3e29!important;color:#ffe0a6!important}
+html[data-reading-dark=true] .ka-editorial p.ka-exam-line{color:#ffe0a6!important;background:#4f3e29!important;border-radius:8px;padding:6px 10px}
+html[data-reading-dark=true] .ka-editorial #ge-quiz button{background:#356b50;color:#fff;border-color:#83aa82}
+html[data-reading-dark=true] .ecology-a1 .a1-toolbar-actions button,html[data-reading-dark=true] .ecology-a1 .a1-completion button{background:#294637;color:#f0f4ea;border-color:#72947d}
+html[data-reading-dark=true] .ecology-a1 :is(.a1-toolbar-actions,.a1-completion) button[aria-pressed=true]{background:#356b50;color:white}
+html[data-reading-dark=true] .ecology-a1 :is(.a1-mobile-contents,.a1-contents) nav{background:#20342a;color:#f0f4ea;border-color:#486051}
+html[data-reading-dark=true] .ecology-a1 :is(.a1-mobile-contents,.a1-contents) a[aria-current=location]{background:#375c43;color:#fff}
+html[data-reading-dark=true] .ecology-a1 .a1-question-lab{background:#244743;color:#f0f4ea;border-color:#5d8276}
+html[data-reading-dark=true] .ecology-a1 .a1-question-lab :is(h3,p,legend,label){color:#f0f4ea}
+html[data-reading-dark=true] .ecology-a1 .a1-question-lab button{background:#294637;color:#f0f4ea;border-color:#719d72}
+html[data-reading-dark=true] .ecology-a1 .a1-question-lab button[aria-pressed=true]{background:#356b50;color:white}
+html:not([data-reading-dark=true]) .note-deck,html:not([data-reading-dark=true]) .contents-panel nav a,html:not([data-reading-dark=true]) .ecology-a1 .a1-level-rail nav a{color:#52634e}
