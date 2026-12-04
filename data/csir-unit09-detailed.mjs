@@ -1,3 +1,9 @@
+import {unit09G} from './csir-unit09-g.mjs';
+import {unit09F} from './csir-unit09-f.mjs';
+import {unit09E} from './csir-unit09-e.mjs';
+import {unit09D} from './csir-unit09-d.mjs';
+import {unit09C} from './csir-unit09-c.mjs';
+import {unit09B} from './csir-unit09-b.mjs';
 import {unit09A} from './csir-unit09-a.mjs';
 
 const sections=[
@@ -66,4 +72,4 @@ const sections=[
 ];
 export const unit09Sections=sections.map(([letter,title,topics])=>[letter,title,topics.map(([name])=>name)]);
 export const unit09Previews=Object.fromEntries(sections.flatMap(([letter,,topics])=>topics.map(([,preview],i)=>[letter+(i+1),preview])));
-export const unit09Detailed={...unit09A};
+export const unit09Detailed={...unit09A,...unit09B,...unit09C,...unit09D,...unit09E,...unit09F,...unit09G};
