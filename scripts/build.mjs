@@ -1,3 +1,4 @@
+import {kannadaPracticeData} from '../data/kannada-practice-bank.mjs';
 import {csirPracticeTaxonomy,csirPracticeRecords,csirPracticeCoverage,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {paperAssets} from '../data/past-papers.mjs';
 import {mkdir,rm,writeFile,copyFile,cp,readFile} from 'node:fs/promises';
@@ -38,6 +39,7 @@ await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
 await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
+await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));
 const library=buildLibraryData(pages,csirPracticeRecords,mockBank,examDirectory,releases);
 await writeFile(path.join(out,'data/library-index.json'),JSON.stringify(library.index));
 await writeFile(path.join(out,'data/library-questions.json'),JSON.stringify(library.questions));
