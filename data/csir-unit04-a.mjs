@@ -66,5 +66,22 @@ export const unit04A={
   takeaway:'Trace GPCR → G protein → cyclase → cAMP → effector. Keep second-messenger breakdown separate from reversal of protein phosphorylation.',
   reading:[['Gilman on G proteins and regulation of adenylyl cyclase','https://www.nobelprize.org/uploads/2018/06/gilman-lecture.pdf'],['Structure of an adrenergic receptor–Gs complex','https://pubmed.ncbi.nlm.nih.gov/21772288/']],
   originalFigure:{src:'/assets/csir/unit04/original/camp-pka-biosins.webp',width:1536,height:1024,caption:'The stimulatory branch of cAMP signaling: a membrane receptor activates Gαs, cyclase produces cAMP, and cAMP can signal to PKA or be hydrolyzed to AMP. The inhibitory branch and other cAMP effectors are discussed in the table.'}
+ }],
+ A5:[{
+  title:'PLC, IP₃ and DAG: membrane and calcium signaling',
+  headers:['Step or molecule','Where it acts','Exam distinction'],
+  rows:[
+   ['Phospholipase C','PLC cleaves the membrane lipid PI(4,5)P₂. In a common GPCR route Gαq activates PLCβ; some receptor tyrosine kinase routes activate PLCγ.','PLC is the enzyme, not the second messenger. Different receptors can reach similar downstream signals.'],
+   ['One lipid, two products','PLC produces soluble inositol 1,4,5-trisphosphate (IP₃) and membrane-associated diacylglycerol (DAG).','The products separate by location. IP₃ contains the inositol headgroup; DAG keeps the hydrophobic tails.'],
+   ['IP₃','IP₃ moves in the cytosol and binds to IP₃ receptors in the endoplasmic reticulum membrane.','The IP₃ receptor is a calcium channel. It does not pump IP₃ into the ER.'],
+   ['Calcium release','Opened IP₃ receptors let Ca²⁺ move from the ER lumen to the cytosol down its electrochemical gradient.','This initial calcium rise can come from an internal store, not from the extracellular space.'],
+   ['DAG and PKC','DAG remains in a membrane and supports activation of conventional and novel PKC families. Conventional forms also require calcium; novel forms do not require it for activation.','Not every PKC isoform requires both DAG and calcium. Atypical PKCs are not activated by DAG in this way.'],
+   ['Calcium-dependent effectors','Calcium can bind proteins such as calmodulin and alter their regulation of downstream enzymes.','Not all calcium responses are mediated by PKC, and calmodulin is not an ion channel.'],
+   ['Signal termination','IP₃ and DAG can be metabolized. Pumps help lower cytosolic calcium by refilling stores or exporting calcium, depending on their location.','Closing the release channel stops additional ER release; calcium already in the cytosol still needs to be removed or buffered.'],
+   ['Distinguish two phosphoinositide routes','PLC cleaves PI(4,5)P₂ to make IP₃ and DAG; PI3K can instead phosphorylate PI(4,5)P₂ to form the membrane lipid PIP₃.','Soluble IP₃ and membrane-bound PIP₃ are not the same signal.']
+  ],
+  takeaway:'PLC makes one signal that travels (IP₃) and one that stays in the membrane (DAG). IP₃ opens an ER calcium channel; calcium moves out of the ER and into the cytosol.',
+  reading:[['Early demonstration of IP₃-driven calcium release','https://pubmed.ncbi.nlm.nih.gov/6605482/'],['Early account of DAG and protein kinase C','https://www.nature.com/articles/308693a0']],
+  originalFigure:{src:'/assets/csir/unit04/original/plc-ip3-dag-calcium-biosins.webp',width:1536,height:1024,caption:'PLC cleavage divides a membrane lipid into soluble IP₃ and membrane-retained DAG. IP₃ activates its ER receptor from the cytosolic side; Ca²⁺ then moves from the ER lumen into the cytosol.'}
  }]
 };
