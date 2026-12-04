@@ -8,7 +8,7 @@ export const generalStudySubjects=[
   ['Indian Polity','Constitution; fundamental rights and duties; Parliament; executive; judiciary; federalism; local government'],
   ['Economy','National income; inflation; fiscal policy; monetary policy; development'],
   ['Static GK','Arts and culture; awards; sports; institutions; books; national and international organisations','/exams/static-gk/'],
-  ['State & UT GK','Regional geography, history, culture, administration and economy','/subjects/state-gk/'],
+  ['State & UT GK','All 36 states and union territories: geography, history, culture, administration and economy','/subjects/state-gk/'],
   ['Current Affairs','National; international; science; economy; appointments; sports']]],
  ['reasoning','Reasoning','Verbal, non-verbal, logical and analytical reasoning.','branch',[
   ['Verbal reasoning','Analogy; classification; series; coding and decoding; blood relations; directions; ranking'],
@@ -25,7 +25,7 @@ export const generalStudySubjects=[
   ['Data interpretation','Tables; bar charts; pie charts; line graphs; averages; basic statistics']]],
  ['english','English','Grammar, vocabulary, comprehension and language usage.','book',[
   ['Grammar','Parts of speech; agreement; tense; voice; narration; articles; prepositions; conjunctions'],
-  ['Vocabulary','Synonyms; antonyms; idioms; one-word substitutions; spelling; contextual meaning','/exams/english-practice/'],
+  ['English Vocabulary Practice','Timed practice; synonyms; antonyms; idioms; one-word substitutions; spelling; contextual meaning','/exams/english-practice/'],
   ['Reading and comprehension','Passages; inference; cloze tests; tone; main idea'],
   ['Usage and editing','Error detection; sentence improvement; rearrangement; sentence completion']]],
  ['languages','Languages','Study Kannada; request another language.','book',[
