@@ -100,6 +100,10 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-visual=indeclinable-rain] + .ge-table table")).to_be_visible()
         if slug == "synonyms":
             expect(page.locator("[data-kg-visual=synonym-paths] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(120)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -114,8 +118,14 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-count]")).to_have_text("20 / 120")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("120 / 120")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "antonyms":
             expect(page.locator("[data-kg-visual=antonym-axis] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(120)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -124,8 +134,14 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಕೃತಜ್ಞ")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("120 / 120")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "multiple-meanings":
             expect(page.locator("[data-kg-visual=meaning-fork] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(79)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -134,8 +150,14 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಖಾತೆ")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("79 / 79")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "idioms":
             expect(page.locator("[data-kg-visual=idiom-horizon] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(72)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -144,8 +166,14 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಹಸ್ತಪ್ರತಿ")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("72 / 72")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "proverbs":
             expect(page.locator("[data-kg-visual=proverb-drops] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(58)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -154,6 +182,8 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ದೊಣ್ಣೆ")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("58 / 58")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "figures-of-speech":
             expect(page.locator("[data-kg-visual=figures-river] + .ge-table table")).to_be_visible()
             expect(page.locator("[data-kg-visual=figures-river] + .ge-table table tbody tr")).to_have_count(2)
@@ -171,6 +201,10 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-visual=literature-timeline] + .ge-table table tbody tr")).to_have_count(3)
         if slug == "authors-and-works":
             expect(page.locator("[data-kg-visual=author-work-map] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(100)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -179,8 +213,14 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಕುಮಾರವ್ಯಾಸ")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("100 / 100")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "literary-awards":
             expect(page.locator("[data-kg-visual=award-record-map] + .ge-table table")).to_be_visible()
+            bank_path = "/subjects/general-kannada/reference/" + slug + "/"
+            page.locator(".ge-lesson a[href=\""+bank_path+"\"]").click()
+            expect(page).to_have_url(ORIGIN + bank_path)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
             expect(page.locator("[data-kg-bank-row]")).to_have_count(120)
             search = page.locator("[data-kg-bank-search]")
             expect(search).to_be_enabled()
@@ -189,6 +229,8 @@ def run(browser, width, height):
             expect(page.locator("[data-kg-bank-row]:visible")).to_contain_text("ಅಮರೇಶ ನುಗಡೋಣಿ")
             page.locator("[data-kg-bank-reset]").click()
             expect(page.locator("[data-kg-bank-count]")).to_have_text("120 / 120")
+            page.locator(".ge-lesson a[href=\""+ROOT+slug+"/\"]").click()
+            expect(page).to_have_url(ORIGIN + ROOT + slug + "/")
         if slug == "comprehension":
             expect(page.locator("[data-kg-visual=reading-evidence] + .ge-table table")).to_be_visible()
             expect(page.locator("[data-kg-passage]")).to_have_count(4)
