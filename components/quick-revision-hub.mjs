@@ -44,7 +44,8 @@ export function applyQuickRevisionHubs(pages){
   const cats=categoriesFor(general);
   const target=c=>general&&!shared?generalRoot+c[0]+'/':path+c[0]+'/';
   const body=(general&&!shared?'<p>These revision collections are shared across general examinations. Select material relevant to your official syllabus.</p>':'')+grid(cats.map(c=>card(target(c),c[1],c[2],c[3])));
-  if(existing){existing.content=shell('Quick Revision · '+name,desc,[...base,['Quick Revision']],body);existing.description=desc;}
+  if(existing){const boundary=existing.content.indexOf('</header>');
+   existing.content=boundary>=0?existing.content.slice(0,boundary+9)+body+'</div>':shell('Quick Revision · '+name,desc,[...base,['Quick Revision']],body);existing.description=desc;}
   else add(path,'Quick Revision · '+name,desc,[...base,['Quick Revision']],body);
   if(general&&!shared)return;
   for(const c of cats){

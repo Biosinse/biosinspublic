@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
 import {makeDirectoryPages} from '../components/exam-directory.mjs';
 import {gateXLRoot,gateXLSectionUrl,gateXLSubjects} from '../components/gate-xl-2027.mjs';
 import {examDirectory,yearSlots} from '../data/exam-directory.mjs';
@@ -70,8 +71,10 @@ test('preserves legacy addresses without claiming they are numbered 2027 section
    for(const y of yearSlots)assert.ok(map.has(url+'previous-year-papers/'+y+'/'));
   }
  }
- assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/High-Yield Tables/);
- assert.match(map.get(gateXLRoot+'chemistry/quick-revision/high-yield-tables/').content,/Something’s cooking!/);
+ assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/Something’s cooking!/);
+ const published=new Map(makePages().map(p=>[p.path,p]));
+ assert.match(published.get(gateXLRoot+'chemistry/quick-revision/').content,/High-Yield Tables/);
+ assert.match(published.get(gateXLRoot+'chemistry/quick-revision/high-yield-tables/').content,/Something’s cooking!/);
  assert.doesNotMatch(map.get(gateXLRoot+'general-aptitude/practice/').content,/data-biology-practice/);
  assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Something’s cooking!/);
 });
