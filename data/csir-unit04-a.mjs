@@ -165,5 +165,22 @@ export const unit04A={
   takeaway:'A typical bacterial route is sensor His → regulator Asp. Plant cytokinin signaling illustrates an extended relay, not a different name for a GPCR switch.',
   reading:[['Classic work on nitrogen regulatory kinase and response regulator behavior','https://pubmed.ncbi.nlm.nih.gov/2839825/'],['Identification of an Arabidopsis cytokinin receptor','https://pubmed.ncbi.nlm.nih.gov/11234017/']],
   originalFigure:{src:'/assets/csir/unit04/original/two-component-phosphorelay-biosins.webp',width:1536,height:1024,caption:'A short His-to-Asp transfer is contrasted with an extended plant phosphorelay. The arrows denote conceptual phosphate transfer, not steps for manipulating a signaling system.'}
+ }],
+ A11:[{
+  title:'Plant light signaling: phytochromes, cryptochromes and phototropins',
+  headers:['Photoreceptor or response','Typical light cue and role','Exam distinction'],
+  rows:[
+   ['Phytochromes','Phytochromes are photoreceptors with a bilin chromophore that respond prominently to red and far-red light. They influence germination, seedling development and shade responses.','Phytochrome is a signaling receptor, not chlorophyll in a photosystem.'],
+   ['Pr and Pfr','Red light favors conversion of the red-absorbing Pr form to Pfr. Far-red light favors the reverse. Pfr is the signaling-active form in many classical responses.','Pr and Pfr are named for what each absorbs, not for the light that initially produced it. Different phytochromes show different behavior across conditions.'],
+   ['Reversibility in germination','In classic light-sensitive lettuce seeds, alternating red and far-red treatments can reverse the germination response.','The last effective exposure is useful in that classic case, not a universal rule for all long-duration light responses.'],
+   ['Cryptochromes','Cryptochromes commonly mediate blue-light responses, including changes in seedling growth and clock entrainment.','Blue-light absorption does not identify the receptor uniquely. Phototropins also respond to blue light.'],
+   ['Phototropins','Phototropins are blue-light receptor kinases involved in directional growth, chloroplast positioning and blue-light-induced stomatal responses.','Phototropism is directional growth, not just faster growth on exposure to light.'],
+   ['UVR8','UVR8 is a distinct UV-B photoreceptor that regulates acclimation to UV-B.','Do not group every short-wavelength response under cryptochrome or every light response under phytochrome.'],
+   ['Shade and neighboring plants','Vegetation changes the red-to-far-red balance beneath the canopy. Phytochrome-associated signals can inform plants about nearby vegetation.','A low red-to-far-red ratio is not identical to darkness or a simple decrease in total intensity.'],
+   ['Compare input and output','Photoreceptors integrate wavelength, direction, duration and context. Responses can change growth or the expression of genes.','Name both the light cue and the measured response before choosing between receptors.']
+  ],
+  takeaway:'Red/far-red points first to phytochrome. Blue light can point to cryptochrome or phototropin, so distinguish clock and seedling responses from directional growth.',
+  reading:[['Classic reversible light response in lettuce germination','https://pmc.ncbi.nlm.nih.gov/articles/PMC1063632/'],['Early identification of a blue-light cryptochrome','https://pubmed.ncbi.nlm.nih.gov/8232555/'],['Early work on phototropin and phototropism','https://pubmed.ncbi.nlm.nih.gov/9405347/']],
+  originalFigure:{src:'/assets/csir/unit04/original/plant-light-signaling-biosins.webp',width:1536,height:1024,caption:'Compare red/far-red interconversion of phytochrome, a blue-light cryptochrome response and blue-light phototropic bending. The plant drawings are illustrative and not species-specific.'}
  }]
 };
