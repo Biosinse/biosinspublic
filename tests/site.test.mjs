@@ -53,7 +53,7 @@ test('homepage links to separate exam hubs without placing exam support inside a
  const academics=await readFile(new URL('academics/index.html',root),'utf8');
  assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
- assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/General studies/i);
+ assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/General Study/i);
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
  assert.doesNotMatch(examPage,/href="\/exams\/static-gk\/"/);
  assert.match(examPage,/href="\/exams\/category\/teaching\/"/);
