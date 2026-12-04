@@ -49,7 +49,9 @@ test('homepage links to separate exam hubs without placing exam support inside a
  const biology=await readFile(new URL("biology/index.html",root),"utf8");
  for(const route of ["/academics/","/exams/","/explore/"])assert.ok(biology.includes('class="hub-item biology-pathway-card" href="'+route+'"'),route);
  assert.doesNotMatch(homepage,/href="\/exams\/upessc\/"/);
- assert.match(homepage,/href="\/subjects\/state-gk\/"/);
+ assert.doesNotMatch(homepage,/Aptitude &amp; Exam Support|href="\/subjects\/state-gk\/"/);
+ const awareness=await readFile(new URL("exams/general/study/general-awareness/index.html",root),"utf8");
+ assert.match(awareness,/href="\/subjects\/state-gk\/"/);
  const academics=await readFile(new URL('academics/index.html',root),'utf8');
  assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
