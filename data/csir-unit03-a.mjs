@@ -107,5 +107,21 @@ export const unit03A={
   takeaway:'Identify the lesion before choosing the pathway: altered small base, bulky distortion, copying mismatch, or one or both backbones broken.',
   reading:[['Primary study: DNA glycosylase recognition of an altered base','https://doi.org/10.1038/384087a0'],['Primary study: yeast end joining and homologous repair','https://pubmed.ncbi.nlm.nih.gov/8754818/']],
   originalFigure:{src:'/assets/csir/unit03/original/dna-lesion-comparison-biosins.webp',width:1536,height:1024,caption:'The models distinguish an altered base, a bulky distortion and a break across both backbones. Colors and shapes are illustrative, not particular compounds or repair intermediates.'}
+ }],
+ A6:[{
+  title:'Recombination: homologous exchange and site specificity',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['Homologous recombination','A homologous DNA molecule supplies matching information. The result can be repair, exchange of flanking DNA, or a local sequence change without such exchange.','Homologous means similar sequence, not automatically a crossover or two identical DNA strands.'],
+   ['Meiotic crossover','A crossover can exchange matching segments between two nonsister chromatids of a paired homologous chromosome set.','The participants are neither two sister chromatids of one homolog nor entire unrelated chromosomes.'],
+   ['Counting chromatids','One simple reciprocal crossover between two of the four chromatids yields two chromatids with exchanged distal segments and two without that exchange.','This is a single-event diagram, not a claim that the whole chromosome or every meiosis has exactly one crossover.'],
+   ['Noncrossover outcome','Sequence information can change locally without reciprocal exchange of the DNA on either side of the recombination region.','Do not use gene conversion as a synonym for crossing-over. Conversion can accompany a crossover or occur without one.'],
+   ['Chiasma','A chiasma is a cytologically visible connection between meiotic homologs associated with an earlier crossover.','The DNA-level exchange and the later visible connection are different descriptions of the same relationship.'],
+   ['Site-specific recombination','Natural site-specific recombination depends on molecular recognition of defined short sites rather than a long matching DNA region.','Classify the event by what defines the site, not just by whether its outcome rearranges DNA.'],
+   ['Recombination versus repair','Homology can guide repair from an intact copy, but not every repair event exchanges visible chromosome segments.','Read the evidence first: restoration, flanking exchange and an apparent change at one locus are distinct outcomes.']
+  ],
+  takeaway:'Do not infer mechanism from the word recombination alone. Ask whether recognition depends on extended homology or defined sites, and whether flanking sequences were exchanged.',
+  reading:[['Primary evidence for chromosomal crossing-over in maize','https://doi.org/10.1073/pnas.17.8.492'],['Primary mapping of meiotic crossover and noncrossover outcomes','https://www.nature.com/articles/nature07135']],
+  originalFigure:{src:'/assets/csir/unit03/original/meiotic-crossing-over-biosins.webp',width:1536,height:1024,caption:'One reciprocal exchange involves two nonsister chromatids. The middle two products carry exchanged distal segments; the outer two retain their parental arrangements. Colors mark ancestry, not DNA sequences.'}
  }]
 };

@@ -382,5 +382,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const lesion=byPath.get(unit+'section-a/subsection-a5/table-01/').content;
  assert.match(lesion,/dna-lesion-comparison-biosins[.]webp/);
  assert.match(lesion,/Nucleotide excision repair/);
+ const exchange=byPath.get(unit+'section-a/subsection-a6/table-01/').content;
+ assert.match(exchange,/meiotic-crossing-over-biosins[.]webp/);
+ assert.match(exchange,/Noncrossover outcome/);
  for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
