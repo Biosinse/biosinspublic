@@ -1,3 +1,4 @@
+import {recordLearning} from './learning-history.mjs';
 import {appendOptionFigure,nativeFigure,appendStem} from './paper-question-dom.mjs';
 
 import {counts,choose,summarise,sanitise} from './past-paper-model.mjs';
@@ -80,7 +81,7 @@ if(exam){
   if(!state||state.submitted)return;if(state.timingMode==='flexible'&&state.pausedRemaining!=null){state.deadline=Date.now()+state.pausedRemaining;state.started=state.deadline-p.duration*60000;state.pausedRemaining=null;}active=true;show(q('intro'),false);show(q('results'),false);show(q('active'),true);save();render();stop();clock();if(active)interval=setInterval(clock,500);
  }
  function finish(){
-  if(!state||state.submitted)return;active=false;stop();state.submitted=true;state.finished=Date.now();save();result();
+  if(!state||state.submitted)return;active=false;stop();state.submitted=true;state.finished=Date.now();save();const s=summarise(p,state.answers);recordLearning(localStorage,{id:'paper:'+p.id+':'+state.started,path:location.pathname,title:document.querySelector('h1')?.textContent||'Full paper mock',date:state.finished,total:p.questions.length-s.withheld,correct:s.score==null?null:s.correct,wrong:s.score==null?null:s.wrong,skipped:s.skipped,rows:[]});result();
  }
  function result(){
   const s=summarise(p,state.answers);show(q('active'),false);show(q('intro'),false);show(q('results'),true);show(q('review-list'),false);q('review-list').replaceChildren();

@@ -1,3 +1,4 @@
+import {recordLearning,questionBookmarks,toggleQuestion,renderTopics,bindPresets,updatePresets} from './learning-history.mjs';
 import {appendStem,appendOptionFigure} from './paper-question-dom.mjs';
 import {filterRecords,selectRecords,gradeRecord,scoreRecords} from './csir-pyp-practice-model.mjs';
 
@@ -33,6 +34,12 @@ export function setupCsirPractice(root){
  const builder=q('builder'),session=q('session'),results=q('results'),confirm=q('confirm');
  const historyKey='biosins-csir-pyp-practice:v1:'+location.pathname.replace(/\/?$/,'/')+':'+(root.dataset.initialUnit||'all');
  const draftKey=historyKey+':draft';
+ const practicePath=location.pathname;
+ let retryRows=[];
+ const bookmarkButton=q('bookmark-question');
+ function showBookmark(){const saved=questionBookmarks(localStorage,practicePath).some(r=>r.id===selected[index]?.id);bookmarkButton.setAttribute('aria-pressed',String(saved));bookmarkButton.textContent=saved?'Difficult question saved':'Save difficult question';}
+ bookmarkButton.addEventListener('click',()=>{const r=selected[index];if(r&&toggleQuestion(localStorage,{path:practicePath,id:r.id,title:r.question.stem}))showBookmark();});
+ bindPresets(root,count);
  let bank, pool=[], selected=[], answers=new Map(), index=0, reviewPage=0, countEdited=false, confirmedAction=null, returnFocus=null;
 
  function readDraft(){try{return JSON.parse(localStorage.getItem(draftKey)||'null');}catch{return null;}}
@@ -48,7 +55,7 @@ export function setupCsirPractice(root){
  }
  function validateCount(){
   const max=pool.length, n=count.valueAsNumber;
-  const valid=max>0&&Number.isInteger(n)&&n>=1&&n<=max;
+  const valid=max>0&&Number.isInteger(n)&&n>=1&&n<=max;updatePresets(root,count,max);
   count.disabled=max===0;count.max=String(max||1);
   q('start').disabled=!valid;q('use-max').hidden=valid||max===0;
   count.setAttribute('aria-invalid',String(max>0&&!valid));
@@ -170,7 +177,7 @@ export function setupCsirPractice(root){
   });
   originLinks(q('origins'),record);
   q('prev').disabled=index===0;q('next').disabled=index===selected.length-1;
-  updateAnswerProgress();
+  updateAnswerProgress();showBookmark();
   if(focus)q('progress').focus();
  }
  function closeConfirm({focus=true}={}){
@@ -185,6 +192,9 @@ export function setupCsirPractice(root){
  function finish(){
   const score=scoreRecords(selected,answers);
   writeHistory(score);clearDraft();
+  const rows=selected.map(r=>({topic:unitLabel(bank.taxonomy.find(u=>u.id===r.primary?.unitId))||'Unclassified',outcome:gradeRecord(r,answers.get(r.id)).outcome}));
+  retryRows=selected.filter(r=>gradeRecord(r,answers.get(r.id)).outcome!=='correct');q('retry-mistakes').hidden=!retryRows.length;renderTopics(q('topic-summary'),rows);
+  recordLearning(localStorage,{id:'csir:'+crypto.randomUUID(),path:practicePath,title:'CSIR NET · PYP practice',date:Date.now(),...score,rows});
   q('score').replaceChildren(
    el('p',marks(score.marks)+' / '+marks(score.maxMarks)+' marks','csir-pace-score'),
    el('p',[plural(score.correct,'correct answer'),plural(score.wrong,'incorrect answer'),score.skipped+' skipped',score.accuracy+'% accuracy on attempted questions'].join(' · '))
@@ -249,6 +259,7 @@ export function setupCsirPractice(root){
   else{closeConfirm({focus:false});finish();}
  });
  q('restart').addEventListener('click',reset);
+ q('retry-mistakes').addEventListener('click',()=>{if(!retryRows.length)return;selected=retryRows.slice();answers=new Map();index=0;results.hidden=true;builder.hidden=true;session.hidden=false;renderHistory();renderQuestion({focus:true});});
  q('review-prev').addEventListener('click',()=>{if(reviewPage>0){reviewPage--;renderReview({focus:true});}});
  q('review-next').addEventListener('click',()=>{if((reviewPage+1)*REVIEW_PAGE_SIZE<selected.length){reviewPage++;renderReview({focus:true});}});
  q('show-review').addEventListener('click',()=>{
