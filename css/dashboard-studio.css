@@ -51,3 +51,10 @@ html[data-reading-dark=true] .dashboard-studio-page{--dash-ink:#f0f5e9;--dash-co
 }
 @media(prefers-reduced-motion:reduce){.dashboard-studio-page a[data-dashboard-mode]{transition:none;animation:none;transform:none}}
 @media print{.dashboard-studio-page .dashboard-mode-art{display:none!important}}
+
+/* Separate titles and art physically, including long mobile titles. */
+.dashboard-studio-page a[data-dashboard-mode]>:is(h3,strong,p,span:not(.dashboard-mode-art)){max-width:58%}
+.dashboard-studio-page .directory-actions:not([data-view=list])>a[data-dashboard-mode=study]{padding-bottom:190px!important}
+.dashboard-studio-page .directory-actions:not([data-view=list])>a[data-dashboard-mode=study]>:is(h3,p){max-width:100%}
+.dashboard-studio-page .directory-actions[data-view=list]>a[data-dashboard-mode]>:is(h3,p){max-width:calc(100% - 100px)}
+@media(max-width:900px){.dashboard-studio-page .directory-actions:not([data-view=list])>a[data-dashboard-mode=study]{padding-bottom:clamp(18px,2vw,30px)!important}.dashboard-studio-page .directory-actions:not([data-view=list])>a[data-dashboard-mode=study]>:is(h3,p){max-width:58%}}
