@@ -90,7 +90,7 @@ ${button('Start learning','/')}
 };
 export function makePages(){
 const pages=[];const add=(path,title,description,pillar,content,bodyClass='',extra={})=>pages.push({path,title,description,pillar,content,bodyClass,...extra});
-add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css']});
+add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css','/css/exam-selection.css'],scripts:['/js/exam-selection.js']});
 add('/biology/','Biology & Life Sciences','Choose academic biology, competitive examinations or explore the living world.','',biologyLanding(),'biology-landing-page',{styles:['/css/learning-hubs.css']});
 add('/academics/','Academics','Biology learning pathways from school to university.','academics',academicLanding());
 for(const l of levels)add('/academics/'+l.slug+'/',l.name,l.description,'academics',levelPage(l));
