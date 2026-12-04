@@ -1,3 +1,4 @@
+import {unit03D} from './csir-unit03-d.mjs';
 import {unit03C} from './csir-unit03-c.mjs';
 import {unit03B} from './csir-unit03-b.mjs';
 import {unit03A} from './csir-unit03-a.mjs';
@@ -11,4 +12,4 @@ export const unit03Sections=[
  ['D','Control of gene expression at transcription and translation level',[
   'Gene regulation in phages and viruses','Prokaryotic gene regulation','Eukaryotic transcriptional and translational control','Chromatin and gene silencing','Epigenetic regulation and memory']]
 ];
-export const unit03Detailed={...unit03A,...unit03B,...unit03C};
+export const unit03Detailed={...unit03A,...unit03B,...unit03C,...unit03D};
