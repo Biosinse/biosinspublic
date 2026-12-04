@@ -1,3 +1,4 @@
+import {unit03Detailed} from '../data/csir-unit03-detailed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
@@ -13,7 +14,7 @@ test('revision library is scoped to CSIR and linked from Quick Revision',()=>{
  assert.ok(byPath.get(root+'quick-revision/').content.includes(tableLibraryRoot));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
- assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,114+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
+ assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,118+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
  assert.equal(byPath.size,pages.length);
 });
 test('all unit, section, and subsection routes contain real native tables and valid links',()=>{
@@ -342,4 +343,21 @@ test('Unit 02 all 38 official concept groups have working illustrated table page
  assert.ok(unit02Extended.E3[0].rows.every(row=>row.slice(1).every(c=>c.split(/\s+/).length>=8)));
  assert.match(e3,/https:\/\/pmc\.ncbi\.nlm\.nih\.gov\/articles\/PMC7157936\//);
 
+});
+
+test('Unit 03 publishes only reviewed illustrated topics and preserves starter links',()=>{
+ const unit=tableUnitUrl(2);
+ const page=byPath.get(unit).content;
+ for(const letter of ['a','b','c','d'])assert.ok(page.includes(unit+'section-'+letter+'/'));
+ const section=unit+'section-a/', sub=section+'subsection-a1/';
+ assert.ok(byPath.get(section).content.includes(sub));
+ assert.match(byPath.get(unit+'section-b/').content,/In preparation/);
+ assert.ok(!byPath.has(unit+'section-b/subsection-b1/'));
+ const t=unit03Detailed.A1[0], html=byPath.get(sub+'table-01/').content;
+ assert.ok(html.includes('class="hy-figure-media hy-enlarge-figure" href="'+t.originalFigure.src+'" target="_blank"'));
+ assert.equal((html.match(/<th scope="row">/g)||[]).length,t.rows.length);
+ assert.ok(t.rows.every(r=>r.length===3&&r.slice(1).every(c=>c.split(/\s+/).length>=8)));
+ assert.match(html,/Exam takeaway/);
+ assert.match(html,/No exact PYQ mapping verified/);
+ for(const [,href] of html.matchAll(/href="(\/exams\/csir-net\/life-sciences\/quick-revision\/high-yield-tables\/[^"]*)"/g))assert.ok(byPath.has(href),href);
 });
