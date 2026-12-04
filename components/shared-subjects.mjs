@@ -10,7 +10,7 @@ export const kannadaRoot=subjectRoot+'general-kannada/';
 export const legacyKannada='/exams/general/state/karnataka/fda-sda/paper-2/kannada/';
 export const stateGkRoot=subjectRoot+'state-gk/';
 export const apRoot=stateGkRoot+'andhra-pradesh/';
-const card=(title,description,url,mark='book')=>'<a class="directory-card" href="'+e(url)+'">'+icon(mark,'ge-mark')+'<h3>'+e(title)+'</h3><p>'+e(description)+'</p><span class="text-link">Explore '+icon('arrow')+'</span></a>';
+const card=(title,description,url,mark='book')=>'<a class="directory-card" href="'+e(url)+'">'+icon(mark,'ge-mark')+'<h3>'+e(title)+'</h3><p>'+e(description)+'</p></a>';
 const grid=cards=>'<div class="directory-grid">'+cards.join('')+'</div>';
 const section=(title,html)=>'<section class="directory-group"><h2>'+e(title)+'</h2>'+html+'</section>';
 const page=(path,title,description,crumbs,body,extra={})=>({path,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css','/css/shared-subjects.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / Shared subject library',title:e(title),description:e(description),crumbs})+body+'</div>',indexable:true,...extra});

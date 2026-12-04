@@ -19,14 +19,14 @@ const generalRoot='/exams/general/quick-revision/';
 const csirRoot='/exams/csir-net/life-sciences/quick-revision/';
 const generalCategories=revisionCategories.filter(c=>c[0]!=='experimental-predictions').map(c=>c[0]==='mechanisms'?[c[0],'Methods & Flowcharts','Follow grammar rules, reasoning methods and problem-solving steps.',c[3]]:c[0]==='images'?[c[0],'High-Yield Images & Maps','Revise maps, timelines and visual concepts.',c[3]]:c);
 const categoriesFor=(general)=>general?generalCategories:revisionCategories;
-const card=(url,title,copy,symbol)=>'<a class="directory-card" href="'+escape(url)+'">'+scientificIcon(symbol)+'<h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p><span class="text-link">Explore →</span></a>';
+const card=(url,title,copy,symbol)=>'<a class="directory-card" href="'+escape(url)+'">'+scientificIcon(symbol)+'<h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p></a>';
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
 const shell=(title,desc,crumbs,body)=>'<div class="container exam-directory">'+pageIntro({eyebrow:'BioSins / Quick Revision',title:escape(title),description:escape(desc),crumbs})+body+'</div>';
 const flashcards=(items,label)=>'<section class="directory-group"><h2>'+escape(label)+'</h2><p>Recall the answer before opening each card. Close it to try again.</p>'+items.map(([q,a])=>'<details class="directory-notice"><summary><strong>'+escape(q)+'</strong></summary><p>'+escape(a)+'</p></details>').join('')+'</section>';
 const biologyRecall=[['Which bacterial DNA polymerase is the principal replicative enzyme in E. coli?','DNA polymerase III.'],['Which eukaryotic polymerase primarily synthesizes the leading strand?','DNA polymerase ε.'],['What is the function of PCNA?','It is the eukaryotic sliding clamp that increases polymerase processivity.'],['Which ETC complex does not pump protons?','Complex II.'],['Which caspase initiates the intrinsic apoptotic pathway?','Caspase-9.']];
 const generalRecall=[['What is 15% of 200?','30.'],['What is the formula for simple interest?','Principal × rate × time / 100, with annual rate in percent and time in years.'],['What is a synonym of concise?','Brief or succinct.'],['What is the difference between a ratio and a proportion?','A ratio compares quantities; a proportion states that two ratios are equal.']];
 function insertLink(page,url){
- const link='<section class="directory-group"><h2>Quick Revision</h2>'+grid([card(url,'Quick Revision','Choose your revision method.','spark')])+'</section>';
+ const link='<section class="directory-group"><h2>Quick Revision</h2>'+grid([card(url,'Quick Revision','Tables, visual summaries and concise concept review.','spark')])+'</section>';
  const at=page.content.lastIndexOf('</div>');
  if(at>=0)page.content=page.content.slice(0,at)+link+page.content.slice(at);
 }

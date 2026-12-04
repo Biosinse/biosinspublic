@@ -71,3 +71,37 @@ html[data-reading-motion=true] a::after{animation:none!important}
 .quick-presets{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}.quick-presets span{font-size:13px;color:var(--muted)}.quick-presets button{min-width:44px}.quick-presets button[aria-pressed=true]{border-color:#527a51;box-shadow:inset 0 0 0 1px #527a51}.practice-topic-summary{margin:18px 0;overflow-wrap:anywhere}.practice-topic-summary p{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.workspace-favourite{min-height:44px;border:1px solid var(--line);border-radius:9px;padding:8px 14px;background:var(--surface);color:var(--ink);margin:0 0 18px}.workspace-favourite[aria-pressed=true]{border-color:#91ae7d}.diagram-zoom-button{min-height:44px;margin:8px 0;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);padding:8px 12px}.diagram-dialog{width:min(96vw,1600px);height:min(94vh,1000px);max-width:96vw;max-height:94vh;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;overflow:auto}.diagram-dialog::backdrop{background:#07140ed9}.diagram-dialog img{display:block;max-width:100%;max-height:80vh;margin:auto;object-fit:contain}.diagram-dialog button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);margin-bottom:10px}.diagram-dialog[data-zoom=true] img{max-width:none;max-height:none;width:150%;height:auto}.directory-grid[data-view=list]{grid-template-columns:minmax(0,1fr)}.directory-grid[data-view=list] .directory-card{min-height:0;display:grid;grid-template-columns:48px minmax(0,1fr);gap:5px 16px;padding:14px}.directory-grid[data-view=list] .directory-card>:is(.science-icon,.directory-icon,.ge-mark){grid-column:1;grid-row:1/5;align-self:center}.directory-grid[data-view=list] .directory-card>:not(.science-icon):not(.directory-icon):not(.ge-mark){grid-column:2}.directory-grid[data-view=list] .directory-card h3{font-size:18px}.directory-grid[data-view=list] .directory-card p{margin:0}.directory-view-control{display:flex;gap:8px;align-items:center;margin:10px 0}.directory-view-control button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.directory-view-control button[aria-pressed=true]{border-color:#739965;box-shadow:inset 0 0 0 1px #739965}
 
 .library-suggestions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.library-suggestions p{width:100%;font-size:13px;color:var(--muted)}.library-suggestions a{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--surface);color:var(--ink);overflow-wrap:anywhere;max-width:100%;display:inline-block}.open-library mark{background:#e7d89a;color:#233927;border-radius:2px}.open-library [data-library-results]{content-visibility:auto;contain-intrinsic-size:auto 500px}
+
+/* Illustrated whole-card navigation. The original routes and accessible names remain intact. */
+.card-illustration{display:block;width:108px;height:76px;max-width:100%;flex:none;pointer-events:none;margin-top:auto;margin-left:auto;align-self:flex-end}
+.card-illustration svg{display:block;width:100%;height:100%;overflow:visible}
+:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.up-exam-card,.gate-xl-card,.level-card,.ecology-section-card,.article-card)>.card-illustration{margin-top:2px;margin-bottom:-5px}
+:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.gate-xl-card)>.card-illustration{position:absolute;top:12px;right:14px;margin:0;width:100px;height:70px}
+:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.gate-xl-card):has(>.card-illustration){position:relative;isolation:isolate}
+:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.gate-xl-card):has(>.card-illustration)>.eyebrow{padding-right:0}
+:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.gate-xl-card):has(>.card-illustration)>:is(.directory-icon,.ge-mark,.hub-letter,.gate-xl-card-icon,.biology-pathway-symbol,svg.icon){margin-bottom:10px;min-height:44px}
+:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.gate-xl-card):has(>.card-illustration)>h3:first-child{padding-top:67px}
+.hub-quick-card:has(>.card-illustration),.hub-quick-card.home-practice-card:has(>.card-illustration){grid-template-columns:42px minmax(0,1fr) 72px;gap:10px}
+.hub-quick-card>.card-illustration{width:72px;height:51px;margin:0}
+.directory-grid[data-view=list] .directory-card>.card-illustration{position:static;grid-column:3;grid-row:1/span 3;width:76px;height:54px;margin:auto 0}
+.directory-grid[data-view=list] .directory-card:has(>.card-illustration){grid-template-columns:48px minmax(0,1fr) 76px}
+.directory-grid[data-view=list] .directory-card:has(>.card-illustration)>:is(.directory-icon,.ge-mark){margin-bottom:0}
+.ge-focus-card{position:relative}
+.ge-focus-main{display:flex;flex:1;flex-direction:column;gap:8px;min-width:0;color:inherit;text-decoration:none}
+.ge-focus-main>.card-illustration{position:absolute;top:11px;right:12px;width:84px;height:60px;margin:0}
+.ge-focus-main>.directory-icon{margin-bottom:9px}
+.ge-focus-main::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+.ge-schedule-source{position:relative;z-index:3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);color:var(--ink);background:var(--surface);align-self:flex-end}
+.ge-schedule-source:focus-visible,.ge-focus-main:focus-visible{outline:3px solid #a0ae62;outline-offset:3px}
+.ge-schedule-footnote{font-size:13px;color:var(--muted);margin:0 0 18px}
+.directory-card:has(>.card-illustration)>.eyebrow:empty{display:none}
+html[data-reading-dark=true] .card-illustration{filter:saturate(.85);opacity:.94}
+@media(max-width:520px){:is(.directory-card,.hub-item,.up-subject-card,.up-unit-card,.gate-xl-card)>.card-illustration{width:84px;height:60px;right:10px;top:10px}.directory-grid[data-view=list] .directory-card:has(>.card-illustration){grid-template-columns:44px minmax(0,1fr) 55px;gap:5px 10px}.directory-grid[data-view=list] .directory-card>.card-illustration{width:55px;height:40px}.hub-quick-card:has(>.card-illustration),.hub-quick-card.home-practice-card:has(>.card-illustration){grid-template-columns:42px minmax(0,1fr) 58px}.hub-quick-card>.card-illustration{width:58px;height:42px}}
+@media print{.card-illustration{display:none!important}}
+
+/* Keep artwork clear of headings and preserve compact list columns. */
+.directory-grid[data-view=list] .directory-card:has(>.card-illustration)>.card-illustration{grid-column:3!important;grid-row:1/span 4;align-self:center}
+:is(.hub-item,.gate-xl-card):has(>.card-illustration)>:is(svg.icon,.gate-xl-card-icon){margin-bottom:20px}
+.ge-category-card:has(>.card-illustration)>.ge-category-medallion{margin-bottom:8px}
+.ge-focus-main>.directory-icon{width:52px;height:52px}
+@media(max-width:420px){.directory-grid[data-view=list] .directory-card:has(>.card-illustration){grid-template-columns:44px minmax(0,1fr) 50px}.directory-grid[data-view=list] .directory-card>.card-illustration{width:50px;height:36px}}
