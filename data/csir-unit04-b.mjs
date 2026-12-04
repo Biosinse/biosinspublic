@@ -78,5 +78,21 @@ export const unit04B={
   takeaway:'Focal adhesion: actin. Hemidesmosome: keratin intermediate filaments. Inside-out changes ligand binding; outside-in changes intracellular behavior.',
   reading:[['Talin and integrin activation','https://pubmed.ncbi.nlm.nih.gov/14526080/'],['Integrin α6β4 at hemidesmosomes','https://pubmed.ncbi.nlm.nih.gov/2026654/']],
   originalFigure:{src:'/assets/csir/unit04/original/integrins-matrix-attachment-biosins.webp',width:1536,height:1024,caption:'Two cell–matrix attachments are compared: a focal adhesion connecting to actin and a hemidesmosome connecting to keratin. Integrins span the cell membrane; adaptors link them to cytoskeletal structures.'}
+ }],
+ B6:[{
+  title:'Chemical and electrical synapses: compare their routes and timing',
+  headers:['Feature','Chemical synapse','Electrical synapse or exam distinction'],
+  rows:[
+   ['Physical pathway','A signal crosses an extracellular cleft as released neurotransmitter. The transmitter binds receptors on a responding cell.','An electrical synapse directly connects cells through gap-junction channels that can pass ions.'],
+   ['Presynaptic event','An arriving action potential can open voltage-gated calcium channels in the terminal. Calcium entry can trigger vesicle fusion.','At an electrical synapse, transmitter-containing vesicles are not needed for current to pass through the junction.'],
+   ['Quantal release','Individual vesicle-fusion events can produce discrete contributions to the postsynaptic response.','Quantal release describes packaged transmitter, not the propagation of an electrical impulse down the axon.'],
+   ['Postsynaptic effect','The transmitter can open ion channels directly or signal through a metabotropic receptor. An effect can be excitatory or inhibitory.','A current through an electrical junction usually reflects voltage differences and channel properties, not activation of a transmitter receptor by release.'],
+   ['Delay','Several steps separate depolarization from the postsynaptic response, so chemical transmission usually has a measurable synaptic delay.','Direct electrical coupling is generally rapid. It still depends on channel conductance and the electrical properties of the cells.'],
+   ['Direction','Most familiar chemical synapses have distinct release and reception sides, creating a usual direction of transmission.','Many electrical synapses pass current in both directions, but some rectify. Do not treat bidirectionality as universal.'],
+   ['Functional advantages','Chemical synapses offer multiple receptor types, diverse responses and many forms of plasticity.','Electrical coupling can help synchronize activity. These are typical advantages, not claims of exclusivity.']
+  ],
+  takeaway:'Chemical: calcium entry, vesicle fusion, transmitter, receptor. Electrical: ion current through a channel already connecting two cells.',
+  reading:[['Classical quantal analysis at the motor end plate','https://pubmed.ncbi.nlm.nih.gov/13175199/'],['Classical work on an electrical synapse','https://pubmed.ncbi.nlm.nih.gov/13642302/']],
+  originalFigure:{src:'/assets/csir/unit04/original/chemical-electrical-synapses-biosins.webp',width:1536,height:1024,caption:'Chemical transmission uses vesicle release into a cleft; electrical transmission uses channels joining adjacent cytosols. The drawings are schematic and the cleft widths are not to scale.'}
  }]
 };
