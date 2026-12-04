@@ -39,7 +39,7 @@ test('official subjects, sources and study paths expose every section and a stab
   for(const [i,section] of subject.sections.entries()){
    const url=gateXLSectionUrl(subject,i), page=map.get(url);
    assert.ok(page.title===section.title);
-   assert.ok(dashboard.content.includes('href="'+url+'"'));
+   assert.ok(!dashboard.content.includes('href="'+url+'"'));
    assert.ok(study.content.includes('href="'+url+'"'));
    assert.ok(page.content.includes(subject.officialUrl));
    assert.ok(page.content.includes('href="'+root+'study/"'));

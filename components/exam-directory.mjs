@@ -68,7 +68,8 @@ const categoryInfo={ug:['Undergraduate entrance exams','NEET, CUET UG, IISER, NE
 const cuetLevelRoot=level=>'/exams/cuet/'+level+'/';
 const cuetPapers=(e,level)=>e.papers.filter(p=>p.slug.startsWith(level+'-'));
 const cuetCard=(e,level)=>card(cuetLevelRoot(level),'CUET '+level.toUpperCase(),e.cycle||'Exam pathway',cuetPapers(e,level).length+' subject or paper pathways',examSymbol(e.slug));
-const categoryExams=key=>examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?[cuetCard(e,key)]:[]):e.group===key?[card(e.existing||(e.slug==='csir-net'&&e.papers.length===1?paperRoot(e,e.papers[0]):root(e)),e.name,e.cycle||'Exam pathway',e.slug==='csir-net'&&e.papers.length===1?e.papers[0].name:e.papers.length+' subject or paper pathways',examSymbol(e.slug))]:[]);
+const directSubject=e=>e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug);
+const categoryExams=key=>examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?[cuetCard(e,key)]:[]):e.group===key?[card(e.existing||(directSubject(e)?paperRoot(e,e.papers[0]):root(e)),e.name,e.cycle||'Exam pathway',directSubject(e)?e.papers[0].name:e.papers.length+' subject or paper pathways',examSymbol(e.slug))]:[]);
 export function directoryLanding(){return grid(groups.map(([key])=>{const [title,copy,symbol]=categoryInfo[key];const count=categoryExams(key).length;return card(categoryRoot(key),title,count+' exam pathways',copy,symbol);}));}
 const actions=(url,unit=false)=>'<div class="directory-grid directory-actions">'+[card(url+'study/','Study','Learn','Detailed lessons and concept explanations.','book'),card(url+'quick-revision/','Quick Revision','Review','Concise revision material.','spark'),card(url+'previous-year-papers/','Previous Year Papers','Explore archives',unit?'Unit-tagged questions by year.':'Browse examination papers by year.','paper'),card(url+'practice/','Practice at Your Own Pace','Personalise','Choose units, sections, topics and question count.','practice')].join('')+'</div>';
 const yearGrid=(url,exam,paper)=>grid(yearSlots.map(y=>{const py=exam&&paper?originalPaper(exam.slug,paper.slug,y):null;return card(url+y+'/',String(y),py?'Original paper available':'Archive year',py?py.session+' · '+py.questions.length+' questions · Attend or view':'Check paper availability.','calendar');}));
@@ -96,35 +97,37 @@ for(const [key] of groups){
 }
 for(const e of examDirectory){
  if(e.existing)continue;
- if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base,yearSlots});continue;}
- const er=root(e), ec=[...base,[e.name,er]];
- if(!(e.slug==='csir-net'&&e.papers.length===1))add(er,e.name,e.slug==='cuet'?'Choose your examination level.':'Choose your subject or examination paper.',[...base,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?grid(['ug','pg'].map(level=>cuetCard(e,level))):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name))))),e.slug==='csir-net'||e.slug==='upessc');
+ if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base:[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]],yearSlots});continue;}
+ const er=root(e), categoryCrumbs=[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]], ec=[...categoryCrumbs,[e.name,er]];
+ if(!(directSubject(e)))add(er,e.name,e.slug==='cuet'?'Choose your examination level.':'Choose your subject or examination paper.',[...categoryCrumbs,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?grid(['ug','pg'].map(level=>cuetCard(e,level))):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name))))),e.slug==='csir-net'||e.slug==='upessc');
  if(e.slug==='cuet')for(const level of ['ug','pg']){
   const title='CUET '+level.toUpperCase(), categoryTitle=categoryInfo[level][0];
   add(cuetLevelRoot(level),title,'Choose your subject or examination paper.',[...base,[categoryTitle,categoryRoot(level)],[title]],source(cuetPapers(e,level)[0]?.source||e.source)+grid(cuetPapers(e,level).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))),true);
  }
  for(const p of e.papers){
- const pr=paperRoot(e,p), pc=[...ec,[p.name,pr]];
+ const pr=paperRoot(e,p), parent=e.slug==='cuet'?[...base,[categoryInfo[p.slug.split('-')[0]][0],categoryRoot(p.slug.split('-')[0])],['CUET '+p.slug.split('-')[0].toUpperCase(),cuetLevelRoot(p.slug.split('-')[0])]]:directSubject(e)?categoryCrumbs:ec, pc=[...parent,[p.name,pr]];
  const intro='Choose how you want to prepare. Study and revision contain the unitwise outline; practice lets you build your own session.';
- const dashboard=source(p.source||e.source)+actions(pr);
- add(pr,p.name,intro,[...ec,[p.name]],dashboard,e.slug==='csir-net'||e.slug==='upessc');
+ const dashboard=(directSubject(e)&&e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(p.source||e.source)+actions(pr);
+ add(pr,p.name,intro,[...parent,[p.name]],dashboard,e.slug==='csir-net'||e.slug==='upessc');
  // Keep the former exam URL working without showing a redundant subject selector.
- if(lsArchive(e,p)&&e.papers.length===1)add(er,p.name,intro,[...base,[p.name]],dashboard,false);
+ if(directSubject(e))add(er,p.name,intro,[...categoryCrumbs,[p.name]],dashboard,false);
  add(pr+'practice/',p.name+' · Practice at Your Own Pace','Build a personalised biology practice session.',[...pc,['Practice at Your Own Pace']],practiceBody(e,p));
  addPracticeAssets(pages.at(-1),e,p);
  for(const [kind,label] of [['study','Study'],['quick-revision','Quick Revision']]){
- add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
+ add(pr+kind+'/',p.name+' · '+label,'Choose a unit to continue.',[...pc,[label]],grid(p.units.map((u,i)=>card(kind==='quick-revision'&&lsArchive(e,p)?tableUnitUrl(i):unitRoot(e,p,i)+kind+'/',u,'Unit '+(i+1),label,unitSymbol(u,p)))));
  }
  if(lsArchive(e,p))addHighYieldPages({add,card,grid,p,pc,unitSymbol});
  const archive=pr+'previous-year-papers/';
  if(lsArchive(e,p)){
- add(archive,p.name+' · Previous Year Papers','Browse by examination year, cycle, date and shift.',[...pc,['Previous Year Papers']],lsNotice+lsYearGrid(archive)+'<h2 class="directory-heading">Unit-specific previous-year questions</h2>'+grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'previous-year-papers/',u,'Unit '+(i+1),'Browse unit-tagged archive.',unitSymbol(u,p)))));
+ add(archive,p.name+' · Previous Year Papers','Choose how to browse previous questions.',[...pc,['Previous Year Papers']],grid([card(archive+'by-year/','Year-wise papers','Full examination papers','Choose year, session and shift.','calendar'),card(archive+'by-unit/','Unit-wise questions','Topic-tagged practice','Choose a syllabus unit.','practice')]));
+ add(archive+'by-year/',p.name+' · Year-wise papers','Choose an examination year.',[...pc,['Previous Year Papers',archive],['Year-wise papers']],lsNotice+lsYearGrid(archive));
+ add(archive+'by-unit/',p.name+' · Unit-wise questions','Choose a unit to practise tagged questions.',[...pc,['Previous Year Papers',archive],['Unit-wise questions']],grid(p.units.map((u,i)=>card(unitRoot(e,p,i)+'practice/',u,'Unit '+(i+1),'Practice tagged questions',unitSymbol(u,p)))));
  for(const y of lsYears){
  const yr=archive+y+'/',yc=[...pc,['Previous Year Papers',archive],[String(y),yr]],cycles=lsEntries(y);
- add(yr,p.name+' · '+y,'Choose the official examination cycle.',[...pc,['Previous Year Papers',archive],[String(y)]],lsNotice+grid(cycles.map(c=>card(yr+c.slug+'/',c.label,c.entries.some(x=>x.status==='ready')?'Original paper available':c.entries.every(x=>x.status==='scheduled')?'Upcoming examination':'Archive cycle',c.date+' · '+c.entries.length+' paper entr'+(c.entries.length===1?'y':'ies')+(c.entries.some(x=>x.status==='ready')?' · Attend Mock or View Paper':''),'calendar')))+(y===2022?'<h2 class="directory-heading">Merged examination cycle</h2>'+grid([card(archive+'2023/december-2022-june-2023/','December 2022 – June 2023','Merged cycle','6 June 2023 · Shift 1 and Shift 2','calendar')]):''));
+ add(yr,p.name+' · '+y,'Choose the official examination cycle.',[...pc,['Previous Year Papers',archive],[String(y)]],lsNotice+grid(cycles.map(c=>card(yr+c.slug+'/'+(c.entries.length===1?c.entries[0].slug+'/':''),c.label,c.entries.some(x=>x.status==='ready')?'Original paper available':c.entries.every(x=>x.status==='scheduled')?'Upcoming examination':'Archive cycle',c.date+' · '+c.entries.length+' paper entr'+(c.entries.length===1?'y':'ies')+(c.entries.some(x=>x.status==='ready')?' · Attend Mock or View Paper':''),'calendar')))+(y===2022?'<h2 class="directory-heading">Merged examination cycle</h2>'+grid([card(archive+'2023/december-2022-june-2023/','December 2022 – June 2023','Merged cycle','6 June 2023 · Shift 1 and Shift 2','calendar')]):''));
  for(const c of cycles){
  const cr=yr+c.slug+'/',cc=[...yc,[c.label,cr]];
- add(cr,p.name+' · '+c.label,'Choose the individual examination paper.',[...yc,[c.label]],grid(c.entries.map(x=>card(cr+x.slug+'/',x.label,x.status==='ready'?'Original paper available':x.status==='scheduled'?'Upcoming':'Awaiting import',x.date||c.date,'paper'))));
+ if(c.entries.length>1)add(cr,p.name+' · '+c.label,'Choose the individual examination paper.',[...yc,[c.label]],grid(c.entries.map(x=>card(cr+x.slug+'/',x.label,x.status==='ready'?'Original paper available':x.status==='scheduled'?'Upcoming':'Awaiting import',x.date||c.date,'paper'))));
  for(const x of c.entries){
  const xr=cr+x.slug+'/',xc=[...cc,[x.label,xr]];
  if(x.status==='ready'){
@@ -138,6 +141,8 @@ for(const e of examDirectory){
  add(xr,p.name+' · '+c.label+' · '+x.label,x.status==='scheduled'?'Scheduled examination; no original paper exists yet.':'Original paper awaiting import.',[...cc,[x.label]],'<div class="directory-notice"><strong>'+escape(x.status==='scheduled'?'Upcoming examination':'Awaiting original paper import')+'</strong><p>'+escape(x.date||c.date)+'. '+(x.status==='scheduled'?'Attend Mock and View Paper will become available only after the exam and source validation.':'Attend Mock and View Paper will become available only after the distinct source paper is imported and checked.')+'</p></div>');
  }
  }
+ }
+ if(c.entries.length===1){const target=pages.find(page=>page.path===cr+c.entries[0].slug+'/');pages.push({...target,path:cr,indexable:false});}
  }
  }
  }else{
@@ -158,8 +163,8 @@ for(const e of examDirectory){
  add(ur,u,'Choose how to prepare this topic.',[...pc,[u]],actions(ur,true)+existing);
  add(ur+'practice/',u+' · Practice at Your Own Pace','Build a session with this unit preselected.',[...uc,['Practice at Your Own Pace']],practiceBody(e,p,String(i+1).padStart(2,'0')));
  addPracticeAssets(pages.at(-1),e,p);
- add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],existing||pending('Study'));
- add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],lsArchive(e,p)?grid([card(tableUnitUrl(i),'High-Yield Tables','Unit '+(i+1),'Choose a section and subsection.','book')]):pending('Quick revision'));
+ add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
+ if(lsArchive(e,p)){const target=pages.find(page=>page.path===tableUnitUrl(i));pages.push({...target,path:ur+'quick-revision/',indexable:false});}else add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
  add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+(lsArchive(e,p)?lsYearGrid(ua):yearGrid(ua))+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
  for(const y of (lsArchive(e,p)?lsYears:yearSlots))add(ua+y+'/',u+' · '+y,'Unit-specific question availability.',[...uc,['Previous Year Papers',ua],[String(y)]],yearNote(e,true)+'<p>'+button('Full paper archive for '+y,archive+y+'/','outline')+'</p>');

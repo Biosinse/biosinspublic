@@ -76,7 +76,7 @@ function subjectDashboard(subject){
  return html('subject',subjectIntro(subject)+
    '<nav class="gate-xl-mode-nav" aria-label="'+escape(subject.title+' preparation methods')+'"><ul>'+
    Object.entries(settings).map(([slug,[title,copy]])=>'<li><a href="'+escape(href+slug+'/')+'"><strong>'+escape(title)+'</strong><span>'+escape(copy)+'</span></a></li>').join('')+
-   '</ul></nav><section class="gate-xl-group" aria-labelledby="xl-sections">'+h2('xl-sections','Syllabus sections')+sectionList(subject,true)+'</section>');
+   '</ul></nav>');
 }
 
 function studyIndex(subject){
