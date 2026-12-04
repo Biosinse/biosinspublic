@@ -65,7 +65,13 @@ def run(browser, width):
     if width>=1366:
         assert page.locator(".ge-portal").evaluate("(e)=>e.getBoundingClientRect().width >= innerWidth - 90")
     check(page, KANNADA)
-    chapters = page.locator("main a.directory-card")
+    revision_link = page.locator('main a.directory-card[href="'+KANNADA+'quick-revision/"]')
+    expect(revision_link).to_have_count(1)
+    revision_link.click()
+    check(page, KANNADA+"quick-revision/")
+    expect(page.locator("main a.directory-card")).to_have_count(9)
+    page.goto(ORIGIN+KANNADA)
+    chapters = page.locator('main a.directory-card:not([href="'+KANNADA+'quick-revision/"])')
     expect(chapters).to_have_count(26)
     assert chapters.first.evaluate("(e)=>getComputedStyle(e,'::after').animationName") == "none"
     chapters.first.click(position={"x":12,"y":12})
