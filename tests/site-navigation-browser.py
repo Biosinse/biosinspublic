@@ -19,7 +19,7 @@ def serve(route):
     route.fulfill(path=file, content_type=mimetypes.guess_type(file)[0] or "application/octet-stream")
 def check(page, path):
     expect(page).to_have_url(ORIGIN + path)
-    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), page.url
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (page.url, page.evaluate("[...document.querySelectorAll('main *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1&&getComputedStyle(e).position!=='fixed').slice(0,15).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right])"))
 def run(browser, width):
     ctx = browser.new_context(viewport={"width": width, "height": 850}, reduced_motion="reduce")
     ctx.route("**/*", serve)
@@ -58,7 +58,7 @@ def run(browser, width):
     ctx.close()
 with sync_playwright() as p:
     browser = p.chromium.launch(channel="chrome", args=["--no-sandbox"])
-    for width in (360, 390, 1280):
+    for width in (320, 360, 390, 768, 1366, 1440, 1920, 2560):
         run(browser, width)
         print(f"Site navigation browser QA passed at {width}px")
     browser.close()

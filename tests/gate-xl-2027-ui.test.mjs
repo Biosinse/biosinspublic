@@ -70,9 +70,9 @@ test('preserves legacy addresses without claiming they are numbered 2027 section
    for(const y of yearSlots)assert.ok(map.has(url+'previous-year-papers/'+y+'/'));
   }
  }
- assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/not yet available/);
+ assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/Something’s cooking!/);
  assert.doesNotMatch(map.get(gateXLRoot+'general-aptitude/practice/').content,/data-biology-practice/);
- assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Practice set not yet available/);
+ assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Something’s cooking!/);
 });
 
 test('keeps GATE BT and existing CSIR practice outside the GATE XL UI',()=>{

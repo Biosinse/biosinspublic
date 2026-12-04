@@ -2,12 +2,12 @@ import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from './kannada-grammar.mjs';
 import {kannadaAlphabetBody} from './kannada-alphabet.mjs';
 import {root,groups,states,kannadaChapters,stateExamNames} from '../data/general-exams.mjs';
-import {escape,pageIntro,icon} from './ui.mjs';
+import {escape,pageIntro,icon,preparationBanner} from './ui.mjs';
 const base=[['General Competitive Exams',root]];
 const path=(...parts)=>root+parts.join('/')+'/';
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
 const card=(title,description,url,mark='book',meta='Study pathway')=>{
- const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+escape(meta)+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p><span class="text-link">'+(url?'Explore '+icon('arrow'):'Planned · not yet available')+'</span>';
+ const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+(url?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p><span class="text-link">'+(url?'Explore '+icon('arrow'):'')+'</span>';
  return url?'<a class="directory-card" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
 };
 const page=(url,title,description,crumbs,body)=>({path:url,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>',indexable:false});
@@ -351,7 +351,7 @@ export function makeGeneralExamPages(){
    else if(g.slug==='subjects'){
      const cards=g.families.map(f=>card(f.title,'Shared study subjects.',path(g.slug,f.slug),'book','Explore subjects'));
      pages.push(page(url,g.title,g.description,[...base,[g.title]],grid(cards)));
-     for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Shared topics for multiple examinations.',[...base,[g.title,url],[f.title]],(f.slug==='general-studies'?grid([card('Static GK','Topic outline.','/exams/static-gk/','globe','Outline available')]):f.slug==='specialised-subjects'?grid([card('UGC NET Paper I','Common teaching and research aptitude outline.','/exams/ugc-net-paper-1/','book','Outline available'),card('CSIR NET Part A','General aptitude outline.','/exams/csir-net-part-a/','spark','Outline available')]):'')+entryList(f.entries)));
+     for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Shared topics for multiple examinations.',[...base,[g.title,url],[f.title]],(f.slug==='general-studies'?grid([card('Static GK','Topic outline.','/exams/static-gk/','globe','Outline available')]):f.slug==='specialised-subjects'?grid([card('UGC NET Paper I','Common teaching and research aptitude outline.','/exams/ugc-net-paper-1/','book','Outline available'),card('CSIR NET Part A','General aptitude outline.','/exams/csir-net-part-a/','spark','Outline available')]):'')+entryList(f.entries)+preparationBanner(root,'Browse other subjects')));
    }else{
      const items=g.slug==='entrance'?activeExams.filter(e=>e.category==='entrance'):activeExams.filter(e=>e.route.startsWith(g.slug+'/'));
      const inactive=()=>page(url,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>');

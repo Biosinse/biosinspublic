@@ -1,5 +1,5 @@
 import {scientificIcon,scientificSymbol} from './scientific-icons.mjs';
-import {pageIntro,escape} from './ui.mjs';
+import {pageIntro,escape,preparationBanner} from './ui.mjs';
 import {apRoot,zoologyRoot,upesscRoot,apSubjects,zoologySyllabusUnits,zoologyUnits,unitUrl,sectionUrl,noteUrl,notesCount} from '../data/upessc.mjs';
 const baseCrumbs=[['Competitive Exams','/exams/'],['Assistant Professor',apRoot]];
 const subjectUrl=s=>apRoot+s.slug+'/';
@@ -12,7 +12,7 @@ return `<div class="container up-portal">${contextIntro('Competitive Exams / Ass
 }
 export function assistantSubjectLanding(subject){
 if(subject.slug==='zoology')return `<div class="container up-portal">${contextIntro('Assistant Professor / Zoology','Zoology.<br><em>Choose an exam.</em>','Our Zoology preparation is organised by examining authority, keeping exam-specific syllabus units separate from the academic notes library.',[...baseCrumbs,['Zoology']])}<a class="up-exam-card" href="${upesscRoot}"><span class="up-mini">UPESSC / UPHESC · SUBJECT CODE 72</span><h2>Uttar Pradesh Assistant Professor — Zoology</h2><p>Browse the Zoology syllabus. Existing Cell Biology pages are preserved; Animal Physiology has its own newly organised sections.</p><span class="up-card-footer">Explore UPESSC units →</span></a></div>`;
-return `<div class="container up-portal">${contextIntro('Assistant Professor / '+subject.name,escape(subject.name)+'.','This Biology subject pathway is reserved for future syllabus-specific notes.',[...baseCrumbs,[subject.name]])}<div class="up-guidance"><strong>Subject directory in preparation.</strong><p>${escape(subject.detail)}. No syllabus or notes are claimed as ready yet.</p></div><a class="up-simple-link" href="${apRoot}">← All Assistant Professor subjects</a></div>`;
+return `<div class="container up-portal">${contextIntro('Assistant Professor / '+subject.name,escape(subject.name)+'.','This Biology subject pathway is reserved for future syllabus-specific notes.',[...baseCrumbs,[subject.name]])}${preparationBanner(apRoot,'All Assistant Professor subjects')}<a class="up-simple-link" href="${apRoot}">← All Assistant Professor subjects</a></div>`;
 }
 export function zoologyUpesscLanding(){
 const have=new Map(zoologyUnits.map(u=>[u.number,u]));
@@ -22,7 +22,7 @@ return `<div class="container up-portal">${contextIntro('UPESSC / Zoology · Cod
 <div class="up-guidance up-end-guidance"><strong>Content status</strong><p>The prepared Cell Biology content is kept at its existing site location without creating duplicate placeholder pages. Unit 06 is an approved teaching plan, not 76 finished lessons. The counts above represent separate slots, not published notes.</p></div></div>`;
 }
 export function unorganisedUnitLanding(item){
-return `<div class="container up-portal">${contextIntro('UPESSC Zoology / Unit '+item.number,escape(item.title)+'.','This unit is listed in the supplied commission syllabus. The BioSins section and subsection directory has not yet been approved for this unit.',[...baseCrumbs,['Zoology',zoologyRoot],['UPESSC',upesscRoot],['Unit '+item.number]])}<div class="up-guidance"><strong>${item.number==='03'?'Notes have been prepared separately; website mapping remains pending.':'Teaching subdivisions in preparation.'}</strong><p>We will add standalone notes without changing approved codes or combining topics arbitrarily.</p></div><a class="up-simple-link" href="${upesscRoot}">← Back to all Zoology units</a></div>`;
+return `<div class="container up-portal">${contextIntro('UPESSC Zoology / Unit '+item.number,escape(item.title)+'.','This unit is listed in the supplied commission syllabus. The BioSins section and subsection directory has not yet been approved for this unit.',[...baseCrumbs,['Zoology',zoologyRoot],['UPESSC',upesscRoot],['Unit '+item.number]])}${preparationBanner(upesscRoot,'Browse Zoology units')}<a class="up-simple-link" href="${upesscRoot}">← Back to all Zoology units</a></div>`;
 }
 function noteRow(unit,section,note){return `<a href="${noteUrl(unit,section,note)}" class="up-note-row"><span class="up-note-code">${note.code}</span><span class="up-note-title">${escape(note.title)}</span><span class="up-note-state">${unit.number==='02'?'Word source prepared':'Outline approved'}</span><span class="up-chevron" aria-hidden="true">→</span></a>`;}
 export function zoologyUnitLanding(unit){
@@ -37,10 +37,10 @@ return `<div class="container up-portal">${contextIntro('Zoology / Unit '+unit.n
 }
 export function zoologyNoteSlot(unit,section,note){
 const i=section.notes.findIndex(n=>n.code===note.code),prev=section.notes[i-1],next=section.notes[i+1];
-return `<div class="container up-portal up-single-note">${contextIntro('Zoology / Unit '+unit.number+' / '+note.code,escape(note.title)+'.',unit.number==='02'?'Source document prepared · HTML integration pending':'Approved learning scope · full note in preparation',[...baseCrumbs,['Zoology',zoologyRoot],['UPESSC',upesscRoot],['Unit '+unit.number,unitUrl(unit)],['Section '+section.letter,sectionUrl(unit,section)],[note.code]])}
+return `<div class="container up-portal up-single-note">${contextIntro('Zoology / Unit '+unit.number+' / '+note.code,escape(note.title)+'.','Study note · '+note.code,[...baseCrumbs,['Zoology',zoologyRoot],['UPESSC',upesscRoot],['Unit '+unit.number,unitUrl(unit)],['Section '+section.letter,sectionUrl(unit,section)],[note.code]])}
 <div class="up-note-article"><span class="up-note-label">Standalone note ${note.code} · Section ${section.letter}</span>
 ${note.scope?`<h2>Approved coverage</h2><p>${escape(note.scope)}</p>`:''}
-<div class="up-guidance"><strong>${unit.number==='02'?'Original Word document prepared':'Outline prepared — lesson not yet written'}</strong><p>${unit.number==='02'?'We are retaining the complete original teaching document with its illustrations, diagrams and tables. The website import has not been completed; this is a navigation page, not a shortened replacement for those notes.':'This slot is reserved for the full original BioSins teaching note. Its explanatory content, images and interactions will be added later.'}</p></div></div>
+${preparationBanner(sectionUrl(unit,section),'Browse section topics')}</div>
 <nav class="up-note-adjacent" aria-label="Previous and next notes">${prev?`<a href="${noteUrl(unit,section,prev)}">← ${prev.code} · ${escape(prev.title)}</a>`:`<a href="${sectionUrl(unit,section)}">← Section ${section.letter}</a>`}${next?`<a href="${noteUrl(unit,section,next)}">${next.code} · ${escape(next.title)} →</a>`:`<a href="${unitUrl(unit)}">Unit overview →</a>`}</nav></div>`;
 }
 export function makeUpesscPages(){

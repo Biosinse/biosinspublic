@@ -8,7 +8,7 @@ import {scientificIcon,scientificSymbol,examSymbol,paperSymbol,unitSymbol} from 
 import {upesscRoot,zoologyUnits,unitUrl} from '../data/upessc.mjs';
 
 import {examDirectory,groups,yearSlots} from '../data/exam-directory.mjs';
-import {pageIntro,escape,icon,button} from './ui.mjs';
+import {pageIntro,escape,icon,button,preparationBanner} from './ui.mjs';
 import {ecologyRoot} from '../data/ecology.mjs';
 const root=e=>'/exams/'+e.slug+'/';
 const paperRoot=(e,p)=>root(e)+p.slug+'/';
@@ -85,7 +85,7 @@ const addPracticeAssets=(page,e,p)=>{
   page.scripts=['/js/biology-practice.js'];
  }
 };
-const pending=(type)=>'<div class="directory-notice"><strong>'+escape(type)+' content in preparation</strong><p>This page is organised for future verified BioSins material. No completed lesson, revision sheet or previous-year paper is claimed.</p></div>';
+const pending=()=>preparationBanner();
 export function makeDirectoryPages(){
 const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>{
  const page={path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page'+(path.startsWith(tableLibraryRoot)?' hy-library-page':''),styles:['/css/exam-directory.css',...(path.startsWith(tableLibraryRoot)?['/css/revision-reader-v2.css']:[])],...(path.startsWith(tableLibraryRoot)?{scripts:['/js/revision-reader-v2.js']}:{}),indexable};

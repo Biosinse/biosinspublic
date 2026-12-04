@@ -375,3 +375,6 @@ header {background:var(--paper)}
  .studio-ripple,.loading-skeleton {display:none!important}
  * {animation:none!important;transition:none!important;box-shadow:none!important}
 }
+
+/* Use the laptop screen without stretching individual reading lines. */
+@media screen and (min-width:901px){.topbar, main{width:calc(100% - 2 * clamp(24px,2vw,40px));max-width:none}}
