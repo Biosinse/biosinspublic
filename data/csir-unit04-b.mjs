@@ -62,5 +62,21 @@ export const unit04B={
   takeaway:'Match each material to its job: tensile fibers, elastic recoil, hydrated gel, adhesive connectors and basement-membrane networks.',
   reading:[['Early identification of laminin in basement membranes','https://pubmed.ncbi.nlm.nih.gov/114518/'],['Early mapping of fibronectin’s collagen interaction','https://pubmed.ncbi.nlm.nih.gov/286301/']],
   originalFigure:{src:'/assets/csir/unit04/original/extracellular-matrix-biosins.webp',width:1536,height:1024,caption:'Schematic fibrous and gel-like elements of an interstitial matrix, alongside a specialized basement membrane. Molecular forms and spaces are not to scale.'}
+ }],
+ B5:[{
+  title:'Integrins: focal adhesions, hemidesmosomes and two-way signaling',
+  headers:['Feature','What it does','Exam distinction'],
+  rows:[
+   ['Integrin heterodimer','A functional integrin has an α and a β subunit. Different pairs recognize different ligands, including proteins of the extracellular matrix.','An integrin is not simply an adhesion protein in the matrix; it crosses the cell membrane.'],
+   ['Focal adhesions','Clusters of integrins can connect an extracellular ligand to actin through adaptors such as talin and vinculin. These assemblies also organize signaling proteins.','Integrins do not generally bind actin directly. Several adaptors form the linkage.'],
+   ['Hemidesmosomes','In a common epithelial example, α6β4 integrin links basement-membrane laminin to a keratin intermediate-filament network through adaptor proteins.','Hemidesmosomes connect cell to matrix, whereas desmosomes join neighboring cells. Both can involve intermediate filaments through different receptors.'],
+   ['Inside-out signaling','Signals inside the cell can change integrin conformation or organization and thereby alter binding to outside ligands.','Inside-out describes the direction of regulation, not physical movement of the receptor from the cytosol to the matrix.'],
+   ['Outside-in signaling','Ligand binding and forces at integrins can reorganize cytoskeleton and influence intracellular signaling.','The receptor complements adhesion with signaling even though it is not a typical receptor tyrosine kinase.'],
+   ['Affinity and clustering','Ligand binding can change through individual receptor affinity or through organization of multiple contacts into clusters.','Stronger overall attachment does not prove that each separate receptor has higher affinity.'],
+   ['Mechanical coupling','Force can be transmitted through ligands, integrins and cytoskeletal connections. Adhesions can remodel as forces and cell behavior change.','Mechanical support and signaling are linked, not mutually exclusive outcomes.']
+  ],
+  takeaway:'Focal adhesion: actin. Hemidesmosome: keratin intermediate filaments. Inside-out changes ligand binding; outside-in changes intracellular behavior.',
+  reading:[['Talin and integrin activation','https://pubmed.ncbi.nlm.nih.gov/14526080/'],['Integrin α6β4 at hemidesmosomes','https://pubmed.ncbi.nlm.nih.gov/2026654/']],
+  originalFigure:{src:'/assets/csir/unit04/original/integrins-matrix-attachment-biosins.webp',width:1536,height:1024,caption:'Two cell–matrix attachments are compared: a focal adhesion connecting to actin and a hemidesmosome connecting to keratin. Integrins span the cell membrane; adaptors link them to cytoskeletal structures.'}
  }]
 };
