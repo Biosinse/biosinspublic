@@ -317,6 +317,16 @@ def run(browser, width, height):
     epigeneticMemory.scroll_into_view_if_needed()
     assert epigeneticMemory.evaluate("(e)=>e.decode().then(()=>e.naturalWidth===1536 && e.naturalHeight===1024)")
     no_overflow(page)
+    unit04=ROOT+"unit-04/"
+    page.goto(ORIGIN+unit04)
+    page.locator('a[href="'+unit04+'section-a/"]').first.click()
+    page.get_by_role("link",name="Open study page").first.click()
+    expect(page.get_by_role("heading",name="Study focus")).to_be_visible()
+    assert "section-a/subsection-a1/" in page.url
+    page.get_by_role("link",name="Next subsection").click()
+    expect(page).to_have_url(ORIGIN+unit04+"section-a/subsection-a2/")
+    expect(page.get_by_text("Table and illustration in preparation.")).to_be_visible()
+    no_overflow(page)
     page.goto(ORIGIN+STARTER)
     expect(page.locator(".hy-view-controls")).to_be_visible()
     no_overflow(page)
