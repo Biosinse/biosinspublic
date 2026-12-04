@@ -17,6 +17,10 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.match(portals[1][3],/SSC · Railways · UPSC · Banking · State PSCs/);
  assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|KSET|UPESSC|FDA|SDA/);
  assert.match(html,/id="my-exams"/);
+ assert.match(html,/class="container studio-home"/);
+ assert.match(html,/class="studio-hero-art"/);
+ assert.match(portals[0][3],/id="scope-metal"/);
+ assert.match(portals[1][3],/id="exam-calculator"/);
  assert.doesNotMatch(html,/data-workspace-recent|data-workspace-favourites|data-continue|Recently published/);
  assert.match(portals[1][3],/<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
  assert.doesNotMatch(portals[1][3],/exam-gang\.webp/);
