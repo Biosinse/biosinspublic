@@ -49,5 +49,21 @@ export const unit03C={
   takeaway:'Ask which step changed: cap recruitment, initiator-tRNA availability, start-site choice or elongation. Then check whether the measured output is RNA, ribosome occupancy or protein.',
   reading:[['ER stress and initiation control','https://pubmed.ncbi.nlm.nih.gov/10882126/'],['4E-BP and cap-dependent initiation','https://pubmed.ncbi.nlm.nih.gov/8599949/'],['Upstream reading-frame control in yeast','https://pubmed.ncbi.nlm.nih.gov/7479046/']],
   originalFigure:{src:'/assets/csir/unit03/original/translation-control-biosins.webp',width:1536,height:1024,caption:'Left: 4E-BP bound to eIF4E prevents recruitment of eIF4G. Right: an assembled eIF2–GTP–initiator tRNA complex. The panels show separate control points, not successive reactions.'}
+ }],
+ C4:[{
+  title:'Translation inhibitors: recognize the step that is blocked',
+  headers:['Example or comparison','Effect on translation','Exam distinction'],
+  rows:[
+   ['Tetracycline','Acts on the bacterial 30S subunit and interferes with stable binding of an incoming aminoacyl-tRNA at the A site.','The key clue is tRNA entry. Do not confuse it with arrest at the large subunit’s catalytic center.'],
+   ['Chloramphenicol','Targets the bacterial large-subunit peptidyl-transferase center; the strength of stalling can depend on the growing peptide and the incoming amino acid.','“Inhibits peptide bond formation” is the textbook association, not a claim that every peptide bond is equally affected.'],
+   ['Linezolid','Acts on the bacterial large-subunit peptidyl-transferase center, where it can cause context-dependent stalling.','Sharing a broad target with chloramphenicol does not imply identical activity at every position.'],
+   ['Cycloheximide','Acts on the eukaryotic cytosolic large subunit near the E site and interferes with movement of the ribosome during elongation.','The key clue is translocation, not failure to synthesize the mRNA.'],
+   ['Puromycin','Resembles the amino-acid-bearing end of a tRNA. It can accept the growing peptide, and the product leaves prematurely.','The chain is released without the normal stop-codon and release-factor step.'],
+   ['Stalling vs. early release','A blocked ribosome can remain on a message with an unfinished chain. Early release creates a detached, incomplete product.','A decrease in full-length protein can result from either outcome, so the fate of the incomplete chain matters.'],
+   ['Read the cellular context','Bacterial and eukaryotic cytosolic ribosomes differ. Organelle ribosomes have their own properties and may not behave like cytosolic ribosomes.','A simplified bacterial-versus-eukaryotic contrast does not automatically cover mitochondria and chloroplasts.']
+  ],
+  takeaway:'Match the clue to tRNA entry, peptide transfer, translocation or early release. All four can reduce full-length protein, but for different reasons.',
+  reading:[['Tetracycline and the small ribosomal subunit','https://pubmed.ncbi.nlm.nih.gov/11163189/'],['Context-dependent inhibition at the catalytic center','https://pubmed.ncbi.nlm.nih.gov/27791002/'],['Cycloheximide and elongation','https://pubmed.ncbi.nlm.nih.gov/20118940/'],['Classic puromycin study','https://pubmed.ncbi.nlm.nih.gov/16590564/']],
+  originalFigure:{src:'/assets/csir/unit03/original/translation-inhibitors-biosins.webp',width:1536,height:1024,caption:'Conceptual checkpoints where translation can be interrupted: entry of a charged tRNA, peptide transfer, movement along mRNA, and early peptide release. Schematic, not to scale.'}
  }]
 };
