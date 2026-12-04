@@ -1,5 +1,5 @@
 import {table,ref} from './csir-unit09-shared.mjs';
-const prok=ref('22-2-structure-of-prokaryotes','Structure of prokaryotes');
+const prok=ref('22-2-structure-of-prokaryotes-bacteria-and-archaea','Structure of prokaryotes');
 const met=ref('22-3-prokaryotic-metabolism','Prokaryotic metabolism');
 const helpful=ref('22-5-beneficial-prokaryotes','Beneficial prokaryotes');
 const viral=['ICTV: Virus Taxonomy','https://ictv.global/taxonomy'];

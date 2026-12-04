@@ -2,8 +2,8 @@ import {table,ref} from './csir-unit09-shared.mjs';
 const chars=ref('24-1-characteristics-of-fungi','Characteristics of fungi');
 const groups=ref('24-2-classifications-of-fungi','Classifications of fungi');
 const econ=ref('24-4-fungal-parasites-and-pathogens','Fungal parasites and pathogens');
-const phylo=['Spatafora et al.: phylogenetic classification of former zygomycetes','https://doi.org/10.3852/16-042'];
-const fungalTree=['Hibbett et al.: phylogenetic definitions of major fungal groups','https://pmc.ncbi.nlm.nih.gov/articles/PMC6317587/'];
+const phylo=['Spatafora et al.: phylogenetic classification of former zygomycetes','https://public.websites.umich.edu/~mycology/resources/Publications/Spatafora.Mycologia.2016.pdf'];
+const fungalTree=['Hibbett et al.: phylogenetic definitions of major fungal groups','https://pubmed.ncbi.nlm.nih.gov/30622884/'];
 export const unit09E={
  E1:table('Fungal bodies, growth and absorptive nutrition',[
   ['Hypha and mycelium','A hypha is an individual filament; a mycelium is a network of hyphae.','A fruiting body is a reproductive structure, not the whole fungus.'],

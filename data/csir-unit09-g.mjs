@@ -3,9 +3,10 @@ const body=ref('27-2-features-used-to-classify-animals','Features used to classi
 const tree=ref('27-3-animal-phylogeny','Animal phylogeny');
 const sponges=ref('28-1-phylum-porifera','Porifera');
 const cnid=ref('28-2-phylum-cnidaria','Cnidaria');
-const spir=ref('28-3-superphylum-lophotrochozoa','Spiralian diversity');
-const ecdy=ref('28-4-superphylum-ecdysozoa','Ecdysozoa');
-const ech=ref('28-5-superphylum-deuterostomia','Deuterostome invertebrates');
+const spir=ref('28-chapter-summary','Spiralian diversity');
+const ecdy=ref('28-5-superphylum-ecdysozoa-nematodes-and-tardigrades','Ecdysozoa');
+const arth=ref('28-6-superphylum-ecdysozoa-arthropods','Arthropods');
+const ech=ref('28-7-superphylum-deuterostomia','Deuterostome invertebrates');
 const chords=ref('29-1-chordates','Chordates');
 const fish=ref('29-2-fishes','Fishes');
 const tet=ref('29-3-amphibians','Amphibians');
@@ -36,7 +37,7 @@ export const unit09G={
   ['Nematodes','Nematodes are typically elongate roundworms with an unsegmented body, a cuticle and a pseudocoel.','Do not infer parasitism from nematode body shape; many species are free living.'],
   ['Arthropods','Arthropods have jointed appendages, segmented ancestry and regional specialization of the body.','Visible tagmata differ among major arthropod groups and can obscure the original segmentation pattern.'],
   ['Representative lineages','Insects, crustaceans, chelicerates and myriapods differ in appendages and body regionalization.','Antennae are not universal among arthropods; chelicerates lack antennae.'],
- ],'Molting connects nematodes and arthropods. Jointed appendages and body regionalization identify the arthropod pattern.','ecdysozoan-body-plans','An unsegmented nematode and jointed arthropod are compared against the shared trait of ecdysis.',ecdy),
+ ],'Molting connects nematodes and arthropods. Jointed appendages and body regionalization identify the arthropod pattern.','ecdysozoan-body-plans','An unsegmented nematode and jointed arthropod are compared against the shared trait of ecdysis.',ecdy,arth),
  G5:table('Echinoderms and the chordate body plan',[
   ['Echinoderm symmetry','Typical echinoderm larvae are bilateral; adults often show secondary pentaradial organization.','Adult radial symmetry does not place echinoderms with cnidarians.'],
   ['Echinoderm water-vascular system','A water-vascular system operates tube feet and contributes to locomotion, feeding or exchange depending on group.','Tube feet are not chordate appendages or conventional blood vessels.'],
