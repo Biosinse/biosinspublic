@@ -65,5 +65,22 @@ export const unit03C={
   takeaway:'Match the clue to tRNA entry, peptide transfer, translocation or early release. All four can reduce full-length protein, but for different reasons.',
   reading:[['Tetracycline and the small ribosomal subunit','https://pubmed.ncbi.nlm.nih.gov/11163189/'],['Context-dependent inhibition at the catalytic center','https://pubmed.ncbi.nlm.nih.gov/27791002/'],['Cycloheximide and elongation','https://pubmed.ncbi.nlm.nih.gov/20118940/'],['Classic puromycin study','https://pubmed.ncbi.nlm.nih.gov/16590564/']],
   originalFigure:{src:'/assets/csir/unit03/original/translation-inhibitors-biosins.webp',width:1536,height:1024,caption:'Conceptual checkpoints where translation can be interrupted: entry of a charged tRNA, peptide transfer, movement along mRNA, and early peptide release. Schematic, not to scale.'}
+ }],
+ C5:[{
+  title:'Protein modifications: additions, cleavage and folding',
+  headers:['Modification or event','Core explanation','Exam distinction'],
+  rows:[
+   ['Phosphorylation','Protein kinases add a phosphate group. Protein phosphatases remove it. Common eukaryotic protein sites include serine, threonine and tyrosine.','The same type of modification can activate one protein and inhibit another. The outcome depends on the protein and site.'],
+   ['N-linked glycosylation','In the eukaryotic secretory pathway, an oligosaccharide is attached to the side-chain nitrogen of an asparagine in the ER. The glycan can be processed further in the ER and Golgi.','N-linked denotes attachment to nitrogen. An eligible local motif alone does not guarantee that a site will be glycosylated.'],
+   ['O-linked glycosylation','In classical mucin-type glycosylation, sugars are added to the hydroxyl oxygen of serine or threonine, primarily in the Golgi. Other O-linked pathways have different locations.','Not all O-linked modifications occur in the Golgi. Cytosolic and nuclear O-GlcNAc is a well-known exception.'],
+   ['Acetylation','Acetylation can affect a protein’s amino terminus or particular side chains, such as lysine. Lysine acetylation changes its charge and can influence interactions.','The amino terminus and a lysine side chain are different sites. Histones are prominent examples, not the only substrates.'],
+   ['Ubiquitination','An enzyme cascade attaches ubiquitin to protein substrates, often on a lysine. Ubiquitin can be used singly or as a chain with different linkages.','A Lys48-linked chain commonly promotes degradation; other ubiquitin signals can mediate signaling or trafficking. Ubiquitin is not always a destruction tag.'],
+   ['Proteolytic processing','A protease removes a segment or cleaves a precursor into mature products. Processing can activate a zymogen or remove a targeting peptide.','Processing is selective cleavage, not necessarily destruction of the full protein. Reversibility differs from phosphate addition and removal.'],
+   ['Disulfide formation','A covalent bond between two cysteines can stabilize an extracellular or secretory protein. Many such bonds form as proteins mature in the ER lumen.','A disulfide bond is within or between protein chains, not a glycan or phosphate group attached to a residue.'],
+   ['Timing and localization','Modification can occur while the protein is still being translated or afterward. Specialized enzymes and compartments influence which modifications occur.','A “post-translational modification” chapter can include events that begin cotranslationally, such as many N-linked additions.']
+  ],
+  takeaway:'Identify what changes: a small group, a sugar, another protein, a bond or a segment of the chain. Then use site, compartment and outcome to rule out look-alikes.',
+  reading:[['N-glycosylation site occupancy','https://pubmed.ncbi.nlm.nih.gov/25029371/'],['How ubiquitin linkages differ structurally','https://pubmed.ncbi.nlm.nih.gov/14645257/']],
+  originalFigure:{src:'/assets/csir/unit03/original/protein-modifications-biosins.webp',width:1536,height:1024,caption:'Four schematic examples of how a protein can change as it matures: phosphate attachment, glycan attachment, ubiquitin tagging and proteolytic processing.'}
  }]
 };
