@@ -1,0 +1,51 @@
+/* Category studio: replace compact icon-and-copy cards with artwork-led editorial panels.
+   Scoped to category landings, never applied to lesson, exam-action or question cards. */
+:root{--studio-category-ink:#183b30;--studio-category-copy:#4e6155;--studio-category-line:#d9e1d3;--studio-category-paper:#fffdf7;--studio-category-green:#dce8d5;--studio-category-gold:#eee3c9;--studio-category-blue:#dce9e6}
+html[data-reading-dark=true]{--studio-category-ink:#eaf2e4;--studio-category-copy:#c2d2c1;--studio-category-line:#486451;--studio-category-paper:#20352a;--studio-category-green:#345442;--studio-category-gold:#4b4331;--studio-category-blue:#2c4b44}
+.biology-landing-page .biology-pathways .page-intro,
+body:has(.directory-grid>[data-category-studio=ug]) main>.container>.page-intro,
+.general-hub-page .hub-intro{padding-block:clamp(30px,4vw,58px);border-bottom:0}
+.biology-landing-page .biology-pathways .page-intro h1,
+body:has(.directory-grid>[data-category-studio=ug]) main>.container>.page-intro h1,
+.general-hub-page .hub-intro h1{font-size:clamp(39px,5vw,76px);line-height:1.03;letter-spacing:-.055em}
+.biology-pathway-grid:has(>[data-category-studio]){gap:clamp(14px,2vw,28px);padding-bottom:42px}
+.directory-grid:has(>[data-category-studio=ug]){grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(14px,1.8vw,24px)}
+.directory-grid:has(>[data-category-studio=ug])>a{grid-column:span 2}
+.directory-grid:has(>[data-category-studio=ug])>a:nth-child(4),.directory-grid:has(>[data-category-studio=ug])>a:nth-child(5){grid-column:span 3}
+main a[data-category-studio]{--scene-bg:var(--studio-category-green);position:relative;display:flex!important;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;min-height:0!important;padding:0!important;border:1px solid var(--studio-category-line);border-radius:26px!important;background:var(--studio-category-paper);color:var(--studio-category-ink);box-shadow:0 4px 20px #183b300a;overflow:hidden;isolation:isolate}
+main a[data-category-studio]:is([data-category-studio=ug],[data-category-studio=entrance],[data-category-studio=eligibility],[data-category-studio=recruitment],[data-category-studio=academics]){--scene-bg:var(--studio-category-gold)}
+main a[data-category-studio]:is([data-category-studio=pg],[data-category-studio=applied],[data-category-studio=competitive],[data-category-studio=research]){--scene-bg:var(--studio-category-blue)}
+main a[data-category-studio]>.editorial-card-scene{
+ order:-1;display:flex;align-items:center;justify-content:center;position:relative;inset:auto;align-self:stretch;flex:none;width:100%;max-width:100%;height:clamp(150px,18vw,250px);margin:0 0 clamp(14px,1.6vw,24px);
+ background:radial-gradient(ellipse at 65% 35%,var(--studio-category-paper),transparent 68%),var(--scene-bg);overflow:hidden;border-bottom:1px solid var(--studio-category-line);
+}
+main a[data-category-studio]>.editorial-card-scene::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 68% 50%,transparent 0 25px,#678c6b12 26px 27px,transparent 28px 44px);pointer-events:none}
+main a[data-category-studio]>.editorial-card-scene svg{width:90%;height:100%;max-height:245px;position:relative;display:block;filter:drop-shadow(0 6px 8px #173e3214)}
+main a[data-category-studio]>:is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,.biology-pathway-symbol,svg.icon){display:none!important}
+main a[data-category-studio]>.eyebrow{margin:0 clamp(17px,2vw,28px) 8px;color:var(--studio-category-copy);font-size:10px;font-weight:650;letter-spacing:.09em;line-height:1.5}
+main a[data-category-studio]>:is(h2,h3){margin:0 clamp(17px,2vw,28px) 8px;color:var(--studio-category-ink);font-family:var(--sans);font-size:clamp(20px,2vw,30px);line-height:1.13;letter-spacing:-.035em;font-weight:620}
+main a[data-category-studio]>p{margin:0 clamp(17px,2vw,28px) clamp(20px,2.4vw,32px);color:var(--studio-category-copy);font-size:clamp(13px,1.1vw,16px);line-height:1.65}
+main a[data-category-studio]::before,main a[data-category-studio]::after{display:none!important}
+main a[data-category-studio]:hover{border-color:#86a37e;box-shadow:0 10px 30px #183b3017}
+.general-hub-page .ge-home-catalogue .ge-category-card[data-category-studio]{animation:none;transform:none}
+.general-hub-page .hub-intro .hub-actions{gap:10px}
+.general-hub-page .hub-intro .hub-actions .button{min-height:48px;border-radius:12px}
+.general-hub-page section[aria-labelledby=general-subjects-title]{padding:clamp(22px,3vw,40px);border:1px solid var(--studio-category-line);border-radius:26px;background:var(--studio-category-paper);margin:16px 0 22px}
+.general-hub-page section[aria-labelledby=general-subjects-title] .hub-grid{grid-template-columns:minmax(0,1fr);max-width:100%;margin-top:16px}
+.general-hub-page section[aria-labelledby=general-subjects-title] .hub-item{background:linear-gradient(115deg,var(--studio-category-green),var(--studio-category-paper));min-height:0;padding:20px}
+@media(max-width:900px){
+ .directory-grid:has(>[data-category-studio=ug]){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .directory-grid:has(>[data-category-studio=ug])>a,.directory-grid:has(>[data-category-studio=ug])>a:nth-child(4){grid-column:span 1}
+ .directory-grid:has(>[data-category-studio=ug])>a:nth-child(5){grid-column:span 2}
+ main a[data-category-studio]>.editorial-card-scene{height:clamp(150px,23vw,220px)}
+}
+@media(max-width:680px){
+ .directory-grid:has(>[data-category-studio=ug]){grid-template-columns:minmax(0,1fr)}
+ .directory-grid:has(>[data-category-studio=ug])>a:nth-child(5){grid-column:span 1}
+ main a[data-category-studio]{border-radius:21px!important}
+ main a[data-category-studio]>.editorial-card-scene{height:165px;margin-bottom:17px}
+ main a[data-category-studio]>.editorial-card-scene svg{max-width:250px}
+ main a[data-category-studio]>:is(h2,h3){font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){main a[data-category-studio]{animation:none!important;transition:none!important;transform:none!important}}
+@media print{main a[data-category-studio]>.editorial-card-scene{display:none!important}}

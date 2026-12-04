@@ -40,6 +40,6 @@ with sync_playwright() as p:
             for label,path in PAGES.items():
                 response=page.goto(ORIGIN+path,wait_until="networkidle")
                 assert response.status==200,(path,response.status)
-                page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label=="01-home")
+                page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label in {"01-home","02-biology","03-exam-categories","04-general-exams"})
             ctx.close()
     browser.close()

@@ -1,5 +1,6 @@
 import {cardSymbol,scientificIcon} from './scientific-icons.mjs';
 import {objectScene} from './editorial-art.mjs';
+import {categoryStudioScene} from './category-studio-art.mjs';
 // The build-time decorator only changes whole-card links, never interactive buttons,
 // breadcrumbs, exam actions, official-source links, or scientific lesson diagrams.
 const cardClasses=new Set(['directory-card','hub-item','hub-quick-card','level-card','wide-collection','article-card','category-card','biology-pathway-card','up-subject-card','up-unit-card','up-exam-card','gate-xl-card','ecology-section-card','ge-focus-main']);
@@ -43,7 +44,8 @@ export function decorateCards(html){
   if(!/data-science-icon=|ge-category-medallion|hub-letter|biology-pathway-symbol|collection-icon|class="card-art|class="icon /.test(body))body=scientificIcon(symbol)+body;
   const treatment=cardTreatment(names,href,title);
   const num=numberFor(href,title,body);
-  const art=treatment==='collection'?'<span class="editorial-card-scene" aria-hidden="true">'+objectScene(sceneFor(title,href))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
-  return '<a'+attrs+' data-card-treatment="'+treatment+'" data-card-tone="'+symbol+'">'+body+art+'</a>';
+  const studio=treatment==='collection'?categoryStudioScene(href):null;
+  const art=treatment==='collection'?'<span class="editorial-card-scene" aria-hidden="true">'+(studio?studio.svg:objectScene(sceneFor(title,href)))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
+  return '<a'+attrs+' data-card-treatment="'+treatment+'" data-card-tone="'+symbol+'"'+(studio?' data-category-studio="'+studio.kind+'"':'')+'>'+body+art+'</a>';
  });
 }
