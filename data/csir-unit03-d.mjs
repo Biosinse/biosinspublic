@@ -14,5 +14,22 @@ export const unit03D={
   takeaway:'Separate genome presence, gene expression and production of new particles. These are different things and need not occur at the same time.',
   reading:[['Lwoff’s historical account of the discovery of lysogeny','https://www.nobelprize.org/prizes/medicine/1965/lwoff/lecture/'],['Basic definitions of bacteriophage states','https://pubmed.ncbi.nlm.nih.gov/29630237/']],
   originalFigure:{src:'/assets/csir/unit03/original/phage-expression-states-biosins.webp',width:1536,height:1024,caption:'Two conceptual states of a generic temperate bacteriophage: a retained genome with restricted lytic gene expression, and a productive state with prominent phage gene expression. No species-specific switch or transition is modeled.'}
+ }],
+ D2:[{
+  title:'Bacterial gene regulation: operons, repressors and activators',
+  headers:['Concept','How it works','Exam distinction'],
+  rows:[
+   ['Operon','Several neighboring genes can share a promoter and be transcribed as one RNA that contains multiple coding regions.','One transcript does not mean one fused protein. Separate coding regions can yield separate proteins.'],
+   ['Promoter vs. operator','The promoter is recognized by the transcription machinery. The operator is a regulatory DNA region recognized by a regulator. The sites may overlap.','A DNA element acts in cis on the linked region; a diffusible regulator can act in trans.'],
+   ['Negative inducible control','In the classic lac system, the repressor reduces transcription when inducer is absent. Allolactose changes repressor behavior so the operator is more often unoccupied.','The inducer acts on the repressor, not as a direct activator of RNA polymerase. Derepression is not the same as strong activation.'],
+   ['Positive lac control','The CAP–cAMP system promotes strong lac transcription under common low-glucose conditions if repression is also relieved.','Low glucose alone does not remove the repressor, and lactose alone need not give maximal transcription. Think of two distinct controls.'],
+   ['Negative repressible control','In the classic trp system, abundant tryptophan helps the repressor bind its regulatory DNA. This reduces expression of enzymes involved in tryptophan synthesis.','A corepressor promotes repression; an inducer in the lac example instead relieves repression.'],
+   ['Attenuation','Transcription can be terminated early because alternative structures form in an emerging RNA. The trp leader is a classic example in which ongoing translation helps determine which structure forms.','Attenuation changes whether a transcript continues after initiation. A promoter-level repressor influences initiation itself.'],
+   ['Compare the terminology','Positive control uses an activator, negative control uses a repressor. Inducible and repressible describe how the system responds to conditions.','These are two different axes of classification. A negatively controlled system can be inducible.'],
+   ['Check the output','A regulatory change can alter RNA abundance, protein abundance or both. The location of the regulatory decision matters.','To explain a question, identify what is recognized first: DNA, RNA or a regulatory molecule.']
+  ],
+  takeaway:'First find the activator or repressor, then the signal it responds to, then the output. Keep the lac repressor and CAP–cAMP branches separate.',
+  reading:[['Jacob and Monod’s operon model','https://pubmed.ncbi.nlm.nih.gov/13718526/'],['Positive control by catabolite activator protein','https://pubmed.ncbi.nlm.nih.gov/4320461/']],
+  originalFigure:{src:'/assets/csir/unit03/original/bacterial-operons-biosins.webp',width:1536,height:1024,caption:'Compare loss of operator occupancy in an inducible example with increased operator occupancy in a repressible example. Shapes are schematic; only the repressor branch of the lac system is pictured.'}
  }]
 };
