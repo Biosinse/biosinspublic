@@ -1,4 +1,6 @@
 import {csirPracticeTaxonomy,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
+import {recruitmentSubgroups} from './general-exams.mjs';
+import {generalStudySubjects,generalStudyRoot} from './general-study.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
 import {escape,pageIntro,icon} from './ui.mjs';
 const csir='/exams/csir-net/life-sciences/';
@@ -33,4 +35,19 @@ export function addExamGuides(pages){
   }
   addLinks(p,[card(guide,'Syllabus','Unit, section and subsection map.'),card(pattern,'Exam Pattern','Question distribution, timing and marking scheme.')]);
  }
+ // General exams: use individual exam paths only, not umbrella organisations or subject libraries.
+ const general='/exams/general/';
+ const generalRoots=['state/karnataka/fda-sda',...Object.entries(recruitmentSubgroups).flatMap(([g,items])=>items.map(t=>g+'/'+t[0]))];
+ const officialFor=slug=>slug.startsWith('central/ssc/')?'https://ssc.gov.in/for-candidates/syllabus':slug.startsWith('central/banking/')?'https://www.ibps.in/':slug.startsWith('central/railways/')?'https://www.rrbapply.gov.in/':'https://cetonline.karnataka.gov.in/kea/';
+ for(const slug of generalRoots){
+  const path=general+slug+'/',p=byPath.get(path);if(!p)continue;
+  const guide=path+'syllabus/',pattern=path+'exam-pattern/';
+  const fda=slug.endsWith('fda-sda'),cgl=slug==='central/ssc/cgl';
+  const groups=fda?['general-awareness','languages','english','computer-knowledge']:cgl?['general-awareness','reasoning','quantitative-aptitude','english','computer-knowledge']:[];
+  const study=groups.length?grid(generalStudySubjects.filter(g=>groups.includes(g[0])).map(g=>card(generalStudyRoot+g[0]+'/',g[1],'Shared study library'))):link(generalStudyRoot,'Browse General Study');
+  add(guide,'Syllabus · '+p.title,'Exam-specific official mapping is being reviewed.',p,(groups.length?'<p>Preparation roadmap, not an exhaustive official syllabus. Check the applicable notice for exact paper coverage.</p>':'<p>Detailed unit, section and subsection mapping has not yet been verified for this examination.</p>')+study+link(officialFor(slug),'Official examination authority'));
+  add(pattern,'Exam Pattern · '+p.title,'Session-specific scheme awaiting verification.',p,'<p>Question counts, section timing, marking, qualifying requirements and negative marks will be listed after checking the applicable official notice.</p>'+link(officialFor(slug),'Official examination authority'));
+  addLinks(p,[card(guide,'Syllabus','Study roadmap and official syllabus source.'),card(pattern,'Exam Pattern','Official scheme and verification status.')]);
+ }
+
 }
