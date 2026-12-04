@@ -145,7 +145,6 @@ for(const e of examDirectory){
  add(xr,p.name+' · '+c.label+' · '+x.label,x.status==='scheduled'?'Scheduled examination; no original paper exists yet.':'Original paper awaiting import.',[...cc,[x.label]],'<div class="directory-notice"><strong>'+escape(x.status==='scheduled'?'Upcoming examination':'Awaiting original paper import')+'</strong><p>'+escape(x.date||c.date)+'. '+(x.status==='scheduled'?'Attend Mock and View Paper will become available only after the exam and source validation.':'Attend Mock and View Paper will become available only after the distinct source paper is imported and checked.')+'</p></div>');
  }
  }
- }
  if(c.entries.length===1){const target=pages.find(page=>page.path===cr+c.entries[0].slug+'/');pages.push({...target,path:cr,indexable:false});}
  }
  }
