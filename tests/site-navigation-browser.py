@@ -62,8 +62,8 @@ def run(browser, width):
     assert chapters.first.evaluate("(e)=>getComputedStyle(e,'::after').animationName") == "none"
     chapters.first.click(position={"x":12,"y":12})
     check(page, KANNADA+"alphabet/")
-    page.locator('.study-pager a[href="'+KANNADA+'sandhi/"]').click()
-    check(page, KANNADA+"sandhi/")
+    page.locator('[data-kg-next][href="'+KANNADA+'spelling/"]').click()
+    check(page, KANNADA+"spelling/")
     assert not errors, errors
     ctx.close()
 with sync_playwright() as p:

@@ -201,7 +201,7 @@ def flexible_pause_and_theme(browser):
     ctx=browser.new_context(viewport={"width":390,"height":844})
     ctx.route("https://practice.test/**",serve)
     page=open_page(ctx)
-    theme=page.locator("[data-reading-theme]")
+    theme=page.locator("select[data-reading-theme]")
     theme.select_option("dark")
     expect(page.locator("html")).to_have_attribute("data-reading-dark","true")
     page.reload()

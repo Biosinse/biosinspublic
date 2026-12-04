@@ -45,7 +45,7 @@ export function grammarBody(c,base,chapters,curriculum=[]){
   const title='<span>'+label+'</span><strong>'+e(item.title)+'</strong>';
   return item.slug?'<a data-kg-'+(offset<0?'prev':'next')+' href="'+e(base+item.slug+'/')+'">'+title+'</a>':'<span class="kg-pending">'+title+'<small>ಸಿದ್ಧವಾಗುತ್ತಿದೆ</small></span>';
  };
- const adjacentNav='<nav class="kg-adjacent" aria-label="ಹಿಂದಿನ ಮತ್ತು ಮುಂದಿನ ಅಧ್ಯಾಯ">'+adjacent(-1,'ಹಿಂದಿನ ಅಧ್ಯಾಯ')+(c.slug==='comprehension'?'<a data-kg-finish href="'+e(base)+'">ಎಲ್ಲ 26 ಅಧ್ಯಾಯಗಳಿಗೆ ಮರಳಿ</a>':adjacent(1,'ಮುಂದಿನ ಅಧ್ಯಾಯ'))+'</nav>';
+ const adjacentNav='<nav class="kg-adjacent" aria-label="ಹಿಂದಿನ ಮತ್ತು ಮುಂದಿನ ಅಧ್ಯಾಯ">'+adjacent(-1,'ಹಿಂದಿನ ಅಧ್ಯಾಯ')+(c.number===links[links.length-1].number?'<a data-kg-finish href="'+e(base)+'">ಎಲ್ಲ 26 ಅಧ್ಯಾಯಗಳಿಗೆ ಮರಳಿ</a>':adjacent(1,'ಮುಂದಿನ ಅಧ್ಯಾಯ'))+'</nav>';
  const total=c.quiz.length;
  const bank=studyBank(c.bank);
  const toc=c.sections.map((s,i)=>'<a href="#section-'+(i+1)+'">'+e(s.title)+'</a>').join('');
