@@ -93,14 +93,14 @@ ${button('Start learning','/')}
 export function makePages(){
 const pages=[];const add=(path,title,description,pillar,content,bodyClass='',extra={})=>pages.push({path,title,description,pillar,content,bodyClass,...extra});
 add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css','/css/exam-selection.css','/css/home-studio.css'],scripts:['/js/exam-selection.js']});
-add('/biology/','Biology & Life Sciences','Choose academic biology, competitive examinations or explore the living world.','',biologyLanding(),'biology-landing-page',{styles:['/css/learning-hubs.css']});
+add('/biology/','Biology & Life Sciences','Choose academic biology, competitive examinations or explore the living world.','',biologyLanding(),'biology-landing-page',{styles:['/css/learning-hubs.css','/css/category-studio.css']});
 add('/academics/','Academics','Biology learning pathways from school to university.','academics',academicLanding());
 for(const l of levels)add('/academics/'+l.slug+'/',l.name,l.description,'academics',levelPage(l));
 add('/academics/undergraduate/cell-biology/','Cell Biology','The undergraduate Cell Biology reference collection.','academics',cellCollection());
 add('/academics/undergraduate/cell-biology/membranes/','Membranes & cell boundaries','Explore membrane structure, fluidity and experimental evidence.','academics',cellCollection(true));
 add(notePath,'Cell membrane','An interactive undergraduate note on membrane structure, lipid packing, asymmetry and FRAP.','academics',notePage(),'note-page');
-add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css']});
-add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css']});
+add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css','/css/category-studio.css']});
+add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css','/css/category-studio.css']});
 pages.push(...makeGeneralExamPages(),...makeSharedSubjectPages(),...makeGeneralStudyPages());
 for(const e of exams)if(e.slug!=='upessc'&&!examDirectory.some(d=>d.slug===e.slug))add('/exams/'+e.slug+'/',e.name,e.description,'exams',examPathway(e),'',e.slug==='csir-net'?{styles:['/css/ecology.css']}:{ });
 pages.push(...makeUpesscPages());
