@@ -19,6 +19,8 @@ PAGES={
  "10-kannada":"/subjects/general-kannada/",
  "11-practice":"/exams/csir-net/life-sciences/practice/",
  "12-english-practice":"/exams/english-practice/",
+ "13-cgl-dashboard":"/exams/general/central/ssc/cgl/",
+ "14-gate-xl-dashboard":"/exams/gate-xl/zoology/",
 }
 def serve(route):
     url=urlsplit(route.request.url)
@@ -40,6 +42,10 @@ with sync_playwright() as p:
             for label,path in PAGES.items():
                 response=page.goto(ORIGIN+path,wait_until="networkidle")
                 assert response.status==200,(path,response.status)
+                if label in {"05-individual-exam","13-cgl-dashboard","14-gate-xl-dashboard"}:
+                    assert page.locator("body").evaluate("(e)=>e.classList.contains('dashboard-studio-page')")
+                    assert page.locator("[data-dashboard-mode]").count()>=4
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),path
                 page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label=="01-home")
             ctx.close()
     browser.close()
