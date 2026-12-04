@@ -44,3 +44,15 @@ body:not(.note-page) .page-intro h1{font-size:clamp(27px,5.2vw,42px);overflow-wr
 @media(max-width:640px){.preparation-banner{grid-template-columns:minmax(0,1fr);text-align:center;gap:12px}.preparation-banner img{max-width:210px}.preparation-banner h2{font-size:26px}}
 @media print{.preparation-banner{break-inside:avoid}.preparation-banner .button{display:none}}
 html[data-reading-motion=true] a::after{animation:none!important}
+
+.mobile-quick-nav{display:none}
+@media(max-width:680px){.mobile-quick-nav{display:flex;position:sticky;bottom:0;z-index:30;justify-content:space-around;align-items:center;padding:5px 8px max(5px,env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -3px 18px #163d3210}.mobile-quick-nav a{display:grid;place-items:center;gap:2px;font-size:11px;min-height:48px;min-width:48px}.mobile-quick-nav .icon{width:20px;height:20px}.general-exams-page:has(.ka-editorial) .mobile-quick-nav,.exam-directory-page:has([data-paper-exam]) .mobile-quick-nav,.exam-directory-page:has([data-csir-pace]) .mobile-quick-nav{display:none}.home-page .hub-home-intro{padding-block:22px}.home-page .hub-home-heading h1{font-size:clamp(31px,8vw,45px)}}
+.workspace-reader,.workspace-dashboard,.workspace-home{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-block:16px 24px;min-width:0}
+.workspace-reader{margin-inline:auto;width:calc(100% - 32px)}
+.workspace-reader progress{width:100%;height:8px;accent-color:#527a51;display:block;margin-top:12px}
+.workspace-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.workspace-actions button,.workspace-actions a,.workspace-actions label,.workspace-links a{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--surface);min-height:44px;color:var(--ink);font-size:14px;overflow-wrap:anywhere}
+.workspace-actions button[aria-pressed=true]{background:#d8e9cd;color:#163d32}
+.workspace-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:10px 0 18px}
+.workspace-dashboard h2,.workspace-home h2{font-size:21px;margin:8px 0}.workspace-actions input{max-width:100%}
+@media print{.workspace-reader,.mobile-quick-nav,.workspace-actions,.site-header,.site-footer{display:none!important}}
