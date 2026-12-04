@@ -5,6 +5,7 @@ import {mkdir,rm,writeFile,copyFile,cp,readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {compileEnglishBank} from './english-editorial.mjs';
+import {buildExamSelection} from '../components/exam-selection.mjs';
 import {makePages} from '../components/pages.mjs';
 import {shell} from '../components/ui.mjs';
 import {catalog,levels,exams,categories} from '../data/catalog.mjs';
@@ -37,6 +38,7 @@ if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion faile
 await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
+await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
 await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
 await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));
