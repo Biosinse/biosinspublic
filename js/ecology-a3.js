@@ -1,7 +1,6 @@
 import {resourceResponse,factorialContrast} from './ecology-a3-model.mjs';
 const root=document.querySelector('.ecology-a3');
 if(root){
- const systemTheme=matchMedia('(prefers-color-scheme: dark)');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const themeButton=root.querySelector('[data-a3-theme-toggle]');
  const pause=root.querySelector('[data-a3-pause]');

@@ -102,3 +102,18 @@ html[data-reading-dark=true] .ecology-a1 :is(.a1-table-scroll th,.a1-callout){ba
 html[data-reading-dark=true] .ecology-a1 .a1-figure-button{background:#fff;color:#173e32}
 html[data-reading-dark=true] .ecology-a1 [data-ink=inverse]>.a1-theory,html[data-reading-dark=true] .ecology-a1 .a1-hero-story p,html[data-reading-dark=true] .ecology-a1 #hero figcaption{color:#f6f8ef}
 @media print{html[data-reading-dark=true] body{background:white;color:#111}}
+
+/* Reserve space above the independent Kannada language switch on all screen sizes. */
+body:has(.ka-language-control) .theme-floater{bottom:calc(86px + env(safe-area-inset-bottom))}
+html[data-reading-dark=true] :is(.a2-breadcrumb-strip,.a3-breadcrumb-strip){color:var(--ink)}
+html[data-reading-dark=true] :is(.ge-art figure,.hy-figure-media,.paper-question-art) :is(figcaption,p,span:not([class])){color:#173e32}
+html[data-reading-dark=true] :is(.ge-art figure,.hy-figure-media,.paper-question-art) a{color:#24583e}
+html[data-reading-dark=true] .hy-library-page .hy-enlarge-label{background:#20342a;color:#c0e2b4}
+html[data-reading-dark=true] .hy-library-page .hy-image-credit{color:var(--muted)}
+html[data-reading-dark=true] :is(.ge-home-catalogue .ge-category-card .eyebrow,.ge-home-catalogue .ge-category-card .text-link){color:var(--gold-text)}
+html[data-reading-dark=true] :is(.ge-home-catalogue .ge-category-card p,.hub-quick-card.home-practice-card p){color:var(--body)}
+html[data-reading-dark=true] .ecology-a1 :is(.a1-toolbar,.a1-mobile-contents,.a1-level-rail,.a1-contents,.a1-references){background:#20342a;color:#f0f4ea;border-color:#486051}
+html[data-reading-dark=true] .ecology-a1 :is(.a1-toolbar,.a1-mobile-contents,.a1-level-rail,.a1-contents,.a1-references) :is(a,button,p,li,strong,span){color:#dbe5d7}
+html[data-reading-dark=true] .ecology-a1 [class*="text-[#1a4d2e]"],html[data-reading-dark=true] .ecology-a1 [class*="text-[#0e7490]"]{color:#c0e2b4}
+html[data-reading-dark=true] .ecology-a1 :is([class*="bg-[#e0f2f1]"],[class*="bg-[#f5e6c8]"],[class*="bg-[#fff9ec]"]){background:#294637;color:#dbe5d7}
+html[data-reading-dark=true] .ecology-a1 :is([class*="text-[#7a3a18]"],[class*="text-[#7a5a28]"],[class*="text-[#9a4a18]"]){color:#ffe0a6}

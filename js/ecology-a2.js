@@ -1,7 +1,6 @@
 import {calculateQ10,attenuatedLight,hydrogenActivityRatio} from './ecology-a2-model.mjs';
 const root=document.querySelector('.ecology-a2');
 if(root){
- const systemTheme=matchMedia('(prefers-color-scheme: dark)');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const themeButton=root.querySelector('[data-a2-theme-toggle]');
  const pause=root.querySelector('[data-a2-pause]');

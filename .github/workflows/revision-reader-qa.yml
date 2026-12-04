@@ -10,6 +10,7 @@ on:
       - 'js/revision-reader-v2.js'
       - 'tests/revision-reader-browser.py'
       - 'tests/site-navigation-browser.py'
+      - 'tests/sitewide-theme-browser.py'
       - 'css/navigation-cards.css'
       - 'css/reading-theme.css'
       - 'js/open-library.js'
@@ -43,5 +44,6 @@ jobs:
       - run: python -m pip install playwright==1.55.0
       - run: python tests/revision-reader-browser.py
       - run: python tests/site-navigation-browser.py
+      - run: python tests/sitewide-theme-browser.py
       - run: python tests/gate-xl-2027-browser.py
       - run: python tests/csir-pyp-practice-browser.py
