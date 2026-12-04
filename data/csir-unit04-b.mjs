@@ -111,5 +111,21 @@ export const unit04B={
   takeaway:'Keep three jobs separate: detect the transmitter, clear it, and control the next release. Receptors, transporters and degradative enzymes do not do the same work.',
   reading:[['Nicotinic transmitter receptor as an example of an ion channel','https://pubmed.ncbi.nlm.nih.gov/15701510/'],['Molecular characterization of a transmitter uptake transporter','https://pubmed.ncbi.nlm.nih.gov/2008212/']],
   originalFigure:{src:'/assets/csir/unit04/original/neurotransmitter-receptors-clearance-biosins.webp',width:1536,height:1024,caption:'A representative cleft distinguishes receptor binding, uptake into a cell and enzymatic breakdown. The three processes shown are comparison examples and do not imply that every neurotransmitter follows all of them.'}
+ }],
+ B8:[{
+  title:'Hematopoiesis: stem cells, blood lineages and regulatory signals',
+  headers:['Stage or signal','Main role','Exam distinction'],
+  rows:[
+   ['Hematopoietic stem cell','A hematopoietic stem cell can sustain blood formation over time and generate several blood-cell lineages.','Self-renewal is not the same as rapid division. A fast-dividing progenitor may still lack long-term self-renewal.'],
+   ['Committed progenitors','As development proceeds, progenitors usually acquire more restricted sets of possible mature fates.','The classic tree organizes the process but does not imply that every cell crosses identical discrete branch points.'],
+   ['Myeloid-associated fates','The conventional teaching model places red cells, megakaryocytes, granulocytes and monocytes in the broad myeloid arm.','Platelets are fragments released by megakaryocytes, not full nucleated white blood cells.'],
+   ['Lymphoid-associated fates','B cells, T cells and natural killer cells group in the broad lymphoid arm of the classic diagram.','Natural killer cells are lymphocytes but are usually classed as innate rather than antigen-specific adaptive effectors.'],
+   ['Erythropoietin','Erythropoietin supports survival and maturation of erythroid progenitors; in adults its production is principally associated with the kidney’s response to reduced oxygen availability.','The organ that supplies a hormone need not be the site where the corresponding blood cells mature.'],
+   ['Thrombopoietin and other cytokines','Thrombopoietin supports the megakaryocyte lineage and has roles in stem-cell maintenance. Other cytokines help regulate distinct populations.','A cytokine is not always restricted to exactly one stage or one cell type. Context changes the response.'],
+   ['Bone marrow and other sites','Bone marrow is a major site of blood formation in adults. Some cell types complete important maturation steps elsewhere; T-cell maturation in the thymus is a classic example.','Place of origin and place of maturation are not always identical.']
+  ],
+  takeaway:'Read the lineage tree as an exam map, not a rigid itinerary. Separate long-term stem-cell function, restricted progenitors and mature blood-cell roles.',
+  reading:[['Classical evidence on marrow colony-forming cells','https://pubmed.ncbi.nlm.nih.gov/13776896/'],['Experimental definition of a common myeloid progenitor','https://pubmed.ncbi.nlm.nih.gov/10724173/']],
+  originalFigure:{src:'/assets/csir/unit04/original/hematopoietic-lineages-biosins.webp',width:1536,height:1024,caption:'A simplified teaching map of broad myeloid and lymphoid outputs from hematopoietic stem cells. The diagram does not imply that every mature cell passes through identical intermediate stages.'}
  }]
 };
