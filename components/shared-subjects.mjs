@@ -26,8 +26,8 @@ export const sharedSubjects=[
  ['English vocabulary','Searchable study and custom vocabulary practice.','/exams/english-practice/','book'],
  ['State & UT General Knowledge','Explore regional history, geography, culture and administration.',stateGkRoot,'globe'],
  ['Static General Knowledge','National general knowledge subject outline.','/exams/static-gk/','globe'],
- ['Aptitude and languages','Browse common quantitative aptitude, reasoning and language topics.','/exams/general/subjects/aptitude-and-languages/','branch'],
- ['General studies','Browse common history, geography, polity, economy and science topics.','/exams/general/subjects/general-studies/','globe'],
+ ['General Study','Browse quantitative aptitude, reasoning, languages and other common subjects.','/exams/general/study/','branch'],
+ ['General Awareness','Browse history, geography, polity and economy.','/exams/general/study/general-awareness/','globe'],
  ['Teaching and research aptitude','UGC NET Paper I study outline.','/exams/ugc-net-paper-1/','book']
 ];
 export function sharedSubjectCards(){return grid(sharedSubjects.map(s=>card(...s)));}

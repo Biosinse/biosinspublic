@@ -105,3 +105,6 @@ html[data-reading-dark=true] .card-illustration{filter:saturate(.85);opacity:.94
 .ge-category-card:has(>.card-illustration)>.ge-category-medallion{margin-bottom:8px}
 .ge-focus-main>.directory-icon{width:52px;height:52px}
 @media(max-width:420px){.directory-grid[data-view=list] .directory-card:has(>.card-illustration){grid-template-columns:44px minmax(0,1fr) 50px}.directory-grid[data-view=list] .directory-card>.card-illustration{width:50px;height:36px}}
+
+.header-exam-select{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:650;color:var(--ink);white-space:nowrap;background:var(--surface)}
+@media(max-width:900px){.header-exam-select{display:none}}
