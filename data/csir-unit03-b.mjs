@@ -32,5 +32,20 @@ export const unit03B={
   takeaway:'Identify which terms name DNA locations and which name proteins. Promoter and enhancer are DNA; polymerase, basal factors and activators are proteins.',
   reading:[['Primary structural study: human Pol II initiation','https://www.nature.com/articles/nature17970']],
   originalFigure:{src:'/assets/csir/unit03/original/transcription-regulatory-landmarks-biosins.webp',width:1536,height:1024,caption:'The simplified model places an activator on an enhancer and basal factors with Pol II near a promoter on the same DNA. Positions and distances are schematic and do not show a complete molecular complex.'}
+ }],
+ B3:[{
+  title:'Transcription inhibition: identify the affected stage',
+  headers:['Clue or example','Core explanation','Exam distinction'],
+  rows:[
+   ['Initiation block','A defect before productive initiation means few or no full-length transcripts begin from the affected promoter.','An initiation block does not directly explain why an already synthesized mature RNA disappears rapidly.'],
+   ['Elongation block','If polymerase starts but cannot progress normally, incomplete RNA may accumulate while complete transcripts decrease.','A polymerase on DNA is not proof of successful elongation, and a short RNA is not always evidence of a block.'],
+   ['Rifampicin','This textbook example acts on bacterial RNA polymerase and prevents normal extension of very short newly started RNA.','The familiar target class is bacterial RNA polymerase, not the ribosome. It does not establish how any specific organism will respond.'],
+   ['α-Amanitin','This classic biochemical example inhibits eukaryotic RNA polymerase II by interfering with progression during RNA elongation.','Match it to Pol II transcription rather than DNA replication or ribosomal translocation. Polymerases do not all show the same response.'],
+   ['Transcript synthesis versus RNA stability','The amount of RNA present reflects both how quickly it is synthesized and how quickly it is removed.','A lower steady-state RNA level alone cannot distinguish reduced transcription from faster RNA loss.'],
+   ['Transcription versus translation','The direct product of transcription is RNA. Translation uses an RNA message to synthesize a polypeptide.','Reduced protein abundance can be a downstream effect of either process and does not by itself identify the target.']
+  ],
+  takeaway:'First identify the direct molecular target. Then ask whether the clue concerns starting RNA synthesis, continuing it, or losing RNA after it was made.',
+  reading:[['Primary structural study: bacterial RNA polymerase inhibition','https://pubmed.ncbi.nlm.nih.gov/11290327/'],['Primary structural study: Pol II inhibition','https://pubmed.ncbi.nlm.nih.gov/11805306/']],
+  originalFigure:{src:'/assets/csir/unit03/original/transcription-stage-interpretation-biosins.webp',width:1536,height:1024,caption:'The models contrast a stage before productive RNA synthesis with a polymerase stalled during elongation. They are conceptual snapshots, not tests for a particular inhibitor or experimental conditions.'}
  }]
 };
