@@ -55,7 +55,7 @@ test('Kannada localisation has complete 22-section translations and expanded con
 });
 
 test('simple Kannada preserves study content and exam facts',()=>{
- assert.match(expansions[3][0],/ಅ ಗಿಂತ ಆ ಉಚ್ಚರಿಸಲು ಹೆಚ್ಚು ಸಮಯ/);
+ assert.match(expansions[3][0],/ಅ ಸ್ವರಕ್ಕಿಂತ ಆ ಸ್ವರವನ್ನು ಉಚ್ಚರಿಸಲು ಹೆಚ್ಚು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ/);
  assert.match(expansions[13][0],/ಕಾ, ಇ ಸ್ವರವನ್ನು ಸೇರಿಸಿದರೆ ಕಿ/);
  assert.match(expansions[14][0],/ಕ್ \+ ಕ = ಕ್ಕ/);
  assert.match(kannadaSections.find(s=>s[0]==='kagunita')[2],/34 × 15 = 510/);
