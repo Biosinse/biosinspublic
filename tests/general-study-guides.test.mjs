@@ -28,3 +28,15 @@ test('verified CSIR syllabus shows every unit, section and subsection; CGL patte
 test('public feedback opens email instead of GitHub issue composer',()=>{
  for(const path of ['/','/contribute/']){const h=map.get(path).content;assert.match(h,/mailto:hellobiogig@gmail\.com/);assert.doesNotMatch(h,/github\.com\/Biosinse\/biosinspublic\/issues\/new/);}
 });
+
+test('shared resources are grouped under their own subjects and homepage feedback has matching buttons',()=>{
+ const h=map.get('/').content;
+ assert.doesNotMatch(h,/home-shared-subjects|Aptitude &amp; Exam Support/);
+ const feedback=h.match(/<div class="open-actions">([\s\S]*?)<\/div>/)[1];
+ assert.equal((feedback.match(/class="button button-outline"/g)||[]).length,3);
+ assert.match(feedback,/Suggest a topic/);assert.match(feedback,/Report an error/);assert.match(feedback,/See what we are building/);
+ assert.equal((feedback.match(/href="mailto:/g)||[]).length,2);
+ assert.doesNotMatch(feedback,/>hellobiogig@gmail\.com</);
+ assert.match(map.get(generalStudyRoot+'english/').content,/href="\/exams\/english-practice\/"/);
+ assert.match(map.get(generalStudyRoot+'general-awareness/').content,/href="\/subjects\/state-gk\/"/);
+});
