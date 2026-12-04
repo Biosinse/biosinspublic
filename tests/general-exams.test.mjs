@@ -67,16 +67,15 @@ import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from '../components/kannada-grammar.mjs';
 test('Kannada grammar chapters retain complete lessons and original quizzes',()=>{
  assert.deepEqual(grammarChapters.map(c=>c.number),[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]);
- assert.deepEqual(grammarChapters.map(c=>c.quiz.length),[12,12,12,24,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28]);
- assert.deepEqual(grammarChapters.map(c=>c.sections.length),[8,8,7,11,8,8,8,7,7,8,7,7,5,5,5,5,5,8,8,8,8,8,8,8,8]);
- assert.equal(grammarChapters[2].sections.flatMap(s=>s.pairs).length,24);
- assert.deepEqual(grammarChapters.map(c=>c.sections.flatMap(s=>s.answers).length),[0,3,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5]);
+ const expectedCounts={"sandhi":[12,8,0],"samasa":[12,8,3],"tadbhava-tatsama":[12,7,4],"nouns":[24,11,4],"pronouns":[28,8,5],"verbs":[28,8,5],"adjectives":[28,8,5],"gender":[28,7,5],"number":[28,7,5],"case-suffixes":[28,8,5],"tenses":[28,7,5],"indeclinables":[28,7,5],"synonyms":[28,5,5],"antonyms":[28,5,5],"multiple-meanings":[28,5,5],"idioms":[28,5,5],"proverbs":[28,5,5],"figures-of-speech":[28,8,5],"prosody":[28,8,5],"sentence-correction":[28,8,5],"spelling":[28,8,5],"kannada-literature":[28,8,5],"authors-and-works":[28,8,5],"literary-awards":[28,8,5],"comprehension":[28,8,5]};
+ assert.deepEqual(Object.fromEntries(grammarChapters.map(c=>[c.slug,[c.quiz.length,c.sections.length,c.sections.flatMap(s=>s.answers).length]])),expectedCounts);
+ assert.equal(grammarChapters.find(c=>c.slug==='tadbhava-tatsama').sections.flatMap(s=>s.pairs).length,24);
  for(const c of grammarChapters){
   assert.ok(c.quiz.every(q=>q.options.length===4&&q.a>=0&&q.a<4&&q.why&&q.english));
   const html=grammarBody(c,root+'state/karnataka/fda-sda/paper-2/kannada/',grammarChapters);
   assert.equal((html.match(/data-kg-question data-correct=/g)||[]).length,c.quiz.length);
   assert.match(html,/data-kg-mode="kn"/);assert.match(html,/data-kg-mode="bilingual"/);
-  assert.equal((html.match(/data-kg-pair data-first=/g)||[]).length,c.number===4?24:0);
+  assert.equal((html.match(/data-kg-pair data-first=/g)||[]).length,c.slug==='tadbhava-tatsama'?24:0);
  }
 });
 
@@ -172,9 +171,6 @@ test('pronoun lesson is linked from the directory and nouns, with native legend 
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='pronouns');
  assert.ok(content('').includes('href="'+base+'pronouns/"'));
- assert.ok(content('nouns/').includes('data-kg-next href="'+base+'pronouns/"'));
- assert.ok(content('pronouns/').includes('data-kg-prev href="'+base+'nouns/"'));
- assert.match(content('pronouns/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಕ್ರಿಯಾಪದ<\/strong>/);
  assert.match(content('pronouns/'),/data-kg-visual="roles"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -188,9 +184,6 @@ test('verb lesson has original balanced practice, native illustration legend, an
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='verbs');
  assert.ok(content('').includes('href="'+base+'verbs/"'));
- assert.ok(content('pronouns/').includes('data-kg-next href="'+base+'verbs/"'));
- assert.ok(content('verbs/').includes('data-kg-prev href="'+base+'pronouns/"'));
- assert.match(content('verbs/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಗುಣವಾಚಕ<\/strong>/);
  assert.match(content('verbs/'),/data-kg-visual="verb-roles"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -203,9 +196,6 @@ test('adjective lesson preserves bilingual practice, an HTML legend and adjacent
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='adjectives');
  assert.ok(content('').includes('href="'+base+'adjectives/"'));
- assert.ok(content('verbs/').includes('data-kg-next href="'+base+'adjectives/"'));
- assert.ok(content('adjectives/').includes('data-kg-prev href="'+base+'verbs/"'));
- assert.match(content('adjectives/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಲಿಂಗ<\/strong>/);
  assert.match(content('adjectives/'),/data-kg-visual="adjective-scene"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -218,9 +208,6 @@ test('gender lesson publishes all agreement patterns and navigates from adjectiv
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='gender');
  assert.ok(content('').includes('href="'+base+'gender/"'));
- assert.ok(content('adjectives/').includes('data-kg-next href="'+base+'gender/"'));
- assert.ok(content('gender/').includes('data-kg-prev href="'+base+'adjectives/"'));
- assert.match(content('gender/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ವಚನ<\/strong>/);
  assert.match(content('gender/'),/data-kg-visual="gender-agreement"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -233,9 +220,6 @@ test('number lesson links from gender and includes a bilingual original quiz and
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='number');
  assert.ok(content('').includes('href="'+base+'number/"'));
- assert.ok(content('gender/').includes('data-kg-next href="'+base+'number/"'));
- assert.ok(content('number/').includes('data-kg-prev href="'+base+'gender/"'));
- assert.match(content('number/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ<\/strong>/);
  assert.match(content('number/'),/data-kg-visual="number-orchard"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -248,9 +232,6 @@ test('case suffixes lesson links from number; its case table, SVG legend and bil
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='case-suffixes');
  assert.ok(content('').includes('href="'+base+'case-suffixes/"'));
- assert.ok(content('number/').includes('data-kg-next href="'+base+'case-suffixes/"'));
- assert.ok(content('case-suffixes/').includes('data-kg-prev href="'+base+'number/"'));
- assert.match(content('case-suffixes/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಕಾಲಗಳು<\/strong>/);
  assert.match(content('case-suffixes/'),/data-kg-visual="case-library"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(c.sections[1].tables[0].rows.length,7);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
@@ -264,9 +245,6 @@ test('tenses lesson distinguishes tense form and time, with native legend and ad
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='tenses');
  assert.ok(content('').includes('href="'+base+'tenses/"'));
- assert.ok(content('case-suffixes/').includes('data-kg-next href="'+base+'tenses/"'));
- assert.ok(content('tenses/').includes('data-kg-prev href="'+base+'case-suffixes/"'));
- assert.match(content('tenses/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಅವ್ಯಯಗಳು<\/strong>/);
  assert.match(content('tenses/'),/data-kg-visual="tense-timeline"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -279,9 +257,6 @@ test('indeclinables chapter teaches six main categories with native legend and v
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='indeclinables');
  assert.ok(content('').includes('href="'+base+'indeclinables/"'));
- assert.ok(content('tenses/').includes('data-kg-next href="'+base+'indeclinables/"'));
- assert.ok(content('indeclinables/').includes('data-kg-prev href="'+base+'tenses/"'));
- assert.match(content('indeclinables/'),/data-kg-next[^>]*><span>ಮುಂದಿನ ಅಧ್ಯಾಯ<\/span><strong>ಸಮಾನಾರ್ಥಕ ಪದಗಳು<\/strong>/);
  assert.match(content('indeclinables/'),/data-kg-visual="indeclinable-rain"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(c.sections[1].tables[0].rows.length,6);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
@@ -301,8 +276,6 @@ test('synonyms chapter has a native searchable 120-entry collection and original
  assert.equal((content('synonyms/').match(/<tr data-kg-bank-row>/g)||[]).length,120);
  assert.match(content('synonyms/'),/data-kg-bank-search/);
  assert.match(content('synonyms/'),/data-kg-visual="synonym-paths"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('indeclinables/').includes('data-kg-next href="'+base+'synonyms/"'));
- assert.ok(content('synonyms/').includes('data-kg-prev href="'+base+'indeclinables/"'));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
@@ -317,8 +290,6 @@ test('antonyms chapter has 120 unique unordered pairs, native filter and origina
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[0]!==r[1]));
  assert.equal((content('antonyms/').match(/<tr data-kg-bank-row>/g)||[]).length,120);
  assert.match(content('antonyms/'),/data-kg-visual="antonym-axis"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('synonyms/').includes('data-kg-next href="'+base+'antonyms/"'));
- assert.ok(content('antonyms/').includes('data-kg-prev href="'+base+'synonyms/"'));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
@@ -333,8 +304,6 @@ test('multiple meanings chapter has 79 unique headwords with distinct contexts a
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[1].includes(';')&&r[2].includes(' / ')));
  assert.equal((content('multiple-meanings/').match(/<tr data-kg-bank-row>/g)||[]).length,79);
  assert.match(content('multiple-meanings/'),/data-kg-visual="meaning-fork"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('antonyms/').includes('data-kg-next href="'+base+'multiple-meanings/"'));
- assert.ok(content('multiple-meanings/').includes('data-kg-prev href="'+base+'antonyms/"'));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
@@ -349,8 +318,6 @@ test('idioms has 72 unique searchable expressions with original contexts and sco
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
  assert.equal((content('idioms/').match(/<tr data-kg-bank-row>/g)||[]).length,72);
  assert.match(content('idioms/'),/data-kg-visual="idiom-horizon"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('multiple-meanings/').includes('data-kg-next href="'+base+'idioms/"'));
- assert.ok(content('idioms/').includes('data-kg-prev href="'+base+'multiple-meanings/"'));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
@@ -365,8 +332,6 @@ test('proverbs contains 58 useful sayings with native search and adjacent chapte
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
  assert.equal((content('proverbs/').match(/<tr data-kg-bank-row>/g)||[]).length,58);
  assert.match(content('proverbs/'),/data-kg-visual="proverb-drops"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('idioms/').includes('data-kg-next href="'+base+'proverbs/"'));
- assert.ok(content('proverbs/').includes('data-kg-prev href="'+base+'idioms/"'));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
@@ -381,8 +346,6 @@ test('figures of speech pairs a numbered comparison with a native legend and ori
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.match(content('figures-of-speech/'),/data-kg-visual="figures-river"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('proverbs/').includes('data-kg-next href="'+base+'figures-of-speech/"'));
- assert.ok(content('figures-of-speech/').includes('data-kg-prev href="'+base+'proverbs/"'));
  assert.ok(content('').includes('href="'+base+'figures-of-speech/"'));
 });
 
@@ -396,8 +359,6 @@ test('prosody compares syllable weight and time, pairs its metrical diagram with
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  assert.match(content('prosody/'),/data-kg-visual="prosody-beats"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('figures-of-speech/').includes('data-kg-next href="'+base+'prosody/"'));
- assert.ok(content('prosody/').includes('data-kg-prev href="'+base+'figures-of-speech/"'));
  assert.ok(content('').includes('href="'+base+'prosody/"'));
 });
 
@@ -412,8 +373,6 @@ test('sentence correction provides meaning-preserving repairs, a native proofrea
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  assert.equal(c.quiz[0].options[c.quiz[0].a],'ಅವಳು ನಿನ್ನೆ ಮನೆಗೆ ಹೋದಳು.');
  assert.match(content('sentence-correction/'),/data-kg-visual="sentence-proof"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('prosody/').includes('data-kg-next href="'+base+'sentence-correction/"'));
- assert.ok(content('sentence-correction/').includes('data-kg-prev href="'+base+'prosody/"'));
  assert.ok(content('').includes('href="'+base+'sentence-correction/"'));
 });
 
@@ -426,8 +385,6 @@ test('spelling adds contextual Kannada orthography, a native sign legend, and li
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  assert.match(content('spelling/'),/data-kg-visual="spelling-signs"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('sentence-correction/').includes('data-kg-next href="'+base+'spelling/"'));
- assert.ok(content('spelling/').includes('data-kg-prev href="'+base+'sentence-correction/"'));
  assert.ok(content('').includes('href="'+base+'spelling/"'));
 });
 
@@ -440,8 +397,6 @@ test('Kannada literature distinguishes forms and movements with native timeline 
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  assert.match(content('kannada-literature/'),/data-kg-visual="literature-timeline"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('spelling/').includes('data-kg-next href="'+base+'kannada-literature/"'));
- assert.ok(content('kannada-literature/').includes('data-kg-prev href="'+base+'spelling/"'));
  assert.ok(content('').includes('href="'+base+'kannada-literature/"'));
 });
 
@@ -459,8 +414,6 @@ test('authors and works publishes 100 original bibliographic study rows, alterna
  assert.equal((html.match(/<tr data-kg-bank-row>/g)||[]).length,100);
  assert.match(html,/data-kg-bank-search/);
  assert.match(html,/data-kg-visual="author-work-map"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('kannada-literature/').includes('data-kg-next href="'+base+'authors-and-works/"'));
- assert.ok(html.includes('data-kg-prev href="'+base+'kannada-literature/"'));
  assert.ok(content('').includes('href="'+base+'authors-and-works/"'));
 });
 
@@ -479,8 +432,6 @@ test('literary awards publishes 120 dated entries across distinct categories and
  assert.match(html,/data-kg-bank-search/);
  assert.match(html,/data-kg-visual="award-record-map"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.ok(html.includes('16 ಮಾರ್ಚ್ 2026'));
- assert.ok(content('authors-and-works/').includes('data-kg-next href="'+base+'literary-awards/"'));
- assert.ok(html.includes('data-kg-prev href="'+base+'authors-and-works/"'));
  assert.ok(content('').includes('href="'+base+'literary-awards/"'));
 });
 
@@ -495,8 +446,30 @@ test('comprehension publishes four grouped original passages, valid reread links
  assert.equal((html.match(/data-kg-passage id=/g)||[]).length,4);
  for(let i=1;i<=4;i++) assert.equal((html.match(new RegExp('data-kg-reread href="#kg-passage-'+i+'"','g'))||[]).length,7);
  assert.match(html,/data-kg-visual="reading-evidence"[\s\S]+?<\/figure><div class="ge-table"><table>/);
- assert.ok(content('literary-awards/').includes('data-kg-next href="'+base+'comprehension/"'));
- assert.ok(html.includes('data-kg-prev href="'+base+'literary-awards/"'));
- assert.ok(html.includes('data-kg-finish href="'+base+'"'));
  assert.ok(kannadaChapters.every(ch=>content('').includes('href="'+base+ch.slug+'/"')));
+});
+
+// Verify the complete approved learning path, not individual outdated chapter-number assumptions.
+test('Kannada directory and all previous/next links follow the approved learning hierarchy',()=>{
+ const order=["alphabet","spelling","nouns","gender","number","pronouns","adjectives","verbs","tenses","case-suffixes","indeclinables","sandhi","samasa","tadbhava-tatsama","synonyms","antonyms","multiple-meanings","idioms","proverbs","figures-of-speech","sentence-correction","comprehension","prosody","kannada-literature","authors-and-works","literary-awards"];
+ const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
+ const pages=makeGeneralExamPages(),content=slug=>pages.find(p=>p.path===base+(slug?slug+'/':'')).content;
+ assert.deepEqual(kannadaChapters.map(c=>c.slug),order);
+ assert.deepEqual(grammarChapters.map(c=>c.slug),order.slice(1));
+ const directory=content('');
+ const positions=order.map(slug=>directory.indexOf('href="'+base+slug+'/"'));
+ assert.ok(positions.every((p,i)=>p>=0&&(i===0||p>positions[i-1])));
+ for(const [i,slug] of order.entries()){
+  const html=content(slug);
+  if(i>0)assert.ok(html.includes('data-kg-prev href="'+base+order[i-1]+'/"'),slug+' previous');
+  else assert.doesNotMatch(html,/data-kg-prev href=/);
+  if(i<order.length-1){
+   const next=kannadaChapters[i+1];
+   assert.ok(html.includes('data-kg-next href="'+base+next.slug+'/"><span>ಮುಂದಿನ ಅಧ್ಯಾಯ</span><strong>'+next.kn+'</strong>'),slug+' next label and target');
+   assert.doesNotMatch(html,/data-kg-finish href=/);
+  }else{
+   assert.ok(html.includes('data-kg-finish href="'+base+'"'));
+   assert.doesNotMatch(html,/data-kg-next href=/);
+  }
+ }
 });

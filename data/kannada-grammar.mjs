@@ -847,3 +847,9 @@ export const grammarChapters=[
   }
 ];
 grammarChapters.push(nounChapter,pronounChapter,verbChapter,adjectiveChapter,genderChapter,numberChapter,caseChapter,tenseChapter,indeclinableChapter,synonymChapter,antonymChapter,multipleMeaningsChapter,idiomChapter,proverbChapter,figuresOfSpeechChapter,prosodyChapter,sentenceCorrectionChapter,spellingChapter,literatureChapter,authorsAndWorksChapter,literaryAwardsChapter,comprehensionChapter);
+
+// Learning sequence is independent of the original lesson IDs and stable URL slugs.
+export const kannadaLearningOrder=["alphabet","spelling","nouns","gender","number","pronouns","adjectives","verbs","tenses","case-suffixes","indeclinables","sandhi","samasa","tadbhava-tatsama","synonyms","antonyms","multiple-meanings","idioms","proverbs","figures-of-speech","sentence-correction","comprehension","prosody","kannada-literature","authors-and-works","literary-awards"];
+const lessonsBySlug=new Map(grammarChapters.map(c=>[c.slug,c]));
+if(lessonsBySlug.size!==grammarChapters.length||kannadaLearningOrder.length!==grammarChapters.length+1||kannadaLearningOrder.slice(1).some(slug=>!lessonsBySlug.has(slug)))throw new Error('Invalid Kannada learning sequence');
+grammarChapters.splice(0,grammarChapters.length,...kannadaLearningOrder.slice(1).map((slug,i)=>({...lessonsBySlug.get(slug),number:i+2})));
