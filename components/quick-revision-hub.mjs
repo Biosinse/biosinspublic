@@ -42,20 +42,17 @@ export function applyQuickRevisionHubs(pages){
   const base=[['Competitive Exams','/exams/'],...(general&&parentPath!=='/exams/general/'?[['General Competitive Exams','/exams/general/']]:[]),[name,parentPath]];
   const desc='Choose how you want to revise.';
   const cats=categoriesFor(general);
-  const target=c=>general&&!shared?generalRoot+c[0]+'/':path+c[0]+'/';
-  const body=(general&&!shared?'<p>These revision collections are shared across general examinations. Select material relevant to your official syllabus.</p>':'')+grid(cats.map(c=>card(target(c),c[1],c[2],c[3])));
+  const target=c=>path+c[0]+'/';
+  const body=grid(cats.map(c=>card(target(c),c[1],c[2],c[3])));
   if(existing){const boundary=existing.content.indexOf('</header>');
    existing.content=boundary>=0?existing.content.slice(0,boundary+9)+body+'</div>':shell('Quick Revision · '+name,desc,[...base,['Quick Revision']],body);existing.description=desc;}
   else add(path,'Quick Revision · '+name,desc,[...base,['Quick Revision']],body);
-  if(general&&!shared)return;
   for(const c of cats){
    const url=target(c);
    if(byPath.has(url))continue; // Keep the original CSIR table collection and all descendants.
    let material='';
-   if(c[0]==='flashcards'&&(path===csirRoot||shared)){
+   if(c[0]==='flashcards'&&path===csirRoot){
     material=flashcards(shared?generalRecall:biologyRecall,'Starter recall cards');
-   } else if(shared&&c[0]==='formulae'){
-    material='<section class="directory-notice"><h2>Arithmetic starter formulae</h2><p>Percentage = part ÷ whole × 100</p><p>Simple interest = P × R × T ÷ 100</p><p>Speed = distance ÷ time</p><p>Average = sum of observations ÷ number of observations</p></section>';
    }
    add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],material+preparationBanner(path,'All revision methods'));
   }
@@ -66,24 +63,7 @@ export function applyQuickRevisionHubs(pages){
   const parent=byPath.get(p.path.slice(0,-'quick-revision/'.length));
   if(parent)hub(p.path,parent,false,false,p);
  }
- // Shared general subject content; contextual links avoid copying material across exams.
- const general=byPath.get('/exams/general/');
- if(general){hub(generalRoot,general,true,true);insertLink(general,generalRoot);}
- const generalPaths=new Set([
-  '/exams/general/recruitment/','/exams/general/entrance/','/exams/general/eligibility/',
-  '/exams/general/central/upsc/','/exams/general/central/ssc/','/exams/general/central/banking/','/exams/general/central/railways/',
-  '/exams/general/state/','/exams/general/state/karnataka/','/exams/general/state/karnataka/fda-sda/',
-  '/exams/general/state/karnataka/fda-sda/paper-2/','/exams/general/state/karnataka/fda-sda/paper-2/kannada/',
-  ...Object.entries(recruitmentSubgroups).flatMap(([group,items])=>items.map(item=>'/exams/general/'+group+'/'+item[0]+'/'))
- ]);
- for(const p of pages)if(p.path.startsWith('/exams/general/')&&!p.path.includes('/quick-revision/')&&p.focusDirectory&&p.title!=='Examination outside current focus')generalPaths.add(p.path);
- for(const path of generalPaths){
-  const p=byPath.get(path);if(!p)continue;
-  const url=path+'quick-revision/';hub(url,p,true);insertLink(p,url);
- }
- // Shared aptitude and static GK outlines also get revision entry points.
- for(const path of ['/exams/static-gk/','/exams/ugc-net-paper-1/','/exams/csir-net-part-a/']){
-  const p=byPath.get(path);if(!p)continue;
-  const url=path+'quick-revision/';hub(url,p,true);insertLink(p,url);
- }
+ // Only individual general-examination pathways receive revision menus.
+ const generalPaths=new Set(['/exams/general/state/karnataka/fda-sda/',...Object.entries(recruitmentSubgroups).flatMap(([group,items])=>items.map(item=>'/exams/general/'+group+'/'+item[0]+'/'))]);
+ for(const path of generalPaths){const p=byPath.get(path);if(!p)continue;const url=path+'quick-revision/';hub(url,p,true);insertLink(p,url);}
 }
