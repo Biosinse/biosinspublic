@@ -12,3 +12,6 @@ Use the script locally with R2 credentials in environment variables and an actua
 Use the verified URL in the generated manifest in website code, commit only metadata and code, and retain the original outside Git. Never commit credentials or use the private endpoint as a public URL. Until the public origin is set, do not claim public delivery or remove local fallback files.
 
 The repository variable R2_PUBLIC_ORIGIN must contain the actual configured HTTPS origin (custom domain preferred), with no path. Do not guess it.
+
+## Public delivery staging
+The owner supplied https://pub-56f55dfe7e154704b1532f2cd4e6ec5c.r2.dev as the development URL. The transfer workflow builds and runs the existing regression suite, uploads all deployable images (including generated exam figures), checks public responses byte-for-byte and prepares a staging build with R2 URLs. This does not change the normal production build or delete files. Cloudflare's r2.dev endpoints are rate-limited and not recommended for production. Configure a production custom domain and set R2_PUBLIC_ORIGIN before production cutover. Test all URL forms and browser behavior, including client-generated paths, before removing local sources.
