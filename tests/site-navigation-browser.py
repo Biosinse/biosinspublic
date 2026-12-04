@@ -46,6 +46,8 @@ def run(browser, width):
     check(page, CSIR+"previous-year-papers/by-unit/")
     expect(page.locator("main a.directory-card")).to_have_count(14)
     page.goto(ORIGIN+KANNADA)
+    if width>=1366:
+        assert page.locator(".ge-portal").evaluate("(e)=>e.getBoundingClientRect().width >= innerWidth - 90")
     check(page, KANNADA)
     chapters = page.locator("main a.directory-card")
     expect(chapters).to_have_count(26)
