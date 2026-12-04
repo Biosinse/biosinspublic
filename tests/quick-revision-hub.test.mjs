@@ -15,5 +15,10 @@ test('revision dashboards link to existing categories and preserve subject route
  assert.equal(revisionCategories.length,10);
  assert.match(map.get(roots[0]+'flashcards/').content,/<details class="directory-notice">/);
  assert.match(map.get(roots[2]+'flashcards/').content,/<summary>/);
- assert.match(map.get(roots[0]+'one-liners/').content,/Something’s cooking!/);
+ assert.match(map.get(roots[0]+'one-liners/').content,/Hardy|Biomolecules/);
+ assert.doesNotMatch(map.get(roots[0]+'one-liners/').content,/Something’s cooking!/);
+ assert.equal((map.get(roots[0]+'one-liners/').content.match(/<li>/g)||[]).length,42);
+ assert.match(map.get(roots[0]+'mechanisms/').content,/apoptosome/);
+ assert.match(map.get(roots[0]+'formulae/').content,/Michaelis–Menten/);
+ assert.equal((map.get(roots[0]+'flashcards/').content.match(/<details class="directory-notice">/g)||[]).length,19);
 });
