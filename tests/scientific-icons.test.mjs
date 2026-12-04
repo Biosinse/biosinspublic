@@ -37,8 +37,8 @@ test('every paper is explicitly mapped and different papers in each exam use dis
 });
 
 test('every examination has its own valid SVG motif and every unit renders a topic symbol',()=>{
- const landing=pages.get('/exams/').content;
  for(const exam of examDirectory){
+  const landing=pages.get('/exams/category/'+exam.group+'/').content;
   assert.ok(Object.hasOwn(exams,exam.slug),exam.slug);
   assert.match(landing,new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
   for(const paper of exam.papers){
