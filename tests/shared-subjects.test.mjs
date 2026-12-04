@@ -25,6 +25,6 @@ test('Andhra Pradesh keeps all 30 source sections, tables and credited photos',(
  assert.deepEqual(andhraSections.map(s=>s.number),Array.from({length:30},(_,i)=>i+1));assert.ok(andhraSections.every(s=>s.lines.length>100));
  const pages=makeSharedSubjectPages();
  for(const s of andhraSections){const p=pages.find(p=>p.path===apRoot+String(s.number).padStart(2,'0')+'/');assert.ok(p);assert.ok(p.content.includes('All sections'));assert.doesNotMatch(p.content,/<iframe|<embed/);}
- assert.equal(andhraPhotos.length,6);for(const photo of andhraPhotos){assert.match(photo.image,/^https:\/\/upload\.wikimedia\.org\//);assert.match(photo.source,/^https:\/\/commons\.wikimedia\.org\//);assert.match(photo.licenseUrl,/^https:\/\/creativecommons\.org\/licenses\//);assert.ok(photo.author);}
+ assert.equal(andhraPhotos.length,10);assert.equal(andhraPhotos.filter(p=>p.section===2).length,4);for(const photo of andhraPhotos){assert.match(photo.image,/^https:\/\/upload\.wikimedia\.org\//);assert.match(photo.source,/^https:\/\/commons\.wikimedia\.org\//);assert.match(photo.licenseUrl,/^https:\/\/creativecommons\.org\/licenses\//);assert.ok(photo.author);}
  const sample=renderStateText('  Particular          Information\n\n  Capital             Amaravati\n\n  Population          4.96 crore\n                      Census 2011\n\n Example paragraph.');assert.match(sample,/<table>/);assert.match(sample,/<td>Amaravati<\/td>/);assert.match(sample,/4\.96 crore Census 2011/);
 });
