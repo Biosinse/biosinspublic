@@ -19,4 +19,5 @@ export const kannadaPracticeExams=[
  {slug:'fda-sda',title:'FDA & SDA'},{slug:'vao',title:'VAO'},{slug:'pdo',title:'PDO'},
  {slug:'kpsc-kas',title:'KPSC KAS'},{slug:'group-c',title:'Karnataka Group C'},{slug:'police',title:'Karnataka Police'}
 ];
+export const kannadaWrittenExercises=grammarChapters.flatMap(c=>c.sections.filter(section=>section.answers.length).map(section=>({topic:c.slug,title:section.title,body:section.body,english:section.english,answers:section.answers})));
 export function kannadaPracticeData(){return {topics:kannadaPracticeTopics,exams:kannadaPracticeExams,records:kannadaPracticeRecords};}
