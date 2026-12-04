@@ -83,5 +83,22 @@ export const unit04A={
   takeaway:'PLC makes one signal that travels (IP₃) and one that stays in the membrane (DAG). IP₃ opens an ER calcium channel; calcium moves out of the ER and into the cytosol.',
   reading:[['Early demonstration of IP₃-driven calcium release','https://pubmed.ncbi.nlm.nih.gov/6605482/'],['Early account of DAG and protein kinase C','https://www.nature.com/articles/308693a0']],
   originalFigure:{src:'/assets/csir/unit04/original/plc-ip3-dag-calcium-biosins.webp',width:1536,height:1024,caption:'PLC cleavage divides a membrane lipid into soluble IP₃ and membrane-retained DAG. IP₃ activates its ER receptor from the cytosolic side; Ca²⁺ then moves from the ER lumen into the cytosol.'}
+ }],
+ A6:[{
+  title:'Receptor tyrosine kinases and the Ras–MAPK cascade',
+  headers:['Step or concept','What it does','Exam distinction'],
+  rows:[
+   ['Receptor activation','Ligand binding changes the arrangement of many receptor tyrosine kinases so their intracellular domains can phosphorylate target tyrosines.','Activation can involve dimerization or rearrangement of an existing complex. Do not assume all RTKs start as free monomers.'],
+   ['Phosphotyrosine docking','Phosphorylated tyrosines on receptors or associated proteins can become docking sites for proteins with matching recognition domains.','Docking is not equivalent to the docked protein being phosphorylated. Some docked proteins are adaptors rather than enzymes.'],
+   ['Grb2 and SOS','Grb2 is an adaptor that can connect a phosphorylated receptor or receptor-associated protein to SOS. SOS promotes guanine-nucleotide exchange on Ras.','Grb2 is not the exchange enzyme, and SOS does not add a phosphate to Ras.'],
+   ['Ras as a switch','Ras is a small, monomeric GTPase. Ras–GTP can recruit or activate downstream effectors including Raf in a classical MAPK pathway.','Ras is not a kinase, and it is not the Gα subunit of a heterotrimeric G protein.'],
+   ['Raf, MEK and ERK','A classical relay runs Raf → MEK → ERK. Raf phosphorylates MEK, and activated MEK phosphorylates ERK on both threonine and tyrosine regulatory residues.','MEK is a dual-specificity kinase. ERK is the MAP kinase in this named branch. Keep enzyme order distinct from protein names.'],
+   ['Downstream outputs','Activated ERK can regulate cytoplasmic proteins and nuclear factors. Other outputs from the same receptor can pass through different branches.','Growth-factor signaling does not always mean ERK is the only output, nor does activated ERK prove that an RTK initiated the signal.'],
+   ['Reset and feedback','Ras can hydrolyze GTP, GAPs can accelerate that reaction, and phosphatases can remove activating phosphate groups within the cascade.','GTP hydrolysis resets a switch. Dephosphorylation reverses a modification. These are not the same shutoff event.'],
+   ['Timing matters','The strength and duration of kinase activity can differ among stimuli and cell types, contributing to different responses.','One snapshot of phosphorylated ERK does not tell you whether activation was transient or sustained.']
+  ],
+  takeaway:'Adaptor → exchange factor → small GTPase → kinase relay. Only after Ras–GTP engages the cascade do the Raf, MEK and ERK steps follow.',
+  reading:[['The Grb2–SOS connection to a receptor tyrosine kinase','https://pubmed.ncbi.nlm.nih.gov/8479540/'],['Early evidence for a Ras–Raf kinase relay','https://pubmed.ncbi.nlm.nih.gov/8503013/']],
+  originalFigure:{src:'/assets/csir/unit04/original/rtk-ras-mapk-biosins.webp',width:1536,height:1024,caption:'A representative growth-factor receptor connects through Grb2 and SOS to the Ras switch, followed by a Raf–MEK–ERK kinase relay. Molecules are schematic and not to scale.'}
  }]
 };
