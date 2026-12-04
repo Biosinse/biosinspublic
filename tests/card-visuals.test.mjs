@@ -37,3 +37,18 @@ test('approved Academics artwork preserves the school-to-university label and li
  assert.match(html,/<img class="studio-academics-artwork" src="\/assets\/artwork-04-academics-ivy-archway\.png" alt="" width="1672" height="941"/);
  assert.doesNotMatch(html,/id="desk-cover"/);
 });
+
+test('approved Competitive Examinations artwork preserves the original copy, link and exact PNG',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {createHash}=await import('node:crypto');
+ const original='<a class="hub-item biology-pathway-card" href="/exams/"><span class="eyebrow">Exam preparation</span><h2>Competitive Examinations</h2><p>Explore CSIR NET, GATE, NEET, IIT JAM and other biology examinations.</p></a>';
+ const out=decorateCards(original);
+ assert.ok(out.includes('href="/exams/"'));
+ assert.ok(out.includes('data-category-studio="competitive"'));
+ assert.ok(out.includes('<span class="eyebrow">Exam preparation</span><h2>Competitive Examinations</h2><p>Explore CSIR NET, GATE, NEET, IIT JAM and other biology examinations.</p>'));
+ assert.ok(out.includes('<img class="studio-competitive-artwork" src="/assets/artwork-05-competitive-campus.png" alt="" width="1619" height="971"'));
+ assert.doesNotMatch(out,/id="scope-metal"/);
+ assert.equal(decorateCards(out),out);
+ const png=readFileSync(new URL('../assets/artwork-05-competitive-campus.png',import.meta.url));
+ assert.equal(createHash('sha256').update(png).digest('hex'),'09919a1cdde1e11565ddc25fe4652238fa20c04bca50e6eb54fb04ec58020eb6');
+});
