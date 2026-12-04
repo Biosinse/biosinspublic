@@ -27,3 +27,11 @@ html[data-reading-dark=true][data-theme=biosins] :is(h1,h2,h3,h4,p,label,small,.
 html[data-reading-dark=true][data-theme=biosins] :is(input:not([type=radio]):not([type=checkbox]),select){background:#294637;color:var(--ink);border-color:var(--line)}
 html[data-reading-dark=true][data-theme=biosins] :is(.letter-key[aria-pressed=true],.choice.selected,.option.selected){background:#375c43;color:var(--ink);border-color:#afd49f}
 @media print{html[data-reading-dark=true]{color-scheme:light;--paper:white;--surface:white;--ink:#111;--body:#222;--muted:#555;--line:#ccc;--forest:#234a36}}
+
+html[data-reading-dark=true][data-theme=biosins] :is(.opt,.pal,.heat button,.segments span,.presets button,.leafrow,.topic-group,.summary-metrics>div,.badge,.pill){background:var(--surface);border-color:var(--line);color:var(--ink)}
+html[data-reading-dark=true][data-theme=biosins] :is(.opt.selected,.pal.answered,.segments input:checked+span){background:#375c43;border-color:#afd49f;color:var(--ink)}
+html[data-reading-dark=true][data-theme=biosins] .pal.current{outline-color:#afd49f}
+html[data-reading-dark=true][data-theme=biosins] .exam-clock.time-warning{background:#533c28;color:#ffe5b7}
+html[data-reading-dark=true][data-theme=biosins] .exam-clock.time-critical{background:#55312e;color:#ffddda}
+html[data-reading-dark=true][data-theme=biosins] .exam-clock.time-warning .timer{color:#ffe5b7}
+html[data-reading-dark=true][data-theme=biosins] .exam-clock.time-critical .timer{color:#ffddda}
