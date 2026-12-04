@@ -1,4 +1,4 @@
-import {homeDesk,homeMicroscope,homeExamDesk} from './home-studio-art.mjs';
+import {homeMicroscope,homeExamDesk} from './home-studio-art.mjs';
 import {universalForm,libraryStats,community} from './open-library.mjs';
 import {button} from './ui.mjs';
 import {examSelectionHome} from './exam-selection.mjs';
@@ -11,7 +11,7 @@ export function premiumHome(searchBox){
  return `<div class="container studio-home">
   <section class="hub-home-intro studio-hero" aria-labelledby="studio-heading">
    <div class="hub-home-heading"><p class="eyebrow"><span class="little-line"></span>THE BIOSINS INITIATIVE</p><h1 id="studio-heading">Education belongs<br><em>to everyone.</em></h1><p>Explore free study resources, prepare for competitive examinations, and build knowledge at your own pace.</p></div>
-   <div class="studio-hero-art">${homeDesk()}</div>
+   <div class="studio-hero-art"><img class="studio-hero-landscape" src="/assets/home-artwork-01-option-3.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async"></div>
    <div class="hub-home-search" aria-label="Search the learning library">${universalForm("home-library-query")}</div>
   </section>
   <section class="hub-home-paths studio-paths" id="paths" aria-labelledby="hub-paths-title"><h2 id="hub-paths-title">Choose your learning path.</h2>

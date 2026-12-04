@@ -81,3 +81,23 @@ html[data-reading-dark=true] .home-page .studio-portals .hub-general{background:
 @media(max-width:350px){.home-page .studio-home .studio-hero{padding:16px}.home-page .studio-portals .hub-feature{padding:16px}.home-page .studio-portals .hub-feature-copy{width:72%}.home-page .studio-portals .hub-feature h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.home-page .studio-portals .hub-feature{transition:none;animation:none}}
 @media print{.studio-hero-art{display:none}}
+
+/* Approved Artwork 01, option 3: retain original raster; blend its perimeter
+   into the existing card surface rather than baking a new image. */
+.home-page .studio-hero:has(.studio-hero-landscape)::before{display:none}
+.home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){
+ margin-inline:clamp(-26px,-2vw,-12px);min-height:clamp(160px,17vw,285px);
+}
+.home-page .studio-hero .studio-hero-landscape{
+ display:block;width:100%;height:auto;max-width:100%;object-fit:contain;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 19%,#000 82%,transparent 100%),linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);
+ -webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to bottom,transparent 0%,#000 19%,#000 82%,transparent 100%),linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);
+ mask-composite:intersect;
+}
+@media(min-width:581px) and (max-width:900px){
+ .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){margin-inline:0;min-height:0}
+}
+@media(max-width:580px){
+ .home-page .studio-hero .studio-hero-art:has(.studio-hero-landscape){min-height:0;margin-inline:-12px}
+}
