@@ -97,5 +97,101 @@ export const unit04C={
   takeaway:'Affinity is one contact, avidity is combined retention, and specificity is preference among targets. A binding result is not automatically a functional result.',
   reading:[['Classical work on changes in antibody affinity','https://pubmed.ncbi.nlm.nih.gov/14214095/'],['A structural example of antibody–antigen recognition','https://pubmed.ncbi.nlm.nih.gov/2426778/']],
   originalFigure:{src:'/assets/csir/unit04/original/affinity-avidity-biosins.webp',width:1536,height:1024,caption:'A single contact is contrasted with simultaneous engagement of two copies of an epitope. Shapes and separation distances are schematic.'}
+ }],
+ C7:[{
+  title:'MHC class I and class II: structure, peptide source and T-cell partners',
+  headers:['Feature','MHC class I','MHC class II or exam distinction'],
+  rows:[
+   ['Core structure','A membrane-anchored heavy α chain associates with β₂-microglobulin, which is not independently membrane-anchored.','Two chains, α and β, both contribute to the membrane-anchored complex. β₂-microglobulin is not the β chain of class II.'],
+   ['Peptide-binding groove','The heavy chain forms a groove with relatively closed ends, commonly presenting short peptides.','The groove is open at the ends and can accommodate longer peptides that extend beyond the binding core.'],
+   ['Typical peptide source','Often displays peptides derived from proteins inside the presenting cell.','Often displays peptides derived from material taken up and processed in endosomal compartments. Treat these as typical routes, not absolutes.'],
+   ['T-cell coreceptor','Conventional class I presentation pairs with CD8 on appropriate T cells.','Conventional class II presentation pairs with CD4. The T-cell receptor recognizes peptide and MHC together.'],
+   ['Cell distribution','Found on most nucleated cells in the classical mammalian model.','Prominent on professional antigen-presenting cells such as dendritic cells, macrophages and B cells; expression can vary by context.'],
+   ['Human names','Classical human class I molecules include HLA-A, HLA-B and HLA-C.','Classical class II groups include HLA-DP, HLA-DQ and HLA-DR. HLA is the human name for the MHC system.'],
+   ['Exceptions and context','Certain antigen-presenting cells can display some externally derived antigens on class I through cross-presentation.','Class II can also receive some internally derived material. Peptide source alone does not define the physical class of the MHC molecule.']
+  ],
+  takeaway:'Class I: α chain plus β₂-microglobulin, usually CD8. Class II: α and β chains, usually CD4. The usual source routes are helpful, but there are exceptions.',
+  reading:[['Human class I MHC structure','https://pubmed.ncbi.nlm.nih.gov/3309677/'],['Human class II MHC structure','https://pubmed.ncbi.nlm.nih.gov/8316295/']],
+  originalFigure:{src:'/assets/csir/unit04/original/mhc-class-i-ii-biosins.webp',width:1536,height:1024,caption:'MHC I has one membrane-anchored heavy chain and a nonanchored β₂-microglobulin partner; MHC II has two membrane-anchored chains. Peptides and domains are schematic.'}
+ }],
+ C8:[{
+  title:'Antigen processing and presentation: how peptides reach the cell surface',
+  headers:['Process or checkpoint','What happens','Exam distinction'],
+  rows:[
+   ['Processing vs. presentation','Processing generates peptide fragments; presentation displays an appropriate fragment in association with a cell-surface presenting molecule.','Generating a peptide does not prove that it is loaded, displayed or recognized by a T cell.'],
+   ['Conventional class I route','Many cytosolic proteins are cleaved by proteasomes. Some peptides are transported into the ER and loaded onto MHC class I before display.','In this typical route, peptide generation is mainly cytosolic and loading is associated with the ER. These are distinct compartments.'],
+   ['Conventional class II route','Taken-up material can be broken down in endosomal compartments. Class II molecules receive suitable peptides in the endosomal pathway.','Do not assume that both MHC classes load their peptides in the same place.'],
+   ['Invariant chain and CLIP','The invariant chain helps guide class II trafficking and occupies its groove early. A remnant, CLIP, is replaced by a suitable peptide in the loading compartment.','CLIP is not an antigen-processing enzyme. It is a fragment associated with the class II groove before exchange.'],
+   ['Cross-presentation','Some antigen-presenting cells display peptides derived from external material on MHC class I.','Cross-presentation describes display. Cross-priming is activation of a naive CD8 T-cell response that can follow in the right setting.'],
+   ['Presentation versus activation','T-cell recognition of a displayed peptide is one signal. Other signals and the state of the presenting cell influence whether a naive T cell activates.','A peptide–MHC complex on the surface does not alone demonstrate a full T-cell response.'],
+   ['Separate readouts','Peptide generation, MHC occupancy and T-cell activation can each change without identical changes in the other stages.','Locate the altered step before explaining a chart or choosing an exam answer.']
+  ],
+  takeaway:'Follow the source, processing compartment and final MHC class separately. Cross-presentation is the important exception to a simple inside-to-I and outside-to-II rule.',
+  reading:[['Experimental distinction between class I and class II pathways','https://pubmed.ncbi.nlm.nih.gov/2234057/'],['Classical work on cross-priming','https://pubmed.ncbi.nlm.nih.gov/1083422/']],
+  originalFigure:{src:'/assets/csir/unit04/original/antigen-processing-and-presentation-biosins.webp',width:1536,height:1024,caption:'Schematic comparison of conventional class I and class II presentation. Class I is shown receiving peptides via the ER and class II in an endosomal compartment. Cross-presentation is discussed separately in the table.'}
+ }],
+ C9:[{
+  title:'B-cell recognition and activation: from receptor to plasma and memory cells',
+  headers:['Step','Core idea','Exam distinction'],
+  rows:[
+   ['B-cell receptor','The B-cell receptor includes membrane immunoglobulin and associated signaling components. The immunoglobulin recognizes accessible features on antigen.','Membrane immunoglobulin recognizes and helps initiate signaling. It is not equivalent to soluble antibody alone.'],
+   ['Antigen capture','A B cell can take up antigen it recognizes and present derived peptides on MHC class II.','Its own B-cell receptor usually binds an intact feature, but a helper T cell recognizes a displayed peptide–MHC complex.'],
+   ['T-dependent help','For many protein antigens, relevant helper T cells provide contact and cytokine signals that support activation and differentiation of B cells.','B-cell antigen binding and helper-cell input are distinct. Either one alone can be insufficient for a full response.'],
+   ['T-independent responses','Some antigens can stimulate B-cell responses without the standard form of cognate T-cell help. The resulting characteristics often differ from T-dependent responses.','Do not assume every antibody response requires a germinal center or produces long-lived memory of the same kind.'],
+   ['Germinal-center response','Activated populations can undergo diversification, selection and differentiation. Some B cells improve average antigen affinity during the response.','A germinal center is not the developmental site where naive B-cell receptors are first assembled from gene segments.'],
+   ['Plasma-cell fate','Plasma cells are specialized for antibody secretion. Some persist and maintain circulating antibody over time.','An antibody-secreting cell is not identical to a resting memory B cell.'],
+   ['Memory-cell fate','Memory B cells can respond on later exposure and help produce a faster recall response.','Existing serum antibodies and memory cells can both contribute to protection, but they are distinct forms of persistence.']
+  ],
+  takeaway:'BCR recognition can lead to antigen capture and presentation. Helper signals, where required, guide the response; plasma cells secrete, and memory cells support recall.',
+  reading:[['Historical evidence of cell cooperation in antibody production','https://pubmed.ncbi.nlm.nih.gov/5918139/'],['Early evidence of variation in affinity during responses','https://pubmed.ncbi.nlm.nih.gov/14214095/']],
+  originalFigure:{src:'/assets/csir/unit04/original/b-cell-activation-fates-biosins.webp',width:1536,height:1024,caption:'A schematic T-dependent B-cell response: B-cell recognition, support from a helper T cell, and production of plasma and memory cells. It does not cover every activation route.'}
+ }],
+ C10:[{
+  title:'T-cell activation: recognition, co-stimulation and differentiation',
+  headers:['Step or cell type','What changes','Exam distinction'],
+  rows:[
+   ['T-cell receptor and associated complex','A conventional T-cell receptor recognizes peptide–MHC. Associated proteins, including CD3, convey intracellular signals.','Do not assign peptide specificity to CD3 itself. The receptor and the signaling machinery make distinct contributions.'],
+   ['Signal 1','Peptide–MHC recognition, often with CD4 or CD8 coreceptor involvement, provides the antigen-specific input.','Contact without the relevant peptide–MHC is not the same as antigen-specific activation.'],
+   ['Signal 2','Co-stimulatory input, such as interactions between B7 on an antigen-presenting cell and CD28 on a naive T cell, can support productive activation.','Co-stimulation is not a different peptide being recognized. It signals the context of the encounter.'],
+   ['Signal 3 and context','Cytokines and other contextual cues influence expansion, survival and differentiation.','The textbook three-signal model organizes distinct contributions; real responses can differ in their exact requirements.'],
+   ['CD4 helper T cells','Activated helper cells can shape responses through cytokines and contact with other immune cells.','Helper function should not be identified only by the ability to directly kill a target.'],
+   ['CD8 cytotoxic T cells','Activated cytotoxic T cells can recognize a relevant class I peptide–MHC on target cells and promote target-cell death.','Specificity of recognition differs from much of NK-cell recognition, even when downstream target clearance resembles it.'],
+   ['Regulation and memory','Inhibitory interactions, loss of stimulus and cell-state transitions can limit responses. Some activated cells form long-lived memory populations.','Priming, an effector encounter and later recall do not all have the same cellular context.']
+  ],
+  takeaway:'Signal 1 identifies antigen; signal 2 helps establish whether to activate; signal 3 helps shape what the cell becomes. Do not confuse priming with an effector encountering its target.',
+  reading:[['Structural view of T-cell receptor recognition at peptide–MHC','https://pubmed.ncbi.nlm.nih.gov/8824178/'],['Experimental work on contextual activation and co-stimulation','https://pubmed.ncbi.nlm.nih.gov/1847722/']],
+  originalFigure:{src:'/assets/csir/unit04/original/t-cell-activation-signals-biosins.webp',width:1536,height:1024,caption:'A simplified encounter of a naive T cell with an antigen-presenting cell. Peptide recognition, co-stimulation and cytokine cues are shown as distinct inputs.'}
+ }],
+ C11:[{
+  title:'Humoral and cell-mediated immunity: compare the effector routes',
+  headers:['Feature','Humoral adaptive response','Cell-mediated adaptive response'],
+  rows:[
+   ['Main effector','Antibodies released by plasma cells circulate or act in secretions and tissues.','T cells act directly on some target cells or communicate with other cells through contact and cytokines.'],
+   ['Recognition','Antibodies recognize accessible antigen features without requiring classical MHC presentation for binding.','Most conventional T-cell receptors recognize an appropriate peptide–MHC complex on a cell.'],
+   ['Typical target setting','Antibodies often act on extracellular particles, soluble antigens and accessible cell-surface features.','Cell-mediated immunity is important when the relevant target state is revealed by a cell, for example via peptide display.'],
+   ['Outcome','Antibodies can block a binding event or mark material for other effectors. Some can recruit complement or cells through Fc.','CD8 effector cells can promote death of specific targets. Helper cells can enhance or coordinate other types of defense.'],
+   ['Cooperation','Many robust antibody responses depend on signals from helper T cells.','Antibodies can also recruit innate cells. Humoral and cellular effector mechanisms are not sealed-off arms.'],
+   ['Persistence','Antibody can persist in fluid, and memory B cells can help generate a later response.','Memory T cells can support faster or stronger responses when responding to the relevant context again.'],
+   ['Interpret a readout','Antigen binding or serum antibody levels do not automatically prove a particular protective outcome.','Changes in T-cell activation or killing do not by themselves measure serum antibody levels.']
+  ],
+  takeaway:'Humoral describes the secreted antibody effector route; cell-mediated describes action by cells. Classify the effector, not merely the cell lineage that helped begin the response.',
+  reading:[['Early experimental evidence for cooperation in antibody production','https://pubmed.ncbi.nlm.nih.gov/5918139/'],['A structure illustrating peptide–MHC recognition by a T-cell receptor','https://pubmed.ncbi.nlm.nih.gov/8824178/']],
+  originalFigure:{src:'/assets/csir/unit04/original/humoral-cell-mediated-immunity-biosins.webp',width:1536,height:1024,caption:'A plasma cell releases antibodies that can bind extracellular material, while an effector T cell interacts directly with a target cell. Target recognition is simplified.'}
+ }],
+ C12:[{
+  title:'Primary and secondary immune responses: latency, output and memory',
+  headers:['Feature','Primary response','Secondary or recall response'],
+  rows:[
+   ['Starting populations','Naive antigen-specific lymphocytes are recruited into the first response.','Previously formed memory cells may respond, and pre-existing antibody can already be present.'],
+   ['Lag','Clonal expansion and differentiation take time, so serum antibody generally rises after a detectable lag.','Recall often begins sooner, but timing depends on route, antigen, host and time since the original exposure.'],
+   ['Antibody magnitude','The first response may be smaller or shorter for the same measured marker.','Recall often produces a larger measured response. This comparison is a general pattern, not a universal quantitative rule.'],
+   ['Isotypes','IgM often appears prominently early, and other classes can arise during the primary response.','Class-switched antibodies are often prominent in recall. Recall does not always mean IgG only.'],
+   ['Affinity','Antigen-driven selection can alter average binding affinity during a first response.','Some recalled clones already carry improved affinity from earlier selection. High affinity is distinct from high concentration.'],
+   ['Long-term antibody vs. memory','Long-lived plasma cells can contribute to persistent antibody after the response.','Memory lymphocytes can support a new burst of activity even when circulating antibody has declined.'],
+   ['Read the graph','Name the measured variable and the time of first exposure before explaining a response curve.','A shorter lag or higher peak is a pattern, not by itself proof of which cell population caused it.']
+  ],
+  takeaway:'Typical recall is faster and often stronger, but keep antibody quantity, affinity, isotype and memory-cell persistence as separate variables.',
+  reading:[['Classic experimental study of affinity across the immune response','https://pubmed.ncbi.nlm.nih.gov/14214095/']],
+  originalFigure:{src:'/assets/csir/unit04/original/primary-secondary-immune-response-biosins.webp',width:1536,height:1024,caption:'Illustrative antibody-response curves after first and repeat exposure. The curves are conceptual, not measured data or quantitative guarantees.'}
  }]
 };
