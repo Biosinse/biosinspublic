@@ -371,6 +371,11 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  assert.match(telomere,/telomere-structure-biosins[.]webp/);
  assert.match(telomere,/3′ overhang/);
  assert.ok(fidelity.includes(section+'subsection-a3/table-02/'));
+ const locations=byPath.get(section+'subsection-a4/table-01/').content;
+ assert.match(locations,/where-cellular-dna-resides-biosins[.]webp/);
+ assert.match(locations,/Semiautonomy/);
+ assert.ok(telomere.includes(section+'subsection-a4/'));
+
 
  assert.ok(fork.includes(section+'subsection-a3/'));
 

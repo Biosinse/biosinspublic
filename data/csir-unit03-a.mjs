@@ -74,5 +74,21 @@ export const unit03A={
   reading:[['Primary study: discovery of telomerase activity','https://pubmed.ncbi.nlm.nih.gov/3907856/'],['Primary study: human chromosome-end 3′ tails','https://pubmed.ncbi.nlm.nih.gov/9054505/']],
   originalFigure:{src:'/assets/csir/unit03/original/telomere-structure-biosins.webp',width:1536,height:1024,caption:'The enlarged end distinguishes the paired duplex from the unpaired 3′ overhang. The rails are schematic and represent only the end structure, not the process of telomere extension.'}
  }
- ]
+ ],
+ A4:[{
+  title:'Extrachromosomal replicons and organelle DNA',
+  headers:['Concept','Core explanation','Exam distinction'],
+  rows:[
+   ['Chromosomal context','Nuclear DNA is organized into chromosomes. Individual nuclear chromosomes can contain many replication origins.','The number of chromosomes is not the number of replicons.'],
+   ['Extrachromosomal DNA','Extrachromosomal DNA is distinct from the main chromosomal DNA of the cell being discussed.','The term describes genetic context. It does not specify circularity, inheritance or biological function.'],
+   ['Native plasmid','A naturally occurring plasmid is a separate DNA molecule that can be maintained alongside the main chromosome in certain cells.','A plasmid is not automatically a resistance determinant, and not all extrachromosomal DNA is a plasmid.'],
+   ['Mitochondrial DNA','Mitochondrial DNA resides in the matrix and can be packaged with proteins into nucleoids.','A mitochondrial nucleoid is not a nucleus, and mitochondrial DNA is not part of a nuclear chromosome.'],
+   ['Plastid DNA','Plastids such as chloroplasts contain their own DNA in nucleoids within the stroma.','The DNA is not housed inside the thylakoid lumen, and chloroplasts are only one kind of plastid.'],
+   ['Genome shapes','A circular icon may represent a genome map or a common mitochondrial DNA form; organelle genome structures vary across organisms.','Do not assume every organelle DNA molecule in a living cell is a single closed circular chromosome.'],
+   ['Semiautonomy','Organelles with DNA can retain their own genetic information while relying on many proteins encoded in the nucleus.','Having an organelle genome does not mean the organelle replicates independently of the rest of the cell.']
+  ],
+  takeaway:'Classify DNA by where it is maintained, not by whether a schematic draws it as a ring. Local genetic information is not the same as cellular independence.',
+  reading:[['Primary study: packaging of mitochondrial DNA into nucleoids','https://www.nature.com/articles/s41594-024-01225-6']],
+  originalFigure:{src:'/assets/csir/unit03/original/where-cellular-dna-resides-biosins.webp',width:1536,height:1024,caption:'The DNA markers locate nuclear, mitochondrial and plastid genetic material. The ring icons do not assert a universal in-cell DNA topology or molecule count. The three cutaways are not to scale.'}
+ }]
 };
