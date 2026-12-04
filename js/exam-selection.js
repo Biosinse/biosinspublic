@@ -45,5 +45,7 @@ if(root){
   visit(tree);
   try{const stored=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(stored))saved=[...new Set(stored.filter(id=>available.has(id)))];}catch{}
   renderSaved();opener.disabled=false;
+  function openFromHeader(){if(location.hash==='#select-exam'&&!root.open)opener.click();}
+  addEventListener('hashchange',openFromHeader);openFromHeader();
  }).catch(()=>{status.textContent='Exam selector could not load. Browse the examination directories above.';});
 }
