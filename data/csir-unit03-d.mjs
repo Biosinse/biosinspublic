@@ -47,5 +47,22 @@ export const unit03D={
   takeaway:'Follow the readout from DNA to nascent RNA to mature RNA to protein. A change at one step does not uniquely diagnose what changed upstream.',
   reading:[['Direct evidence of promoter-proximal RNA polymerase II pausing','https://pubmed.ncbi.nlm.nih.gov/3136931/'],['Classic post-transcriptional control of lin-14','https://pubmed.ncbi.nlm.nih.gov/8252622/']],
   originalFigure:{src:'/assets/csir/unit03/original/eukaryotic-expression-biosins.webp',width:1536,height:1024,caption:'From DNA and nascent RNA to mature mRNA and a growing peptide. These products distinguish transcript production, RNA processing and translation.'}
+ }],
+ D4:[{
+  title:'Chromatin and gene silencing: accessibility, remodeling and marks',
+  headers:['Layer','Effect on chromatin','Exam distinction'],
+  rows:[
+   ['Nucleosome','DNA wraps around a histone octamer containing two copies each of H2A, H2B, H3 and H4. Nearby nucleosomes are linked by additional DNA.','Histone H1 is not part of the core octamer. Core DNA and linker DNA are different features.'],
+   ['Accessibility','Nucleosome position and local packing affect whether proteins can reach DNA. More accessible regions can admit transcription factors more readily.','Open does not mean always expressed. The appropriate transcription machinery and other regulatory inputs are still needed.'],
+   ['ATP-dependent remodeling','Remodeling complexes use ATP to reposition, restructure or remove nucleosomes in particular contexts.','Remodeling changes placement or assembly. A histone-modifying enzyme changes a chemical group instead.'],
+   ['Histone acetylation','Acetylation of lysine changes its charge and can recruit particular readers. Acetyl-rich regions are often associated with active transcription.','The correlation is context dependent. Adding an acetyl mark does not automatically activate every nearby gene.'],
+   ['Histone methylation','The outcome depends on the residue and methylation state. H3K9me3 and H3K27me3 are associated with distinct repressive contexts, whereas H3K4me3 often marks active promoters.','“Histone methylation equals off” is wrong. Residue identity and locally recruited readers matter.'],
+   ['Repressive domains','H3K9 methylation can help recruit HP1 in heterochromatin. H3K27 methylation is associated with Polycomb-mediated repression.','Two types of repressed chromatin need not have the same proteins, locations or regulatory roles.'],
+   ['DNA methylation','In mammals, dense methylation near some CpG-rich promoters is associated with repression, whereas gene-body methylation does not imply that the gene is silent.','A methyl mark on DNA is not the same as methylation of a histone tail. Name the substrate and its location.'],
+   ['Interpretation','Reduced accessibility, a repressive mark and lower transcription can coincide, but the observation alone does not identify which change came first.','Distinguish association from cause. Compare measurements made at the same locus and time.']
+  ],
+  takeaway:'Separate DNA accessibility, nucleosome position and chemical marks. Ask where a mark sits and which proteins read it before inferring repression.',
+  reading:[['Structure of the nucleosome core particle','https://pubmed.ncbi.nlm.nih.gov/9305837/'],['HP1 recognition of H3K9 methylation','https://pubmed.ncbi.nlm.nih.gov/11242054/'],['H3K27 methylation in Polycomb silencing','https://pubmed.ncbi.nlm.nih.gov/12351676/']],
+  originalFigure:{src:'/assets/csir/unit03/original/chromatin-silencing-biosins.webp',width:1536,height:1024,caption:'Two illustrative chromatin arrangements: greater exposed linker DNA versus more tightly packed nucleosomes. These simplified states are not universal predictors of transcriptional output.'}
  }]
 };
