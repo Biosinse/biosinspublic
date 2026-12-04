@@ -33,5 +33,21 @@ export const unit03C={
   takeaway:'Place initiator in P; bring the next tRNA into A; transfer the chain to A; then translocate. Termination hydrolyzes rather than extends the chain.',
   reading:[['Experimental analysis of scanning and start context','https://pubmed.ncbi.nlm.nih.gov/2601709/'],['Kinetic experiments on tRNA selection','https://pubmed.ncbi.nlm.nih.gov/10393195/'],['Ribosome structure at termination','https://www.nature.com/articles/nature07115']],
   originalFigure:{src:'/assets/csir/unit03/original/translation-mechanics-biosins.webp',width:1536,height:1024,caption:'Initiation positions the first tRNA, elongation extends the chain, and a release factor recognizes a stop codon at termination. The deacylated tRNA in the last panel is omitted for clarity.'}
+ }],
+ C3:[{
+  title:'Translational control: how cells change protein output',
+  headers:['Control point','What changes','Exam distinction'],
+  rows:[
+   ['Cap-dependent initiation','The cap-binding factor eIF4E works with scaffold eIF4G and other factors to recruit the initiation machinery to many cytosolic mRNAs.','Changing cap recognition can alter ribosome recruitment without changing how much mRNA is transcribed.'],
+   ['4E-BP and nutrient signaling','When an active 4E-binding protein occupies eIF4E, it blocks assembly of the normal eIF4E–eIF4G complex. Growth signals through mTORC1 often relieve this block.','Active 4E-BP is a brake. More 4E-BP phosphorylation generally means less inhibition of eIF4E, not more.'],
+   ['Stress and eIF2','Stress-induced phosphorylation of eIF2α can inhibit its exchange factor eIF2B. This reduces the supply of eIF2–GTP carrying initiator tRNA.','This is a shortage of initiation complexes, not a defect in the ribosome’s catalytic bond formation.'],
+   ['Upstream open reading frames','An upstream open reading frame (uORF) can divert scanning ribosomes before they reach the main coding sequence. The result also depends on whether and where reinitiation occurs.','A uORF is in the leader, but can itself be translated. Its presence does not always mean repression under every condition.'],
+   ['Selective expression under stress','Some transcripts can be translated more efficiently even when bulk initiation falls, because their upstream reading frames alter where ribosomes reinitiate.','An increase in one protein does not establish that total translation increased.'],
+   ['Translation versus stability','RNA-binding proteins or natural regulatory RNAs can alter initiation, mRNA stability or both. These effects can coexist.','Low protein with unchanged mRNA points toward translation or protein turnover. Protein amount alone cannot distinguish them.'],
+   ['Ribosome occupancy','A transcript can carry multiple ribosomes at once. Greater occupancy can reflect increased initiation or slower ribosome movement.','A heavily loaded transcript does not necessarily produce more finished protein per minute.']
+  ],
+  takeaway:'Ask which step changed: cap recruitment, initiator-tRNA availability, start-site choice or elongation. Then check whether the measured output is RNA, ribosome occupancy or protein.',
+  reading:[['ER stress and initiation control','https://pubmed.ncbi.nlm.nih.gov/10882126/'],['4E-BP and cap-dependent initiation','https://pubmed.ncbi.nlm.nih.gov/8599949/'],['Upstream reading-frame control in yeast','https://pubmed.ncbi.nlm.nih.gov/7479046/']],
+  originalFigure:{src:'/assets/csir/unit03/original/translation-control-biosins.webp',width:1536,height:1024,caption:'Left: 4E-BP bound to eIF4E prevents recruitment of eIF4G. Right: an assembled eIF2–GTP–initiator tRNA complex. The panels show separate control points, not successive reactions.'}
  }]
 };
