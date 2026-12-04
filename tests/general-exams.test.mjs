@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makeGeneralExamPages,generalCatalogueSection,focusWindow,focusExams,recruitmentGroups,recruitmentSubgroups,stateExamRequestEmail} from '../components/general-exams.mjs';
 import {makePages} from '../components/pages.mjs';
+import {makeSharedSubjectPages} from '../components/shared-subjects.mjs';
+const bankContent=slug=>makeSharedSubjectPages().find(p=>p.path==='/subjects/general-kannada/reference/'+slug+'/').content;
 import {states,kannadaChapters,groups,root,stateExamNames,catalogueEntryCount} from '../data/general-exams.mjs';
 test('general exam routes are unique, scoped, registered and internally linked',()=>{
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
@@ -273,8 +275,8 @@ test('synonyms chapter has a native searchable 120-entry collection and original
  assert.equal(c.bank.groups.length,6);
  assert.equal(new Set(rows.map(r=>r[0])).size,120);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((content('synonyms/').match(/<tr data-kg-bank-row>/g)||[]).length,120);
- assert.match(content('synonyms/'),/data-kg-bank-search/);
+ assert.equal((bankContent('synonyms').match(/<tr data-kg-bank-row>/g)||[]).length,120);
+ assert.match(bankContent('synonyms'),/data-kg-bank-search/);
  assert.match(content('synonyms/'),/data-kg-visual="synonym-paths"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -288,7 +290,7 @@ test('antonyms chapter has 120 unique unordered pairs, native filter and origina
  assert.equal(rows.length,120);
  assert.equal(new Set(rows.map(r=>r.slice(0,2).sort().join(' / '))).size,120);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[0]!==r[1]));
- assert.equal((content('antonyms/').match(/<tr data-kg-bank-row>/g)||[]).length,120);
+ assert.equal((bankContent('antonyms').match(/<tr data-kg-bank-row>/g)||[]).length,120);
  assert.match(content('antonyms/'),/data-kg-visual="antonym-axis"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -302,7 +304,7 @@ test('multiple meanings chapter has 79 unique headwords with distinct contexts a
  assert.equal(rows.length,79);
  assert.equal(new Set(rows.map(r=>r[0])).size,79);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[1].includes(';')&&r[2].includes(' / ')));
- assert.equal((content('multiple-meanings/').match(/<tr data-kg-bank-row>/g)||[]).length,79);
+ assert.equal((bankContent('multiple-meanings').match(/<tr data-kg-bank-row>/g)||[]).length,79);
  assert.match(content('multiple-meanings/'),/data-kg-visual="meaning-fork"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -316,7 +318,7 @@ test('idioms has 72 unique searchable expressions with original contexts and sco
  assert.equal(rows.length,72);
  assert.equal(new Set(rows.map(r=>r[0])).size,72);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((content('idioms/').match(/<tr data-kg-bank-row>/g)||[]).length,72);
+ assert.equal((bankContent('idioms').match(/<tr data-kg-bank-row>/g)||[]).length,72);
  assert.match(content('idioms/'),/data-kg-visual="idiom-horizon"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -330,7 +332,7 @@ test('proverbs contains 58 useful sayings with native search and adjacent chapte
  assert.equal(rows.length,58);
  assert.equal(new Set(rows.map(r=>r[0])).size,58);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((content('proverbs/').match(/<tr data-kg-bank-row>/g)||[]).length,58);
+ assert.equal((bankContent('proverbs').match(/<tr data-kg-bank-row>/g)||[]).length,58);
  assert.match(content('proverbs/'),/data-kg-visual="proverb-drops"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -411,8 +413,8 @@ test('authors and works publishes 100 original bibliographic study rows, alterna
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  const html=content('authors-and-works/');
- assert.equal((html.match(/<tr data-kg-bank-row>/g)||[]).length,100);
- assert.match(html,/data-kg-bank-search/);
+ assert.equal((bankContent('authors-and-works').match(/<tr data-kg-bank-row>/g)||[]).length,100);
+ assert.match(bankContent('authors-and-works'),/data-kg-bank-search/);
  assert.match(html,/data-kg-visual="author-work-map"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.ok(content('').includes('href="'+base+'authors-and-works/"'));
 });
@@ -428,8 +430,8 @@ test('literary awards publishes 120 dated entries across distinct categories and
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  const html=content('literary-awards/');
- assert.equal((html.match(/<tr data-kg-bank-row>/g)||[]).length,120);
- assert.match(html,/data-kg-bank-search/);
+ assert.equal((bankContent('literary-awards').match(/<tr data-kg-bank-row>/g)||[]).length,120);
+ assert.match(bankContent('literary-awards'),/data-kg-bank-search/);
  assert.match(html,/data-kg-visual="award-record-map"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.ok(html.includes('16 ಮಾರ್ಚ್ 2026'));
  assert.ok(content('').includes('href="'+base+'literary-awards/"'));

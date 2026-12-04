@@ -1,5 +1,6 @@
 import {applyQuickRevisionHubs} from './quick-revision-hub.mjs';
 import {makeGeneralExamPages} from './general-exams.mjs';
+import {makeSharedSubjectPages} from './shared-subjects.mjs';
 import {directoryLanding,makeDirectoryPages} from './exam-directory.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
 import {premiumHome} from './home.mjs';
@@ -89,7 +90,7 @@ ${button('Start learning','/')}
 };
 export function makePages(){
 const pages=[];const add=(path,title,description,pillar,content,bodyClass='',extra={})=>pages.push({path,title,description,pillar,content,bodyClass,...extra});
-add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css']});
+add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css']});
 add('/biology/','Biology & Life Sciences','Choose academic biology, competitive examinations or explore the living world.','',biologyLanding(),'biology-landing-page',{styles:['/css/learning-hubs.css']});
 add('/academics/','Academics','Biology learning pathways from school to university.','academics',academicLanding());
 for(const l of levels)add('/academics/'+l.slug+'/',l.name,l.description,'academics',levelPage(l));
@@ -98,7 +99,7 @@ add('/academics/undergraduate/cell-biology/membranes/','Membranes & cell boundar
 add(notePath,'Cell membrane','An interactive undergraduate note on membrane structure, lipid packing, asymmetry and FRAP.','academics',notePage(),'note-page');
 add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css']});
 add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css']});
-pages.push(...makeGeneralExamPages());
+pages.push(...makeGeneralExamPages(),...makeSharedSubjectPages());
 for(const e of exams)if(e.slug!=='upessc'&&!examDirectory.some(d=>d.slug===e.slug))add('/exams/'+e.slug+'/',e.name,e.description,'exams',examPathway(e),'',e.slug==='csir-net'?{styles:['/css/ecology.css']}:{ });
 pages.push(...makeUpesscPages());
 pages.push(...makeEcologyPages());
