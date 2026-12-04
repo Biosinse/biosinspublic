@@ -46,7 +46,8 @@ export function setupCsirPractice(root){
  function saveDraft(){if(!selected.length)return false;try{localStorage.setItem(draftKey,JSON.stringify({ids:selected.map(r=>r.id),answers:[...answers],index,part:part.value}));return true;}catch{return false;}}
  function clearDraft(){try{localStorage.removeItem(draftKey);}catch{}q('resume').hidden=true;}
  function draftRecords(){const d=readDraft();if(!bank||!Array.isArray(d?.ids)||!d.ids.length||new Set(d.ids).size!==d.ids.length)return null;const rows=new Map(filterRecords(bank.records).map(r=>[r.id,r]));const restored=d.ids.map(id=>rows.get(id));return restored.every(Boolean)?{d,restored}:null;}
- function showDraft(){q('resume').hidden=!draftRecords();}
+ function bookmarkedRecords(){if(!bank)return [];const ids=new Set(questionBookmarks(localStorage,practicePath).map(r=>r.id));return filterRecords(bank.records).filter(r=>ids.has(r.id));}
+ function showDraft(){q('resume').hidden=!draftRecords();q('practise-bookmarks').hidden=!bookmarkedRecords().length;}
  function setOptions(select,rows,all,keep=select.value,label=row=>row.label){
   select.replaceChildren(new Option(all,''));
   for(const row of rows)select.add(new Option(label(row),row.id));
@@ -228,12 +229,13 @@ export function setupCsirPractice(root){
   if(focus)q('review-status').focus();
  }
  function reset(){
-  clearDraft();selected=[];answers=new Map();index=0;closeConfirm({focus:false});session.hidden=true;results.hidden=true;builder.hidden=false;refresh();renderHistory();unit.focus();
+  clearDraft();selected=[];answers=new Map();index=0;closeConfirm({focus:false});session.hidden=true;results.hidden=true;builder.hidden=false;refresh();renderHistory();showDraft();unit.focus();
  }
  for(const select of [unit,section,subsection,part])select.addEventListener('change',refresh);
  count.addEventListener('input',()=>{countEdited=true;validateCount();});
  q('use-max').addEventListener('click',()=>{countEdited=true;count.value=String(pool.length);validateCount();count.focus();});
  q('retry').addEventListener('click',load);
+ q('practise-bookmarks').addEventListener('click',()=>{const rows=bookmarkedRecords();if(!rows.length||draftRecords()&&!window.confirm('Replace your unfinished practice session?'))return;selected=rows;answers=new Map();index=0;part.value='both';builder.hidden=true;results.hidden=true;session.hidden=false;renderHistory();renderQuestion({focus:true});});
  builder.addEventListener('submit',event=>{
   event.preventDefault();
   if(!bank||q('start').disabled)return;
