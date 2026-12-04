@@ -16,5 +16,22 @@ export const unit03C={
   takeaway:'Locate the codon, anticodon and amino acid separately. Small subunit reads; large subunit makes the bond; tRNAs use the A, P and E sites.',
   reading:[['Ribosome with bound mRNA and tRNAs','https://pubmed.ncbi.nlm.nih.gov/11283358/'],['Structural basis of peptide bond formation','https://pubmed.ncbi.nlm.nih.gov/10937990/'],['NCBI genetic code tables','https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi']],
   originalFigure:{src:'/assets/csir/unit03/original/ribosome-genetic-code-biosins.webp',width:1536,height:1024,caption:'Ribosome cutaway showing the small and large subunits, 5′ to 3′ mRNA, and the E, P and A sites before peptide transfer. Schematic, not to scale.'}
+ }],
+ C2:[{
+  title:'Translation mechanics: initiation, elongation and termination',
+  headers:['Stage','What happens','Exam distinction'],
+  rows:[
+   ['Charging before decoding','An aminoacyl-tRNA synthetase uses ATP to attach an amino acid to the appropriate tRNA. Many synthetases can also reject or hydrolyze incorrect products.','The ribosome tests codon–anticodon pairing; it does not independently verify the attached amino acid.'],
+   ['Bacterial initiation','In many bacterial messages, pairing between a Shine–Dalgarno region and 16S rRNA helps position the start codon. The initiator tRNA carries formylmethionine and enters the P site.','Not every bacterial message uses a Shine–Dalgarno region. Initiator tRNA is distinct from the elongator tRNA that reads internal methionine codons.'],
+   ['Eukaryotic initiation','In typical cap-dependent cytosolic initiation, a small-subunit complex is recruited near the cap and scans to a suitable start codon. The initiator carries unformylated methionine.','The cap recruits the machinery; it is not the first codon translated. Local context helps select a start site.'],
+   ['Delivery and selection','An elongation factor, EF-Tu in bacteria or eEF1A in eukaryotes, delivers aminoacyl-tRNA. GTP-dependent selection helps discriminate between correct and incorrect pairings.','This factor delivers a tRNA; translocation is a later event that uses a different elongation factor.'],
+   ['Peptide transfer','The chain on the P-site tRNA is transferred to the amino group of the amino acid on the A-site tRNA. The chain grows at its carboxyl end.','Peptide formation uses the energy in the aminoacyl linkage. It is not driven by direct ATP hydrolysis at the catalytic center.'],
+   ['Translocation','EF-G in bacteria or eEF2 in eukaryotes promotes movement by one codon using GTP. In the simplified site model, tRNAs advance from A to P and P to E.','The peptide is transferred before the translocation step. The mRNA is read 5′ to 3′ while the peptide grows from N terminus to C terminus.'],
+   ['Termination','A stop codon in the A site is recognized by a release factor. Hydrolysis releases the polypeptide from the P-site tRNA.','The release factor recognizes the stop; it does not contribute another amino acid to the chain.'],
+   ['Recycling','The post-termination ribosome, mRNA and leftover tRNA are separated by recycling machinery so the ribosomal subunits can be reused.','Releasing a completed protein and splitting the ribosome are distinct events.']
+  ],
+  takeaway:'Place initiator in P; bring the next tRNA into A; transfer the chain to A; then translocate. Termination hydrolyzes rather than extends the chain.',
+  reading:[['Experimental analysis of scanning and start context','https://pubmed.ncbi.nlm.nih.gov/2601709/'],['Kinetic experiments on tRNA selection','https://pubmed.ncbi.nlm.nih.gov/10393195/'],['Ribosome structure at termination','https://www.nature.com/articles/nature07115']],
+  originalFigure:{src:'/assets/csir/unit03/original/translation-mechanics-biosins.webp',width:1536,height:1024,caption:'Initiation positions the first tRNA, elongation extends the chain, and a release factor recognizes a stop codon at termination. The deacylated tRNA in the last panel is omitted for clarity.'}
  }]
 };
