@@ -7,6 +7,11 @@ on:
       - 'components/editorial-art.mjs'
       - 'components/card-visuals.mjs'
       - 'components/home.mjs'
+      - 'components/dashboard-studio.mjs'
+      - 'css/dashboard-studio.css'
+      - 'components/exam-guides.mjs'
+      - 'components/subject-studio.mjs'
+      - 'css/subject-studio.css'
       - 'tests/editorial-preview.py'
       - '.github/workflows/editorial-preview.yml'
 permissions:
