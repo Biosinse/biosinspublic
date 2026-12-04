@@ -63,7 +63,7 @@ test('KSET is a separate teaching eligibility pathway from KCET',()=>{
 
 test('single-paper CSIR card opens the four-mode dashboard directly, including legacy URL',()=>{
  const root='/exams/csir-net/life-sciences/';
- const landing=byPath.get('/exams/').content;
+ const landing=byPath.get('/exams/category/research/').content;
  assert.match(landing,/<a class="directory-card" href="\/exams\/csir-net\/life-sciences\/"/);
  for(const route of ['/exams/csir-net/',root]){
   const html=byPath.get(route).content;
@@ -71,4 +71,21 @@ test('single-paper CSIR card opens the four-mode dashboard directly, including l
   assert.doesNotMatch(html,/Choose your subject or examination paper/);
   for(const mode of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+root+mode+'"'));
  }
+});
+
+test('biology exam landing contains only the five category directory cards',()=>{
+ const cardLinks=html=>[...html.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(cardLinks(byPath.get('/exams/').content),groups.map(([key])=>'/exams/category/'+key+'/'));
+ for(const [key] of groups){
+  const actual=cardLinks(byPath.get('/exams/category/'+key+'/').content);
+  const expected=examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?['/exams/cuet/'+key+'/']:[]):e.group===key?[e.existing||(e.slug==='csir-net'?'/exams/csir-net/life-sciences/':'/exams/'+e.slug+'/')]:[]);
+  assert.deepEqual(actual,expected,key);
+  for(const href of actual)assert.ok(byPath.has(href),href);
+ }
+});
+test('CUET UG and PG each have a separate card and a level-specific subject page',()=>{
+ const cardLinks=html=>[...html.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);
+ const cuet=examDirectory.find(e=>e.slug==='cuet');
+ assert.deepEqual(cardLinks(byPath.get('/exams/cuet/').content),['/exams/cuet/ug/','/exams/cuet/pg/']);
+ for(const level of ['ug','pg'])assert.deepEqual(cardLinks(byPath.get('/exams/cuet/'+level+'/').content),cuet.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>'/exams/cuet/'+p.slug+'/'));
 });
