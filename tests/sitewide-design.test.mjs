@@ -4,12 +4,11 @@ import {makePages} from '../components/pages.mjs';
 import {shell} from '../components/ui.mjs';
 import {readFileSync} from 'node:fs';
 const pages=makePages();
-test('homepage exposes a single prominent English Practice card',()=>{
+test('English Practice belongs to the General Study English subject, not the homepage',()=>{
  const html=pages.find(p=>p.path==='/').content;
- assert.match(html,/class="hub-quick-card home-practice-card" href="\/exams\/english-practice\/"/);
- assert.equal((html.match(/href="\/exams\/english-practice\/"/g)||[]).length,1);
- assert.ok(html.indexOf('hub-home-paths')<html.indexOf('home-practice-card'));
- assert.ok(html.indexOf('home-practice-card')<html.indexOf('hub-home-footer'));
+ assert.doesNotMatch(html,/home-practice-card|href="\/exams\/english-practice\/"|home-shared-subjects/);
+ const subject=pages.find(p=>p.path==='/exams/general/study/english/').content;
+ assert.equal((subject.match(/href="\/exams\/english-practice\/"/g)||[]).length,1);
  assert.doesNotMatch(html,/class="hub-beyond-grid"/);
 });
 test('shared navigation distinguishes current page and current section',()=>{
