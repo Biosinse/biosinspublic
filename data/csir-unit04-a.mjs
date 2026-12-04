@@ -15,5 +15,22 @@ export const unit04A={
   takeaway:'Identify the hormone, receptor location and first intracellular event separately. Use named examples to avoid treating peptide, steroid and amino-acid-derived signals as three absolute rules.',
   reading:[['Human glucocorticoid receptor structure and function','https://pubmed.ncbi.nlm.nih.gov/2867473/'],['Human insulin receptor and the tyrosine kinase family','https://pubmed.ncbi.nlm.nih.gov/2983222/']],
   originalFigure:{src:'/assets/csir/unit04/original/hormone-receptor-location-biosins.webp',width:1536,height:1024,caption:'Classical comparison of a peptide hormone staying outside the cell and an intracellular steroid-bound receptor acting at nuclear DNA. The image shows representative receptor locations, not an exclusive rule or a molecular-scale structure.'}
+ }],
+ A2:[{
+  title:'Cell-surface receptors: channels, GPCRs and enzyme-linked receptors',
+  headers:['Receptor class or clue','First consequence of binding','Exam distinction'],
+  rows:[
+   ['Cell-surface receptors','A ligand can change the state of a membrane protein without crossing the bilayer. The first intracellular consequence depends on the receptor family.','Choose the first event after binding, not a later response that several families can share.'],
+   ['Ligand-gated ion channel','Ligand binding changes the probability that the receptor’s pore is open. Ions move according to their electrochemical gradients.','The receptor itself contains the pore. The open channel is not a pump, and the ligand is not generally the ion passing through it.'],
+   ['GPCR','An activated G-protein-coupled receptor interacts with a heterotrimeric G protein and promotes nucleotide exchange on Gα. The G protein then acts on an effector.','This receptor is neither a pore nor a receptor tyrosine kinase. A GPCR can indirectly regulate an ion channel.'],
+   ['Receptor tyrosine kinase','Ligand binding often brings receptor chains together or rearranges a pre-existing complex. Intracellular receptor kinase domains phosphorylate tyrosines and support recruitment of other proteins.','Do not require ligand-induced dimer formation in every RTK. Insulin receptors, for example, are assembled before binding.'],
+   ['Kinase-associated receptor','Some receptors lack intrinsic kinase activity but signal through associated enzymes. Cytokine-receptor signaling through JAK is a classic example.','A phosphorylated receptor is not necessarily the enzyme that carried out the phosphorylation.'],
+   ['Other enzyme-linked receptors','Some receptors act through different catalytic chemistry, such as receptor guanylyl cyclases or receptor serine/threonine kinases.','Enzyme-linked is broader than RTK. cGMP generation and tyrosine phosphorylation are not interchangeable reading clues.'],
+   ['Response speed','Direct ion flow can begin rapidly; G-protein and kinase cascades can also act quickly and can have later effects on gene expression.','Speed alone is less diagnostic than evidence of ion current, G-protein activation or receptor-associated catalysis.'],
+   ['Interpret a shared readout','A rise in cytosolic calcium can reflect entry through a plasma-membrane channel or release from an intracellular store downstream of another receptor.','The same second messenger does not identify the receptor family. Ask where the signal came from and what step was direct.']
+  ],
+  takeaway:'Start with the receptor’s first job: open its own channel, activate a G protein, or use an intrinsic or associated enzyme. Later signals can converge.',
+  reading:[['Nicotinic acetylcholine receptor structure','https://pubmed.ncbi.nlm.nih.gov/15701510/'],['Adrenergic receptor and G-protein complex','https://pubmed.ncbi.nlm.nih.gov/21772288/'],['Ligand and extracellular EGFR domains','https://pubmed.ncbi.nlm.nih.gov/12297050/']],
+  originalFigure:{src:'/assets/csir/unit04/original/surface-receptor-families-biosins.webp',width:1536,height:1024,caption:'Three representative receptor families. A ligand-gated pore allows ion flow, a GPCR interacts with a G protein on the cytosolic side, and a receptor tyrosine kinase has intracellular catalytic domains. Models are schematic.'}
  }]
 };
