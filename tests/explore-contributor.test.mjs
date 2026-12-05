@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {draftKey,normalizeDraft,draftText,readDraft,writeDraft,removeDraft,draftChanged,parseDraft,prepareContributionEmail} from '../js/explore-contributor.js';
+import {draftKey,normalizeDraft,draftText,readDraft,writeDraft,removeDraft,draftChanged,parseDraft,prepareContributionEmail,exportDraftBackup,importDraftBackup} from '../js/explore-contributor.js';
 const storage=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)};};
 test('idea and article drafts are separate and preserve Unicode and multiline text',()=>{
  const store=storage(),idea={body:'ಒಂದು ಪ್ರಶ್ನೆ\nWhy?',credit:'Anonymous'},article={title:'A discovery',body:'A longer story'};
@@ -51,4 +51,20 @@ test('long drafts fall back without truncation or silently including partial tex
 });
 test('one-character ideas remain eligible for email preparation',()=>{
  assert.equal(prepareContributionEmail('idea',{body:'?'},'editor@example.org').includesDraft,true);
+});
+
+test('portable drafts preserve all fields, Unicode and arbitrary length',()=>{
+ const draft={title:'ಒಂದು ಪ್ರಶ್ನೆ',body:'<script>literal</script>\n'+'a'.repeat(100000),credit:'Anonymous',references:'DOI: example'};
+ assert.deepEqual(importDraftBackup(exportDraftBackup('article',draft),'article'),draft);
+ assert.deepEqual(importDraftBackup(exportDraftBackup('idea',{body:'?'}),'idea'),normalizeDraft({body:'?'}));
+});
+test('invalid, cross-kind and unsupported backups are rejected before changing editor data',()=>{
+ const raw=exportDraftBackup('article',{body:'Keep me'});
+ assert.throws(()=>importDraftBackup(raw,'idea'));
+ assert.throws(()=>importDraftBackup('{broken','article'));
+ const data=JSON.parse(raw);
+ for(const bad of [{...data,version:2},{...data,draft:null},{...data,draft:{...data.draft,body:123}},{...data,draft:{...data.draft,extra:'invalid'}}]){
+  assert.throws(()=>importDraftBackup(JSON.stringify(bad),'article'));
+ }
+ assert.throws(()=>exportDraftBackup('other',{}));
 });

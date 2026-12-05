@@ -21,6 +21,18 @@ export function prepareContributionEmail(kind,value,recipient){
  try{url=base+'&body='+encodeURIComponent(text.replace(/\r\n|\r|\n/g,'\r\n'));}catch{return {url:fallback,includesDraft:false};}
  return url.length<=1800?{url,includesDraft:true}:{url:fallback,includesDraft:false};
 }
+// Portable backups are plain JSON, never uploaded; reject unknown formats and fields.
+export function exportDraftBackup(kind,value){
+ if(!['idea','article'].includes(kind))throw new Error('Unknown contribution type');
+ return JSON.stringify({format:'biosins-explore-draft',version:1,kind,draft:normalizeDraft(value)},null,2);
+}
+export function importDraftBackup(raw,kind){
+ const data=JSON.parse(raw);
+ if(!data||data.format!=='biosins-explore-draft'||data.version!==1||!['idea','article'].includes(kind)||data.kind!==kind)throw new Error('Incorrect backup format or contribution type');
+ const d=data.draft;
+ if(!d||typeof d!=='object'||Array.isArray(d)||Object.keys(d).length!==fields.length||fields.some(f=>!Object.prototype.hasOwnProperty.call(d,f)||typeof d[f]!=='string'))throw new Error('Invalid draft fields');
+ return normalizeDraft(d);
+}
 export function parseDraft(raw){return raw===null?null:normalizeDraft(JSON.parse(raw));}
 export function readDraft(storage,kind){return parseDraft(storage.getItem(draftKey(kind)));}
 export function draftChanged(storage,kind,baseline){return storage.getItem(draftKey(kind))!==baseline;}
@@ -55,6 +67,18 @@ export function initContributor(root){
  });
  root.querySelector('[data-draft-copy]').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(draftText(get()));tell('Draft copied. Paste it into your email or document.');}catch{tell('Clipboard unavailable. Select the text manually or export your draft.');}});
  root.querySelector('[data-draft-export]').addEventListener('click',()=>{let url;try{url=URL.createObjectURL(new Blob([draftText(get())],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='biosins-explore-'+kind+'.txt';document.body.append(a);a.click();a.remove();tell('Draft export requested.');}catch{tell('Export unavailable. Copy your draft instead.');}finally{if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}});
+ root.querySelector('[data-draft-backup]').addEventListener('click',()=>{
+  let url;try{url=URL.createObjectURL(new Blob([exportDraftBackup(kind,get())],{type:'application/json;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='biosins-explore-'+kind+'.json';document.body.append(link);link.click();link.remove();tell('Editable backup export requested. Keep this unencrypted file private.');}catch{tell('Backup export unavailable. Copy or export your text instead.');}finally{if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}
+ });
+ const fileInput=root.querySelector('[data-draft-import]');
+ fileInput.addEventListener('change',async()=>{
+  const file=fileInput.files?.[0];fileInput.value='';if(!file)return;
+  try{
+   const imported=importDraftBackup(await file.text(),kind);
+   if(fields.some(f=>get()[f]!=='' )&&!window.confirm('Replace the writing currently in this editor with the imported backup? Your saved browser draft will remain unchanged until you save.'))return;
+   fill(imported);tell('Backup opened in the editor. Review and save it if desired. Nothing has been uploaded or submitted.');
+  }catch{tell('Could not open this backup. Choose a valid BioSins backup for this contribution type. Your writing has not been replaced.');}
+ });
  root.querySelector('[data-draft-clear]').addEventListener('click',()=>{if(!window.confirm('Delete the saved draft and clear this editor? Export a copy first if needed.'))return;try{if(conflict()){tell(conflictMessage);return;}removeDraft(storage(),kind);baseline=null;fill(normalizeDraft({}));snapshot=JSON.stringify(get());tell('Draft cleared from this browser.');}catch{tell('Saved draft could not be deleted. Your editor has not been cleared.');}});
  window.addEventListener('beforeunload',event=>{if(dirty()){event.preventDefault();event.returnValue='';}});
  refresh();root.hidden=false;

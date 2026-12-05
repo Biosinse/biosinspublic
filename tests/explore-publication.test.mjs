@@ -25,7 +25,11 @@ test('contribution pages are functional email routes with truthful availability 
  assert.match(html,/No minimum word or page count/);
  assert.match(html,/not an online upload form/);
  assert.match(html,/Submission does not guarantee publication/);
- assert.doesNotMatch(html,/<form|type="file"/);
+ assert.doesNotMatch(html,/<form/);
+ assert.equal([...html.matchAll(/<input\b[^>]*type="file"[^>]*>/g)].length,1);
+ assert.match(html,/<input type="file" accept="\.json,application\/json" data-draft-import>/);
+ assert.match(html,/data-draft-backup/);
+ assert.match(html,/does not upload it/);
  assert.match(html,/data-explore-draft/);
  assert.match(html,/data-draft-preview/);
  assert.match(html,/data-draft-restore/);
