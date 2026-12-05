@@ -67,7 +67,7 @@ test('Research & PhD uses the approved stand-free cutout with native title, desc
  const out=decorateCards('<a class="directory-card" href="/exams/category/research/">'+body+'</a>');
  assert.ok(out.includes(body));assert.ok(out.includes('href="/exams/category/research/"'));
  assert.ok(out.includes('data-category-studio="research"'));
- assert.ok(out.includes('<img class="studio-research-artwork" src="/assets/biosins-research-phd.webp" alt="" width="1241" height="791" decoding="async">'));
+ assert.ok(out.includes('<img class="studio-research-artwork" src="https://media.biosins.com/media/v1/4128225c42d10de56848c9900e0840c917d92be5b0a9a489515c0cfae014394d/assets/biosins-research-phd.webp" alt="" width="1241" height="791" decoding="async">'));
  assert.doesNotMatch(out,/scope-metal/);
  assert.equal(decorateCards(out),out);
 });
