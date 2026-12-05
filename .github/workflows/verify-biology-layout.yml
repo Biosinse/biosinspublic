@@ -1,4 +1,4 @@
-name: Biology live responsive browser verification
+name: Biology live sticky footer verification
 on:
   push:
     branches: ['verify/biology-desktop-proportions']
@@ -18,7 +18,7 @@ jobs:
       - name: Build local preview and retain original mobile stylesheet
         run: |
           npm run build
-          git show 6c986a0d71640cdd94a74c9a6c3a980a7eaab6fa:css/category-studio.css > "$RUNNER_TEMP/original-category-studio.css"
+          git show a1c70acb1ecce58efe4c1621915575c4906d22af:css/category-studio.css > "$RUNNER_TEMP/original-category-studio.css"
       - name: Install Chromium test runner
         run: |
           npm install --prefix "$RUNNER_TEMP/biosins-browser" --no-audit --no-fund playwright@1.56.1
@@ -48,7 +48,7 @@ jobs:
               return page.evaluate(()=>{
                 const rect=e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}};
                 const cards=[...document.querySelectorAll('.biology-pathway-grid > a')];
-                return {viewport:innerWidth,scroll:document.documentElement.scrollWidth,footer:rect(document.querySelector('.site-footer')),cards:cards.map(c=>({
+                return {viewport:innerWidth,viewportHeight:innerHeight,documentHeight:document.documentElement.scrollHeight,scroll:document.documentElement.scrollWidth,footer:rect(document.querySelector('.site-footer')),cards:cards.map(c=>({
                   kind:c.dataset.categoryStudio,card:rect(c),title:rect(c.querySelector('h2')),p:rect(c.querySelector('p')),art:rect(c.querySelector('.editorial-card-scene')),display:getComputedStyle(c).display,pWidth:getComputedStyle(c.querySelector('p')).width,src:c.querySelector('img')?.src||null,background:getComputedStyle(c).backgroundImage
                 }))};
               });
@@ -60,7 +60,7 @@ jobs:
               await page.locator('.biology-pathway-grid img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
               await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
             }
-            for(const [w,h] of [[980,1800],[1024,768],[1280,800],[1440,900],[768,1024]]){
+            for(const [w,h] of [[980,1800],[980,500],[1024,768],[1280,800],[1440,900],[768,1024]]){
               for(const dark of [false,true]){
                 const page=await browser.newPage({viewport:{width:w,height:h},deviceScaleFactor:1});
                 await open(page,dark);
@@ -78,9 +78,11 @@ jobs:
                   assert.ok(m.cards.every(c=>Math.abs(c.card.y-m.cards[0].card.y)<1),'desktop row not aligned');
                   assert.ok(m.cards.every(c=>Math.abs(c.card.h-m.cards[0].card.h)<1),'card heights differ');
                 }
-                assert.ok(m.footer.y-Math.max(...m.cards.map(c=>c.card.bottom))<=100,'excessive footer gap');
-                await page.screenshot({path:'browser-screenshots/desktop-'+w+'-'+(dark?'dark':'light')+'.png',fullPage:true});
-                console.log('PASS',w,h,dark?'dark':'light',JSON.stringify(m.cards.map(c=>({kind:c.kind,width:Math.round(c.card.w),height:Math.round(c.card.h),textWidth:Math.round(c.p.w)}))),'footer gap',Math.round(m.footer.y-Math.max(...m.cards.map(c=>c.card.bottom))));
+                assert.ok(m.footer.y>=Math.max(...m.cards.map(c=>c.card.bottom)),'footer overlaps cards');
+                assert.ok(Math.abs(m.footer.bottom-Math.max(m.viewportHeight,m.documentHeight))<=2,'footer is not at end of page: '+JSON.stringify(m));
+                assert.ok(m.footer.bottom>=m.viewportHeight-1,'footer above viewport bottom');
+                await page.screenshot({path:'browser-screenshots/desktop-'+w+'x'+h+'-'+(dark?'dark':'light')+'.png',fullPage:true});
+                console.log('PASS',w,h,dark?'dark':'light',JSON.stringify(m.cards.map(c=>({kind:c.kind,width:Math.round(c.card.w),height:Math.round(c.card.h),textWidth:Math.round(c.p.w)}))),'footer bottom',Math.round(m.footer.bottom),'viewport height',m.viewportHeight);
                 await page.close();
               }
             }
