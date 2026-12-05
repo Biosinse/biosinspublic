@@ -29,6 +29,9 @@ test('contribution pages are functional email routes with truthful availability 
  assert.match(html,/data-explore-draft/);
  assert.match(html,/data-draft-preview/);
  assert.match(html,/data-draft-restore/);
+ assert.match(html,/data-draft-email/);
+ assert.match(html,/Optional editorial review checklist/);
+ assert.match(html,/data-editorial-email=/);
  assert.match(html,/Nothing is uploaded or submitted here/);
  assert.ok(byPath.get('/explore/contribute/'+kind+'/').scripts.includes('/js/explore-contributor.js'));
  }

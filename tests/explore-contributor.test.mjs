@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {draftKey,normalizeDraft,draftText,readDraft,writeDraft,removeDraft,draftChanged,parseDraft} from '../js/explore-contributor.js';
+import {draftKey,normalizeDraft,draftText,readDraft,writeDraft,removeDraft,draftChanged,parseDraft,prepareContributionEmail} from '../js/explore-contributor.js';
 const storage=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)};};
 test('idea and article drafts are separate and preserve Unicode and multiline text',()=>{
  const store=storage(),idea={body:'ಒಂದು ಪ್ರಶ್ನೆ\nWhy?',credit:'Anonymous'},article={title:'A discovery',body:'A longer story'};
@@ -33,4 +33,22 @@ test('stale tabs detect changed or deleted drafts before writing',()=>{
 test('unreadable drafts are not silently treated as empty',()=>{
  assert.throws(()=>parseDraft('{broken json'));
  assert.equal(parseDraft(null),null);
+});
+
+test('email handoff encodes Unicode and header-like text inside the body only',()=>{
+ const recipient='editor@example.org';
+ const result=prepareContributionEmail('idea',{body:'ಒಂದು ಪ್ರಶ್ನೆ\n&bcc=other@example.org'},recipient);
+ assert.equal(result.includesDraft,true);
+ const url=new URL(result.url);
+ assert.equal(url.pathname,recipient);assert.equal(url.searchParams.get('subject'),'BioSins Explore — Original idea');
+ assert.equal(url.searchParams.get('body'),'ಒಂದು ಪ್ರಶ್ನೆ\r\n&bcc=other@example.org');assert.equal(url.searchParams.has('bcc'),false);
+ assert.throws(()=>prepareContributionEmail('idea',{},'x@example.org?bcc=other@example.org'));
+});
+test('long drafts fall back without truncation or silently including partial text',()=>{
+ const body='A'.repeat(4000),result=prepareContributionEmail('article',{body},'editor@example.org');
+ assert.equal(result.includesDraft,false);assert.ok(result.url.length<1800);
+ assert.ok(!new URL(result.url).searchParams.get('body').includes(body.slice(0,100)));
+});
+test('one-character ideas remain eligible for email preparation',()=>{
+ assert.equal(prepareContributionEmail('idea',{body:'?'},'editor@example.org').includesDraft,true);
 });
