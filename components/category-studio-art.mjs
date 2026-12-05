@@ -44,7 +44,11 @@ const recruitmentStudioAssets={
   430
  ]
 };
+const academicLevelAssets=new Set(["life-and-nature","foundation","school","senior-secondary","undergraduate","postgraduate","advanced"]);
 export function categoryStudioScene(href){
+ const academic=href.match(/^\/academics\/([^/]+)\/$/)?.[1];
+ if(academicLevelAssets.has(academic))return {kind:'academic-'+academic,svg:'<img class="studio-academic-level-artwork" src="/assets/biosins-academic-'+academic+'.webp" alt="" width="1000" height="1000" decoding="async">'};
+
  const asset=recruitmentStudioAssets[href];
  if(asset){const [kind,width,height]=asset;return {kind:'recruitment-'+kind,svg:'<img class="studio-recruitment-group-artwork" src="/assets/biosins-recruitment-'+kind+'.webp" alt="" width="'+width+'" height="'+height+'" decoding="async">'};}
  const kind=/\/previous-year-papers\/$/.test(href)?'previous-papers':({'/academics/':'academics','/exams/':'competitive','/explore/':'explore','/exams/general/study/':'general-studies','/exams/general/practice/previous-year-papers/':'previous-papers'})[href]||href.match(/^\/exams\/(?:category|general)\/(ug|pg|research|teaching|applied|recruitment|entrance|eligibility)\/$/)?.[1];

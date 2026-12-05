@@ -108,3 +108,17 @@ test('six recruitment cards have individually prepared studio artwork with disti
  const routes=[["/exams/general/central/ssc/","ssc"],["/exams/general/state/","state"],["/exams/general/central/banking/","banking-insurance"],["/exams/general/central/railways/","railways"],["/exams/general/central/upsc/","upsc-prelims"],["/exams/general/central/government-organisations/","central-recruitment"]];
  for(const [href,kind] of routes){const out=decorateCards('<a class="directory-card ge-category-card" href="'+href+'"><h3>Recruitment</h3></a>');assert.ok(out.includes('data-category-studio="recruitment-'+kind+'"'));assert.ok(out.includes('src="/assets/biosins-recruitment-'+kind+'.webp"'));assert.ok(out.includes('href="'+href+'"'));}
 });
+
+test('seven approved academic artworks preserve level label, copy, route and unique image',()=>{
+ const entries=[["life-and-nature","6872803eb85acee18e32bf80c26fc24e01f338c1"],["foundation","0f9e454967f7867b459bbac1a73a44a460912865"],["school","813fbef5a9f8cb8c31d731e8656e54627b59a1aa"],["senior-secondary","8e899fb44846a329afca52842eb1796ae9ddce03"],["undergraduate","8ea8fc0bda1480b2d86991b7a31ff717cf94ba64"],["postgraduate","cebc63b5b74cc4f3258a2af15e35772827ff245e"],["advanced","43017a2b29e8cf8936b14537f8909492ba2ada8f"]];
+ const seen=new Set();
+ for(const [slug] of entries){
+  const body='<div>Academic level</div><h3>Level title</h3><p>Original description</p>';
+  const path='/academics/'+slug+'/';
+  const out=decorateCards('<a class="level-card" href="'+path+'">'+body+'</a>');
+  assert.ok(out.includes(body));assert.ok(out.includes('href="'+path+'"'));assert.ok(out.includes('data-category-studio="academic-'+slug+'"'));
+  const marker='/assets/biosins-academic-'+slug+'.webp';assert.ok(out.includes(marker));assert.ok(!seen.has(marker));seen.add(marker);
+  assert.equal(decorateCards(out),out);assert.match(out,/width="1000" height="1000"/);
+ }
+ assert.equal(seen.size,7);
+});
