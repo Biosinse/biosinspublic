@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
+import {stories,storyPathForImage} from '../js/explore-stories-data.js';
+import {categories,storyPath} from '../data/catalog.mjs';
+import {contactEmail} from '../components/contact.mjs';
+const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
+test('Explore is a mature publication with only real story and contribution links',()=>{
+ const page=byPath.get('/explore/'),html=page.content;
+ assert.match(html,/Beyond what we know\./);
+ assert.match(html,/BioSins Editorial/);
+ assert.doesNotMatch(html,/category-grid|preparation-banner|<form|<button/);
+ for(const s of stories){const path=storyPathForImage(s.image);assert.ok(byPath.has(path));assert.ok(html.includes('href="'+path+'"'));assert.ok(html.includes(s.title));}
+ assert.ok(html.includes('href="'+storyPath+'"'));
+ for(const c of categories)assert.ok(byPath.has('/explore/'+c.slug+'/'));
+ for(const path of ['/explore/','/explore/read/','/explore/contribute/','/explore/contribute/idea/','/explore/contribute/article/','/explore/editorial-policy/']){
+ const p=byPath.get(path);assert.ok(p,path);assert.ok(p.styles.includes('/css/explore-publication.css'));
+ for(const [,href] of p.content.matchAll(/href="(\/[^"#]*\/)"(?: |>|\n)/g))assert.ok(byPath.has(href),href);
+ }
+});
+test('contribution pages are functional email routes with truthful availability and no minimum',()=>{
+ for(const kind of ['idea','article']){
+ const html=byPath.get('/explore/contribute/'+kind+'/').content;
+ assert.ok(html.includes('mailto:'+contactEmail+'?subject='));
+ assert.match(html,/No minimum word or page count/);
+ assert.match(html,/not an online upload form/);
+ assert.match(html,/Submission does not guarantee publication/);
+ assert.doesNotMatch(html,/<form|<button|type="file"/);
+ }
+ assert.match(byPath.get('/explore/editorial-policy/').content,/not formal peer review/);
+});
