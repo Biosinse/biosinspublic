@@ -1,6 +1,6 @@
 import { scrypt, pbkdf2, scryptSync, randomBytes, createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
-const VERSION='1.1.2-pilot';
+const VERSION='1.2.0-passkey-probe';
 const ORIGINS=new Set(['https://biosins.com','https://www.biosins.com']);
 const HOSTS=new Set(['api.biosins.com','biosins-api.hellobiogig.workers.dev']);
 const COOKIE='__Host-biosins_session';
@@ -8,7 +8,7 @@ const LIFE=7*86400;
 const now=()=>Math.floor(Date.now()/1000);
 const sha=s=>createHash('sha256').update(s).digest('hex');
 const random=()=>randomBytes(32).toString('hex');
-const eq=(a,b)=>typeof a==='string'&&typeof b==='string'&&a.length===b.length&&timingSafeEqual(Buffer.from(a),Buffer.from(b));
+const eq=(a,b)=>typeof a==='string'&&typeof b==='string'&&Buffer.byteLength(a)===Buffer.byteLength(b)&&timingSafeEqual(Buffer.from(a),Buffer.from(b));
 const fail=(status,message)=>{throw Object.assign(new Error(message),{status})};
 const invalid=()=>fail(401,'Invalid username or credential');
 const name=x=>typeof x==='string'&&/^[A-Za-z][A-Za-z0-9_]{2,29}$/.test(x)?x.toLowerCase():fail(400,'Choose 3–30 letters, digits or underscores, starting with a letter');
@@ -66,6 +66,19 @@ export default {async fetch(req,env){
   const secret=env.AUTH_TEST_TOKEN;
   if(typeof secret!=='string'||!/^[a-f0-9]{64}$/.test(secret)||!eq(req.headers.get('X-BioSins-Test'),secret))fail(503,'Accounts are not open yet');
   if(!origin||!ORIGINS.has(origin))fail(403,'Origin required');
+  if(p==='/v1/test/passkey'&&req.method==='POST'){
+   try{await limit(db,secret,'passkey-probe','all',8,60)}catch(e){if(e.status)throw e;return json(req,{stage:'database-rate-limit',verified:false,registration_enabled:false},503)}
+   try{
+    // Fixed public key and signature generated independently with Python cryptography.
+    const pub=Buffer.from('04d74073ba13d47f1bd449cdad86b498aec414041a61fa5b4c731a784cbabf8f05e0afb82dde54613ca82a1755342f8b978b6f356cd7daea4b240f863c1c2e7ab4','hex');
+    const sig=Buffer.from('30c044d7706a802abb7b3603401466b24c9dd10cc8b58c82131ae822a47d336275d406bfbaf1052cce32bf8505ffadf1ab12df20d0b4261de20a9f8079aea3da','hex');
+    const key=await crypto.subtle.importKey('raw',pub,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+    const verify=data=>crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,sig,new TextEncoder().encode(data));
+    const verified=await verify('BioSins-passkey-runtime-probe-v1');
+    const tamper_rejected=!(await verify('BioSins-passkey-runtime-probe-v1-tampered'));
+    return json(req,{algorithm:'ES256',stage:'complete',verified,tamper_rejected,registration_enabled:false},verified&&tamper_rejected?200:503);
+   }catch{return json(req,{algorithm:'ES256',stage:'signature-verification-failed',verified:false,registration_enabled:false},503)}
+  }
   if(p==='/v1/test/webcrypto'&&req.method==='POST'){
    // Synthetic probe only. Never exposes exception text, request content or secrets.
    try{await limit(db,secret,'webcrypto-probe','all',8,60)}catch(e){if(e.status)throw e;return json(req,{stage:'database-rate-limit',hashing:false,registration_enabled:false},503)}
