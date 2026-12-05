@@ -65,7 +65,7 @@ test('shared navigation represents both learning worlds, not only biology',()=>{
    assert.deepEqual(active,current?[current]:[]);
   }
   assert.match(html,/class="search-link"|aria-label="Search BioSins"/);
-  assert.match(html,/aria-label="My learning"/);
+  assert.match(html,/aria-label="My Preparation"/);
  }
 });
 
@@ -73,10 +73,19 @@ test('purpose and practice views reuse real routes and distinguish available con
 
 test('ongoing applications are separate from the two primary pathways, with official sources and registration deadlines',()=>{
  const page=makePages().find(p=>p.path===generalHubPath);
- assert.match(page.content,/id="ongoing-applications-title">Ongoing Applications/);
+ assert.match(page.content,/id="ongoing-applications-title">Latest Notifications/);
  assert.match(page.content,/data-registration-ends="2026-12-14"/);
  assert.match(page.content,/data-registration-ends="2026-12-15"/);
  assert.match(page.content,/https:\/\/hr\.wbhealth\.gov\.in\/ApplicantLogin\//);
  assert.ok(page.scripts.includes('/js/general-applications.js'));
  assert.match(page.content,/not a complete or automatically monitored vacancy feed/);
+});
+
+test('general dashboard has consolidated notifications, calendar, finder and career explorer without personal workspace',()=>{
+ const html=generalExamHub();
+ for(const marker of ['data-notice-filter','data-calendar-filter','data-qualification-filter','data-agency-filter','career-explorer-title'])assert.ok(html.includes(marker),marker);
+ assert.doesNotMatch(html,/data-prep-planner|data-exam-selector|Common Syllabus/);
+ const page=makePages().find(p=>p.path==='/saved/');
+ assert.equal(page.title,'My Preparation');assert.match(page.content,/data-exam-selector/);assert.match(page.content,/data-prep-planner/);
+ assert.ok(page.scripts.includes('/js/exam-selection.js'));assert.ok(page.scripts.includes('/js/preparation-planner.js'));
 });

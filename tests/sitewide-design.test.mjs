@@ -15,7 +15,7 @@ test('shared navigation distinguishes current page and current section',()=>{
  const html=shell({title:'Test',description:'Test',content:'Test',pillar:'exams',path:'/exams/example/'});
  assert.match(html,/href="\/biology\/" aria-current="location"/);
  assert.match(html,/<nav id="mobile-nav"[^>]*hidden>/);
- assert.match(html,/<a href="\/saved\/">My learning/);
+ assert.match(html,/<a href="\/saved\/">My Preparation/);
  const landing=shell({title:'Test',description:'Test',content:'Test',pillar:'',path:'/biology/'});
  assert.match(landing,/href="\/biology\/" aria-current="page"/);
  const general=shell({title:"Test",description:"Test",content:"Test",pillar:"exams",path:"/exams/general/"});

@@ -1,7 +1,7 @@
 import {breadcrumbs} from './ui.mjs';
 export function analyticsPage(){return `<div class="container analytics-shell" data-learning-analytics>
-${breadcrumbs([['My learning','/saved/'],['Analytics']])}
-<header class="analytics-hero"><div><p class="analytics-eyebrow">PERSONAL LEARNING INSIGHTS</p><h1>Every attempt<br><em>teaches you something.</em></h1><p>Understand what you know, what needs revision, and how your practice is evolving.</p></div><div class="analytics-privacy"><span>Private · This device</span><p>Only your locally saved sessions are included. Cloud sync is not available yet.</p><a href="/saved/">Back to My learning →</a></div></header>
+${breadcrumbs([['My Preparation','/saved/'],['Analytics']])}
+<header class="analytics-hero"><div><p class="analytics-eyebrow">PERSONAL LEARNING INSIGHTS</p><h1>Every attempt<br><em>teaches you something.</em></h1><p>Understand what you know, what needs revision, and how your practice is evolving.</p></div><div class="analytics-privacy"><span>Private · This device</span><p>Only your locally saved sessions are included. Cloud sync is not available yet.</p><a href="/saved/">Back to My Preparation →</a></div></header>
 <div class="analytics-filters"><div><h2>Performance overview</h2><p>Filter by exam and time period.</p></div><label>Time period<select data-an-period><option value="all">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label><label>Practice area<select data-an-exam><option value="all">All practice areas</option></select></label></div>
 <p class="analytics-status" data-an-status role="status">Reading locally saved practice records…</p>
 <div class="analytics-metrics" data-an-metrics></div>
