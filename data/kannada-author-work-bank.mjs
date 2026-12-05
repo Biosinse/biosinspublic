@@ -32,9 +32,9 @@ export const authorWorkBank={
 ಅಲ್ಲಮಪ್ರಭುವಿನ ವಚನಗಳು|ಅಲ್ಲಮಪ್ರಭು|ಗುಹೇಶ್ವರ ಅಂಕಿತ.|Vachanas signed Guheshvara.
 ಹರಿಹರನ ರಗಳೆಗಳು|ಹರಿಹರ|ಶಿವಭಕ್ತರ ಜೀವನವನ್ನು ವರ್ಣಿಸುವ ರಗಳೆಗಳು.|Ragales about Shiva devotees.
 ಗಿರಿಜಾ ಕಲ್ಯಾಣ|ಹರಿಹರ|ಚಂಪೂ; ರಗಳೆಗಳಿಗಿಂತ ಬೇರೆ ಸಾಹಿತ್ಯರೂಪ.|Campū about Shiva and Girija.
-ಹರಿಶ್ಚಂದ್ರಕಾವ್ಯ|ರಾಘವಾಂಕ|ಷಟ್ಪದಿ ಕಾವ್ಯ; ಸತ್ಯ ಮತ್ತು ಸಂಕಟದ ಕಥೆ.|Harishchandra narrative in ṣaṭpadi.
+ಹರಿಶ್ಚಂದ್ರಕಾವ್ಯ|ರಾಘವಾಂಕ|ಮುಖ್ಯವಾಗಿ ವಾರ್ಧಕ ಷಟ್ಪದಿಯಲ್ಲಿರುವ ಕಾವ್ಯ; ಸತ್ಯ ಮತ್ತು ಸಂಕಟದ ಕಥೆ.|Harishchandra narrative primarily in Vardhaka Shatpadi.
 ಕರ್ಣಾಟ ಭಾರತ ಕಥಾಮಂಜರಿ|ಕುಮಾರವ್ಯಾಸ|ಗದುಗಿನ ಭಾರತ ಅಥವಾ ಕುಮಾರವ್ಯಾಸ ಭಾರತ; ಭಾಮಿನೀ ಷಟ್ಪದಿ.|Also known as Gadugina Bharata.
-ಜೈಮಿನಿ ಭಾರತ|ಲಕ್ಷ್ಮೀಶ|ಅಶ್ವಮೇಧದ ಪ್ರಸಂಗಗಳನ್ನು ಒಳಗೊಂಡ ಷಟ್ಪದಿ ಕಾವ್ಯ.|Lakshmisha’s ṣaṭpadi; distinct from Kumaravyasa’s Bharata.
+ಜೈಮಿನಿ ಭಾರತ|ಲಕ್ಷ್ಮೀಶ|ಅಶ್ವಮೇಧದ ಪ್ರಸಂಗಗಳನ್ನು ಒಳಗೊಂಡ ವಾರ್ಧಕ ಷಟ್ಪದಿ ಕಾವ್ಯ; ಕುಮಾರವ್ಯಾಸನ ಭಾಮಿನೀ ಷಟ್ಪದಿಯ ಭಾರತದಿಂದ ಬೇರೆ.|Lakshmisha’s Vardhaka Shatpadi; distinct from Kumaravyasa’s Bhamini Shatpadi Bharata.
 `),
  g('ಮಧ್ಯಕಾಲದ ಕಥನ ಮತ್ತು ಗೇಯ ಕೃತಿಗಳು','Medieval narratives and sung literature',`
 ಪ್ರಭುಲಿಂಗಲೀಲೆ|ಚಾಮರಸ|ಅಲ್ಲಮಪ್ರಭುವನ್ನು ಕೇಂದ್ರವಾಗಿಟ್ಟ ಷಟ್ಪದಿ ಕಾವ್ಯ.|A ṣaṭpadi centred on Allama Prabhu.
@@ -58,7 +58,7 @@ export const authorWorkBank={
 ದ್ಯಾವಾ ಪೃಥ್ವಿ|ವಿ. ಕೃ. ಗೋಕಾಕ|ವಿನಾಯಕ ಎಂಬ ಕಾವ್ಯನಾಮದ ಗೋಕಾಕರ ಕಾವ್ಯ.|Poetry by V. K. Gokak, pen name Vinayaka.
 ಭಾರತ ಸಿಂಧು ರಶ್ಮಿ|ವಿ. ಕೃ. ಗೋಕಾಕ|ವಿಸ್ತೃತ ಆಧುನಿಕ ಮಹಾಕಾವ್ಯ.|Gokak’s modern epic.
 ಮೈಸೂರು ಮಲ್ಲಿಗೆ|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|ಪ್ರೀತಿ ಮತ್ತು ದಾಂಪತ್ಯದ ಭಾವಗೀತೆಗಳಿಗೆ ಪ್ರಸಿದ್ಧ.|Poems associated with love and married life.
-ತೆರೆದ ಬಾಗಿಲು|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|ಮೈಸೂರು ಮಲ್ಲಿಗೆಯನ್ನು ಬರೆದ ಕವಿಯ ಮತ್ತೊಂದು ಕವನಸಂಕಲನ.|Another poetry collection by K. S. Narasimhaswamy.
+ತೆರೆದ ಬಾಗಿಲು|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|1977ರ ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ಪಡೆದ ಕವನಸಂಕಲನ.|Poetry collection that won the 1977 Sahitya Akademi Award.
 ವರ್ಧಮಾನ|ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ|ನವ್ಯ ಕಾವ್ಯದ ಪ್ರಮುಖ ಕವನ ಸಂಕಲನ.|Navya poetry.
 ಜೀವಧ್ವನಿ|ಚನ್ನವೀರ ಕಣವಿ|ಕಾವ್ಯ ಸಂಕಲನ.|A poetry collection by Chennaveera Kanavi.
 ಹೊಲೆಮಾದಿಗರ ಹಾಡು|ಸಿದ್ಧಲಿಂಗಯ್ಯ|ದಲಿತ ಅನುಭವ ಮತ್ತು ಪ್ರತಿಭಟನೆಯ ಕಾವ್ಯ.|Poetry of Dalit life and protest.
@@ -116,7 +116,7 @@ export const authorWorkBank={
 ಕರ್ನಾಟಕ ಸಂಸ್ಕೃತಿ ಸಮೀಕ್ಷೆ|ಹೆಚ್. ತಿಪ್ಪೇರುದ್ರಸ್ವಾಮಿ|ಕರ್ನಾಟಕದ ಸಂಸ್ಕೃತಿಯ ಅಧ್ಯಯನ.|Survey of Karnataka culture.
 ಕಥನ ಭಾರತಿ|ಟಿ. ಪಿ. ಅಶೋಕ|ಸಾಹಿತ್ಯ ವಿಮರ್ಶೆ.|A work of literary criticism.
 ಕತ್ತಿಯಂಚಿನ ದಾರಿ|ರಹಮತ್ ತರೀಕೆರೆ|ವಿಮರ್ಶಾ ಕೃತಿ.|Criticism by Rahamath Tarikere.
-ನುಡಿಗಳ ಅಳಿವು|ಕೆ. ವಿ. ನಾರಾಯಣ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿಯ ದಾಖಲೆಯಲ್ಲಿರುವ ವಿಮರ್ಶಾ ಕೃತಿ.|Criticism by K. V. Narayana.
+ನುಡಿಗಳ ಅಳಿವು|ಕೆ. ವಿ. ನಾರಾಯಣ|ಭಾಷೆಗಳ ಅಳಿವು ಮತ್ತು ಸಂರಕ್ಷಣೆಯನ್ನು ಚರ್ಚಿಸುವ ಕೃತಿ; ಅಕಾಡೆಮಿಯ 2024ರ ಪ್ರಶಸ್ತಿ ಪಟ್ಟಿಯಲ್ಲಿ ಸಾಹಿತ್ಯ ವಿಮರ್ಶೆ ಎಂದು ವರ್ಗೀಕರಿಸಲಾಗಿದೆ.|A study of language loss and preservation, classified as literary criticism in the 2024 Sahitya Akademi register.
 ಮಹಾಭಾರತ ಅನುಸಂಧಾನದ ಭಾರತಯಾತ್ರೆ|ಲಕ್ಷ್ಮೀಶ ತೋಳ್ಪಾಡಿ|ಮಹಾಭಾರತವನ್ನು ಆಧರಿಸಿದ ಪ್ರಬಂಧಗಳು; ಜೈಮಿನಿ ಭಾರತವನ್ನು ರಚಿಸಿದ ಲಕ್ಷ್ಮೀಶ ಬೇರೆ.|Essays on the Mahabharata; not the medieval poet Lakshmisha.
 `)
  ]
