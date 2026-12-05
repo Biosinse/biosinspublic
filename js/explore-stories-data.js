@@ -105,8 +105,23 @@ export const stories=[
       [
         "Natural History Museum — Life at hydrothermal vents",
         "https://www.nhm.ac.uk/discover/survival-at-hydrothermal-vents.html"
+      ],
+      [
+        "Woods Hole Oceanographic Institution — The discovery of hydrothermal vents",
+        "https://www.whoi.edu/oceanus/feature/the-discovery-of-hydrothermal-vents/"
+      ],
+      [
+        "Cavanaugh et al. (1981), Science — Prokaryotic cells in Riftia pachyptila: possible chemoautotrophic symbionts",
+        "https://pubmed.ncbi.nlm.nih.gov/17819907/"
       ]
-    ]
+    ],
+    "editorialContext": {
+      "heading": "When a geological expedition became a biological discovery",
+      "paragraphs": [
+        "In 1977, investigators exploring the Galápagos Rift encountered densely populated vent habitats where they had not expected such abundance. The discovery opened a new research programme: how could animals thrive without local photosynthesis? In 1981, Cavanaugh and colleagues described bacteria living within the giant tubeworm Riftia pachyptila and proposed that they were chemoautotrophic partners. This helped connect the extraordinary animal communities to microbial metabolism.",
+        "The discovery does not establish that life originated at vents, or that extraterrestrial oceans contain life. It demonstrates that a locally sunless ecosystem is possible and provides a reason to investigate chemical energy sources elsewhere."
+      ]
+    }
   },
   {
     "slug": "extreme-survivors",
@@ -150,14 +165,25 @@ export const stories=[
     ],
     "refs": [
       [
-        "Zoological Journal of the Linnean Society — Tardigrade proteins and anhydrobiosis",
+        "Tardigrade proteins: molecular tools in the phenomenon of anhydrobiosis (2024)",
         "https://doi.org/10.1093/zoolinnean/zlad066"
       ],
       [
-        "PLOS ONE — Comparative proteomics of active and anhydrobiotic tardigrades",
+        "Schokraie et al. (2012), PLOS ONE — Comparative proteome analysis of Milnesium tardigradum in embryonic, active and anhydrobiotic states",
         "https://doi.org/10.1371/journal.pone.0045682"
+      ],
+      [
+        "Boothby et al. (2017), Molecular Cell — Tardigrades use intrinsically disordered proteins to survive desiccation",
+        "https://pubmed.ncbi.nlm.nih.gov/28306513/"
       ]
-    ]
+    ],
+    "editorialContext": {
+      "heading": "What happens to proteins when water disappears?",
+      "paragraphs": [
+        "A 2017 study by Boothby and colleagues examined tardigrade-specific intrinsically disordered proteins, including proteins involved in tolerance of drying. Their experiments linked these proteins to desiccation survival and showed protective effects in experimental systems. The result suggests that biological materials can be stabilised without requiring every protective protein to adopt a single rigid structure.",
+        "This is not evidence that a human body could be preserved and revived by the same mechanism. Desiccation tolerance varies among tardigrade species, and translating molecular protection into practical preservation of complex tissues remains a separate research problem."
+      ]
+    }
   },
   {
     "slug": "the-microscopic-world",
@@ -202,14 +228,25 @@ export const stories=[
         "https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy"
       ],
       [
-        "Fluorescence microscopy: a concise guide to imaging methods",
+        "Fluorescence microscopy: a concise guide to current imaging methods (2010)",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805368/"
       ],
       [
         "OpenStax — Anatomy and Physiology",
         "https://openstax.org/books/anatomy-and-physiology/pages/3-introduction"
+      ],
+      [
+        "NIH image documentation — HeLa-II fluorescence micrograph",
+        "https://commons.wikimedia.org/wiki/File:HeLa-II.jpg"
       ]
-    ]
+    ],
+    "editorialContext": {
+      "heading": "What a fluorescence image can—and cannot—tell us",
+      "paragraphs": [
+        "The opening HeLa image is a multiphoton fluorescence micrograph, with labels for actin, microtubules and nuclei. It is a record of an imaging experiment rather than a photograph of the natural colours of a living cell. Researchers choose optical methods and labels according to the structure, resolution and temporal information they need.",
+        "A labelled structure's location is not by itself proof of its function or of a direct molecular interaction. Testing such explanations requires suitable controls and often additional experiments. Different fluorescence imaging techniques also trade spatial resolution, imaging speed and sample exposure against one another."
+      ]
+    }
   },
   {
     "slug": "natures-living-lights",
@@ -258,8 +295,27 @@ export const stories=[
       [
         "The living light from fungi — review",
         "https://www.sciencedirect.com/science/article/pii/S1389556724000042"
+      ],
+      [
+        "Kotlobay et al. (2018), PNAS — Genetically encodable bioluminescent system from fungi",
+        "https://pubmed.ncbi.nlm.nih.gov/30478037/"
+      ],
+      [
+        "Oliveira et al. (2015), Current Biology — Circadian control sheds light on fungal bioluminescence",
+        "https://pubmed.ncbi.nlm.nih.gov/25802150/"
+      ],
+      [
+        "2016 study — Bioluminescence in the ghost fungus does not attract potential spore-dispersing insects",
+        "https://pubmed.ncbi.nlm.nih.gov/27990328/"
       ]
-    ]
+    ],
+    "editorialContext": {
+      "heading": "Why a glowing mushroom is an experiment in evolution",
+      "paragraphs": [
+        "A 2018 study by Kotlobay and colleagues identified the fungal luciferase and additional enzymes of the caffeic-acid-derived light-producing pathway. Knowing the genes and biochemical steps made it possible to investigate the origins and potential applications of this system more directly.",
+        "The ecological explanation is less settled. In 2015, Oliveira and colleagues used illuminated artificial mushrooms and found greater insect attraction than in dark controls. However, a later study of Omphalotus nidiformis found no comparable evidence of attraction to potential spore dispersers. Light may have different consequences in different species; attraction alone does not establish a reproductive advantage."
+      ]
+    }
   }
 ];
 export const storySlugs=["life-without-sunlight","extreme-survivors","the-microscopic-world","natures-living-lights"];

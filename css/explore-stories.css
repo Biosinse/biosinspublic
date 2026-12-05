@@ -86,3 +86,9 @@ html[data-reading-size=larger] .bio-story-page{--reader-scale:1.3}
 @media(max-width:900px){.bio-reader-layout{grid-template-columns:minmax(0,760px);gap:24px}.bio-reader-contents{position:static;max-height:none;border:1px solid var(--line);padding:10px 16px;border-radius:9px}.bio-reader-contents li{font-size:14px}.bio-story-page .bio-story-prose>h2,.bio-story-page .bio-story-sources{scroll-margin-top:88px}}
 @media(max-width:680px){.bio-story-header h1{font-size:clamp(36px,9vw,52px)}.bio-reader-related .bio-story-card-grid{grid-template-columns:1fr}.bio-reader-actions{gap:6px}.bio-reader-tools :is(button,summary,.bio-reader-actions>a){font-size:12px;padding:8px 10px}.bio-reader-end>div{gap:12px}}
 @media print{.bio-reader-tools,.bio-reader-contents,.bio-reader-end,.bio-reader-related,.bio-reader-archive{display:none!important}.bio-reader-layout{display:block}.bio-story-page .bio-story-prose{max-width:none}.bio-story-figure>a{background:white}}
+
+/* Research context remains part of the article, with no implication of formal peer review. */
+.bio-editorial-context{border-top:1px solid var(--line);margin-top:36px;padding-top:22px;scroll-margin-top:110px}
+.bio-editorial-context h2{font:400 calc(clamp(25px,3vw,36px)*var(--reader-scale))/1.2 var(--serif);color:var(--ink);margin:8px 0 18px;overflow-wrap:break-word}
+.bio-editorial-context p:not(.eyebrow){font-size:calc(clamp(17px,1.5vw,19px)*var(--reader-scale));line-height:1.85;color:var(--body);margin:0 0 24px;overflow-wrap:break-word}
+.bio-editorial-context a{color:var(--reader-accent);text-decoration:underline;text-underline-offset:3px}

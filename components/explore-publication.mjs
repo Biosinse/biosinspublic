@@ -3,9 +3,10 @@ import {contactEmail,emailLink} from './contact.mjs';
 import {photos} from '../js/biology-discovery-data.js';
 import {stories,storyPathForImage} from '../js/explore-stories-data.js';
 import {storyPath} from '../data/catalog.mjs';
+import {readerMinutes} from './explore-reader.mjs';
 
 // Existing published stories, not fabricated examples or undisclosed AI imagery.
-const readTime=s=>Math.max(1,Math.ceil(s.blocks.filter(Array.isArray).map(b=>b.join(' ')).join(' ').trim().split(/\s+/).length/180));
+const readTime=s=>readerMinutes([...s.blocks.filter(Array.isArray).map(b=>b.join(' ')),...(s.editorialContext?.paragraphs||[])]);
 const credit=p=>'<a href="'+e(p.source)+'">'+e(p.author)+'</a> · <a href="'+e(p.licenseUrl)+'">'+e(p.license)+'</a>';
 const image=(s,eager=false)=>{const p=photos[s.image];return '<img src="'+e(p.url)+'" width="'+p.width+'" height="'+p.height+'" alt="'+e(p.alt)+'" loading="'+(eager?'eager':'lazy')+'" decoding="async"'+(eager?' fetchpriority="high"':'')+'>';};
 const action=(label,url,primary=false)=>'<a class="ep-action'+(primary?' ep-primary':'')+'" href="'+url+'">'+e(label)+'</a>';
