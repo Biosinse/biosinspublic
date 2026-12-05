@@ -26,6 +26,6 @@ test('dictionary is independent of the original banks and the landing page links
 });
 
 test('editorial Kannada notes preserve exact source-sense links',()=>{
- const source=manifest.parts.flatMap(p=>data(p.path).records),byWord=new Map(source.map(r=>[r.word,r]));const editorial=data('data/alar-reference/editorial-01.json').records;assert.equal(editorial.length,2283);assert.equal(new Set(editorial.map(r=>r.word.normalize('NFC'))).size,2283);for(const r of editorial){assert.ok(byWord.get(r.word)?.senses.some(s=>s.id===r.senseId),r.word);assert.match(r.meaning,/[\u0C80-\u0CFF]/);assert.match(r.example,/[\u0C80-\u0CFF]/);assert.ok(r.meaning.trim().length>8&&r.example.trim().length>8,r.word);}
- const page=makePages().find(p=>p.path===alarReferencePath);assert.ok(page.content.includes('2,283</strong><span>Headwords with Kannada study notes'));
+ const source=manifest.parts.flatMap(p=>data(p.path).records),byWord=new Map(source.map(r=>[r.word,r]));const editorial=data('data/alar-reference/editorial-01.json').records;assert.equal(editorial.length,2414);assert.equal(new Set(editorial.map(r=>r.word.normalize('NFC'))).size,2414);for(const r of editorial){assert.ok(byWord.get(r.word)?.senses.some(s=>s.id===r.senseId),r.word);assert.match(r.meaning,/[\u0C80-\u0CFF]/);assert.match(r.example,/[\u0C80-\u0CFF]/);assert.ok(r.meaning.trim().length>8&&r.example.trim().length>8,r.word);}
+ const page=makePages().find(p=>p.path===alarReferencePath);assert.ok(page.content.includes('2,414</strong><span>Headwords with Kannada study notes'));
 });
