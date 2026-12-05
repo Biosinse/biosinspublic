@@ -10,6 +10,7 @@ if(root){
   const senses=row.senses.filter(s=>!type.value||s.type===type.value),list=el('ol',undefined,'alar-senses');const add=(s,target)=>{const item=el('li'),label=el('span',s.type,'alar-pos'),meaning=el('span',s.meaning);meaning.lang='en';item.append(label,meaning);target.append(item);};
   senses.slice(0,3).forEach(s=>add(s,list));article.append(list);
   if(senses.length>3){const details=el('details'),summary=el('summary','More meanings ('+(senses.length-3)+')'),rest=el('ol',undefined,'alar-senses');rest.start=4;senses.slice(3).forEach(s=>add(s,rest));details.append(summary,rest);article.append(details);}
+  if(row.editorial&&(!type.value||senses.some(s=>s.id===row.editorial.senseId))){const note=el('section',undefined,'alar-editorial'),selected=row.senses.find(s=>s.id===row.editorial.senseId);note.dataset.alarEditorial='';note.append(el('h4','ಕನ್ನಡ ವಿವರಣೆ · BioSins study note'),el('p',selected.meaning,'alar-note'));const meaning=el('p',row.editorial.meaning);meaning.lang='kn';const example=el('p','ಉದಾಹರಣೆ: '+row.editorial.example);example.lang='kn';note.append(meaning,example);article.append(note);}
   if(row.omitted)article.append(el('p','Additional source senses: consult the original entry.','alar-note'));return article;
  }
  function render(){
@@ -20,7 +21,7 @@ if(root){
  }
  function filter(){
   const q=normalize(search.value),f=field.value,l=letter.value,t=type.value;page=0;
-  filtered=rows.filter(row=>(!l||row.word.startsWith(l))&&(!t||row.senses.some(s=>s.type===t))&&(!q||(f!=='meaning'&&row.wordKey.includes(q))||(f!=='word'&&row.senses.some(s=>(!t||s.type===t)&&s.key.includes(q)))));
+  filtered=rows.filter(row=>(!l||row.word.startsWith(l))&&(!t||row.senses.some(s=>s.type===t))&&(!q||(f!=='meaning'&&row.wordKey.includes(q))||(f!=='word'&&(row.senses.some(s=>(!t||s.type===t)&&s.key.includes(q))||(!t||row.senses.some(s=>s.type===t&&s.id===row.editorial?.senseId))&&row.editorial&&normalize(row.editorial.meaning+' '+row.editorial.example).includes(q)))));
   if(q&&f!=='meaning')filtered.sort((a,b)=>(a.wordKey===q?0:a.wordKey.startsWith(q)?1:2)-(b.wordKey===q?0:b.wordKey.startsWith(q)?1:2)||a.order-b.order);
   render();
  }
@@ -31,8 +32,10 @@ if(root){
    const manifestResponse=await fetch(base+'selected-4047.json');if(!manifestResponse.ok)throw Error('Manifest unavailable');const manifest=await manifestResponse.json();
    if(!Array.isArray(manifest.parts)||!manifest.parts.length||manifest.parts.some(p=>!/^data\/alar-reference\/part-\d{2}\.json$/.test(p.path)))throw Error('Invalid manifest');
    const parts=await Promise.all(manifest.parts.map(async p=>{const r=await fetch('/'+p.path);if(!r.ok)throw Error('Data unavailable');const d=await r.json();if(d.records?.length!==p.headwords)throw Error('Incomplete data');return d.records;}));
-   rows=parts.flat().map((row,order)=>({...row,order,wordKey:normalize(row.word),senses:row.senses.map(s=>({...s,key:normalize(s.meaning)}))}));
+   const editorialResponse=await fetch(base+'editorial-01.json');if(!editorialResponse.ok)throw Error('Editorial data unavailable');const editorialData=await editorialResponse.json();const editorial=new Map(editorialData.records.map(r=>[r.word,r]));
+   rows=parts.flat().map((row,order)=>({...row,editorial:editorial.get(row.word),order,wordKey:normalize(row.word),senses:row.senses.map(s=>({...s,key:normalize(s.meaning)}))}));
    if(rows.length!==manifest.stats.headwords||new Set(rows.map(r=>r.word)).size!==rows.length)throw Error('Invalid dictionary');
+   if(editorial.size!==editorialData.records.length||rows.filter(r=>r.editorial).length!==editorial.size||rows.some(r=>r.editorial&&!r.senses.some(s=>s.id===r.editorial.senseId)))throw Error('Invalid editorial data');
    fillSelect(letter,[...new Set(rows.map(r=>[...r.word][0]))].sort((a,b)=>a.localeCompare(b,'kn')));
    fillSelect(type,[...new Set(rows.flatMap(r=>r.senses.map(s=>s.type)))].sort());
    const downloads=get('[data-alar-downloads]');downloads.replaceChildren(el('h3','Download the open database'),link('Manifest',base+'selected-4047.json'),link('Full ODbL licence',base+'LICENSE.txt'));
