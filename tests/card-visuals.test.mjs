@@ -122,3 +122,16 @@ test('seven approved academic artworks preserve level label, copy, route and uni
  }
  assert.equal(seen.size,7);
 });
+
+test('academic levels use seven relevant and distinct stage icons without changing approved portraits',()=>{
+ const icons={'life-and-nature':'plant',foundation:'molecule',school:'microscope','senior-secondary':'book',undergraduate:'cap',postgraduate:'certificate',advanced:'flask'};
+ assert.equal(new Set(Object.values(icons)).size,7);
+ for(const [slug,symbol] of Object.entries(icons)){
+  const out=decorateCards('<a class="level-card" href="/academics/'+slug+'/"><div>Level</div><h3>Biology</h3><p>Original description</p></a>');
+  assert.ok(out.includes('data-science-icon="'+symbol+'"'),slug);
+  assert.ok(out.includes('data-card-tone="'+symbol+'"'),slug);
+  assert.equal((out.match(/data-science-icon=/g)||[]).length,1);
+  assert.ok(out.includes('src="/assets/biosins-academic-'+slug+'.webp"'));
+  assert.equal(decorateCards(out),out);
+ }
+});
