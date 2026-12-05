@@ -43,3 +43,15 @@ test('batch 02 preserves 24 lesson pairs and adds 100 historical word forms',()=
  const expected={'tadbhava-tatsama':74,'old-kannada':50};const pages=makePages();
  for(const bank of batch02Banks){const rows=bank.groups.flatMap(g=>g.rows);assert.equal(rows.length,expected[bank.slug]);assert.equal(new Set(rows.map(r=>r[0])).size,rows.length);assert.ok(rows.every(r=>r.length===5&&r.every(x=>x.trim())));const page=pages.find(p=>p.path===kannadaRoot+'reference/'+bank.slug+'/');assert.ok(page);assert.equal((page.content.match(/<tr data-kg-bank-row>/g)||[]).length,rows.length);assert.ok(pages.find(p=>p.path===legacyKannada+'tadbhava-tatsama/').content.includes(page.path));}
 });
+
+
+test('strict audit preserves independent tadbhava equations and verb glosses',()=>{
+ const pages=makePages(), tad=pages.find(p=>p.path===legacyKannada+'tadbhava-tatsama/'), verbs=pages.find(p=>p.path===legacyKannada+'verbs/');
+ assert.ok(tad);assert.ok(verbs);
+ for(const pair of ['ಚಂದ್ರ → ಚಂದಿರ','ವರ್ಷ → ವರುಷ','ರಾಕ್ಷಸ → ರಕ್ಕಸ','ಆಶ್ಚರ್ಯ → ಅಚ್ಚರಿ']){
+  assert.ok(tad.content.includes('aria-label="'+pair+'"'),pair);
+ }
+ assert.ok(!tad.content.includes('aria-label="ಚಂದ್ರ → ಚಂದಿರ ವರ್ಷ → ವರುಷ"'));
+ assert.ok(!tad.content.includes('aria-label="ರಾಕ್ಷಸ → ರಕ್ಕಸ ಆಶ್ಚರ್ಯ → ಅಚ್ಚರಿ"'));
+ assert.ok(verbs.content.includes('ಬರೆದ ಪಠ್ಯವನ್ನು ಗ್ರಹಿಸುವುದು ಅಥವಾ ಅಧ್ಯಯನ ಮಾಡುವುದು'));
+});
