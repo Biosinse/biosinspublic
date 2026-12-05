@@ -57,9 +57,9 @@ const card=(title,desc,path,mark)=>'<a class="directory-card" href="'+e(path)+'"
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
 export function generalStudyCards(){return grid(generalStudySubjects.map(([id,title,desc,mark])=>card(title,desc,generalStudyRoot+id+'/',mark)));}
 export function makeGeneralStudyPages(){
- const pages=[],base=[['General Competitive Exams','/exams/general/'],['General Study',generalStudyRoot]];
- const add=(path,title,desc,crumbs,body)=>pages.push({path,title,description:desc,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General Study',title:e(title),description:e(desc),crumbs})+body+'</div>',indexable:false});
- add(generalStudyRoot,'General Study','Shared subject libraries for competitive exams. Choose a subject to study in depth.',[base[0],['General Study']],generalStudyCards());
+ const pages=[],base=[['General Competitive Exams','/exams/general/'],['General Studies',generalStudyRoot]];
+ const add=(path,title,desc,crumbs,body)=>pages.push({path,title,description:desc,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General Studies',title:e(title),description:e(desc),crumbs})+body+'</div>',indexable:false});
+ add(generalStudyRoot,'General Studies','Shared subject libraries for competitive exams. Choose a subject to study in depth.',[base[0],['General Studies']],generalStudyCards());
  for(const [id,title,desc,mark,sections] of generalStudySubjects){
   const root=generalStudyRoot+id+'/',crumbs=[...base,[title,root]];
   const links=grid(sections.map(([name,topics,href])=>card(name,topics.replaceAll(';',' ·'),href||root+slug(name)+'/',mark)));

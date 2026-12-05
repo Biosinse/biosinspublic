@@ -44,7 +44,7 @@ export function decorateCards(html){
   if(!/data-science-icon=|ge-category-medallion|hub-letter|biology-pathway-symbol|collection-icon|class="card-art|class="icon /.test(body))body=scientificIcon(symbol)+body;
   const treatment=cardTreatment(names,href,title);
   const num=numberFor(href,title,body);
-  const studio=(treatment==='collection'||href==='/exams/general/practice/previous-year-papers/')?categoryStudioScene(href):null;
+  const studio=(treatment==='collection'||href==='/exams/general/study/'||href==='/exams/general/practice/previous-year-papers/')?categoryStudioScene(href):null;
   const art=(studio||treatment==='collection')?'<span class="editorial-card-scene" aria-hidden="true">'+(studio?studio.svg:objectScene(sceneFor(title,href)))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
   return '<a'+attrs+' data-card-treatment="'+treatment+'" data-card-tone="'+symbol+'"'+(studio?' data-category-studio="'+studio.kind+'"':'')+'>'+body+art+'</a>';
  });
