@@ -101,9 +101,22 @@ function previewPanel(title,records,limit,href,linkLabel,kind){
 }
 export function generalDashboardPreview(){
  const {notifications,calendar}=dashboardPreviewRecords();
- return '<div class="general-preview-grid">'+previewPanel('Latest Notifications',notifications,5,generalDashboardRoutes.notifications,'View all notifications','notifications')+previewPanel('Upcoming Examinations',calendar,3,generalDashboardRoutes.calendar,'View calendar','calendar')+'</div><div class="general-secondary-grid" aria-label="Explore examinations and careers"><a class="general-secondary-link" href="'+generalDashboardRoutes.finder+'">'+icon('search')+'<div><h2>Find Examinations</h2><p>Discover suitable exams by qualification.</p></div>'+icon('arrow')+'</a><a class="general-secondary-link" href="'+generalDashboardRoutes.careers+'">'+icon('book')+'<div><h2>Career Explorer</h2><p>Discover government posts, pay and career paths.</p></div>'+icon('arrow')+'</a></div>';
+ return '<div class="general-preview-grid">'+previewPanel('Latest Notifications',notifications,5,generalDashboardRoutes.notifications,'View all notifications','notifications')+previewPanel('Upcoming Examinations',calendar,5,generalDashboardRoutes.calendar,'View calendar','calendar')+'</div><div class="general-secondary-grid" aria-label="Explore examinations and careers"><a class="general-secondary-link" href="'+generalDashboardRoutes.finder+'">'+icon('search')+'<div><h2>Find Examinations</h2><p>Discover suitable exams by qualification.</p></div>'+icon('arrow')+'</a><a class="general-secondary-link" href="'+generalDashboardRoutes.careers+'">'+icon('book')+'<div><h2>Career Explorer</h2><p>Discover government posts, pay and career paths.</p></div>'+icon('arrow')+'</a></div>';
+}
+
+// External portals belong to the recruiting authorities, not BioSins.
+export const officialExamResources=[
+ ['SSC','Staff Selection Commission','https://ssc.gov.in/'],
+ ['KEA','Karnataka Examinations Authority','https://cetonline.karnataka.gov.in/kea/'],
+ ['KPSC','Karnataka Public Service Commission','https://kpsc.karnataka.gov.in/'],
+ ['IBPS','Institute of Banking Personnel Selection','https://www.ibps.in/'],
+ ['RRB','Railway Recruitment Boards','https://rrb.indianrailways.gov.in/'],
+ ['UPSC','Union Public Service Commission','https://www.upsc.gov.in/']
+];
+export function officialResources(){
+ return '<section class="general-official-resources" aria-labelledby="official-resources-title"><h2 id="official-resources-title">Official Resources</h2><p>Check original notices, application instructions and examination updates directly with the recruiting authorities.</p><div class="general-official-grid">'+officialExamResources.map(([short,name,url])=>'<a class="general-official-link" href="'+escape(url)+'" rel="noopener noreferrer" aria-label="'+escape(name)+' official website"><strong>'+escape(short)+'</strong><span>'+escape(name)+'</span><span class="general-official-external" aria-hidden="true">↗</span></a>').join('')+'</div></section>';
 }
 export function generalExamHub(){
  const studyCard='<a class="hub-item" href="'+generalStudyRoot+'">'+icon('book')+'<h3>General Studies</h3><p>General Awareness, Reasoning, Quantitative Aptitude, English, Languages, Science, Computer Knowledge and more.</p></a>';
- return `<div class="container hub-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/exams/">Exams</a><span aria-current="page">General competitive exams</span></nav><header class="hub-intro"><p class="eyebrow">BioSins / General competitive exams</p><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}${generalDashboardPreview()}</div>`;
+ return `<div class="container hub-page"><header class="hub-intro"><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}${generalDashboardPreview()}${officialResources()}</div>`;
 }

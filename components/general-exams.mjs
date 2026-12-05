@@ -278,7 +278,7 @@ const focusView=items=>focusNotice+examRows(items);
 // One route per major recruitment family; the same dated records are reused below.
 export const recruitmentGroups=[
  {slug:'central/ssc',emblem:'ssc',title:'SSC',description:'Staff Selection Commission examinations.',matches:e=>e.route==='central/ssc'},
- {slug:'state',emblem:'state',title:'State Recruitment',description:'Karnataka first; expand to other states as content is developed.',matches:e=>e.route==='state/karnataka'},
+ {slug:'state',emblem:'state',title:'State Recruitment',description:'State PSC, Group B/C, FDA, SDA, VAO and other state-level examinations.',matches:e=>e.route==='state/karnataka'},
  {slug:'central/banking',emblem:'banking',title:'Banking & Insurance',description:'IBPS, SBI, RBI, NABARD and public-sector insurance recruitment.',matches:e=>e.route==='central/banking'||e.route==='central/insurance'},
  {slug:'central/railways',emblem:'railways',title:'Railways',description:'Railway Recruitment Board and RPF examinations.',matches:e=>e.route==='central/railways'},
  {slug:'central/upsc',emblem:'central',title:'UPSC — Prelims',description:'Civil Services Preliminary Examination: General Studies and CSAT only.',matches:e=>/^UPSC Civil Services /.test(e.title)},
@@ -351,7 +351,7 @@ const preparationCards=()=>grid(preparationModes.map(t=>card(t.title,t.descripti
 export function makeGeneralExamPages(){
  const pages=[];
  const stateRoot=path('state'),ka=path('state','karnataka'),fda=path('state','karnataka','fda-sda'),p2=fda+'paper-2/',kn=p2+'kannada/';
- pages.push(page(path('recruitment'),'Recruitment Examinations','Find employment pathways by recruiting authority, region or sector.',[...base,['Recruitment Examinations']],focusNotice+section('Choose your recruitment group',recruitmentGroupCards())));
+ pages.push({...page(path('recruitment'),'Recruitment Examinations','Explore examinations by recruiting authority and sector.',[...base,['Recruitment Examinations']],recruitmentGroupCards()),bodyClass:'general-exams-page recruitment-hub-page'});
  pages.push(page(path('eligibility'),'Eligibility & Professional Examinations','Browse qualification, licensing and proficiency pathways.',[...base,['Eligibility & Professional Examinations']],purposeDirectory('eligibility')));
  const practiceRoot=path('practice');
  const practiceCrumbs=[...base,['Test your preparation',practiceRoot]];

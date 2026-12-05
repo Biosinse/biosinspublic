@@ -28,11 +28,21 @@ export function icon(name='arrow', cls='') {
   return `<svg class="icon ${cls}" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]||paths.arrow}</svg>`;
 }
 export function logo(){return `<a class="brand" href="/" aria-label="BioSins home"><svg width="29" height="37" viewBox="0 0 29 37" fill="none" aria-hidden="true"><path d="M7 2c0 11 15 22 15 33M22 2C22 13 7 24 7 35" stroke="currentColor" stroke-width="2.3"/><path d="M8 6h13M11 12h7M11 25h7M8 31h13" stroke="currentColor" stroke-width="1.5"/><circle cx="14.5" cy="18.5" r="2" fill="currentColor"/></svg><span>Bio<span class="brand-light">Sins</span><i></i></span></a>`;}
-export function breadcrumbs(items){return `<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a>${items.map(([text,url])=>`<span aria-hidden="true">/</span>${url?`<a href="${url}">${escape(text)}</a>`:`<span aria-current="page">${escape(text)}</span>`}`).join('')}</nav>`;}
+export function breadcrumbs(items=[]){
+ const trail=items.filter(([label],i)=>label&&label!==items[i-1]?.[0]);
+ if(trail.length<=1)return '';
+ if(trail.length===2&&trail[0][1])return '<nav class="breadcrumbs breadcrumb-back" aria-label="Parent page"><a href="'+escape(trail[0][1])+'"><span aria-hidden="true">←</span> '+escape(trail[0][0])+'</a></nav>';
+ return '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a>'+trail.map(([label,url],i)=>'<span aria-hidden="true">›</span>'+(url&&i!==trail.length-1?'<a href="'+escape(url)+'">'+escape(label)+'</a>':'<span aria-current="page">'+escape(label)+'</span>')).join('')+'</nav>';
+}
 export function button(label,href,kind='primary',extra=''){return `<a class="button button-${kind}" href="${href}" ${extra}>${label}${icon('arrow')}</a>`;}
 export function tag(text,kind=''){return `<span class="tag ${kind}">${escape(text)}</span>`;}
 export function preparationBanner(href='/library/',label='Explore available topics'){return `<section class="preparation-banner" aria-label="Something's cooking"><span class="editorial-preparation-art" aria-hidden="true">${objectScene('study')}</span><div><h2>Something’s cooking!</h2><p>We’re preparing this page carefully.<br>Stay tuned!</p>${button(escape(label),escape(href),'outline')}</div></section>`;}
-export function pageIntro({eyebrow,title,description,crumbs=[],extra=''}){return `${breadcrumbs(crumbs)}<header class="page-intro"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1><p class="lede">${description}</p>${extra}</header>`;}
+export function pageIntro({eyebrow,title,description,crumbs=[],extra=''}){
+ const plain=value=>String(value||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ const label=plain(eyebrow),heading=plain(title);
+ const redundant=/^biosins(?:\s|$)/i.test(label)||Boolean(label&&heading.includes(label))||(crumbs.length>1&&String(eyebrow||'').includes('/'));
+ return `${breadcrumbs(crumbs)}<header class="page-intro">${eyebrow&&!redundant?'<p class="eyebrow">'+eyebrow+'</p>':''}<h1>${title}</h1>${description?'<p class="lede">'+description+'</p>':''}${extra}</header>`;
+}
 export function articleCard(item,featured=false){return `<a class="article-card ${featured?'featured':''}" href="${item.url}"><div class="card-art art-${item.mode}">${icon(item.mode==='academics'?'cell':item.mode==='exams'?'flask':'compass')}<span>${item.type}</span></div><div class="article-card-body"><p class="eyebrow">${item.scopeLabel}</p><h3>${escape(item.title)}</h3><p>${escape(item.subtitle)}</p></div></a>`;}
 export function shell({title,description,content,pillar='',bodyClass='',path='/',origin='',indexable=true,styles=[],scripts=[],colorScheme='light'}){
 const nav=[['Biology & Life Sciences','/biology/','biology'],['General Competitive Exams','/exams/general/','general']];

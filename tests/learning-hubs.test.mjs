@@ -69,7 +69,7 @@ test('shared navigation represents both learning worlds, not only biology',()=>{
  }
 });
 
-test('purpose and practice views reuse real routes and distinguish available content from planned papers',()=>{const pages=makePages();const get=slug=>pages.find(p=>p.path===generalHubPath+slug+'/').content;assert.match(get('state/karnataka'),/KEA FDA &amp; SDA 2026/);assert.match(get('central/ssc/chsl'),/SSC CHSL 2026/);assert.match(get('recruitment'),/Choose your recruitment group/);assert.doesNotMatch(get('recruitment'),/class="directory-card ge-focus-card"/);assert.doesNotMatch(get('recruitment'),/Preparation focus|Explore category|Check reported schedule/);assert.match(get('central/ssc/chsl'),/ge-schedule-source/);assert.doesNotMatch(get('recruitment'),/SSC CGL 2027|NDA &amp; NA II|Police Bharti/);assert.match(get('practice/previous-year-papers'),/preparation-banner/);assert.match(get('practice/mock-tests'),/href="\/exams\/english-practice\/"/);assert.match(get('practice/topic-practice'),/paper-2\/kannada\//);});
+test('purpose and practice views reuse real routes and distinguish available content from planned papers',()=>{const pages=makePages();const get=slug=>pages.find(p=>p.path===generalHubPath+slug+'/').content;assert.match(get('state/karnataka'),/KEA FDA &amp; SDA 2026/);assert.match(get('central/ssc/chsl'),/SSC CHSL 2026/);assert.doesNotMatch(get('recruitment'),/Choose your recruitment group|Exam dates can change/);assert.doesNotMatch(get('recruitment'),/class="directory-card ge-focus-card"/);assert.doesNotMatch(get('recruitment'),/Preparation focus|Explore category|Check reported schedule/);assert.match(get('central/ssc/chsl'),/ge-schedule-source/);assert.doesNotMatch(get('recruitment'),/SSC CGL 2027|NDA &amp; NA II|Police Bharti/);assert.match(get('practice/previous-year-papers'),/preparation-banner/);assert.match(get('practice/mock-tests'),/href="\/exams\/english-practice\/"/);assert.match(get('practice/topic-practice'),/paper-2\/kannada\//);});
 
 test('ongoing applications are separate from the two primary pathways, with official sources and registration deadlines',()=>{
  const page=makePages().find(p=>p.path===generalDashboardRoutes.notifications);
@@ -83,14 +83,14 @@ test('ongoing applications are separate from the two primary pathways, with offi
 
 test('general dashboard has consolidated notifications, calendar, finder and career explorer without personal workspace',()=>{
  const html=generalExamHub();
- for(const marker of ['data-dashboard-preview="notifications"','data-dashboard-preview="calendar"','data-preview-limit="5"','data-preview-limit="3"'])assert.ok(html.includes(marker),marker);
+ for(const marker of ['data-dashboard-preview="notifications"','data-dashboard-preview="calendar"','data-preview-limit="5"'])assert.ok(html.includes(marker),marker);
  assert.doesNotMatch(html,/data-notice-filter|data-calendar-filter|data-qualification-filter|data-agency-filter|class="general-career"/);
  const pages=makePages();
  for(const [key,marker] of [['notifications','data-notice-filter'],['calendar','data-calendar-filter'],['finder','data-qualification-filter'],['careers','career-explorer-title']]){
   const route=generalDashboardRoutes[key];assert.ok(html.includes('href="'+route+'"'),route);
   const destination=pages.find(p=>p.path===route);assert.ok(destination,route);assert.ok(destination.content.includes(marker),marker);
  }
- for(const [kind,limit] of [['notifications',5],['calendar',3]]){
+ for(const [kind,limit] of [['notifications',5],['calendar',5]]){
   const panel=html.match(new RegExp('data-dashboard-preview="'+kind+'"[\\s\\S]*?<\\/section>'))[0];
   const visible=[...panel.matchAll(/<li data-preview-row[^>]*>/g)].filter(m=>!m[0].includes(' hidden'));
   assert.ok(visible.length<=limit);
@@ -99,4 +99,13 @@ test('general dashboard has consolidated notifications, calendar, finder and car
  const page=makePages().find(p=>p.path==='/saved/');
  assert.equal(page.title,'My Preparation');assert.match(page.content,/data-exam-selector/);assert.match(page.content,/data-prep-planner/);
  assert.ok(page.scripts.includes('/js/exam-selection.js'));assert.ok(page.scripts.includes('/js/preparation-planner.js'));
+});
+
+test('top-level general hub uses a clean heading, five-row previews and six authority links',()=>{
+ const html=generalExamHub();assert.doesNotMatch(html,/class="breadcrumbs"|BioSins \/ General competitive exams/);
+ assert.equal((html.match(/data-preview-limit="5"/g)||[]).length,2);
+ assert.equal((html.match(/class="general-official-link"/g)||[]).length,6);
+ for(const domain of ['ssc.gov.in','cetonline.karnataka.gov.in','kpsc.karnataka.gov.in','www.ibps.in','rrb.indianrailways.gov.in','www.upsc.gov.in'])assert.ok(html.includes('https://'+domain+'/'),domain);
+ const p=makePages().find(p=>p.path===generalHubPath+'recruitment/');assert.match(p.content,/class="breadcrumbs breadcrumb-back"/);assert.doesNotMatch(p.content,/BioSins \/ General exam preparation|Choose your recruitment group|Exam dates can change/);
+ const output=shell(p);assert.equal((output.match(/class="studio-recruitment-group-artwork"/g)||[]).length,6);
 });

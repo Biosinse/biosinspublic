@@ -42,7 +42,7 @@ for(const dash of document.querySelectorAll('[data-workspace-dashboard]')){
 }
 
 if(main){
- const grids=[...main.querySelectorAll('.directory-grid')].filter(g=>g.querySelectorAll(':scope > a.directory-card').length>=3);
+ const grids=[...main.querySelectorAll('.directory-grid')].filter(g=>g.querySelectorAll(':scope > a.directory-card').length>=7);
  if(grids.length){const control=node('div');control.className='directory-view-control';control.setAttribute('aria-label','Directory view');let view='cards';try{view=localStorage.getItem('biosins.directory-view')==='list'?'list':'cards';}catch{}const buttons=['cards','list'].map(v=>{const b=node('button',v==='cards'?'Card view':'List view');b.type='button';b.onclick=()=>{view=v;try{localStorage.setItem('biosins.directory-view',v);}catch{}apply();};control.append(b);return b;});function apply(){for(const g of grids)g.dataset.view=view;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(view===['cards','list'][i])));}grids[0].before(control);apply();}
  for(const figure of main.querySelectorAll('.hy-science-figure,.ka-numbered-figure,.paper-question-art,.note-content figure,.ge-lesson figure')){
  const img=figure.querySelector('img');if(!img||!img.getAttribute('src'))continue;

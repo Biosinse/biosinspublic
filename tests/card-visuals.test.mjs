@@ -103,3 +103,8 @@ test('previous-year paper entry cards reuse the approved folder at every examina
  const link='<a class="button" href="/exams/csir-net/life-sciences/previous-year-papers/">Archive</a>';
  assert.equal(decorateCards(link),link);
 });
+
+test('six recruitment cards have individually prepared studio artwork with distinct destinations',()=>{
+ const routes=[["/exams/general/central/ssc/","ssc"],["/exams/general/state/","state"],["/exams/general/central/banking/","banking-insurance"],["/exams/general/central/railways/","railways"],["/exams/general/central/upsc/","upsc-prelims"],["/exams/general/central/government-organisations/","central-recruitment"]];
+ for(const [href,kind] of routes){const out=decorateCards('<a class="directory-card ge-category-card" href="'+href+'"><h3>Recruitment</h3></a>');assert.ok(out.includes('data-category-studio="recruitment-'+kind+'"'));assert.ok(out.includes('src="/assets/biosins-recruitment-'+kind+'.webp"'));assert.ok(out.includes('href="'+href+'"'));}
+});
