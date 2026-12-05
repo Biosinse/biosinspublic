@@ -1,0 +1,35 @@
+name: Verify artwork 08 in R2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/biosins-postgraduate-entrance.webp'
+      - '.github/workflows/r2-artwork-08.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'boto3>=1.36,<2'
+      - name: Transfer and verify original approved image
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          echo 'f153da2494fe184cd99d9b55337b4c63c316c474ea4803bc282c6717821f30ff  assets/biosins-postgraduate-entrance.webp' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/biosins-postgraduate-entrance.webp --workers 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: artwork-08-r2-verified-manifest
+          path: r2-migration-manifest.json

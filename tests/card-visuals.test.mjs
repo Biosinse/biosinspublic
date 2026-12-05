@@ -26,7 +26,7 @@ test('visual roles reflect navigation depth without repeating icon artwork',()=>
 });
 
 test('category studio selects a dedicated full scene without altering the destination',()=>{
- const items=[['/academics/','academics','biosins-academics-brain.png'],['/exams/category/ug/','ug','biosins-undergraduate-entrance.png'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','biosins-research-phd.webp'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
+ const items=[['/academics/','academics','biosins-academics-brain.png'],['/exams/category/ug/','ug','biosins-undergraduate-entrance.png'],['/exams/category/pg/','pg','biosins-postgraduate-entrance.webp'],['/exams/category/research/','research','biosins-research-phd.webp'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
  for(const [href,kind,marker] of items){const out=decorateCards('<a class="hub-item biology-pathway-card" href="'+href+'"><h3>Example</h3></a>');assert.ok(out.includes('href="'+href+'"'));assert.ok(out.includes('data-category-studio="'+kind+'"'));assert.ok(out.includes(marker));assert.equal(decorateCards(out),out);}
 });
 
@@ -70,4 +70,11 @@ test('Research & PhD uses the approved stand-free cutout with native title, desc
  assert.ok(out.includes('<img class="studio-research-artwork" src="https://media.biosins.com/media/v1/4128225c42d10de56848c9900e0840c917d92be5b0a9a489515c0cfae014394d/assets/biosins-research-phd.webp" alt="" width="1241" height="791" decoding="async">'));
  assert.doesNotMatch(out,/scope-metal/);
  assert.equal(decorateCards(out),out);
+});
+
+ test('Postgraduate Entrance preserves native card text and approved architectural artwork',()=>{
+ const body='<span class="eyebrow">Entrance exams</span><h3>Postgraduate Entrance</h3><p>Prepare for postgraduate entrance exams.</p>';
+ const out=decorateCards('<a class="directory-card" href="/exams/category/pg/">'+body+'</a>');
+ assert.ok(out.includes(body));assert.ok(out.includes('href="/exams/category/pg/"'));assert.ok(out.includes('data-category-studio="pg"'));
+ assert.ok(out.includes('<img class="studio-pg-artwork" src="/assets/biosins-postgraduate-entrance.webp" alt="" width="1224" height="940" decoding="async">'));assert.doesNotMatch(out,/scene-pg-metal/);assert.equal(decorateCards(out),out);
 });
