@@ -57,11 +57,11 @@ export const earthStories=[
         "Picture a ship crossing an otherwise unremarkable stretch of ocean. A magnetometer towed behind it detects a sequence of subtle changes in magnetic intensity. On a map, those changes form parallel bands. On opposite sides of a submarine ridge, the order of the bands is often remarkably similar. Why should the ocean floor contain a mirror image of its own history?"
       ],
       [
-        "Mountains hidden under the sea",
+        "",
         "The mid-ocean ridge system is a vast network of volcanic and tectonic boundaries. At many ridges, two plates separate. As mantle material rises, declining pressure permits partial melting; some magma reaches the surface or cools within the crust. The process continually makes new oceanic crust. The plates carry this newly formed material away from the ridge."
       ],
       [
-        "A compass locked inside a rock",
+        "",
         "As basalt cools, magnetic minerals such as magnetite can acquire remanent magnetization related to the direction of the surrounding geomagnetic field. Once the relevant magnetic grains cool below their blocking temperatures, some of that orientation survives. A piece of rock is therefore capable of recording information about a field that no longer exists in the same form."
       ],
       [
@@ -72,11 +72,11 @@ export const earthStories=[
         "photo": 17
       },
       [
-        "How the stripes appear",
+        "",
         "When new crust forms during one polarity interval, it moves outward on both sides of the spreading centre. When polarity changes, the newer rock acquires a different remanent direction. The measured anomaly is a combination of the magnetic field from the rocks and the present field. The width of a stripe depends on the duration of the polarity interval and the rate at which the crust moves away. The bands are not literally coloured stripes visible on the seabed."
       ],
       [
-        "The prediction that mattered",
+        "",
         "In 1963 Frederick Vine and Drummond Matthews published an explanation tying marine magnetic anomalies to spreading and magnetic reversals; Lawrence Morley independently developed the same idea. Rather than treating alternating anomalies as unexplained local variations, the proposal predicted matching sequences of polarity intervals on both sides of a ridge. Dated terrestrial lava sequences provided an independent timeline for comparison."
       ],
       [
@@ -84,10 +84,13 @@ export const earthStories=[
         "If a band of known age lies 60 kilometres from a ridge and is three million years old, the average half-spreading rate is 20 millimetres per year. Real reconstructions are more complicated: spreading can be asymmetric, ridge axes can jump, and faulting may offset bands. During long intervals of constant polarity, the record supplies fewer magnetic time markers. Researchers use geological samples and complementary observations to constrain the reconstruction."
       ],
       [
-        "What happens to old ocean floor?",
+        "",
         "Many oceanic plates eventually descend into the mantle at subduction zones, so the seafloor preserves a shorter and more incomplete history than some continental rocks. Earth is not simply expanding as new crust forms. The creation and recycling of oceanic lithosphere belong to the same system of moving plates. A map of the age of the seabed is thus a map of geological processes in time, not just a map of rock types."
-      ]
+      ],
+      ["","The magnetic record is useful because it can be tested against observations made far from the ocean. Imagine two ships surveying opposite sides of a ridge. If the crust formed at the ridge and moved away, both surveys should encounter roughly the same sequence of magnetic intervals, although the distances between them may differ. A match with independently dated volcanic rocks makes this explanation much stronger than a resemblance between two maps alone."],
+      ["","The record also has gaps. Where a plate has descended into the mantle, much of its original magnetic history is no longer accessible. Scientists must then work backwards from surviving crust and geological evidence on land."]
     ],
+    "openQuestions": ["How do changes in the flow of liquid iron in Earth's outer core lead to a reversal, and why are the intervals between reversals so irregular?","How much of the geometry of vanished ocean basins can be recovered from the fragments of crust and geological evidence that remain?"],
     "editorialContext": {
       "heading": "When a pattern becomes a testable theory",
       "paragraphs": [
@@ -234,11 +237,11 @@ export const earthStories=[
         "A piece of transparent ice seems unremarkable until you notice the bubbles. Some of those pockets contain air enclosed when snow was gradually transformed into solid ice. Scientists can recover and analyse this old air, measuring gases from a time when no laboratory instruments existed. But how can they tell when the bubbles formed?"
       ],
       [
-        "How snow becomes an archive",
+        "",
         "Where snow accumulates and persists, successive deposits build up above previous ones. Under compression, snow grains rearrange and recrystallize into porous firn. Near the surface, air moves between the connected pores. At sufficient depth, the pore network closes and isolates small volumes of gas. The trapping process is not instantaneous or identical at every site."
       ],
       [
-        "One sample, two ages",
+        "",
         "A layer of snow can be older than the air ultimately trapped inside it, because the pore spaces remain connected to the atmosphere for a time. Ice-core researchers estimate separate chronologies for the frozen water and the gas. Accounting for this age difference is essential when comparing changes in past temperature indicators with changes in atmospheric composition."
       ],
       {
@@ -249,11 +252,11 @@ export const earthStories=[
         "Researchers extract gases from carefully prepared ice samples in controlled laboratory systems. Concentrations of carbon dioxide and methane, among other gases, can reveal aspects of the ancient atmosphere. Contamination, extraction effects and interactions between ice impurities and gases must be evaluated. A measurement represents the air enclosed over a span of time rather than a perfect snapshot of a single day."
       ],
       [
-        "Water molecules are a second record",
+        "",
         "The water in the ice contains varying proportions of stable isotopes. Ratios involving oxygen-18 or deuterium respond to the processes of evaporation, condensation and transport. With appropriate calibration and context these are useful indicators of past temperatures. They are not direct thermometer readings; moisture sources, atmospheric circulation and accumulation influence the relationship."
       ],
       [
-        "Eight cycles under Antarctica",
+        "",
         "A landmark 2004 paper by the European Project for Ice Coring in Antarctica described a Dome C core spanning about 740,000 years. Its record revealed repeated alternation between glacial and interglacial conditions. Earlier cycles differed in the duration and warmth of interglacials. The discovery extended a valuable record of the climate system without claiming that every site on Earth had exactly the same temperature history."
       ],
       [
@@ -261,10 +264,13 @@ export const earthStories=[
         "Ice also contains particles and dissolved substances. Dust concentrations can reflect changes in atmospheric transport, aridity and source regions. Volcanic sulfate or ash layers can provide evidence of eruptions and, where securely identified, time markers for comparing records. Researchers combine these clues rather than interpreting any one signal as a complete account."
       ],
       [
-        "A record with a resolution limit",
+        "",
         "Snowfall rates vary across Antarctica and Greenland. As ice flows, older layers may become compressed and deformed; melting or mixing can damage a record. Gas diffusion before the pores close smooths short-lived variations. A long core is therefore not automatically a high-resolution record of every year. The value lies in combining independently understood physical and chemical indicators to reconstruct environmental history."
-      ]
+      ],
+      ["","The distinction between gas age and ice age matters when scientists try to establish which environmental changes happened first. Suppose a change in the oxygen isotope record occurs at one depth and a rise in carbon dioxide occurs at another. Comparing those depths directly could give a misleading sequence of events. Researchers must first estimate when the snow fell and when the air was sealed inside it."],
+      ["","Even the air itself represents a range of ages. Before the pores close, molecules move through the firn, mixing air from different times. This means that a brief change in atmospheric composition may leave a weaker signal than a sustained change. The physical process that preserves the evidence also limits what we can learn from it."]
     ],
+    "openQuestions": ["How can researchers recover reliable climate histories from very old ice whose layers have been folded or disturbed?","How can differences between regional temperature records and global atmospheric gas records help constrain the feedbacks that governed ancient climate transitions?"],
     "editorialContext": {
       "heading": "How an ice-core discovery changed the timescale",
       "paragraphs": [
@@ -440,7 +446,7 @@ earthStories.push({
       "A jellyfish drifts through seawater, its transparent bell almost invisible. For many animals, becoming an adult is a one-way journey. But this miniature hydrozoan has another route available: instead of proceeding towards the usual end of its medusa stage, it can undergo a remarkable transformation into a stage that normally precedes it. The animal is Turritopsis dohrnii, often called the immortal jellyfish. Its nickname is more dramatic than the scientific conclusion."
     ],
     [
-      "Two bodies, one life cycle",
+      "",
       "A hydrozoan such as Turritopsis has both a bottom-associated polyp stage and a free-swimming medusa stage. In the usual cycle, sexual reproduction by medusae produces embryos that develop into planula larvae. A larva settles, forming a polyp. Polyps can multiply asexually into colonies, from which medusae bud. This is not the life history of every jellyfish: cnidarian groups differ in how the stages are organised. The unusual ability in Turritopsis is to re-enter an earlier developmental stage rather than simply produce a new individual through eggs."
     ],
     {
@@ -448,7 +454,7 @@ earthStories.push({
       "small": true
     },
     [
-      "When development runs in reverse",
+      "",
       "Experiments and observations show that a medusa can respond to unfavourable conditions, damage or ageing by losing its familiar swimming form. Its tissues reorganise into an intermediate cyst-like mass, from which creeping stolons and polyps can emerge. These polyps can eventually produce medusae again. The transformation is much more profound than wound healing because the animal changes its overall life-cycle form, not merely one injured part."
     ],
     [
@@ -456,19 +462,22 @@ earthStories.push({
       "During ordinary development, cells acquire particular identities. Reversing the life cycle requires substantial changes in tissue organisation and gene activity. One mechanism implicated in Turritopsis is transdifferentiation, in which differentiated cells acquire a different identity. Changes in gene expression, extracellular matrix and developmental regulation may also contribute. Observing a new polyp does not show that every cell from the old medusa survives or returns to a pluripotent state. Determining which cells contribute to each new tissue requires additional lineage evidence."
     ],
     [
-      "Reading a genome is not the same as explaining a transformation",
+      "",
       "Researchers have compared the genome of T. dohrnii with that of Turritopsis rubra and examined gene activity during reversal. Studies published in 2021 and 2022 identify candidate molecular pathways associated with cellular reprogramming, maintenance of DNA and regulation of cell state. Such work can narrow down the list of processes worth testing. But differences between species and correlations with developmental stages do not establish that a particular gene alone causes rejuvenation. Carefully controlled experiments would be needed to test individual mechanisms."
     ],
     [
-      "Can it really live forever?",
+      "",
       "The species can repeat the reversal process under suitable conditions. That does not make any individual immune to death. Predators, infection, environmental stress and failed transformations remain possible. Moreover, tracing a single biological individual becomes conceptually difficult when a medusa reorganises into a colonial polyp system that produces new medusae. Laboratory demonstrations of repeated reversal are not observations of a single animal living indefinitely in nature."
     ],
     [
       "Why this small animal matters",
       "Most familiar experiments on ageing examine gradual changes in an adult organism or the repair of individual tissues. Turritopsis instead allows researchers to compare two different developmental directions within one life cycle. It raises a question at the boundary of developmental biology and ageing research: which aspects of mature cellular identity are stable, and under what circumstances can the organism change them? Understanding that flexibility is valuable even if human rejuvenation is a vastly different biological challenge."
-    ]
-  ],
-  "editorialContext": {
+    ],
+      ["","To understand the difficulty of this transformation, consider the difference between the two body forms. A medusa has a bell adapted for swimming, while a polyp is attached to a surface and feeds in a different orientation. Reversal therefore requires more than replacing worn-out cells. Existing tissues must be reorganised into a body with a different arrangement and function."],
+      ["","A useful experiment would follow labelled cells through the cyst stage and into the new polyp. If a marked cell contributes to a tissue different from its original one, that would provide evidence about changes in cell identity. Gene-expression measurements alone cannot tell us the ancestry of each cell. Combining these approaches could help explain how the new body is assembled."]
+    ],
+  "openQuestions": ["Which individual medusa cell populations survive reversal, and which give rise to each tissue of the new polyp?","Does repeated reversal remove all forms of accumulated cellular damage, or do some changes persist through successive cycles?"],
+    "editorialContext": {
     "heading": "From the cyst stage to a testable research question",
     "paragraphs": [
       "The 2019 transcriptome study and the 2021 expression-profiling study examined molecular activity across stages of reversal. The 2021 work highlighted the intermediate cyst as a distinctive state, with expression patterns that suggest processes worth investigating rather than proving a single molecular switch.",
