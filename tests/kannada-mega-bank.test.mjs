@@ -36,7 +36,7 @@ test('all published Kannada banks have a separate, populated English column',()=
   }
   count+=rows.length;
  }
- assert.equal(count,953);
+ assert.equal(count,1003);
 });
 
 test('batch 02 preserves 24 lesson pairs and adds 100 historical word forms',()=>{
