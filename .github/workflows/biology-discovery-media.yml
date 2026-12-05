@@ -2,6 +2,7 @@ name: Stage licensed Biology discovery images in R2
 on:
   push:
     branches: ['feature/biology-curiosity-media']
+    paths: ['.github/workflows/biology-discovery-media.yml']
 permissions:
   contents: read
 jobs:
@@ -20,10 +21,12 @@ jobs:
           import hashlib, pathlib, urllib.parse, urllib.request, time
           from PIL import Image
           files = {
-              'hydrothermal-vent.jpg': 'Expl2366_-_Flickr_-_NOAA_Photo_Library.jpg',
-              'tardigrade.jpg': 'Tardigrade_(unknown_species).jpg',
-              'hela-fluorescence.jpg': 'HeLa-II.jpg',
-              'glowing-fungi.jpg': 'Mycena_chlorophos.jpg',
+              'black-smoker.jpg': 'BlackSmoker.jpg',
+              'waterbear.jpg': 'Waterbear.jpg',
+              'tardigrade-tun.png': 'SEM_image_of_Milnesium_tardigradum_in_tun_state_-_journal.pone.0045682.g001-3.png',
+              'mitotic-spindle.jpg': '0300_Flourescence_Stained.jpg',
+              'jack-o-lantern-day.jpg': 'Omphalotus_olearius_from_Lausanne,_Switzerland.jpg',
+              'jack-o-lantern-night.png': 'Bioluminescence_of_Omphalotus_olearius_from_Lausanne,_Switzerland.png',
           }
           out = pathlib.Path('assets/biology-discovery')
           out.mkdir(parents=True, exist_ok=True)
@@ -42,7 +45,7 @@ jobs:
               dest = out/name
               dest.write_bytes(raw)
               with Image.open(dest) as im:
-                  assert im.format == 'JPEG'
+                  assert im.format in ('JPEG','PNG')
                   print(name, im.size, len(raw), hashlib.sha256(raw).hexdigest())
                   im.verify()
           PY
@@ -54,7 +57,7 @@ jobs:
           R2_PUBLIC_ORIGIN: https://media.biosins.com
           AWS_EC2_METADATA_DISABLED: 'true'
         run: |
-          python scripts/r2-migrate.py --path assets/biology-discovery/hydrothermal-vent.jpg --path assets/biology-discovery/tardigrade.jpg --path assets/biology-discovery/hela-fluorescence.jpg --path assets/biology-discovery/glowing-fungi.jpg --workers 2 --manifest discovery-media.json
+          python scripts/r2-migrate.py --path assets/biology-discovery/black-smoker.jpg --path assets/biology-discovery/waterbear.jpg --path assets/biology-discovery/tardigrade-tun.png --path assets/biology-discovery/mitotic-spindle.jpg --path assets/biology-discovery/jack-o-lantern-day.jpg --path assets/biology-discovery/jack-o-lantern-night.png --workers 2 --manifest discovery-media.json
           cat discovery-media.json
       - uses: actions/upload-artifact@v4
         with:
