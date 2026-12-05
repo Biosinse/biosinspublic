@@ -1,0 +1,38 @@
+// Contributor drafts stay in this browser. This module never uploads or submits content.
+export const draftKey=kind=>'biosins.explore.draft.v1.'+(kind==='article'?'article':'idea');
+export const fields=['title','body','credit','references'];
+export function normalizeDraft(value){
+ const draft={};
+ for(const field of fields)draft[field]=typeof value?.[field]==='string'?value[field]:'';
+ return draft;
+}
+export function draftText(value){
+ const d=normalizeDraft(value);
+ return [d.title,d.body,d.credit?'Preferred public credit: '+d.credit:'',d.references?'References / image credits:\n'+d.references:''].filter(Boolean).join('\n\n');
+}
+export function readDraft(storage,kind){
+ const raw=storage.getItem(draftKey(kind));
+ return raw===null?null:normalizeDraft(JSON.parse(raw));
+}
+export function writeDraft(storage,kind,value){storage.setItem(draftKey(kind),JSON.stringify(normalizeDraft(value)));}
+export function removeDraft(storage,kind){storage.removeItem(draftKey(kind));}
+export function initContributor(root){
+ const kind=root.dataset.exploreDraft,inputs=Object.fromEntries(fields.map(f=>[f,root.querySelector('[data-draft-field="'+f+'"]')]));
+ if(fields.some(f=>!inputs[f]))return;
+ const status=root.querySelector('[data-draft-status]'),count=root.querySelector('[data-draft-count]');
+ const get=()=>normalizeDraft(Object.fromEntries(fields.map(f=>[f,inputs[f].value])));
+ const fill=d=>{for(const f of fields)inputs[f].value=d[f];refresh();};
+ const tell=message=>{status.textContent=message;};
+ const refresh=()=>{const text=inputs.body.value.trim();count.textContent=(text?text.split(/\s+/u).length:0)+' words (approx.)';};
+ let snapshot=JSON.stringify(get());
+ const dirty=()=>JSON.stringify(get())!==snapshot;
+ try{const saved=readDraft(window.localStorage,kind);if(saved){fill(saved);snapshot=JSON.stringify(get());tell('Saved draft restored from this browser.');}}catch{tell('Browser storage is unavailable or the saved draft could not be read. Export a copy to keep your work.');}
+ root.addEventListener('input',()=>{refresh();tell(dirty()?'Unsaved changes. Save a draft or export a copy.':'No unsaved changes.');});
+ root.querySelector('[data-draft-save]').addEventListener('click',()=>{try{writeDraft(window.localStorage,kind,get());snapshot=JSON.stringify(get());tell('Draft saved in this browser only. Nothing was submitted.');}catch{tell('Draft could not be saved. Export a copy to keep your work.');}});
+ root.querySelector('[data-draft-copy]').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(draftText(get()));tell('Draft copied. Paste it into your email or document.');}catch{tell('Clipboard unavailable. Select the text manually or export your draft.');}});
+ root.querySelector('[data-draft-export]').addEventListener('click',()=>{let url;try{url=URL.createObjectURL(new Blob([draftText(get())],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='biosins-explore-'+kind+'.txt';document.body.append(a);a.click();a.remove();tell('Draft export requested.');}catch{tell('Export unavailable. Copy your draft instead.');}finally{if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}});
+ root.querySelector('[data-draft-clear]').addEventListener('click',()=>{if(!window.confirm('Delete the saved draft and clear this editor? Export a copy first if needed.'))return;try{removeDraft(window.localStorage,kind);fill(normalizeDraft({}));snapshot=JSON.stringify(get());tell('Draft cleared from this browser.');}catch{tell('Saved draft could not be deleted. Your editor has not been cleared.');}});
+ window.addEventListener('beforeunload',event=>{if(dirty()){event.preventDefault();event.returnValue='';}});
+ refresh();root.hidden=false;
+}
+if(typeof document!=='undefined')for(const root of document.querySelectorAll('[data-explore-draft]'))initContributor(root);
