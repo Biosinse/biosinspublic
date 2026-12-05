@@ -76,3 +76,9 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-draft button{cursor:pointer}
 @media(max-width:480px){.ep-draft .ep-actions>*{flex:1 1 100%}}
 @media print{.ep-draft{display:none!important}}
+
+.ep-draft-review{border-top:1px solid var(--ep-rule);padding:16px 0;margin:16px 0}
+.ep-draft-review summary{cursor:pointer;color:var(--ep-ink);font-weight:650}
+.ep-draft-review summary:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
+.ep-draft-review p{font-size:14px;margin:12px 0}
+.ep-draft-preview{white-space:pre-wrap;overflow-wrap:anywhere;max-height:32rem;overflow:auto;border:1px solid var(--ep-rule);border-radius:8px;padding:16px;line-height:1.7;user-select:text}
