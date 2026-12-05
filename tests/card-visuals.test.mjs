@@ -26,7 +26,7 @@ test('visual roles reflect navigation depth without repeating icon artwork',()=>
 });
 
 test('category studio selects a dedicated full scene without altering the destination',()=>{
- const items=[['/academics/','academics','biosins-academics-brain.png'],['/exams/category/ug/','ug','biosins-undergraduate-entrance.png'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','scope-metal'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
+ const items=[['/academics/','academics','biosins-academics-brain.png'],['/exams/category/ug/','ug','biosins-undergraduate-entrance.png'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','biosins-research-phd.webp'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
  for(const [href,kind,marker] of items){const out=decorateCards('<a class="hub-item biology-pathway-card" href="'+href+'"><h3>Example</h3></a>');assert.ok(out.includes('href="'+href+'"'));assert.ok(out.includes('data-category-studio="'+kind+'"'));assert.ok(out.includes(marker));assert.equal(decorateCards(out),out);}
 });
 
@@ -59,5 +59,15 @@ test('approved Undergraduate Entrance artwork preserves the complete card and us
  assert.ok(out.includes(body));
  assert.ok(out.includes('<img class="studio-ug-artwork" src="https://media.biosins.com/media/v1/e34e4d59af9750012b955e5a43883a79af3915eccdc36843cdfe92b90af4bd10/assets/biosins-undergraduate-entrance.png" alt="" width="1254" height="1254" decoding="async">'));
  assert.doesNotMatch(out,/scene-ug-metal/);
+ assert.equal(decorateCards(out),out);
+});
+
+test('Research & PhD uses the approved stand-free cutout with native title, description and link',()=>{
+ const body='<span class="eyebrow">Research</span><h3>Research &amp; PhD</h3><p>Explore research entrance and doctoral opportunities.</p>';
+ const out=decorateCards('<a class="directory-card" href="/exams/category/research/">'+body+'</a>');
+ assert.ok(out.includes(body));assert.ok(out.includes('href="/exams/category/research/"'));
+ assert.ok(out.includes('data-category-studio="research"'));
+ assert.ok(out.includes('<img class="studio-research-artwork" src="/assets/biosins-research-phd.webp" alt="" width="1241" height="791" decoding="async">'));
+ assert.doesNotMatch(out,/scope-metal/);
  assert.equal(decorateCards(out),out);
 });
