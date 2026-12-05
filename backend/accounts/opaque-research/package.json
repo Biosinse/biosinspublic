@@ -1,0 +1,11 @@
+{
+  "name": "biosins-opaque-research",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test protocol.test.mjs"
+  },
+  "dependencies": {
+    "@serenity-kit/opaque": "1.1.0"
+  }
+}

@@ -1,0 +1,18 @@
+# OPAQUE feasibility — isolated research, not production
+
+User requirements: ordinary anonymous username/password on every device, no mandatory passkeys, no real names/email/phone, existing D1 learning records, 20-character random recovery key, target zero additional monthly cost.
+
+Candidate: @serenity-kit/opaque 1.1.0, an implementation of RFC 9807 based on opaque-ke. Prior independent audit: https://www.opentech.fund/security-safety-audits/opaque-security-audit/ . Audit is not certification of this version or our integration. Cloudflare opaque-ts README targets draft 07, so do not substitute it as a final RFC implementation.
+
+Run npm install --ignore-scripts && npm test in this directory. All credentials and setup are ephemeral synthetic values. Timings are Node elapsed time, NOT Cloudflare CPU measurements. A matching handshake does not validate the HTTP application. No deployment or live data changes. No production server setup generated or committed. This is a disposable research dependency; before integration review provenance, pin lockfile and transitive dependencies, advisories and release-specific audit coverage.
+
+## Worker feasibility
+The selected library embeds WASM; Cloudflare normally requires separately imported compiled WASM modules. Verify supported packaging in a separate local workerd instance and then a private deployed Worker with synthetic inputs. Do not enable unsafe dynamic evaluation. Use a supported upstream build or reviewed packaging adapter only, without changing cryptographic algorithms. Measure server registration response, login start and login finish independently, including cold starts, rate limiting and D1. Never run client Argon2id inside the Worker. Do not reduce password strengthening for a CPU limit. Test low-memory Android and desktop browsers. If unsupported or over budget, stop and assess alternatives.
+
+## Integration design gates
+- Versioned OPAQUE record storage tied to immutable account ID; preserve existing learning data. Separate server setup secret, durable secure backup, never in source or browser. Pin public key in trusted client. Plan rotation and loss recovery.
+- Fresh, short-lived single-use registration and login ceremonies; atomic consumption, origin/operation/account binding, no raw password or client password-equivalent stored or sent. Server login state is sensitive; protect it, never return it to browser or log it. Only issue a session after successful server finish and matching active account record version. Unknown-account indistinguishable response; rate limit both starts and finishes, registration and recovery; bounded sizes, quotas, bot protection.
+- Client uses explicit full-strength Argon2id memory-constrained preset (64 MiB, 3 iterations, parallelism 4); mobile compatibility and policy review required. No browser credential persistence in localStorage. HTTPS, strict CSP, first-party bundled assets, XSS/supply-chain review. Browser code can still steal passwords if compromised.
+- Recovery uses existing random 20-character key, hashed at rest; bind new registration ceremony to authenticated recovery, atomic replacement/rotation/session revocation; no recovery based on learning history. No silent credential conversion.
+- Session cookies Secure/HttpOnly/SameSite, exact origins, CSRF protection, expiry/revocation; tests for cross-account isolation, concurrent recovery/login, replay, enumeration, malformed inputs, deletion/export and sync. Server setup compromise can enable offline guessing; strong passwords remain important.
+- Real browser and Cloudflare runtime tests and independent security review before public registration. Existing pilot stays closed. This research branch must not deploy.

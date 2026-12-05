@@ -1,0 +1,23 @@
+name: OPAQUE isolated research
+on:
+  push:
+    branches: [research/opaque-auth-pilot]
+    paths:
+      - 'backend/accounts/opaque-research/**'
+      - '.github/workflows/opaque-research.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic-protocol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: backend/accounts/opaque-research
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
