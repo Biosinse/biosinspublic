@@ -542,6 +542,10 @@ export const curiosityStories=[
       [
         "NASA — NIRISS emission spectra",
         "https://science.nasa.gov/asset/webb/webbs-first-deep-field-niriss-emission-spectra/"
+      ],
+      [
+        "2023, Monthly Notices of the Royal Astronomical Society — spectroscopic redshift catalogue of SMACS 0723",
+        "https://academic.oup.com/mnras/article/525/2/1867/7115326"
       ]
     ]
   }
