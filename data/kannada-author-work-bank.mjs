@@ -65,7 +65,7 @@ export const authorWorkBank={
 ಕಪ್ಪು ಕಾಡಿನ ಹಾಡು|ಸಿದ್ಧಲಿಂಗಯ್ಯ|ಊರು ಕೇರಿಯಿಂದ ಬೇರೆ; ಇದು ಕವನ ಸಂಕಲನ.|Poetry, not his autobiography.
 `),
  g('ಕಾದಂಬರಿ ಮತ್ತು ಕಥಾಸಂಕಲನ','Novels and story collections',`
-ಕಾನೂರು ಹೆಗ್ಗಡಿತಿ|ಕುವೆಂಪು|ಮಲೆನಾಡಿನ ಬದುಕು ಮತ್ತು ಕುಟುಂಬ ಸಂಬಂಧಗಳ ಕಾದಂಬರಿ.|A Malnad novel by Kuvempu.
+ಕಾನೂರು ಹೆಗ್ಗಡಿತಿ (ಕಾನೂರು ಸುಬ್ಬಮ್ಮ ಹೆಗ್ಗಡಿತಿ)|ಕುವೆಂಪು|ಮಲೆನಾಡಿನ ಬದುಕು ಮತ್ತು ಕುಟುಂಬ ಸಂಬಂಧಗಳ ಕಾದಂಬರಿ.|A Malnad novel by Kuvempu; also cited as Kanooru Subbamma Heggadithi.
 ಮಲೆಗಳಲ್ಲಿ ಮದುಮಗಳು|ಕುವೆಂಪು|ಮಲೆನಾಡಿನ ಹಲವು ಸಮುದಾಯಗಳ ಬದುಕನ್ನು ಹೆಣೆಯುವ ಕಾದಂಬರಿ.|A novel spanning many Malnad lives.
 ಮರಳಿ ಮಣ್ಣಿಗೆ|ಕೆ. ಶಿವರಾಮ ಕಾರಂತ|ಮೂರು ತಲೆಮಾರುಗಳ ಬದುಕು ಮತ್ತು ನೆಲದೊಂದಿಗಿನ ಸಂಬಂಧವನ್ನು ಚಿತ್ರಿಸುವ ಕಾದಂಬರಿ.|A Karanth novel across generations.
 ಚೋಮನ ದುಡಿ|ಕೆ. ಶಿವರಾಮ ಕಾರಂತ|ಸ್ವಂತ ನೆಲ ಪಡೆಯಬೇಕೆಂಬ ಚೋಮನ ಹಂಬಲ ಮತ್ತು ಸಾಮಾಜಿಕ ಅಸಮಾನತೆಯನ್ನು ಚಿತ್ರಿಸುವ ಕಾದಂಬರಿ.|Choma’s longing for land anchors this novel.
