@@ -59,3 +59,16 @@ test('Interdisciplinary batch features retain independent study companions, rout
   assert.ok(exploreDiscoveries().includes(storyPathForImage(s.image)));
  }
 });
+
+test('verified external previews preserve full-resolution and credit links',()=>{
+ const all=[...photos,...additionalPhotos];const displayed=all.filter(p=>p.displayUrl);assert.ok(displayed.length>=5);
+ for(const p of displayed){
+  assert.equal(new URL(p.displayUrl).hostname,'thumb.wikimedia.org');
+  assert.equal(new URL(p.url).hostname,'upload.wikimedia.org');
+  const index=all.indexOf(p),s=stories.find(s=>s.image===index||s.blocks.some(b=>!Array.isArray(b)&&b.photo===index));
+  const html=discoveryStory(s);
+  assert.ok(html.includes('src="'+p.displayUrl+'"'));
+  assert.ok(html.includes('href="'+p.url+'"'));
+  assert.match(html,/Reduced-resolution preview/);
+ }
+});
