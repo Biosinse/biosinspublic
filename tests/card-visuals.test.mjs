@@ -34,7 +34,7 @@ test('approved Academics artwork preserves the school-to-university label and li
  const html=decorateCards('<a class="hub-item biology-pathway-card" href="/academics/"><span class="eyebrow">School to university</span><h2>Academics</h2><p>Build a foundation in biology.</p></a>');
  assert.match(html,/href="\/academics\/"/);
  assert.match(html,/<span class="eyebrow">School to university<\/span>/);
- assert.match(html,/<img class="studio-academics-artwork" src="\/assets\/biosins-academics-brain\.png" alt="" width="548" height="421"/);
+ assert.ok(html.includes('<img class="studio-academics-artwork" src="https://media.biosins.com/media/v1/6355594f3a590c679d00f46dac18e256b548327e84c17173c17a2b7195fc2854/assets/biosins-academics-brain.png" alt="" width="548" height="421"'));
  assert.doesNotMatch(html,/id="desk-cover"/);
 });
 
