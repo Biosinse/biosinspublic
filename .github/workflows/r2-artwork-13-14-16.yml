@@ -1,0 +1,41 @@
+name: Verify artwork 13, 14 and 16 in R2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/biosins-entrance-artwork.webp'
+      - 'assets/biosins-eligibility-artwork.webp'
+      - 'assets/biosins-previous-papers-artwork.webp'
+      - '.github/workflows/r2-artwork-13-14-16.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'boto3>=1.36,<2'
+      - name: Transfer and verify original approved image
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          echo 'e44c45dd7acd8444635d56ab593acff78bec413ba971374d1611150fe9cc4a1f  assets/biosins-entrance-artwork.webp' | sha256sum --check
+          echo '32c7ab3f4dd1b6eb9d8371e8813ab2731407a38df084ef13520668026fdca61d  assets/biosins-eligibility-artwork.webp' | sha256sum --check
+          echo 'c25744288aa06f83880b656f2bf5ec1e5c229bac77305c5d3751885c82fdf923  assets/biosins-previous-papers-artwork.webp' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/biosins-entrance-artwork.webp --workers 1 --manifest r2-entrance.json
+          python scripts/r2-migrate.py --path assets/biosins-eligibility-artwork.webp --workers 1 --manifest r2-eligibility.json
+          python scripts/r2-migrate.py --path assets/biosins-previous-papers-artwork.webp --workers 1 --manifest r2-previous-papers.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: artwork-13-14-16-r2-verified-manifests
+          path: r2-*.json
