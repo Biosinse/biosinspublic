@@ -1,0 +1,15 @@
+{
+  "name": "biosins-passkey-pilot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild passkey-worker.mjs --bundle --format=esm --platform=browser --target=es2022 --external:node:* --outfile=out/worker.js",
+    "test": "node --test passkey-worker.test.mjs"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "13.3.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
