@@ -242,3 +242,39 @@ main .biology-pathways a[data-category-studio=explore]:has(.studio-explore-artwo
  body.biology-landing-page>main#main{flex:1 0 auto;min-height:0}
  body.biology-landing-page>.site-footer{margin-top:0}
 }
+
+/* Artwork 07: exact approved UG entrance PNG; original copy and category colors. */
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,54%);
+ grid-template-rows:auto auto minmax(0,1fr);align-items:start;align-content:start;gap:8px 12px;
+ min-height:280px!important;padding:clamp(18px,2.1vw,27px)!important;
+ background:radial-gradient(ellipse at 100% 100%,var(--studio-category-gold),transparent 75%),var(--studio-category-paper);
+ color:var(--studio-category-ink);border:1px solid var(--studio-category-line);
+}
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>.eyebrow{
+ grid-column:1/-1;grid-row:1;margin:0;color:var(--studio-category-copy);
+}
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>h3{
+ grid-column:1/-1;grid-row:2;margin:0;color:var(--studio-category-ink);text-shadow:none;
+}
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>p{
+ grid-column:1;grid-row:3;min-width:0;margin:0;color:var(--studio-category-copy);text-wrap:pretty;
+}
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>.editorial-card-scene{
+ grid-column:2;grid-row:3;order:0;position:relative;inset:auto;align-self:end;
+ display:flex;align-items:flex-end;justify-content:flex-end;width:100%;height:auto;aspect-ratio:1;
+ max-width:none;margin:0;border:0;background:none;overflow:visible;pointer-events:none;
+}
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>.editorial-card-scene::before,
+main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>.editorial-card-scene::after{display:none}
+main .directory-grid>a.directory-card[data-category-studio=ug] .studio-ug-artwork{
+ display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:right bottom;
+ filter:none;
+}
+@media(max-width:680px){
+ main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){min-height:270px!important;padding:20px!important}
+}
+@media print{
+ main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){display:block!important;min-height:0!important;background:white;color:#173b30}
+ main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork)>:is(.eyebrow,h3,p){color:#173b30}
+}
