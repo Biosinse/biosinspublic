@@ -1,0 +1,62 @@
+name: Stage licensed Biology discovery images in R2
+on:
+  push:
+    branches: ['feature/biology-curiosity-media']
+permissions:
+  contents: read
+jobs:
+  media:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve exact licensed Wikimedia originals and check image integrity
+        run: |
+          python -m pip install pillow 'boto3>=1.36,<2'
+          python - <<'PY'
+          import hashlib, pathlib, urllib.parse, urllib.request, time
+          from PIL import Image
+          files = {
+              'hydrothermal-vent.jpg': 'Expl2366_-_Flickr_-_NOAA_Photo_Library.jpg',
+              'tardigrade.jpg': 'Tardigrade_(unknown_species).jpg',
+              'hela-fluorescence.jpg': 'HeLa-II.jpg',
+              'glowing-fungi.jpg': 'Mycena_chlorophos.jpg',
+          }
+          out = pathlib.Path('assets/biology-discovery')
+          out.mkdir(parents=True, exist_ok=True)
+          for name, original in files.items():
+              md5 = hashlib.md5(original.encode()).hexdigest()
+              url = 'https://upload.wikimedia.org/wikipedia/commons/'+md5[0]+'/'+md5[:2]+'/'+urllib.parse.quote(original)
+              req = urllib.request.Request(url,headers={'User-Agent':'BioSins educational image curation/1.0 (https://biosins.com/support/)'})
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(req, timeout=40) as r:
+                          raw = r.read(15_000_000)
+                      break
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(5)
+              dest = out/name
+              dest.write_bytes(raw)
+              with Image.open(dest) as im:
+                  assert im.format == 'JPEG'
+                  print(name, im.size, len(raw), hashlib.sha256(raw).hexdigest())
+                  im.verify()
+          PY
+      - name: Store originals losslessly and verify public bytes
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: https://media.biosins.com
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          python scripts/r2-migrate.py --path assets/biology-discovery/hydrothermal-vent.jpg --path assets/biology-discovery/tardigrade.jpg --path assets/biology-discovery/hela-fluorescence.jpg --path assets/biology-discovery/glowing-fungi.jpg --workers 2 --manifest discovery-media.json
+          cat discovery-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery-media-manifest
+          path: discovery-media.json
