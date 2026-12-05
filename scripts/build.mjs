@@ -38,6 +38,7 @@ if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion faile
 await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
+await cp(path.join(root,'data','alar-reference'),path.join(out,'data','alar-reference'),{recursive:true});
 await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
 await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
