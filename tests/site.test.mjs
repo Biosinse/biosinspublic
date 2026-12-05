@@ -56,6 +56,10 @@ test('homepage links to separate exam hubs without placing exam support inside a
  assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
  assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/<h3>General Studies<\/h3>/);assert.match(general,/href="\/exams\/general\/study\/"/);
+ assert.match(general,/<h3>Recruitment Examinations<\/h3>/);
+ assert.doesNotMatch(general,/<h3>(?:Entrance Examinations|Eligibility &amp; Professional Examinations|Previous-year papers|Mock tests|Topic practice)<\/h3>|id="general-practice-title"|Practice at your pace|Test your preparation/);
+ assert.equal((general.match(/data-category-studio="(?:recruitment|general-studies)"/g)||[]).length,2);
+ assert.doesNotMatch(general,/studio-previous-papers-artwork/);
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
  assert.doesNotMatch(examPage,/href="\/exams\/static-gk\/"/);
  assert.match(examPage,/href="\/exams\/category\/teaching\/"/);

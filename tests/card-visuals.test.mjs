@@ -90,3 +90,16 @@ test('approved artwork 10–12 preserves native copy, destination and standalone
  for(const {kind,href,cls,title,img} of cards){const body='<h3>'+title+'</h3><p>Original description</p>';const out=decorateCards('<a class="'+cls+'" href="'+href+'">'+body+'</a>');assert.ok(out.includes(body));assert.ok(out.includes('href="'+href+'"'));assert.ok(out.includes('data-category-studio="'+kind+'"'));assert.ok(out.includes(img));assert.equal(decorateCards(out),out);}
  const general=decorateCards('<a class="hub-item" href="/exams/general/study/"><h3>General Studies</h3><p>Original description</p></a>');assert.ok(general.includes('<h3>General Studies</h3><p>Original description</p>'));assert.ok(general.includes('data-category-studio="general-studies"'));assert.ok(general.includes('src="/assets/biosins-general-studies.webp"'));assert.doesNotMatch(general,/studio-previous-papers-artwork/);assert.equal(decorateCards(general),general);
  });
+
+test('previous-year paper entry cards reuse the approved folder at every examination depth',()=>{
+ for(const href of ['/exams/csir-net/life-sciences/previous-year-papers/','/exams/gate-bt/biotechnology/previous-year-papers/','/exams/upessc/zoology/unit-02/previous-year-papers/','/exams/general/practice/previous-year-papers/']){
+ const body='<h3>Previous Year Papers</h3><p>Browse examination papers by year.</p>';
+ const out=decorateCards('<a class="directory-card" href="'+href+'">'+body+'</a>');
+ assert.ok(out.includes(body));assert.ok(out.includes('href="'+href+'"'));assert.match(out,/data-category-studio="previous-papers"/);
+ assert.ok(out.includes('src="/assets/biosins-previous-papers-artwork.webp"'));assert.equal(decorateCards(out),out);
+ }
+ const year=decorateCards('<a class="directory-card" href="/exams/csir-net/life-sciences/previous-year-papers/2026/"><h3>2026</h3></a>');
+ assert.doesNotMatch(year,/studio-previous-papers-artwork/);
+ const link='<a class="button" href="/exams/csir-net/life-sciences/previous-year-papers/">Archive</a>';
+ assert.equal(decorateCards(link),link);
+});

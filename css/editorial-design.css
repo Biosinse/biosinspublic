@@ -127,3 +127,24 @@ html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradi
 
 /* Accounts remain reachable in the mobile menu; avoid crowding narrow header rows. */
 @media(max-width:1100px){.header-actions .account-entry-link{display:none}}@media(min-width:1101px){.header-actions .account-entry-link{flex:none}}
+
+/* Two primary pathways on the general examination landing only. */
+.general-hub-page #exam-catalogue .directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.general-hub-page #exam-catalogue .directory-grid>a{width:100%;min-width:0;grid-column:auto}
+.general-hub-page #exam-catalogue .directory-grid>a[data-category-studio=general-studies]{align-content:start;align-items:start}
+.general-hub-page #exam-catalogue .directory-grid>a[data-category-studio=general-studies]>.editorial-card-scene{align-self:end}
+@media(max-width:680px){.general-hub-page #exam-catalogue .directory-grid{grid-template-columns:minmax(0,1fr)}}
+/* Reuse one approved document-folder asset on paper archive entry cards. */
+main a[data-category-studio=previous-papers]:has(>.editorial-card-scene>img){display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,48%);grid-template-rows:auto auto minmax(0,1fr);align-content:start;align-items:start;gap:8px 10px;min-height:180px!important;padding:clamp(14px,2vw,24px)!important;background:linear-gradient(145deg,var(--ed-surface),var(--ed-gold));color:var(--ed-text);border-color:var(--ed-edge)}
+main a[data-category-studio=previous-papers]>:is(.science-icon,.directory-icon,.ge-mark,svg.icon){display:none!important}
+main a[data-category-studio=previous-papers]>.eyebrow{grid-column:1/-1;grid-row:1;margin:0}
+main a[data-category-studio=previous-papers]>:is(h2,h3,h4){grid-column:1/-1;grid-row:2;margin:0;color:var(--ed-text);overflow-wrap:anywhere}
+main a[data-category-studio=previous-papers]>p{grid-column:1;grid-row:3;margin:0;min-width:0;color:var(--ed-secondary);overflow-wrap:break-word}
+main a[data-category-studio=previous-papers]>.editorial-card-scene{display:block;grid-column:2;grid-row:3;order:0;position:relative;inset:auto;align-self:end;width:100%;height:auto;max-width:200px;margin:0;border:0;background:none;overflow:visible}
+main a[data-category-studio=previous-papers]>.editorial-card-scene::before,main a[data-category-studio=previous-papers]>.editorial-card-scene::after{display:none}
+main a[data-category-studio=previous-papers]>.editorial-card-scene>img,.gate-xl-paper-art>img{display:block;width:100%;height:auto;object-fit:contain}
+.gate-xl-mode-nav a[data-paper-folder]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,40%);grid-template-rows:auto 1fr;align-items:start;gap:8px}
+.gate-xl-mode-nav a[data-paper-folder]>strong{grid-column:1/-1}
+.gate-xl-mode-nav a[data-paper-folder]>span:not(.gate-xl-paper-art){grid-column:1;grid-row:2}
+.gate-xl-mode-nav a[data-paper-folder]>.gate-xl-paper-art{grid-column:2;grid-row:2;align-self:end;width:100%;max-width:150px;justify-self:end;pointer-events:none}
+@media print{.gate-xl-paper-art{display:none!important}}

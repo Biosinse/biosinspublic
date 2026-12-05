@@ -41,8 +41,8 @@ export const purposeCategories=[
  {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, CA Foundation & Intermediate, and GATE engineering.'}
 ];
 const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.emblem||g.slug)+'<h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p></a>';
-export function generalCatalogueSection(){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination categories"><h2>Choose your examination</h2>'+grid(purposeCategories.map(categoryCard))+'</section></div>';
+export function generalCatalogueSection(studyCard=''){
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination and study pathways">'+grid(purposeCategories.filter(g=>g.slug==='recruitment').map(categoryCard).concat(studyCard?[studyCard]:[]))+'</section></div>';
 }
 
 // Editorial focus: actual examination dates, not notice or application dates.

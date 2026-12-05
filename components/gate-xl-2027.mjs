@@ -3,6 +3,7 @@ import {gateXLElectives} from '../data/gate-xl-2027-electives.mjs';
 import {practiceConfig,practicePanel} from './biology-practice.mjs';
 import {paperSymbol,scientificIcon,scientificSymbol} from './scientific-icons.mjs';
 import {escape,icon,preparationBanner} from './ui.mjs';
+import {categoryStudioScene} from './category-studio-art.mjs';
 
 export const gateXLRoot='/exams/gate-xl/';
 const officialIndex='https://gate2027.iitm.ac.in/exam_papers_and_syllabus';
@@ -75,7 +76,7 @@ function subjectDashboard(subject){
  const href=subjectUrl(subject);
  return html('subject',subjectIntro(subject)+
    '<nav class="gate-xl-mode-nav" aria-label="'+escape(subject.title+' preparation methods')+'"><ul>'+
-   Object.entries(settings).map(([slug,[title,copy]])=>'<li><a href="'+escape(href+slug+'/')+'"><strong>'+escape(title)+'</strong><span>'+escape(copy)+'</span></a></li>').join('')+
+   Object.entries(settings).map(([slug,[title,copy]])=>{const route=href+slug+'/';const art=slug==='previous-year-papers'?'<span class="gate-xl-paper-art" aria-hidden="true">'+categoryStudioScene(route).svg+'</span>':'';return '<li><a href="'+escape(route)+'"'+(art?' data-paper-folder="true"':'')+'><strong>'+escape(title)+'</strong><span>'+escape(copy)+'</span>'+art+'</a></li>';}).join('')+
    '</ul></nav>');
 }
 

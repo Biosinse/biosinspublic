@@ -1,8 +1,7 @@
 import {generalStudyRoot} from './general-study.mjs';
-import {generalCatalogueSection,preparationModes} from './general-exams.mjs';
-import {universalForm} from './open-library.mjs';
+import {generalCatalogueSection} from './general-exams.mjs';
 import {groups} from '../data/general-exams.mjs';
-import {icon,button,escape} from './ui.mjs';
+import {icon,escape} from './ui.mjs';
 
 // Only publish links after their destination has been integrated into makePages.
 // General-exam editors can own this module without touching biology or practice code.
@@ -27,5 +26,6 @@ const subjectCard=t=>t.href?'<a class="hub-item" href="'+escape(t.href)+'">'+ico
 const foundationFamilies=groups.find(g=>g.slug==='subjects').families;
 const foundationFamilyCard=f=>'<a class="hub-item" href="'+generalHubPath+'subjects/'+escape(f.slug)+'/">'+icon('book')+'<h3>'+escape(f.title)+'</h3><p>'+escape(f.entries.join(' · '))+'</p></a>';
 export function generalExamHub(){
- return `<div class="container hub-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/exams/">Exams</a><span aria-current="page">General competitive exams</span></nav><header class="hub-intro"><p class="eyebrow">BioSins / General competitive exams</p><h1>Your ambition.<br><em>Your learning path.</em></h1><p>Focus on major examinations scheduled between December 2026 and August 2027. Learn shared subjects for free and practise at your own pace.</p><div class="general-hub-search">${universalForm("general-hub-query")}</div><div class="hub-actions">${button('Choose an exam','#exam-catalogue')}${button('General Studies',generalStudyRoot,'outline')}</div></header>${generalCatalogueSection()}<section class="hub-section" aria-labelledby="general-subjects-title"><h2 id="general-subjects-title">General Studies</h2><p>Learn each subject once, independently of your examination. Find General Kannada under Languages, vocabulary practice under English, and State &amp; UT GK under General Awareness.</p><div class="hub-grid"><a class="hub-item" href="${generalStudyRoot}">${icon("book")}<h3>General Studies</h3><p>General Awareness, Reasoning, Quantitative Aptitude, English, Languages, Science, Computer Knowledge and more.</p></a></div></section><section class="hub-section" aria-labelledby="general-practice-title"><p class="eyebrow">Practice at your pace</p><h2 id="general-practice-title">Test your preparation</h2><div class="hub-grid">${preparationModes.map(t=>`<a class="hub-item general-prep-card" href="${generalHubPath}practice/${t.slug}/">${icon(t.mark)}<h3>${escape(t.title)}</h3><p>${escape(t.description)}</p></a>`).join('')}</div></section><section class="hub-bottom"><p>Looking for Biology, CSIR NET or GATE?</p>${button('Life sciences exam directory','/exams/','outline')}</section></div>`;
+ const studyCard='<a class="hub-item" href="'+generalStudyRoot+'">'+icon('book')+'<h3>General Studies</h3><p>General Awareness, Reasoning, Quantitative Aptitude, English, Languages, Science, Computer Knowledge and more.</p></a>';
+ return `<div class="container hub-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/exams/">Exams</a><span aria-current="page">General competitive exams</span></nav><header class="hub-intro"><p class="eyebrow">BioSins / General competitive exams</p><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}</div>`;
 }

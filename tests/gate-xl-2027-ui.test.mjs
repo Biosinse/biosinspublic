@@ -37,6 +37,8 @@ test('official subjects, sources and study paths expose every section and a stab
   assert.match(study.content,/syllabus map, not a set of full lessons/);
   assert.doesNotMatch(study.content,/\/unit-\d+\//);
   for(const kind of kinds)assert.ok(dashboard.content.includes('href="'+root+kind+'/"'));
+  assert.equal((dashboard.content.match(/studio-previous-papers-artwork/g)||[]).length,1);
+  assert.match(dashboard.content,/src="\/assets\/biosins-previous-papers-artwork\.webp"/);
   for(const [i,section] of subject.sections.entries()){
    const url=gateXLSectionUrl(subject,i), page=map.get(url);
    assert.ok(page.title===section.title);
