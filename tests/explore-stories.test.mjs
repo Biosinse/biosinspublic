@@ -47,8 +47,8 @@ test('new curiosity features include optional learning sections and attributed v
  }
 });
 
-test('Earth science features retain independent study companions, routes and media credits',()=>{
- assert.equal(earthStories.length,2);assert.equal(earthPhotos.length,4);
+test('Interdisciplinary batch features retain independent study companions, routes and media credits',()=>{
+ assert.equal(earthStories.length,3);assert.equal(earthPhotos.length,6);
  const all=[...photos,...additionalPhotos];
  for(const s of earthStories){
   assert.ok(stories.includes(s));assert.ok(s.refs.length>=4);
