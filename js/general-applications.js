@@ -32,3 +32,14 @@ function finderFilter(){
  const e=document.querySelector('[data-finder-empty]');if(e)e.hidden=finder.some(r=>!r.hidden);
 }
 if(qualification&&agency){qualification.addEventListener('change',finderFilter);agency.addEventListener('change',finderFilter);finderFilter();}
+
+// Re-evaluate the landing preview on each visit, including after a deadline passes.
+for(const panel of document.querySelectorAll('[data-dashboard-preview]')){
+ const limit=Number(panel.dataset.previewLimit);let count=0;
+ for(const row of panel.querySelectorAll('[data-preview-row]')){
+  const active=(!row.dataset.previewStart||row.dataset.previewStart<=iso)&&(!row.dataset.previewEnd||row.dataset.previewEnd>=iso);
+  row.hidden=!active||count>=limit;
+  if(!row.hidden)count++;
+ }
+ const empty=panel.querySelector('[data-preview-empty]');if(empty)empty.hidden=count>0;
+}

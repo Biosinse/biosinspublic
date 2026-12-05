@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {shell} from '../components/ui.mjs';
 import {premiumHome} from '../components/home.mjs';
-import {generalExamHub,generalHubPath,generalSubjects} from '../components/general-exam-hub.mjs';
+import {generalExamHub,generalHubPath,generalSubjects,generalDashboardRoutes} from '../components/general-exam-hub.mjs';
 import {makePages} from '../components/pages.mjs';
 import {groups} from '../data/general-exams.mjs';
 test('homepage has two clean clickable learning portals and keeps shared subjects inside General Competitive Exams',()=>{
@@ -72,7 +72,7 @@ test('shared navigation represents both learning worlds, not only biology',()=>{
 test('purpose and practice views reuse real routes and distinguish available content from planned papers',()=>{const pages=makePages();const get=slug=>pages.find(p=>p.path===generalHubPath+slug+'/').content;assert.match(get('state/karnataka'),/KEA FDA &amp; SDA 2026/);assert.match(get('central/ssc/chsl'),/SSC CHSL 2026/);assert.match(get('recruitment'),/Choose your recruitment group/);assert.doesNotMatch(get('recruitment'),/class="directory-card ge-focus-card"/);assert.doesNotMatch(get('recruitment'),/Preparation focus|Explore category|Check reported schedule/);assert.match(get('central/ssc/chsl'),/ge-schedule-source/);assert.doesNotMatch(get('recruitment'),/SSC CGL 2027|NDA &amp; NA II|Police Bharti/);assert.match(get('practice/previous-year-papers'),/preparation-banner/);assert.match(get('practice/mock-tests'),/href="\/exams\/english-practice\/"/);assert.match(get('practice/topic-practice'),/paper-2\/kannada\//);});
 
 test('ongoing applications are separate from the two primary pathways, with official sources and registration deadlines',()=>{
- const page=makePages().find(p=>p.path===generalHubPath);
+ const page=makePages().find(p=>p.path===generalDashboardRoutes.notifications);
  assert.match(page.content,/id="ongoing-applications-title">Latest Notifications/);
  assert.match(page.content,/data-registration-ends="2026-12-14"/);
  assert.match(page.content,/data-registration-ends="2026-12-15"/);
@@ -83,7 +83,18 @@ test('ongoing applications are separate from the two primary pathways, with offi
 
 test('general dashboard has consolidated notifications, calendar, finder and career explorer without personal workspace',()=>{
  const html=generalExamHub();
- for(const marker of ['data-notice-filter','data-calendar-filter','data-qualification-filter','data-agency-filter','career-explorer-title'])assert.ok(html.includes(marker),marker);
+ for(const marker of ['data-dashboard-preview="notifications"','data-dashboard-preview="calendar"','data-preview-limit="5"','data-preview-limit="3"'])assert.ok(html.includes(marker),marker);
+ assert.doesNotMatch(html,/data-notice-filter|data-calendar-filter|data-qualification-filter|data-agency-filter|class="general-career"/);
+ const pages=makePages();
+ for(const [key,marker] of [['notifications','data-notice-filter'],['calendar','data-calendar-filter'],['finder','data-qualification-filter'],['careers','career-explorer-title']]){
+  const route=generalDashboardRoutes[key];assert.ok(html.includes('href="'+route+'"'),route);
+  const destination=pages.find(p=>p.path===route);assert.ok(destination,route);assert.ok(destination.content.includes(marker),marker);
+ }
+ for(const [kind,limit] of [['notifications',5],['calendar',3]]){
+  const panel=html.match(new RegExp('data-dashboard-preview="'+kind+'"[\\s\\S]*?<\\/section>'))[0];
+  const visible=[...panel.matchAll(/<li data-preview-row[^>]*>/g)].filter(m=>!m[0].includes(' hidden'));
+  assert.ok(visible.length<=limit);
+ }
  assert.doesNotMatch(html,/data-prep-planner|data-exam-selector|Common Syllabus/);
  const page=makePages().find(p=>p.path==='/saved/');
  assert.equal(page.title,'My Preparation');assert.match(page.content,/data-exam-selector/);assert.match(page.content,/data-prep-planner/);

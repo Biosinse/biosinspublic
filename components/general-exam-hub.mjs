@@ -1,7 +1,7 @@
 import {generalStudyRoot} from './general-study.mjs';
 import {generalCatalogueSection,focusExams,focusWindow} from './general-exams.mjs';
 import {groups} from '../data/general-exams.mjs';
-import {icon,escape} from './ui.mjs';
+import {icon,escape,breadcrumbs} from './ui.mjs';
 
 // Only publish links after their destination has been integrated into makePages.
 // General-exam editors can own this module without touching biology or practice code.
@@ -70,7 +70,39 @@ export function examinationFinder(){
 export function careerExplorer(){
  return '<section class="general-notifications" aria-labelledby="career-explorer-title"><div class="general-notifications-head"><h2 id="career-explorer-title">Career Explorer</h2><p>Compare selected government posts. First collection: SSC CGL 2026. Salary figures are published basic-pay ranges, not take-home pay; duties are typical, not guaranteed.</p></div><div class="general-career-grid">'+careers.map(([title,dept,level,pay,duties,growth])=>'<details class="general-career"><summary><strong>'+escape(title)+'</strong><span>'+escape(dept)+' · Level '+level+'</span></summary><p><strong>Basic pay:</strong> ₹'+pay+'</p><p><strong>Typical work:</strong> '+escape(duties)+'</p><p><strong>Career growth:</strong> '+escape(growth)+'</p><p><a href="'+sscNotice+'">SSC CGL 2026 notice · pay and post details</a></p></details>').join('')+'</div></section>';
 }
+// Landing previews share the same source records as their full pages.
+export const generalDashboardRoutes={notifications:generalHubPath+'notifications/',calendar:generalHubPath+'calendar/',finder:generalHubPath+'find-examinations/',careers:generalHubPath+'career-explorer/'};
+export function generalDashboardPages(){
+ return [
+  ['notifications','Latest Notifications','Applications, admit cards, answer keys, results and other updates.',ongoingApplications],
+  ['calendar','Examination Calendar','Browse selected published recruitment examination schedules.',examinationCalendar],
+  ['finder','Find Examinations','Discover examination pathways by qualification and recruitment group.',examinationFinder],
+  ['careers','Career Explorer','Explore selected government posts, basic pay and typical responsibilities.',careerExplorer]
+ ].map(([key,title,description,render])=>({path:generalDashboardRoutes[key],title,description,pillar:'exams',bodyClass:'general-dashboard-page',styles:['/css/learning-hubs.css','/css/general-exams.css'],scripts:['/js/general-applications.js'],content:'<div class="container hub-page">'+breadcrumbs([['General Competitive Exams',generalHubPath],[title]])+render().replace('<h2 id=','<h1 id=').replace('</h2>','</h1>')+'</div>'}));
+}
+const localDate=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+export function dashboardPreviewRecords(){
+ const notifications=[
+  ...applicationNotices.map(n=>({title:n.title,meta:'Applications · Register by '+dateLabel(n.registrationEnds),start:n.opens,end:n.registrationEnds,sort:n.opens})),
+  ...otherNotices.map(n=>({title:'IBPS · '+n.title,meta:({'1':'Admit cards','2':'Answer keys','3':'Results','4':'Other updates'}[n.kind]||'Updates')+' · '+dateLabel(n.date),start:n.date,sort:n.date}))
+ ].sort((a,b)=>b.sort.localeCompare(a.sort));
+ const calendar=focusExams.filter(e=>e.category==='recruitment').sort((a,b)=>a.start.localeCompare(b.start)).map(e=>({title:e.title,meta:e.dates+' · '+e.status,end:e.end,sort:e.start}));
+ return {notifications,calendar};
+}
+function previewPanel(title,records,limit,href,linkLabel,kind){
+ const today=localDate();let visible=0;
+ const eligible=r=>(!r.start||r.start<=today)&&(!r.end||r.end>=today);
+ const rows=records.map(r=>{
+  const show=eligible(r)&&visible<limit;if(show)visible++;
+  return '<li data-preview-row'+(r.start?' data-preview-start="'+escape(r.start)+'"':'')+(r.end?' data-preview-end="'+escape(r.end)+'"':'')+(show?'':' hidden')+'><strong>'+escape(r.title)+'</strong><span>'+escape(r.meta)+'</span></li>';
+ }).join('');
+ return '<section class="general-preview-panel" data-dashboard-preview="'+kind+'" data-preview-limit="'+limit+'" aria-labelledby="preview-'+kind+'"><h2 id="preview-'+kind+'">'+title+'</h2><ul>'+rows+'</ul><p data-preview-empty'+(visible?' hidden':'')+'>No selected current entries.</p><a class="general-preview-link" href="'+href+'">'+linkLabel+' '+icon('arrow')+'</a></section>';
+}
+export function generalDashboardPreview(){
+ const {notifications,calendar}=dashboardPreviewRecords();
+ return '<div class="general-preview-grid">'+previewPanel('Latest Notifications',notifications,5,generalDashboardRoutes.notifications,'View all notifications','notifications')+previewPanel('Upcoming Examinations',calendar,3,generalDashboardRoutes.calendar,'View calendar','calendar')+'</div><div class="general-secondary-grid" aria-label="Explore examinations and careers"><a class="general-secondary-link" href="'+generalDashboardRoutes.finder+'">'+icon('search')+'<div><h2>Find Examinations</h2><p>Discover suitable exams by qualification.</p></div>'+icon('arrow')+'</a><a class="general-secondary-link" href="'+generalDashboardRoutes.careers+'">'+icon('book')+'<div><h2>Career Explorer</h2><p>Discover government posts, pay and career paths.</p></div>'+icon('arrow')+'</a></div>';
+}
 export function generalExamHub(){
  const studyCard='<a class="hub-item" href="'+generalStudyRoot+'">'+icon('book')+'<h3>General Studies</h3><p>General Awareness, Reasoning, Quantitative Aptitude, English, Languages, Science, Computer Knowledge and more.</p></a>';
- return `<div class="container hub-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/exams/">Exams</a><span aria-current="page">General competitive exams</span></nav><header class="hub-intro"><p class="eyebrow">BioSins / General competitive exams</p><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}${ongoingApplications()}${examinationCalendar()}<div class="general-discovery-grid">${examinationFinder()}${careerExplorer()}</div></div>`;
+ return `<div class="container hub-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/exams/">Exams</a><span aria-current="page">General competitive exams</span></nav><header class="hub-intro"><p class="eyebrow">BioSins / General competitive exams</p><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}${generalDashboardPreview()}</div>`;
 }

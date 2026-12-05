@@ -13,7 +13,7 @@ import {makeGeneralStudyPages} from './general-study.mjs';
 import {addExamGuides} from './exam-guides.mjs';
 import {premiumHome} from './home.mjs';
 import {libraryPage,updatesPage,contributePage} from './open-library.mjs';
-import {generalExamHub,generalHubPath} from './general-exam-hub.mjs';
+import {generalExamHub,generalHubPath,generalDashboardPages} from './general-exam-hub.mjs';
 import {csirPathway,makeEcologyPages} from './ecology.mjs';
 import {makeUpesscPages} from './upessc.mjs';
 import {icon,logo,breadcrumbs,button,tag,pageIntro,articleCard,escape,preparationBanner} from './ui.mjs';
@@ -106,6 +106,7 @@ add('/academics/undergraduate/cell-biology/membranes/','Membranes & cell boundar
 add(notePath,'Cell membrane','An interactive undergraduate note on membrane structure, lipid packing, asymmetry and FRAP.','academics',notePage(),'note-page');
 add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css','/css/category-studio.css']});
 add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css','/css/category-studio.css'],scripts:['/js/general-applications.js']});
+pages.push(...generalDashboardPages());
 pages.push(...makeGeneralExamPages(),...makeSharedSubjectPages(),...makeGeneralStudyPages());
 for(const e of exams)if(e.slug!=='upessc'&&!examDirectory.some(d=>d.slug===e.slug))add('/exams/'+e.slug+'/',e.name,e.description,'exams',examPathway(e),'',e.slug==='csir-net'?{styles:['/css/ecology.css']}:{ });
 pages.push(...makeUpesscPages());
