@@ -1,3 +1,4 @@
+import {curiosityPhotos,curiosityStories} from './explore-curiosity-batch-01.js';
 export const additionalPhotos=[
   {
     "url": "https://media.biosins.com/media/v1/640609e888e00d10b6492fae477184d1051298e842f7ad029fb1f57d95912f63/assets/biology-discovery/black-smoker.jpg",
@@ -59,6 +60,7 @@ export const additionalPhotos=[
     "height": 3264,
     "alt": "Bioluminescence from Omphalotus olearius. The camera records light that can be difficult to see with the unaided eye."
   }
+  ,...curiosityPhotos
 ];
 export const stories=[
   {
@@ -318,5 +320,6 @@ export const stories=[
     }
   }
 ];
-export const storySlugs=["life-without-sunlight","extreme-survivors","the-microscopic-world","natures-living-lights"];
-export const storyPathForImage=i=>'/explore/discoveries/'+storySlugs[i]+'/';
+stories.push(...curiosityStories);
+export const storySlugs=stories.map(s=>s.slug);
+export const storyPathForImage=i=>'/explore/discoveries/'+(stories.find(s=>s.image===i)?.slug??'')+'/';
