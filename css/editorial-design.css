@@ -148,3 +148,26 @@ main a[data-category-studio=previous-papers]>.editorial-card-scene>img,.gate-xl-
 .gate-xl-mode-nav a[data-paper-folder]>span:not(.gate-xl-paper-art){grid-column:1;grid-row:2}
 .gate-xl-mode-nav a[data-paper-folder]>.gate-xl-paper-art{grid-column:2;grid-row:2;align-self:end;width:100%;max-width:150px;justify-self:end;pointer-events:none}
 @media print{.gate-xl-paper-art{display:none!important}}
+
+/* Shared sticky-footer layout: natural flow on long pages, viewport bottom on short pages. */
+@media screen{
+ body:has(>main#main):has(>footer.site-footer){display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+ body:has(>main#main)>main#main{flex:1 0 auto;min-height:0}
+ body:has(>main#main)>:is(.site-header,.site-footer){flex-shrink:0}
+}
+.general-notifications{margin:clamp(32px,5vw,65px) 0 16px}
+.general-notifications-head{margin-bottom:20px}
+.general-notifications-head h2{font-size:clamp(28px,3vw,40px);margin:0 0 10px}
+.general-notifications-head p{color:var(--muted);max-width:760px}
+.general-notice-list{display:grid;gap:12px}
+.general-notice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,235px);gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,26px);color:var(--ink)}
+.general-notice[hidden],[data-application-empty][hidden]{display:none!important}
+.general-notice h3{margin:6px 0 8px;font-size:clamp(17px,2vw,21px);color:var(--ink)}
+.general-notice p{color:var(--body);font-size:14px;line-height:1.6}
+.general-notice .general-notice-authority,.general-notice-meta,.general-notice .general-notice-meta{font-size:12px;color:var(--muted)}
+.general-notice-meta{margin-top:12px}
+.general-notice-deadline{display:flex;flex-direction:column;align-items:flex-start;gap:5px;border-left:1px solid var(--line);padding-left:20px}
+.general-notice-deadline span,.general-notice-deadline small{font-size:12px;color:var(--muted)}
+.general-notice-deadline strong{font-size:18px;color:var(--ink)}
+.general-notice-deadline a{display:inline-flex;align-items:center;min-height:44px;margin-top:5px;text-decoration:underline;text-underline-offset:3px;color:var(--ink);font-weight:600;font-size:13px}
+@media(max-width:680px){.general-notice{grid-template-columns:1fr;gap:13px}.general-notice-deadline{border-left:0;border-top:1px solid var(--line);padding:12px 0 0}}

@@ -70,3 +70,13 @@ test('shared navigation represents both learning worlds, not only biology',()=>{
 });
 
 test('purpose and practice views reuse real routes and distinguish available content from planned papers',()=>{const pages=makePages();const get=slug=>pages.find(p=>p.path===generalHubPath+slug+'/').content;assert.match(get('state/karnataka'),/KEA FDA &amp; SDA 2026/);assert.match(get('central/ssc/chsl'),/SSC CHSL 2026/);assert.match(get('recruitment'),/Choose your recruitment group/);assert.doesNotMatch(get('recruitment'),/class="directory-card ge-focus-card"/);assert.doesNotMatch(get('recruitment'),/Preparation focus|Explore category|Check reported schedule/);assert.match(get('central/ssc/chsl'),/ge-schedule-source/);assert.doesNotMatch(get('recruitment'),/SSC CGL 2027|NDA &amp; NA II|Police Bharti/);assert.match(get('practice/previous-year-papers'),/preparation-banner/);assert.match(get('practice/mock-tests'),/href="\/exams\/english-practice\/"/);assert.match(get('practice/topic-practice'),/paper-2\/kannada\//);});
+
+test('ongoing applications are separate from the two primary pathways, with official sources and registration deadlines',()=>{
+ const page=makePages().find(p=>p.path===generalHubPath);
+ assert.match(page.content,/id="ongoing-applications-title">Ongoing Applications/);
+ assert.match(page.content,/data-registration-ends="2026-12-14"/);
+ assert.match(page.content,/data-registration-ends="2026-12-15"/);
+ assert.match(page.content,/https:\/\/hr\.wbhealth\.gov\.in\/ApplicantLogin\//);
+ assert.ok(page.scripts.includes('/js/general-applications.js'));
+ assert.match(page.content,/not a complete or automatically monitored vacancy feed/);
+});

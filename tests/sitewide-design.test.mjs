@@ -28,3 +28,9 @@ test('responsive navigation CSS and script share a breakpoint',()=>{
  assert.match(js,/min-width: 1001px/);
  assert.match(css,/prefers-reduced-motion:reduce/);
 });
+
+test('shared short-page footer uses dynamic viewport height and a flexible main region',()=>{
+ const css=readFileSync(new URL('../css/editorial-design.css',import.meta.url),'utf8');
+ assert.match(css,/flex-direction:column;min-height:100vh;min-height:100dvh/);
+ assert.match(css,/>main#main\{flex:1 0 auto;min-height:0\}/);
+});

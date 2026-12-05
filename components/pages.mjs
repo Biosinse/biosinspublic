@@ -104,7 +104,7 @@ add('/academics/undergraduate/cell-biology/','Cell Biology','The undergraduate C
 add('/academics/undergraduate/cell-biology/membranes/','Membranes & cell boundaries','Explore membrane structure, fluidity and experimental evidence.','academics',cellCollection(true));
 add(notePath,'Cell membrane','An interactive undergraduate note on membrane structure, lipid packing, asymmetry and FRAP.','academics',notePage(),'note-page');
 add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css','/css/category-studio.css']});
-add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css','/css/category-studio.css']});
+add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css','/css/category-studio.css'],scripts:['/js/general-applications.js']});
 pages.push(...makeGeneralExamPages(),...makeSharedSubjectPages(),...makeGeneralStudyPages());
 for(const e of exams)if(e.slug!=='upessc'&&!examDirectory.some(d=>d.slug===e.slug))add('/exams/'+e.slug+'/',e.name,e.description,'exams',examPathway(e),'',e.slug==='csir-net'?{styles:['/css/ecology.css']}:{ });
 pages.push(...makeUpesscPages());
