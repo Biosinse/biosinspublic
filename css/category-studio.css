@@ -89,54 +89,43 @@ main .biology-pathways a[data-category-studio=academics]>p{
  main .biology-pathways a[data-category-studio=academics]>:is(.eyebrow,h2,p){color:#173b30}
 }
 
-/* Artwork 05 — approved original campus photograph, with native card copy unchanged. */
-main .biology-pathways a[data-category-studio=competitive]{
- min-height:260px!important;justify-content:center;align-items:flex-start;
+/* Artwork 05: approved stopwatch; transparent R2 cutout, original theme palette and native copy. */
+main .biology-pathways a[data-category-studio=competitive],
+html[data-reading-dark=true] main .biology-pathways a[data-category-studio=competitive]{
+ min-height:285px!important;justify-content:center;align-items:flex-start;
  padding:clamp(18px,2.3vw,27px)!important;gap:0;
- background:#242d20;color:#fff9e8;border:0;box-shadow:none;
+ background:radial-gradient(ellipse at 100% 100%,var(--studio-category-blue),transparent 75%),var(--studio-category-paper);
+ color:var(--studio-category-ink);border:1px solid var(--studio-category-line);
 }
 main .biology-pathways a[data-category-studio=competitive]>.editorial-card-scene{
- position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%;
- margin:0;border:0;background:none;max-width:none;pointer-events:none;
+ position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;
+ margin:0;border:0;background:none;max-width:none;pointer-events:none;overflow:visible;
 }
-main .biology-pathways a[data-category-studio=competitive]>.editorial-card-scene::before{display:none}
+main .biology-pathways a[data-category-studio=competitive]>.editorial-card-scene::before,
+main .biology-pathways a[data-category-studio=competitive]>.editorial-card-scene::after{display:none}
 main .biology-pathways a[data-category-studio=competitive] .studio-competitive-artwork{
- display:block;width:100%;height:100%;object-fit:cover;object-position:70% center;
+ position:absolute;display:block;width:43%;height:auto;max-height:52%;right:8px;bottom:17px;
+ object-fit:contain;object-position:right bottom;filter:drop-shadow(0 10px 8px #101f1730);
 }
-main .biology-pathways a[data-category-studio=competitive]>.editorial-card-scene::after{
- content:"";position:absolute;inset:0;pointer-events:none;
- background:url("/assets/artwork-05-competitive-campus.png") 70% center / cover no-repeat;filter:blur(5px);
- -webkit-mask-image:linear-gradient(90deg,#000 20%,transparent 70%);
- mask-image:linear-gradient(90deg,#000 20%,transparent 70%);
-}
-main .biology-pathways a[data-category-studio=competitive]::after{
- display:block!important;content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
- background:linear-gradient(90deg,rgba(13,27,17,.91),rgba(13,27,17,.78) 37%,rgba(13,27,17,.45) 67%,rgba(13,27,17,.04) 100%);
-}
+main .biology-pathways a[data-category-studio=competitive]::after{display:none!important}
+main .biology-pathways a[data-category-studio=competitive]>:is(.eyebrow,h2,p){position:relative;z-index:2}
 main .biology-pathways a[data-category-studio=competitive]>.eyebrow{
- color:#f5e9c8;margin:0 0 9px;font-size:10px;font-weight:650;letter-spacing:.09em;max-width:90%;line-height:1.5;
+ color:var(--studio-category-copy);margin:0 0 9px;font-size:10px;font-weight:650;letter-spacing:.09em;line-height:1.5;text-transform:uppercase;
 }
 main .biology-pathways a[data-category-studio=competitive]>h2{
- color:#fff9e8;font-family:var(--serif);font-size:clamp(27px,3vw,40px);
+ color:var(--studio-category-ink);font-family:var(--serif);font-size:clamp(26px,2.8vw,38px);
  font-weight:400;letter-spacing:-.045em;line-height:1.06;margin:0 0 15px;
- max-width:100%;overflow-wrap:normal;text-shadow:0 1px 12px #14221a66;
+ max-width:100%;overflow-wrap:anywhere;
 }
 main .biology-pathways a[data-category-studio=competitive]>p{
- color:#f3efdf;font-size:clamp(12px,1vw,14px);line-height:1.6;
- width:80%;max-width:260px;margin:0;text-wrap:pretty;
+ color:var(--studio-category-copy);font-size:14px;line-height:1.6;width:50%;max-width:210px;margin:0;text-wrap:pretty;
 }
-html[data-reading-dark=true] main .biology-pathways a[data-category-studio=competitive]{background:#242d20;color:#fff9e8;border:0}
-html[data-reading-dark=true] main .biology-pathways a[data-category-studio=competitive]>.eyebrow{color:#f5e9c8}
-html[data-reading-dark=true] main .biology-pathways a[data-category-studio=competitive]>p{color:#f3efdf}
 @media(max-width:680px){
- main .biology-pathways a[data-category-studio=competitive]{min-height:260px!important}
- main .biology-pathways a[data-category-studio=competitive]>h2{font-size:clamp(30px,7vw,40px)}
-}
-@media(max-width:380px){
- main .biology-pathways a[data-category-studio=competitive]{min-height:230px!important;padding:20px!important}
+ main .biology-pathways a[data-category-studio=competitive]{min-height:250px!important;padding:20px!important}
+ main .biology-pathways a[data-category-studio=competitive]>p{font-size:13px}
+ main .biology-pathways a[data-category-studio=competitive] .studio-competitive-artwork{width:43%;right:5px;bottom:16px}
 }
 @media print{
  main .biology-pathways a[data-category-studio=competitive]{background:white;color:#173b30}
- main .biology-pathways a[data-category-studio=competitive]::after{display:none!important}
  main .biology-pathways a[data-category-studio=competitive]>:is(.eyebrow,h2,p){color:#173b30}
 }
