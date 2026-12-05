@@ -401,3 +401,205 @@ export const earthStories=[
     ]
   }
 ];
+
+// Third feature of the interdisciplinary batch, with separately verified photo metadata.
+earthPhotos.push(...[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Turritopsisdohrnii.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg",
+    "author": "Dr. Karen J. Osborn / Smithsonian Institution",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "width": 5616,
+    "height": 3744,
+    "alt": "A tiny translucent specimen of Turritopsis dohrnii with a yellowish central structure, photographed against a dark background."
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg",
+    "author": "Bachware",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 300,
+    "height": 192,
+    "alt": "A translucent Turritopsis dohrnii medusa with fine tentacles extending around its bell."
+  }
+]);
+earthStories.push({
+  "slug": "the-jellyfish-that-turns-back-time",
+  "title": "The jellyfish that turns back time",
+  "kicker": "Life in reverse · Developmental biology",
+  "image": 20,
+  "caption": "A Smithsonian open-access photograph of Turritopsis dohrnii. This tiny hydrozoan can reverse its developmental trajectory.",
+  "deck": "Most animals move from youth to adulthood. One small jellyfish can return from the free-swimming adult stage to a juvenile colony-building form. What does that mean for the biology of ageing?",
+  "blocks": [
+    [
+      "",
+      "A jellyfish drifts through seawater, its transparent bell almost invisible. For many animals, becoming an adult is a one-way journey. But this miniature hydrozoan has another route available: instead of proceeding towards the usual end of its medusa stage, it can undergo a remarkable transformation into a stage that normally precedes it. The animal is Turritopsis dohrnii, often called the immortal jellyfish. Its nickname is more dramatic than the scientific conclusion."
+    ],
+    [
+      "Two bodies, one life cycle",
+      "A hydrozoan such as Turritopsis has both a bottom-associated polyp stage and a free-swimming medusa stage. In the usual cycle, sexual reproduction by medusae produces embryos that develop into planula larvae. A larva settles, forming a polyp. Polyps can multiply asexually into colonies, from which medusae bud. This is not the life history of every jellyfish: cnidarian groups differ in how the stages are organised. The unusual ability in Turritopsis is to re-enter an earlier developmental stage rather than simply produce a new individual through eggs."
+    ],
+    {
+      "photo": 21,
+      "small": true
+    },
+    [
+      "When development runs in reverse",
+      "Experiments and observations show that a medusa can respond to unfavourable conditions, damage or ageing by losing its familiar swimming form. Its tissues reorganise into an intermediate cyst-like mass, from which creeping stolons and polyps can emerge. These polyps can eventually produce medusae again. The transformation is much more profound than wound healing because the animal changes its overall life-cycle form, not merely one injured part."
+    ],
+    [
+      "What happens to specialised cells?",
+      "During ordinary development, cells acquire particular identities. Reversing the life cycle requires substantial changes in tissue organisation and gene activity. One mechanism implicated in Turritopsis is transdifferentiation, in which differentiated cells acquire a different identity. Changes in gene expression, extracellular matrix and developmental regulation may also contribute. Observing a new polyp does not show that every cell from the old medusa survives or returns to a pluripotent state. Determining which cells contribute to each new tissue requires additional lineage evidence."
+    ],
+    [
+      "Reading a genome is not the same as explaining a transformation",
+      "Researchers have compared the genome of T. dohrnii with that of Turritopsis rubra and examined gene activity during reversal. Studies published in 2021 and 2022 identify candidate molecular pathways associated with cellular reprogramming, maintenance of DNA and regulation of cell state. Such work can narrow down the list of processes worth testing. But differences between species and correlations with developmental stages do not establish that a particular gene alone causes rejuvenation. Carefully controlled experiments would be needed to test individual mechanisms."
+    ],
+    [
+      "Can it really live forever?",
+      "The species can repeat the reversal process under suitable conditions. That does not make any individual immune to death. Predators, infection, environmental stress and failed transformations remain possible. Moreover, tracing a single biological individual becomes conceptually difficult when a medusa reorganises into a colonial polyp system that produces new medusae. Laboratory demonstrations of repeated reversal are not observations of a single animal living indefinitely in nature."
+    ],
+    [
+      "Why this small animal matters",
+      "Most familiar experiments on ageing examine gradual changes in an adult organism or the repair of individual tissues. Turritopsis instead allows researchers to compare two different developmental directions within one life cycle. It raises a question at the boundary of developmental biology and ageing research: which aspects of mature cellular identity are stable, and under what circumstances can the organism change them? Understanding that flexibility is valuable even if human rejuvenation is a vastly different biological challenge."
+    ]
+  ],
+  "editorialContext": {
+    "heading": "From the cyst stage to a testable research question",
+    "paragraphs": [
+      "The 2019 transcriptome study and the 2021 expression-profiling study examined molecular activity across stages of reversal. The 2021 work highlighted the intermediate cyst as a distinctive state, with expression patterns that suggest processes worth investigating rather than proving a single molecular switch.",
+      "The 2022 comparative-genomics study combined sequence comparisons with gene-expression information. Candidate differences associated with DNA maintenance and cell-state regulation help shape hypotheses. The next scientific challenge is to distinguish changes necessary for reversal from those that accompany a transformation without causing it."
+    ]
+  },
+  "study": {
+    "heading": "Study deeper: hydrozoan biology and reverse development",
+    "facts": [
+      [
+        "Scientific name",
+        "Turritopsis dohrnii (Weismann, 1883)"
+      ],
+      [
+        "Kingdom",
+        "Animalia"
+      ],
+      [
+        "Phylum",
+        "Cnidaria"
+      ],
+      [
+        "Class",
+        "Hydrozoa"
+      ],
+      [
+        "Family",
+        "Oceaniidae"
+      ],
+      [
+        "Habitat",
+        "Marine; free-swimming medusae and substrate-associated polyps"
+      ],
+      [
+        "Nutrition",
+        "Heterotrophic; captures small prey using cnidarian stinging structures"
+      ],
+      [
+        "Normal cycle",
+        "Medusa → embryo and planula → settled polyp → budding medusae"
+      ],
+      [
+        "Reversed trajectory",
+        "Medusa → intermediate cyst-like stage → stolons and polyps"
+      ],
+      [
+        "Key limitation",
+        "Repeatable reversal does not mean invulnerability or proven unlimited lifespan"
+      ]
+    ],
+    "mechanism": [
+      [
+        "Medusa stage",
+        "The adult swimming form may encounter stress or ageing."
+      ],
+      [
+        "Tissue reorganisation",
+        "The medusa loses its typical bell and tentacle organisation."
+      ],
+      [
+        "Intermediate cyst",
+        "A transformed tissue mass enters a distinctive developmental state."
+      ],
+      [
+        "Stolon and polyp development",
+        "Substrate-associated structures and polyps emerge."
+      ],
+      [
+        "Colony growth",
+        "Polyps proliferate asexually and can eventually generate medusae."
+      ]
+    ],
+    "concepts": [
+      [
+        "Medusa",
+        "The usually free-swimming body form of many cnidarians."
+      ],
+      [
+        "Polyp",
+        "A typically attached cnidarian body form."
+      ],
+      [
+        "Planula",
+        "A ciliated larval stage in many cnidarians."
+      ],
+      [
+        "Stolon",
+        "A creeping structure connecting or extending polyp growth."
+      ],
+      [
+        "Transdifferentiation",
+        "A change from one differentiated cell identity to another."
+      ],
+      [
+        "Transcriptome",
+        "The set of RNA transcripts present in a cell or tissue under specified conditions."
+      ]
+    ],
+    "questions": [
+      [
+        "Is reverse development the same as sexual reproduction?",
+        "No. Reversal transforms the medusa into an earlier body form without first generating a new embryo through fertilisation."
+      ],
+      [
+        "Does a gene expressed during reversal necessarily cause reversal?",
+        "No. Expression can reflect a cause, a consequence or a correlated process."
+      ],
+      [
+        "Why is the term immortal an oversimplification?",
+        "Repeated life-cycle reversal does not remove all causes of death or demonstrate infinite survival."
+      ],
+      [
+        "How could researchers determine which medusa cells contribute to new polyp tissues?",
+        "Use appropriate lineage-tracing methods to follow marked cells or their descendants through the transformation."
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Transcriptome characterization of reverse development (2019)",
+      "https://pubmed.ncbi.nlm.nih.gov/31619459/"
+    ],
+    [
+      "Cellular reprogramming and immortality: expression profiling (2021)",
+      "https://doi.org/10.1093/gbe/evab136"
+    ],
+    [
+      "Comparative genomics of mortal and immortal cnidarians (2022)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311/"
+    ],
+    [
+      "Genome assembly and transcriptomic analyses of repeatedly rejuvenating Turritopsis dohrnii (2022)",
+      "https://pubmed.ncbi.nlm.nih.gov/36519838/"
+    ]
+  ]
+});
