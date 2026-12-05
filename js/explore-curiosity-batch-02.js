@@ -2,6 +2,7 @@
 export const earthPhotos=[
   {
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Earth%27s_seafloor_age.png",
+    "displayUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Earth%27s_seafloor_age.png/1280px-Earth%27s_seafloor_age.png",
     "source": "https://commons.wikimedia.org/wiki/File:Earth's_seafloor_age.png",
     "author": "Fabio Crameri",
     "license": "CC BY-SA 4.0",
@@ -12,6 +13,7 @@ export const earthPhotos=[
   },
   {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Oceanic.Stripe.Magnetic.Anomalies.Scheme.svg",
+    "displayUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Oceanic.Stripe.Magnetic.Anomalies.Scheme.svg/1280px-Oceanic.Stripe.Magnetic.Anomalies.Scheme.svg.png",
     "source": "https://commons.wikimedia.org/wiki/File:Oceanic.Stripe.Magnetic.Anomalies.Scheme.svg",
     "author": "USGS; SVG adaptation by Chmee2",
     "license": "Public domain (USGS)",
