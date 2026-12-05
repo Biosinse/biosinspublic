@@ -1,5 +1,5 @@
 import {generalStudyRoot} from './general-study.mjs';
-import {generalCatalogueSection,focusExams,focusWindow} from './general-exams.mjs';
+import {generalCatalogueSection,focusExams,focusWindow,recruitmentGroups} from './general-exams.mjs';
 import {groups} from '../data/general-exams.mjs';
 import {icon,escape,breadcrumbs} from './ui.mjs';
 
@@ -46,7 +46,7 @@ const exams=[
  ['SSC MTS','10th',1,'SSC','https://ssc.gov.in/for-candidates/scheme-of-examination','Post-specific conditions apply.'],
  ['SSC CHSL','12th',2,'SSC','https://ssc.gov.in/for-candidates/cgl-exam/s40d16nackd16h0','Certain posts require specific subjects or skills.'],
  ['SSC CGL','Degree',3,'SSC',sscNotice,'Some posts have additional subject, age or physical requirements.'],
- ['UPSC Civil Services','Degree',3,'UPSC','https://www.upsc.gov.in/common-faqs/','Age, attempts, nationality and service conditions apply.'],
+ ['UPSC Civil Services Prelims','Degree',3,'UPSC','https://www.upsc.gov.in/common-faqs/','Age, attempts, nationality and service conditions apply.'],
  ['IBPS PO / MT','Degree',3,'Banking','https://www.ibps.in/index.php/management-trainees-xvi/','Check the relevant notification for qualification and age cut-off dates.'],
  ['IBPS Customer Service Associate','Degree',3,'Banking','https://www.ibps.in/index.php/clerical-cadre-xvi/','Check local language, computer and other requirements.'],
  ['RRB NTPC Undergraduate','12th',2,'Railways','https://www.rrbcdg.gov.in/2025-07-ntpcug.php','Check marks, typing and medical standards for the post.'],
@@ -60,8 +60,9 @@ const careers=[
  ['Postal / Sorting Assistant','Department of Posts','4','25,500–81,100','Postal counter, mail processing and office operations according to assignment.','Departmental examinations and promotion routes under applicable rules.'],
  ['Tax Assistant','CBDT / CBIC','4','25,500–81,100','Tax records, data processing and administrative support.','Departmental promotions subject to eligibility and vacancies.']
 ];
+const scheduledRecruitment=()=>focusExams.filter(e=>e.category==='recruitment'&&recruitmentGroups.some(g=>g.matches(e))).map(e=>/^UPSC Civil Services /.test(e.title)?{...e,title:'UPSC Civil Services 2027 · Prelims',end:e.start,dates:'23 May 2027'}:e);
 export function examinationCalendar(){
- const entries=focusExams.filter(e=>e.category==='recruitment').sort((a,b)=>a.start.localeCompare(b.start));
+ const entries=scheduledRecruitment().sort((a,b)=>a.start.localeCompare(b.start));
  return '<section class="general-notifications" aria-labelledby="exam-calendar-title"><div class="general-notifications-head"><h2 id="exam-calendar-title">Examination Calendar</h2><p>Selected published schedules through '+dateLabel(focusWindow.through)+'. Tentative and reported dates are labelled; verify the linked source.</p></div><label class="general-field">Starting month <select data-calendar-filter><option value="all">All upcoming</option>'+[...new Set(entries.map(e=>e.start.slice(0,7)))].map(m=>'<option value="'+m+'">'+new Intl.DateTimeFormat('en-IN',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T00:00:00Z'))+'</option>').join('')+'</select></label><div class="general-notice-list">'+entries.map(e=>'<article class="general-notice" data-exam-start="'+e.start+'" data-exam-end="'+e.end+'"><div><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p><p class="general-notice-meta">'+escape(e.status)+'</p></div><div class="general-notice-deadline"><a href="'+escape(e.source)+'">Schedule source</a></div></article>').join('')+'</div><p data-calendar-empty hidden>No selected examinations for this filter.</p></section>';
 }
 export function examinationFinder(){
@@ -86,7 +87,7 @@ export function dashboardPreviewRecords(){
   ...applicationNotices.map(n=>({title:n.title,meta:'Applications · Register by '+dateLabel(n.registrationEnds),start:n.opens,end:n.registrationEnds,sort:n.opens})),
   ...otherNotices.map(n=>({title:'IBPS · '+n.title,meta:({'1':'Admit cards','2':'Answer keys','3':'Results','4':'Other updates'}[n.kind]||'Updates')+' · '+dateLabel(n.date),start:n.date,sort:n.date}))
  ].sort((a,b)=>b.sort.localeCompare(a.sort));
- const calendar=focusExams.filter(e=>e.category==='recruitment').sort((a,b)=>a.start.localeCompare(b.start)).map(e=>({title:e.title,meta:e.dates+' · '+e.status,end:e.end,sort:e.start}));
+ const calendar=scheduledRecruitment().sort((a,b)=>a.start.localeCompare(b.start)).map(e=>({title:e.title,meta:e.dates+' · '+e.status,end:e.end,sort:e.start}));
  return {notifications,calendar};
 }
 function previewPanel(title,records,limit,href,linkLabel,kind){

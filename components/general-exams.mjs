@@ -36,7 +36,7 @@ const categoryIcon=slug=>{
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
 export const purposeCategories=[
- {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'UPSC, SSC, IBPS, KEA FDA & SDA and selected defence and technical exams.'},
+ {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'SSC, state recruitment, banking and insurance, railways, UPSC Prelims and other central recruitment.'},
  {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, CLAT, XAT, CMAT, NIFT and CUET PG.'},
  {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, CA Foundation & Intermediate, and GATE engineering.'}
 ];
@@ -278,10 +278,11 @@ const focusView=items=>focusNotice+examRows(items);
 // One route per major recruitment family; the same dated records are reused below.
 export const recruitmentGroups=[
  {slug:'central/ssc',emblem:'ssc',title:'SSC',description:'Staff Selection Commission examinations.',matches:e=>e.route==='central/ssc'},
- {slug:'central/banking',emblem:'banking',title:'Banking',description:'IBPS and other selected banking examinations.',matches:e=>e.route==='central/banking'},
- {slug:'central/upsc',emblem:'central',title:'UPSC',description:'Civil services, forest service, defence and engineering services.',matches:e=>e.title.startsWith('UPSC ')},
- {slug:'central/railways',emblem:'railways',title:'Railways',description:'Railway Recruitment Board examinations.',matches:e=>e.route==='central/railways'},
- {slug:'state',emblem:'state',title:'State Recruitment',description:'Karnataka examinations and community requests for other states.',matches:e=>e.route==='state/karnataka'}
+ {slug:'state',emblem:'state',title:'State Recruitment',description:'Karnataka first; expand to other states as content is developed.',matches:e=>e.route==='state/karnataka'},
+ {slug:'central/banking',emblem:'banking',title:'Banking & Insurance',description:'IBPS, SBI, RBI, NABARD and public-sector insurance recruitment.',matches:e=>e.route==='central/banking'||e.route==='central/insurance'},
+ {slug:'central/railways',emblem:'railways',title:'Railways',description:'Railway Recruitment Board and RPF examinations.',matches:e=>e.route==='central/railways'},
+ {slug:'central/upsc',emblem:'central',title:'UPSC — Prelims',description:'Civil Services Preliminary Examination: General Studies and CSAT only.',matches:e=>/^UPSC Civil Services /.test(e.title)},
+ {slug:'central/government-organisations',emblem:'professional',title:'Other Central Recruitment',description:'Selected EPFO, ESIC, FCI, Intelligence Bureau and ISRO administrative recruitment.',matches:e=>e.route==='central/government-organisations'}
 ];
 const recruitmentExams=activeExams.filter(e=>e.category==='recruitment');
 const recruitmentGroupExams=g=>recruitmentExams.filter(g.matches);
@@ -305,7 +306,21 @@ export const recruitmentSubgroups={
  'central/banking':[
   ['ibps','IBPS','PO / MT, Customer Service Associate (Clerk), Specialist Officer',/^IBPS (?!RRB)/],
   ['ibps-rrb','IBPS RRB','Office Assistant, Officer Scale I, II and III',/^IBPS RRB/],
-  ['sbi','SBI','Probationary Officer, Junior Associate and Specialist Cadre Officer',/^SBI /]
+  ['sbi','SBI','Probationary Officer, Junior Associate and Specialist Cadre Officer',/^SBI /],
+  ['rbi','RBI','Grade B General and Assistant recruitment',/^RBI /],
+  ['nabard','NABARD','Grade A, Grade B and development assistant',/^NABARD /],
+  ['lic','LIC','AAO, ADO and Assistant recruitment',/^LIC /],
+  ['niacl','NIACL','Administrative Officer and Assistant',/^NIACL /],
+  ['uiic','UIIC','Administrative Officer and Assistant',/^UIIC /],
+  ['oicl','OICL','Administrative Officer and Assistant',/^OICL /],
+  ['nicl','NICL','Administrative Officer and Assistant',/^NICL /]
+ ],
+ 'central/government-organisations':[
+  ['epfo','EPFO','EO/AO, APFC, SSA and other selected posts',/^(UPSC )?EPFO /],
+  ['esic','ESIC','SSO, UDC, MTS and stenographer recruitment',/^ESIC /],
+  ['fci','FCI','Assistant Grade III and Manager recruitment',/^FCI /],
+  ['ib','Intelligence Bureau','ACIO, Security Assistant and MTS',/^(IB|Intelligence Bureau) /],
+  ['isro-admin','ISRO Administrative Recruitment','Assistant, UDC and administrative posts',/^ISRO /]
  ],
  'central/railways':[
   ['ntpc-graduate','RRB NTPC Graduate','Graduate-level non-technical posts',/^RRB NTPC Graduate/],
@@ -362,12 +377,18 @@ export function makeGeneralExamPages(){
        const familyItems=familyGroup?recruitmentGroupExams(familyGroup):activeExams.filter(e=>e.route===g.slug+'/'+f.slug);
        const familyUrl=path(g.slug,f.slug);
        const familyKey=g.slug+'/'+f.slug;
-       if(recruitmentSubgroups[familyKey]){
-         pages.push(page(familyUrl,f.title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[f.title]],focusNotice+subgroupCards(familyKey)));
+       if(familyKey==='central/upsc'){
+         const civil=familyItems.filter(e=>/^UPSC Civil Services /.test(e.title)).map(e=>({...e,title:'UPSC Civil Services 2027 · Prelims',end:e.start,dates:'23 May 2027'}));
+         const study='/exams/general/study/';
+         const links=section('Prelims General Studies · Paper I',grid([card('History, Geography, Polity & Economy','Shared General Awareness outlines and available resources.',study+'general-awareness/','globe'),card('Environment & Ecology','Ecology, biodiversity and environmental issues.',study+'environment-sustainability/','leaf'),card('General Science','Physics, chemistry and biology.',study+'general-science/','flask')]))+section('CSAT · Paper II',grid([card('Quantitative Aptitude','Basic numeracy and data interpretation.',study+'quantitative-aptitude/','spark'),card('Reasoning','Logical and analytical reasoning.',study+'reasoning/','branch'),card('Reading Comprehension','Reading and comprehension preparation.',study+'english/','book')]))+section('Prelims practice resources',grid([card('Previous-Year Prelims Papers','Dedicated paper archive is in preparation.',null,'book','Planned'),card('Prelims Mock Tests','Dedicated mock tests are in preparation.',null,'check','Planned')]));
+         pages.push(page(familyUrl,'UPSC — Prelims','Civil Services Preliminary Examination only. Shared study resources and syllabus outlines; dedicated UPSC notes and practice are in development.',[...recruitmentCrumbs,['UPSC — Prelims']],focusView(civil)+links));
+       }else if(recruitmentSubgroups[familyKey]){
+         const title=familyGroup?.title||f.title;
+         pages.push(page(familyUrl,title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[title]],focusNotice+subgroupCards(familyKey)));
          for(const t of recruitmentSubgroups[familyKey]){
            const records=subgroupRecords(t);
            const body=focusNotice+(records.length?examRows(records):'<div class="directory-notice"><strong>Schedule not verified</strong><p>No examination date within the current preparation window has been established in this catalogue. This page is a study pathway, not an announcement of an upcoming examination.</p></div>')+preparationLinks();
-           pages.push(page(path(g.slug,f.slug,t[0]),t[1],t[2],[...recruitmentCrumbs,[f.title,familyUrl],[t[1]]],body));
+           pages.push(page(path(g.slug,f.slug,t[0]),t[1],t[2],[...recruitmentCrumbs,[title,familyUrl],[t[1]]],body));
          }
        }else pages.push(familyItems.length?page(familyUrl,f.title,'Selected upcoming exams in the current preparation window.',familyGroup?[...recruitmentCrumbs,[f.title]]:[...base,[g.title,url],[f.title]],focusView(familyItems)):page(familyUrl,'Examination outside current focus','This pathway is not in the active preparation window.',[...base,['Current focus']],'<p><a class="text-link" href="'+root+'">Browse current examinations '+icon('arrow')+'</a></p>'));
      }

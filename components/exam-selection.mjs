@@ -29,7 +29,8 @@ export function buildExamSelection(pages){
    const href=pick(general+g.slug+'/'+slug+'/');return href?[leaf(label,href)]:[];
   }));
   if(g.slug==='state')return node(g.title,[node('Karnataka',byFamily(active.filter(g.matches),'state/karnataka'))]);
-  return node(g.title,byFamily(active.filter(g.matches),'central/upsc'));
+  if(g.slug==='central/upsc')return node(g.title,[leaf('Civil Services Prelims',general+'central/upsc/','general:UPSC Civil Services 2027',false)]);
+  return node(g.title,byFamily(active.filter(g.matches),g.slug));
  });
  const other=category=>{
   const byRoute=new Map();

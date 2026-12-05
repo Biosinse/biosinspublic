@@ -109,15 +109,15 @@ test('focus catalogue contains only selected examination stages inside the agree
  assert.match(get('state/karnataka').content,/KEA FDA &amp; SDA 2026/);assert.match(get('state/karnataka/fda-sda/paper-2/kannada/alphabet').content,/ವರ್ಣಮಾಲೆ/);
 });
 
-test('recruitment opens five group cards and preserves the dated exam records',()=>{
+test('recruitment opens six prioritised group cards and preserves the dated exam records',()=>{
  const pages=makeGeneralExamPages();const get=slug=>pages.find(p=>p.path===root+slug+'/');
  const recruitment=get('recruitment');
  assert.ok(recruitment.focusDirectory);
- assert.equal((recruitment.content.match(/class="directory-card ge-category-card"/g)||[]).length,5);
+ assert.equal((recruitment.content.match(/class="directory-card ge-category-card"/g)||[]).length,6);
  assert.doesNotMatch(recruitment.content,/class="directory-card ge-focus-card"/);
- assert.deepEqual(recruitmentGroups.map(g=>g.title),['SSC','Banking','UPSC','Railways','State Recruitment']);
+ assert.deepEqual(recruitmentGroups.map(g=>g.title),['SSC','State Recruitment','Banking & Insurance','Railways','UPSC — Prelims','Other Central Recruitment']);
  const entries=focusExams.filter(e=>e.category==='recruitment');
- for(const e of entries)assert.equal(recruitmentGroups.filter(g=>g.matches(e)).length,1,e.title);
+ for(const e of entries)assert.ok(recruitmentGroups.filter(g=>g.matches(e)).length<=1,e.title);
  for(const g of recruitmentGroups){
   assert.ok(recruitment.content.includes('href="'+root+g.slug+'/"'),g.title);
   const p=get(g.slug);assert.ok(p,g.title);
@@ -137,8 +137,9 @@ test('recruitment opens five group cards and preserves the dated exam records',(
    assert.match(child.content,/href="\/exams\/english-practice\/"/);
   }
  }
- assert.match(get('central/upsc').content,/UPSC NDA &amp; NA I 2027/);
- assert.match(get('central/upsc').content,/UPSC Engineering Services 2027/);
+ assert.match(get('central/upsc').content,/UPSC Civil Services 2027 · Prelims/);
+ assert.match(get('central/upsc').content,/CSAT · Paper II/);
+ assert.doesNotMatch(get('central/upsc').content,/UPSC NDA|UPSC Engineering Services|Forest Service|mains/i);
  assert.doesNotMatch(get('central/upsc').content,/SSC CHSL|IBPS CSA/);
  assert.match(get('central/ssc/chsl').content,/SSC CHSL 2026/);
  assert.match(get('central/banking/ibps').content,/IBPS CSA/);
