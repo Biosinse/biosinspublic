@@ -32,6 +32,7 @@ export const curiosityPhotos=[
   },
   {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Dionaea_muscipula_trap_1.JPG",
+    "displayUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Dionaea_muscipula_trap_1.JPG/1280px-Dionaea_muscipula_trap_1.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Dionaea_muscipula_trap_1.JPG",
     "author": "Calyponte",
     "license": "CC BY-SA 3.0",
@@ -41,7 +42,8 @@ export const curiosityPhotos=[
     "alt": "Young green trap showing its leaf lobes, marginal cilia and sensory hairs."
   },
   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/b/bf/20220922121457%21Webb%27s_First_Deep_Field.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Webb%27s_First_Deep_Field.jpg",
+    "displayUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/1280px-Webb%27s_First_Deep_Field.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
     "author": "NASA, ESA, CSA, STScI",
     "license": "Public domain (Webb image)",
@@ -52,6 +54,7 @@ export const curiosityPhotos=[
   },
   {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Webb%E2%80%99s_First_Deep_Field_%28MIRI_and_NIRCam_Images_Side_by_Side%29_%28weic2209b%29.jpeg",
+    "displayUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Webb%E2%80%99s_First_Deep_Field_%28MIRI_and_NIRCam_Images_Side_by_Side%29_%28weic2209b%29.jpeg/1280px-Webb%E2%80%99s_First_Deep_Field_%28MIRI_and_NIRCam_Images_Side_by_Side%29_%28weic2209b%29.jpeg",
     "source": "https://commons.wikimedia.org/wiki/File:Webb%E2%80%99s_First_Deep_Field_(MIRI_and_NIRCam_Images_Side_by_Side)_(weic2209b).jpeg",
     "author": "NASA, ESA, CSA, STScI, Webb ERO Production Team",
     "license": "CC BY 4.0",

@@ -4,13 +4,14 @@ import {makePages} from '../components/pages.mjs';
 import {stories,storyPathForImage} from '../js/explore-stories-data.js';
 import {categories,storyPath} from '../data/catalog.mjs';
 import {contactEmail} from '../components/contact.mjs';
+import {escape} from '../components/ui.mjs';
 const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
 test('Explore is a mature publication with only real story and contribution links',()=>{
  const page=byPath.get('/explore/'),html=page.content;
  assert.match(html,/Beyond what we know\./);
  assert.match(html,/BioSins Editorial/);
  assert.doesNotMatch(html,/category-grid|preparation-banner|<form|<button/);
- for(const s of stories){const path=storyPathForImage(s.image);assert.ok(byPath.has(path));assert.ok(html.includes('href="'+path+'"'));assert.ok(html.includes(s.title));}
+ for(const s of stories){const path=storyPathForImage(s.image);assert.ok(byPath.has(path));assert.ok(html.includes('href="'+path+'"'));assert.ok(html.includes(escape(s.title)),s.slug+' escaped landing title');}
  assert.ok(html.includes('href="'+storyPath+'"'));
  for(const c of categories)assert.ok(byPath.has('/explore/'+c.slug+'/'));
  for(const path of ['/explore/','/explore/read/','/explore/contribute/','/explore/contribute/idea/','/explore/contribute/article/','/explore/editorial-policy/']){
