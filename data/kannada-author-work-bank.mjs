@@ -22,7 +22,7 @@ export const authorWorkBank={
 ಮಲ್ಲಿನಾಥಪುರಾಣ|ನಾಗಚಂದ್ರ|ಮಲ್ಲಿನಾಥ ತೀರ್ಥಂಕರನ ಜೈನ ಕಾವ್ಯ.|A Jain work on Mallinatha.
 ಜಗನ್ನಾಥವಿಜಯ|ರುದ್ರಭಟ್ಟ|ಕೃಷ್ಣಕಥೆಯನ್ನು ಒಳಗೊಂಡ ಚಂಪೂ ಕಾವ್ಯ.|Campū poem on Krishna.
 ಲೀಲಾವತಿ ಪ್ರಬಂಧ|ನೇಮಿಚಂದ್ರ|ಪ್ರೇಮಕಥೆಯನ್ನು ಆಧರಿಸಿದ ಚಂಪೂ ಕಾವ್ಯ; ಭಾಸ್ಕರಾಚಾರ್ಯರ ಗಣಿತ ಗ್ರಂಥವಲ್ಲ.|A romantic campū, not the mathematical treatise.
-ನೇಮಿನಾಥಪುರಾಣ|ನೇಮಿಚಂದ್ರ|22ನೇ ತೀರ್ಥಂಕರ ನೇಮಿನಾಥನ ಕಥೆ; ಅಪೂರ್ಣವಾಗಿರುವುದರಿಂದ ಅರ್ಧನೇಮಿ ಪುರಾಣ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ.|Unfinished Jain poem on Neminatha, also called Ardha Nemi Purana.
+ನೇಮಿನಾಥಪುರಾಣ|ನೇಮಿಚಂದ್ರ|22ನೇ ತೀರ್ಥಂಕರ ನೇಮಿನಾಥನ ಕಥೆಯ ಜೊತೆಗೆ ಹರಿವಂಶ ಮತ್ತು ಕುರುವಂಶದ ಕಥೆಗಳನ್ನೂ ಒಳಗೊಂಡ ಅಪೂರ್ಣ ಕಾವ್ಯ; ಅರ್ಧನೇಮಿ ಪುರಾಣ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ.|Unfinished Jain poem combining Neminatha’s story with the Harivamsha and Kuruvamsha narratives; also called Ardha Nemi Purana.
 ಯಶೋಧರ ಚರಿತೆ|ಜನ್ನ|ಹಿಂಸೆ ಮತ್ತು ಅದರ ಪರಿಣಾಮಗಳನ್ನು ಪ್ರಶ್ನಿಸುವ ಕಾವ್ಯ.|Janna’s tale of Yashodhara and the consequences of violence.
 ಅನಂತನಾಥಪುರಾಣ|ಜನ್ನ|ಅನಂತನಾಥನ ಜೀವನವನ್ನು ಆಧರಿಸಿದ ಜೈನ ಕಾವ್ಯ.|Janna’s Anantanatha narrative.
 `),
