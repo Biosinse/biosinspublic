@@ -1,0 +1,67 @@
+name: Verify live Competitive Examinations R2 card
+on:
+  push:
+    branches: ['verify/competitive-stopwatch-live']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check deployed HTML, stylesheet and approved R2 image
+        run: |
+          python - <<'PY'
+          import hashlib, time
+          from urllib.request import Request, urlopen
+          from html.parser import HTMLParser
+          origin='https://www.biosins.com'
+          sha='341be24850b85a4d38e62180d3a2ab032173dc164362af88d5f277c4ce99173c'
+          expected='https://media.biosins.com/media/v1/'+sha+'/assets/biosins-competitive-stopwatch.webp'
+          brain='https://media.biosins.com/media/v1/6355594f3a590c679d00f46dac18e256b548327e84c17173c17a2b7195fc2854/assets/biosins-academics-brain.png'
+          class Cards(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.card=None
+                  self.images={}
+                  self.links={}
+                  self.copy={}
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='a':
+                      self.card=a.get('data-category-studio')
+                      if self.card:
+                          self.links[self.card]=a.get('href')
+                          self.copy[self.card]=''
+                  if tag=='img' and self.card:
+                      self.images[self.card]=a.get('src')
+              def handle_data(self,s):
+                  if self.card: self.copy[self.card]+=s
+              def handle_endtag(self,tag):
+                  if tag=='a': self.card=None
+          def get(url):
+              with urlopen(Request(url,headers={'User-Agent':'BioSins-Media-Verification/1.0','Cache-Control':'no-cache','Accept':'*/*'}),timeout=20) as r:
+                  assert r.status==200
+                  return r.headers.get_content_type(),r.read()
+          for i in range(36):
+              try:
+                  mime,raw=get(origin+'/biology/?verify=6c986a0')
+                  assert mime=='text/html'
+                  p=Cards();p.feed(raw.decode())
+                  assert p.images.get('competitive')==expected,'New R2 card not yet live'
+                  assert p.images.get('academics')==brain
+                  assert p.links=={'academics':'/academics/','competitive':'/exams/','explore':'/explore/'}
+                  assert 'Competitive Examinations' in p.copy['competitive']
+                  assert 'Explore CSIR NET, GATE, NEET, IIT JAM and other biology examinations.' in p.copy['competitive']
+                  mime,css=get(origin+'/css/category-studio.css?verify=6c986a0')
+                  assert b'approved stopwatch; transparent R2 cutout' in css
+                  mime,raw=get(expected)
+                  assert mime=='image/webp'
+                  assert hashlib.sha256(raw).hexdigest()==sha
+                  print('LIVE VERIFIED: Competitive Examinations has approved R2 stopwatch, native text, cutout CSS, original routes; Academics remains unchanged. Exact public image checksum verified.')
+                  break
+              except Exception as e:
+                  print(f'Attempt {i+1}: {e}',flush=True)
+                  if i==35: raise
+                  time.sleep(8)
+          PY
