@@ -76,5 +76,5 @@ test('Research & PhD uses the approved stand-free cutout with native title, desc
  const body='<span class="eyebrow">Entrance exams</span><h3>Postgraduate Entrance</h3><p>Prepare for postgraduate entrance exams.</p>';
  const out=decorateCards('<a class="directory-card" href="/exams/category/pg/">'+body+'</a>');
  assert.ok(out.includes(body));assert.ok(out.includes('href="/exams/category/pg/"'));assert.ok(out.includes('data-category-studio="pg"'));
- assert.ok(out.includes('<img class="studio-pg-artwork" src="/assets/biosins-postgraduate-entrance.webp" alt="" width="1224" height="940" decoding="async">'));assert.doesNotMatch(out,/scene-pg-metal/);assert.equal(decorateCards(out),out);
+ assert.ok(out.includes('<img class="studio-pg-artwork" src="https://media.biosins.com/media/v1/f153da2494fe184cd99d9b55337b4c63c316c474ea4803bc282c6717821f30ff/assets/biosins-postgraduate-entrance.webp" alt="" width="1224" height="940" decoding="async">'));assert.doesNotMatch(out,/scene-pg-metal/);assert.equal(decorateCards(out),out);
 });
