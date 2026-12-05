@@ -24,3 +24,8 @@ test('dictionary is independent of the original banks and the landing page links
  const originalRows=pages.filter(p=>p.path.startsWith(kannadaRoot+'reference/')).reduce((n,p)=>n+(p.content.match(/<tr data-kg-bank-row>/g)||[]).length,0);
  assert.equal(originalRows,953);assert.equal(originalRows+manifest.stats.headwords,5000);
 });
+
+test('editorial Kannada notes preserve exact source-sense links',()=>{
+ const source=manifest.parts.flatMap(p=>data(p.path).records),byWord=new Map(source.map(r=>[r.word,r]));const editorial=data('data/alar-reference/editorial-01.json').records;assert.equal(editorial.length,997);assert.equal(new Set(editorial.map(r=>r.word.normalize('NFC'))).size,997);for(const r of editorial){assert.ok(byWord.get(r.word)?.senses.some(s=>s.id===r.senseId),r.word);assert.match(r.meaning,/[\u0C80-\u0CFF]/);assert.match(r.example,/[\u0C80-\u0CFF]/);assert.ok(r.meaning.trim().length>8&&r.example.trim().length>8,r.word);}
+ const page=makePages().find(p=>p.path===alarReferencePath);assert.ok(page.content.includes('997</strong><span>Headwords with Kannada study notes'));
+});
