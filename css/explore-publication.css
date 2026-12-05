@@ -82,3 +82,7 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-draft-review summary:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
 .ep-draft-review p{font-size:14px;margin:12px 0}
 .ep-draft-preview{white-space:pre-wrap;overflow-wrap:anywhere;max-height:32rem;overflow:auto;border:1px solid var(--ep-rule);border-radius:8px;padding:16px;line-height:1.7;user-select:text}
+
+.ep-backup-label{display:grid;gap:8px;font:600 14px/1.5 var(--sans);color:var(--ep-ink)}
+.ep-backup-label input{display:block;width:100%;min-width:0;max-width:100%;font:400 14px/1.5 var(--sans);color:var(--ep-ink)}
+.ep-backup-label input:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
