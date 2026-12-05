@@ -1,9 +1,11 @@
+import {storyPathForImage} from './explore-stories-data.js';
 import {photos,facts,quizzes,dayIndex} from './biology-discovery-data.js';
 const root=document.querySelector('.bio-curiosity');
 if(root){
  const f=facts[dayIndex(new Date(),facts.length)],q=quizzes[dayIndex(new Date(),quizzes.length)],photo=photos[f.image];
  const put=(key,value)=>{root.querySelector('[data-'+key+']').textContent=value};
- for(const [key,value] of Object.entries({'fact-tag':f.tag,'fact-title':f.title,'fact-text':f.text,'fact-detail':f.detail,'quiz-question':q.q}))put(key,value);
+ for(const [key,value] of Object.entries({'fact-tag':f.tag,'fact-title':f.title,'fact-text':f.text,'quiz-question':q.q}))put(key,value);
+ root.querySelector('[data-fact-link]').href=storyPathForImage(f.image);root.querySelector('[data-fact-image-link]').href=storyPathForImage(f.image);
  const figure=root.querySelector('[data-fact-photo]'),img=figure.querySelector('img');
  if(img.getAttribute('src')!==photo.url){img.width=photo.width;img.height=photo.height;img.alt=photo.alt;img.src=photo.url;}
  const caption=figure.querySelector('figcaption'),source=document.createElement('a'),license=document.createElement('a');

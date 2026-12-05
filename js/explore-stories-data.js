@@ -1,0 +1,266 @@
+export const additionalPhotos=[
+  {
+    "url": "https://media.biosins.com/media/v1/640609e888e00d10b6492fae477184d1051298e842f7ad029fb1f57d95912f63/assets/biology-discovery/black-smoker.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BlackSmoker.jpg",
+    "author": "W. R. Normark and Dudley Foster / USGS",
+    "license": "Public domain (USGS)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 4000,
+    "height": 2669,
+    "alt": "A black smoker chimney at the East Pacific Rise. Minerals precipitate as hot fluid meets cold seawater."
+  },
+  {
+    "url": "https://media.biosins.com/media/v1/961ce7259c85c2c6fe71871545e97e749a1258b77efc198fa3d22d9a4ddb3b16/assets/biology-discovery/waterbear.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Waterbear.jpg",
+    "author": "Bob Goldstein and Vicky Madden, UNC Chapel Hill",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 266,
+    "height": 266,
+    "alt": "A scanning electron micrograph of Hypsibius exemplaris."
+  },
+  {
+    "url": "https://media.biosins.com/media/v1/6a3b31d2a7b7c854538a3288370bc019e6df21902cc28e56694ca8ccf40abc2e/assets/biology-discovery/tardigrade-tun.png",
+    "source": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_tun_state_-_journal.pone.0045682.g001-3.png",
+    "author": "Schokraie et al. (2012), PLOS ONE",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "width": 1507,
+    "height": 1176,
+    "alt": "A dehydrated Milnesium tardigradum in the compact tun state."
+  },
+  {
+    "url": "https://media.biosins.com/media/v1/f50794c9dbd81ebcdd98f2afc02a3832be6f3985a1bad1e069cb491c24d0724a/assets/biology-discovery/mitotic-spindle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:0300_Flourescence_Stained.jpg",
+    "author": "OpenStax; image credit Mortadelo2005",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 675,
+    "height": 645,
+    "alt": "A newt lung cell in anaphase. Green marks the spindle, light blue the chromosomes, and red the membrane and nearby cytoplasm."
+  },
+  {
+    "url": "https://media.biosins.com/media/v1/f0ae93cdd33634f567ea18ba9cbae9e61a105c79b2b1c7cee5b0daddcd8210d7/assets/biology-discovery/jack-o-lantern-day.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Omphalotus_olearius_from_Lausanne%2C_Switzerland.jpg",
+    "author": "The Brook",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 4928,
+    "height": 3264,
+    "alt": "The orange jack-o’-lantern mushroom, Omphalotus olearius, photographed in Switzerland."
+  },
+  {
+    "url": "https://media.biosins.com/media/v1/7dc8d41db5ea43e82a00467253b1c46df05bdf63d254b9c73d554764cae907bf/assets/biology-discovery/jack-o-lantern-night.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Bioluminescence_of_Omphalotus_olearius_from_Lausanne%2C_Switzerland.png",
+    "author": "The Brook",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 4928,
+    "height": 3264,
+    "alt": "Bioluminescence from Omphalotus olearius. The camera records light that can be difficult to see with the unaided eye."
+  }
+];
+export const stories=[
+  {
+    "slug": "life-without-sunlight",
+    "title": "Life without sunlight",
+    "kicker": "The deep ocean",
+    "image": 0,
+    "deck": "Far below the reach of sunlight, hot springs on the seabed support a world that runs on chemistry.",
+    "caption": "Red-plumed tubeworms and squat lobsters crowd a vent on the Juan de Fuca Ridge.",
+    "blocks": [
+      [
+        "",
+        "Imagine descending through the ocean until even the faintest trace of daylight disappears. There is no green forest, no grass and no sunlight to power photosynthesis. Yet around certain openings in the seabed, pale worms, mussels and crabs gather in remarkable numbers. What keeps them alive?"
+      ],
+      [
+        "The ocean’s hidden hot springs",
+        "Water enters cracks in the ocean floor, warms as it circulates through hot rock, and reacts with minerals. When it returns to the ocean, it may carry dissolved metals and sulfur compounds. Some minerals form dark particles on meeting cold seawater, creating the dramatic plume of a black smoker. Animals generally live in the cooler water surrounding the hot fluid, not inside the hottest jet."
+      ],
+      {
+        "photo": 4
+      },
+      [
+        "Food made from chemistry",
+        "Plants use light energy to make organic compounds from carbon dioxide. Around vents, certain bacteria and archaea do something different. They obtain energy by oxidising substances such as hydrogen sulfide or hydrogen. That energy allows them to build organic matter from carbon dioxide. This is chemosynthesis. These microscopic producers feed an entire community, either directly or through partnerships with animals."
+      ],
+      [
+        "The worm that carries its own food factory",
+        "The giant tubeworm Riftia pachyptila has no functional digestive tract as an adult. Instead, a special organ called the trophosome contains vast numbers of bacteria. The worm supplies its partners with chemicals and oxygen through its circulation. The bacteria make organic nutrients that support the worm. The bright red plume helps exchange dissolved substances with the surrounding water."
+      ],
+      [
+        "A different way to think about life",
+        "Vent communities show that sunlight is not the only energy source available to living things. Many still depend indirectly on photosynthesis because oxygen in seawater has a biological origin. But their local primary production can be powered by chemistry. That distinction is one reason vents are so fascinating to researchers studying how life might survive in dark environments, including oceans on other worlds. The discovery of these communities in 1977 changed our picture of the deep sea from an apparently sparse wilderness to a place of unexpected biological invention."
+      ]
+    ],
+    "refs": [
+      [
+        "NOAA — Chemosynthesis",
+        "https://www.pmel.noaa.gov/eoi/nemo/explorer/concepts/chemosynthesis.html"
+      ],
+      [
+        "Woods Hole Oceanographic Institution — Hydrothermal vents",
+        "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/"
+      ],
+      [
+        "Natural History Museum — Life at hydrothermal vents",
+        "https://www.nhm.ac.uk/discover/survival-at-hydrothermal-vents.html"
+      ]
+    ]
+  },
+  {
+    "slug": "extreme-survivors",
+    "title": "The tiny animals that can wait for rain",
+    "kicker": "Extreme survivors",
+    "image": 1,
+    "deck": "A tardigrade can seem like a creature from another planet. Its extraordinary abilities begin in ordinary places, including the damp moss beneath our feet.",
+    "caption": "A tardigrade seen from below using scanning electron microscopy.",
+    "blocks": [
+      [
+        "",
+        "Look closely at a patch of moss after rain. Between its leaves, microscopic films of water can shelter tiny animals with plump bodies and four pairs of short legs. These are tardigrades, sometimes called water bears. Most are less than a millimetre long. Under a microscope their deliberate movements and little clawed feet make them surprisingly recognisable."
+      ],
+      [
+        "A life that needs water",
+        "A tardigrade is an animal, with organs, muscles and a nervous system. Different species feed on algae, bacteria, plant cells or other tiny animals. Although many live on land, they need water around them to remain active. A drying patch of moss therefore presents a serious problem: water is necessary for normal cellular chemistry, yet it can disappear within hours."
+      ],
+      {
+        "photo": 5,
+        "small": true
+      },
+      [
+        "When the world dries up",
+        "Many tardigrades can respond to gradual drying by withdrawing their legs and contracting into a rounded form called a tun. Their metabolism becomes extremely low. This state, known as anhydrobiosis, is one form of cryptobiosis. It is not ordinary sleep. As water disappears, cellular structures face stresses that would damage most active animals."
+      ],
+      {
+        "photo": 6
+      },
+      [
+        "How cells hold themselves together",
+        "Research has identified several families of proteins that help tardigrades tolerate water loss. Some unusual proteins can form protective structures as conditions change, helping other cellular components retain their organisation. Different species use different combinations of protective mechanisms. Scientists are investigating these molecules for possible applications in preserving sensitive biological material."
+      ],
+      [
+        "Extraordinary does not mean indestructible",
+        "Tardigrades have survived remarkable laboratory experiments, but survival depends on the species, its state and the intensity and duration of exposure. An actively crawling animal is not equivalent to a dehydrated tun. Heat, radiation and prolonged stress can still kill them. Their story is more interesting than the myth of an immortal animal: evolution has equipped some of them with ways to endure a temporary loss of the very conditions that make active life possible."
+      ],
+      [
+        "After the rain",
+        "If the animal survives and water returns, it can rehydrate and resume movement. What looked like a tiny, lifeless speck may once again begin to crawl. For an animal whose entire world can be a film of water on a leaf, the ability to wait is a remarkable adaptation."
+      ]
+    ],
+    "refs": [
+      [
+        "Zoological Journal of the Linnean Society — Tardigrade proteins and anhydrobiosis",
+        "https://doi.org/10.1093/zoolinnean/zlad066"
+      ],
+      [
+        "PLOS ONE — Comparative proteomics of active and anhydrobiotic tardigrades",
+        "https://doi.org/10.1371/journal.pone.0045682"
+      ]
+    ]
+  },
+  {
+    "slug": "the-microscopic-world",
+    "title": "The hidden architecture of a cell",
+    "kicker": "The microscopic world",
+    "image": 2,
+    "deck": "Inside a cell is a constantly changing network of fibres, transport routes and molecular machinery. Fluorescence microscopy makes parts of that hidden world visible.",
+    "caption": "Fluorescently labelled HeLa cells: actin in red, microtubules in cyan and nuclei in blue.",
+    "blocks": [
+      [
+        "",
+        "A cell is not simply a bag of liquid with a nucleus floating inside it. Its interior is organised with exquisite precision. Tiny structures help it change shape, move materials and divide. In a conventional microscope, many of these details are difficult to distinguish because the components are almost transparent. Fluorescence gives researchers a way to highlight selected parts of this busy interior."
+      ],
+      [
+        "Making a molecule glow",
+        "A fluorescent molecule absorbs light and then emits light, usually at a longer wavelength. Scientists can attach fluorescent labels to selected structures. A microscope illuminates the sample with suitable excitation light and separates the emitted light from the illumination. The result is a map showing where the labels are concentrated. Different labels can reveal different structures in the same cell."
+      ],
+      [
+        "Reading the colours",
+        "The red strands in the opening image are actin filaments. They contribute to cell shape and movement and help cells divide their cytoplasm. The cyan network is formed by microtubules, hollow structures assembled from tubulin. They serve as tracks for transporting cargo and reorganise during cell division. The blue regions mark nuclei, where most of the cell’s DNA is stored. These are assigned fluorescent signals, not the natural colours of the cellular structures."
+      ],
+      [
+        "Catching a cell in the act of dividing",
+        "When a cell divides, microtubules assemble into a spindle that helps separate copies of its chromosomes. In the image below, the chromosomes have begun moving toward opposite ends of a dividing cell. This stage is called anaphase. The arrangement is not static: the spindle changes over time, and its molecular motors and associated proteins help coordinate movement."
+      ],
+      {
+        "photo": 7,
+        "small": true
+      },
+      [
+        "From a picture to an experiment",
+        "A beautiful image can become scientific evidence when researchers use appropriate controls. They can compare healthy and treated cells, track fluorescent proteins in living specimens, or measure where molecules appear over time. They must also consider limitations: labels can alter the structures being studied, intense illumination may damage cells, and a bright signal does not automatically reveal the exact amount of a molecule."
+      ],
+      [
+        "A world in motion",
+        "Images like these offer a glimpse of the engineering inside every living cell. The next time a cell appears as a simple circle in a textbook, remember the networks that organise its interior. Much of modern biology begins with the ability to see a structure, ask how it behaves, and design a way to find out."
+      ]
+    ],
+    "refs": [
+      [
+        "Nikon MicroscopyU — Introduction to fluorescence microscopy",
+        "https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy"
+      ],
+      [
+        "Fluorescence microscopy: a concise guide to imaging methods",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805368/"
+      ],
+      [
+        "OpenStax — Anatomy and Physiology",
+        "https://openstax.org/books/anatomy-and-physiology/pages/3-introduction"
+      ]
+    ]
+  },
+  {
+    "slug": "natures-living-lights",
+    "title": "When the forest begins to glow",
+    "kicker": "Nature’s living lights",
+    "image": 3,
+    "deck": "After sunset, some mushrooms reveal a secret that ordinary daylight conceals: they make their own light.",
+    "caption": "Mycena chlorophos photographed at Hachijojima botanical park, Japan.",
+    "blocks": [
+      [
+        "",
+        "A fallen branch can look unremarkable in the afternoon. Return after darkness falls, and in some forests tiny mushrooms may emit a faint green glow. There is no battery inside them, no reflection from the moon and no need for ultraviolet light. The light is made by chemistry inside the fungus."
+      ],
+      [
+        "A chemical reaction becomes light",
+        "The phenomenon is called bioluminescence. In glowing fungi, an enzyme called luciferase helps a molecule known as luciferin react with oxygen. Fungal luciferin is derived from caffeic acid, a compound involved in cellular metabolism. During the reaction, an excited product releases some of its energy as visible light. The glow is a consequence of molecular reactions, not of the fungus becoming hot enough to shine."
+      ],
+      [
+        "The same mushroom, two different worlds",
+        "Omphalotus olearius is an orange mushroom often called a jack-o’-lantern. Some tissues can emit a subtle greenish light in darkness. The photographs below show its familiar appearance and its less familiar glow. Long-exposure photography can make weak light easier to see, so a photograph may look brighter than the experience of standing beside the fungus."
+      ],
+      {
+        "photo": 8
+      },
+      {
+        "photo": 9
+      },
+      [
+        "Why spend energy on light?",
+        "A glow may attract insects in some species, potentially helping move spores to new locations. However, the ecological role of light is not established for every luminous fungus. Different fungi glow in different tissues and under different conditions. Researchers can test such ideas by comparing how insects respond to glowing and non-glowing specimens."
+      ],
+      [
+        "A living lamp is not a fluorescent lamp",
+        "Fluorescence requires a supply of external light to excite a molecule. Bioluminescence creates light through a chemical reaction. This distinction explains why luminous fungi can glow in otherwise complete darkness. Researchers also study fungal light-producing genes to develop biological reporters that reveal the activity of living cells."
+      ],
+      [
+        "Look, but do not taste",
+        "There is a quiet pleasure in knowing that ordinary-looking forest organisms can carry such unusual chemistry. Never use a glow to identify whether a mushroom is edible; some luminous species, including Omphalotus olearius, are poisonous. Observe wild fungi without disturbing them. Nature’s small lights are reminders that the most surprising discoveries sometimes begin with simply looking again."
+      ]
+    ],
+    "refs": [
+      [
+        "Mechanism and color modulation of fungal bioluminescence",
+        "https://pubmed.ncbi.nlm.nih.gov/28508049/"
+      ],
+      [
+        "The living light from fungi — review",
+        "https://www.sciencedirect.com/science/article/pii/S1389556724000042"
+      ]
+    ]
+  }
+];
+export const storySlugs=["life-without-sunlight","extreme-survivors","the-microscopic-world","natures-living-lights"];
+export const storyPathForImage=i=>'/explore/discoveries/'+storySlugs[i]+'/';

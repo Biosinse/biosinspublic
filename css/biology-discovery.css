@@ -37,3 +37,8 @@
 @media(max-width:900px){.biology-landing-page .bio-daily-grid{grid-template-columns:1fr}.biology-landing-page .bio-fact-image img{max-height:320px}}
 @media(max-width:680px){.biology-landing-page .bio-discovery-heading{display:block}.biology-landing-page .bio-discovery-heading>p{margin-top:8px}.biology-landing-page .bio-discover-grid{grid-template-columns:1fr}.biology-landing-page .bio-fact{grid-template-columns:1fr}.biology-landing-page .bio-fact-image img{height:auto;min-height:0;max-height:300px}.biology-landing-page .bio-discover-card figure img{aspect-ratio:16/9}}
 @media print{.biology-landing-page .bio-curiosity,.biology-landing-page .bio-discover{break-inside:auto}}
+
+.biology-landing-page .bio-article-link{display:inline-flex;margin-top:15px;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:650;color:var(--studio-category-ink)}
+.biology-landing-page .bio-fact-image>a{display:block;flex:1 1 auto;min-height:0}
+.biology-landing-page .bio-discover-image-link{display:block}
+.biology-landing-page .bio-discover-card h3 a{color:inherit}
