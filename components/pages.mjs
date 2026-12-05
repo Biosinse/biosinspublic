@@ -123,9 +123,10 @@ add('/explore/contribute/','Contribute to Explore','Share an original idea or ar
 add('/explore/contribute/idea/','Share an idea','Send an original scientific question or observation by email.','explore',exploreContribution('idea'),'explore-publication-page',publicationOptions);
 add('/explore/contribute/article/','Submit an article','Send a scientific essay, blog or research story by email.','explore',exploreContribution('article'),'explore-publication-page',publicationOptions);
 add('/explore/editorial-policy/','Editorial principles','BioSins editorial review, attribution and corrections.','explore',exploreEditorialPolicy(),'explore-publication-page',publicationOptions);
-for(const s of stories)add(storyPathForImage(s.image),s.title,s.deck,'explore',discoveryStory(s),'explore-discovery-page',{styles:['/css/explore-stories.css']});
+const exploreReaderOptions={styles:['/css/explore-stories.css'],scripts:['/js/explore-reader.js']};
+for(const s of stories)add(storyPathForImage(s.image),s.title,s.deck,'explore',discoveryStory(s),'explore-discovery-page',exploreReaderOptions);
 for(const c of categories){if(c.slug==='discoveries')add('/explore/discoveries/',c.name,c.description,'explore',exploreArchive('Discoveries'),'explore-publication-page',{...publicationOptions,indexable:true});else add('/explore/'+c.slug+'/',c.name,c.description,'explore',categoryPage(c));}
-add(storyPath,'A cell’s living boundary','Explore how a lipid bilayer becomes a functional cell boundary.','explore',exploreStory());
+add(storyPath,'A cell’s living boundary','Explore how a lipid bilayer becomes a functional cell boundary.','explore',exploreStory(),'explore-discovery-page',exploreReaderOptions);
 add('/search/','Search','Find reference pages by learning mode and topic.','',searchPage());
 add('/library/','Open library','Search across published resources and reviewed questions.','',libraryPage(),'open-library-page',{indexable:false});
 add('/updates/','Library updates','Published highlights and BioSins development priorities.','',updatesPage());
