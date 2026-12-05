@@ -1,0 +1,55 @@
+name: Verify live Academics R2 card
+on:
+  push:
+    branches: ['verify/academics-r2-live']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify public production HTML and exact media bytes
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, time
+          from urllib.request import Request, urlopen
+          from html.parser import HTMLParser
+          expected = 'https://media.biosins.com/media/v1/6355594f3a590c679d00f46dac18e256b548327e84c17173c17a2b7195fc2854/assets/biosins-academics-brain.png'
+          class Card(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.card = None
+                  self.images = []
+                  self.cards = []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'a':
+                      self.card = a.get('data-category-studio')
+                      if self.card: self.cards.append(self.card)
+                  if tag == 'img' and self.card == 'academics':
+                      self.images.append(a.get('src'))
+              def handle_endtag(self, tag):
+                  if tag == 'a': self.card = None
+          def get(url):
+              with urlopen(Request(url, headers={'User-Agent':'BioSins-Media-Verification/1.0','Cache-Control':'no-cache','Accept':'*/*'}), timeout=20) as r:
+                  return r.status, r.headers.get_content_type(), r.read()
+          for i in range(5):
+              try:
+                  status, mime, raw = get('https://www.biosins.com/biology/?verify=94c3dff')
+                  assert status == 200 and mime == 'text/html'
+                  parser = Card()
+                  parser.feed(raw.decode())
+                  assert expected in parser.images, 'Production Academics card is not yet R2-linked'
+                  assert all(x in parser.cards for x in ('academics','competitive','explore'))
+                  status, mime, raw = get(expected)
+                  assert status == 200 and mime == 'image/png'
+                  assert hashlib.sha256(raw).hexdigest() == '6355594f3a590c679d00f46dac18e256b548327e84c17173c17a2b7195fc2854'
+                  print('LIVE VERIFIED: production Biology HTML contains the approved R2 Academics image; all three cards present; public PNG SHA-256 matches.')
+                  break
+              except Exception as exc:
+                  print(f'Attempt {i+1}: {exc}', flush=True)
+                  if i == 4: raise
+                  time.sleep(5)
+          PY
