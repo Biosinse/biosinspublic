@@ -25,7 +25,10 @@ test('contribution pages are functional email routes with truthful availability 
  assert.match(html,/No minimum word or page count/);
  assert.match(html,/not an online upload form/);
  assert.match(html,/Submission does not guarantee publication/);
- assert.doesNotMatch(html,/<form|<button|type="file"/);
+ assert.doesNotMatch(html,/<form|type="file"/);
+ assert.match(html,/data-explore-draft/);
+ assert.match(html,/Nothing is uploaded or submitted here/);
+ assert.ok(byPath.get('/explore/contribute/'+kind+'/').scripts.includes('/js/explore-contributor.js'));
  }
  assert.match(byPath.get('/explore/editorial-policy/').content,/not formal peer review/);
 });
