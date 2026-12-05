@@ -92,3 +92,24 @@ html[data-reading-size=larger] .bio-story-page{--reader-scale:1.3}
 .bio-editorial-context h2{font:400 calc(clamp(25px,3vw,36px)*var(--reader-scale))/1.2 var(--serif);color:var(--ink);margin:8px 0 18px;overflow-wrap:break-word}
 .bio-editorial-context p:not(.eyebrow){font-size:calc(clamp(17px,1.5vw,19px)*var(--reader-scale));line-height:1.85;color:var(--body);margin:0 0 24px;overflow-wrap:break-word}
 .bio-editorial-context a{color:var(--reader-accent);text-decoration:underline;text-underline-offset:3px}
+
+/* Optional deeper reading, visually separate from the narrative. */
+.bio-study-dossier{margin:42px 0 30px;padding:clamp(18px,4vw,32px);border:1px solid var(--line);border-radius:16px;background:var(--surface);scroll-margin-top:110px;color:var(--body)}
+.bio-study-dossier h2{font:400 calc(clamp(26px,3vw,36px)*var(--reader-scale))/1.2 var(--serif);color:var(--ink);margin:8px 0 14px;overflow-wrap:anywhere}
+.bio-study-dossier h3{color:var(--ink);font:650 calc(17px*var(--reader-scale))/1.5 var(--sans);margin:26px 0 12px}
+.bio-study-dossier p,.bio-study-dossier dd,.bio-study-dossier li{font-size:calc(15px*var(--reader-scale));line-height:1.65;overflow-wrap:anywhere}
+.bio-study-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;margin:0}
+.bio-study-facts>div{min-width:0;border-top:1px solid var(--line);padding:12px 0}
+.bio-study-facts dt{font-size:calc(12px*var(--reader-scale));font-weight:700;color:var(--reader-accent);margin:0 0 4px}
+.bio-study-facts dd{margin:0}
+.bio-study-flow{list-style:none;counter-reset:study;margin:0;padding:0;display:grid;gap:10px}
+.bio-study-flow li{counter-increment:study;border-left:2px solid var(--reader-accent);padding:10px 14px;background:var(--bg,var(--surface));border-radius:0 8px 8px 0;position:relative}
+.bio-study-flow strong{display:block;color:var(--ink)}
+.bio-study-flow strong::before{content:counter(study,decimal-leading-zero) " · ";color:var(--reader-accent)}
+.bio-study-flow span{display:block}
+.bio-study-questions details{border-top:1px solid var(--line);padding:12px 0}
+.bio-study-questions summary{cursor:pointer;min-height:44px;box-sizing:border-box;padding:8px 0;font-weight:650;color:var(--ink);font-size:calc(15px*var(--reader-scale));overflow-wrap:anywhere}
+.bio-study-questions p{margin:8px 0 12px}
+.bio-study-dossier .bio-study-note{color:var(--muted);font-size:calc(12px*var(--reader-scale));margin-top:20px}
+@media(max-width:550px){.bio-study-facts{grid-template-columns:1fr}.bio-study-dossier{padding:16px;scroll-margin-top:88px}}
+@media print{.bio-study-dossier{break-inside:auto;background:white}}

@@ -12,7 +12,12 @@ test('all existing Explore publications have sourced research context and preser
  assert.ok(html.includes('id="story-research"'));assert.ok(html.includes('href="#story-research"'));
  for(const paragraph of s.editorialContext.paragraphs)assert.ok(html.includes(escape(paragraph)));
  assert.equal(new Set(s.refs.map(r=>r[1])).size,s.refs.length);
- assert.ok(s.refs.some(r=>r[1].startsWith('https://pubmed.ncbi.nlm.nih.gov/')||r[1].includes('PMC3805368')));
+ if(s.image===14){
+  assert.ok(s.refs.some(r=>r[1].startsWith('https://academic.oup.com/mnras/article/')));
+  assert.ok(s.refs.some(r=>r[1].startsWith('https://science.nasa.gov/')));
+ }else{
+  assert.ok(s.refs.some(r=>r[1].startsWith('https://pubmed.ncbi.nlm.nih.gov/')||r[1].includes('PMC3805368')));
+ }
  }
  const visual=pages.get(storyPath).content;assert.match(visual,/4098863/);assert.match(visual,/786399/);assert.match(visual,/id="story-research"/);
 });

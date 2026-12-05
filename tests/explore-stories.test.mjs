@@ -1,1 +1,46 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {stories,additionalPhotos,storyPathForImage} from '../js/explore-stories-data.js';import {discoveryStory,exploreDiscoveries} from '../components/explore-stories.mjs';import {biologyDiscovery} from '../components/biology-discovery.mjs';test('four full science stories use credited original R2 photographs and linked discovery cards',()=>{assert.equal(stories.length,4);assert.equal(additionalPhotos.length,6);for(const s of stories){const html=discoveryStory(s);assert.ok(s.blocks.filter(Array.isArray).length>=5);assert.ok((html.match(/class="bio-story-figure/g)||[]).length>=2);assert.match(html,/Further reading/);assert.match(html,/creativecommons.org/);assert.ok(exploreDiscoveries().includes(storyPathForImage(s.image)));assert.ok(biologyDiscovery().includes(storyPathForImage(s.image)));}});
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {stories,additionalPhotos,storyPathForImage} from '../js/explore-stories-data.js';
+import {photos} from '../js/biology-discovery-data.js';
+import {discoveryStory,exploreDiscoveries} from '../components/explore-stories.mjs';
+import {biologyDiscovery} from '../components/biology-discovery.mjs';
+import {curiosityStories,curiosityPhotos} from '../js/explore-curiosity-batch-01.js';
+
+test('original science features preserve their existing routes and R2 imagery',()=>{
+ const original=['life-without-sunlight','extreme-survivors','the-microscopic-world','natures-living-lights'];
+ original.forEach((slug,i)=>{
+  assert.equal(storyPathForImage(i),'/explore/discoveries/'+slug+'/');
+  assert.match(photos[i].url,/^https:\/\/media\.biosins\.com\//);
+  assert.ok(biologyDiscovery().includes(storyPathForImage(i)));
+ });
+ assert.ok(additionalPhotos.slice(0,6).every(p=>p.url.startsWith('https://media.biosins.com/')));
+});
+test('all published features contain complete text, multiple credited images and real story links',()=>{
+ const all=[...photos,...additionalPhotos];
+ assert.equal(new Set(stories.map(s=>s.slug)).size,stories.length);
+ assert.equal(new Set(stories.map(s=>s.image)).size,stories.length);
+ for(const s of stories){
+  const html=discoveryStory(s);
+  assert.ok(s.blocks.filter(Array.isArray).length>=5);
+  assert.ok((html.match(/class="bio-story-figure/g)||[]).length>=2);
+  assert.match(html,/Further reading/);
+  assert.match(html,/creativecommons.org/);
+  assert.ok(exploreDiscoveries().includes(storyPathForImage(s.image)));
+  for(const index of [s.image,...s.blocks.filter(b=>!Array.isArray(b)).map(b=>b.photo)]){
+   const p=all[index];assert.ok(p);assert.ok(p.alt&&p.author&&p.source&&p.licenseUrl&&p.width>0&&p.height>0);
+  }
+ }
+});
+test('new curiosity features include optional learning sections and attributed visuals',()=>{
+ assert.equal(curiosityStories.length,3);assert.equal(curiosityPhotos.length,6);
+ for(const s of curiosityStories){
+  assert.ok(stories.includes(s));
+  const html=discoveryStory(s);
+  assert.match(html,/id="story-study"/);assert.match(html,/href="#story-study"/);
+  assert.match(html,/Optional learning companion/);
+  assert.ok(s.study.facts.length>=8);assert.ok(s.study.mechanism.length>=5);
+  assert.ok(s.study.concepts.length>=4);assert.ok(s.study.questions.length>=3);
+  assert.ok(s.refs.length>=4);
+  assert.match(html,/bio-study-questions/);assert.match(html,/bio-study-flow/);
+ }
+});
