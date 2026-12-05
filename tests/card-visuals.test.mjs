@@ -26,7 +26,7 @@ test('visual roles reflect navigation depth without repeating icon artwork',()=>
 });
 
 test('category studio selects a dedicated full scene without altering the destination',()=>{
- const items=[['/academics/','academics','biosins-academics-brain.png'],['/exams/category/ug/','ug','scene-ug-metal'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','scope-metal'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
+ const items=[['/academics/','academics','biosins-academics-brain.png'],['/exams/category/ug/','ug','biosins-undergraduate-entrance.png'],['/exams/category/pg/','pg','scene-pg-metal'],['/exams/category/research/','research','scope-metal'],['/exams/category/teaching/','teaching','scene-teaching-metal'],['/exams/category/applied/','applied','scene-applied-metal'],['/exams/general/recruitment/','recruitment','exam-calculator'],['/exams/general/entrance/','entrance','scene-entrance-metal'],['/exams/general/eligibility/','eligibility','scene-eligibility-metal']];
  for(const [href,kind,marker] of items){const out=decorateCards('<a class="hub-item biology-pathway-card" href="'+href+'"><h3>Example</h3></a>');assert.ok(out.includes('href="'+href+'"'));assert.ok(out.includes('data-category-studio="'+kind+'"'));assert.ok(out.includes(marker));assert.equal(decorateCards(out),out);}
 });
 
@@ -48,4 +48,16 @@ test('approved Competitive Examinations stopwatch preserves native copy, link an
  assert.doesNotMatch(out,/id="scope-metal"/);
  assert.equal(decorateCards(out),out);
  assert.doesNotMatch(out,/artwork-05-competitive-campus/);
+});
+
+test('approved Undergraduate Entrance artwork preserves the complete card and uses the verified R2 image',()=>{
+ const body='<span class="eyebrow">Entrance exams</span><h2>Undergraduate Entrance</h2><p>Prepare for undergraduate entrance exams.</p>';
+ const card='<a class="hub-item biology-pathway-card" href="/exams/category/ug/">'+body+'</a>';
+ const out=decorateCards(card);
+ assert.ok(out.includes('href="/exams/category/ug/"'));
+ assert.ok(out.includes('data-category-studio="ug"'));
+ assert.ok(out.includes(body));
+ assert.ok(out.includes('<img class="studio-ug-artwork" src="https://media.biosins.com/media/v1/e34e4d59af9750012b955e5a43883a79af3915eccdc36843cdfe92b90af4bd10/assets/biosins-undergraduate-entrance.png" alt="" width="1254" height="1254" decoding="async">'));
+ assert.doesNotMatch(out,/scene-ug-metal/);
+ assert.equal(decorateCards(out),out);
 });
