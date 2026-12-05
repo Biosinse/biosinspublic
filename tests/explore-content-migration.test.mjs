@@ -12,7 +12,10 @@ test('all existing Explore publications have sourced research context and preser
  assert.ok(html.includes('id="story-research"'));assert.ok(html.includes('href="#story-research"'));
  for(const paragraph of s.editorialContext.paragraphs)assert.ok(html.includes(escape(paragraph)));
  assert.equal(new Set(s.refs.map(r=>r[1])).size,s.refs.length);
- if(s.image===14){
+ if(s.slug==='the-ocean-floor-that-records-earths-magnetic-history'){
+  assert.ok(s.refs.some(r=>r[1].includes('10.1029/2020GC009214')));
+  assert.ok(s.refs.some(r=>r[1].startsWith('https://pubs.usgs.gov/')));
+ }else if(s.image===14){
   assert.ok(s.refs.some(r=>r[1].startsWith('https://academic.oup.com/mnras/article/')));
   assert.ok(s.refs.some(r=>r[1].startsWith('https://science.nasa.gov/')));
  }else{
