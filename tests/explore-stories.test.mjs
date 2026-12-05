@@ -72,3 +72,15 @@ test('verified external previews preserve full-resolution and credit links',()=>
   assert.match(html,/Reduced-resolution preview/);
  }
 });
+
+test('scientific editorial articles use connected prose and sourced open questions',()=>{
+ for(const s of stories){
+  assert.ok(s.blocks.filter(Array.isArray).length>=5);
+  assert.ok(s.blocks.filter(b=>Array.isArray(b)&&b[0]).length<=2);
+  assert.ok(s.openQuestions.length>=2);
+  const html=discoveryStory(s);
+  assert.match(html,/id="story-open-questions"/);assert.match(html,/href="#story-open-questions"/);
+  for(const [question,source] of s.openQuestions){assert.ok(question.endsWith('?'));assert.ok(s.refs.some(r=>r[1]===source));}
+  assert.ok(html.indexOf('id="story-open-questions"')<html.indexOf('id="story-references"'));
+ }
+});
