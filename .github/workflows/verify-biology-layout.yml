@@ -1,0 +1,95 @@
+name: Biology responsive browser verification
+on:
+  push:
+    branches: ['verify/biology-desktop-proportions']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build local preview and retain original mobile stylesheet
+        run: |
+          npm run build
+          git show 6c986a0d71640cdd94a74c9a6c3a980a7eaab6fa:css/category-studio.css > "$RUNNER_TEMP/original-category-studio.css"
+      - name: Install Chromium test runner
+        run: |
+          npm install --prefix "$RUNNER_TEMP/biosins-browser" --no-audit --no-fund playwright@1.56.1
+          "$RUNNER_TEMP/biosins-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Test desktop and mobile geometry in light and dark mode
+        run: |
+          python3 -m http.server 8765 --directory dist > "$RUNNER_TEMP/biosins-http.log" 2>&1 &
+          mkdir -p browser-screenshots
+          node <<'JS'
+          const assert=require('node:assert/strict');
+          const {chromium}=require(process.env.RUNNER_TEMP+'/biosins-browser/node_modules/playwright');
+          const url=process.env.BIOSINS_TEST_URL||'http://127.0.0.1:8765/biology/';
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            async function measure(page){
+              return page.evaluate(()=>{
+                const rect=e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}};
+                const cards=[...document.querySelectorAll('.biology-pathway-grid > a')];
+                return {viewport:innerWidth,scroll:document.documentElement.scrollWidth,footer:rect(document.querySelector('.site-footer')),cards:cards.map(c=>({
+                  kind:c.dataset.categoryStudio,card:rect(c),title:rect(c.querySelector('h2')),p:rect(c.querySelector('p')),art:rect(c.querySelector('.editorial-card-scene')),display:getComputedStyle(c).display,pWidth:getComputedStyle(c.querySelector('p')).width,src:c.querySelector('img')?.src||null,background:getComputedStyle(c).backgroundImage
+                }))};
+              });
+            }
+            async function open(page,dark){
+              const response=await page.goto(url,{waitUntil:'domcontentloaded'});assert.equal(response.status(),200);
+              await page.evaluate(dark=>{document.documentElement.dataset.readingDark=String(dark)},dark);
+              await page.evaluate(()=>document.fonts.ready);
+              await page.locator('.biology-pathway-grid img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
+              await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+            }
+            for(const [w,h] of [[980,1800],[1024,768],[1280,800],[1440,900],[768,1024]]){
+              for(const dark of [false,true]){
+                const page=await browser.newPage({viewport:{width:w,height:h},deviceScaleFactor:1});
+                await open(page,dark);
+                const m=await measure(page);assert.equal(m.cards.length,3);assert.ok(m.scroll<=w+1,'horizontal overflow');
+                assert.deepEqual(m.cards.map(c=>c.kind),['academics','competitive','explore']);
+                assert.ok(m.cards[0].src.startsWith('https://media.biosins.com/'));assert.ok(m.cards[1].src.startsWith('https://media.biosins.com/'));
+                for(const c of m.cards){
+                  assert.equal(c.display,'grid');assert.ok(c.card.h<=c.card.w+1,'card too tall: '+JSON.stringify(c));
+                  assert.ok(c.p.w>=c.art.w*1.4,'description too narrow');
+                  assert.ok(c.p.right<=c.art.x+1,'text overlaps artwork');
+                  assert.ok(c.p.bottom<=c.card.bottom+1,'description clipped');
+                  assert.ok(c.art.bottom<=c.card.bottom+1,'artwork clipped');
+                }
+                if(w>=901){
+                  assert.ok(m.cards.every(c=>Math.abs(c.card.y-m.cards[0].card.y)<1),'desktop row not aligned');
+                  assert.ok(m.cards.every(c=>Math.abs(c.card.h-m.cards[0].card.h)<1),'card heights differ');
+                }
+                assert.ok(m.footer.y-Math.max(...m.cards.map(c=>c.card.bottom))<=100,'excessive footer gap');
+                await page.screenshot({path:'browser-screenshots/desktop-'+w+'-'+(dark?'dark':'light')+'.png',fullPage:true});
+                console.log('PASS',w,h,dark?'dark':'light',JSON.stringify(m.cards.map(c=>({kind:c.kind,width:Math.round(c.card.w),height:Math.round(c.card.h),textWidth:Math.round(c.p.w)}))),'footer gap',Math.round(m.footer.y-Math.max(...m.cards.map(c=>c.card.bottom))));
+                await page.close();
+              }
+            }
+            for(const dark of [false,true]){
+              const page=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
+              await open(page,dark);const current=await measure(page);
+              await page.screenshot({path:'browser-screenshots/mobile-'+(dark?'dark':'light')+'.png',fullPage:true});
+              await page.route('**/css/category-studio.css',route=>route.fulfill({path:process.env.RUNNER_TEMP+'/original-category-studio.css',contentType:'text/css'}));
+              await open(page,dark);const baseline=await measure(page);
+              assert.deepEqual(current,baseline,'mobile geometry or theme changed');
+              assert.ok(current.scroll<=390+1,'mobile overflow');console.log('PASS mobile unchanged',dark?'dark':'light');
+              await page.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Retain responsive screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: biology-responsive-screenshots
+          path: browser-screenshots/
+          if-no-files-found: ignore
