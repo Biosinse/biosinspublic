@@ -120,6 +120,57 @@ export const stories=[
       ]
     ],
     "openQuestions": ["How much primary production in different vent ecosystems depends on oxygen-independent metabolism?","Which chemical environments on the early Earth could have sustained the first self-maintaining metabolic networks?"],
+    "study": {
+  "heading": "Study deeper: Chemosynthesis and vent ecosystems",
+  "facts": [
+    [
+      "Primary producer",
+      "Microorganism that fixes inorganic carbon"
+    ],
+    [
+      "Electron donor",
+      "Hydrogen sulfide or hydrogen, depending on metabolism"
+    ],
+    [
+      "Symbiosis",
+      "Close association between organisms"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Mixing",
+      "Vent fluid meets seawater"
+    ],
+    [
+      "Oxidation",
+      "Microbes obtain energy from chemical reactions"
+    ],
+    [
+      "Carbon fixation",
+      "Energy supports synthesis of organic molecules"
+    ],
+    [
+      "Food web",
+      "Organic matter supports consumers"
+    ]
+  ],
+  "concepts": [
+    [
+      "Chemolithoautotrophy",
+      "Growth using inorganic electron donors and inorganic carbon"
+    ],
+    [
+      "Redox gradient",
+      "Difference in chemical oxidation state that can support metabolism"
+    ]
+  ],
+  "questions": [
+    [
+      "Do all vent organisms fix carbon?",
+      "No. Many consume organic matter or depend on symbiotic microbes."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "When a geological expedition became a biological discovery",
       "paragraphs": [
@@ -184,6 +235,57 @@ export const stories=[
       ]
     ],
     "openQuestions": ["Why do different tardigrade lineages use different combinations of protective molecules?","Which forms of molecular damage limit survival during repeated drying and rehydration?"],
+    "study": {
+  "heading": "Study deeper: Anhydrobiosis and cellular protection",
+  "facts": [
+    [
+      "Anhydrobiosis",
+      "Reversible state associated with extreme water loss"
+    ],
+    [
+      "Tun",
+      "Contracted form adopted by many tardigrades"
+    ],
+    [
+      "Taxonomy",
+      "Tardigrada is an animal phylum"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Drying",
+      "Water availability decreases"
+    ],
+    [
+      "Protection",
+      "Protective molecules and structural changes limit damage"
+    ],
+    [
+      "Dormancy",
+      "Metabolic activity becomes extremely low"
+    ],
+    [
+      "Recovery",
+      "Rehydration permits cellular activity to resume"
+    ]
+  ],
+  "concepts": [
+    [
+      "Vitrification",
+      "Formation of a glass-like state that restricts molecular movement"
+    ],
+    [
+      "Cryptobiosis",
+      "State of greatly reduced or undetectable metabolic activity"
+    ]
+  ],
+  "questions": [
+    [
+      "Are all tardigrades equally resistant?",
+      "No. Tolerance varies with species, life stage and conditions."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "What happens to proteins when water disappears?",
       "paragraphs": [
@@ -249,6 +351,57 @@ export const stories=[
       ]
     ],
     "openQuestions": ["How do cells coordinate local filament growth with changes in force across the whole cell?","How do different cytoskeletal networks cooperate to maintain organisation in crowded living cells?"],
+    "study": {
+  "heading": "Study deeper: Cytoskeletal organisation",
+  "facts": [
+    [
+      "Actin filaments",
+      "Support shape, movement and contraction"
+    ],
+    [
+      "Microtubules",
+      "Support transport and chromosome segregation"
+    ],
+    [
+      "Intermediate filaments",
+      "Provide mechanical resilience in many animal cells"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Assembly",
+      "Protein subunits form filaments"
+    ],
+    [
+      "Organisation",
+      "Associated proteins arrange and crosslink filaments"
+    ],
+    [
+      "Transport",
+      "Motor proteins move cargo along suitable tracks"
+    ],
+    [
+      "Remodelling",
+      "Filament turnover changes cellular architecture"
+    ]
+  ],
+  "concepts": [
+    [
+      "Polarity",
+      "Structural directionality of actin filaments and microtubules"
+    ],
+    [
+      "Dynamic instability",
+      "Switching between growth and shrinkage of microtubules"
+    ]
+  ],
+  "questions": [
+    [
+      "Are cytoskeletal filaments permanent?",
+      "No. Many undergo regulated assembly and disassembly."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "What a fluorescence image can—and cannot—tell us",
       "paragraphs": [
@@ -320,6 +473,57 @@ export const stories=[
       ]
     ],
     "openQuestions": ["Why has light production been retained in some fungal lineages but lost in others?","Under which natural conditions does fungal light measurably improve reproductive success?"],
+    "study": {
+  "heading": "Study deeper: Fungal bioluminescence",
+  "facts": [
+    [
+      "Luciferin",
+      "Light-producing reaction substrate"
+    ],
+    [
+      "Luciferase",
+      "Enzyme catalysing the light-producing reaction"
+    ],
+    [
+      "Caffeic acid",
+      "Metabolic precursor in the fungal light pathway"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Precursor conversion",
+      "Caffeic acid is converted through intermediate steps"
+    ],
+    [
+      "Luciferin synthesis",
+      "Hispidin is hydroxylated to form fungal luciferin"
+    ],
+    [
+      "Oxidation",
+      "Luciferase catalyses an oxygen-dependent reaction"
+    ],
+    [
+      "Emission",
+      "An excited product releases light"
+    ]
+  ],
+  "concepts": [
+    [
+      "Bioluminescence",
+      "Light generated by biochemical reactions"
+    ],
+    [
+      "Fluorescence",
+      "Light emission following absorption of external radiation"
+    ]
+  ],
+  "questions": [
+    [
+      "Does glowing prove a mushroom is edible?",
+      "No. Some luminous fungi are poisonous."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "Why a glowing mushroom is an experiment in evolution",
       "paragraphs": [
