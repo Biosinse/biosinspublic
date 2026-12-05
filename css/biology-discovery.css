@@ -1,0 +1,39 @@
+/* Biology discovery dashboard; scoped to the Biology landing, native theme variables. */
+.biology-landing-page .bio-curiosity,.biology-landing-page .bio-discover{padding-block:clamp(20px,3vw,40px);border-top:1px solid var(--studio-category-line);color:var(--studio-category-ink)}
+.biology-landing-page .bio-discovery-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.biology-landing-page .bio-discovery-heading h2{font-family:var(--serif);font-size:clamp(27px,3.2vw,43px);line-height:1.1;letter-spacing:-.035em;font-weight:400;margin:7px 0 0;color:var(--studio-category-ink)}
+.biology-landing-page .bio-discovery-heading>p{font-size:14px;color:var(--studio-category-copy);max-width:32ch}
+.biology-landing-page .bio-curiosity .eyebrow,.biology-landing-page .bio-discover .eyebrow{color:var(--studio-category-copy);font-size:10px;letter-spacing:.11em;text-transform:uppercase}
+.biology-landing-page .bio-daily-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.biology-landing-page :is(.bio-fact,.bio-quiz,.bio-discover-card){min-width:0;border:1px solid var(--studio-category-line);border-radius:22px;background:var(--studio-category-paper);color:var(--studio-category-ink);overflow:hidden;box-shadow:0 4px 20px #183b300a}
+.biology-landing-page .bio-fact{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:linear-gradient(130deg,var(--studio-category-paper),var(--studio-category-green))}
+.biology-landing-page :is(.bio-fact-copy,.bio-quiz,.bio-discover-copy){padding:clamp(16px,2.3vw,28px)}
+.biology-landing-page :is(.bio-fact,.bio-quiz,.bio-discover-card) h3{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.2vw,34px);line-height:1.12;color:var(--studio-category-ink);margin:10px 0 14px;letter-spacing:-.035em}
+.biology-landing-page :is(.bio-fact,.bio-quiz,.bio-discover-card) p:not(.eyebrow){font-size:14px;line-height:1.65;color:var(--studio-category-copy)}
+.biology-landing-page .bio-fact .bio-topic{font-size:12px;margin-top:12px}
+.biology-landing-page .bio-fact-image{display:flex;flex-direction:column;min-width:0;background:#172720;margin:0}
+.biology-landing-page .bio-fact-image img{flex:1 1 auto;min-height:200px;max-height:420px;width:100%;height:100%;object-fit:contain;object-position:center}
+.biology-landing-page :is(.bio-fact-image,.bio-discover-card figure) figcaption{font-size:10px;line-height:1.5;padding:8px 12px;color:var(--studio-category-copy);background:var(--studio-category-paper);overflow-wrap:anywhere}
+.biology-landing-page :is(.bio-fact-image,.bio-discover-card figure) figcaption a{text-decoration:underline;text-underline-offset:2px;color:inherit}
+.biology-landing-page .bio-more{margin-top:16px;border-top:1px solid var(--studio-category-line);padding-top:12px}
+.biology-landing-page .bio-more summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--studio-category-ink);min-height:30px;list-style-position:inside}
+.biology-landing-page .bio-more p{margin-top:8px}
+.biology-landing-page .bio-quiz-question{font-weight:650;color:var(--studio-category-ink)!important;margin:0 0 12px}
+.biology-landing-page .bio-options{display:grid;gap:7px;padding:0;margin:0;border:0;min-width:0}
+.biology-landing-page .bio-options button{display:flex;gap:10px;align-items:center;min-height:40px;text-align:left;border:1px solid var(--studio-category-line);border-radius:9px;padding:8px 12px;color:var(--studio-category-ink);background:transparent;font:inherit;font-size:13px;cursor:pointer;line-height:1.45}
+.biology-landing-page .bio-options button span{flex:0 0 23px;font-weight:650;color:var(--studio-category-copy)}
+.biology-landing-page .bio-options button:hover:not(:disabled){background:var(--studio-category-green)}
+.biology-landing-page .bio-options button[data-result=correct]{background:var(--studio-category-green);border:2px solid #78a575}
+.biology-landing-page .bio-options button[data-result=incorrect]{border:2px solid #bf7868}
+.biology-landing-page .bio-options button:disabled{cursor:default;opacity:1}
+.biology-landing-page .bio-feedback{margin-top:12px;padding:12px;border-radius:9px;background:var(--studio-category-green)}
+.biology-landing-page .bio-retry{color:var(--studio-category-ink);text-decoration:underline;font-size:13px;padding:12px 0;cursor:pointer}
+.biology-landing-page [hidden]{display:none!important}
+.biology-landing-page .bio-discover-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.biology-landing-page .bio-discover-card figure{margin:0;background:#172720}
+.biology-landing-page .bio-discover-card figure img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#172720}
+.biology-landing-page .bio-discover-card h3{font-size:clamp(22px,2vw,30px)}
+.biology-landing-page .bio-discover{padding-bottom:clamp(32px,5vw,64px)}
+@media(max-width:900px){.biology-landing-page .bio-daily-grid{grid-template-columns:1fr}.biology-landing-page .bio-fact-image img{max-height:320px}}
+@media(max-width:680px){.biology-landing-page .bio-discovery-heading{display:block}.biology-landing-page .bio-discovery-heading>p{margin-top:8px}.biology-landing-page .bio-discover-grid{grid-template-columns:1fr}.biology-landing-page .bio-fact{grid-template-columns:1fr}.biology-landing-page .bio-fact-image img{height:auto;min-height:0;max-height:300px}.biology-landing-page .bio-discover-card figure img{aspect-ratio:16/9}}
+@media print{.biology-landing-page .bio-curiosity,.biology-landing-page .bio-discover{break-inside:auto}}
