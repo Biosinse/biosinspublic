@@ -133,6 +133,13 @@ for(const [slug,p] of Object.entries(info))add('/'+slug+'/',slug[0].toUpperCase(
 add('/404/','Page not found','This page could not be found.','',`<div class="container narrow">${pageIntro({eyebrow:'404 / A small detour',title:'Let’s find your<br><em>way back.</em>',description:'This page is not in the BioSins collection. Search for a topic or return to the homepage.',crumbs:[['Page not found']]})}${button('Search the collection','/search/','outline')}${button('Return home','/')}</div>`);
 applyQuickRevisionHubs(pages);
 addExamGuides(pages);
+for(const page of pages){
+ const isReader=/(?:^|\s)note-page(?:\s|$)/.test(page.bodyClass||'')||/<article class="(?:ge-lesson|content-prose state-gk-content)"|class="up-note-article"/.test(page.content);
+ const isChapterIndex=/class="(?:up-note-row|ecology-outline-section)"/.test(page.content)&&!isReader;
+ if(!isReader&&!isChapterIndex)continue;
+ page.bodyClass=(page.bodyClass||'')+' reader-studio-page '+(isReader?'reader-studio-note':'reader-studio-index');
+ page.styles=[...new Set([...(page.styles||[]),'/css/reader-studio.css'])];
+}
 const unlisted=new Set(['/search/','/saved/','/404/',
  ...levels.filter(l=>l.status!=='available').map(l=>'/academics/'+l.slug+'/'),
  ...exams.filter(e=>!e.active).map(e=>'/exams/'+e.slug+'/'),
