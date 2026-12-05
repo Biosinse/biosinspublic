@@ -10,3 +10,6 @@ Run node --test tests/accounts-pilot.test.mjs (Node 22).
 
 ## Free-tier runtime probes (1.1.1-pilot)
 Private POST /v1/test/scrypt-async and /v1/test/pbkdf2-async use synthetic input and fixed independently calculated test vectors, one full-strength derivation per request. Existing auth endpoints are unchanged and public registration remains disabled. Repeated successful probes do not by themselves establish reliable free-tier registration under load. No parameter reductions or use of client-provided hashes as passwords. If both probes fail, consider passkeys rather than weakening KDFs.
+
+### Native Web Crypto probe (1.1.2-pilot)
+Private POST /v1/test/webcrypto checks the same 600,000-iteration SHA-256 PBKDF2 vector via crypto.subtle. The probe has its own 8/minute private D1 limit and reports only a bounded diagnostic stage (never raw exception messages or credentials). A platform CPU termination can still return a Cloudflare HTML error. No production authentication changes. If full-strength hashing fails, do not reduce iterations to fit a platform cap; evaluate passkeys instead.

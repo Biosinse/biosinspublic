@@ -1,6 +1,6 @@
 import { scrypt, pbkdf2, scryptSync, randomBytes, createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
-const VERSION='1.1.1-pilot';
+const VERSION='1.1.2-pilot';
 const ORIGINS=new Set(['https://biosins.com','https://www.biosins.com']);
 const HOSTS=new Set(['api.biosins.com','biosins-api.hellobiogig.workers.dev']);
 const COOKIE='__Host-biosins_session';
@@ -66,6 +66,20 @@ export default {async fetch(req,env){
   const secret=env.AUTH_TEST_TOKEN;
   if(typeof secret!=='string'||!/^[a-f0-9]{64}$/.test(secret)||!eq(req.headers.get('X-BioSins-Test'),secret))fail(503,'Accounts are not open yet');
   if(!origin||!ORIGINS.has(origin))fail(403,'Origin required');
+  if(p==='/v1/test/webcrypto'&&req.method==='POST'){
+   // Synthetic probe only. Never exposes exception text, request content or secrets.
+   try{await limit(db,secret,'webcrypto-probe','all',8,60)}catch(e){if(e.status)throw e;return json(req,{stage:'database-rate-limit',hashing:false,registration_enabled:false},503)}
+   const input=new TextEncoder().encode('BioSins-synthetic-runtime-test-v1'),salt=Buffer.from('00112233445566778899aabbccddeeff','hex');
+   try{
+    const key=await crypto.subtle.importKey('raw',input,'PBKDF2',false,['deriveBits']);
+    const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},key,256);
+    const hashing=eq(Buffer.from(bits).toString('hex'),'fd39de0a1bb11ceb84dcc7a76991f5558590702ad3ea1409930e18b60867414b');
+    return json(req,{algorithm:'webcrypto-pbkdf2-sha256-600000',stage:'complete',hashing,registration_enabled:false},hashing?200:503);
+   }catch(e){
+    const reason=/iterations?|iteration count/i.test(String(e?.message||''))?'iteration-limit':e?.name==='NotSupportedError'?'not-supported':'crypto-operation-failed';
+    return json(req,{algorithm:'webcrypto-pbkdf2-sha256-600000',stage:reason,hashing:false,registration_enabled:false},503);
+   }
+  }
   if(req.method==='POST'){
    await limit(db,secret,'pilot-global','all',120,60);
    await run(db,'DELETE FROM security_limits WHERE (scope,identifier_hash) IN (SELECT scope,identifier_hash FROM security_limits WHERE expires_at<=? LIMIT 100)',now());
