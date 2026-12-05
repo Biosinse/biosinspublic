@@ -54,3 +54,34 @@ test('software authenticator verifies real ES256 registration and login, rejects
  assert.equal((await call('/v1/passkey/login/verify',{ticket:login.body.ticket,credential:assertion})).status,401);
  const progress=await call('/v1/learning',undefined,{Cookie:l.cookie});assert.equal(progress.status,200,JSON.stringify(progress.body));assert.equal(progress.body.progress[0].progress,75);
 });
+
+function makeAuthenticator(){
+ const {publicKey,privateKey}=generateKeyPairSync('ec',{namedCurve:'prime256v1'}),jwk=publicKey.export({format:'jwk'}),id=randomBytes(32),cid=b64(id);
+ const cose=Buffer.concat([Buffer.from([0xa5]),int(1),int(2),int(3),int(-7),int(-1),int(1),int(-2),bytes(Buffer.from(jwk.x,'base64url')),int(-3),bytes(Buffer.from(jwk.y,'base64url'))]);
+ let counter=0;
+ return {cid,register(options){const auth=Buffer.concat([digest('biosins.com'),Buffer.from([0x45,0,0,0,0]),Buffer.alloc(16),Buffer.from([0,id.length]),id,cose]);const att=Buffer.concat([Buffer.from([0xa3]),str('fmt'),str('none'),str('attStmt'),Buffer.from([0xa0]),str('authData'),longBytes(auth)]);return {id:cid,rawId:cid,type:'public-key',clientExtensionResults:{},response:{clientDataJSON:b64(client('webauthn.create',options.challenge)),attestationObject:b64(att),transports:['internal']}}},login(options,handle){const data=client('webauthn.get',options.challenge),ad=Buffer.alloc(37);digest('biosins.com').copy(ad);ad[32]=5;ad.writeUInt32BE(++counter,33);return {id:cid,rawId:cid,type:'public-key',clientExtensionResults:{},response:{clientDataJSON:b64(data),authenticatorData:b64(ad),signature:b64(sign('sha256',Buffer.concat([ad,digest(data)]),privateKey)),userHandle:handle}}}};
+}
+test('recovery creates a replacement passkey, rotates recovery key, revokes old sessions and preserves learning',async()=>{
+ const username='recovery_test',one=makeAuthenticator(),two=makeAuthenticator();
+ const o=await call('/v1/passkey/register/options',{username,privacyAcknowledged:true});assert.equal(o.status,200,JSON.stringify(o.body));
+ const a=await call('/v1/passkey/register/verify',{ticket:o.body.ticket,credential:one.register(o.body.options)});assert.equal(a.status,201,JSON.stringify(a.body));
+ assert.equal((await call('/v1/progress',{resource_id:'recovery/lesson',progress:88,completed:false},{Cookie:a.cookie})).status,200);
+ assert.equal((await call('/v1/bookmark',{resource_id:'recovery/lesson',saved:true},{Cookie:a.cookie})).status,200);
+ const before=sql.prepare('SELECT id FROM accounts WHERE username=?').get(username).id;
+ const oldLogin=await call('/v1/passkey/login/options',{username});assert.equal(oldLogin.status,200);
+ assert.equal((await call('/v1/passkey/recover/options',{username,recovery_key:'AAAAA-AAAAA-AAAAA-AAAAA'})).status,401);
+ const r=await call('/v1/passkey/recover/options',{username,recovery_key:a.body.recovery_key});assert.equal(r.status,200,JSON.stringify(r.body));assert.equal(r.body.options.user.id,o.body.options.user.id);
+ const stale=await call('/v1/passkey/recover/options',{username,recovery_key:a.body.recovery_key});assert.equal(stale.status,200);
+ const payload={ticket:r.body.ticket,credential:two.register(r.body.options)};
+ const done=await call('/v1/passkey/recover/verify',payload);assert.equal(done.status,200,JSON.stringify(done.body));assert.notEqual(done.body.recovery_key,a.body.recovery_key);
+ assert.equal((await call('/v1/passkey/recover/verify',payload)).status,401);
+ assert.equal((await call('/v1/passkey/recover/verify',{ticket:stale.body.ticket,credential:makeAuthenticator().register(stale.body.options)})).status,401);
+ assert.equal((await call('/v1/passkey/recover/options',{username,recovery_key:a.body.recovery_key})).status,401);
+ assert.equal((await call('/v1/me',undefined,{Cookie:a.cookie})).status,401);
+ assert.equal((await call('/v1/passkey/login/verify',{ticket:oldLogin.body.ticket,credential:one.login(oldLogin.body.options,o.body.options.user.id)})).status,401);
+ const l=await call('/v1/passkey/login/options',{username});assert.equal(l.status,200);assert.deepEqual(l.body.options.allowCredentials.map(x=>x.id),[two.cid]);
+ const login=await call('/v1/passkey/login/verify',{ticket:l.body.ticket,credential:two.login(l.body.options,o.body.options.user.id)});assert.equal(login.status,200,JSON.stringify(login.body));
+ const data=await call('/v1/learning',undefined,{Cookie:login.cookie});assert.equal(data.status,200);assert.equal(data.body.progress[0].progress,88);assert.equal(data.body.bookmarks[0].resource_id,'recovery/lesson');
+ assert.equal(sql.prepare('SELECT id FROM accounts WHERE username=?').get(username).id,before);
+ assert.equal(sql.prepare('SELECT count(*) n FROM passkey_credentials WHERE account_id=?').get(before).n,1);
+});

@@ -49,7 +49,7 @@ async function limit(db,secret,scope,id,max,window){
 }
 const resource=x=>typeof x==='string'&&/^[a-zA-Z0-9_./:-]{1,180}$/.test(x)?x:fail(400,'Invalid resource identifier');
 
-const VERSION='1.2.1-passkey-pilot',RP='biosins.com',TTL=300;
+const VERSION='1.2.2-passkey-pilot',RP='biosins.com',TTL=300;
 const encode=b=>Buffer.from(b).toString('base64url');
 const decode=b=>new Uint8Array(Buffer.from(b,'base64url'));
 const handle=id=>encode(new TextEncoder().encode(id));
@@ -58,9 +58,9 @@ const isID=s=>typeof s==='string'&&/^[A-Za-z0-9_-]{16,1400}$/.test(s);
 const allowedTransports=new Set(['usb','nfc','ble','internal','hybrid','smart-card']);
 const transports=x=>Array.isArray(x)?[...new Set(x.filter(t=>allowedTransports.has(t)))]:[];
 const credential=b=>{if(!b||typeof b!=='object'||!isID(b.id)||b.rawId!==b.id||b.type!=='public-key'||!b.response||typeof b.response!=='object')fail(400,'Invalid passkey response');return b};
-async function challenge(db,{purpose,username,id,origin,options,existing=false}){
+async function challenge(db,{purpose,username,id,origin,options,existing=false,authorizationHash=null}){
  const ticket=random();const t=now();
- await run(db,'INSERT INTO passkey_challenges(id,challenge,purpose,username,user_handle,account_id,origin,created_at,expires_at) VALUES(?,?,?,?,?,?,?,?,?)',ticket,options.challenge,purpose,username,handle(id),existing?id:null,origin,t,t+TTL);
+ await run(db,'INSERT INTO passkey_challenges(id,challenge,purpose,username,user_handle,account_id,origin,authorization_hash,created_at,expires_at) VALUES(?,?,?,?,?,?,?,?,?,?)',ticket,options.challenge,purpose,username,handle(id),existing?id:null,origin,authorizationHash,t,t+TTL);
  return {ticket,options};
 }
 async function consume(db,ticket,purpose,origin){
@@ -100,6 +100,33 @@ export default {async fetch(req,env){
  const id=idFromHandle(c.user_handle),k=recoveryKey(),t=random();
  try{await db.batch([statement(db,'INSERT INTO accounts(id,username,password_hash) VALUES(?,?,?)',id,c.username,marker),statement(db,'INSERT INTO recovery_keys(account_id,key_hash) VALUES(?,?)',id,keyHash(k)),statement(db,'INSERT INTO passkey_credentials(credential_id,account_id,public_key,sign_count,transports,device_type,backed_up) VALUES(?,?,?,?,?,?,?)',cred.id,id,encode(cred.publicKey),cred.counter,JSON.stringify(transports(cred.transports)),info.credentialDeviceType,Number(info.credentialBackedUp)),statement(db,'INSERT INTO sessions(token_hash,account_id,expires_at) VALUES(?,?,?)',sessionHash(t),id,now()+LIFE)])}catch(e){if(/unique constraint/i.test(String(e)))fail(409,'Username or passkey unavailable');throw e}
  return json(req,{username:c.username,recovery_key:k},201,{'Set-Cookie':cookie(t)});}
+ if(p==='/v1/passkey/recover/options'){
+ exactFields(b,['username','recovery_key']);const u=name(b.username);
+ await limit(db,secret,'passkey-recover',u,5,1800);
+ if(!normalKey(b.recovery_key))invalid();
+ const old=keyHash(b.recovery_key);
+ const a=await first(db,'SELECT a.id FROM accounts a JOIN recovery_keys r ON r.account_id=a.id WHERE a.username=? AND a.status=? AND a.password_hash=? AND r.key_hash=?',u,'active',marker,old);if(!a)invalid();
+ const options=await generateRegistrationOptions({rpName:'BioSins',rpID:RP,userName:u,userDisplayName:u,userID:new TextEncoder().encode(a.id),timeout:120000,attestationType:'none',supportedAlgorithmIDs:[-7],authenticatorSelection:{residentKey:'required',userVerification:'required'}});
+ return json(req,await challenge(db,{purpose:'recover',username:u,id:a.id,origin,options,existing:true,authorizationHash:old}));}
+ if(p==='/v1/passkey/recover/verify'){
+ exactFields(b,['ticket','credential']);const response=credential(b.credential);const c=await consume(db,b.ticket,'recover',origin);
+ if(!c.account_id||!c.authorization_hash)invalid();
+ let v;try{v=await verifyRegistrationResponse({response,expectedChallenge:c.challenge,expectedOrigin:c.origin,expectedRPID:RP,requireUserVerification:true,supportedAlgorithmIDs:[-7]})}catch{invalid()}
+ if(!v?.verified||!v.registrationInfo)invalid();const info=v.registrationInfo,cred=info.credential;
+ if(cred.id!==response.id||!['singleDevice','multiDevice'].includes(info.credentialDeviceType))invalid();
+ const id=c.account_id,k=recoveryKey(),next=keyHash(k),n=now();
+ // Recovery requires a newly created credential, not reuse of any existing key.
+ if(await first(db,'SELECT credential_id FROM passkey_credentials WHERE credential_id=?',cred.id))fail(409,'Create a new passkey for recovery');
+ // All mutations are conditional on the newly rotated, unguessable recovery verifier.
+ // A stale or competing recovery has no effect, and failed inserts roll back the batch.
+ const result=await db.batch([
+ statement(db,'UPDATE recovery_keys SET key_hash=?,created_at=? WHERE account_id=? AND key_hash=? AND EXISTS(SELECT 1 FROM accounts WHERE id=? AND status=? AND password_hash=?)',next,n,id,c.authorization_hash,id,'active',marker),
+ statement(db,'DELETE FROM passkey_credentials WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next),
+ statement(db,'INSERT INTO passkey_credentials(credential_id,account_id,public_key,sign_count,transports,device_type,backed_up) SELECT ?,?,?,?,?,?,? FROM recovery_keys WHERE account_id=? AND key_hash=?',cred.id,id,encode(cred.publicKey),cred.counter,JSON.stringify(transports(cred.transports)),info.credentialDeviceType,Number(info.credentialBackedUp),id,next),
+ statement(db,'DELETE FROM sessions WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next),
+ statement(db,'DELETE FROM passkey_challenges WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next)]);
+ if(changes(result[0])!==1||changes(result[2])!==1)invalid();
+ return json(req,{username:c.username,recovery_key:k,message:'Account recovered; save the new recovery key and sign in again'},200,{'Set-Cookie':cookie('',0)});}
  if(p==='/v1/passkey/login/options'){
  exactFields(b,['username']);const u=name(b.username);await limit(db,secret,'passkey-login',u,10,900);
  const a=await first(db,'SELECT id FROM accounts WHERE username=? AND status=? AND password_hash=?',u,'active',marker);if(!a)invalid();
