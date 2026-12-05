@@ -133,7 +133,7 @@ main .biology-pathways a[data-category-studio=competitive]>p{
 /* Biology landing: compact desktop composition, independent of viewport height.
    Keep the existing single-column mobile treatment (<=680px) untouched. */
 @media screen and (min-width:681px){
- .biology-landing-page main{min-height:0}
+ body.biology-landing-page main#main{min-height:0;padding-bottom:0}
  .biology-landing-page .biology-pathways{max-width:1320px;margin-inline:auto}
  .biology-landing-page .biology-pathways .page-intro{padding-block:clamp(24px,3vw,40px)}
  .biology-landing-page .biology-pathways .page-intro h1{font-size:clamp(39px,4.6vw,64px)}
