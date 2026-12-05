@@ -86,3 +86,12 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-backup-label{display:grid;gap:8px;font:600 14px/1.5 var(--sans);color:var(--ep-ink)}
 .ep-backup-label input{display:block;width:100%;min-width:0;max-width:100%;font:400 14px/1.5 var(--sans);color:var(--ep-ink)}
 .ep-backup-label input:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
+
+/* Contributor editor: focused actions, readable status and touch-friendly controls. */
+.ep-draft .ep-draft-help,.ep-draft .ep-draft-state{font-size:14px;line-height:1.55;color:var(--ep-ink);overflow-wrap:anywhere;margin:0}
+.ep-draft-controls{margin-block:20px;padding-top:16px;border-top:1px solid var(--ep-rule)}
+.ep-draft-controls .ep-actions{margin:12px 0}
+.ep-draft-review summary{min-height:44px;padding-block:10px;box-sizing:border-box}
+.ep-draft-preview:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
+.ep-draft [data-draft-status]:not(:empty),.ep-draft [data-draft-email-feedback]:not(:empty){padding:12px;border:1px solid var(--ep-rule);border-radius:8px;color:var(--ep-ink);overflow-wrap:anywhere}
+@media(max-width:480px){.ep-draft-controls .ep-actions{display:grid;grid-template-columns:minmax(0,1fr)}.ep-draft-controls .ep-action{width:100%;box-sizing:border-box}.ep-draft-fields textarea{max-width:100%;min-width:0}.ep-draft-review{margin-block:8px}}
