@@ -1,4 +1,4 @@
-name: Biology responsive browser verification
+name: Biology live responsive browser verification
 on:
   push:
     branches: ['verify/biology-desktop-proportions']
@@ -23,7 +23,18 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/biosins-browser" --no-audit --no-fund playwright@1.56.1
           "$RUNNER_TEMP/biosins-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Confirm the exact stylesheet is available on production
+        run: |
+          for attempt in $(seq 1 36); do
+            if curl -fsSL --max-time 15 -H 'Cache-Control: no-cache' 'https://www.biosins.com/css/category-studio.css' -o "$RUNNER_TEMP/live-category-studio.css" && cmp -s css/category-studio.css "$RUNNER_TEMP/live-category-studio.css"; then
+              echo 'Production stylesheet matches approved desktop CSS exactly'; break
+            fi
+            if [ "$attempt" = 36 ]; then echo 'Production stylesheet has not matched'; exit 1; fi
+            sleep 5
+          done
       - name: Test desktop and mobile geometry in light and dark mode
+        env:
+          BIOSINS_TEST_URL: https://www.biosins.com/biology/
         run: |
           python3 -m http.server 8765 --directory dist > "$RUNNER_TEMP/biosins-http.log" 2>&1 &
           mkdir -p browser-screenshots
