@@ -10,6 +10,17 @@ export function draftText(value){
  const d=normalizeDraft(value);
  return [d.title,d.body,d.credit?'Preferred public credit: '+d.credit:'',d.references?'References / image credits:\n'+d.references:''].filter(Boolean).join('\n\n');
 }
+// The conservative URL budget is a compatibility fallback, not a writing limit.
+export function prepareContributionEmail(kind,value,recipient){
+ if(!/^[a-zA-Z0-9._+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(recipient))throw new Error('Invalid editorial address');
+ const subject=kind==='article'?'BioSins Explore — Article submission':'BioSins Explore — Original idea';
+ const base='mailto:'+recipient+'?subject='+encodeURIComponent(subject);
+ const text=draftText(value);
+ const fallback=base+'&body='+encodeURIComponent('I would like to share a contribution with BioSins Explore. My text is pasted below or attached.\n\n');
+ let url;
+ try{url=base+'&body='+encodeURIComponent(text.replace(/\r\n|\r|\n/g,'\r\n'));}catch{return {url:fallback,includesDraft:false};}
+ return url.length<=1800?{url,includesDraft:true}:{url:fallback,includesDraft:false};
+}
 export function parseDraft(raw){return raw===null?null:normalizeDraft(JSON.parse(raw));}
 export function readDraft(storage,kind){return parseDraft(storage.getItem(draftKey(kind)));}
 export function draftChanged(storage,kind,baseline){return storage.getItem(draftKey(kind))!==baseline;}
@@ -34,6 +45,14 @@ export function initContributor(root){
  root.querySelector('[data-draft-save]').addEventListener('click',()=>{try{if(conflict()){tell(conflictMessage);return;}writeDraft(storage(),kind,get());baseline=JSON.stringify(get());snapshot=baseline;tell('Draft saved in this browser only. Nothing was submitted.');}catch{tell('Draft could not be saved. Export a copy to keep your work.');}});
  root.querySelector('[data-draft-restore]').addEventListener('click',()=>{if(dirty()&&!window.confirm('Replace unsaved writing with the saved draft? Export a copy first if needed.'))return;try{restore();tell(baseline===null?'No saved draft on this browser. Editor reset.':'Saved draft restored.');}catch{tell('The saved draft could not be read. Your writing has not been replaced.');}});
  window.addEventListener('storage',event=>{if(event.key===draftKey(kind)||event.key===null)tell(conflictMessage);});
+ root.querySelector('[data-draft-email]').addEventListener('click',()=>{
+  try{
+   const handoff=prepareContributionEmail(kind,get(),root.dataset.editorialEmail);
+   if(!handoff.includesDraft){tell('This draft is too long for a reliable email link or contains unsupported characters. Copy or export it, then paste or attach it in your email app.');return;}
+   tell('Opening an email draft. Review it in your email app and send it yourself. Nothing has been submitted.');
+   window.location.href=handoff.url;
+  }catch{tell('Unable to prepare an email. Copy or export the draft and use the email link below.');}
+ });
  root.querySelector('[data-draft-copy]').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(draftText(get()));tell('Draft copied. Paste it into your email or document.');}catch{tell('Clipboard unavailable. Select the text manually or export your draft.');}});
  root.querySelector('[data-draft-export]').addEventListener('click',()=>{let url;try{url=URL.createObjectURL(new Blob([draftText(get())],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='biosins-explore-'+kind+'.txt';document.body.append(a);a.click();a.remove();tell('Draft export requested.');}catch{tell('Export unavailable. Copy your draft instead.');}finally{if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}});
  root.querySelector('[data-draft-clear]').addEventListener('click',()=>{if(!window.confirm('Delete the saved draft and clear this editor? Export a copy first if needed.'))return;try{if(conflict()){tell(conflictMessage);return;}removeDraft(storage(),kind);baseline=null;fill(normalizeDraft({}));snapshot=JSON.stringify(get());tell('Draft cleared from this browser.');}catch{tell('Saved draft could not be deleted. Your editor has not been cleared.');}});
