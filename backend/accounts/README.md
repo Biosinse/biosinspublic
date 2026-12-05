@@ -7,3 +7,6 @@ Deployment: configure a compatible Worker runtime (nodejs_compat for older compa
 Before production: independent security review, Turnstile and abuse controls for public registration/login/recovery, production rate limiting without raw IP storage, retention/cleanup, real browser cookie/CORS tests, account deletion and backup retention policy, full pagination/export, exam history write path, sync conflict handling and resource catalog validation, account UI integration, and explicit release gate. Do not treat Node sqlite tests as deployed D1 validation. No manual recovery based only on progress. Keep no personal identity fields. Passwords, recovery keys and sessions are not stored in plaintext. Infrastructure may process connection metadata.
 
 Run node --test tests/accounts-pilot.test.mjs (Node 22).
+
+## Free-tier runtime probes (1.1.1-pilot)
+Private POST /v1/test/scrypt-async and /v1/test/pbkdf2-async use synthetic input and fixed independently calculated test vectors, one full-strength derivation per request. Existing auth endpoints are unchanged and public registration remains disabled. Repeated successful probes do not by themselves establish reliable free-tier registration under load. No parameter reductions or use of client-provided hashes as passwords. If both probes fail, consider passkeys rather than weakening KDFs.

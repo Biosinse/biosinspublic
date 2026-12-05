@@ -1,6 +1,6 @@
-import { scryptSync, randomBytes, createHash, createHmac, timingSafeEqual } from 'node:crypto';
+import { scrypt, pbkdf2, scryptSync, randomBytes, createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
-const VERSION='1.1.0-pilot';
+const VERSION='1.1.1-pilot';
 const ORIGINS=new Set(['https://biosins.com','https://www.biosins.com']);
 const HOSTS=new Set(['api.biosins.com','biosins-api.hellobiogig.workers.dev']);
 const COOKIE='__Host-biosins_session';
@@ -74,6 +74,16 @@ export default {async fetch(req,env){
   if(p==='/v1/test/crypto'&&req.method==='POST'){
    const h=hashPassword('synthetic-test-password-123');
    return json(req,{hashing:verifyPassword('synthetic-test-password-123',h)&&!verifyPassword('different-test-password',h),registration_enabled:false});
+  }
+  if(p==='/v1/test/scrypt-async'&&req.method==='POST'){
+   const input='BioSins-synthetic-runtime-test-v1', salt=Buffer.from('00112233445566778899aabbccddeeff','hex');
+   const derived=await new Promise((resolve,reject)=>scrypt(input,salt,32,{N:32768,r:8,p:3,maxmem:64*1024*1024},(err,out)=>err?reject(err):resolve(out)));
+   return json(req,{algorithm:'scrypt-async',hashing:eq(derived.toString('hex'),'05158c34aa9b07df0d18d05ecc48e4d05f49072ea8c44aefc426bc493d5df700'),registration_enabled:false});
+  }
+  if(p==='/v1/test/pbkdf2-async'&&req.method==='POST'){
+   const input='BioSins-synthetic-runtime-test-v1', salt=Buffer.from('00112233445566778899aabbccddeeff','hex');
+   const derived=await new Promise((resolve,reject)=>pbkdf2(input,salt,600000,32,'sha256',(err,out)=>err?reject(err):resolve(out)));
+   return json(req,{algorithm:'pbkdf2-sha256-600000',hashing:eq(derived.toString('hex'),'fd39de0a1bb11ceb84dcc7a76991f5558590702ad3ea1409930e18b60867414b'),registration_enabled:false});
   }
   if(p==='/v1/register'&&req.method==='POST'){
    const b=await body(req);exactFields(b,['username','password','privacyAcknowledged']);if(b.privacyAcknowledged!==true)fail(400,'Read the privacy commitment first');

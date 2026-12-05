@@ -37,3 +37,5 @@ test('private account pilot lifecycle and privacy safeguards',async()=>{
  assert.equal((await call('/v1/me',undefined,b.cookie)).status,200);
  assert.equal((await call('/v1/logout',{},b.cookie)).status,200);assert.equal((await call('/v1/me',undefined,b.cookie)).status,401);
 });
+
+test('private runtime probes compare full-strength async KDFs against independent known vectors',async()=>{for(const path of ['/v1/test/scrypt-async','/v1/test/pbkdf2-async']){assert.equal((await call(path,{},'',{headers:{'X-BioSins-Test':'invalid'}})).status,503);const r=await call(path,{});assert.equal(r.status,200,JSON.stringify(r.body));assert.equal(r.body.hashing,true);assert.equal(r.body.registration_enabled,false);}});
