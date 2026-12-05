@@ -29,18 +29,27 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.doesNotMatch(html,/home-shared-subjects|Aptitude &amp; Exam Support/);
  for(const href of ['/exams/english-practice/','/subjects/general-kannada/','/subjects/state-gk/','/exams/general/study/'])assert.ok(!html.includes('href="'+href+'"'),href);
 });
-test('general exam hub offers three purposes, shared subjects and three preparation destinations',()=>{const html=generalExamHub();const [catalogue,rest]=html.split('General Studies</h2>');assert.ok(rest);const [foundations,practice]=rest.split('Test your preparation</h2>');assert.ok(practice);assert.match(catalogue,/Choose your examination/);for(const slug of ['recruitment','entrance','eligibility'])assert.ok(catalogue.includes('href="'+generalHubPath+slug+'/"'));for(const slug of ['central','state','defence-police','teaching','judiciary','technical','professional'])assert.ok(!catalogue.includes('href="'+generalHubPath+slug+'/"'));assert.ok(foundations.includes('href="'+generalHubPath+'study/"'));assert.doesNotMatch(foundations,/href="\/exams\/english-practice\/"/);for(const slug of ['previous-year-papers','mock-tests','topic-practice'])assert.ok(practice.includes('href="'+generalHubPath+'practice/'+slug+'/"'));assert.doesNotMatch(practice,/Collection in preparation|Explore available practice|hub-item-link/);assert.match(html,/action="\/library\/"/);});
+test('general exam hub offers only Recruitment Examinations and General Studies',()=>{
+ const html=generalExamHub();
+ const cards=[...html.matchAll(/<a class="(?:directory-card ge-category-card|hub-item)" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+ assert.deepEqual(cards.map(m=>m[1]),[generalHubPath+'recruitment/',generalHubPath+'study/']);
+ assert.match(cards[0][2],/<h3>Recruitment Examinations<\/h3>/);
+ assert.match(cards[1][2],/<h3>General Studies<\/h3>/);
+ assert.doesNotMatch(html,/id="general-practice-title"|Practice at your pace|Test your preparation/);
+ for(const slug of ['entrance','eligibility','practice/previous-year-papers','practice/mock-tests','practice/topic-practice'])assert.ok(!html.includes('href="'+generalHubPath+slug+'/"'));
+});
 test('new learning hubs are registered with their styles and link only to real paths',()=>{const pages=makePages();const paths=new Set(pages.map(p=>p.path));assert.equal(pages.filter(p=>p.path===generalHubPath).length,1);for(const path of ['/','/biology/',generalHubPath]){const page=pages.find(p=>p.path===path);assert.ok(page.styles.includes('/css/learning-hubs.css'));for(const m of page.content.matchAll(/href="(\/[^"#]*\/)"/g))assert.ok(paths.has(m[1]),m[1]);}});
 
-test('general exam purpose cards feature three unique original gold emblems',()=>{
+test('general exam landing retains the recruitment emblem and approved artwork for both pathways',()=>{
  const html=generalExamHub();
- const emblems=[...html.matchAll(/data-emblem="([^"]+)"/g)].map(m=>m[1]);
- assert.deepEqual(emblems,['central','entrance','professional']);
- assert.equal(new Set(emblems).size,3);
- for(const slug of emblems)assert.ok(html.includes('id="ge-gold-'+slug+'"'));
- assert.equal((html.match(/class="directory-card ge-category-card"/g)||[]).length,3);
+ assert.deepEqual([...html.matchAll(/data-emblem="([^"]+)"/g)].map(m=>m[1]),['central']);
+ assert.equal((html.match(/class="directory-card ge-category-card"/g)||[]).length,1);
+ const page=makePages().find(p=>p.path===generalHubPath);
+ const rendered=shell(page);
+ assert.match(rendered,/studio-recruitment-artwork/);
+ assert.match(rendered,/studio-general-studies-artwork/);
 });
-
+ 
 test('Biology landing provides exactly three independent learning destinations',()=>{const page=makePages().find(p=>p.path==='/biology/');assert.ok(page);const cards=[...page.content.matchAll(/class="hub-item biology-pathway-card" href="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(cards,['/academics/','/exams/','/explore/']);for(const label of ['Academics','Competitive Examinations','Explore'])assert.ok(page.content.includes('<h2>'+label+'</h2>'));});
 
 test('shared navigation represents both learning worlds, not only biology',()=>{
