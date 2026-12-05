@@ -245,9 +245,9 @@ main .biology-pathways a[data-category-studio=explore]:has(.studio-explore-artwo
 
 /* Artwork 07: exact approved UG entrance PNG; original copy and category colors. */
 main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){
- display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,44%);
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,54%);
  grid-template-rows:auto auto minmax(0,1fr);align-items:start;align-content:start;gap:8px 12px;
- min-height:250px!important;padding:clamp(18px,2.1vw,27px)!important;
+ min-height:280px!important;padding:clamp(18px,2.1vw,27px)!important;
  background:radial-gradient(ellipse at 100% 100%,var(--studio-category-gold),transparent 75%),var(--studio-category-paper);
  color:var(--studio-category-ink);border:1px solid var(--studio-category-line);
 }
@@ -272,7 +272,7 @@ main .directory-grid>a.directory-card[data-category-studio=ug] .studio-ug-artwor
  filter:none;
 }
 @media(max-width:680px){
- main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){min-height:230px!important;padding:20px!important}
+ main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){min-height:270px!important;padding:20px!important}
 }
 @media print{
  main .directory-grid>a.directory-card[data-category-studio=ug]:has(.studio-ug-artwork){display:block!important;min-height:0!important;background:white;color:#173b30}
