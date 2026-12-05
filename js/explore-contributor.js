@@ -69,7 +69,7 @@ export function initContributor(root){
  try{restore();if(baseline!==null)tell('Saved draft restored from this browser.');}catch{tell('Browser storage is unavailable or the saved draft could not be read. Export a copy to keep your work.');}
  root.addEventListener('input',()=>{refresh();updateState();});
  root.querySelector('[data-draft-save]').addEventListener('click',()=>{try{if(conflict()){tell(conflictMessage);return;}writeDraft(storage(),kind,get());baseline=JSON.stringify(get());snapshot=baseline;tell('Draft saved in this browser only. Nothing was submitted.');}catch{tell('Draft could not be saved. Export a copy to keep your work.');}});
- root.querySelector('[data-draft-restore]').addEventListener('click',()=>{if(dirty()&&!window.confirm('Replace unsaved writing with the saved draft? Export a copy first if needed.'))return;try{restore();tell(baseline===null?'No saved draft on this browser. Editor reset.':'Saved draft restored.');}catch{tell('The saved draft could not be read. Your writing has not been replaced.');}});
+ root.querySelector('[data-draft-restore]').addEventListener('click',()=>{if(dirty()&&!window.confirm('Replace unsaved writing with the saved draft? Export a copy first if needed.'))return;try{restore();++importRequest;tell(baseline===null?'No saved draft on this browser. Editor reset.':'Saved draft restored.');}catch{tell('The saved draft could not be read. Your writing has not been replaced.');}});
  window.addEventListener('storage',event=>{if(event.key===draftKey(kind)||event.key===null){storageChanged=true;tell(conflictMessage);}});
  root.querySelector('[data-draft-email]').addEventListener('click',()=>{
   try{
@@ -95,7 +95,7 @@ export function initContributor(root){
    fill(imported);tell('Backup opened in the editor. Review and save it if desired. Nothing has been uploaded or submitted.');
   }catch{if(request===importRequest)tell('Could not open this backup. Choose a valid BioSins backup for this contribution type. Your writing has not been replaced.');}
  });
- root.querySelector('[data-draft-clear]').addEventListener('click',()=>{if(!window.confirm('Delete the saved draft and clear this editor? Export a copy first if needed.'))return;try{if(conflict()){tell(conflictMessage);return;}removeDraft(storage(),kind);baseline=null;storageChanged=false;fill(normalizeDraft({}));snapshot=JSON.stringify(get());tell('Draft cleared from this browser.');}catch{tell('Saved draft could not be deleted. Your editor has not been cleared.');}});
+ root.querySelector('[data-draft-clear]').addEventListener('click',()=>{if(!window.confirm('Delete the saved draft and clear this editor? Export a copy first if needed.'))return;try{if(conflict()){tell(conflictMessage);return;}removeDraft(storage(),kind);++importRequest;baseline=null;storageChanged=false;fill(normalizeDraft({}));snapshot=JSON.stringify(get());tell('Draft cleared from this browser.');}catch{tell('Saved draft could not be deleted. Your editor has not been cleared.');}});
  refresh();updateState();root.hidden=false;
 }
 if(typeof document!=='undefined')for(const root of document.querySelectorAll('[data-explore-draft]'))initContributor(root);
