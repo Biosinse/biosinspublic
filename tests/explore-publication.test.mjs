@@ -32,6 +32,14 @@ test('contribution pages are functional email routes with truthful availability 
  assert.match(html,/does not upload it/);
  assert.match(html,/data-explore-draft/);
  assert.match(html,/data-draft-preview/);
+ assert.match(html,/aria-describedby="ep-draft-writing-help ep-draft-count"/);
+ assert.match(html,/id="ep-draft-writing-help"/);
+ assert.match(html,/id="ep-draft-count"/);
+ assert.match(html,/data-draft-state/);
+ assert.match(html,/data-draft-status role="status" aria-live="polite" aria-atomic="true"/);
+ assert.match(html,/data-draft-email-feedback[^>]*role="status"/);
+ assert.match(html,/data-draft-preview[^>]*role="region"[^>]*tabindex="0"/);
+ assert.match(html,/Manage saved draft/);
  assert.match(html,/data-draft-restore/);
  assert.match(html,/data-draft-email/);
  assert.match(html,/Optional editorial review checklist/);
