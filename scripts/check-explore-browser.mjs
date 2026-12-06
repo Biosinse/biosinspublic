@@ -72,6 +72,17 @@ try{
 
  await send('Page.enable');
  await send('Emulation.setDeviceMetricsOverride',{width:360,height:800,deviceScaleFactor:1,mobile:true});
+ const daily=origin+'/explore/daily-why/';
+ await send('Page.navigate',{url:daily});
+ await until(()=>evaluate('location.href==='+JSON.stringify(daily)+' && !!document.querySelector(".dw-grid")'),'Daily Why archive');
+ const dailyLayout=await evaluate(`(()=>{const b=document.querySelector('.dw-publication').getBoundingClientRect();return {left:b.left,right:b.right,width:document.documentElement.clientWidth,visible:document.querySelectorAll('[data-dw-date]:not([hidden])').length,cards:document.querySelectorAll('.dw-card').length}})()`);
+ assert.ok(dailyLayout.left>=-1&&dailyLayout.right<=dailyLayout.width+1,'Daily Why overflows mobile viewport');
+ assert.equal(dailyLayout.visible,1);assert.equal(dailyLayout.cards,2);
+ await evaluate(`import('/js/daily-why.js').then(m=>m.updateDailyFeature(document,new Date('2026-12-07T02:00:00Z')))`);
+ assert.equal(await evaluate('document.querySelector("[data-dw-date]:not([hidden])").dataset.dwDate'),'2026-12-07');
+ await send('Page.navigate',{url:daily+'why-is-space-black/'});
+ await until(()=>evaluate('!!document.querySelector(".dw-flow")'),'Daily Why article');
+ assert.equal(await evaluate('document.querySelectorAll(".dw-flow li").length'),4);
  await page('idea');
  const fixture='ಒಂದು ಪ್ರಶ್ನೆ — <script>literal</script>';
  await setBody(fixture);

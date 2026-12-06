@@ -50,3 +50,5 @@
 .dw-concepts dt{font-weight:650;margin-top:16px}.dw-concepts dd{margin:0}
 @media(max-width:680px){.dw-feature{grid-template-columns:1fr}.dw-feature-art{grid-row:1}.dw-feature-art img{min-height:0;aspect-ratio:16/9}.dw-grid{grid-template-columns:1fr}.dw-magazine-entry{align-items:flex-start;flex-direction:column}.dw-home{width:100%}.dw-flow{padding:14px}}
 @media print{.dw-actions,.dw-invitation{display:none}}
+
+.dw-feature[hidden]{display:none!important}

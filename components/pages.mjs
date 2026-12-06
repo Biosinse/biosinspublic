@@ -100,7 +100,7 @@ ${button('Start learning','/')}
 };
 export function makePages(){
 const pages=[];const add=(path,title,description,pillar,content,bodyClass='',extra={})=>pages.push({path,title,description,pillar,content,bodyClass,...extra});
-add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css','/css/exam-selection.css','/css/home-studio.css','/css/daily-why.css'],scripts:['/js/exam-selection.js']});
+add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css','/css/exam-selection.css','/css/home-studio.css','/css/daily-why.css'],scripts:['/js/exam-selection.js','/js/daily-why.js']});
 add('/biology/','Biology & Life Sciences','Choose academic biology, competitive examinations or explore the living world.','',biologyLanding(),'biology-landing-page',{styles:['/css/learning-hubs.css','/css/category-studio.css','/css/biology-discovery.css'],scripts:['/js/biology-discovery.js']});
 add('/academics/','Academics','Biology learning pathways from school to university.','academics',academicLanding());
 for(const l of levels)add('/academics/'+l.slug+'/',l.name,l.description,'academics',levelPage(l));
@@ -119,7 +119,7 @@ for(const page of makeDirectoryPages()){const i=pages.findIndex(p=>p.path===page
 for(const e of examSupport){if(e.slug==='english-practice'){add('/exams/english-practice/','BioSins | English Vocabulary Practice','Timed vocabulary mock tests and performance analysis.','exams','','',{indexable:true});}else add('/exams/'+e.slug+'/',e.name,'A dedicated '+e.label.toLowerCase()+' pathway, currently in preparation.','exams',supportPathway(e));}
 add(examNotePath,'Membrane structure: focused revision','A concise membrane review with original practice questions.','exams',examRevision());
 const publicationOptions={styles:['/css/explore-publication.css','/css/daily-why.css']};
-const dailyOptions={styles:['/css/daily-why.css']};
+const dailyOptions={styles:['/css/daily-why.css'],scripts:['/js/daily-why.js']};
 add(dailyWhyPath,'The Daily Why','Illustrated explanations of everyday scientific questions.','explore',dailyWhyLanding(),'daily-why-page',dailyOptions);
 for(const q of dailyQuestions)add(questionPath(q),q.title,q.deck,'explore',dailyWhyArticle(q),'daily-why-page',dailyOptions);
 add('/explore/','Explore','Extraordinary discoveries, remarkable stories and original scientific ideas.','explore',exploreLanding(),'explore-publication-page',publicationOptions);
