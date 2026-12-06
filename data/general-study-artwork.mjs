@@ -1,0 +1,27 @@
+// Owner-approved original PNGs; preserve exact bytes.
+export const generalStudyArtwork=Object.freeze({
+  "general-awareness": {
+    "path": "/assets/general-study/general-awareness.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "289780e3649a410da891cf6d9a696ac17430d4aaf7b5f8c8cf9a5213890dd9fb"
+  },
+  "reasoning": {
+    "path": "/assets/general-study/reasoning.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "cb55b74ef55301596c1f5b8138905497c0b3a3dcb7f81acead227bd8065392e9"
+  },
+  "general-science": {
+    "path": "/assets/general-study/general-science.png",
+    "width": 1312,
+    "height": 1199,
+    "sha256": "40b80331f4daa8a474d3b40e716945324d5cf863310446c26a945e98d751242b"
+  },
+  "languages": {
+    "path": "/assets/general-study/languages.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "28faeff658199dfdfc76438ff91d84be6514762ed8eda4b674f3af92edfd6737"
+  }
+});
