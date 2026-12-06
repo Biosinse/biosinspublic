@@ -83,16 +83,28 @@ try{
  await send('Page.navigate',{url:daily+'why-is-space-black/'});
  await until(()=>evaluate('!!document.querySelector(".dw-flow")'),'Daily Why article');
  assert.equal(await evaluate('document.querySelectorAll(".dw-flow li").length'),4);
+ const inspectExperiences=async width=>{
+  for(const key of ['wonders','visual-science','unanswered','discoveries','scale','read','trails','notebook']){
+   const url=origin+'/explore/'+key+'/';await send('Page.navigate',{url});
+   await until(()=>evaluate('location.href==='+JSON.stringify(url)+' && !!document.querySelector("[data-ex-page]")'),'experience '+key);
+   const layout=await evaluate(`(()=>{const el=document.querySelector('[data-ex-page]'),b=el.getBoundingClientRect();return {left:b.left,right:b.right,width:document.documentElement.clientWidth,overflow:el.scrollWidth-el.clientWidth}})()`);
+   assert.ok(layout.left>=-1&&layout.right<=layout.width+1&&layout.overflow<=2,key+' overflow at '+width);
+   if(key==='scale'){await evaluate(`(()=>{const el=document.querySelector('[data-scale-select]');el.value='6';el.dispatchEvent(new Event('change'));})()`);assert.equal(await evaluate('document.querySelector("[data-scale-panel=\\\"6\\\"]").hidden'),false);}
+   if(key==='read'){await until(()=>evaluate('!document.querySelector("[data-ex-filter]").hidden'),'search enabled');await evaluate(`(()=>{const el=document.querySelector('[data-ex-query]');el.value='regeneration';el.dispatchEvent(new Event('input'));})()`);assert.ok(await evaluate('document.querySelectorAll("[data-ex-search]:not([hidden])").length>0 && document.querySelectorAll("[data-ex-search][hidden]").length>0'));}
+   if(key==='visual-science'){await evaluate('document.querySelector("[data-component=channel]").click()');assert.equal(await evaluate('document.querySelector("[data-component=channel]").getAttribute("aria-pressed")'),'true');}
+  }
+ };
  const magazineUrl=origin+'/explore/';
  const magazine=async width=>{
   await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<681});
   await send('Page.navigate',{url:magazineUrl});
   await until(()=>evaluate('location.href==='+JSON.stringify(magazineUrl)+' && !!document.querySelector(".ep-magazine")'),'magazine landing');
-  const result=await evaluate(`(()=>{const root=document.querySelector('.ep-magazine'),nav=root.querySelector('.ep-issue-nav');const b=root.getBoundingClientRect();const cover=root.querySelector('.ep-cover');return {left:b.left,right:b.right,width:document.documentElement.clientWidth,overflow:root.scrollWidth-root.clientWidth,headings:[...root.querySelectorAll('h1')].map(x=>x.textContent),anchors:[...nav.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1))),daily:!!root.querySelector('a[href="/explore/daily-why/"]'),dailyArticles:root.querySelectorAll('a[href^="/explore/daily-why/why-"]').length,stories:root.querySelectorAll('.ep-story-link').length,columns:getComputedStyle(cover).gridTemplateColumns.split(' ').length}})()`);
+  const result=await evaluate(`(()=>{const root=document.querySelector('.ep-magazine'),nav=root.querySelector('.ep-issue-nav');const b=root.getBoundingClientRect();const cover=root.querySelector('.ex-cover-link');return {left:b.left,right:b.right,width:document.documentElement.clientWidth,overflow:root.scrollWidth-root.clientWidth,headings:[...root.querySelectorAll('h1')].map(x=>x.textContent),anchors:[...nav.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1))),daily:!!root.querySelector('a[href="/explore/daily-why/"]'),dailyArticles:root.querySelectorAll('a[href^="/explore/daily-why/why-"]').length,stories:root.querySelectorAll('[data-ex-gateway]').length,columns:getComputedStyle(cover).gridTemplateColumns.split(' ').length}})()`);
   assert.ok(result.left>=-1&&result.right<=result.width+1&&result.overflow<=2,'magazine overflows viewport at '+width);
-  assert.equal(result.headings.length,1);assert.equal(result.anchors,true);assert.equal(result.daily,true);assert.equal(result.dailyArticles,0);assert.ok(result.stories>=3);assert.equal(result.columns,width<681?1:2);
+  assert.equal(result.headings.length,1);assert.equal(result.anchors,true);assert.equal(result.daily,true);assert.equal(result.dailyArticles,0);assert.equal(result.stories,9);assert.equal(result.columns,width<681?1:2);
  };
  await magazine(360);
+ await inspectExperiences(360);
  await page('idea');
  const fixture='ಒಂದು ಪ್ರಶ್ನೆ — <script>literal</script>';
  await setBody(fixture);
@@ -136,6 +148,7 @@ try{
  await send('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
  await page('article');assert.equal(await body(),'Article draft');
  await magazine(1280);
+ await inspectExperiences(1280);
  console.log('Explore Chromium smoke passed: mobile controls, keyboard focus, plain-text preview, saved draft reload, draft separation, restore, local import and long-email fallback.');
 }finally{
  if(socket)socket.close();
