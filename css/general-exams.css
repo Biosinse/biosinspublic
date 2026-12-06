@@ -154,3 +154,7 @@
 .ge-state-request h2{font-size:clamp(24px,3vw,34px);margin:12px 0}
 .ge-state-request p{line-height:1.7;max-width:65ch;margin:12px 0}
 .ge-state-request .button{margin-top:8px;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* SSC examination artwork, only on the six approved exam cards. */
+.ge-portal .ge-ssc-art-card .ge-ssc-artwork{display:block;width:100%;height:clamp(120px,16vw,190px);object-fit:contain;object-position:center;max-width:100%;background:transparent;flex:none;align-self:center;margin:0 0 6px;filter:none;border:0;box-shadow:none}
+@media(max-width:600px){.ge-portal .ge-ssc-art-card .ge-ssc-artwork{height:150px}}

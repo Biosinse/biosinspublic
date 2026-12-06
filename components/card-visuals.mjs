@@ -41,7 +41,7 @@ export function decorateCards(html){
   body=body.replace(new RegExp('<span class="(?:'+footerClasses+')"[^>]*>[\\s\\S]*?<\\/span>','gi'),'');
   // Remove standalone trailing arrows in compact release cards, not icons inside study content.
   if(names.includes('hub-quick-card'))body=body.replace(/<svg\b[^>]*class="icon [^"]*"[^>]*><path d="M5 12h14m-6-6 6 6-6 6"\/><\/svg>\s*$/,'');
-  if(!/data-science-icon=|ge-category-medallion|hub-letter|biology-pathway-symbol|collection-icon|class="card-art|class="icon /.test(body))body=scientificIcon(symbol)+body;
+  if(!names.includes('ge-ssc-art-card')&&!/data-science-icon=|ge-category-medallion|hub-letter|biology-pathway-symbol|collection-icon|class="card-art|class="icon /.test(body))body=scientificIcon(symbol)+body;
   const treatment=cardTreatment(names,href,title);
   const num=numberFor(href,title,body);
   const studio=(names.includes('level-card')||treatment==='collection'||href==='/exams/general/study/'||/\/previous-year-papers\/$/.test(href))?categoryStudioScene(href):null;
