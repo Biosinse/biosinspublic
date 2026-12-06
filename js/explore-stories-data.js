@@ -72,32 +72,57 @@ export const stories=[
     "deck": "Far below the reach of sunlight, hot springs on the seabed support a world that runs on chemistry.",
     "caption": "Red-plumed tubeworms and squat lobsters crowd a vent on the Juan de Fuca Ridge.",
     "blocks": [
-      [
-        "",
-        "Imagine descending through the ocean until even the faintest trace of daylight disappears. There is no green forest, no grass and no sunlight to power photosynthesis. Yet around certain openings in the seabed, pale worms, mussels and crabs gather in remarkable numbers. What keeps them alive?"
-      ],
-      [
-        "",
-        "Water enters cracks in the ocean floor, warms as it circulates through hot rock, and reacts with minerals. When it returns to the ocean, it may carry dissolved metals and sulfur compounds. Some minerals form dark particles on meeting cold seawater, creating the dramatic plume of a black smoker. Animals generally live in the cooler water surrounding the hot fluid, not inside the hottest jet."
-      ],
-      {
-        "photo": 4
-      },
-      [
-        "",
-        "Plants use light energy to make organic compounds from carbon dioxide. Around vents, certain bacteria and archaea do something different. They obtain energy by oxidising substances such as hydrogen sulfide or hydrogen. That energy allows them to build organic matter from carbon dioxide. This is chemosynthesis. These microscopic producers feed an entire community, either directly or through partnerships with animals."
-      ],
-      [
-        "The worm that carries its own food factory",
-        "The giant tubeworm Riftia pachyptila has no functional digestive tract as an adult. Instead, a special organ called the trophosome contains vast numbers of bacteria. The worm supplies its partners with chemicals and oxygen through its circulation. The bacteria make organic nutrients that support the worm. The bright red plume helps exchange dissolved substances with the surrounding water."
-      ],
-      [
-        "",
-        "Vent communities show that sunlight is not the only energy source available to living things. Many still depend indirectly on photosynthesis because oxygen in seawater has a biological origin. But their local primary production can be powered by chemistry. That distinction is one reason vents are so fascinating to researchers studying how life might survive in dark environments, including oceans on other worlds. The discovery of these communities in 1977 changed our picture of the deep sea from an apparently sparse wilderness to a place of unexpected biological invention."
-      ],
-      ["","The energy source and the carbon source are different things. A vent bacterium can use energy released by oxidation of hydrogen sulfide to assemble organic molecules from carbon dioxide. The worm benefits from these molecules, but the bacteria also need a supply of reactants. The animal's circulation helps bring together substances that would otherwise meet only where vent fluid mixes with seawater."]
-    ],
+  [
+    "",
+    "In 1977, scientists exploring the Galápagos Rift descended to a part of the ocean where sunlight never reaches the seabed. They were investigating the movement of tectonic plates, but what they found raised a biological question. Around warm springs on the ocean floor lived dense communities of clams and other animals. Much of the surrounding deep seabed supported far less animal life. Where was the food coming from?"
+  ],
+  [
+    "",
+    "Most deep-sea animals depend on organic matter produced near the surface. Dead plankton, waste and other particles slowly sink through the water. Only a fraction reaches the bottom because organisms consume much of it along the way. The abundance of animals around the springs suggested that something else was supplying food locally."
+  ],
+  [
+    "How the springs form",
+    "Seawater enters fractures in the oceanic crust. As it travels through hot rock, it undergoes chemical reactions that change its composition. The heated fluid rises through other fractures and returns to the ocean. In some systems the escaping fluid exceeds 350°C. When it mixes with cold seawater, dissolved metals react with sulfur compounds and form tiny mineral particles. These particles give black smokers their dark plumes; they are not smoke from combustion."
+  ],
+  {
+    "photo": 4
+  },
+  [
+    "",
+    "The animals do not need to tolerate the temperature of the hottest fluid. They inhabit places where vent fluid mixes with cold seawater. This mixing is important for another reason: substances that can react with one another are brought together. Reduced sulfur compounds from the vent and oxygen from seawater provide one such combination."
+  ],
+  [
+    "Making food without light",
+    "To grow, an organism needs both energy and material. Carbon dioxide supplies carbon, but converting it into organic molecules requires energy and reducing power. Plants obtain these through light-driven reactions. Certain vent microorganisms instead obtain energy from chemical reactions, a process known as chemosynthesis."
+  ],
+  [
+    "",
+    "Consider a sulfur-oxidising bacterium. Electrons removed from reduced sulfur compounds can pass through proteins in its cell membrane to a terminal electron acceptor such as oxygen. The energy released during electron transfer can help establish an electrochemical gradient across the membrane. ATP synthase uses that gradient to produce ATP. Together with reducing power, ATP supports the reactions that incorporate carbon dioxide into cellular material. Different microorganisms use different electron donors, acceptors and carbon fixation pathways."
+  ],
+  [
+    "",
+    "Some of these microbes grow on rocks or form mats that animals graze upon. Others live inside animals. In either case, carbon that was previously dissolved in seawater as inorganic compounds can become part of an animal's tissues. This explains how a food web can develop around a vent even in permanent darkness."
+  ],
+  [
+    "A worm without a digestive tract",
+    "The adult giant tubeworm Riftia pachyptila lacks a functional mouth and gut. Much of its body contains an organ called the trophosome, where symbiotic bacteria live inside specialised host cells. The red plume projecting from its tube exchanges dissolved substances with seawater. The worm's blood carries oxygen and sulfide to the bacteria, which use these substances in their metabolism and fix inorganic carbon."
+  ],
+  [
+    "",
+    "Sulfide is toxic to many animals because it interferes with aerobic respiration. Riftia has specialised extracellular haemoglobins that can transport sulfide as well as oxygen. This allows the worm to deliver the reactants needed by its symbionts while limiting exposure to free sulfide. The worm therefore helps maintain the conditions its bacteria need to produce food."
+  ],
+  [
+    "",
+    "A vent community must also survive changes in its surroundings. When fluid flow declines, the supply of chemical energy can diminish. Animals attached to the seabed cannot simply move to another vent as adults. Dispersal of larvae through ocean currents helps connect separated habitats, although successful settlement depends on finding suitable conditions."
+  ],
+  [
+    "",
+    "These communities are independent of local sunlight for primary production, but that does not mean every vent animal is independent of photosynthesis everywhere. Much of the oxygen used by marine animals and aerobic symbionts ultimately comes from photosynthetic organisms. Other vent microbes can use oxygen-independent reactions. This distinction matters when considering whether similar ecosystems could exist beneath the ice of another world. Chemical energy may be available there, but the necessary reactants, their supply rates and the presence of life are separate questions."
+  ]
+],
     "refs": [
+      ["2024 Nature Microbiology — Regulation of two carbon fixation pathways in vent symbionts","https://www.nature.com/articles/s41564-024-01704-y"],
+      ["2019 mBio — Host-microbe interactions in Riftia","https://journals.asm.org/doi/10.1128/mBio.02243-19"],
       [
         "NOAA — Chemosynthesis",
         "https://www.pmel.noaa.gov/eoi/nemo/explorer/concepts/chemosynthesis.html"
@@ -121,60 +146,66 @@ export const stories=[
     ],
     "openQuestions": ["How much primary production in different vent ecosystems depends on oxygen-independent metabolism?","Which chemical environments on the early Earth could have sustained the first self-maintaining metabolic networks?"],
     "study": {
-  "heading": "Study deeper: Chemosynthesis and vent ecosystems",
-  "facts": [
+  "heading": "Chemosynthesis and hydrothermal vents",
+  "terminology": [
     [
-      "Primary producer",
-      "Microorganism that fixes inorganic carbon"
+      "Hydrothermal circulation",
+      "Movement of water through heated rock.",
+      "https://oceanexplorer.noaa.gov/education/hydrothermal-vents-volcanoes/"
     ],
     [
-      "Electron donor",
-      "Hydrogen sulfide or hydrogen, depending on metabolism"
+      "Chemosynthesis",
+      "Production of organic matter using energy from chemical reactions.",
+      "https://oceanexplorer.noaa.gov/ocean-fact/photochemo/"
     ],
     [
-      "Symbiosis",
-      "Close association between organisms"
+      "Carbon fixation",
+      "Incorporation of inorganic carbon into organic molecules.",
+      "https://oceanexplorer.noaa.gov/ocean-fact/photochemo/"
+    ],
+    [
+      "Trophosome",
+      "Organ containing nutritional symbionts in adult Riftia.",
+      "https://pubmed.ncbi.nlm.nih.gov/17819907/"
+    ],
+    [
+      "Mutualism",
+      "Association in which both partners benefit.",
+      "https://doi.org/10.1146/annurev-micro-051021-123130"
     ]
   ],
   "mechanism": [
     [
-      "Mixing",
-      "Vent fluid meets seawater"
+      "Electron transfer",
+      "Oxidation of reduced sulfur supplies electrons to respiratory pathways."
     ],
     [
-      "Oxidation",
-      "Microbes obtain energy from chemical reactions"
+      "Energy conservation",
+      "Electron transport can establish an electrochemical gradient that drives ATP synthesis."
     ],
     [
-      "Carbon fixation",
-      "Energy supports synthesis of organic molecules"
+      "Carbon assimilation",
+      "ATP and reducing power support carbon fixation and biosynthesis."
     ],
     [
-      "Food web",
-      "Organic matter supports consumers"
+      "Host nutrition",
+      "Organic material produced by symbionts supports the tubeworm."
     ]
   ],
-  "concepts": [
+  "links": [
     [
-      "Chemolithoautotrophy",
-      "Growth using inorganic electron donors and inorganic carbon"
-    ],
-    [
-      "Redox gradient",
-      "Difference in chemical oxidation state that can support metabolism"
+      "NOAA: hydrothermal vent food web",
+      "https://oceanexplorer.noaa.gov/lesson/vents-and-volcanoes-life-hydrothermal-vent/"
     ]
   ],
-  "questions": [
-    [
-      "Do all vent organisms fix carbon?",
-      "No. Many consume organic matter or depend on symbiotic microbes."
-    ]
-  ]
+  "facts": [],
+  "concepts": [],
+  "questions": []
 },
     "editorialContext": {
       "heading": "When a geological expedition became a biological discovery",
       "paragraphs": [
-        "In 1977, investigators exploring the Galápagos Rift encountered densely populated vent habitats where they had not expected such abundance. The discovery opened a new research programme: how could animals thrive without local photosynthesis? In 1981, Cavanaugh and colleagues described bacteria living within the giant tubeworm Riftia pachyptila and proposed that they were chemoautotrophic partners. This helped connect the extraordinary animal communities to microbial metabolism.",
+        "In 1977, investigators exploring the Galápagos Rift encountered densely populated vent habitats where they had not expected such abundance. The discovery opened a new research programme: how could animals thrive without local photosynthesis? In 1981, Cavanaugh and colleagues described bacteria living within the giant tubeworm Riftia pachyptila and proposed that they were chemoautotrophic partners. This helped explain the source of food at the vents. In a 2024 study, researchers maintained collected worms under high-pressure conditions and varied the chemistry of the surrounding water. They measured carbon fixation and gene expression. The bacterial partners used two carbon fixation pathways, the Calvin cycle and the reverse citric acid cycle, with different responses to changing chemical conditions. This helps explain how a symbiosis can function in a habitat where the supply of reactants fluctuates.",
         "The discovery does not establish that life originated at vents, or that extraterrestrial oceans contain life. It demonstrates that a locally sunless ecosystem is possible and provides a reason to investigate chemical energy sources elsewhere."
       ]
     }
