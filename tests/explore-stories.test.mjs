@@ -39,11 +39,11 @@ test('new curiosity features include optional learning sections and attributed v
   assert.ok(stories.includes(s));
   const html=discoveryStory(s);
   assert.match(html,/id="story-study"/);assert.match(html,/href="#story-study"/);
-  assert.match(html,/Optional learning companion/);
+  assert.match(html,/Study companion/);
   assert.ok(s.study.facts.length>=8);assert.ok(s.study.mechanism.length>=5);
   assert.ok(s.study.concepts.length>=4);assert.ok(s.study.questions.length>=3);
   assert.ok(s.refs.length>=4);
-  assert.match(html,/bio-study-questions/);assert.match(html,/bio-study-flow/);
+  assert.match(html,/Terminology/);assert.doesNotMatch(html,/bio-study-questions/);assert.match(html,/bio-study-flow/);
  }
 });
 
@@ -55,7 +55,7 @@ test('Interdisciplinary batch features retain independent study companions, rout
   assert.ok(s.study.facts.length>=8);assert.ok(s.study.mechanism.length>=5);assert.ok(s.study.concepts.length>=4);assert.ok(s.study.questions.length>=3);
   assert.ok(earthPhotos.includes(all[s.image]));
   assert.ok(s.blocks.some(b=>!Array.isArray(b)&&earthPhotos.includes(all[b.photo])));
-  const html=discoveryStory(s);assert.match(html,/id="story-study"/);assert.match(html,/href="#story-study"/);assert.match(html,/bio-study-questions/);
+  const html=discoveryStory(s);assert.match(html,/id="story-study"/);assert.match(html,/href="#story-study"/);assert.match(html,/Terminology/);assert.doesNotMatch(html,/bio-study-questions/);
   assert.ok(exploreDiscoveries().includes(storyPathForImage(s.image)));
  }
 });
@@ -72,3 +72,5 @@ test('verified external previews preserve full-resolution and credit links',()=>
   assert.match(html,/Reduced-resolution preview/);
  }
 });
+
+test('reconstructed vent article has a sourced accessible schematic and linked terminology',()=>{const s=stories.find(s=>s.slug==='life-without-sunlight');const html=discoveryStory(s);assert.ok(s.blocks.filter(Array.isArray).length>=10);assert.match(html,/bio-premium-reader/);assert.match(html,/vent-diagram-desc/);assert.match(html,/story-open-questions/);assert.ok(s.study.terminology.every(t=>t.length===3&&t[2].startsWith('https://')));for(const t of s.study.terminology)assert.ok(html.includes('href="'+t[2]+'"'));assert.ok(s.refs.some(r=>r[1].includes('s41564-024-01704-y')));});
