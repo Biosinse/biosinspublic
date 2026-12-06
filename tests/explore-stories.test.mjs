@@ -83,3 +83,14 @@ test('scientific editorial articles use connected prose and sourced open questio
   assert.ok(html.indexOf('id="story-open-questions"')<html.indexOf('id="story-references"'));
  }
 });
+
+import {readFileSync} from 'node:fs';
+test('original ice-core mechanism diagram is embedded and watermarked at ten percent opacity',()=>{
+ const asset='/assets/explore/originals/ice-core-air-trapping.svg';
+ const svg=readFileSync(new URL('..'+asset,import.meta.url),'utf8');
+ assert.equal((svg.match(/>Biosins\\.com<\\/text>/g)||[]).length,15);
+ assert.match(svg,/opacity="0\\.10"/);assert.match(svg,/width="1600" height="1000"/);
+ const story=stories.find(s=>s.slug==='the-air-trapped-in-ancient-ice');
+ assert.ok(discoveryStory(story).includes('src="'+asset+'"'));
+ assert.match(discoveryStory(story),/Original scientific schematic/);
+});
