@@ -21,7 +21,9 @@ export function premiumHome(searchBox){
    </div>
   </section>
   ${dailyWhyBanner()}
- </div>${examSelectionHome()}${libraryStats()}
+ </div>${examSelectionHome()}
+ <section class="container home-explore" aria-labelledby="home-explore-title"><div><p class="home-explore-name">BioSins Explore</p><h2 id="home-explore-title">Beyond the syllabus.</h2><p>Scientific discoveries, stories of research and questions worth asking.</p></div><a class="home-explore-link" href="/explore/">Explore articles <span aria-hidden="true">↗</span></a></section>
+ <div class="home-library-band">${libraryStats()}</div>
  ${community()}
  <section class="hub-home-footer"><div class="container"><div><p class="eyebrow">OUR COMMITMENT</p><h2>Help keep education free.</h2><p>Learn without paying. If you are able and wish to give back, your voluntary <a href="/support/">support</a> can help us bring more resources to more learners.</p></div>${button('About BioSins','/about/','outline')}</div></section>`;
 }

@@ -48,6 +48,25 @@ with sync_playwright() as p:
                 if path in ("/","/explore/daily-why/"):
                     if path=="/":
                         assert page.locator("#paths").evaluate("(e)=>e.nextElementSibling.classList.contains('dw-home')")
+                        # Homepage rhythm, actual published counts and retained artwork.
+                        assert page.locator(".studio-hero-landscape").evaluate("i=>i.complete && i.naturalWidth>0")
+                        assert page.locator(".studio-portals .hub-feature").count()==2
+                        assert page.locator(".home-explore-link").get_attribute("href")=="/explore/"
+                        assert page.locator(".home-explore").is_visible()
+                        page.locator(".open-stats").wait_for(state="visible")
+                        assert page.locator(".open-stats [data-stat]").count()==3
+                        assert page.locator(".open-stats").evaluate("e=>[...e.querySelectorAll('[data-stat]')].every(x=>/^[0-9,]+$/.test(x.textContent))")
+                        assert page.evaluate("""() => {
+                            const css=s=>getComputedStyle(document.querySelector(s));
+                            return css('#my-exams').borderRadius==='0px' &&
+                                css('.open-community').borderRadius==='0px' &&
+                                css('.studio-hero').borderRadius!==css('#my-exams').borderRadius &&
+                                css('.home-library-band').backgroundColor!==css('.hub-home-footer').backgroundColor &&
+                                document.documentElement.scrollWidth<=innerWidth+1;
+                        }""")
+                        for image in page.locator(".studio-portals .hub-feature-art img").all():
+                            image.evaluate("i=>i.decode()")
+                            assert image.evaluate("i=>i.naturalWidth>0")
                     feature=page.locator(".dw-feature:not([hidden])").first
                     assert feature.count()==1
                     assert feature.evaluate("""e=>{
