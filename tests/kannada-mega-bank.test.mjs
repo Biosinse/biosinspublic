@@ -4,11 +4,11 @@ import assert from 'node:assert/strict';
 import {extraKannadaBanks} from '../data/kannada-mega-banks.mjs';
 import {makePages} from '../components/pages.mjs';
 import {kannadaRoot,legacyKannada} from '../components/shared-subjects.mjs';
-test('first mega-bank batch publishes 160 distinct nonempty reference entries',()=>{
- const expected={'difficult-words':50,'verb-roots':40,'paired-words':40,'spoken-written':30};
+test('first mega-bank batch publishes 210 distinct nonempty reference entries',()=>{
+ const expected={'difficult-words':75,'verb-roots':65,'paired-words':40,'spoken-written':30};
  const pages=makePages(),byPath=new Map(pages.map(p=>[p.path,p]));
  const rows=extraKannadaBanks.flatMap(bank=>bank.groups.flatMap(g=>g.rows));
- assert.equal(rows.length,160);assert.equal(new Set(rows.map(r=>r[0])).size,160);
+ assert.equal(rows.length,210);assert.equal(new Set(rows.map(r=>r[0])).size,210);
  for(const bank of extraKannadaBanks){
   const entries=bank.groups.flatMap(g=>g.rows);
   assert.equal(entries.length,expected[bank.slug]);assert.ok(entries.every(r=>r.length===4&&r.every(x=>x.trim())));
@@ -36,7 +36,7 @@ test('all published Kannada banks have a separate, populated English column',()=
   }
   count+=rows.length;
  }
- assert.equal(count,1003);
+ assert.equal(count,1153);
 });
 
 test('batch 02 preserves 24 lesson pairs and adds 100 historical word forms',()=>{
