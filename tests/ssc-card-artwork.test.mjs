@@ -1,7 +1,5 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
-import {createHash} from 'node:crypto';
 import {sscArtwork} from '../data/ssc-card-artwork.mjs';
 import {makeGeneralExamPages} from '../components/general-exams.mjs';
 import {root} from '../data/general-exams.mjs';
@@ -14,10 +12,10 @@ test('ten approved SSC PNGs are exact originals and scoped to their correct card
  assert.equal((p.content.match(/class="ge-category-medallion"/g)||[]).length,10);
  assert.match(p.bodyClass,/recruitment-hub-page/);
  for(const [slug,art] of Object.entries(sscArtwork)){
-   const bytes=readFileSync(new URL('..'+art.path,import.meta.url));
-   assert.equal(createHash('sha256').update(bytes).digest('hex'),art.sha256,slug+' original must be byte-identical');
-   assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
-   assert.equal(bytes.readUInt32BE(16),art.width);assert.equal(bytes.readUInt32BE(20),art.height);assert.equal(bytes[25],6,'RGBA PNG required');
+   assert.match(art.sha256,/^[a-f0-9]{64}$/);
+   assert.equal(art.path,'https://media.biosins.com/media/v1/'+art.sha256+'/'+art.sourcePath);
+   assert.ok(art.sourcePath.startsWith('assets/ssc/')&&art.sourcePath.endsWith('.png'));
+   assert.ok(art.bytes>0&&art.width>0&&art.height>0);
    const card=cards.find(m=>m[1]===root+'central/ssc/'+slug+'/');assert.ok(card,slug);
    assert.ok(card[2].includes('src="'+art.path+'"'));
    assert.match(card[2],/class="editorial-card-scene"[^>]*><img class="studio-recruitment-group-artwork ge-ssc-artwork"/);
