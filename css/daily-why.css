@@ -52,3 +52,5 @@
 @media print{.dw-actions,.dw-invitation{display:none}}
 
 .dw-feature[hidden]{display:none!important}
+
+.dw-feature-art{margin:0;display:flex;flex-direction:column;justify-content:center;min-width:0}.dw-feature-art img{height:auto;aspect-ratio:16/9;min-height:0}.dw-photo-credit{font:400 12px/1.55 var(--sans,system-ui);padding:10px 14px;overflow-wrap:anywhere}.dw-feature-art .dw-photo-credit{color:#d0dce8}.dw-photo-credit a{color:inherit;text-decoration:underline}.dw-hero img{object-fit:contain;background:#101e30}.dw-mechanism{margin:32px 0}.dw-mechanism img{width:100%;height:auto;border-radius:8px}.dw-mechanism figcaption{font:400 13px/1.5 var(--sans,system-ui);color:var(--muted)}.dw-photo-credit [hidden]{display:none!important}
