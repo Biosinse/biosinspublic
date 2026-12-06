@@ -55,13 +55,18 @@
 
 .dw-feature-art{margin:0;display:flex;flex-direction:column;justify-content:center;min-width:0}.dw-feature-art img{height:auto;aspect-ratio:16/9;min-height:0}.dw-photo-credit{font:400 12px/1.55 var(--sans,system-ui);padding:10px 14px;overflow-wrap:anywhere}.dw-feature-art .dw-photo-credit{color:#d0dce8}.dw-photo-credit a{color:inherit;text-decoration:underline}.dw-hero img{object-fit:contain;background:#101e30}.dw-mechanism{margin:32px 0}.dw-mechanism img{width:100%;height:auto;border-radius:8px}.dw-mechanism figcaption{font:400 13px/1.5 var(--sans,system-ui);color:var(--muted)}.dw-photo-credit [hidden]{display:none!important}
 
-/* Insets keep the complete artwork inside its own rounded card, not edge-to-edge. */
-.dw-feature-art{height:auto;align-self:center;box-sizing:border-box;padding:clamp(14px,2.6vw,30px) clamp(14px,2.6vw,30px) clamp(14px,2.6vw,30px) 0}
-.dw-feature-art img{width:100%;height:auto;aspect-ratio:auto;max-height:440px;object-fit:contain;border-radius:clamp(12px,1.6vw,20px);background:transparent;box-shadow:0 8px 24px #0003}
-.dw-feature-art .dw-photo-credit{padding:10px 2px 0}
-.dw-card{border:1px solid var(--line);border-radius:20px;background:var(--surface);overflow:hidden}
-.dw-card a{height:100%;box-sizing:border-box;padding:clamp(12px,2vw,20px)}
-.dw-card img{object-fit:contain;border-radius:14px;aspect-ratio:16/9;height:auto}
+/* Independent inner media frames: the outer card remains visible on all four sides. */
+.dw-feature{border-radius:22px;padding:clamp(16px,2.5vw,30px);gap:clamp(16px,2.5vw,30px);box-sizing:border-box}
+.dw-feature-copy{padding:clamp(4px,1.5vw,18px);min-width:0}
+.dw-feature-art{height:auto;align-self:center;box-sizing:border-box;padding:0;gap:10px;min-width:0;width:100%}
+.dw-feature-media,.dw-card-media{display:block;position:relative;min-width:0;width:100%;overflow:hidden;border-radius:20px;isolation:isolate;box-shadow:0 7px 22px #0002}
+.dw-feature-media{background:#101e30}
+.dw-feature-art .dw-feature-media img{display:block;width:100%;height:auto;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;border-radius:inherit;box-shadow:none;margin:0}
+.dw-feature-art .dw-photo-credit{padding:0 2px}
+.dw-card{border:1px solid var(--line);border-radius:22px;background:var(--surface);overflow:hidden}
+.dw-card a{height:100%;box-sizing:border-box;padding:clamp(16px,2vw,24px)}
+.dw-card-media{border-radius:16px;background:#101e30}
+.dw-card .dw-card-media img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:inherit;margin:0}
 .dw-card h3{margin-top:14px}
 .dw-hero img,.dw-mechanism img{border-radius:16px;object-fit:contain}
-@media(max-width:680px){.dw-feature-art{padding:16px 16px 0}.dw-feature-art img{max-height:320px}.dw-feature-copy{padding-top:20px}}
+@media(max-width:680px){.dw-feature{padding:16px;gap:16px}.dw-feature-copy{padding:2px 2px 8px}.dw-feature-art{padding:0}.dw-feature-media{border-radius:18px}}
