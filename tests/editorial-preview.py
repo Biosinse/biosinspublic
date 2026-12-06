@@ -19,6 +19,7 @@ PAGES={
  "10-kannada":"/subjects/general-kannada/",
  "11-practice":"/exams/csir-net/life-sciences/practice/",
  "12-english-practice":"/exams/english-practice/",
+ "13-daily-why":"/explore/daily-why/",
 }
 def serve(route):
     url=urlsplit(route.request.url)
@@ -40,6 +41,23 @@ with sync_playwright() as p:
             for label,path in PAGES.items():
                 response=page.goto(ORIGIN+path,wait_until="networkidle")
                 assert response.status==200,(path,response.status)
+                if path in ("/","/explore/daily-why/"):
+                    if path=="/":
+                        assert page.locator("#paths").evaluate("(e)=>e.nextElementSibling.classList.contains('dw-home')")
+                    feature=page.locator(".dw-feature:not([hidden])").first
+                    assert feature.count()==1
+                    assert feature.evaluate("""e=>{
+                        const image=e.querySelector('.dw-feature-art img');
+                        const r=e.getBoundingClientRect(),i=image.getBoundingClientRect(),s=getComputedStyle(image);
+                        return i.width>0&&i.height>0&&i.left>r.left&&i.right<r.right&&
+                            i.top>r.top&&i.bottom<r.bottom&&s.objectFit==='contain'&&parseFloat(s.borderTopLeftRadius)>=12;
+                    }""")
+                    if path!="/":
+                        for card in page.locator(".dw-card").all():
+                            assert card.evaluate("""e=>{
+                                const image=e.querySelector('img'),r=e.getBoundingClientRect(),i=image.getBoundingClientRect();
+                                return i.left>r.left&&i.right<r.right&&i.top>r.top&&parseFloat(getComputedStyle(image).borderTopLeftRadius)>=12;
+                            }""")
                 page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label in {"01-home","02-biology","03-exam-categories","04-general-exams"})
             ctx.close()
     browser.close()
