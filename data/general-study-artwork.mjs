@@ -2,9 +2,9 @@
 export const generalStudyArtwork=Object.freeze({
   "general-awareness": {
     "path": "/assets/general-study/general-awareness.png",
-    "width": 1254,
-    "height": 1254,
-    "sha256": "289780e3649a410da891cf6d9a696ac17430d4aaf7b5f8c8cf9a5213890dd9fb"
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e113a6628901b21509ee779e3e93717cd51c7cbec13b6c4d5b921e4c33e68c50"
   },
   "reasoning": {
     "path": "/assets/general-study/reasoning.png",
@@ -20,6 +20,12 @@ export const generalStudyArtwork=Object.freeze({
   },
   "languages": {
     "path": "/assets/general-study/languages.png",
+    "width": 1457,
+    "height": 1079,
+    "sha256": "dbdab46c09fafbd32dba2ef9141d21fef9f296e81086745592298ddacdd5b8f5"
+  },
+  "general-kannada": {
+    "path": "/assets/general-study/general-kannada.png",
     "width": 1536,
     "height": 1024,
     "sha256": "28faeff658199dfdfc76438ff91d84be6514762ed8eda4b674f3af92edfd6737"
