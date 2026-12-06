@@ -268,45 +268,45 @@ test('indeclinables chapter teaches six main categories with native legend and v
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
 });
 
-test('synonyms chapter has a native searchable 355-entry collection and original quiz',()=>{
+test('synonyms chapter has a native searchable 458-entry collection and original quiz',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='synonyms'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,355);
- assert.equal(c.bank.groups.length,10);
- assert.equal(new Set(rows.map(r=>r[0])).size,355);
+ assert.equal(rows.length,458);
+ assert.equal(c.bank.groups.length,11);
+ assert.equal(new Set(rows.map(r=>r[0])).size,458);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((bankContent('synonyms').match(/<tr data-kg-bank-row>/g)||[]).length,355);
+ assert.equal((bankContent('synonyms').match(/<tr data-kg-bank-row>/g)||[]).length,458);
  assert.match(bankContent('synonyms'),/data-kg-bank-search/);
  assert.match(content('synonyms/'),/data-kg-visual="synonym-paths"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
 
-test('antonyms chapter has 369 unique unordered pairs, native filter and original scored practice',()=>{
+test('antonyms chapter has 430 unique unordered pairs, native filter and original scored practice',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='antonyms'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,369);
- assert.equal(new Set(rows.map(r=>r.slice(0,2).sort().join(' / '))).size,369);
+ assert.equal(rows.length,430);
+ assert.equal(new Set(rows.map(r=>r.slice(0,2).sort().join(' / '))).size,430);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[0]!==r[1]));
- assert.equal((bankContent('antonyms').match(/<tr data-kg-bank-row>/g)||[]).length,369);
+ assert.equal((bankContent('antonyms').match(/<tr data-kg-bank-row>/g)||[]).length,430);
  assert.match(content('antonyms/'),/data-kg-visual="antonym-axis"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
 
-test('multiple meanings chapter has 219 unique headwords with distinct contexts and scored quiz',()=>{
+test('multiple meanings chapter has 274 unique headwords with distinct contexts and scored quiz',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='multiple-meanings'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,219);
- assert.equal(new Set(rows.map(r=>r[0])).size,219);
+ assert.equal(rows.length,274);
+ assert.equal(new Set(rows.map(r=>r[0])).size,274);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[1].includes(';')&&r[2].includes(' / ')));
- assert.equal((bankContent('multiple-meanings').match(/<tr data-kg-bank-row>/g)||[]).length,219);
+ assert.equal((bankContent('multiple-meanings').match(/<tr data-kg-bank-row>/g)||[]).length,274);
  assert.match(content('multiple-meanings/'),/data-kg-visual="meaning-fork"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -326,15 +326,15 @@ test('idioms has 225 unique searchable expressions with original contexts and sc
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
 
-test('proverbs contains 93 useful sayings with native search and adjacent chapter links',()=>{
+test('proverbs contains 114 useful sayings with native search and adjacent chapter links',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='proverbs'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,93);
- assert.equal(new Set(rows.map(r=>r[0])).size,93);
+ assert.equal(rows.length,114);
+ assert.equal(new Set(rows.map(r=>r[0])).size,114);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((bankContent('proverbs').match(/<tr data-kg-bank-row>/g)||[]).length,93);
+ assert.equal((bankContent('proverbs').match(/<tr data-kg-bank-row>/g)||[]).length,114);
  assert.match(content('proverbs/'),/data-kg-visual="proverb-drops"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
