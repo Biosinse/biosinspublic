@@ -64,8 +64,8 @@ a[data-card-treatment]:is([data-card-treatment=exam],[data-card-treatment=subjec
 a[data-card-treatment] :is(h2,h3,h4){color:var(--card-ink);line-height:1.26}
 a[data-card-treatment] p{color:var(--card-copy);line-height:1.55}
 a[data-card-treatment]>.eyebrow:empty{display:none}
-a[data-card-treatment]>:is(.science-icon,.directory-icon,.ge-mark,svg.icon,.gate-xl-card-icon,.biology-pathway-symbol){flex-shrink:0;margin-bottom:3px}
-a[data-card-treatment]>.science-icon{width:44px;height:44px;border-radius:12px}
+a[data-card-treatment]>:is(.science-icon,.ge-ssc-artwork,.directory-icon,.ge-mark,svg.icon,.gate-xl-card-icon,.biology-pathway-symbol){flex-shrink:0;margin-bottom:3px}
+a[data-card-treatment]>:is(.science-icon,.ge-ssc-artwork){width:44px;height:44px;border-radius:12px}
 a[data-card-treatment]>.science-icon svg{width:24px;height:24px}
 a[data-card-treatment=collection]:not(.ge-focus-main){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,104px);align-content:start;align-items:start;gap:10px}
 a[data-card-treatment=collection]>:not(.editorial-card-scene){grid-column:1/-1}
@@ -92,8 +92,8 @@ html[data-reading-dark=true] a[data-card-treatment]:is([data-card-treatment=exam
 html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradient(150deg,var(--ed-surface),var(--ed-cream))}
 .hub-quick-card[data-card-treatment],.hub-quick-card.home-practice-card[data-card-treatment]{grid-template-columns:42px minmax(0,1fr);align-items:center;gap:12px}
 .directory-grid[data-view=list] a.directory-card[data-card-treatment]{display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 14px;min-height:0;padding:14px 16px}
-.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,svg.icon){grid-column:1;grid-row:1/span 4;align-self:center}
-.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:not(.science-icon):not(.directory-icon):not(.ge-mark):not(.ge-category-medallion):not(svg.icon):not(.editorial-unit-number):not(.editorial-card-scene){grid-column:2;grid-row:auto}
+.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:is(.science-icon,.ge-ssc-artwork,.directory-icon,.ge-mark,.ge-category-medallion,svg.icon){grid-column:1;grid-row:1/span 4;align-self:center}
+.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:not(.science-icon):not(.ge-ssc-artwork):not(.directory-icon):not(.ge-mark):not(.ge-category-medallion):not(svg.icon):not(.editorial-unit-number):not(.editorial-card-scene){grid-column:2;grid-row:auto}
 .directory-grid[data-view=list] .editorial-card-scene,.directory-grid[data-view=list] .editorial-unit-number{display:none}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
  a[data-card-treatment]:hover{border-color:var(--ed-focus);box-shadow:0 10px 25px #183b321b;transform:translateY(-2px)}
