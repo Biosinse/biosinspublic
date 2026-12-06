@@ -62,7 +62,20 @@ def run(browser, width):
     expect(page.locator("[data-selected-exams] a")).to_have_count(1)
     page.goto(ORIGIN + "/exams/general/")
     check(page, "/exams/general/")
-    expect(page.locator(".ge-home-catalogue [data-category-studio]")).to_have_count(3)
+    catalogue = page.locator(".ge-home-catalogue a[data-category-studio]")
+    assert set(catalogue.evaluate_all("cards => cards.map(card => card.getAttribute('href'))")) == {
+        "/exams/general/recruitment/", "/exams/general/study/",
+    }
+    page.goto(ORIGIN + "/exams/general/central/ssc/")
+    check(page, "/exams/general/central/ssc/")
+    for exam in ("cgl", "chsl", "mts", "gd", "cpo", "je"):
+        card = page.locator(f'main a[href="/exams/general/central/ssc/{exam}/"]')
+        artwork = card.locator("img.ge-ssc-artwork")
+        artwork.scroll_into_view_if_needed()
+        expect(artwork).to_be_visible()
+        artwork.evaluate("image => image.decode()")
+        assert artwork.evaluate("image => image.naturalWidth === Number(image.getAttribute('width'))")
+        assert artwork.bounding_box()["width"] > 0
     page.goto(ORIGIN + "/biology/")
     expect(page.locator(".biology-pathway-grid [data-category-studio]")).to_have_count(3)
     page.locator('a[href="/exams/"].biology-pathway-card').click()
