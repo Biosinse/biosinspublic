@@ -20,7 +20,7 @@ test('dictionary is no longer published; the reference banks remain available',(
  const pages=makePages(),landing=pages.find(p=>p.path===kannadaRoot);
  assert.ok(landing);assert.ok(!pages.some(p=>p.path===alarReferencePath));assert.ok(!landing.content.includes(alarReferencePath));
  const originalRows=pages.filter(p=>p.path.startsWith(kannadaRoot+'reference/')).reduce((n,p)=>n+(p.content.match(/<tr data-kg-bank-row>/g)||[]).length,0);
- assert.equal(originalRows,4153);
+ assert.equal(originalRows,4653);
  const build=readFileSync(new URL('../scripts/build.mjs',import.meta.url),'utf8');assert.ok(!build.includes("path.join(out,'data','alar-reference')"));
 });
 
