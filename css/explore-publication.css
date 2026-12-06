@@ -95,3 +95,26 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-draft-preview:focus-visible{outline:2px solid var(--ep-accent);outline-offset:3px}
 .ep-draft [data-draft-status]:not(:empty),.ep-draft [data-draft-email-feedback]:not(:empty){padding:12px;border:1px solid var(--ep-rule);border-radius:8px;color:var(--ep-ink);overflow-wrap:anywhere}
 @media(max-width:480px){.ep-draft-controls .ep-actions{display:grid;grid-template-columns:minmax(0,1fr)}.ep-draft-controls .ep-action{width:100%;box-sizing:border-box}.ep-draft-fields textarea{max-width:100%;min-width:0}.ep-draft-review{margin-block:8px}}
+
+/* Long-form science reading: shared design, no change to publication cards. */
+.bio-premium-reader .bio-story-header{max-width:850px;margin-inline:auto;padding-block:clamp(24px,5vw,64px) 24px}
+.bio-premium-reader .bio-story-header h1{font-family:Georgia,Cambria,serif;font-size:clamp(36px,6vw,72px);font-weight:500;letter-spacing:-.035em;line-height:1.08}
+.bio-premium-reader .bio-story-deck{font-size:clamp(18px,2.2vw,24px);line-height:1.55;max-width:68ch}
+.bio-premium-reader .bio-story-prose{min-width:0;max-width:740px}
+.bio-premium-reader .bio-story-prose>p,.bio-premium-reader .bio-editorial-context>p{line-height:1.85;margin-block:0 1.25em}
+.bio-premium-reader .bio-story-prose h2{font-family:Georgia,Cambria,serif;font-weight:500;font-size:clamp(25px,3vw,34px);line-height:1.25;margin-block:1.7em .55em}
+.bio-premium-reader .bio-story-figure img{border-radius:8px}
+.bio-premium-reader .bio-story-figure figcaption,.bio-science-figure figcaption{font-size:14px;line-height:1.6;margin-block:10px 0;overflow-wrap:anywhere}
+.bio-premium-reader .bio-study-dossier{padding:clamp(16px,4vw,36px);border:1px solid var(--line,#b8c5c2);border-radius:12px;margin-block:48px;background:transparent;min-width:0}
+.bio-premium-reader .bio-study-label{font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:0}
+.bio-premium-reader .bio-study-dossier h2{margin-top:8px}
+.bio-premium-reader .bio-study-facts{display:block}
+.bio-premium-reader .bio-study-facts>div{display:block;padding:14px 0;border:0;border-bottom:1px solid var(--line,#b8c5c2);background:transparent;border-radius:0}
+.bio-premium-reader .bio-study-facts dt{font-weight:650;margin-bottom:4px}
+.bio-premium-reader .bio-study-facts dd{margin:0;line-height:1.65}
+.bio-premium-reader .bio-study-dossier a,.bio-premium-reader .bio-science-figure a{text-decoration:underline;text-underline-offset:3px}
+.bio-premium-reader .bio-study-flow li{line-height:1.65}
+.bio-science-figure{margin:32px 0}
+.bio-science-figure svg{display:block;width:100%;max-width:540px;height:auto;margin:auto}
+.bio-premium-reader #story-open-questions{border-top:1px solid var(--line,#b8c5c2);padding-top:4px;margin-top:36px}
+@media(max-width:680px){.bio-premium-reader .bio-story-header{padding-top:24px}.bio-premium-reader .bio-story-prose>p{line-height:1.75}.bio-premium-reader .bio-study-dossier{margin-block:30px;padding:16px}}
