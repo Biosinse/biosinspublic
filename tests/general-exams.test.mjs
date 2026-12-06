@@ -268,45 +268,45 @@ test('indeclinables chapter teaches six main categories with native legend and v
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
 });
 
-test('synonyms chapter has a native searchable 516-entry collection and original quiz',()=>{
+test('synonyms chapter has a native searchable 606-entry collection and original quiz',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='synonyms'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,516);
- assert.equal(c.bank.groups.length,12);
- assert.equal(new Set(rows.map(r=>r[0])).size,516);
+ assert.equal(rows.length,606);
+ assert.equal(c.bank.groups.length,13);
+ assert.equal(new Set(rows.map(r=>r[0])).size,606);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((bankContent('synonyms').match(/<tr data-kg-bank-row>/g)||[]).length,516);
+ assert.equal((bankContent('synonyms').match(/<tr data-kg-bank-row>/g)||[]).length,606);
  assert.match(bankContent('synonyms'),/data-kg-bank-search/);
  assert.match(content('synonyms/'),/data-kg-visual="synonym-paths"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
 
-test('antonyms chapter has 430 unique unordered pairs, native filter and original scored practice',()=>{
+test('antonyms chapter has 530 unique unordered pairs, native filter and original scored practice',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='antonyms'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,430);
- assert.equal(new Set(rows.map(r=>r.slice(0,2).sort().join(' / '))).size,430);
+ assert.equal(rows.length,530);
+ assert.equal(new Set(rows.map(r=>r.slice(0,2).sort().join(' / '))).size,530);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[0]!==r[1]));
- assert.equal((bankContent('antonyms').match(/<tr data-kg-bank-row>/g)||[]).length,430);
+ assert.equal((bankContent('antonyms').match(/<tr data-kg-bank-row>/g)||[]).length,530);
  assert.match(content('antonyms/'),/data-kg-visual="antonym-axis"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
 
-test('multiple meanings chapter has 274 unique headwords with distinct contexts and scored quiz',()=>{
+test('multiple meanings chapter has 326 unique headwords with distinct contexts and scored quiz',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='multiple-meanings'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,274);
- assert.equal(new Set(rows.map(r=>r[0])).size,274);
+ assert.equal(rows.length,326);
+ assert.equal(new Set(rows.map(r=>r[0])).size,326);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)&&r[1].includes(';')&&r[2].includes(' / ')));
- assert.equal((bankContent('multiple-meanings').match(/<tr data-kg-bank-row>/g)||[]).length,274);
+ assert.equal((bankContent('multiple-meanings').match(/<tr data-kg-bank-row>/g)||[]).length,326);
  assert.match(content('multiple-meanings/'),/data-kg-visual="meaning-fork"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -326,15 +326,15 @@ test('idioms has 280 unique searchable expressions with original contexts and sc
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
 });
 
-test('proverbs contains 138 useful sayings with native search and adjacent chapter links',()=>{
+test('proverbs contains 171 useful sayings with native search and adjacent chapter links',()=>{
  const base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const pages=makeGeneralExamPages();
  const content=path=>pages.find(p=>p.path===base+path)?.content;
  const c=grammarChapters.find(c=>c.slug==='proverbs'),rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,138);
- assert.equal(new Set(rows.map(r=>r[0])).size,138);
+ assert.equal(rows.length,171);
+ assert.equal(new Set(rows.map(r=>r[0])).size,171);
  assert.ok(rows.every(r=>r.length===4&&r.every(Boolean)));
- assert.equal((bankContent('proverbs').match(/<tr data-kg-bank-row>/g)||[]).length,138);
+ assert.equal((bankContent('proverbs').match(/<tr data-kg-bank-row>/g)||[]).length,171);
  assert.match(content('proverbs/'),/data-kg-visual="proverb-drops"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.equal(new Set(c.quiz.map(q=>q.q)).size,28);
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
@@ -404,35 +404,35 @@ test('Kannada literature distinguishes forms and movements with native timeline 
  assert.ok(content('').includes('href="'+base+'kannada-literature/"'));
 });
 
-test('authors and works publishes 167 original bibliographic study rows, alternate-title search, and linked practice',()=>{
+test('authors and works publishes 206 original bibliographic study rows, alternate-title search, and linked practice',()=>{
  const pages=makeGeneralExamPages(),base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const content=s=>pages.find(p=>p.path===base+s).content;
  const c=grammarChapters.find(c=>c.slug==='authors-and-works');
  const rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,167);
- assert.equal(new Set(rows.map(r=>r[0])).size,167);
+ assert.equal(rows.length,206);
+ assert.equal(new Set(rows.map(r=>r[0])).size,206);
  assert.ok(rows.every(r=>r.length===4&&r.every(x=>x.trim().length>0)));
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  const html=content('authors-and-works/');
- assert.equal((bankContent('authors-and-works').match(/<tr data-kg-bank-row>/g)||[]).length,167);
+ assert.equal((bankContent('authors-and-works').match(/<tr data-kg-bank-row>/g)||[]).length,206);
  assert.match(bankContent('authors-and-works'),/data-kg-bank-search/);
  assert.match(html,/data-kg-visual="author-work-map"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.ok(content('').includes('href="'+base+'authors-and-works/"'));
 });
 
-test('literary awards publishes 145 dated entries across distinct categories and preserves award roles',()=>{
+test('literary awards publishes 154 dated entries across distinct categories and preserves award roles',()=>{
  const pages=makeGeneralExamPages(),base=root+'state/karnataka/fda-sda/paper-2/kannada/';
  const content=s=>pages.find(p=>p.path===base+s).content;
  const c=grammarChapters.find(c=>c.slug==='literary-awards');
  const rows=c.bank.groups.flatMap(g=>g.rows);
- assert.equal(rows.length,145);
- assert.equal(new Set(c.bank.groups.flatMap(g=>g.rows.map(r=>[g.title,r[0],r[1]].join('|')))).size,145);
+ assert.equal(rows.length,154);
+ assert.equal(new Set(c.bank.groups.flatMap(g=>g.rows.map(r=>[g.title,r[0],r[1]].join('|')))).size,154);
  assert.ok(rows.every(r=>r.length===4&&r.every(x=>x.trim().length>0)&&/^[0-9]{4}$/.test(r[0])));
  assert.deepEqual([0,1,2,3].map(a=>c.quiz.filter(q=>q.a===a).length),[7,7,7,7]);
  assert.ok(c.quiz.every(q=>new Set(q.options).size===4));
  const html=content('literary-awards/');
- assert.equal((bankContent('literary-awards').match(/<tr data-kg-bank-row>/g)||[]).length,145);
+ assert.equal((bankContent('literary-awards').match(/<tr data-kg-bank-row>/g)||[]).length,154);
  assert.match(bankContent('literary-awards'),/data-kg-bank-search/);
  assert.match(html,/data-kg-visual="award-record-map"[\s\S]+?<\/figure><div class="ge-table"><table>/);
  assert.ok(html.includes('16 ಮಾರ್ಚ್ 2026'));
