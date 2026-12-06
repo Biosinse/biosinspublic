@@ -1,0 +1,45 @@
+name: Verify approved SSC artwork in R2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/ssc/*.png'
+      - '.github/workflows/r2-artwork-ssc.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'boto3>=1.36,<2'
+      - name: Verify and transfer original approved PNGs
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          echo 'b298c4db87cc17afaa1dbdb82a30cb16a56f5f171472fc8ed10a067fdce5fea4  assets/ssc/ssc-cgl.png' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/ssc/ssc-cgl.png --workers 1 --manifest r2-ssc-cgl.json
+          echo '93de651d312bf69207bfa79c7b587a29d6bc75ba82cf0d8060c27f406e697a16  assets/ssc/ssc-chsl.png' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/ssc/ssc-chsl.png --workers 1 --manifest r2-ssc-chsl.json
+          echo 'ee1beab334ce47e159b71422cfac703774ed9f3a3a302f9e1cf849daac8dfad5  assets/ssc/ssc-mts.png' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/ssc/ssc-mts.png --workers 1 --manifest r2-ssc-mts.json
+          echo '19408c08683c4bd3afbde5519fd4486134ef4b992661129a10d90ca354db105c  assets/ssc/ssc-gd.png' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/ssc/ssc-gd.png --workers 1 --manifest r2-ssc-gd.json
+          echo '4189a0597f56d51e3788dffbd729f56388a974ee00a7050d352c01219c070fc4  assets/ssc/ssc-cpo.png' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/ssc/ssc-cpo.png --workers 1 --manifest r2-ssc-cpo.json
+          echo '7a3ac1fe78b0ee0b1a5f906fb49cb4427f21caf42f081ec2ac8f4030864caba3  assets/ssc/ssc-je.png' | sha256sum --check
+          python scripts/r2-migrate.py --path assets/ssc/ssc-je.png --workers 1 --manifest r2-ssc-je.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ssc-artwork-verified-manifests
+          path: r2-ssc-*.json

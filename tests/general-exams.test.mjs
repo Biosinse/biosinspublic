@@ -477,3 +477,5 @@ test('Kannada directory and all previous/next links follow the approved learning
   }
  }
 });
+
+// This intentionally blocks merge until the six approved original binaries are present.

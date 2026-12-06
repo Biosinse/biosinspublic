@@ -1,4 +1,5 @@
 import {contactEmail} from './contact.mjs';
+import {sscArtwork} from '../data/ssc-card-artwork.mjs';
 import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from './kannada-grammar.mjs';
 import {kannadaAlphabetBody} from './kannada-alphabet.mjs';
@@ -7,9 +8,9 @@ import {escape,pageIntro,icon,preparationBanner} from './ui.mjs';
 const base=[['General Competitive Exams',root]];
 const path=(...parts)=>root+parts.join('/')+'/';
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
-const card=(title,description,url,mark='book',meta='Study pathway')=>{
- const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+(url&&!/^(?:study\s*[·–-]?\s*available|outline available|available|explore subjects|browse topics|study pathway)$/i.test(meta)?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p>';
- return url?'<a class="directory-card" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
+const card=(title,description,url,mark='book',meta='Study pathway',art=null)=>{
+ const inner=(art?'<img class="ge-ssc-artwork" src="'+escape(art.path)+'" alt="" width="'+art.width+'" height="'+art.height+'" loading="lazy" decoding="async">':icon(mark,'ge-mark'))+'<span class="eyebrow">'+(url&&!/^(?:study\s*[·–-]?\s*available|outline available|available|explore subjects|browse topics|study pathway)$/i.test(meta)?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p>';
+ return url?'<a class="directory-card'+(art?' ge-ssc-art-card':'')+'" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
 };
 const page=(url,title,description,crumbs,body)=>({path:url,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>',indexable:false});
 const section=(title,body)=>'<section class="directory-group"><h2>'+escape(title)+'</h2>'+body+'</section>';
@@ -333,7 +334,7 @@ export const recruitmentSubgroups={
  ]
 };
 const subgroupRecords=([slug,title,detail,pattern])=>recruitmentExams.filter(e=>pattern.test(e.title));
-const subgroupCards=group=>section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window'))));
+const subgroupCards=group=>section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window',group==='central/ssc'?sscArtwork[t[0]]||null:null))));
 const preparationLinks=()=>section('Start with shared preparation',grid([card('English vocabulary','Customisable vocabulary practice.','/exams/english-practice/','book','Available'),card('Shared study subjects','General studies, reasoning and aptitude.',path('subjects'),'book','Browse topics'),card('Test your preparation','Previous-year papers, mocks and topic practice.',path('practice'),'check','Practice tools')]));
 // Set only to the public contact address supplied by the website owner.
 export const stateExamRequestEmail=contactEmail;
