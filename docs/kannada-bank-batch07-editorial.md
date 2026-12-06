@@ -1,6 +1,6 @@
 # Kannada reference banks — batch 07
 
-Baseline: merged PR #347, 3,153 records. Added 500 records across nine banks: synonyms 58, idioms 55, proverbs 24, authors and works 67, literary awards 25, verb roots 58, paired expressions 68, spoken/written forms 57, tatsama/tadbhava 59, older/modern forms 29 (ten banks in total). No new public bibliography or standalone dictionary is introduced.
+Baseline: merged PR #347, 3,153 records. Added 500 records across ten banks: synonyms 58, idioms 55, proverbs 24, authors and works 67, literary awards 25, verb roots 58, paired expressions 68, spoken/written forms 57, tatsama/tadbhava 59, older/modern forms 29. No new public bibliography or standalone dictionary is introduced.
 
 ## Editorial checks
 
