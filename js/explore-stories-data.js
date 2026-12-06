@@ -109,7 +109,7 @@ export const stories=[
   ],
   [
     "",
-    "Sulfide is toxic to many animals because it interferes with aerobic respiration. Riftia has specialised extracellular haemoglobins that can transport sulfide as well as oxygen. This allows the worm to deliver the reactants needed by its symbionts while limiting exposure to free sulfide. The association is not simply a bacterium living in a convenient shelter: the physiology of the animal helps maintain the chemical conditions on which its food supply depends."
+    "Sulfide is toxic to many animals because it interferes with aerobic respiration. Riftia has specialised extracellular haemoglobins that can transport sulfide as well as oxygen. This allows the worm to deliver the reactants needed by its symbionts while limiting exposure to free sulfide. The worm therefore helps maintain the conditions its bacteria need to produce food."
   ],
   [
     "",
@@ -121,6 +121,8 @@ export const stories=[
   ]
 ],
     "refs": [
+      ["2024 Nature Microbiology — Regulation of two carbon fixation pathways in vent symbionts","https://www.nature.com/articles/s41564-024-01704-y"],
+      ["2019 mBio — Host-microbe interactions in Riftia","https://journals.asm.org/doi/10.1128/mBio.02243-19"],
       [
         "NOAA — Chemosynthesis",
         "https://www.pmel.noaa.gov/eoi/nemo/explorer/concepts/chemosynthesis.html"
@@ -169,7 +171,7 @@ export const stories=[
     [
       "Mutualism",
       "Association in which both partners benefit.",
-      "https://oceanexplorer.noaa.gov/ocean-fact/symbiosis/"
+      "https://doi.org/10.1146/annurev-micro-051021-123130"
     ]
   ],
   "mechanism": [
@@ -203,7 +205,7 @@ export const stories=[
     "editorialContext": {
       "heading": "When a geological expedition became a biological discovery",
       "paragraphs": [
-        "In 1977, investigators exploring the Galápagos Rift encountered densely populated vent habitats where they had not expected such abundance. The discovery opened a new research programme: how could animals thrive without local photosynthesis? In 1981, Cavanaugh and colleagues described bacteria living within the giant tubeworm Riftia pachyptila and proposed that they were chemoautotrophic partners. This helped connect the extraordinary animal communities to microbial metabolism.",
+        "In 1977, investigators exploring the Galápagos Rift encountered densely populated vent habitats where they had not expected such abundance. The discovery opened a new research programme: how could animals thrive without local photosynthesis? In 1981, Cavanaugh and colleagues described bacteria living within the giant tubeworm Riftia pachyptila and proposed that they were chemoautotrophic partners. This helped explain the source of food at the vents. In a 2024 study, researchers maintained collected worms under high-pressure conditions and varied the chemistry of the surrounding water. They measured carbon fixation and gene expression. The bacterial partners used two carbon fixation pathways, the Calvin cycle and the reverse citric acid cycle, with different responses to changing chemical conditions. This helps explain how a symbiosis can function in a habitat where the supply of reactants fluctuates.",
         "The discovery does not establish that life originated at vents, or that extraterrestrial oceans contain life. It demonstrates that a locally sunless ecosystem is possible and provides a reason to investigate chemical energy sources elsewhere."
       ]
     }
