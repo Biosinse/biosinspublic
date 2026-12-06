@@ -50,3 +50,5 @@ test('contribution pages are functional email routes with truthful availability 
  }
  assert.match(byPath.get('/explore/editorial-policy/').content,/not formal peer review/);
 });
+
+test('magazine issue navigation and asymmetrical layout preserve all stories while keeping Daily Why separate',()=>{const html=byPath.get('/explore/').content;assert.match(html,/ep-issue-nav/);assert.match(html,/ep-editorial-grid/);assert.match(html,/ep-open-title/);assert.match(html,/ep-visual-title/);assert.match(html,/dw-magazine-entry/);assert.match(html,/href="\/explore\/daily-why\/"/);assert.doesNotMatch(html,/href="\/explore\/daily-why\/why-/);for(const s of stories)assert.ok(html.includes('href="'+storyPathForImage(s.image)+'"'));});
