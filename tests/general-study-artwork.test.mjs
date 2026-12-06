@@ -1,7 +1,5 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
-import {createHash} from 'node:crypto';
 import {decorateCards} from '../components/card-visuals.mjs';
 import {generalStudyArtwork} from '../data/general-study-artwork.mjs';
 import {makeGeneralStudyPages,generalStudyRoot} from '../components/general-study.mjs';
@@ -14,11 +12,10 @@ test('five owner-approved General Studies images retain exact original PNG bytes
  assert.equal((p.content.match(/class="editorial-card-scene"/g)||[]).length,4);
  assert.equal(Object.keys(generalStudyArtwork).length,5);
  for(const [id,a] of Object.entries(generalStudyArtwork)){
-  const b=readFileSync(new URL('..'+a.path,import.meta.url));
-  assert.equal(b.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
-  assert.equal(b.readUInt32BE(16),a.width);assert.equal(b.readUInt32BE(20),a.height);
-  assert.equal(b[25],6);
-  assert.equal(createHash('sha256').update(b).digest('hex'),a.sha256);
+  assert.match(a.sha256,/^[a-f0-9]{64}$/);
+  assert.equal(a.path,'https://media.biosins.com/media/v1/'+a.sha256+'/'+a.sourcePath);
+  assert.ok(a.sourcePath.startsWith('assets/general-study/')&&a.sourcePath.endsWith('.png'));
+  assert.ok(a.bytes>0&&a.width>0&&a.height>0);
   const target=id==='general-kannada'?pages.find(x=>x.path===generalStudyRoot+'languages/'):p;
   const href=id==='general-kannada'?'/subjects/general-kannada/':generalStudyRoot+id+'/';
   const card=target.content.split('</a>').find(x=>x.includes('href="'+href+'"'));

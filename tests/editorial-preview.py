@@ -2,6 +2,7 @@
 import mimetypes
 from pathlib import Path
 from urllib.parse import urlsplit
+from r2_artwork import serve_r2_artwork
 from playwright.sync_api import sync_playwright
 DIST=Path(__file__).resolve().parents[1]/"dist"
 OUT=Path("design-preview")
@@ -20,8 +21,11 @@ PAGES={
  "11-practice":"/exams/csir-net/life-sciences/practice/",
  "12-english-practice":"/exams/english-practice/",
  "13-daily-why":"/explore/daily-why/",
+ "14-ssc":"/exams/general/central/ssc/",
+ "15-general-study-languages":"/exams/general/study/languages/",
 }
 def serve(route):
+    if serve_r2_artwork(route): return
     url=urlsplit(route.request.url)
     if url.netloc!="preview.test":return route.abort()
     f=(DIST/url.path.lstrip("/")).resolve()
@@ -64,6 +68,14 @@ with sync_playwright() as p:
                                 return i.left-r.left>=16&&r.right-i.right>=16&&i.top-r.top>=16&&
                                     r.bottom-i.bottom>=16&&s.overflow==='hidden'&&parseFloat(s.borderTopLeftRadius)>=16;
                             }""")
+                if label in ('06-general-study','14-ssc','15-general-study-languages'):
+                    images=page.locator('img.ge-study-artwork,img.ge-ssc-artwork')
+                    assert images.count()=={'06-general-study':4,'14-ssc':10,'15-general-study-languages':1}[label]
+                    for image in images.all():
+                        image.scroll_into_view_if_needed()
+                        image.evaluate("image=>image.decode()")
+                        assert image.evaluate("image=>image.naturalWidth===Number(image.getAttribute('width')) && image.naturalHeight===Number(image.getAttribute('height'))")
+                    page.evaluate('window.scrollTo(0,0)')
                 page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label in {"01-home","02-biology","03-exam-categories","04-general-exams"})
             ctx.close()
     browser.close()

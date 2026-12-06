@@ -2,12 +2,14 @@
 import mimetypes
 from pathlib import Path
 from urllib.parse import urlsplit
+from r2_artwork import serve_r2_artwork
 from playwright.sync_api import sync_playwright, expect
 DIST = Path(__file__).resolve().parents[1] / "dist"
 ORIGIN = "https://navigation.test"
 CSIR = "/exams/csir-net/life-sciences/"
 KANNADA = "/exams/general/state/karnataka/fda-sda/paper-2/kannada/"
 def serve(route):
+    if serve_r2_artwork(route): return
     url = urlsplit(route.request.url)
     if url.netloc != "navigation.test":
         return route.abort()
