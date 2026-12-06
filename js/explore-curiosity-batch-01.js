@@ -78,14 +78,14 @@ export const curiosityStories=[
         "A familiar injury leaves a scar. The Mexican axolotl can respond to the loss of a limb by constructing another one. The new structure is not simply a lump of replacement tissue: in successful regeneration, the skeleton, muscle, skin and nerves are organised into a functioning appendage. How do cells know what to build, and when to stop?"
       ],
       [
-        "An adult that keeps its youthful anatomy",
+        "",
         "The axolotl is an amphibian, not a fish. Unlike many other salamanders it generally reaches sexual maturity while remaining aquatic and retaining external gills and a tail fin. This retention of juvenile features is called paedomorphosis, with neoteny referring specifically to delayed somatic development. The natural habitat was the lake system of the Basin of Mexico; remaining wild populations are associated with Xochimilco. The dark, mottled animal in these photographs is a wild-type colour form, not the pale form familiar from aquariums."
       ],
       {
         "photo": 11
       },
       [
-        "Healing is only the beginning",
+        "",
         "Following limb loss, epidermal cells move over the wound. A specialised wound covering develops and interacts with underlying tissues and nerves. Cells near the wound change their behaviour, and a growing collection of progenitor-like cells called a blastema appears. This process requires a suitable local environment; an ordinary wound is not sufficient to produce a limb."
       ],
       [
@@ -93,18 +93,20 @@ export const curiosityStories=[
         "A blastema is not a miniature finished leg. Its cells proliferate and generate tissues as signals establish spatial order. Cells must coordinate positions along the shoulder-to-fingertip, front-to-back and top-to-bottom axes. Without such information, growth alone could not produce correctly arranged joints or digits. Nerve-associated signals and connective-tissue cells contribute to this organisation."
       ],
       [
-        "Do the cells forget what they were?",
+        "",
         "A tempting explanation is that all mature cells revert to a universal embryonic state. Lineage-tracing research by Kragl and colleagues in 2009 tested that idea by tracking labelled cells from different tissues. Their findings showed that regeneration involves several distinct progenitor populations with important restrictions on the tissues they make. Regeneration can combine cellular flexibility with retained identity."
       ],
       [
-        "A laboratory celebrity with a fragile home",
+        "",
         "Many axolotls exist in captivity, but wild populations face severe threats from habitat alteration, degraded water quality and introduced fish. Breeding animals in a laboratory does not restore the complex habitat that sustains a wild population. Conservation projects seek to improve conditions in the remaining canal system."
       ],
       [
         "Why medicine cannot simply copy the trick",
         "Human tissues do regenerate to different degrees: blood cells turn over, skin repairs wounds and the liver can restore mass. Rebuilding a complete limb presents a different problem. A therapy would need to coordinate many cell types, position, vascularisation, nerves, immune responses and safe control of growth. The axolotl is a research model, not evidence that human limb regrowth is currently achievable."
-      ]
+      ],
+      ["","A cell's tissue identity and its position are separate pieces of information. A connective-tissue cell near the shoulder and one near a digit may belong to the same broad tissue type, yet the missing structures they need to help rebuild are different. Regeneration therefore depends on communication between cells as well as their ability to multiply."]
     ],
+    "openQuestions": ["How is positional information stored and updated as the regenerating limb grows?","Which interactions between nerves, immune cells and connective tissue determine whether a wound regenerates or scars?"],
     "editorialContext": {
       "heading": "The experiment that changed the blastema story",
       "paragraphs": [
@@ -243,14 +245,14 @@ export const curiosityStories=[
         "A fly lands on a leaf shaped like an open jaw. Touching one of the tiny hairs inside may produce an electrical signal, yet the leaf often remains open. A second suitably timed signal can bring the two lobes together. The plant has made a response depend on recent sensory history. What does it actually mean for a plant to count?"
       ],
       [
-        "A leaf transformed by evolution",
+        "",
         "Dionaea muscipula is a flowering plant native to a limited area of North and South Carolina. It grows in sunny, nutrient-poor habitats maintained in part by recurring fire. The leaves are modified into active traps, with two lobes joined along a midrib. Teeth at the edges help retain prey, while sensitive hairs on the inside detect mechanical disturbance."
       ],
       {
         "photo": 13
       },
       [
-        "An electrical event without a neuron",
+        "",
         "Bending a sensory hair deforms cells near its base. Mechanosensitive signalling produces a receptor potential; sufficiently strong stimulation can generate an action potential that spreads across the trap. Changes in ion movement and cytosolic calcium participate in this response. Plants lack neurons but their living membranes can still generate and propagate electrical signals."
       ],
       [
@@ -258,18 +260,20 @@ export const curiosityStories=[
         "Two sufficiently close action potentials ordinarily trigger snapping. If signals are separated too far in time, the previous signal may no longer contribute enough to reach the closing threshold. Counting here is an operational description of physiological integration, not evidence of conscious arithmetic. A prolonged mechanical stimulus may itself produce two action potentials, so the rule is about electrical events rather than always two distinct touches."
       ],
       [
-        "Closure is not yet digestion",
+        "",
         "A captured animal may continue to move. Further electrical signals help activate jasmonate-related signalling and digestive gland activity. The plant can then secrete enzymes and absorb released nutrients. Böhm and colleagues demonstrated in 2016 that different levels of stimulation influence molecular responses associated with prey digestion and nutrient uptake."
       ],
       [
-        "Where does the plant get its energy?",
+        "",
         "The trap does not replace photosynthesis. The plant still obtains most of its carbon and chemical energy through photosynthesis, while prey supplies mineral nutrients such as nitrogen and phosphorus that may be scarce in its habitat. Building traps and running their digestive machinery also costs resources."
       ],
       [
         "What a flytrap can teach us",
         "A response can be conditional without a brain. A leaf can turn mechanical input into electrical signals, accumulate information and activate a distinct downstream programme. Studying this sequence helps connect plant physiology with biomechanics and cellular signalling, without assuming that plants have human-like thoughts."
-      ]
+      ],
+      ["","Calcium provides one way to connect an electrical event to later behaviour. A stimulus can increase calcium concentration inside cells, and that signal changes over time. A second stimulus arriving before the first response has faded can produce a larger combined response. This helps explain why the interval between stimuli matters, without requiring the plant to perform arithmetic."]
     ],
+    "openQuestions": ["How do environmental conditions alter the threshold for trap closure and digestion?","How are electrical and calcium signals coordinated across different tissues of the trap during repeated stimulation?"],
     "editorialContext": {
       "heading": "Separating electrical sensing from digestive commitment",
       "paragraphs": [
@@ -404,11 +408,11 @@ export const curiosityStories=[
         "Imagine receiving a letter that has travelled for billions of years. The sender may have changed beyond recognition, yet the letter records a moment from a vanished era. Astronomers work with a similar phenomenon: light reaches their instruments after travelling across space. Every distant object is seen through a delay."
       ],
       [
-        "The night sky is not a single moment",
+        "",
         "Light travels at approximately 299,792 kilometres per second in vacuum. Even sunlight takes about eight minutes and twenty seconds to reach Earth. The effect is much larger for distant galaxies. A telescope cannot see what a galaxy is doing at this instant in an ordinary everyday sense; it observes radiation emitted in the past. In cosmology, expansion of space makes the relationship between travel time and present distance more complicated than a simple division."
       ],
       [
-        "A field full of galaxies",
+        "",
         "The first deep field from the James Webb Space Telescope was released in July 2022. Its Near-Infrared Camera assembled exposures in several wavelength bands over roughly 12.5 hours. A region that appears tiny from Earth contains a rich population of galaxies at different distances and evolutionary stages. The foreground galaxy cluster is seen as it was approximately 4.6 billion years ago."
       ],
       [
@@ -419,18 +423,20 @@ export const curiosityStories=[
         "photo": 15
       },
       [
-        "Why infrared reveals a different sky",
+        "",
         "The expansion of the universe stretches the wavelengths of travelling light. Radiation emitted at shorter wavelengths can reach us in infrared bands. Infrared instruments also sample emission from dust and other materials differently from visible-light instruments. The two images above use different wavelength ranges; the displayed colours are assigned to measured bands rather than being what human eyes would see through a window."
       ],
       [
-        "From a picture to a measurement",
+        "",
         "The apparent colour or size of a galaxy cannot, on its own, determine its distance or age. Astronomers use spectral features and their observed wavelengths to estimate redshift, then use cosmological models to interpret distance and lookback time. Lensing, dust, instrumental effects and selection biases need to be accounted for."
       ],
       [
         "A time machine with limits",
         "Observing old light is not travelling physically into the past, nor is the telescope able to photograph any arbitrary event in history. It receives radiation that reaches it with sufficient signal and resolution. Nevertheless, the light from different eras allows us to investigate how galaxies and stars formed and changed across cosmic history."
-      ]
+      ],
+      ["","A spectrum helps astronomers distinguish a distant galaxy from a nearby object with similar apparent colours. Atoms produce characteristic spectral features at known wavelengths. When several of those features appear shifted by a consistent factor, researchers can estimate redshift. Translating that measurement into a cosmic age requires a model of the expansion history."]
     ],
+    "openQuestions": ["How did the earliest galaxies assemble their stars and grow their central black holes?","What fraction of early cosmic reionisation was driven by faint galaxies that remain difficult to detect?"],
     "editorialContext": {
       "heading": "How a spectrum can identify two images of one galaxy",
       "paragraphs": [
