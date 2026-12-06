@@ -64,8 +64,8 @@ a[data-card-treatment]:is([data-card-treatment=exam],[data-card-treatment=subjec
 a[data-card-treatment] :is(h2,h3,h4){color:var(--card-ink);line-height:1.26}
 a[data-card-treatment] p{color:var(--card-copy);line-height:1.55}
 a[data-card-treatment]>.eyebrow:empty{display:none}
-a[data-card-treatment]>:is(.science-icon,.ge-ssc-artwork,.directory-icon,.ge-mark,svg.icon,.gate-xl-card-icon,.biology-pathway-symbol){flex-shrink:0;margin-bottom:3px}
-a[data-card-treatment]>:is(.science-icon,.ge-ssc-artwork){width:44px;height:44px;border-radius:12px}
+a[data-card-treatment]>:is(.science-icon,.directory-icon,.ge-mark,svg.icon,.gate-xl-card-icon,.biology-pathway-symbol){flex-shrink:0;margin-bottom:3px}
+a[data-card-treatment]>.science-icon{width:44px;height:44px;border-radius:12px}
 a[data-card-treatment]>.science-icon svg{width:24px;height:24px}
 a[data-card-treatment=collection]:not(.ge-focus-main){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,104px);align-content:start;align-items:start;gap:10px}
 a[data-card-treatment=collection]>:not(.editorial-card-scene){grid-column:1/-1}
@@ -92,8 +92,8 @@ html[data-reading-dark=true] a[data-card-treatment]:is([data-card-treatment=exam
 html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradient(150deg,var(--ed-surface),var(--ed-cream))}
 .hub-quick-card[data-card-treatment],.hub-quick-card.home-practice-card[data-card-treatment]{grid-template-columns:42px minmax(0,1fr);align-items:center;gap:12px}
 .directory-grid[data-view=list] a.directory-card[data-card-treatment]{display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 14px;min-height:0;padding:14px 16px}
-.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:is(.science-icon,.ge-ssc-artwork,.directory-icon,.ge-mark,.ge-category-medallion,svg.icon){grid-column:1;grid-row:1/span 4;align-self:center}
-.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:not(.science-icon):not(.ge-ssc-artwork):not(.directory-icon):not(.ge-mark):not(.ge-category-medallion):not(svg.icon):not(.editorial-unit-number):not(.editorial-card-scene){grid-column:2;grid-row:auto}
+.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,svg.icon){grid-column:1;grid-row:1/span 4;align-self:center}
+.directory-grid[data-view=list] a.directory-card[data-card-treatment]>:not(.science-icon):not(.directory-icon):not(.ge-mark):not(.ge-category-medallion):not(svg.icon):not(.editorial-unit-number):not(.editorial-card-scene){grid-column:2;grid-row:auto}
 .directory-grid[data-view=list] .editorial-card-scene,.directory-grid[data-view=list] .editorial-unit-number{display:none}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
  a[data-card-treatment]:hover{border-color:var(--ed-focus);box-shadow:0 10px 25px #183b321b;transform:translateY(-2px)}
@@ -241,21 +241,24 @@ main a[data-category-studio=previous-papers]>.editorial-card-scene>img,.gate-xl-
 .general-official-external{grid-column:2;grid-row:1/span 2;font-size:17px;color:var(--ed-secondary)}
 .general-official-link:hover{border-color:var(--ed-focus)}
 .general-official-link:focus-visible{outline:2px solid var(--ed-focus);outline-offset:3px}
-/* Six independently cropped, transparent recruitment artworks. Images retain their original proportions. */
+/* Shared Recruitment and SSC category composition. Images retain their original proportions. */
 .recruitment-hub-page .page-intro{padding-block:clamp(18px,3vw,36px)}
 .recruitment-hub-page .page-intro h1{margin-top:0}
 .recruitment-hub-page .ge-recruitment-categories{margin-top:0;padding-bottom:clamp(24px,4vw,48px)}
 .recruitment-hub-page .ge-recruitment-categories .directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,48%);grid-template-rows:auto auto minmax(0,1fr);align-content:start;align-items:start;gap:8px 10px;min-height:265px;padding:clamp(16px,2vw,24px);background:radial-gradient(ellipse at 100% 95%,var(--ed-sage),transparent 72%),var(--ed-surface);border-color:var(--ed-edge)}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.ge-category-medallion{grid-column:1;grid-row:1;width:46px;height:46px;border-radius:13px;margin:0}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.ge-category-medallion svg{width:26px;height:26px}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>h3{grid-column:1;grid-row:2;margin:0;min-width:0;font-size:clamp(19px,2vw,25px);line-height:1.23;color:var(--ed-text);overflow-wrap:anywhere}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>p{grid-column:1;grid-row:3;margin:0;min-width:0;color:var(--ed-secondary);font-size:14px;line-height:1.55;overflow-wrap:anywhere}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.editorial-card-scene{display:block;grid-column:2;grid-row:1/span 3;align-self:end;width:100%;max-width:none;height:auto;margin:0;position:relative;inset:auto;background:none;border:0;overflow:visible;z-index:0}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.editorial-card-scene:before,.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.editorial-card-scene:after{display:none}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,48%);grid-template-rows:auto auto minmax(0,1fr);align-content:start;align-items:start;gap:8px 10px;min-height:265px;padding:clamp(16px,2vw,24px);background:radial-gradient(ellipse at 100% 95%,var(--ed-sage),transparent 72%),var(--ed-surface);border-color:var(--ed-edge)}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>.ge-category-medallion{grid-column:1;grid-row:1;width:46px;height:46px;border-radius:13px;margin:0}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>.ge-category-medallion svg{width:26px;height:26px}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>h3{grid-column:1;grid-row:2;margin:0;min-width:0;font-size:clamp(19px,2vw,25px);line-height:1.23;color:var(--ed-text);overflow-wrap:anywhere}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>p{grid-column:1;grid-row:3;margin:0;min-width:0;color:var(--ed-secondary);font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>.editorial-card-scene{display:block;grid-column:2;grid-row:1/span 3;align-self:end;width:100%;max-width:none;height:auto;margin:0;position:relative;inset:auto;background:none;border:0;overflow:visible;z-index:0}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>.editorial-card-scene:before,.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card)>.editorial-card-scene:after{display:none}
 .studio-recruitment-group-artwork{display:block;width:100%;height:auto;max-height:190px;object-fit:contain;filter:drop-shadow(0 5px 6px #081d1726)}
+/* No substitute illustrations for the four SSC examinations awaiting approved artwork. */
+.recruitment-hub-page .ge-recruitment-categories a.ge-ssc-card:not(.ge-ssc-art-card)>:is(h3,p){grid-column:1/-1}
+.ge-ssc-schedule{display:block;font-size:12px;margin-top:8px;color:var(--ed-secondary)}
 @media(max-width:900px){.recruitment-hub-page .ge-recruitment-categories .directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.general-official-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.general-hub-page .hub-intro h1{font-size:clamp(32px,8vw,45px)}.recruitment-hub-page .ge-recruitment-categories .directory-grid{grid-template-columns:minmax(0,1fr)}.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]{min-height:205px}.studio-recruitment-group-artwork{max-height:180px}}
+@media(max-width:680px){.general-official-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.general-hub-page .hub-intro h1{font-size:clamp(32px,8vw,45px)}.recruitment-hub-page .ge-recruitment-categories .directory-grid{grid-template-columns:minmax(0,1fr)}.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card){min-height:205px}.studio-recruitment-group-artwork{max-height:180px}}
 @media(max-width:350px){.general-official-grid{grid-template-columns:minmax(0,1fr)}}
 @media print{.studio-recruitment-group-artwork{display:none!important}}
 

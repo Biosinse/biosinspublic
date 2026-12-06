@@ -8,8 +8,11 @@ import {root} from '../data/general-exams.mjs';
 test('six approved SSC PNGs are exact originals and scoped to their correct cards',()=>{
  const pages=makeGeneralExamPages(),p=pages.find(x=>x.path===root+'central/ssc/');
  assert.ok(p);
- const cards=[...p.content.matchAll(/<a class="directory-card ge-ssc-art-card" href="([^"]+)">([\s\S]*?)<\/a>/g)];
+ const cards=[...p.content.matchAll(/<a class="directory-card ge-category-card ge-ssc-card ge-ssc-art-card" href="([^"]+)">([\s\S]*?)<\/a>/g)];
  assert.equal(cards.length,6);
+ assert.equal((p.content.match(/class="directory-card ge-category-card ge-ssc-card/g)||[]).length,10);
+ assert.equal((p.content.match(/class="ge-category-medallion"/g)||[]).length,10);
+ assert.match(p.bodyClass,/recruitment-hub-page/);
  for(const [slug,art] of Object.entries(sscArtwork)){
    const bytes=readFileSync(new URL('..'+art.path,import.meta.url));
    assert.equal(createHash('sha256').update(bytes).digest('hex'),art.sha256,slug+' original must be byte-identical');
@@ -17,6 +20,8 @@ test('six approved SSC PNGs are exact originals and scoped to their correct card
    assert.equal(bytes.readUInt32BE(16),art.width);assert.equal(bytes.readUInt32BE(20),art.height);assert.equal(bytes[25],6,'RGBA PNG required');
    const card=cards.find(m=>m[1]===root+'central/ssc/'+slug+'/');assert.ok(card,slug);
    assert.ok(card[2].includes('src="'+art.path+'"'));
+   assert.match(card[2],/class="editorial-card-scene"[^>]*><img class="studio-recruitment-group-artwork ge-ssc-artwork"/);
+   assert.match(card[2],/class="ge-category-medallion"/);
  }
  for(const other of pages.filter(x=>x!==p))assert.doesNotMatch(other.content,/ge-ssc-artwork/);
 });

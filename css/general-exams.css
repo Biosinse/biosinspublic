@@ -155,5 +155,4 @@
 .ge-state-request p{line-height:1.7;max-width:65ch;margin:12px 0}
 .ge-state-request .button{margin-top:8px;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
 
-/* SSC examination artwork, only on the six approved exam cards. */
-.ge-portal .ge-ssc-art-card .ge-ssc-artwork{display:block;object-fit:contain;object-position:center;max-width:100%;background:transparent;flex:none;filter:none;border:0;box-shadow:none;border-radius:0;padding:0}
+/* SSC artwork uses the shared recruitment composition in editorial-design.css. */

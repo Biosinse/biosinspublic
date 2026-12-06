@@ -32,8 +32,8 @@ const categoryGlyphs={
   "entrance": "<path d=\"M6 28V13a10 10 0 0 1 20 0v15M3 29h26M10 28V13a6 6 0 0 1 12 0v15M13 19h9m-4-4 4 4-4 4\"/><path d=\"M16 3v4\"/>",
   "professional": "<rect x=\"5\" y=\"3.5\" width=\"22\" height=\"23\" rx=\"2.5\"/><path d=\"M10 9h12m-12 4h12m-12 4h6\"/><circle cx=\"22\" cy=\"22\" r=\"5\"/><path d=\"m19 26-1 4 4-2 4 2-1-4m-5-4 1.5 1.5 2.5-3\"/>"
 };
-const categoryIcon=slug=>{
- const id='ge-gold-'+slug;
+const categoryIcon=(slug,instance=slug)=>{
+ const id='ge-gold-'+instance;
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
 export const purposeCategories=[
@@ -334,7 +334,14 @@ export const recruitmentSubgroups={
  ]
 };
 const subgroupRecords=([slug,title,detail,pattern])=>recruitmentExams.filter(e=>pattern.test(e.title));
-const subgroupCards=group=>section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window',group==='central/ssc'?sscArtwork[t[0]]||null:null))));
+// SSC uses the same illustrated category-card composition as Recruitment.
+const sscEmblems={'cgl':'teaching','chsl':'professional','mts':'technical','gd':'defence-police','cpo':'judiciary','je':'technical','selection-post':'ssc','stenographer':'professional','cht':'state','delhi-police':'defence-police'};
+const sscCategoryCard=t=>{
+ const [slug,title,description]=t,art=sscArtwork[slug],meta=subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window';
+ const scene=art?'<span class="editorial-card-scene" aria-hidden="true"><img class="studio-recruitment-group-artwork ge-ssc-artwork" src="'+escape(art.path)+'" alt="" width="'+art.width+'" height="'+art.height+'" loading="lazy" decoding="async"></span>':'';
+ return '<a class="directory-card ge-category-card ge-ssc-card'+(art?' ge-ssc-art-card':'')+'" href="'+escape(path('central','ssc',slug))+'">'+categoryIcon(sscEmblems[slug],'ssc-'+slug)+'<h3>'+escape(title)+'</h3><p>'+escape(description)+'<small class="ge-ssc-schedule">'+escape(meta)+'</small></p>'+scene+'</a>';
+};
+const subgroupCards=group=>group==='central/ssc'?'<div class="ge-home-catalogue ge-recruitment-categories ge-ssc-categories">'+section('Choose your examination',grid(recruitmentSubgroups[group].map(sscCategoryCard)))+'</div>':section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window'))));
 const preparationLinks=()=>section('Start with shared preparation',grid([card('English vocabulary','Customisable vocabulary practice.','/exams/english-practice/','book','Available'),card('Shared study subjects','General studies, reasoning and aptitude.',path('subjects'),'book','Browse topics'),card('Test your preparation','Previous-year papers, mocks and topic practice.',path('practice'),'check','Practice tools')]));
 // Set only to the public contact address supplied by the website owner.
 export const stateExamRequestEmail=contactEmail;
@@ -385,7 +392,8 @@ export function makeGeneralExamPages(){
          pages.push(page(familyUrl,'UPSC — Prelims','Civil Services Preliminary Examination only. Shared study resources and syllabus outlines; dedicated UPSC notes and practice are in development.',[...recruitmentCrumbs,['UPSC — Prelims']],focusView(civil)+links));
        }else if(recruitmentSubgroups[familyKey]){
          const title=familyGroup?.title||f.title;
-         pages.push(page(familyUrl,title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[title]],focusNotice+subgroupCards(familyKey)));
+         const familyPage=page(familyUrl,title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[title]],focusNotice+subgroupCards(familyKey));
+         pages.push(familyKey==='central/ssc'?{...familyPage,bodyClass:'general-exams-page recruitment-hub-page ssc-hub-page'}:familyPage);
          for(const t of recruitmentSubgroups[familyKey]){
            const records=subgroupRecords(t);
            const body=focusNotice+(records.length?examRows(records):'<div class="directory-notice"><strong>Schedule not verified</strong><p>No examination date within the current preparation window has been established in this catalogue. This page is a study pathway, not an announcement of an upcoming examination.</p></div>')+preparationLinks();
