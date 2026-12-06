@@ -25,3 +25,21 @@ test('six approved SSC PNGs are exact originals and scoped to their correct card
  }
  for(const other of pages.filter(x=>x!==p))assert.doesNotMatch(other.content,/ge-ssc-artwork/);
 });
+
+test('all ten SSC medallions have distinct role-specific glyphs and unique gradient IDs',()=>{
+ const pages=makeGeneralExamPages(),p=pages.find(x=>x.path===root+'central/ssc/');
+ const expected={"cgl":"ssc-briefcase","chsl":"ssc-certificate","mts":"ssc-toolkit","gd":"ssc-security-shield","cpo":"ssc-police-badge","je":"ssc-engineering-compass","selection-post":"ssc-selection-checklist","stenographer":"ssc-steno-notebook","cht":"ssc-translation-book","delhi-police":"ssc-police-cap"};
+ const cards=[...p.content.matchAll(/<a class="directory-card ge-category-card ge-ssc-card(?: ge-ssc-art-card)?" href="([^"]+)">([\s\S]*?)<\/a>/g)];
+ assert.equal(cards.length,10);
+ const glyphs=new Set();
+ for(const [slug,emblem] of Object.entries(expected)){
+   const card=cards.find(m=>m[1]===root+'central/ssc/'+slug+'/');assert.ok(card,slug);
+   assert.ok(card[2].includes('data-emblem="'+emblem+'"'),slug);
+   assert.ok(card[2].includes('id="ge-gold-ssc-'+slug+'"'),slug);
+   const glyph=card[2].match(/<\/defs>([\s\S]*?)<\/svg>/)?.[1];
+   assert.ok(glyph&&!glyph.includes('undefined'),slug);
+   glyphs.add(glyph);
+ }
+ assert.equal(glyphs.size,10);
+ for(const other of pages.filter(x=>x!==p))assert.doesNotMatch(other.content,/data-emblem="ssc-/);
+});

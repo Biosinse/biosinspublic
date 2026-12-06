@@ -20,6 +20,17 @@ const purposeFamilies={entrance:[['Law','entrance/law'],['Management','entrance/
 const purposeDirectory=kind=>focusNotice+section('Choose your examination category',grid(purposeFamilies[kind].map(([label,route])=>card(label,'Browse scheduled examinations.',path(...route.split('/')),'book','Exam category'))));
 // Eight original vector emblems, scoped to the general examination landing page.
 const categoryGlyphs={
+  // Ten original role-specific SSC line glyphs; existing medallion styling is shared.
+  "ssc-briefcase":"<rect x=\"3\" y=\"10\" width=\"26\" height=\"18\" rx=\"3\"/><path d=\"M11 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M3 17l11 3m4 0 11-3\"/><rect x=\"14\" y=\"17\" width=\"4\" height=\"5\" rx=\"1\"/>",
+  "ssc-certificate":"<path d=\"M7 4h18v21H7zM11 9h10m-10 4h10m-10 4h5\"/><circle cx=\"21\" cy=\"23\" r=\"4\"/><path d=\"m18 26-1 4 4-2 4 2-1-4\"/>",
+  "ssc-toolkit":"<rect x=\"3\" y=\"12\" width=\"26\" height=\"16\" rx=\"3\"/><path d=\"M11 12V8h10v4M3 18h26m-19 0v4m12-4v4M7 7l3-3 3 3M22 4l3 3-3 3\"/>",
+  "ssc-security-shield":"<path d=\"M16 3 5 7v9c0 6 5 10 11 13 6-3 11-7 11-13V7z\"/><path d=\"m10 16 4 4 8-9\"/>",
+  "ssc-police-badge":"<path d=\"m16 3 4 6 7-1-2 7 4 5-7 2-6 7-6-7-7-2 4-5-2-7 7 1z\"/><circle cx=\"16\" cy=\"16\" r=\"5\"/><path d=\"m13.5 16 1.8 1.8 3.5-4\"/>",
+  "ssc-engineering-compass":"<circle cx=\"16\" cy=\"6\" r=\"3\"/><path d=\"m14 9-8 20 7-8m5-12 8 20-7-8M10 19h12M16 16v6M16 3V1\"/>",
+  "ssc-selection-checklist":"<rect x=\"6\" y=\"5\" width=\"20\" height=\"24\" rx=\"2\"/><rect x=\"11\" y=\"3\" width=\"10\" height=\"5\" rx=\"1\"/><path d=\"m10 13 2 2 3-4m3 3h4m-12 7 2 2 3-4m3 3h4\"/>",
+  "ssc-steno-notebook":"<rect x=\"5\" y=\"4\" width=\"20\" height=\"25\" rx=\"2\"/><path d=\"M9 2v5m5-5v5m5-5v5M9 12q3-5 6 0t6 0M9 17q3-5 6 0t4 0M9 22h6m7 3 6-9 3 2-6 9-4 2z\"/>",
+  "ssc-translation-book":"<path d=\"M3 6q8-3 13 2 5-5 13-2v17q-8-3-13 2-5-5-13-2zM16 8v17M7 12h6m-3 0v7m10-1 2-6 3 6m-4-2h3M9 28h14m-3-2 3 2-3 2\"/>",
+  "ssc-police-cap":"<path d=\"M3 14 6 9l10-5 10 5 3 5-4 6H7zM7 20h18l3 5q-12 5-24 0zM7 16h18\"/><path d=\"m16 9 3 2-1 4h-4l-1-4z\"/>",
   "ssc":"<rect x=\"7\" y=\"4\" width=\"18\" height=\"24\" rx=\"2\"/><path d=\"M11 10h10M11 15h10M11 20h5m3 3 2 2 4-5\"/>",
   "banking":"<ellipse cx=\"16\" cy=\"7\" rx=\"10\" ry=\"4\"/><path d=\"M6 7v6c0 5 20 5 20 0V7M6 13v6c0 5 20 5 20 0v-6M6 19v6c0 5 20 5 20 0v-6\"/>",
   "railways":"<rect x=\"6\" y=\"4\" width=\"20\" height=\"21\" rx=\"5\"/><path d=\"M6 15h20M16 4v11M11 25l-4 5m14-5 4 5M9 29h14\"/><circle cx=\"11\" cy=\"20\" r=\"1.5\"/><circle cx=\"21\" cy=\"20\" r=\"1.5\"/>",
@@ -335,7 +346,7 @@ export const recruitmentSubgroups={
 };
 const subgroupRecords=([slug,title,detail,pattern])=>recruitmentExams.filter(e=>pattern.test(e.title));
 // SSC uses the same illustrated category-card composition as Recruitment.
-const sscEmblems={'cgl':'teaching','chsl':'professional','mts':'technical','gd':'defence-police','cpo':'judiciary','je':'technical','selection-post':'ssc','stenographer':'professional','cht':'state','delhi-police':'defence-police'};
+const sscEmblems={"cgl":"ssc-briefcase","chsl":"ssc-certificate","mts":"ssc-toolkit","gd":"ssc-security-shield","cpo":"ssc-police-badge","je":"ssc-engineering-compass","selection-post":"ssc-selection-checklist","stenographer":"ssc-steno-notebook","cht":"ssc-translation-book","delhi-police":"ssc-police-cap"};
 const sscCategoryCard=t=>{
  const [slug,title,description]=t,art=sscArtwork[slug],meta=subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window';
  const scene=art?'<span class="editorial-card-scene" aria-hidden="true"><img class="studio-recruitment-group-artwork ge-ssc-artwork" src="'+escape(art.path)+'" alt="" width="'+art.width+'" height="'+art.height+'" loading="lazy" decoding="async"></span>':'';
