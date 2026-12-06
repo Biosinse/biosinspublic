@@ -1,5 +1,6 @@
 import {discoveryStory} from './explore-stories.mjs';
 import {explorePublication,exploreArchive,exploreContribution,exploreEditorialPolicy} from './explore-publication.mjs';
+import {experienceSections,experiencePage} from './explore-experiences.mjs';
 import {stories,storyPathForImage} from '../js/explore-stories-data.js';
 import {biologyDiscovery} from './biology-discovery.mjs';
 import {examSelectionHome} from './exam-selection.mjs';
@@ -118,12 +119,12 @@ pages.push(...makeEcologyPages());
 for(const page of makeDirectoryPages()){const i=pages.findIndex(p=>p.path===page.path);if(i>=0){if(page.path==='/exams/csir-net/life-sciences/')pages[i]=page;else throw new Error('Duplicate exam route: '+page.path);}else pages.push(page);}
 for(const e of examSupport){if(e.slug==='english-practice'){add('/exams/english-practice/','BioSins | English Vocabulary Practice','Timed vocabulary mock tests and performance analysis.','exams','','',{indexable:true});}else add('/exams/'+e.slug+'/',e.name,'A dedicated '+e.label.toLowerCase()+' pathway, currently in preparation.','exams',supportPathway(e));}
 add(examNotePath,'Membrane structure: focused revision','A concise membrane review with original practice questions.','exams',examRevision());
-const publicationOptions={styles:['/css/explore-publication.css','/css/daily-why.css']};
+const publicationOptions={styles:['/css/explore-publication.css','/css/daily-why.css','/css/explore-experiences.css']};
 const dailyOptions={styles:['/css/daily-why.css'],scripts:['/js/daily-why.js']};
 add(dailyWhyPath,'The Daily Why','Illustrated explanations of everyday scientific questions.','explore',dailyWhyLanding(),'daily-why-page',dailyOptions);
 for(const q of dailyQuestions)add(questionPath(q),q.title,q.deck,'explore',dailyWhyArticle(q),'daily-why-page',dailyOptions);
 add('/explore/','Explore','Extraordinary discoveries, remarkable stories and original scientific ideas.','explore',exploreLanding(),'explore-publication-page',publicationOptions);
-add('/explore/read/','All stories','Browse the published science stories and visual essays.','explore',exploreArchive(),'explore-publication-page',publicationOptions);
+for(const [key,title,description] of experienceSections)add('/explore/'+key+'/',title,description,'explore',experiencePage(key),'explore-publication-page',{...publicationOptions,indexable:true,scripts:['/js/explore-experiences.js']});
 add('/explore/contribute/','Contribute to Explore','Share an original idea or article with BioSins Editorial.','explore',exploreContribution(),'explore-publication-page',publicationOptions);
 add('/explore/contribute/idea/','Share an idea','Send an original scientific question or observation by email.','explore',exploreContribution('idea'),'explore-publication-page',{...publicationOptions,scripts:['/js/explore-contributor.js']});
 add('/explore/contribute/article/','Submit an article','Send a scientific essay, blog or research story by email.','explore',exploreContribution('article'),'explore-publication-page',{...publicationOptions,scripts:['/js/explore-contributor.js']});
@@ -131,7 +132,7 @@ add('/explore/editorial-policy/','Editorial principles','BioSins editorial revie
 const exploreReaderOptions={styles:['/css/explore-stories.css'],scripts:['/js/explore-reader.js']};
 for(const s of stories)add(storyPathForImage(s.image),s.title,s.deck,'explore',discoveryStory(s),'explore-discovery-page',exploreReaderOptions);
 // Retain old category URLs as entry points into the publication; no empty syllabus directories.
-for(const c of categories){if(c.slug==='discoveries')add('/explore/discoveries/',c.name,c.description,'explore',exploreArchive('Discoveries'),'explore-publication-page',{...publicationOptions,indexable:true});else add('/explore/'+c.slug+'/',c.name,c.description,'explore',exploreArchive('Explore the publication'),'explore-publication-page',{...publicationOptions,indexable:false,libraryHidden:true});}
+for(const c of categories){if(c.slug==='discoveries')continue;add('/explore/'+c.slug+'/',c.name,c.description,'explore',exploreArchive('Explore the publication'),'explore-publication-page',{...publicationOptions,indexable:false,libraryHidden:true});}
 add(storyPath,'A cell’s living boundary','Explore how a lipid bilayer becomes a functional cell boundary.','explore',exploreStory(),'explore-discovery-page',exploreReaderOptions);
 add('/search/','Search','Find reference pages by learning mode and topic.','',searchPage());
 add('/library/','Open library','Search across published resources and reviewed questions.','',libraryPage(),'open-library-page',{indexable:false});
