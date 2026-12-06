@@ -1,0 +1,10 @@
+# Kannada reference banks — Batch 06 editorial record
+
+Baseline: Batch 05, 2,653 categorized study rows. Batch 06 adds 500 rows. The optional bibliography UI remains disabled; this repository note is editorial metadata, not a generated study page.
+
+- 103 synonyms, 61 antonym pairs, 55 multiple-meaning words, 21 traditional proverbs, 100 difficult words, 63 verb forms, 28 conventional paired expressions, 23 tatsama/tadbhava pairs and 46 older/modern Kannada forms.
+- Kannada definitions, contexts and English glosses were independently composed. Traditional word forms and conventional expressions are not represented as newly invented words. Historical forms are study examples, not a claim of precise dating or a new etymological analysis.
+- Historical forms were screened against the traditional grammar presentations already represented in the bank's reference metadata: https://kannadadeevige.in/ತತ್ಸಮ-ತದ್ಭವ-kannada-tatsama-tadbhava-kannada-grammer/ and Kannada Mission TV's traditional grammar presentation of 30 May 2020. Old orthography is represented using ordinary modern Kannada Unicode where appropriate. Do not infer a Sanskrit derivation solely from shared meaning.
+- Conventional senses were cross-checked selectively using https://ka-kannada.blogspot.com/2021/05/blog-post.html and the Kannada Deevige article on ನಾನಾರ್ಥ ಪದಗಳು. Traditional proverb usage was checked selectively against the Kannada Deevige ಗಾದೆ ಮಾತುಗಳು page. These references are not copied definitions or an exhaustive independent review.
+- No literary awards or author/work facts were added in this batch; further expansion of those categories requires stronger bibliographic verification.
+- Exact duplicate and nonempty-field tests are structural checks, not independent Kannada linguistic certification. Review idiomatic nuance, historical spelling, conventional expression grouping and example grammar before presenting the collection as authoritative. Preserve any legally required attribution and existing source metadata; do not reintroduce the standalone dictionary.
