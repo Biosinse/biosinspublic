@@ -68,6 +68,15 @@ def run(browser, width):
     }
     page.goto(ORIGIN + "/exams/general/central/ssc/")
     check(page, "/exams/general/central/ssc/")
+    reference_icon = page.locator("main a.directory-card[data-card-treatment=exam]:not(.ge-ssc-art-card) > .science-icon").first
+    expect(reference_icon).to_be_visible()
+    icon_metrics = """el => {
+        const r = el.getBoundingClientRect(), c = el.parentElement.getBoundingClientRect();
+        const s = getComputedStyle(el);
+        return {width:r.width, height:r.height, left:r.left-c.left, top:r.top-c.top, marginBottom:s.marginBottom};
+    }"""
+    reference = reference_icon.evaluate(icon_metrics)
+    assert reference["width"] == 44 and reference["height"] == 44, reference
     for exam in ("cgl", "chsl", "mts", "gd", "cpo", "je"):
         card = page.locator(f'main a[href="/exams/general/central/ssc/{exam}/"]')
         artwork = card.locator("img.ge-ssc-artwork")
@@ -75,7 +84,12 @@ def run(browser, width):
         expect(artwork).to_be_visible()
         artwork.evaluate("image => image.decode()")
         assert artwork.evaluate("image => image.naturalWidth === Number(image.getAttribute('width'))")
-        assert artwork.bounding_box()["width"] > 0
+        actual = artwork.evaluate(icon_metrics)
+        for key in ("width", "height", "left", "top"):
+            assert abs(actual[key] - reference[key]) <= 1, (exam, width, key, actual, reference)
+        assert actual["marginBottom"] == reference["marginBottom"], (exam, actual, reference)
+        assert artwork.evaluate("image => getComputedStyle(image).objectFit === 'contain'")
+        assert artwork.evaluate("image => image.getBoundingClientRect().bottom <= image.parentElement.querySelector('h3').getBoundingClientRect().top")
     page.goto(ORIGIN + "/biology/")
     expect(page.locator(".biology-pathway-grid [data-category-studio]")).to_have_count(3)
     page.locator('a[href="/exams/"].biology-pathway-card').click()
