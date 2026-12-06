@@ -45,7 +45,7 @@ export function decorateCards(html){
   const treatment=cardTreatment(names,href,title);
   const num=numberFor(href,title,body);
   const studio=(names.includes('level-card')||treatment==='collection'||href==='/exams/general/study/'||/\/previous-year-papers\/$/.test(href))?categoryStudioScene(href):null;
-  const art=names.includes('ge-ssc-card')?'':(studio||treatment==='collection')?'<span class="editorial-card-scene" aria-hidden="true">'+(studio?studio.svg:objectScene(sceneFor(title,href)))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
+  const art=(names.includes('ge-ssc-card')||names.includes('ge-study-card'))?'':(studio||treatment==='collection')?'<span class="editorial-card-scene" aria-hidden="true">'+(studio?studio.svg:objectScene(sceneFor(title,href)))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
   return '<a'+attrs+' data-card-treatment="'+treatment+'" data-card-tone="'+symbol+'"'+(studio?' data-category-studio="'+studio.kind+'"':'')+'>'+body+art+'</a>';
  });
 }
