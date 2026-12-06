@@ -165,6 +165,17 @@ export const literaryAwardsBank={
  g('ಇತರ ಸಂಸ್ಥೆಗಳು — ಆಯ್ದ ದಾಖಲೆಗಳು','Selected awards from other institutions',`
 2007|ಎಂ. ವೀರಪ್ಪ ಮೊಯ್ಲಿ|ಭಾರತೀಯ ಜ್ಞಾನಪೀಠ ಸಂಸ್ಥೆಯ ಮೂರ್ತಿದೇವಿ ಪ್ರಶಸ್ತಿ (ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಗಿಂತ ಭಿನ್ನ).|Moortidevi Award, a different prize from Jnanpith.
 2025|ಬಾನು ಮುಷ್ತಾಕ್ (ಲೇಖಕಿ), ದೀಪಾ ಭಾಸ್ತಿ (ಅನುವಾದಕಿ)|ಹಾರ್ಟ್ ಲ್ಯಾಂಪ್ · ಅಂತರರಾಷ್ಟ್ರೀಯ ಬುಕರ್ ಪ್ರಶಸ್ತಿ; ಕನ್ನಡದ ಮೂಲ ಕಥೆಗಳ ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ್ಕೆ ನೀಡಿದ ಪ್ರಶಸ್ತಿ.|Heart Lamp won the International Booker Prize for a translation from Kannada.
+`),
+ g('ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್ — ಕನ್ನಡ','Sahitya Akademi Fellowship, Kannada',`
+1973|ಮಾಸ್ತಿ ವೆಂಕಟೇಶ ಅಯ್ಯಂಗಾರ್|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್; ವಾರ್ಷಿಕ ಕೃತಿ ಪ್ರಶಸ್ತಿಯಿಂದ ಭಿನ್ನ.|Fellowship, not an annual book award.
+1979|ಕುವೆಂಪು (ಕೆ. ವಿ. ಪುಟ್ಟಪ್ಪ)|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿಯ ಅತ್ಯುನ್ನತ ಸಾಹಿತ್ಯ ಗೌರವ.|Akademi Fellowship.
+1985|ಕೆ. ಶಿವರಾಮ ಕಾರಂತ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್; ಜ್ಞಾನಪೀಠದ ವರ್ಷ 1977.|Fellowship, distinct from Jnanpith.
+1989|ವಿ. ಕೃ. ಗೋಕಾಕ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+1994|ಪು. ತಿ. ನರಸಿಂಹಾಚಾರ್|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+1999|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+2004|ಯು. ಆರ್. ಅನಂತಮೂರ್ತಿ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+2014|ಎಸ್. ಎಲ್. ಭೈರಪ್ಪ|ಫೆಲೋಶಿಪ್‌ಗೆ ಆಯ್ಕೆಯಾದ ವರ್ಷ; ಪ್ರದಾನ ಸಮಾರಂಭ 2015ರಲ್ಲಿ ನಡೆಯಿತು.|Elected in 2014.
+2024|ಚಂದ್ರಶೇಖರ ಕಂಬಾರ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
 `)
  ]
 };
