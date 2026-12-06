@@ -47,16 +47,22 @@ with sync_playwright() as p:
                     feature=page.locator(".dw-feature:not([hidden])").first
                     assert feature.count()==1
                     assert feature.evaluate("""e=>{
-                        const image=e.querySelector('.dw-feature-art img');
-                        const r=e.getBoundingClientRect(),i=image.getBoundingClientRect(),s=getComputedStyle(image);
-                        return i.width>0&&i.height>0&&i.left>r.left&&i.right<r.right&&
-                            i.top>r.top&&i.bottom<r.bottom&&s.objectFit==='contain'&&parseFloat(s.borderTopLeftRadius)>=12;
+                        const frame=e.querySelector('.dw-feature-media'),image=frame?.querySelector('img');
+                        if(!image)return false;
+                        const r=e.getBoundingClientRect(),f=frame.getBoundingClientRect(),i=image.getBoundingClientRect(),s=getComputedStyle(frame);
+                        return i.width>0&&i.height>0&&f.left-r.left>=16&&r.right-f.right>=16&&
+                            f.top-r.top>=16&&r.bottom-f.bottom>=16&&s.overflow==='hidden'&&
+                            parseFloat(s.borderTopLeftRadius)>=18&&getComputedStyle(image).objectFit==='contain'&&
+                            i.left>=f.left-1&&i.right<=f.right+1&&i.top>=f.top-1&&i.bottom<=f.bottom+1;
                     }""")
                     if path!="/":
                         for card in page.locator(".dw-card").all():
                             assert card.evaluate("""e=>{
-                                const image=e.querySelector('img'),r=e.getBoundingClientRect(),i=image.getBoundingClientRect();
-                                return i.left>r.left&&i.right<r.right&&i.top>r.top&&parseFloat(getComputedStyle(image).borderTopLeftRadius)>=12;
+                                const f=e.querySelector('.dw-card-media'),image=f?.querySelector('img');
+                                if(!image)return false;
+                                const r=e.getBoundingClientRect(),i=f.getBoundingClientRect(),s=getComputedStyle(f);
+                                return i.left-r.left>=16&&r.right-i.right>=16&&i.top-r.top>=16&&
+                                    r.bottom-i.bottom>=16&&s.overflow==='hidden'&&parseFloat(s.borderTopLeftRadius)>=16;
                             }""")
                 page.screenshot(path=str(OUT/(label+"-"+name+"-"+theme+".png")),animations="disabled",full_page=label in {"01-home","02-biology","03-exam-categories","04-general-exams"})
             ctx.close()
