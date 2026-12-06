@@ -84,8 +84,8 @@ def run(browser, width):
     check(page, "/exams/general/central/ssc/")
     expect(page.locator("main a.ge-ssc-card")).to_have_count(10)
     expect(page.locator("main a.ge-ssc-card > .ge-category-medallion")).to_have_count(10)
-    expect(page.locator("main a.ge-ssc-card > .editorial-card-scene")).to_have_count(6)
-    for exam in ("cgl", "chsl", "mts", "gd", "cpo", "je"):
+    expect(page.locator("main a.ge-ssc-card > .editorial-card-scene")).to_have_count(10)
+    for exam in ("cgl", "chsl", "mts", "gd", "cpo", "je", "selection-post", "stenographer", "cht", "delhi-police"):
         card = page.locator(f'main a[href="/exams/general/central/ssc/{exam}/"]')
         artwork = card.locator("img.ge-ssc-artwork")
         artwork.scroll_into_view_if_needed()

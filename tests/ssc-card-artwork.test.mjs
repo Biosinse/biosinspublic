@@ -5,11 +5,11 @@ import {createHash} from 'node:crypto';
 import {sscArtwork} from '../data/ssc-card-artwork.mjs';
 import {makeGeneralExamPages} from '../components/general-exams.mjs';
 import {root} from '../data/general-exams.mjs';
-test('six approved SSC PNGs are exact originals and scoped to their correct cards',()=>{
+test('ten approved SSC PNGs are exact originals and scoped to their correct cards',()=>{
  const pages=makeGeneralExamPages(),p=pages.find(x=>x.path===root+'central/ssc/');
  assert.ok(p);
  const cards=[...p.content.matchAll(/<a class="directory-card ge-category-card ge-ssc-card ge-ssc-art-card" href="([^"]+)">([\s\S]*?)<\/a>/g)];
- assert.equal(cards.length,6);
+ assert.equal(cards.length,10);
  assert.equal((p.content.match(/class="directory-card ge-category-card ge-ssc-card/g)||[]).length,10);
  assert.equal((p.content.match(/class="ge-category-medallion"/g)||[]).length,10);
  assert.match(p.bodyClass,/recruitment-hub-page/);
