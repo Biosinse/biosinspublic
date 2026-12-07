@@ -31,10 +31,17 @@ jobs:
           scope=full
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
             isolated=true
+            home_only=true
+            home_changed=false
             view_only=true
             view_changed=false
             page_changed=false
             while IFS= read -r file; do
+              case "$file" in
+                components/home.mjs|css/home-studio.css|tests/exam-selection.test.mjs|tests/homepage-refinement.test.mjs) home_changed=true ;;
+                tests/editorial-preview.py|.github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml) ;;
+                *) home_only=false ;;
+              esac
               case "$file" in
                 css/navigation-cards.css|tests/directory-list-view.py) view_changed=true ;;
                 .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/directory-list-view.yml) ;;
@@ -50,6 +57,8 @@ jobs:
               scope=general-study
             elif [ "$view_only" = true ] && [ "$view_changed" = true ]; then
               scope=directory-list
+            elif [ "$home_only" = true ] && [ "$home_changed" = true ]; then
+              scope=homepage
             fi
           fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
@@ -70,6 +79,9 @@ jobs:
       - name: Verify directory card artwork and decoration
         if: steps.scope.outputs.scope == 'directory-list'
         run: node --test tests/ssc-card-artwork.test.mjs tests/general-study-artwork.test.mjs tests/card-visuals.test.mjs
+      - name: Verify homepage and exam selector
+        if: steps.scope.outputs.scope == 'homepage'
+        run: node --test tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload generated website

@@ -1,5 +1,6 @@
 """Create page-by-page visual review screenshots from the built website."""
 import mimetypes
+import os
 from pathlib import Path
 from urllib.parse import urlsplit
 from r2_artwork import serve_r2_artwork
@@ -24,9 +25,14 @@ PAGES={
  "14-ssc":"/exams/general/central/ssc/",
  "15-general-study-languages":"/exams/general/study/languages/",
 }
+if os.environ.get("BIOSINS_PREVIEW_HOME_ONLY")=="true":
+    PAGES={"01-home":"/"}
+
 def serve(route):
     if serve_r2_artwork(route): return
     url=urlsplit(route.request.url)
+    if url.netloc=="media.biosins.com" and url.path.endswith("/assets/biology-discovery/hydrothermal-vent.jpg"):
+        return route.continue_()
     if url.netloc!="preview.test":return route.abort()
     f=(DIST/url.path.lstrip("/")).resolve()
     if f.is_dir():f=f/"index.html"
@@ -48,6 +54,24 @@ with sync_playwright() as p:
                 if path in ("/","/explore/daily-why/"):
                     if path=="/":
                         assert page.locator("#paths").evaluate("(e)=>e.nextElementSibling.classList.contains('dw-home')")
+                        assert page.locator(".studio-hero").evaluate("e=>e.nextElementSibling.id==='my-exams'")
+                        assert page.locator("#my-exams").evaluate("e=>e.nextElementSibling.id==='paths'")
+                        assert page.locator(".home-access-note").inner_text()=="Free access · No compulsory registration"
+                        assert page.locator(".home-principles dt").count()==4
+                        story=page.locator(".home-featured-story")
+                        assert story.locator(".home-story-link").get_attribute("href")=="/explore/discoveries/life-without-sunlight/"
+                        assert story.locator(".home-story-credit a").count()==2
+                        image=story.locator("img")
+                        image.scroll_into_view_if_needed()
+                        image.evaluate("i=>i.decode()")
+                        assert image.evaluate("i=>i.naturalWidth>0")
+                        opener=page.locator("#select-exam")
+                        opener.click()
+                        assert page.locator("[data-exam-selector]").is_visible()
+                        assert page.locator("[data-exam-options] input").count()>0
+                        page.locator("[data-exam-select-close]").click()
+                        assert not page.locator("[data-exam-selector]").is_visible()
+                        page.evaluate("window.scrollTo(0,0)")
                         # Homepage rhythm, actual published counts and retained artwork.
                         assert page.locator(".studio-hero-landscape").evaluate("i=>i.complete && i.naturalWidth>0")
                         assert page.locator(".studio-portals .hub-feature").count()==2

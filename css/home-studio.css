@@ -281,3 +281,40 @@ html[data-reading-dark=true] .home-page #main{
  .home-page #main .studio-home .studio-hero{padding:18px}
  .home-page #main .studio-portals .hub-feature{padding:17px}
 }
+
+/* Homepage-only refinement: purposeful editorial rhythm, unchanged signature art. */
+.home-page #main .studio-hero .hub-home-heading>p:not(.eyebrow):not(.home-access-note){max-width:48ch;color:#506454;font-size:clamp(15px,1.35vw,18px);line-height:1.6;margin:0}
+.home-page #main .studio-hero .hub-home-heading>p.home-access-note{font:600 12px/1.5 var(--sans);letter-spacing:.01em;color:#385a45;margin:14px 0 0}
+html[data-reading-dark=true] .home-page #main .studio-hero .hub-home-heading>p:not(.eyebrow):not(.home-access-note){color:#d8e4d1}
+html[data-reading-dark=true] .home-page #main .studio-hero .hub-home-heading>p.home-access-note{color:#c4dcb6}
+.home-page #main .studio-home>.my-exams{margin:0;padding:18px 0 22px;width:100%;min-width:0;border-top:0;border-bottom:1px solid var(--home-rule)}
+.home-page #main .studio-home>.my-exams .my-exams-grid:has(.my-exams-empty){margin-top:8px}
+.home-page #main .studio-home>.my-exams .my-exams-empty{padding:0;color:var(--home-quiet)}
+.home-page #main .dw-home .dw-feature{border-radius:8px;border:0;border-top:3px solid #93a8c3;background:#132337;box-shadow:none}
+.home-page #main .dw-home .dw-feature h2{font-family:var(--serif);font-weight:400}
+.home-page #main .home-explore{align-items:end;row-gap:clamp(18px,2.4vw,30px)}
+.home-page #main .home-featured-story{grid-column:1/-1;min-width:0;border-top:1px solid var(--home-rule);padding-top:clamp(16px,2.2vw,28px)}
+.home-page #main .home-story-link{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:clamp(20px,4vw,60px);align-items:center;color:var(--ink);text-decoration:none}
+.home-page #main .home-story-media{height:clamp(190px,23vw,320px);overflow:hidden;border-radius:8px;background:#19372b}
+.home-page #main .home-story-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 56%}
+.home-page #main .home-story-copy{min-width:0}
+.home-page #main .home-story-copy .home-story-kicker{font:650 12px/1.4 var(--sans);color:var(--home-quiet);margin:0 0 10px}
+.home-page #main .home-story-copy h3{font:400 clamp(25px,3.4vw,47px)/1.12 var(--serif);letter-spacing:-.035em;margin:0 0 12px;color:var(--ink)}
+.home-page #main .home-story-read{display:inline-block;margin-top:18px;font:600 14px/1.5 var(--sans);color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.home-page #main .home-story-link:hover h3{text-decoration:underline;text-underline-offset:5px}
+.home-page #main .home-featured-story .home-story-credit{font:400 11px/1.5 var(--sans);color:var(--home-quiet);margin-top:9px;max-width:none}
+.home-page #main .home-story-credit a,.home-page #main .home-principles a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.home-page #main .home-principles{margin-block:clamp(34px,5vw,68px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,5vw,70px);padding-block:0 clamp(24px,4vw,50px);border-bottom:1px solid var(--home-rule)}
+.home-page #main .home-principles h2{font:400 clamp(28px,3.8vw,52px)/1.1 var(--serif);letter-spacing:-.035em;margin:0;color:var(--ink)}
+.home-page #main .home-principles dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px;margin:0}
+.home-page #main .home-principles dl>div{border-left:2px solid var(--home-rule);padding-left:14px;min-width:0}
+.home-page #main .home-principles dt{font-weight:650;font-size:16px;color:var(--ink);margin-bottom:6px}
+.home-page #main .home-principles dd{margin:0;color:var(--home-quiet);font-size:14px;line-height:1.6}
+@media(max-width:680px){
+ .home-page #main .studio-home>.my-exams{padding-block:6px 18px}
+ .home-page #main .home-story-link,.home-page #main .home-principles{grid-template-columns:minmax(0,1fr)}
+ .home-page #main .home-story-media{height:clamp(180px,58vw,280px)}
+ .home-page #main .home-principles dl{gap:18px}
+ .home-page #main .home-principles dl>div{padding-left:10px}
+}
+@media(max-width:380px){.home-page #main .home-principles dl{grid-template-columns:minmax(0,1fr)}}
