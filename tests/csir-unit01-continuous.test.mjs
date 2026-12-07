@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–038 have 38 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–039 have 39 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,20]);
- assert.equal(unit01TableCount,38);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,21]);
+ assert.equal(unit01TableCount,39);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -20,7 +20,7 @@ test('Tables 001–038 have 38 native comparison tables on two continuous topic 
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
   assert.equal(imgs.length,s.tables.length);
-  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?6:9);
+  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?7:9);
   assert.doesNotMatch(html,/ATP<\/strong> — adenosine triphosphate/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/CIP<\/strong> — Cahn–Ingold–Prelog/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
@@ -123,4 +123,13 @@ test('Metal coordination comparison distinguishes neutral ligands, specificity a
  assert.match(table.rows.find(r=>r[0]==='Protein catalysis')[1],/three histidine nitrogens/);
  assert.match(table.rows.find(r=>r[0]==='Nucleotide and nucleic-acid roles')[2],/diffuse screening/);
  assert.match(table.rows.find(r=>r[0]==='Essential relationship')[1],/not mutually exclusive/);
+});
+
+test('Ionic screening and dielectric polarization retain distinct mechanisms and model limits',()=>{
+ const table=unit01Sections[1].tables[20];
+ assert.equal(table.title,'Electrostatic screening vs dielectric shielding in biomolecules');
+ assert.match(table.rows.find(r=>r[0]==='Requirement')[1],/mobile charged species/);
+ assert.match(table.rows.find(r=>r[0]==='Requirement')[2],/Does not require dissolved ions/);
+ assert.match(table.rows.find(r=>r[0]==='Quantitative example')[1],/3\.04 to 1\.52 nm/);
+ assert.match(table.rows.find(r=>r[0]==='Characteristic length')[2],/does not by itself introduce a Debye screening length/);
 });
