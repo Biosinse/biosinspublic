@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'css/general-exams.css'
+      - 'css/general-study-list.css'
+      - 'components/general-study.mjs'
+      - 'tests/general-study-artwork.test.mjs'
       - 'tests/general-study-theme.py'
       - '.github/workflows/general-study-theme.yml'
 permissions:

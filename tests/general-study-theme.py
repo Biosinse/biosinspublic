@@ -71,6 +71,30 @@ with sync_playwright() as p:
                 assert a["bg"]!=b["bg"]
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
             page.screenshot(path=str(OUT/f"{label}-{name}-dark.png"),animations="disabled",full_page=True)
+            if label=="general-studies":
+                grid=page.locator(".ge-recruitment-categories .directory-grid")
+                page.get_by_role("button",name="List view",exact=True).click()
+                assert grid.get_attribute("data-view")=="list"
+                for theme in ("dark","light"):
+                    page.locator(".theme-floater [data-theme-choice="+theme+"]").click()
+                    page.evaluate("document.fonts.ready")
+                    rows=grid.locator(":scope > a.ge-study-card").evaluate_all("""cards=>cards.map(c=>{
+                      const r=c.getBoundingClientRect(),i=c.querySelector("img").getBoundingClientRect();
+                      return {x:r.x,y:r.y,w:r.width,h:r.height,iw:i.width,ih:i.height,inside:i.right<=r.right+1&&i.left>=r.left-1&&i.top>=r.top-1&&i.bottom<=r.bottom+1};
+                    })""")
+                    assert len(rows)==10
+                    assert all(r["h"]<180 and 0<r["iw"]<=64 and 0<r["ih"]<=52 and r["inside"] for r in rows),rows
+                    assert all(abs(a["x"]-b["x"])<=1 and abs(a["w"]-b["w"])<=1 and b["y"]>=a["y"]+a["h"] for a,b in zip(rows,rows[1:])),rows
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                    page.evaluate("window.scrollTo(0,0)")
+                    page.screenshot(path=str(OUT/f"{label}-{name}-{theme}-list.png"),animations="disabled",full_page=True)
+                page.get_by_role("button",name="Card view",exact=True).click()
+                assert grid.get_attribute("data-view")=="cards"
+                restored=geometry(page)
+                assert len(restored)==len(light)
+                for a,b in zip(light,restored):
+                    for key in ("art","emblem","size"):
+                        assert all(abs(x-y)<=2 for x,y in zip(a[key],b[key])),(a,b)
             page.locator(".theme-floater [data-theme-choice=light]").click()
         ctx.close()
     browser.close()
