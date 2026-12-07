@@ -20,6 +20,9 @@ test('Batches 01–05 have fifteen native comparison tables on the first continu
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
   assert.equal(imgs.length,15);
+  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,15);
+  assert.match(html,/ATP<\/strong> — adenosine triphosphate/);
+  assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
   for(const [,img] of imgs)assert.equal((readFileSync(new URL('..'+img,import.meta.url),'utf8').match(/Biosins\.com/g)||[]).length,15);
   assert.equal(pages.filter(p=>p.path.startsWith(url)).length,1);
  }
