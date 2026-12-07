@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–032 have 32 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–033 have 33 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,14]);
- assert.equal(unit01TableCount,32);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,15]);
+ assert.equal(unit01TableCount,33);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -70,4 +70,13 @@ test('Hydrophobic and hydrophilic group comparison distinguishes aqueous and mem
  assert.match(table.rows.find(r=>r[0]==='Membrane protein environment')[1],/lipid core/);
  assert.match(table.rows.find(r=>r[0]==='Important distinction')[1],/not literal electrostatic repulsion/);
  assert.match(table.rows.find(r=>r[0]==='Important distinction')[2],/does not guarantee/);
+});
+
+test('Hydrophobic effect and dispersion are distinguished without a universal entropy claim',()=>{
+ const table=unit01Sections[1].tables[14];
+ assert.equal(table.title,'Hydrophobic effect and van der Waals interactions');
+ assert.match(table.rows.find(r=>r[0]==='Requirement for water')[0],/water/);
+ assert.match(table.rows.find(r=>r[0]==='Entropy and temperature')[1],/vary with solute size and temperature/);
+ assert.match(table.rows.find(r=>r[0]==='Distance dependence')[2],/r⁶/);
+ assert.match(table.rows.find(r=>r[0]==='Relationship between effects')[2],/not synonymous/);
 });
