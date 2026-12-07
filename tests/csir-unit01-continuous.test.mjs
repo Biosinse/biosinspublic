@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–034 have 34 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–035 have 35 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,16]);
- assert.equal(unit01TableCount,34);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,17]);
+ assert.equal(unit01TableCount,35);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -87,4 +87,13 @@ test('Interaction strengths distinguish covalent dissociation, solvent effects a
  assert.match(table.rows.find(r=>r[0]==='Covalent bonds')[1],/not folding or binding free energies/);
  assert.match(table.rows.find(r=>r[0]==='Hydrophobic effect')[1],/No universal bond energy/);
  assert.match(table.rows.find(r=>r[0]==='Collective noncovalent association')[1],/need not be independent or additive/);
+});
+
+test('Nucleic-acid pairing and stacking distinguish specificity, stability and sequence order',()=>{
+ const table=unit01Sections[1].tables[16];
+ assert.equal(table.title,'Hydrogen bonding vs base stacking in nucleic acids');
+ assert.match(table.rows.find(r=>r[0]==='Canonical examples')[1],/two conventional hydrogen bonds; G–C forms three/);
+ assert.match(table.rows.find(r=>r[0]==='Effect of GC content')[2],/identical GC content/);
+ assert.match(table.rows.find(r=>r[0]==='Occurrence in single strands')[2],/without complementary base pairing/);
+ assert.match(table.rows.find(r=>r[0]==='Experimental and predictive implication')[2],/not pure stacking energies/);
 });
