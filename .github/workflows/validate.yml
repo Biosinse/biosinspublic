@@ -19,7 +19,21 @@ jobs:
         run: |
           scope=full
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
-            if printf '%s\n' "$changed" | grep -Eq '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs)      - uses: actions/setup-node@v4
+            isolated=true
+            page_changed=false
+            while IFS= read -r file; do
+              case "$file" in
+                css/general-study-list.css|components/general-study.mjs|tests/general-study-theme.py|tests/general-study-artwork.test.mjs) page_changed=true ;;
+                .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/general-study-theme.yml) ;;
+                *) isolated=false ;;
+              esac
+            done <<< "$changed"
+            if [ "$isolated" = true ] && [ "$page_changed" = true ]; then
+              scope=general-study
+            fi
+          fi
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - if: steps.scope.outputs.scope == 'full'
@@ -30,22 +44,3 @@ jobs:
         run: npm test
       - if: steps.scope.outputs.scope == 'general-study'
         run: node --test tests/general-study-artwork.test.mjs
- && ! printf '%s\n' "$changed" | grep -Ev '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs|\.github/workflows/(validate|pages|general-study-theme)\.yml)      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm run build
-        env:
-          BIOSINS_SITE_ORIGIN: https://www.biosins.com
-      - run: npm test
- | grep -q .; then
-              scope=general-study
-            fi
-          fi
-          echo "scope=$scope" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm run build
-        env:
-          BIOSINS_SITE_ORIGIN: https://www.biosins.com
-      - run: npm test
