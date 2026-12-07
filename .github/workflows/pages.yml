@@ -60,7 +60,7 @@ jobs:
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
- && ! printf '%s\n' "$changed" | grep -Ev '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs|\.github/workflows/(validate|pages)\.yml)      - name: Use Node.js 22
+ && ! printf '%s\n' "$changed" | grep -Ev '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs|\.github/workflows/(validate|pages|general-study-theme)\.yml)      - name: Use Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: '22'
