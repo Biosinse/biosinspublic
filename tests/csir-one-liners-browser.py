@@ -28,7 +28,7 @@ with sync_playwright() as p:
         expect(page.locator("#atoms-fundamentals")).to_be_visible()
         expect(page.locator("#atoms-isotopes")).to_be_hidden()
         expect(page.locator(".reading-preferences,.workspace-reader,.workspace-prefs")).to_have_count(0)
-        assert page.locator(".one-liner-definition").count()==582
+        assert page.locator(".one-liner-definition").count()==646
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         menu=page.locator(".one-liner-menu")
         if width<=820: menu.locator(":scope > summary").click()
@@ -42,6 +42,13 @@ with sync_playwright() as p:
         expect(page.locator("#atoms-configuration")).to_be_visible()
         page.go_back()
         expect(page.locator("#atoms-quantum-numbers")).to_be_visible()
+        if width<=820: menu.locator(":scope > summary").click()
+        branch=page.locator(".one-liner-branch").filter(has=page.locator('summary',has_text="Molecular Structure and Chemical Bonding"))
+        branch.locator(":scope > summary").click()
+        branch.locator('a[href="#atoms-bond-types"]').click()
+        expect(page.locator("#atoms-bond-types")).to_be_visible()
+        expect(page.locator("#atoms-fundamentals")).to_be_hidden()
+        expect(page.locator("#atoms-bond-types .one-liner-context")).to_have_text("Molecular Structure and Chemical Bonding")
         page.goto(ORIGIN+UNIT+"#enzymes")
         expect(page.locator("#enzymes")).to_be_visible()
         expect(page.locator("#atoms")).to_be_hidden()

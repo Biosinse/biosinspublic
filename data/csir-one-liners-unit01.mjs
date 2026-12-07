@@ -714,27 +714,42 @@ const starterUnit01 = [
 import {atomicPart01} from './csir-one-liners-atomic-part01.mjs';
 import {atomicPart02} from './csir-one-liners-atomic-part02.mjs';
 export const atomicStructureGroups = [...atomicPart01,...atomicPart02];
-const remainingAtomicDivision = [
+import {molecularBondingGroups} from './csir-one-liners-molecular-bonding.mjs';
+const remainingFunctionalGroups = [
   [
-    "Hybridisation",
-    "Hybridisation is the mixing of atomic orbitals of the same atom to form new orbitals with specific shapes and orientations. In carbon, sp³, sp² and sp hybridisation generally produce tetrahedral, trigonal planar and linear arrangements, respectively."
+    "Alcohol oxygen",
+    "Neutral alcohol oxygen usually has two bonds and two lone pairs."
   ],
   [
-    "Peptide resonance",
-    "Peptide resonance refers to electron delocalisation between the carbonyl group and the amide nitrogen of the peptide bond. This gives the C–N bond partial double-bond character and restricts rotation."
+    "Ammonium",
+    "The nitrogen of NH₄⁺ has four bonds and no free lone pair."
   ],
   [
-    "Covalent bond order",
-    "Bond order is a numerical measure of bonding between two atoms. For comparable carbon–carbon bonds, increasing bond order generally shortens and strengthens the bond."
+    "Amide basicity",
+    "Delocalization of the nitrogen lone pair into a carbonyl reduces amide basicity."
   ],
   [
-    "Metal coordination",
-    "Metal coordination involves the formation of bonds between a metal centre and surrounding electron-pair-donating ligands. For example, zinc in carbonic anhydrase II is coordinated by three histidines and water or hydroxide."
+    "Acyl phosphate",
+    "1,3-Bisphosphoglycerate contains an acyl phosphate linkage."
   ],
   [
-    "Molecular polarity",
-    "Molecular polarity arises from an asymmetric distribution of electric charge that produces a net dipole moment. The dipoles cancel in linear CO₂ but not in bent water."
+    "Thiolate reactivity",
+    "Deprotonated cysteine is usually a stronger nucleophile than its neutral thiol."
   ],
+  [
+    "Hemiacetal",
+    "An aldose can cyclize to a carbon carrying both OH and OR substituents."
+  ],
+  [
+    "Pyridine nitrogen",
+    "Its lone pair is outside the aromatic π system and can accept a proton."
+  ],
+  [
+    "Pyrrole nitrogen",
+    "Its lone pair participates in aromaticity, making it a poor conventional base."
+  ]
+];
+const remainingStereochemistry = [
   [
     "Chirality",
     "Chirality is the property of a molecule that cannot be superimposed on its mirror image, similar to the relationship between left and right hands. Most standard amino acids are chiral because their α-carbon is attached to four different groups; glycine is an exception."
@@ -754,82 +769,6 @@ const remainingAtomicDivision = [
   [
     "Optical rotation",
     "Optical rotation is the angular rotation of plane-polarised light as it passes through an optically active substance. D/L and R/S notation alone cannot predict its direction."
-  ],
-  [
-    "Alcohol oxygen",
-    "Neutral alcohol oxygen usually has two bonds and two lone pairs."
-  ],
-  [
-    "Ammonium",
-    "The nitrogen of NH₄⁺ has four bonds and no free lone pair."
-  ],
-  [
-    "Coordinate bond",
-    "In the Lewis description, a ligand supplies both electrons in a donor–acceptor bond to a metal."
-  ],
-  [
-    "Sigma overlap",
-    "Head-on orbital overlap gives bonding electron density along the internuclear axis."
-  ],
-  [
-    "Pi overlap",
-    "Side-on orbital overlap generates π bonding and restricts rotation."
-  ],
-  [
-    "Carboxylate resonance",
-    "The C–O bonds of an ideal symmetric carboxylate are equivalent through electron delocalization."
-  ],
-  [
-    "Resonance drawings",
-    "Resonance contributors describe one electronic structure rather than distinct interconverting molecules."
-  ],
-  [
-    "Amide basicity",
-    "Delocalization of the nitrogen lone pair into a carbonyl reduces amide basicity."
-  ],
-  [
-    "Thioester reactivity",
-    "Thioesters generally have greater acyl-transfer potential than analogous oxygen esters."
-  ],
-  [
-    "Acyl phosphate",
-    "1,3-Bisphosphoglycerate contains an acyl phosphate linkage."
-  ],
-  [
-    "Phosphate ester types",
-    "A phosphomonoester has one organic oxygen substituent; a phosphodiester has two."
-  ],
-  [
-    "Thiolate reactivity",
-    "Deprotonated cysteine is usually a stronger nucleophile than its neutral thiol."
-  ],
-  [
-    "Carbonyl reactivity",
-    "The polarized carbonyl carbon is electrophilic."
-  ],
-  [
-    "Schiff base",
-    "A primary amine and carbonyl compound can form an imine with loss of water."
-  ],
-  [
-    "Hemiacetal",
-    "An aldose can cyclize to a carbon carrying both OH and OR substituents."
-  ],
-  [
-    "Conjugation",
-    "Adjacent p orbitals permit electron delocalization."
-  ],
-  [
-    "Aromaticity",
-    "A planar cyclic conjugated system with 4n+2 π electrons meets Hückel’s criterion."
-  ],
-  [
-    "Pyridine nitrogen",
-    "Its lone pair is outside the aromatic π system and can accept a proton."
-  ],
-  [
-    "Pyrrole nitrogen",
-    "Its lone pair participates in aromaticity, making it a poor conventional base."
   ],
   [
     "Enantiomers",
@@ -940,4 +879,5 @@ const remainingAtomicDivision = [
     "Rare tautomeric states can facilitate noncanonical pairing during DNA replication."
   ]
 ];
-export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,{slug:'other-chemistry',title:'Chemical bonding and stereochemistry (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
+const sectionAGroups = [...atomicStructureGroups.map(g=>({...g,topic:'Atomic Structure'})),...molecularBondingGroups,{slug:'functional-groups',title:'Biological Functional Groups (earlier notes)',topic:'Biological Functional Groups',items:remainingFunctionalGroups},{slug:'other-chemistry',title:'Isomerism and Stereochemistry (earlier notes)',topic:'Isomerism and Stereochemistry',items:remainingStereochemistry}];
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:sectionAGroups,items:sectionAGroups.flatMap(g=>g.items)}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
