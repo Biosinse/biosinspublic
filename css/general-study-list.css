@@ -1,0 +1,82 @@
+/* Compact list mode for the illustrated General Studies directory only. */
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 64px;
+  grid-template-rows: auto auto;
+  align-items: center;
+  align-content: center;
+  gap: 3px 12px;
+  min-height: 76px;
+  padding: 10px 14px;
+  border-radius: 14px;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .ge-category-medallion {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  margin: 0;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .ge-category-medallion svg {
+  width: 21px;
+  height: 21px;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > h3 {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: 17px;
+  line-height: 1.3;
+  margin: 0;
+  align-self: end;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > p {
+  grid-column: 2;
+  grid-row: 2;
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 0;
+  align-self: start;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .editorial-card-scene {
+  display: block;
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  justify-self: center;
+  width: 64px;
+  height: 52px;
+  margin: 0;
+}
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card .ge-study-artwork {
+  width: 100%;
+  height: 100%;
+  max-height: 52px;
+  object-fit: contain;
+  object-position: center;
+}
+html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card.ge-study-art-card {
+  background: radial-gradient(ellipse 90px 70px at calc(100% - 45px) 50%, #77796e, #51584f 40%, transparent 100%), #25352e;
+}
+@media (max-width: 520px) {
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card {
+    grid-template-columns: 30px minmax(0, 1fr) 48px;
+    gap: 3px 8px;
+    padding: 10px;
+  }
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .ge-category-medallion {
+    width: 30px;
+    height: 30px;
+  }
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > h3 {font-size: 16px}
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .editorial-card-scene {
+    width: 48px;
+    height: 42px;
+  }
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card .ge-study-artwork {max-height:42px}
+}
