@@ -24,6 +24,9 @@ on:
       - 'components/csir-pyp-practice.mjs'
       - 'tests/csir-pyp-practice-browser.py'
       - 'components/ui.mjs'
+      - 'css/revision-workspace.css'
+      - 'js/revision-workspace.js'
+      - 'tests/revision-workspace-browser.py'
       - 'tests/minimal-header-browser.py'
       - 'components/card-visuals.mjs'
       - 'components/scientific-icons.mjs'
@@ -48,10 +51,18 @@ jobs:
           HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
           header_only=false
+          workspace_only=false
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
             header_only=true
+            workspace_only=true
+            workspace_changed=false
             header_changed=false
             while IFS= read -r file; do
+              case "$file" in
+                components/csir-revision-workspace.mjs|components/csir-revision-tables.mjs|css/revision-workspace.css|js/revision-workspace.js|js/revision-reader-v2.js|tests/csir-revision-workspace.test.mjs|tests/revision-workspace-browser.py|tests/revision-reader-browser.py) workspace_changed=true ;;
+                .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
+                *) workspace_only=false ;;
+              esac
               case "$file" in
                 components/ui.mjs|css/editorial-design.css|tests/sitewide-design.test.mjs|tests/minimal-header-browser.py) header_changed=true ;;
                 .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
@@ -60,6 +71,8 @@ jobs:
             done <<< "$changed"
             if [ "$header_changed" != true ]; then header_only=false; fi
           fi
+          if [ "$workspace_changed" != true ]; then workspace_only=false; fi
+          echo "workspace_only=$workspace_only" >> "$GITHUB_OUTPUT"
           echo "header_only=$header_only" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         with:
@@ -71,17 +84,20 @@ jobs:
       - run: python -m pip install playwright==1.55.0
       - if: steps.scope.outputs.header_only != 'true'
         run: python tests/revision-reader-browser.py
-      - if: steps.scope.outputs.header_only != 'true'
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.workspace_only != 'true'
         run: python tests/site-navigation-browser.py
-      - if: steps.scope.outputs.header_only != 'true'
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.workspace_only != 'true'
         run: python tests/sitewide-theme-browser.py
-      - if: steps.scope.outputs.header_only != 'true'
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.workspace_only != 'true'
         run: python tests/gate-xl-2027-browser.py
-      - if: steps.scope.outputs.header_only != 'true'
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.workspace_only != 'true'
         run: python tests/csir-pyp-practice-browser.py
-      - run: python tests/minimal-header-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/revision-workspace-browser.py
+      - if: steps.scope.outputs.workspace_only != 'true'
+        run: python tests/minimal-header-browser.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.workspace_only != 'true'
         with:
           name: minimal-header-preview
           path: header-preview/
