@@ -30,63 +30,16 @@ jobs:
         run: |
           scope=full
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
-            if printf '%s\n' "$changed" | grep -Eq '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs)      - name: Use Node.js 22
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Build BioSins static website
-        run: npm run build
-        env:
-          BIOSINS_SITE_ORIGIN: https://www.biosins.com
-      - name: Verify generated links and pages
-        if: steps.scope.outputs.scope == 'full'
-        run: npm test
-      - name: Validate General Studies artwork mappings
-        if: steps.scope.outputs.scope == 'general-study'
-        run: node --test tests/general-study-artwork.test.mjs
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload generated website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./dist
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy website
-        id: deployment
-        uses: actions/deploy-pages@v4
- && ! printf '%s\n' "$changed" | grep -Ev '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs|\.github/workflows/(validate|pages|general-study-theme)\.yml)      - name: Use Node.js 22
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Build BioSins static website
-        run: npm run build
-        env:
-          BIOSINS_SITE_ORIGIN: https://www.biosins.com
-      - name: Verify generated links and pages
-        run: npm test
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload generated website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./dist
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy website
-        id: deployment
-        uses: actions/deploy-pages@v4
- | grep -q .; then
+            isolated=true
+            page_changed=false
+            while IFS= read -r file; do
+              case "$file" in
+                css/general-study-list.css|components/general-study.mjs|tests/general-study-theme.py|tests/general-study-artwork.test.mjs) page_changed=true ;;
+                .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/general-study-theme.yml) ;;
+                *) isolated=false ;;
+              esac
+            done <<< "$changed"
+            if [ "$isolated" = true ] && [ "$page_changed" = true ]; then
               scope=general-study
             fi
           fi
@@ -100,7 +53,11 @@ jobs:
         env:
           BIOSINS_SITE_ORIGIN: https://www.biosins.com
       - name: Verify generated links and pages
+        if: steps.scope.outputs.scope == 'full'
         run: npm test
+      - name: Validate General Studies artwork mappings
+        if: steps.scope.outputs.scope == 'general-study'
+        run: node --test tests/general-study-artwork.test.mjs
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload generated website
