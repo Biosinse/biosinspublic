@@ -4,6 +4,10 @@ on:
     paths:
       - 'components/csir-*-revision*.mjs'
       - 'components/csir-revision-tables.mjs'
+      - 'components/csir-one-liners.mjs'
+      - 'css/csir-one-liners.css'
+      - 'js/csir-one-liners.js'
+      - 'tests/csir-one-liners-browser.py'
       - 'components/revision-reader-ui.mjs'
       - 'components/exam-directory.mjs'
       - 'css/revision-reader-v2.css'
@@ -79,6 +83,8 @@ jobs:
         run: python tests/gate-xl-2027-browser.py
       - if: steps.scope.outputs.header_only != 'true'
         run: python tests/csir-pyp-practice-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/csir-one-liners-browser.py
       - run: python tests/minimal-header-browser.py
       - uses: actions/upload-artifact@v4
         if: always()

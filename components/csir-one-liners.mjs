@@ -1,4 +1,4 @@
-import {escape} from './ui.mjs';
+import {escape,icon} from './ui.mjs';
 import {unit01OneLiners} from '../data/csir-one-liners-unit01.mjs';
 export const oneLinerRoot='/exams/csir-net/life-sciences/quick-revision/one-liners/';
 export const oneLinerUnits=["Structure and function of biomolecules","Cellular organization","Fundamental processes","Cell communication and cell signaling","Developmental biology","System physiology – plant","System physiology – animal","Inheritance biology","Evolution and diversity of life forms","Ecology and behavioural biology","Bioinformatics and computational biology","Biochemical engineering and industrial biotechnology","Advances in biotechnology","Methods in biology"];
@@ -10,18 +10,29 @@ export function oneLinerOverview(card,grid){
  const planned=oneLinerUnits.flatMap((title,i)=>oneLinerCollections[i+1]?[]:['<li>Unit '+String(i+1).padStart(2,'0')+' · '+escape(title)+'</li>']);
  return grid(ready)+(planned.length?'<details class="directory-notice"><summary>Upcoming units</summary><ol class="one-liner-planned">'+planned.join('')+'</ol></details>':'');
 }
-const renderItems=items=>'<ul>'+items.map(([term,fact])=>'<li><strong>'+escape(term)+'</strong> — '+escape(fact)+'</li>').join('')+'</ul>';
+const renderItems=items=>'<dl class="one-liner-definitions">'+items.map(([term,fact])=>'<div class="one-liner-definition"><dt>'+escape(term)+'</dt><dd>'+escape(fact)+'</dd></div>').join('')+'</dl>';
 const groupId=(section,group)=>section.slug+'-'+group.slug;
+const topicLink=(id,title,cls='')=>'<a class="one-liner-link '+cls+'" href="#'+escape(id)+'">'+escape(title)+'</a>';
+function renderSidebar(sections){
+ const tree=sections.map(s=>{
+  if(!s.groups?.length)return '<li>'+topicLink(s.slug,s.title,'one-liner-section-link')+'</li>';
+  const atomic=s.slug==='atoms'?s.groups.filter(g=>g.slug!=='other-chemistry'):s.groups;
+  const remaining=s.groups.filter(g=>!atomic.includes(g));
+  return '<li><details class="one-liner-section-tree"'+(s===sections[0]?' open':'')+'><summary>'+escape(s.title)+'</summary><div class="one-liner-tree-content">'+topicLink(s.slug,'Overview / first topic','one-liner-section-link')+(s.slug==='atoms'?'<details class="one-liner-branch" open><summary>Atomic Structure</summary><ul>'+atomic.map(g=>'<li>'+topicLink(groupId(s,g),g.title)+'</li>').join('')+'</ul></details>':'<ul>'+atomic.map(g=>'<li>'+topicLink(groupId(s,g),g.title)+'</li>').join('')+'</ul>')+remaining.map(g=>topicLink(groupId(s,g),g.title)).join('')+'</div></details></li>';
+ }).join('');
+ return '<aside class="one-liner-sidebar"><details class="one-liner-menu" open><summary>'+icon('menu')+'<span class="one-liner-menu-label">Topics</span><span class="one-liner-mobile-topic" aria-hidden="true"></span></summary><nav aria-label="Select a revision topic" class="one-liner-nav"><ul class="one-liner-tree">'+tree+'</ul><a class="one-liner-units-link" href="'+oneLinerRoot+'">'+icon('arrow','one-liner-arrow-back')+'All units</a></nav></details></aside>';
+}
 function renderSection(s){
- const inner=s.groups?'<h3 class="one-liner-major-title">Topic 01 — Atomic Structure</h3><nav class="one-liner-subindex" aria-label="Atomic Structure topic index"><ol>'+s.groups.map(g=>'<li><a href="#'+groupId(s,g)+'">'+escape(g.title)+'</a></li>').join('')+'</ol></nav>'+s.groups.map(g=>'<section class="one-liner-subtopic" id="'+groupId(s,g)+'"><h3>'+escape(g.title)+'</h3>'+renderItems(g.items)+'<p class="one-liner-back"><a href="#'+s.slug+'">Back to section A topics</a></p></section>').join(''):renderItems(s.items);
- return '<section class="one-liner-topic" id="'+s.slug+'"><h2>'+escape(s.title)+'</h2>'+inner+'</section>';
+ const inner=s.groups?s.groups.map(g=>'<section class="one-liner-subtopic" id="'+groupId(s,g)+'" data-one-liner-panel><div class="one-liner-topic-heading"><p class="one-liner-context">'+escape(s.slug==='atoms'&&g.slug!=='other-chemistry'?'Atomic Structure':s.title)+'</p><h3>'+escape(g.title)+'</h3></div>'+renderItems(g.items)+'</section>').join(''):renderItems(s.items);
+ return '<section class="one-liner-topic" id="'+s.slug+'"'+(s.groups?'':' data-one-liner-panel')+'><h2>'+escape(s.title)+'</h2>'+inner+'</section>';
 }
 export function addOneLinerUnits(add,base,revisionPath){
  for(const [n,sections] of Object.entries(oneLinerCollections)){
  const title='Unit '+String(n).padStart(2,'0')+' · '+oneLinerUnits[n-1];
- const idx='<nav class="one-liner-index" aria-label="Topic index"><h2>Topics</h2><ol>'+sections.map(s=>'<li><a href="#'+s.slug+'">'+escape(s.title)+'</a></li>').join('')+'</ol></nav>';
- const body=idx+sections.map(renderSection).join('')+'<details class="directory-notice"><summary>Reference material</summary><ul>'+sources.map(([label,url])=>'<li><a href="'+escape(url)+'">'+escape(label)+'</a></li>').join('')+'</ul><p>Atomic Structure has been rebuilt as a sequential conceptual reader from fundamentals through biological applications. The remaining topics retain earlier notes pending editorial revision. References are further reading and selected checks, not item-by-item external verification or a previous-year-question frequency ranking.</p></details><p><a href="'+oneLinerRoot+'">All one-liner units</a></p>';
+ const body='<div class="one-liner-layout" data-one-liner-reader>'+renderSidebar(sections)+'<div class="one-liner-content" id="one-liner-content">'+sections.map(renderSection).join('')+'<nav class="one-liner-pagination" aria-label="Topic navigation" hidden><a data-one-liner-prev>'+icon('arrow','one-liner-arrow-back')+'<span>Previous topic</span></a><a data-one-liner-next><span>Next topic</span>'+icon('arrow')+'</a></nav>'+'<details class="directory-notice"><summary>Reference material</summary><ul>'+sources.map(([label,url])=>'<li><a href="'+escape(url)+'">'+escape(label)+'</a></li>').join('')+'</ul><p>Atomic Structure has been rebuilt as a sequential conceptual reader from fundamentals through biological applications. The remaining topics retain earlier notes pending editorial revision. References are further reading and selected checks, not item-by-item external verification or a previous-year-question frequency ranking.</p></details></div></div><p class="one-liner-print-message">BioSins · Please use the official PDF edition when available.</p>';
  const p=add(unitPath(n),title,'High-Yield One-Liners',[...base,['Quick Revision',revisionPath],['High-Yield One-Liners',oneLinerRoot],[title]],body);
  p.styles.push('/css/csir-one-liners.css');
+ p.bodyClass+=' one-liner-reader-page';
+ p.scripts=[...(p.scripts??[]),'/js/csir-one-liners.js'];
  }
 }

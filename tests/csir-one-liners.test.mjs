@@ -39,3 +39,14 @@ test('Approved atomic structure has all 285 entries in fifteen sequential linked
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  for(const g of a.groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
 });
+
+test('One-liner reader has a single sidebar, independent definitions, and no repeated indexes',()=>{
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
+ assert.ok(!unit.content.includes('one-liner-subindex'));
+ assert.ok(!unit.content.includes('Back to section A topics'));
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,582);
+ assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
+ assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
+ assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
+});
