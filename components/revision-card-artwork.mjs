@@ -23,5 +23,5 @@ export function revisionCardArtwork(href){return artwork[href]??null;}
 export function simplifyRevisionCard(href,body){
  if(!href.startsWith(root))return body;
  // Counts are internal editorial metadata, not navigation copy. Preserve the title and unit/section label.
- return body.replace(/<p>([\\s\\S]*?)<\\/p>/g,(whole,copy)=>/\\b\\d+\\s+(?:(?:of\\s+\\d+|detailed|starter|preliminary|planned|conceptual|study)\\s+)*(?:tables?|subsections?|sections?|comparisons?|rows?|pages?)\\b/i.test(copy)?(/In preparation/i.test(copy)?'<p>In preparation</p>':''):whole);
+ return body.replace(/<p>([\s\S]*?)<\/p>/g,(whole,copy)=>/\b\d+\s+(?:(?:of\s+\d+|detailed|starter|preliminary|planned|conceptual|study)\s+)*(?:tables?|subsections?|sections?|comparisons?|rows?|pages?)\b/i.test(copy)?(/In preparation/i.test(copy)?'<p>In preparation</p>':''):whole);
 }
