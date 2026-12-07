@@ -20,8 +20,15 @@ jobs:
           scope=full
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
             isolated=true
+            view_only=true
+            view_changed=false
             page_changed=false
             while IFS= read -r file; do
+              case "$file" in
+                css/navigation-cards.css|tests/directory-list-view.py) view_changed=true ;;
+                .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/directory-list-view.yml) ;;
+                *) view_only=false ;;
+              esac
               case "$file" in
                 css/general-study-list.css|components/general-study.mjs|tests/general-study-theme.py|tests/general-study-artwork.test.mjs) page_changed=true ;;
                 .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/general-study-theme.yml) ;;
@@ -30,6 +37,8 @@ jobs:
             done <<< "$changed"
             if [ "$isolated" = true ] && [ "$page_changed" = true ]; then
               scope=general-study
+            elif [ "$view_only" = true ] && [ "$view_changed" = true ]; then
+              scope=directory-list
             fi
           fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
@@ -44,3 +53,6 @@ jobs:
         run: npm test
       - if: steps.scope.outputs.scope == 'general-study'
         run: node --test tests/general-study-artwork.test.mjs
+      - name: Verify directory card artwork and decoration
+        if: steps.scope.outputs.scope == 'directory-list'
+        run: node --test tests/ssc-card-artwork.test.mjs tests/general-study-artwork.test.mjs tests/card-visuals.test.mjs
