@@ -756,14 +756,6 @@ const remainingAtomicDivision = [
     "Optical rotation is the angular rotation of plane-polarised light as it passes through an optically active substance. D/L and R/S notation alone cannot predict its direction."
   ],
   [
-    "Alcohol oxygen",
-    "Neutral alcohol oxygen usually has two bonds and two lone pairs."
-  ],
-  [
-    "Ammonium",
-    "The nitrogen of NH₄⁺ has four bonds and no free lone pair."
-  ],
-  [
     "Coordinate bond",
     "In the Lewis description, a ligand supplies both electrons in a donor–acceptor bond to a metal."
   ],
@@ -776,44 +768,8 @@ const remainingAtomicDivision = [
     "Side-on orbital overlap generates π bonding and restricts rotation."
   ],
   [
-    "Carboxylate resonance",
-    "The C–O bonds of an ideal symmetric carboxylate are equivalent through electron delocalization."
-  ],
-  [
     "Resonance drawings",
     "Resonance contributors describe one electronic structure rather than distinct interconverting molecules."
-  ],
-  [
-    "Amide basicity",
-    "Delocalization of the nitrogen lone pair into a carbonyl reduces amide basicity."
-  ],
-  [
-    "Thioester reactivity",
-    "Thioesters generally have greater acyl-transfer potential than analogous oxygen esters."
-  ],
-  [
-    "Acyl phosphate",
-    "1,3-Bisphosphoglycerate contains an acyl phosphate linkage."
-  ],
-  [
-    "Phosphate ester types",
-    "A phosphomonoester has one organic oxygen substituent; a phosphodiester has two."
-  ],
-  [
-    "Thiolate reactivity",
-    "Deprotonated cysteine is usually a stronger nucleophile than its neutral thiol."
-  ],
-  [
-    "Carbonyl reactivity",
-    "The polarized carbonyl carbon is electrophilic."
-  ],
-  [
-    "Schiff base",
-    "A primary amine and carbonyl compound can form an imine with loss of water."
-  ],
-  [
-    "Hemiacetal",
-    "An aldose can cyclize to a carbon carrying both OH and OR substituents."
   ],
   [
     "Conjugation",
@@ -940,4 +896,150 @@ const remainingAtomicDivision = [
     "Rare tautomeric states can facilitate noncanonical pairing during DNA replication."
   ]
 ];
-export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,{slug:'other-chemistry',title:'Chemical bonding and stereochemistry (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
+export const biologicalFunctionalGroups = {slug:'functional-groups',title:'Biological Functional Groups',items:[
+  [
+    "Functional group",
+    "A functional group is a recurring arrangement of atoms that gives a molecule characteristic chemical behaviour. It helps predict polarity, ionisation and the types of reactions a biomolecule can undergo."
+  ],
+  [
+    "Methyl group",
+    "The methyl group (–CH₃) is usually nonpolar and contributes to hydrophobic surfaces. Enzymatic methyl transfer can modify DNA, RNA and proteins."
+  ],
+  [
+    "Hydroxyl group",
+    "A hydroxyl group (–OH) attached to carbon increases polarity and usually acts as both a hydrogen-bond donor and acceptor. It occurs in sugars, glycerol and serine."
+  ],
+  [
+    "Phenolic hydroxyl",
+    "Tyrosine has a hydroxyl group attached directly to an aromatic ring. Its conjugate base is resonance-stabilised, making it more acidic than a typical aliphatic alcohol."
+  ],
+  [
+    "Alcohol oxygen",
+    "The oxygen of a neutral alcohol normally forms two bonds and carries two lone pairs, allowing it to accept hydrogen bonds as well as donate through its O–H bond."
+  ],
+  [
+    "Primary and secondary alcohols",
+    "A primary alcohol has its OH-bearing carbon bonded to one other carbon (or none in methanol), while a secondary alcohol has two. Oxidation commonly yields an aldehyde and a ketone, respectively."
+  ],
+  [
+    "Carbonyl group",
+    "A carbonyl group contains a carbon–oxygen double bond (C=O). Its polar oxygen can accept hydrogen bonds and its carbon can be attacked by nucleophiles."
+  ],
+  [
+    "Carbonyl reactivity",
+    "Because oxygen attracts bonding electrons, the carbonyl carbon is partially positive. This electrophilic centre participates in reactions such as sugar cyclisation and imine formation."
+  ],
+  [
+    "Aldehyde group",
+    "An aldehyde has a carbonyl carbon bonded to at least one hydrogen (–CHO). Open-chain glucose and glyceraldehyde contain aldehyde groups."
+  ],
+  [
+    "Ketone group",
+    "A ketone contains a carbonyl carbon bonded to two carbon atoms. Fructose in its open-chain form and pyruvate contain ketone groups."
+  ],
+  [
+    "Carboxyl group",
+    "A carboxyl group (–COOH) combines a carbonyl and hydroxyl on the same carbon. It can release a proton to form a negatively charged carboxylate."
+  ],
+  [
+    "Carboxylate resonance",
+    "The negative charge of a carboxylate (–COO⁻) is delocalised across its two oxygens. In an ideal symmetric environment, the two C–O bonds are equivalent."
+  ],
+  [
+    "Amino group",
+    "An amino group contains nitrogen that can accept a proton when its lone pair is available. Free amino groups and lysine side chains are commonly protonated near neutral pH."
+  ],
+  [
+    "Ammonium",
+    "The nitrogen of NH₄⁺ has four N–H bonds and no available lone pair. Protonated amines likewise have a positive charge and lose their ordinary nitrogen acceptor ability."
+  ],
+  [
+    "Amide group",
+    "An amide contains a carbonyl directly bonded to nitrogen (–C(=O)–N–). Peptide bonds and the side chains of asparagine and glutamine are biological examples."
+  ],
+  [
+    "Amide basicity",
+    "Delocalisation of an amide nitrogen lone pair into the carbonyl makes it much less basic than an ordinary amine and restricts rotation about the C–N bond."
+  ],
+  [
+    "Ester group",
+    "An ester of a carboxylic acid contains –C(=O)–O–. Ester bonds attach fatty acids to glycerol in triacylglycerols."
+  ],
+  [
+    "Lactone",
+    "A lactone is a cyclic carboxylic ester. Biological examples include ascorbic acid and the gluconolactone intermediate of the oxidative pentose phosphate pathway."
+  ],
+  [
+    "Ether group",
+    "An ether contains an oxygen linking two carbon groups (R–O–R′). Ether linkages attach hydrocarbon chains to glycerol in many archaeal membrane lipids."
+  ],
+  [
+    "Hemiacetal",
+    "A hemiacetal has an OH and an OR group on the same carbon, which also bears hydrogen. Intramolecular reaction of an aldose carbonyl with a hydroxyl creates its cyclic hemiacetal."
+  ],
+  [
+    "Hemiketal",
+    "A hemiketal has OH and OR groups on the same carbon, which is also bonded to two carbon groups. Cyclic fructose is formed by this type of reaction."
+  ],
+  [
+    "Acetal and glycosidic linkage",
+    "An acetal has two OR groups on the same carbon. When the anomeric hydroxyl of a cyclic aldose forms an O-glycosidic linkage, its hemiacetal becomes an acetal."
+  ],
+  [
+    "Sulfhydryl group",
+    "The sulfhydryl or thiol group (–SH) occurs in cysteine and coenzyme A. It can undergo oxidation or participate in nucleophilic reactions."
+  ],
+  [
+    "Thiolate reactivity",
+    "Removal of the thiol proton gives a thiolate (–S⁻), which is often a stronger nucleophile than the neutral thiol. Enzymes can favour thiolate formation in active sites."
+  ],
+  [
+    "Thioether",
+    "A thioether has sulfur bonded to two carbon groups (R–S–R′). Methionine contains a thioether rather than a free thiol."
+  ],
+  [
+    "Thioester reactivity",
+    "A thioester has an acyl carbon bonded to sulfur (–C(=O)–S–). Acetyl-CoA uses this linkage, which generally has greater acyl-transfer potential than an analogous oxygen ester."
+  ],
+  [
+    "Disulfide functional linkage",
+    "A disulfide links two sulfur atoms (R–S–S–R′). Oxidation of cysteine thiols forms this covalent linkage; reduction can restore thiols."
+  ],
+  [
+    "Phosphate group",
+    "Organic phosphate groups contain a phosphorus centre bonded to oxygen atoms and are often negatively charged near physiological pH. They contribute to nucleotide structure and reversible protein modification."
+  ],
+  [
+    "Phosphate ester types",
+    "A phosphate monoester has one organic oxygen substituent on phosphorus, while a phosphate diester has two. Glucose-6-phosphate is a monoester and the DNA backbone contains diesters."
+  ],
+  [
+    "Phosphoanhydride linkage",
+    "A phosphoanhydride connects two phosphate centres through oxygen (P–O–P). ATP contains two such linkages and one phosphate ester to ribose."
+  ],
+  [
+    "Acyl phosphate",
+    "An acyl phosphate is a mixed anhydride of a carboxylic acid and phosphoric acid. The C1 phosphate of 1,3-bisphosphoglycerate is an acyl phosphate that supports ATP formation."
+  ],
+  [
+    "Schiff base",
+    "A Schiff base is an imine formed when a primary amine reacts with an aldehyde or ketone, eliminating water. Retinal forms such a linkage with lysine in rhodopsin."
+  ],
+  [
+    "Imidazole group",
+    "Histidine contains an imidazole ring with a protonation equilibrium near physiological pH in many protein environments, allowing it to act as an acid or base during catalysis."
+  ],
+  [
+    "Guanidinium group",
+    "Arginine contains a guanidinium side chain whose positive charge is resonance-delocalised. It generally remains protonated near physiological pH."
+  ],
+  [
+    "Indole group",
+    "Tryptophan contains an aromatic indole ring. Its N–H can donate a hydrogen bond, but the nitrogen lone pair participates in aromaticity and is not an ordinary hydrogen-bond acceptor."
+  ],
+  [
+    "Functional-group ionisation",
+    "At a pH above a group's pKa, its deprotonated form predominates; below that pKa, its protonated form predominates. Local protein environments can shift pKa values."
+  ]
+]};
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,{slug:'other-chemistry',title:'Chemical bonding and stereochemistry (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
