@@ -52,20 +52,19 @@ test('general exam landing retains the recruitment emblem and approved artwork f
  
 test('Biology landing provides exactly three independent learning destinations',()=>{const page=makePages().find(p=>p.path==='/biology/');assert.ok(page);const cards=[...page.content.matchAll(/class="hub-item biology-pathway-card" href="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(cards,['/academics/','/exams/','/explore/']);for(const label of ['Academics','Competitive Examinations','Explore'])assert.ok(page.content.includes('<h2>'+label+'</h2>'));});
 
-test('shared navigation represents both learning worlds, not only biology',()=>{
- for(const [path,pillar,current] of [['/','',''],['/biology/','','/biology/'],['/academics/','academics','/biology/'],['/exams/','exams','/biology/'],['/explore/','explore','/biology/'],['/exams/general/','exams','/exams/general/'],['/exams/general/subjects/','exams','/exams/general/'],['/exams/english-practice/','exams','/exams/general/'],['/exams/static-gk/','exams','/exams/general/']]){
+test('shared header keeps universal actions and excludes unrelated learning paths',()=>{
+ for(const [path,pillar] of [['/',''],['/biology/',''],['/academics/','academics'],['/exams/','exams'],['/explore/','explore'],['/exams/general/','exams'],['/exams/general/subjects/','exams'],['/exams/english-practice/','exams'],['/exams/static-gk/','exams']]){
   const html=shell({title:'Test',description:'Test',content:'',path,pillar});
-  const desktop=html.match(/<nav class="desktop-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  const mobile=html.match(/<nav id="mobile-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  for(const nav of [desktop,mobile]){
-   assert.match(nav,/href="\/biology\/"[^>]*>Biology &amp; Life Sciences/);
-   assert.match(nav,/href="\/exams\/general\/"[^>]*>General Competitive Exams/);
-   assert.doesNotMatch(nav,/href="\/(academics|explore|exams)\/"|>Academics<|>Competitive Exams<|>Explore</);
-   const active=[...nav.matchAll(/href="([^"]+)" aria-current="(?:page|location)"/g)].map(m=>m[1]);
-   assert.deepEqual(active,current?[current]:[]);
-  }
-  assert.match(html,/class="search-link"|aria-label="Search BioSins"/);
-  assert.match(html,/aria-label="My Preparation"/);
+  const header=html.match(/<header class="site-header">([\s\S]*?)<\/header>/)[1];
+  assert.doesNotMatch(header,/href="\/(biology|exams\/general|academics|explore|exams)\/"|href="\/#select-exam"/);
+  assert.match(header,/aria-label="Search BioSins"/);
+  assert.match(header,/aria-label="My Preparation"/);
+  assert.match(header,/href="\/account\/"/);
+  const mobile=header.match(/<nav id="mobile-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  for(const href of ['/library/','/saved/','/about/','/account/','/privacy/','/support/'])assert.ok(mobile.includes('href="'+href+'"'),href);
+  const quick=html.match(/<nav class="mobile-quick-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  const general=['/exams/general/','/exams/english-practice/','/exams/static-gk/'].some(prefix=>path.startsWith(prefix));
+  assert.ok(quick.includes('href="'+(general?'/exams/general/':'/biology/')+'"'));
  }
 });
 

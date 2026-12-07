@@ -1,3 +1,5 @@
+import {curiosityPhotos,curiosityStories} from './explore-curiosity-batch-01.js';
+import {earthPhotos,earthStories} from './explore-curiosity-batch-02.js';
 export const additionalPhotos=[
   {
     "url": "https://media.biosins.com/media/v1/640609e888e00d10b6492fae477184d1051298e842f7ad029fb1f57d95912f63/assets/biology-discovery/black-smoker.jpg",
@@ -59,6 +61,7 @@ export const additionalPhotos=[
     "height": 3264,
     "alt": "Bioluminescence from Omphalotus olearius. The camera records light that can be difficult to see with the unaided eye."
   }
+  ,...curiosityPhotos,...earthPhotos
 ];
 export const stories=[
   {
@@ -74,14 +77,14 @@ export const stories=[
         "Imagine descending through the ocean until even the faintest trace of daylight disappears. There is no green forest, no grass and no sunlight to power photosynthesis. Yet around certain openings in the seabed, pale worms, mussels and crabs gather in remarkable numbers. What keeps them alive?"
       ],
       [
-        "The ocean’s hidden hot springs",
+        "",
         "Water enters cracks in the ocean floor, warms as it circulates through hot rock, and reacts with minerals. When it returns to the ocean, it may carry dissolved metals and sulfur compounds. Some minerals form dark particles on meeting cold seawater, creating the dramatic plume of a black smoker. Animals generally live in the cooler water surrounding the hot fluid, not inside the hottest jet."
       ],
       {
         "photo": 4
       },
       [
-        "Food made from chemistry",
+        "",
         "Plants use light energy to make organic compounds from carbon dioxide. Around vents, certain bacteria and archaea do something different. They obtain energy by oxidising substances such as hydrogen sulfide or hydrogen. That energy allows them to build organic matter from carbon dioxide. This is chemosynthesis. These microscopic producers feed an entire community, either directly or through partnerships with animals."
       ],
       [
@@ -89,9 +92,10 @@ export const stories=[
         "The giant tubeworm Riftia pachyptila has no functional digestive tract as an adult. Instead, a special organ called the trophosome contains vast numbers of bacteria. The worm supplies its partners with chemicals and oxygen through its circulation. The bacteria make organic nutrients that support the worm. The bright red plume helps exchange dissolved substances with the surrounding water."
       ],
       [
-        "A different way to think about life",
+        "",
         "Vent communities show that sunlight is not the only energy source available to living things. Many still depend indirectly on photosynthesis because oxygen in seawater has a biological origin. But their local primary production can be powered by chemistry. That distinction is one reason vents are so fascinating to researchers studying how life might survive in dark environments, including oceans on other worlds. The discovery of these communities in 1977 changed our picture of the deep sea from an apparently sparse wilderness to a place of unexpected biological invention."
-      ]
+      ],
+      ["","The energy source and the carbon source are different things. A vent bacterium can use energy released by oxidation of hydrogen sulfide to assemble organic molecules from carbon dioxide. The worm benefits from these molecules, but the bacteria also need a supply of reactants. The animal's circulation helps bring together substances that would otherwise meet only where vent fluid mixes with seawater."]
     ],
     "refs": [
       [
@@ -115,6 +119,58 @@ export const stories=[
         "https://pubmed.ncbi.nlm.nih.gov/17819907/"
       ]
     ],
+    "openQuestions": ["How much primary production in different vent ecosystems depends on oxygen-independent metabolism?","Which chemical environments on the early Earth could have sustained the first self-maintaining metabolic networks?"],
+    "study": {
+  "heading": "Study deeper: Chemosynthesis and vent ecosystems",
+  "facts": [
+    [
+      "Primary producer",
+      "Microorganism that fixes inorganic carbon"
+    ],
+    [
+      "Electron donor",
+      "Hydrogen sulfide or hydrogen, depending on metabolism"
+    ],
+    [
+      "Symbiosis",
+      "Close association between organisms"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Mixing",
+      "Vent fluid meets seawater"
+    ],
+    [
+      "Oxidation",
+      "Microbes obtain energy from chemical reactions"
+    ],
+    [
+      "Carbon fixation",
+      "Energy supports synthesis of organic molecules"
+    ],
+    [
+      "Food web",
+      "Organic matter supports consumers"
+    ]
+  ],
+  "concepts": [
+    [
+      "Chemolithoautotrophy",
+      "Growth using inorganic electron donors and inorganic carbon"
+    ],
+    [
+      "Redox gradient",
+      "Difference in chemical oxidation state that can support metabolism"
+    ]
+  ],
+  "questions": [
+    [
+      "Do all vent organisms fix carbon?",
+      "No. Many consume organic matter or depend on symbiotic microbes."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "When a geological expedition became a biological discovery",
       "paragraphs": [
@@ -136,7 +192,7 @@ export const stories=[
         "Look closely at a patch of moss after rain. Between its leaves, microscopic films of water can shelter tiny animals with plump bodies and four pairs of short legs. These are tardigrades, sometimes called water bears. Most are less than a millimetre long. Under a microscope their deliberate movements and little clawed feet make them surprisingly recognisable."
       ],
       [
-        "A life that needs water",
+        "",
         "A tardigrade is an animal, with organs, muscles and a nervous system. Different species feed on algae, bacteria, plant cells or other tiny animals. Although many live on land, they need water around them to remain active. A drying patch of moss therefore presents a serious problem: water is necessary for normal cellular chemistry, yet it can disappear within hours."
       ],
       {
@@ -144,7 +200,7 @@ export const stories=[
         "small": true
       },
       [
-        "When the world dries up",
+        "",
         "Many tardigrades can respond to gradual drying by withdrawing their legs and contracting into a rounded form called a tun. Their metabolism becomes extremely low. This state, known as anhydrobiosis, is one form of cryptobiosis. It is not ordinary sleep. As water disappears, cellular structures face stresses that would damage most active animals."
       ],
       {
@@ -155,13 +211,14 @@ export const stories=[
         "Research has identified several families of proteins that help tardigrades tolerate water loss. Some unusual proteins can form protective structures as conditions change, helping other cellular components retain their organisation. Different species use different combinations of protective mechanisms. Scientists are investigating these molecules for possible applications in preserving sensitive biological material."
       ],
       [
-        "Extraordinary does not mean indestructible",
+        "",
         "Tardigrades have survived remarkable laboratory experiments, but survival depends on the species, its state and the intensity and duration of exposure. An actively crawling animal is not equivalent to a dehydrated tun. Heat, radiation and prolonged stress can still kill them. Their story is more interesting than the myth of an immortal animal: evolution has equipped some of them with ways to endure a temporary loss of the very conditions that make active life possible."
       ],
       [
-        "After the rain",
+        "",
         "If the animal survives and water returns, it can rehydrate and resume movement. What looked like a tiny, lifeless speck may once again begin to crawl. For an animal whose entire world can be a film of water on a leaf, the ability to wait is a remarkable adaptation."
-      ]
+      ],
+      ["","Water normally helps proteins retain their shapes and allows molecules to move through cells. Drying changes both conditions at once. Protective proteins can reduce damage during dehydration, but survival also depends on what happens when water returns. A cell must restore normal chemistry without losing the organisation of its membranes and proteins."]
     ],
     "refs": [
       [
@@ -177,6 +234,58 @@ export const stories=[
         "https://pubmed.ncbi.nlm.nih.gov/28306513/"
       ]
     ],
+    "openQuestions": ["Why do different tardigrade lineages use different combinations of protective molecules?","Which forms of molecular damage limit survival during repeated drying and rehydration?"],
+    "study": {
+  "heading": "Study deeper: Anhydrobiosis and cellular protection",
+  "facts": [
+    [
+      "Anhydrobiosis",
+      "Reversible state associated with extreme water loss"
+    ],
+    [
+      "Tun",
+      "Contracted form adopted by many tardigrades"
+    ],
+    [
+      "Taxonomy",
+      "Tardigrada is an animal phylum"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Drying",
+      "Water availability decreases"
+    ],
+    [
+      "Protection",
+      "Protective molecules and structural changes limit damage"
+    ],
+    [
+      "Dormancy",
+      "Metabolic activity becomes extremely low"
+    ],
+    [
+      "Recovery",
+      "Rehydration permits cellular activity to resume"
+    ]
+  ],
+  "concepts": [
+    [
+      "Vitrification",
+      "Formation of a glass-like state that restricts molecular movement"
+    ],
+    [
+      "Cryptobiosis",
+      "State of greatly reduced or undetectable metabolic activity"
+    ]
+  ],
+  "questions": [
+    [
+      "Are all tardigrades equally resistant?",
+      "No. Tolerance varies with species, life stage and conditions."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "What happens to proteins when water disappears?",
       "paragraphs": [
@@ -198,11 +307,11 @@ export const stories=[
         "A cell is not simply a bag of liquid with a nucleus floating inside it. Its interior is organised with exquisite precision. Tiny structures help it change shape, move materials and divide. In a conventional microscope, many of these details are difficult to distinguish because the components are almost transparent. Fluorescence gives researchers a way to highlight selected parts of this busy interior."
       ],
       [
-        "Making a molecule glow",
+        "",
         "A fluorescent molecule absorbs light and then emits light, usually at a longer wavelength. Scientists can attach fluorescent labels to selected structures. A microscope illuminates the sample with suitable excitation light and separates the emitted light from the illumination. The result is a map showing where the labels are concentrated. Different labels can reveal different structures in the same cell."
       ],
       [
-        "Reading the colours",
+        "",
         "The red strands in the opening image are actin filaments. They contribute to cell shape and movement and help cells divide their cytoplasm. The cyan network is formed by microtubules, hollow structures assembled from tubulin. They serve as tracks for transporting cargo and reorganise during cell division. The blue regions mark nuclei, where most of the cell’s DNA is stored. These are assigned fluorescent signals, not the natural colours of the cellular structures."
       ],
       [
@@ -214,13 +323,14 @@ export const stories=[
         "small": true
       },
       [
-        "From a picture to an experiment",
+        "",
         "A beautiful image can become scientific evidence when researchers use appropriate controls. They can compare healthy and treated cells, track fluorescent proteins in living specimens, or measure where molecules appear over time. They must also consider limitations: labels can alter the structures being studied, intense illumination may damage cells, and a bright signal does not automatically reveal the exact amount of a molecule."
       ],
       [
-        "A world in motion",
+        "",
         "Images like these offer a glimpse of the engineering inside every living cell. The next time a cell appears as a simple circle in a textbook, remember the networks that organise its interior. Much of modern biology begins with the ability to see a structure, ask how it behaves, and design a way to find out."
-      ]
+      ],
+      ["","A cell must organise its contents even though many of its molecules are constantly moving. Cytoskeletal filaments provide tracks for transport and can transmit forces across the cell. Their ability to assemble and disassemble means that the same cell can change shape or reorganise its interior without building an entirely new framework."]
     ],
     "refs": [
       [
@@ -240,6 +350,58 @@ export const stories=[
         "https://commons.wikimedia.org/wiki/File:HeLa-II.jpg"
       ]
     ],
+    "openQuestions": ["How do cells coordinate local filament growth with changes in force across the whole cell?","How do different cytoskeletal networks cooperate to maintain organisation in crowded living cells?"],
+    "study": {
+  "heading": "Study deeper: Cytoskeletal organisation",
+  "facts": [
+    [
+      "Actin filaments",
+      "Support shape, movement and contraction"
+    ],
+    [
+      "Microtubules",
+      "Support transport and chromosome segregation"
+    ],
+    [
+      "Intermediate filaments",
+      "Provide mechanical resilience in many animal cells"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Assembly",
+      "Protein subunits form filaments"
+    ],
+    [
+      "Organisation",
+      "Associated proteins arrange and crosslink filaments"
+    ],
+    [
+      "Transport",
+      "Motor proteins move cargo along suitable tracks"
+    ],
+    [
+      "Remodelling",
+      "Filament turnover changes cellular architecture"
+    ]
+  ],
+  "concepts": [
+    [
+      "Polarity",
+      "Structural directionality of actin filaments and microtubules"
+    ],
+    [
+      "Dynamic instability",
+      "Switching between growth and shrinkage of microtubules"
+    ]
+  ],
+  "questions": [
+    [
+      "Are cytoskeletal filaments permanent?",
+      "No. Many undergo regulated assembly and disassembly."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "What a fluorescence image can—and cannot—tell us",
       "paragraphs": [
@@ -261,11 +423,11 @@ export const stories=[
         "A fallen branch can look unremarkable in the afternoon. Return after darkness falls, and in some forests tiny mushrooms may emit a faint green glow. There is no battery inside them, no reflection from the moon and no need for ultraviolet light. The light is made by chemistry inside the fungus."
       ],
       [
-        "A chemical reaction becomes light",
+        "",
         "The phenomenon is called bioluminescence. In glowing fungi, an enzyme called luciferase helps a molecule known as luciferin react with oxygen. Fungal luciferin is derived from caffeic acid, a compound involved in cellular metabolism. During the reaction, an excited product releases some of its energy as visible light. The glow is a consequence of molecular reactions, not of the fungus becoming hot enough to shine."
       ],
       [
-        "The same mushroom, two different worlds",
+        "",
         "Omphalotus olearius is an orange mushroom often called a jack-o’-lantern. Some tissues can emit a subtle greenish light in darkness. The photographs below show its familiar appearance and its less familiar glow. Long-exposure photography can make weak light easier to see, so a photograph may look brighter than the experience of standing beside the fungus."
       ],
       {
@@ -279,13 +441,14 @@ export const stories=[
         "A glow may attract insects in some species, potentially helping move spores to new locations. However, the ecological role of light is not established for every luminous fungus. Different fungi glow in different tissues and under different conditions. Researchers can test such ideas by comparing how insects respond to glowing and non-glowing specimens."
       ],
       [
-        "A living lamp is not a fluorescent lamp",
+        "",
         "Fluorescence requires a supply of external light to excite a molecule. Bioluminescence creates light through a chemical reaction. This distinction explains why luminous fungi can glow in otherwise complete darkness. Researchers also study fungal light-producing genes to develop biological reporters that reveal the activity of living cells."
       ],
       [
-        "Look, but do not taste",
+        "",
         "There is a quiet pleasure in knowing that ordinary-looking forest organisms can carry such unusual chemistry. Never use a glow to identify whether a mushroom is edible; some luminous species, including Omphalotus olearius, are poisonous. Observe wild fungi without disturbing them. Nature’s small lights are reminders that the most surprising discoveries sometimes begin with simply looking again."
-      ]
+      ],
+      ["","Producing light requires a chemical reaction, but demonstrating that reaction does not explain why natural selection retained it. To test whether light helps a fungus reproduce, researchers would need to measure more than insect visits: they would also need evidence that visitors carry viable spores and that those spores establish new fungal growth."]
     ],
     "refs": [
       [
@@ -309,6 +472,58 @@ export const stories=[
         "https://pubmed.ncbi.nlm.nih.gov/27990328/"
       ]
     ],
+    "openQuestions": ["Why has light production been retained in some fungal lineages but lost in others?","Under which natural conditions does fungal light measurably improve reproductive success?"],
+    "study": {
+  "heading": "Study deeper: Fungal bioluminescence",
+  "facts": [
+    [
+      "Luciferin",
+      "Light-producing reaction substrate"
+    ],
+    [
+      "Luciferase",
+      "Enzyme catalysing the light-producing reaction"
+    ],
+    [
+      "Caffeic acid",
+      "Metabolic precursor in the fungal light pathway"
+    ]
+  ],
+  "mechanism": [
+    [
+      "Precursor conversion",
+      "Caffeic acid is converted through intermediate steps"
+    ],
+    [
+      "Luciferin synthesis",
+      "Hispidin is hydroxylated to form fungal luciferin"
+    ],
+    [
+      "Oxidation",
+      "Luciferase catalyses an oxygen-dependent reaction"
+    ],
+    [
+      "Emission",
+      "An excited product releases light"
+    ]
+  ],
+  "concepts": [
+    [
+      "Bioluminescence",
+      "Light generated by biochemical reactions"
+    ],
+    [
+      "Fluorescence",
+      "Light emission following absorption of external radiation"
+    ]
+  ],
+  "questions": [
+    [
+      "Does glowing prove a mushroom is edible?",
+      "No. Some luminous fungi are poisonous."
+    ]
+  ]
+},
     "editorialContext": {
       "heading": "Why a glowing mushroom is an experiment in evolution",
       "paragraphs": [
@@ -318,5 +533,6 @@ export const stories=[
     }
   }
 ];
-export const storySlugs=["life-without-sunlight","extreme-survivors","the-microscopic-world","natures-living-lights"];
-export const storyPathForImage=i=>'/explore/discoveries/'+storySlugs[i]+'/';
+stories.push(...curiosityStories,...earthStories);
+export const storySlugs=stories.map(s=>s.slug);
+export const storyPathForImage=i=>'/explore/discoveries/'+(stories.find(s=>s.image===i)?.slug??'')+'/';

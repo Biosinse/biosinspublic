@@ -16,5 +16,6 @@ test('revision dashboards link to existing categories and preserve subject route
  for(const path of ['/exams/general/','/exams/general/recruitment/','/exams/general/central/ssc/','/exams/static-gk/','/exams/general/study/']){assert.ok(!map.has(path+'quick-revision/'));assert.ok(!map.get(path).content.includes('href="'+path+'quick-revision/'));}
  assert.match(map.get(roots[0]+'flashcards/').content,/<details class="directory-notice">/);
  assert.match(map.get(roots[2]+'flashcards/').content,/<summary>/);
- assert.match(map.get(roots[0]+'one-liners/').content,/Something’s cooking!/);
+ assert.match(map.get(roots[0]+'one-liners/').content,/unit-01\//);
+ assert.doesNotMatch(map.get(roots[0]+'one-liners/').content,/Something’s cooking!/);
 });

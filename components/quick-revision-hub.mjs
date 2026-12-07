@@ -1,3 +1,4 @@
+import {oneLinerOverview,addOneLinerUnits} from './csir-one-liners.mjs';
 import {escape, pageIntro, preparationBanner} from './ui.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
 import {recruitmentSubgroups} from './general-exams.mjs';
@@ -52,6 +53,11 @@ export function applyQuickRevisionHubs(pages){
    const url=target(c);
    if(byPath.has(url))continue; // Keep the original CSIR table collection and all descendants.
    let material='';
+   if(c[0]==='one-liners'&&path===csirRoot){
+    add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],oneLinerOverview(card,grid));
+    addOneLinerUnits(add,base,path);
+    continue;
+   }
    if(c[0]==='flashcards'&&(path===csirRoot||general)){
     material=flashcards(general?generalRecall:biologyRecall,'Starter recall cards');
    } else if(general&&c[0]==='formulae'){

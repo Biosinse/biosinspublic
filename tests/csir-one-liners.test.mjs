@@ -1,0 +1,66 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
+import {oneLinerRoot,oneLinerUnits,oneLinerCollections} from '../components/csir-one-liners.mjs';
+test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',()=>{
+ const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
+ assert.equal(oneLinerUnits.length,14);
+ const root=map.get(oneLinerRoot),unit=map.get(oneLinerRoot+'unit-01/');
+ assert.ok(root&&unit);
+ assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
+ assert.ok(root.content.includes('Upcoming units'));
+ assert.equal(oneLinerCollections[1].length,10);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),607);
+ for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
+ assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
+ assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
+ assert.ok(!unit.content.includes('Something’s cooking!'));
+ assert.equal(map.size,pages.length);
+});
+
+test('Structured atomic reader preserves unique terms and remaining topic content',()=>{
+ const sections=oneLinerCollections[1];
+ const all=sections.flatMap(s=>s.items);
+ assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
+ assert.equal(sections[0].items.length,366);
+ assert.equal(sections[1].items.length,122);
+ assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
+ assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
+});
+
+test('Approved atomic structure has all 285 entries in fifteen sequential linked subtopics',()=>{
+ const sections=oneLinerCollections[1],a=sections[0],groups=a.groups.slice(0,15);
+ assert.equal(groups.length,15);
+ assert.deepEqual(groups.map(g=>g.items.length),[20,14,16,20,20,18,13,24,26,15,10,15,29,33,12]);
+ assert.equal(groups.flatMap(g=>g.items).length,285);
+ assert.equal(a.items[0][0],'Matter');
+ assert.equal(groups[14].items.at(-1)[0],'Calvin–Benson cycle and carbon tracing');
+ assert.ok(a.items.find(([term])=>term==='Chirality')[1].startsWith('Chirality is'));
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ for(const g of a.groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
+});
+
+test('One-liner reader has a single sidebar, independent definitions, and no repeated indexes',()=>{
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
+ assert.ok(!unit.content.includes('one-liner-subindex'));
+ assert.ok(!unit.content.includes('Back to section A topics'));
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,607);
+ assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
+ assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
+ assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
+});
+
+
+test('Biological functional groups has an independent linked topic outside Atomic Structure',()=>{
+ const a=oneLinerCollections[1][0],g=a.groups.find(g=>g.slug==='functional-groups');
+ assert.equal(g.items.length,36);
+ assert.equal(a.groups.slice(0,15).flatMap(g=>g.items).length,285);
+ assert.ok(g.items.some(([term,fact])=>term==='Thioester reactivity'&&fact.includes('Acetyl-CoA')));
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ assert.ok(unit.content.includes('id="atoms-functional-groups"'));
+ assert.ok(unit.content.includes('href="#atoms-functional-groups"'));
+ assert.ok(unit.content.includes('<h3>Biological Functional Groups</h3>'));
+ const branch=unit.content.split('<summary>Atomic Structure</summary>')[1].split('</details>')[0];
+ assert.ok(!branch.includes('atoms-functional-groups'));
+});
