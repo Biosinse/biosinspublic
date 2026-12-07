@@ -4,11 +4,11 @@ import assert from 'node:assert/strict';
 import {extraKannadaBanks} from '../data/kannada-mega-banks.mjs';
 import {makePages} from '../components/pages.mjs';
 import {kannadaRoot,legacyKannada} from '../components/shared-subjects.mjs';
-test('first mega-bank batch publishes 1586 distinct nonempty reference entries',()=>{
- const expected={'difficult-words':614,'verb-roots':513,'paired-words':212,'spoken-written':247};
+test('first mega-bank batch publishes 1800 distinct nonempty reference entries',()=>{
+ const expected={'difficult-words':713,'verb-roots':536,'paired-words':256,'spoken-written':295};
  const pages=makePages(),byPath=new Map(pages.map(p=>[p.path,p]));
  const rows=extraKannadaBanks.flatMap(bank=>bank.groups.flatMap(g=>g.rows));
- assert.equal(rows.length,1586);assert.equal(new Set(rows.map(r=>r[0])).size,1586);
+ assert.equal(rows.length,1800);assert.equal(new Set(rows.map(r=>r[0])).size,1800);
  for(const bank of extraKannadaBanks){
   const entries=bank.groups.flatMap(g=>g.rows);
   assert.equal(entries.length,expected[bank.slug]);assert.ok(entries.every(r=>r.length===4&&r.every(x=>x.trim())));
@@ -38,11 +38,11 @@ test('all published Kannada banks have a separate, populated English column',()=
   }
   count+=rows.length;
  }
- assert.equal(count,4153);
+ assert.equal(count,4653);
 });
 
-test('expanded historical banks preserve 24 lesson pairs and include 270 additional forms',()=>{
- const expected={'tadbhava-tatsama':165,'old-kannada':129};const pages=makePages();
+test('expanded historical banks preserve 24 lesson pairs and include 293 additional forms',()=>{
+ const expected={'tadbhava-tatsama':188,'old-kannada':129};const pages=makePages();
  for(const bank of batch02Banks){const rows=bank.groups.flatMap(g=>g.rows);assert.equal(rows.length,expected[bank.slug]);assert.equal(new Set(rows.map(r=>r[0])).size,rows.length);assert.ok(rows.every(r=>r.length===5&&r.every(x=>x.trim())));const page=pages.find(p=>p.path===kannadaRoot+'reference/'+bank.slug+'/');assert.ok(page);assert.equal((page.content.match(/<tr data-kg-bank-row>/g)||[]).length,rows.length);assert.ok(pages.find(p=>p.path===legacyKannada+'tadbhava-tatsama/').content.includes(page.path));}
 });
 

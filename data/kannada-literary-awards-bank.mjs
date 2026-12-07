@@ -176,6 +176,46 @@ export const literaryAwardsBank={
 2004|ಯು. ಆರ್. ಅನಂತಮೂರ್ತಿ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
 2014|ಎಸ್. ಎಲ್. ಭೈರಪ್ಪ|ಫೆಲೋಶಿಪ್‌ಗೆ ಆಯ್ಕೆಯಾದ ವರ್ಷ; ಪ್ರದಾನ ಸಮಾರಂಭ 2015ರಲ್ಲಿ ನಡೆಯಿತು.|Elected in 2014.
 2024|ಚಂದ್ರಶೇಖರ ಕಂಬಾರ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+`),
+ g('ಪಂಪ ಪ್ರಶಸ್ತಿ — ಕರ್ನಾಟಕ ಸರ್ಕಾರ','Pampa Award',`
+1987|ಕುವೆಂಪು (ಕೆ. ವಿ. ಪುಟ್ಟಪ್ಪ)|ಶ್ರೀರಾಮಾಯಣ ದರ್ಶನಂ; ಪಂಪ ಪ್ರಶಸ್ತಿಯ ಮೊದಲ ಪುರಸ್ಕೃತರು.|First recipient, for Sri Ramayana Darshanam.
+1988|ತೀ. ನಂ. ಶ್ರೀಕಂಠಯ್ಯ|ಭಾರತೀಯ ಕಾವ್ಯಮೀಮಾಂಸೆ.|Work on Indian poetics.
+1989|ಕೆ. ಶಿವರಾಮ ಕಾರಂತ|ಮೈ ಮನಗಳ ಸುಳಿಯಲ್ಲಿ.|Novel.
+1990|ಎಸ್. ಎಸ್. ಭೂಸನೂರಮಠ|ಶೂನ್ಯಸಂಪಾದನೆಯ ಪರಾಮರ್ಶೆ.|Study of Shunyasampadane.
+1991|ಪು. ತಿ. ನರಸಿಂಹಾಚಾರ್|ಶ್ರೀ ಹರಿಚರಿತೆ.|Poetic work.
+1992|ಅ. ನ. ಮೂರ್ತಿರಾವ್|ದೇವರು.|Work of reflection.
+1993|ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ|ಸುವರ್ಣ ಪುತ್ಥಳಿ.|Poetry.
+1994|ಸೇಡಿಯಾಪು ಕೃಷ್ಣಭಟ್ಟ|ವಿಚಾರ ಪ್ರಪಂಚ.|Essays.
+1995|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|ದುಂಡು ಮಲ್ಲಿಗೆ.|Poetry.
+1996|ಎಂ. ಎಂ. ಕಲಬುರ್ಗಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+1997|ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+1998|ದೇ. ಜವರೇಗೌಡ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+1999|ಚನ್ನವೀರ ಕಣವಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2000|ಎಲ್. ಬಸವರಾಜು|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2001|ಕೆ. ಪಿ. ಪೂರ್ಣಚಂದ್ರ ತೇಜಸ್ವಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2002|ಎಂ. ಚಿದಾನಂದಮೂರ್ತಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2003|ಚಂದ್ರಶೇಖರ ಕಂಬಾರ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2004|ಹೆಚ್. ಎಲ್. ನಾಗೇಗೌಡ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2005|ಎಸ್. ಎಲ್. ಭೈರಪ್ಪ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2006|ಜಿ. ಎಸ್. ಆಮೂರ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2007|ಯಶವಂತ ಚಿತ್ತಾಲ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2008|ಟಿ. ವಿ. ವೆಂಕಟಾಚಲ ಶಾಸ್ತ್ರಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2009|ಚಂದ್ರಶೇಖರ ಪಾಟೀಲ|ಜೀವಮಾನದ ಕೊಡುಗೆ; 2015ರಲ್ಲಿ ಪ್ರಶಸ್ತಿಯನ್ನು ಹಿಂದಿರುಗಿಸಿದರು.|Lifetime contribution; returned in 2015.
+2010|ಜಿ. ಎಚ್. ನಾಯಕ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2011|ಬರಗೂರು ರಾಮಚಂದ್ರಪ್ಪ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2012|ಡಿ. ಎನ್. ಶಂಕರ ಭಟ್ಟ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2013|ಕಯ್ಯಾರ ಕಿಞ್ಞಣ್ಣ ರೈ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2014|ಜಿ. ವೆಂಕಟಸುಬ್ಬಯ್ಯ|ಕನ್ನಡ ನಿಘಂಟುಶಾಸ್ತ್ರದ ಕೊಡುಗೆ.|Kannada lexicography.
+2015|ಬಿ. ಎ. ಸನದಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2016|ಹಂ. ಪ. ನಾಗರಾಜಯ್ಯ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2017|ಕೆ. ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2018|ಷ. ಶೆಟ್ಟರ್|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2019|ಸಿದ್ಧಲಿಂಗಯ್ಯ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2020|ಸಿ. ಪಿ. ಕೃಷ್ಣಕುಮಾರ್|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2021|ಎಸ್. ಆರ್. ರಾಮಸ್ವಾಮಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2022|ಬಾಬು ಕೃಷ್ಣಮೂರ್ತಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2023|ನಾ. ಡಿಸೋಜ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2025|ದೇವನೂರ ಮಹಾದೇವ|2025ನೇ ಸಾಲಿನ ಪ್ರಶಸ್ತಿಗೆ 2026ರಲ್ಲಿ ಆಯ್ಕೆಗೊಂಡರು.|Selected in 2026 for the 2025 award.
 `)
  ]
 };

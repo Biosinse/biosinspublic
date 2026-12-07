@@ -183,7 +183,7 @@ export const molecularBondingGroups = [
         "Electron delocalisation occurs when electron density is distributed across several connected atoms rather than being restricted to a single atom or bond. It can influence molecular stability, charge distribution and chemical reactivity."
       ],
       [
-        "Carboxylate resonance",
+        "Carboxylate resonance and bond equivalence",
         "In a carboxylate group (–COO⁻), the negative charge is delocalised over two oxygen atoms. Consequently, the two carbon–oxygen bonds are approximately equivalent in a symmetric environment."
       ],
       [
@@ -336,7 +336,7 @@ export const molecularBondingGroups = [
         "An amide linkage contains a carbonyl group directly bonded to nitrogen. Electron delocalisation gives its carbon–nitrogen bond partial double-bond character, influencing its geometry and reactivity."
       ],
       [
-        "Schiff base",
+        "Imine (Schiff base) formation",
         "A Schiff base is an imine formed through the reaction of a primary amine with an aldehyde or ketone. Schiff-base formation participates in pyridoxal phosphate-dependent enzyme reactions and the attachment of retinal to opsin proteins."
       ]
     ]
