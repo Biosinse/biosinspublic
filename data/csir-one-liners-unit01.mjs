@@ -1,5 +1,6 @@
+import {advancedUnit01} from './csir-one-liners-unit01-advanced.mjs';
 // Original concise recall statements aligned with revised Unit 1 A–J; not a PYQ frequency list.
-export const unit01OneLiners = [
+const starterUnit01 = [
   {
     "slug": "atoms",
     "title": "A · Atoms, molecules and chemical bonds",
@@ -709,3 +710,5 @@ export const unit01OneLiners = [
     ]
   }
 ];
+
+export const unit01OneLiners = starterUnit01.map(section => ({...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]}));
