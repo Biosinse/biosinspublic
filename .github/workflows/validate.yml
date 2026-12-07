@@ -11,6 +11,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Select validation scope
         id: scope
         env:
@@ -56,7 +59,9 @@ jobs:
                 *) isolated=false ;;
               esac
             done <<< "$changed"
-            if [ "$isolated" = true ] && [ "$page_changed" = true ]; then
+            if [ "$(git diff --name-only -z "$BASE" "$HEAD" | node scripts/one-liner-validation-scope.mjs)" = one-liners ]; then
+              scope=one-liners
+            elif [ "$isolated" = true ] && [ "$page_changed" = true ]; then
               scope=general-study
             elif [ "$view_only" = true ] && [ "$view_changed" = true ]; then
               scope=directory-list
@@ -69,15 +74,15 @@ jobs:
             fi
           fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
       - if: steps.scope.outputs.scope == 'full'
         run: npm run build
         env:
           BIOSINS_SITE_ORIGIN: https://www.biosins.com
       - if: steps.scope.outputs.scope == 'full'
         run: npm test
+      - name: Validate isolated one-liner changes
+        if: steps.scope.outputs.scope == 'one-liners'
+        run: node --test tests/csir-one-liners.test.mjs tests/one-liner-validation-scope.test.mjs
       - if: steps.scope.outputs.scope == 'general-study'
         run: node --test tests/general-study-artwork.test.mjs
       - name: Verify directory card artwork and decoration
