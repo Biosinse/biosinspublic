@@ -156,3 +156,31 @@
 .ge-state-request .button{margin-top:8px;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
 
 /* SSC artwork uses the shared recruitment composition in editorial-design.css. */
+
+/* General Studies only: neutral lighting separates green PNG artwork from the
+   forest-green dark theme without recolouring the approved assets or moving them. */
+html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories a.ge-study-card.ge-study-art-card {
+  background: radial-gradient(ellipse at 79% 78%, #77796e 0%, #51584f 29%, #303e36 52%, transparent 76%), #25352e;
+  border-color: #52665a;
+}
+html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories a.ge-study-card.ge-study-art-card:hover {
+  background: radial-gradient(ellipse at 79% 78%, #7d7e73 0%, #575d54 29%, #303e36 52%, transparent 76%), #25352e;
+  border-color: #819788;
+}
+html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories a.ge-study-card.ge-study-art-card > .editorial-card-scene {
+  align-self: end;
+  transform: none;
+  translate: none;
+}
+html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories a.ge-study-card.ge-study-art-card .ge-study-artwork {
+  object-position: center bottom;
+  filter: drop-shadow(0 4px 6px #101a1680);
+  transform: none;
+  translate: none;
+}
+html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories a.ge-study-card > .ge-category-medallion {
+  background: radial-gradient(ellipse at 24% 12%, #515c54, #273a31 72%);
+  border-color: #72877a;
+  transform: none;
+  translate: none;
+}
