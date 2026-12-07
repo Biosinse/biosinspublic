@@ -32,6 +32,23 @@ jobs:
           echo 'a3e1f8a5c8e3c6bc2cd3fe154342512850e43286ad6bc4e247096af066ac1a25  assets/general-study/computer-knowledge.png' | sha256sum --check
           echo 'f618524048f4e15762ebf95cb67e094331174d09da1882c1821db18d2358aa89  assets/general-study/banking-financial-awareness.png' | sha256sum --check
           python scripts/r2-migrate.py --path assets/general-study/environment-sustainability.png --path assets/general-study/english.png --path assets/general-study/computer-knowledge.png --path assets/general-study/banking-financial-awareness.png --workers 4 --manifest r2-general-study-batch-02.json
+      - name: Diagnose public object delivery without exposing credentials
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib, pathlib, urllib.request, urllib.error
+          for p in pathlib.Path('assets/general-study').glob('*.png'):
+              raw=p.read_bytes()
+              key='media/v1/'+hashlib.sha256(raw).hexdigest()+'/'+str(p)
+              for origin in ('https://media.biosins.com','https://pub-56f55dfe7e154704b1532f2cd4e6ec5c.r2.dev'):
+                  for query in ('','?v='+hashlib.sha256(raw).hexdigest()[:12]):
+                      url=origin+'/'+key+query
+                      try:
+                          with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'BioSins-Media-Verification/1.0','Accept':'image/png','Cache-Control':'no-cache'}),timeout=30) as r:
+                              print(p.name,origin,query,r.status,'exact bytes:',r.read()==raw,flush=True)
+                      except urllib.error.HTTPError as e:
+                          print(p.name,origin,query,e.code,'cache:',e.headers.get('CF-Cache-Status'),'server:',e.headers.get('Server'),flush=True)
+          PY
       - run: python tests/r2_artwork.py
       - uses: actions/upload-artifact@v4
         with:
