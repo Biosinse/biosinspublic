@@ -14,8 +14,10 @@ RECORDS = {}
 for name in ('general-study-artwork.mjs', 'ssc-card-artwork.mjs'):
     text = (ROOT / 'data' / name).read_text(encoding='utf-8')
     entries = json.loads(text[text.index('({')+1:text.rindex('});')+1])
-    for entry in entries.values():
+    for key, entry in entries.items():
         expected = 'https://media.biosins.com/media/v1/' + entry['sha256'] + '/' + entry['sourcePath']
+        if name == 'general-study-artwork.mjs' and key in {'environment-sustainability', 'english', 'computer-knowledge', 'banking-financial-awareness'}:
+            expected += '?v=' + entry['sha256'][:12]
         assert entry['path'] == expected, entry['path']
         assert expected not in RECORDS
         RECORDS[expected] = entry
