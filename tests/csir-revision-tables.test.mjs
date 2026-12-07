@@ -515,3 +515,16 @@ test('Unit 09 has seven syllabus sections and navigable study pages with distinc
   }
  }
 });
+
+test('high-yield section indexes omit filler and long trails, with text-only table actions',()=>{
+ for(const p of pages.filter(p=>p.path.startsWith(tableLibraryRoot))){
+  const nav=p.content.match(/<nav class="breadcrumbs breadcrumb-back"[^>]*>([\s\S]*?)<\/nav>/);
+  assert.ok(nav,p.path);
+  assert.equal((nav[1].match(/<a /g)||[]).length,1,p.path);
+  if(!p.content.includes('class="hy-outline"'))continue;
+  assert.doesNotMatch(p.content,/Subsection roadmap|Pick a concept to open|Open a concept for comparisons|Concept-wise (?:table collection|comparison tables)|class="hy-outline-intro"|class="lede"/);
+  for(const [,button] of p.content.matchAll(/<a class="hy-btn hy-btn-primary"[^>]*>([\s\S]*?)<\/a>/g)){
+   assert.equal(button,'<span>Open tables</span>',p.path);
+  }
+ }
+});

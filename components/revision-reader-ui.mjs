@@ -1,7 +1,7 @@
 import {escape,icon} from './ui.mjs';
 const arrow=(direction='right')=>icon('arrow',direction==='left'?'hy-arrow-back':'');
 export function revisionButton(href,label,{primary=false,symbol='arrow',back=false,external=false}={}){
- return '<a class="hy-btn'+(primary?' hy-btn-primary':'')+'" href="'+escape(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+ (back?arrow('left'):symbol!=='arrow'?icon(symbol):'')+'<span>'+escape(label)+'</span>'+(!back&&symbol==='arrow'?arrow():'')+'</a>';
+ return '<a class="hy-btn'+(primary?' hy-btn-primary':'')+'" href="'+escape(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+ (back?arrow('left'):symbol&&symbol!=='arrow'?icon(symbol):'')+'<span>'+escape(label)+'</span>'+(!back&&symbol==='arrow'?arrow():'')+'</a>';
 }
 export function revisionNavigation({previous,section,next,position,total,top=false}){
  const progress=total?'<div class="hy-progress"><span>Table '+position+' of '+total+'</span><progress value="'+position+'" max="'+total+'" aria-label="Position in subsection"></progress></div>':'';
