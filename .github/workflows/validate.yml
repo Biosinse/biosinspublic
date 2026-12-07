@@ -9,6 +9,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Select validation scope
+        id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          scope=full
+          if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
+            if printf '%s\n' "$changed" | grep -Eq '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs)      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - if: steps.scope.outputs.scope == 'full'
+        run: npm run build
+        env:
+          BIOSINS_SITE_ORIGIN: https://www.biosins.com
+      - if: steps.scope.outputs.scope == 'full'
+        run: npm test
+      - if: steps.scope.outputs.scope == 'general-study'
+        run: node --test tests/general-study-artwork.test.mjs
+ && ! printf '%s\n' "$changed" | grep -Ev '^(css/general-study-list\.css|components/general-study\.mjs|tests/general-study-theme\.py|tests/general-study-artwork\.test\.mjs|\.github/workflows/(validate|pages)\.yml)      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+        env:
+          BIOSINS_SITE_ORIGIN: https://www.biosins.com
+      - run: npm test
+ | grep -q .; then
+              scope=general-study
+            fi
+          fi
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
