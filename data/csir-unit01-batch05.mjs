@@ -3,101 +3,40 @@ export const atomicBatch05 = [
   {
     "title": "Major and trace mineral elements in human nutrition",
     "headers": [
-      "Mineral",
-      "Nutritional classification",
-      "Representative biological form",
-      "Molecular or physiological function"
+      "Property",
+      "Major minerals",
+      "Trace minerals"
     ],
     "rows": [
       [
-        "Calcium (Ca)",
-        "Major mineral",
-        "Ca²⁺; hydroxyapatite",
-        "Bone mineral; Ca²⁺ signalling; muscle contraction"
+        "Relative dietary requirement",
+        "Needed in larger amounts",
+        "Needed in much smaller amounts"
       ],
       [
-        "Phosphorus (P)",
-        "Major mineral",
-        "H₂PO₄⁻ / HPO₄²⁻; organic phosphates",
-        "Bone mineral; nucleotides; energy coupling"
+        "Representative elements in human nutrition",
+        "Ca, P, Mg, Na, K, Cl, S",
+        "Fe, Zn, Cu, Mn, I, Se, Mo"
       ],
       [
-        "Magnesium (Mg)",
-        "Major mineral",
-        "Mg²⁺; Mg–ATP",
-        "Stabilises nucleotides and ribosomes; enzyme cofactor"
+        "Representative molecular roles",
+        "Mineralised tissues, ion gradients, phosphate coordination",
+        "Enzyme catalysis, redox reactions, oxygen transport, hormone synthesis"
       ],
       [
-        "Sodium (Na)",
-        "Major mineral",
-        "Na⁺",
-        "Major extracellular cation; electrochemical gradients and fluid balance"
+        "Representative examples",
+        "Ca²⁺ signalling; Mg–ATP complex",
+        "Fe in heme; Zn in carbonic anhydrase"
       ],
       [
-        "Potassium (K)",
-        "Major mineral",
-        "K⁺",
-        "Major intracellular cation; resting membrane potential"
+        "Essentiality",
+        "Essential in adequate amounts",
+        "Essential in adequate amounts despite small requirements"
       ],
       [
-        "Chlorine (Cl)",
-        "Major mineral (chloride)",
-        "Cl⁻",
-        "Major extracellular anion; acid–base and fluid balance"
-      ],
-      [
-        "Sulfur (S)",
-        "Major mineral",
-        "Cysteine, methionine, sulfate",
-        "Sulfur-containing biomolecules; obtained largely through dietary protein"
-      ],
-      [
-        "Iron (Fe)",
-        "Trace mineral",
-        "Heme iron; Fe–S clusters",
-        "Oxygen transport; electron transfer"
-      ],
-      [
-        "Zinc (Zn)",
-        "Trace mineral",
-        "Protein-coordinated Zn²⁺",
-        "Carbonic anhydrase catalysis; zinc-finger structure"
-      ],
-      [
-        "Copper (Cu)",
-        "Trace mineral",
-        "Protein-coordinated Cu⁺/Cu²⁺",
-        "Electron transfer; lysyl oxidase activity"
-      ],
-      [
-        "Manganese (Mn)",
-        "Trace mineral",
-        "Protein-bound Mn",
-        "Mn-superoxide dismutase; arginase activity"
-      ],
-      [
-        "Iodine (I)",
-        "Trace mineral",
-        "Iodide; iodinated tyrosines",
-        "Thyroid hormone synthesis"
-      ],
-      [
-        "Selenium (Se)",
-        "Trace mineral",
-        "Selenocysteine",
-        "Glutathione peroxidases; thioredoxin reductases"
-      ],
-      [
-        "Molybdenum (Mo)",
-        "Trace mineral",
-        "Molybdenum cofactor",
-        "Sulfite oxidase; xanthine oxidoreductase"
-      ],
-      [
-        "Cobalt (Co)",
-        "Trace element; human requirement through vitamin B₁₂",
-        "Cobalamin",
-        "Methionine synthase; methylmalonyl-CoA mutase"
+        "Cobalt",
+        "Not a major mineral",
+        "Required in humans as a constituent of vitamin B₁₂, not as a separate inorganic nutrient"
       ]
     ]
   },

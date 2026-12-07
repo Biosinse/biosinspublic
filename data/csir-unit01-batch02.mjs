@@ -14,11 +14,6 @@ export const atomicBatch02 = [
         "Spontaneously undergo nuclear decay"
       ],
       [
-        "Proton and neutron counts",
-        "Depend on nuclide; no universal N/Z ratio",
-        "Unstable nuclear configuration or excited nuclear state"
-      ],
-      [
         "Nuclear change with time",
         "No observed spontaneous transformation",
         "Parent nuclides decrease; daughter nuclides form"
@@ -62,16 +57,6 @@ export const atomicBatch02 = [
         "Carbon isotopes",
         "¹²C, ¹³C",
         "¹⁴C → ¹⁴N by β⁻ decay"
-      ],
-      [
-        "Nitrogen isotopes",
-        "¹⁴N, ¹⁵N",
-        "¹³N → ¹³C mainly by β⁺ decay"
-      ],
-      [
-        "Oxygen isotopes",
-        "¹⁶O, ¹⁷O, ¹⁸O",
-        "¹⁵O → ¹⁵N mainly by β⁺ decay"
       ],
       [
         "Tracer example",
@@ -133,7 +118,7 @@ export const atomicBatch02 = [
         "¹⁴C",
         "β⁻; ≈5730 years",
         "¹⁴CO₂; ¹⁴C-labelled metabolites",
-        "Carbon fixation and metabolic tracing; radiocarbon dating of suitable organic samples"
+        "Carbon fixation and metabolic tracing"
       ],
       [
         "³²P",

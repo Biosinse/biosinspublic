@@ -74,13 +74,6 @@ export const atomicBatch03 = [
         "n − 1"
       ],
       [
-        "Lowest member; radial nodes",
-        "1s; 0",
-        "2p; 0",
-        "3d; 0",
-        "4f; 0"
-      ],
-      [
         "Penetration towards nucleus (same n, typical many-electron atom)",
         "Greatest",
         "Less than s",
@@ -93,13 +86,6 @@ export const atomicBatch03 = [
         "C, N, O valence bonding and π systems",
         "Fe, Zn and other transition-metal chemistry",
         "Lanthanide electronic structure and specialised probes"
-      ],
-      [
-        "Parity under inversion about nucleus",
-        "Even",
-        "Odd",
-        "Even",
-        "Odd"
       ]
     ]
   },
@@ -112,12 +98,6 @@ export const atomicBatch03 = [
       "Hund’s first rule"
     ],
     "rows": [
-      [
-        "Scope",
-        "Ground-state electron configurations",
-        "All electron states",
-        "Ground term of a configuration with degenerate orbitals"
-      ],
       [
         "Statement",
         "Occupy the lowest available energy orbitals first in the usual orbital model",
@@ -153,12 +133,6 @@ export const atomicBatch03 = [
         "4s often fills before 3d in neutral atoms near K and Ca",
         "Does not prescribe which subshell fills first",
         "Does not establish relative energies of 4s and 3d"
-      ],
-      [
-        "Transition-metal example",
-        "Cr: [Ar] 3d⁵4s¹; Cu: [Ar] 3d¹⁰4s¹ are exceptions to a simple n+ℓ filling sequence",
-        "These configurations still obey exclusion",
-        "Five singly occupied 3d orbitals in Cr are consistent with maximum spin"
       ],
       [
         "Biological relevance",
@@ -236,18 +210,6 @@ export const atomicBatch03 = [
         "Alkynyl group in some natural products",
         "Carbonyl carbon of a peptide bond; aromatic carbons",
         "α-carbon of a typical amino acid"
-      ],
-      [
-        "Rotation around representative C–C bond",
-        "Triple bond is axially symmetric; not an alkene-type cis/trans restriction",
-        "C=C rotation restricted by π overlap",
-        "Single σ bond generally permits rotation, subject to steric and energetic barriers"
-      ],
-      [
-        "Relative C–H acidity in comparable hydrocarbons",
-        "Highest (terminal alkyne pKa ≈25)",
-        "Lower (alkene pKa ≈44)",
-        "Lowest (alkane pKa ≈50)"
       ],
       [
         "Protein backbone example",
