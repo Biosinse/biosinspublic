@@ -89,7 +89,7 @@ with sync_playwright() as p:
                             }""")
                 if label in ('06-general-study','14-ssc','15-general-study-languages'):
                     images=page.locator('img.ge-study-artwork,img.ge-ssc-artwork')
-                    assert images.count()=={'06-general-study':4,'14-ssc':10,'15-general-study-languages':1}[label]
+                    assert images.count()=={'06-general-study':8,'14-ssc':10,'15-general-study-languages':1}[label]
                     for image in images.all():
                         image.scroll_into_view_if_needed()
                         image.evaluate("image=>image.decode()")

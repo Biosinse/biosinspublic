@@ -19,7 +19,7 @@ for name in ('general-study-artwork.mjs', 'ssc-card-artwork.mjs'):
         assert entry['path'] == expected, entry['path']
         assert expected not in RECORDS
         RECORDS[expected] = entry
-assert len(RECORDS) == 15
+assert len(RECORDS) == 19
 
 @lru_cache(maxsize=32)
 def verified_image(url):
