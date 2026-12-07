@@ -1,6 +1,9 @@
 // The table remains usable without JavaScript. Enhance only the local reading layout.
 const mobile=window.matchMedia('(max-width:700px)');
-for(const panel of document.querySelectorAll('.hy-table-panel')){
+export function initializeRevisionTables(root=document){
+for(const panel of root.querySelectorAll('.hy-table-panel')){
+ if(panel.dataset.hyInitialized)continue;
+ panel.dataset.hyInitialized='true';
  const controls=panel.querySelector('.hy-view-controls');
  const buttons=[...panel.querySelectorAll('[data-hy-view]')];
  const table=panel.querySelector('table');
@@ -17,9 +20,12 @@ for(const panel of document.querySelectorAll('.hy-table-panel')){
  }
  for(const button of buttons)button.addEventListener('click',()=>{manual=true;apply(button.dataset.hyView);});
  apply(mobile.matches?'cards':'table');controls.hidden=false;
- mobile.addEventListener('change',e=>{if(!manual)apply(e.matches?'cards':'table');});
+ mobile.addEventListener('change',e=>{if(!panel.isConnected)return;if(!manual)apply(e.matches?'cards':'table');});
  // Use normal print table layout, then restore the chosen reading mode.
  let wasCards=false;
  window.addEventListener('beforeprint',()=>{wasCards=panel.classList.contains('hy-cards');panel.classList.remove('hy-cards');});
  window.addEventListener('afterprint',()=>{if(wasCards)panel.classList.add('hy-cards');});
 }
+
+}
+initializeRevisionTables();
