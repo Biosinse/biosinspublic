@@ -21,9 +21,9 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-lead-copy>p:not(.ep-meta):not(.ep-byline){font-size:clamp(17px,1.8vw,21px);margin:0 0 23px}
 .ep-lead-copy .ep-byline{margin:17px 0 0;font-size:12px;color:var(--ep-muted)}
 .ep-lead figure{margin:0;min-width:0}
-.ep-image{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#16251f;aspect-ratio:16/10;border-radius:8px}
-.ep-image img{width:100%;height:100%;object-fit:contain;display:block}
-.ep-lead-image{aspect-ratio:5/4}
+.ep-image{display:flex;align-items:center;justify-content:center;min-width:0;overflow:visible;background:transparent}
+.ep-image img{width:auto;max-width:100%;height:auto;max-height:360px;aspect-ratio:auto;object-fit:contain;display:block;border-radius:14px;margin:auto}
+.ep-lead-image img{max-height:560px}
 .ep-publication .ep-credit{font:400 11px/1.5 var(--sans);color:var(--ep-muted);margin:9px 0 0}
 .ep-credit a{text-decoration:underline;text-underline-offset:2px}
 .ep-section{padding-block:clamp(24px,4vw,40px);border-top:1px solid var(--ep-rule)}
@@ -59,7 +59,7 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-contribution-copy a:not(.ep-action){text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .ep-contribution-copy .ep-actions{margin:20px 0}
 @media(max-width:900px){.ep-masthead{grid-template-columns:1fr;gap:18px}.ep-lead{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.ep-stories{grid-template-columns:repeat(2,minmax(0,1fr))}.ep-invitation{grid-template-columns:1fr}.ep-invitation .ep-actions{flex-direction:row;align-items:center}.ep-invitation .ep-actions small{flex-basis:100%}}
-@media(max-width:680px){.ep-masthead h1{font-size:clamp(38px,10vw,52px)}.ep-lead{grid-template-columns:1fr;gap:18px}.ep-lead figure{grid-row:1}.ep-lead-image{aspect-ratio:5/4}.ep-lead-copy h2{font-size:clamp(33px,8vw,44px)}.ep-stories{grid-template-columns:1fr;gap:26px}.ep-story-copy{padding-top:12px}.ep-story h3{font-size:27px}.ep-visual{grid-template-columns:1fr}.ep-visual-mark{min-height:90px}.ep-visual-mark .icon{width:80px;height:80px}.ep-invitation .ep-actions{align-items:stretch;flex-direction:column}.ep-footer{align-items:flex-start;flex-direction:column}.ep-section-head{flex-wrap:wrap}}
+@media(max-width:680px){.ep-masthead h1{font-size:clamp(38px,10vw,52px)}.ep-lead{grid-template-columns:1fr;gap:18px}.ep-lead figure{grid-row:1}.ep-lead-image img{max-height:560px}.ep-lead-copy h2{font-size:clamp(33px,8vw,44px)}.ep-stories{grid-template-columns:1fr;gap:26px}.ep-story-copy{padding-top:12px}.ep-story h3{font-size:27px}.ep-visual{grid-template-columns:1fr}.ep-visual-mark{min-height:90px}.ep-visual-mark .icon{width:80px;height:80px}.ep-invitation .ep-actions{align-items:stretch;flex-direction:column}.ep-footer{align-items:flex-start;flex-direction:column}.ep-section-head{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.ep-publication .ep-action{transition:none}}
 @media print{.ep-publication .ep-actions,.ep-publication .ep-action,.ep-invitation{display:none}}
 
@@ -107,13 +107,13 @@ html[data-reading-dark=true] .ep-publication{--ep-accent:#c4d9bc;--ep-on-accent:
 .ep-issue-nav a{min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:650;text-decoration:none;white-space:normal}
 .ep-issue-nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .ep-magazine .ep-cover{align-items:center;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
-.ep-magazine .ep-lead-image{aspect-ratio:4/3}
+.ep-magazine .ep-lead-image img{max-height:560px}
 .ep-magazine .ep-editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ep-magazine .ep-editorial-grid .ep-story:first-child{grid-column:1/-1}
 .ep-magazine .ep-editorial-grid .ep-story:first-child .ep-story-link{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,48px)}
 .ep-magazine .ep-editorial-grid .ep-story:first-child h3{font-size:clamp(30px,4.5vw,49px)}
 .ep-magazine .ep-editorial-grid .ep-story:first-child .ep-story-copy{padding:0}
-.ep-magazine .ep-image{border-radius:3px}
+.ep-magazine .ep-image img{border-radius:14px}
 .ep-magazine .ep-section{scroll-margin-top:100px}
 .ep-question-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
 .ep-question-grid article{border-top:2px solid var(--ep-accent);padding-top:16px;min-width:0}
