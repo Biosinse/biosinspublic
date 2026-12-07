@@ -8,6 +8,7 @@ for(const root of document.querySelectorAll('[data-revision-workspace]')){
  const unique=(list,key,label)=>[...new Map(list.map(e=>[e[key],e[label]]))];
  function sync(i){
   const e=entries[i];section.value=e.section;
+  for(const el of root.querySelectorAll('[data-rw-section-tab]'))el.setAttribute('aria-pressed',String(el.dataset.rwSectionTab===e.section));
   options(topic,unique(entries.filter(x=>x.section===e.section),'topic','topicLabel'),e.topic);
   options(table,entries.filter(x=>x.topic===e.topic).map(x=>[x.url,x.title]),e.url);
   q('[data-rw-title]').textContent=e.title;
@@ -46,6 +47,7 @@ for(const root of document.querySelectorAll('[data-revision-workspace]')){
  }
  const pick=predicate=>open(entries.findIndex(predicate));
  section.addEventListener('change',()=>pick(e=>e.section===section.value));
+ for(const el of root.querySelectorAll('[data-rw-section-tab]'))el.addEventListener('click',()=>pick(e=>e.section===el.dataset.rwSectionTab));
  topic.addEventListener('change',()=>pick(e=>e.topic===topic.value));
  table.addEventListener('change',()=>pick(e=>e.url===table.value));
  q('[data-rw-unit]').addEventListener('change',e=>location.assign(e.target.value));
