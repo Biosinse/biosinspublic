@@ -31,6 +31,8 @@ jobs:
           scope=full
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
             isolated=true
+            header_only=true
+            header_changed=false
             photos_only=true
             photos_changed=false
             home_only=true
@@ -39,6 +41,11 @@ jobs:
             view_changed=false
             page_changed=false
             while IFS= read -r file; do
+              case "$file" in
+                components/ui.mjs|css/editorial-design.css|tests/sitewide-design.test.mjs|tests/minimal-header-browser.py) header_changed=true ;;
+                .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
+                *) header_only=false ;;
+              esac
               case "$file" in
                 css/home-studio.css|css/explore-experiences.css|css/explore-publication.css|css/explore-stories.css|css/biology-discovery.css|css/daily-why.css|tests/editorial-photo-layout.py) photos_changed=true ;;
                 .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml|.github/workflows/editorial-photo-layout.yml) ;;
@@ -68,6 +75,8 @@ jobs:
               scope=homepage
             elif [ "$photos_only" = true ] && [ "$photos_changed" = true ]; then
               scope=editorial-photos
+            elif [ "$header_only" = true ] && [ "$header_changed" = true ]; then
+              scope=header
             fi
           fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
@@ -94,6 +103,9 @@ jobs:
       - name: Verify editorial photo pages and credits
         if: steps.scope.outputs.scope == 'editorial-photos'
         run: node --test tests/homepage-refinement.test.mjs tests/explore-publication.test.mjs tests/explore-stories.test.mjs tests/daily-why.test.mjs tests/biology-discovery.test.mjs
+      - name: Verify shared header and exam selection
+        if: steps.scope.outputs.scope == 'header'
+        run: node --test tests/sitewide-design.test.mjs tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload generated website
