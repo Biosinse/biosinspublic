@@ -24,3 +24,9 @@
 @media(max-width:850px){.hy-library-page.revision-workspace-page .exam-directory{width:calc(100% - 28px)}.revision-workspace{grid-template-columns:minmax(0,1fr)}.revision-workspace-sidebar{position:static}.revision-workspace-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.revision-workspace-fields label:first-child,.revision-workspace-fields label:nth-child(2),[data-rw-results],.revision-workspace-fields label:has([data-rw-table]){grid-column:1/-1}.revision-workspace-reader>h2{scroll-margin-top:80px}}
 @media(max-width:360px){.revision-workspace-fields{grid-template-columns:minmax(0,1fr)}}
 @media print{.revision-workspace-sidebar,.revision-workspace-controls,.revision-workspace-legacy{display:none!important}.revision-workspace{display:block}}
+
+.revision-section-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.revision-section-tabs button{border:1px solid var(--hy-border);background:var(--hy-bg);color:var(--hy-ink);font:600 12px/1.45 var(--sans);border-radius:8px;padding:8px 10px;min-height:44px;cursor:pointer;text-align:left}
+.revision-section-tabs button[aria-pressed=true]{background:var(--hy-tint);border-color:var(--hy-accent);color:var(--hy-accent)}
+@media(min-width:851px){.revision-workspace-fields .revision-section-select{display:none}}
+@media(max-width:850px){.revision-section-tabs{display:none}}
