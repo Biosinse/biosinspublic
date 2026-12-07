@@ -11,7 +11,7 @@ test('general study is independent of exam revision, with Kannada and email requ
  assert.doesNotMatch(home,/Engineering &amp; Technical Subjects|Professional &amp; Specialised Subjects|Quick Revision/);
  const lang=map.get(generalStudyRoot+'languages/').content;
  assert.match(lang,/href="\/subjects\/general-kannada\/"/);
- assert.match(lang,/mailto:hellobiogig@gmail\.com\?subject=/);
+ assert.match(lang,/mailto:support@biosins\.com\?subject=/);
  for(const p of pages.filter(p=>p.path.startsWith(generalStudyRoot)))assert.doesNotMatch(p.content,/href="[^"]*quick-revision\//);
 });
 test('verified CSIR syllabus shows every unit, section and subsection; CGL pattern uses notice-specific timings',()=>{
@@ -26,7 +26,7 @@ test('verified CSIR syllabus shows every unit, section and subsection; CGL patte
  assert.ok(map.get(cgl).content.includes(cgl+'syllabus/'));
 });
 test('public feedback opens email instead of GitHub issue composer',()=>{
- for(const path of ['/','/contribute/']){const h=map.get(path).content;assert.match(h,/mailto:hellobiogig@gmail\.com/);assert.doesNotMatch(h,/github\.com\/Biosinse\/biosinspublic\/issues\/new/);}
+ for(const path of ['/','/contribute/']){const h=map.get(path).content;assert.match(h,/mailto:support@biosins\.com/);assert.doesNotMatch(h,/github\.com\/Biosinse\/biosinspublic\/issues\/new/);}
 });
 
 test('shared resources are grouped under their own subjects and homepage feedback has matching buttons',()=>{
@@ -36,7 +36,7 @@ test('shared resources are grouped under their own subjects and homepage feedbac
  assert.equal((feedback.match(/class="button button-outline"/g)||[]).length,3);
  assert.match(feedback,/Suggest a topic/);assert.match(feedback,/Report an error/);assert.match(feedback,/See what we are building/);
  assert.equal((feedback.match(/href="mailto:/g)||[]).length,2);
- assert.doesNotMatch(feedback,/>hellobiogig@gmail\.com</);
+ assert.doesNotMatch(feedback,/>support@biosins\.com</);
  assert.match(map.get(generalStudyRoot+'english/').content,/href="\/exams\/english-practice\/"/);
  assert.match(map.get(generalStudyRoot+'general-awareness/').content,/href="\/subjects\/state-gk\/"/);
 });

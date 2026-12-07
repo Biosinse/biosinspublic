@@ -20,16 +20,106 @@ jobs:
     steps:
       - name: Checkout website source
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Use Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Select validation scope
+        id: scope
+        env:
+          BASE: ${{ github.event.before }}
+          HEAD: ${{ github.sha }}
+        run: |
+          scope=full
+          if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
+            isolated=true
+            header_only=true
+            header_changed=false
+            photos_only=true
+            photos_changed=false
+            home_only=true
+            home_changed=false
+            view_only=true
+            view_changed=false
+            page_changed=false
+            while IFS= read -r file; do
+              case "$file" in
+                components/ui.mjs|css/editorial-design.css|tests/sitewide-design.test.mjs|tests/minimal-header-browser.py) header_changed=true ;;
+                .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
+                *) header_only=false ;;
+              esac
+              case "$file" in
+                css/home-studio.css|css/explore-experiences.css|css/explore-publication.css|css/explore-stories.css|css/biology-discovery.css|css/daily-why.css|tests/editorial-photo-layout.py) photos_changed=true ;;
+                .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml|.github/workflows/editorial-photo-layout.yml) ;;
+                *) photos_only=false ;;
+              esac
+              case "$file" in
+                components/home.mjs|css/home-studio.css|tests/exam-selection.test.mjs|tests/homepage-refinement.test.mjs) home_changed=true ;;
+                tests/editorial-preview.py|.github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml) ;;
+                *) home_only=false ;;
+              esac
+              case "$file" in
+                css/navigation-cards.css|tests/directory-list-view.py) view_changed=true ;;
+                .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/directory-list-view.yml) ;;
+                *) view_only=false ;;
+              esac
+              case "$file" in
+                css/general-study-list.css|components/general-study.mjs|tests/general-study-theme.py|tests/general-study-artwork.test.mjs) page_changed=true ;;
+                .github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/general-study-theme.yml) ;;
+                *) isolated=false ;;
+              esac
+            done <<< "$changed"
+            if [ "$(git diff --name-only -z "$BASE" "$HEAD" | node scripts/unit01-table-validation-scope.mjs)" = unit01-tables ]; then
+              scope=unit01-tables
+            elif [ "$(git diff --name-only -z "$BASE" "$HEAD" | node scripts/one-liner-validation-scope.mjs)" = one-liners ]; then
+              scope=one-liners
+            elif [ "$isolated" = true ] && [ "$page_changed" = true ]; then
+              scope=general-study
+            elif [ "$view_only" = true ] && [ "$view_changed" = true ]; then
+              scope=directory-list
+            elif [ "$home_only" = true ] && [ "$home_changed" = true ]; then
+              scope=homepage
+            elif [ "$photos_only" = true ] && [ "$photos_changed" = true ]; then
+              scope=editorial-photos
+            elif [ "$header_only" = true ] && [ "$header_changed" = true ]; then
+              scope=header
+            fi
+          fi
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
       - name: Build BioSins static website
         run: npm run build
         env:
           BIOSINS_SITE_ORIGIN: https://www.biosins.com
       - name: Verify generated links and pages
+        if: steps.scope.outputs.scope == 'full'
         run: npm test
+      - name: Validate isolated Unit 01 comparison tables
+        if: steps.scope.outputs.scope == 'unit01-tables'
+        run: node --test tests/csir-unit01-continuous.test.mjs tests/unit01-table-validation-scope.test.mjs
+      - name: Validate isolated one-liner changes
+        if: steps.scope.outputs.scope == 'one-liners'
+        run: node --test tests/csir-one-liners.test.mjs tests/one-liner-validation-scope.test.mjs
+      - name: Validate General Studies artwork mappings
+        if: steps.scope.outputs.scope == 'general-study'
+        run: node --test tests/general-study-artwork.test.mjs
+      - name: Verify directory card artwork and decoration
+        if: steps.scope.outputs.scope == 'directory-list'
+        run: node --test tests/ssc-card-artwork.test.mjs tests/general-study-artwork.test.mjs tests/card-visuals.test.mjs
+      - name: Verify homepage and exam selector
+        if: steps.scope.outputs.scope == 'homepage'
+        run: node --test tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs
+      - name: Verify editorial photo pages and credits
+        if: steps.scope.outputs.scope == 'editorial-photos'
+        run: node --test tests/homepage-refinement.test.mjs tests/explore-publication.test.mjs tests/explore-stories.test.mjs tests/daily-why.test.mjs tests/biology-discovery.test.mjs
+      - name: Verify shared header and exam selection
+        if: steps.scope.outputs.scope == 'header'
+        run: node --test tests/sitewide-design.test.mjs tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs
+      - name: Install pinned image encoder
+        run: npm install --no-package-lock --no-audit --no-fund
+      - name: Optimize approved artwork without replacing original masters
+        run: npm run optimize:images
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload generated website

@@ -76,6 +76,19 @@ def run(browser, width, height):
     page.goto(ORIGIN+SECTION)
     first_subsection = page.locator(f' .hy-ready .hy-btn[href="{SUB}"]'.strip())
     expect(first_subsection).to_be_visible()
+    expect(first_subsection.locator("svg")).to_have_count(0)
+    expect(page.locator(".hy-outline-intro, .page-intro .lede")).to_have_count(0)
+    expect(page.locator(".breadcrumbs a")).to_have_count(1)
+    for theme in ("light", "dark"):
+        page.locator(".theme-floater [data-theme-choice="+theme+"]").click()
+        contrast = first_subsection.evaluate("""e=>{
+            const luminance=c=>{const v=c.match(/[0-9.]+/g).slice(0,3).map(x=>{x=Number(x)/255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4});return .2126*v[0]+.7152*v[1]+.0722*v[2]};
+            const bg=luminance(getComputedStyle(e).backgroundColor),fg=luminance(getComputedStyle(e.querySelector('span')).color);
+            return (Math.max(bg,fg)+.05)/(Math.min(bg,fg)+.05);
+        }""")
+        assert contrast >= 4.5, (theme, contrast)
+        no_overflow(page)
+    page.locator(".theme-floater [data-theme-choice=light]").click()
     no_overflow(page)
     first_subsection.click()
     expect(page).to_have_url(ORIGIN+SUB)

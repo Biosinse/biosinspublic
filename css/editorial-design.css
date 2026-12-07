@@ -126,7 +126,7 @@ html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradi
 @media print{.editorial-hero-art,.editorial-card-scene,.editorial-unit-number,.editorial-preparation-art{display:none!important}a[data-card-treatment]{background:white!important;box-shadow:none!important}}
 
 /* Accounts remain reachable in the mobile menu; avoid crowding narrow header rows. */
-@media(max-width:1100px){.header-actions .account-entry-link{display:none}}@media(min-width:1101px){.header-actions .account-entry-link{flex:none}}
+.header-actions .account-entry-link{display:inline-flex;flex:none}
 
 /* Two primary pathways on the general examination landing only. */
 .general-hub-page #exam-catalogue .directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
@@ -241,21 +241,24 @@ main a[data-category-studio=previous-papers]>.editorial-card-scene>img,.gate-xl-
 .general-official-external{grid-column:2;grid-row:1/span 2;font-size:17px;color:var(--ed-secondary)}
 .general-official-link:hover{border-color:var(--ed-focus)}
 .general-official-link:focus-visible{outline:2px solid var(--ed-focus);outline-offset:3px}
-/* Six independently cropped, transparent recruitment artworks. Images retain their original proportions. */
+/* Shared Recruitment and SSC category composition. Images retain their original proportions. */
 .recruitment-hub-page .page-intro{padding-block:clamp(18px,3vw,36px)}
 .recruitment-hub-page .page-intro h1{margin-top:0}
 .recruitment-hub-page .ge-recruitment-categories{margin-top:0;padding-bottom:clamp(24px,4vw,48px)}
 .recruitment-hub-page .ge-recruitment-categories .directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,48%);grid-template-rows:auto auto minmax(0,1fr);align-content:start;align-items:start;gap:8px 10px;min-height:265px;padding:clamp(16px,2vw,24px);background:radial-gradient(ellipse at 100% 95%,var(--ed-sage),transparent 72%),var(--ed-surface);border-color:var(--ed-edge)}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.ge-category-medallion{grid-column:1;grid-row:1;width:46px;height:46px;border-radius:13px;margin:0}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.ge-category-medallion svg{width:26px;height:26px}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>h3{grid-column:1;grid-row:2;margin:0;min-width:0;font-size:clamp(19px,2vw,25px);line-height:1.23;color:var(--ed-text);overflow-wrap:anywhere}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>p{grid-column:1;grid-row:3;margin:0;min-width:0;color:var(--ed-secondary);font-size:14px;line-height:1.55;overflow-wrap:anywhere}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.editorial-card-scene{display:block;grid-column:2;grid-row:1/span 3;align-self:end;width:100%;max-width:none;height:auto;margin:0;position:relative;inset:auto;background:none;border:0;overflow:visible;z-index:0}
-.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.editorial-card-scene:before,.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]>.editorial-card-scene:after{display:none}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,48%);grid-template-rows:auto auto minmax(0,1fr);align-content:start;align-items:start;gap:8px 10px;min-height:265px;padding:clamp(16px,2vw,24px);background:radial-gradient(ellipse at 100% 95%,var(--ed-sage),transparent 72%),var(--ed-surface);border-color:var(--ed-edge)}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>.ge-category-medallion{grid-column:1;grid-row:1;width:46px;height:46px;border-radius:13px;margin:0}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>.ge-category-medallion svg{width:26px;height:26px}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>h3{grid-column:1;grid-row:2;margin:0;min-width:0;font-size:clamp(19px,2vw,25px);line-height:1.23;color:var(--ed-text);overflow-wrap:anywhere}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>p{grid-column:1;grid-row:3;margin:0;min-width:0;color:var(--ed-secondary);font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>.editorial-card-scene{display:block;grid-column:2;grid-row:1/span 3;align-self:end;width:100%;max-width:none;height:auto;margin:0;position:relative;inset:auto;background:none;border:0;overflow:visible;z-index:0}
+.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>.editorial-card-scene:before,.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card)>.editorial-card-scene:after{display:none}
 .studio-recruitment-group-artwork{display:block;width:100%;height:auto;max-height:190px;object-fit:contain;filter:drop-shadow(0 5px 6px #081d1726)}
+/* No substitute illustrations for cards awaiting approved artwork. */
+.recruitment-hub-page .ge-recruitment-categories a:is(.ge-ssc-card:not(.ge-ssc-art-card),.ge-study-card:not(.ge-study-art-card))>:is(h3,p){grid-column:1/-1}
+.ge-ssc-schedule{display:block;font-size:12px;margin-top:8px;color:var(--ed-secondary)}
 @media(max-width:900px){.recruitment-hub-page .ge-recruitment-categories .directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.general-official-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.general-hub-page .hub-intro h1{font-size:clamp(32px,8vw,45px)}.recruitment-hub-page .ge-recruitment-categories .directory-grid{grid-template-columns:minmax(0,1fr)}.recruitment-hub-page .ge-recruitment-categories a[data-category-studio^="recruitment-"]{min-height:205px}.studio-recruitment-group-artwork{max-height:180px}}
+@media(max-width:680px){.general-official-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.general-hub-page .hub-intro h1{font-size:clamp(32px,8vw,45px)}.recruitment-hub-page .ge-recruitment-categories .directory-grid{grid-template-columns:minmax(0,1fr)}.recruitment-hub-page .ge-recruitment-categories a:is([data-category-studio^="recruitment-"],.ge-ssc-card,.ge-study-card){min-height:205px}.studio-recruitment-group-artwork{max-height:180px}}
 @media(max-width:350px){.general-official-grid{grid-template-columns:minmax(0,1fr)}}
 @media print{.studio-recruitment-group-artwork{display:none!important}}
 
@@ -275,3 +278,11 @@ main a[data-category-studio=previous-papers]>.editorial-card-scene>img,.gate-xl-
 @media(max-width:900px){.academic-level-hub .level-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.academic-level-hub .level-grid{grid-template-columns:minmax(0,1fr)}.academic-level-hub .level-grid>a[data-category-studio^="academic-"]{min-height:210px}.academic-level-hub .studio-academic-level-artwork{max-height:180px}}
 @media print{.studio-academic-level-artwork{display:none!important}}
+
+/* The two learning pathways live on the homepage, not the universal header. */
+.site-header .header-inner{justify-content:space-between}
+.site-header .header-actions{margin-left:auto;flex-shrink:0}
+.site-header .header-actions .account-entry-link{display:inline-flex}
+@media(min-width:681px){.site-header .saved-link>span:not(.saved-count){display:inline}}
+@media(max-width:680px){.site-header .saved-link>span:not(.saved-count){display:none}}
+@media(max-width:360px){.site-header .header-inner{gap:5px;width:calc(100% - 20px)}.site-header .header-actions{gap:2px}.site-header .brand{gap:5px;font-size:24px}}

@@ -4,18 +4,19 @@ import assert from 'node:assert/strict';
 import {extraKannadaBanks} from '../data/kannada-mega-banks.mjs';
 import {makePages} from '../components/pages.mjs';
 import {kannadaRoot,legacyKannada} from '../components/shared-subjects.mjs';
-test('first mega-bank batch publishes 160 distinct nonempty reference entries',()=>{
- const expected={'difficult-words':50,'verb-roots':40,'paired-words':40,'spoken-written':30};
+test('first mega-bank batch publishes 1800 distinct nonempty reference entries',()=>{
+ const expected={'difficult-words':713,'verb-roots':536,'paired-words':256,'spoken-written':295};
  const pages=makePages(),byPath=new Map(pages.map(p=>[p.path,p]));
  const rows=extraKannadaBanks.flatMap(bank=>bank.groups.flatMap(g=>g.rows));
- assert.equal(rows.length,160);assert.equal(new Set(rows.map(r=>r[0])).size,160);
+ assert.equal(rows.length,1800);assert.equal(new Set(rows.map(r=>r[0])).size,1800);
  for(const bank of extraKannadaBanks){
   const entries=bank.groups.flatMap(g=>g.rows);
   assert.equal(entries.length,expected[bank.slug]);assert.ok(entries.every(r=>r.length===4&&r.every(x=>x.trim())));
   const page=byPath.get(kannadaRoot+'reference/'+bank.slug+'/');assert.ok(page);
   assert.equal((page.content.match(/<tr data-kg-bank-row>/g)||[]).length,expected[bank.slug]);
   assert.match(page.content,/data-kg-bank-search/);
-  assert.ok(page.content.includes('https://alar.ink/'));
+  assert.ok(!page.content.includes('<h2>ಆಕರಗಳು</h2>'));
+  assert.ok(!page.content.includes('https://alar.ink/'));
   assert.ok(byPath.get(kannadaRoot).content.includes(page.path));
  }
  for(const [lesson,slug] of [['verbs','verb-roots'],['indeclinables','paired-words'],['spelling','spoken-written'],['synonyms','difficult-words'],['comprehension','difficult-words']]){
@@ -30,17 +31,18 @@ test('all published Kannada banks have a separate, populated English column',()=
  for(const p of pages){
   const rows=[...p.content.matchAll(/<tr data-kg-bank-row>([\s\S]*?)<\/tr>/g)];
   assert.ok(rows.length,p.path);
+  assert.ok(!p.content.includes('<h2>ಆಕರಗಳು</h2>'),p.path);
   assert.match(p.content,/class="kg-english kg-bank-translation" lang="en">English (meaning|reference notes)<\/th>/);
   for(const row of rows){
    assert.match(row[1],/<td class="kg-english kg-bank-translation" lang="en" data-kg-bank-english>[^<\s][^<]*<\/td>/,p.path);
   }
   count+=rows.length;
  }
- assert.equal(count,1003);
+ assert.equal(count,4653);
 });
 
-test('batch 02 preserves 24 lesson pairs and adds 100 historical word forms',()=>{
- const expected={'tadbhava-tatsama':74,'old-kannada':50};const pages=makePages();
+test('expanded historical banks preserve 24 lesson pairs and include 293 additional forms',()=>{
+ const expected={'tadbhava-tatsama':188,'old-kannada':129};const pages=makePages();
  for(const bank of batch02Banks){const rows=bank.groups.flatMap(g=>g.rows);assert.equal(rows.length,expected[bank.slug]);assert.equal(new Set(rows.map(r=>r[0])).size,rows.length);assert.ok(rows.every(r=>r.length===5&&r.every(x=>x.trim())));const page=pages.find(p=>p.path===kannadaRoot+'reference/'+bank.slug+'/');assert.ok(page);assert.equal((page.content.match(/<tr data-kg-bank-row>/g)||[]).length,rows.length);assert.ok(pages.find(p=>p.path===legacyKannada+'tadbhava-tatsama/').content.includes(page.path));}
 });
 
