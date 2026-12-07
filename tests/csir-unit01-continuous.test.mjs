@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Batches 01–02 have six native comparison tables on the first continuous topic page',()=>{
+test('Batches 01–03 have nine native comparison tables on the first continuous topic page',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[6]);
- assert.equal(unit01TableCount,6);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[9]);
+ assert.equal(unit01TableCount,9);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -19,7 +19,7 @@ test('Batches 01–02 have six native comparison tables on the first continuous 
   assert.ok(s.tables.every(t=>t.headers.length>=2&&t.rows.every(r=>r.length===t.headers.length&&r.every(Boolean))));
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
-  assert.equal(imgs.length,6);
+  assert.equal(imgs.length,9);
   for(const [,img] of imgs)assert.equal((readFileSync(new URL('..'+img,import.meta.url),'utf8').match(/Biosins\.com/g)||[]).length,15);
   assert.equal(pages.filter(p=>p.path.startsWith(url)).length,1);
  }
