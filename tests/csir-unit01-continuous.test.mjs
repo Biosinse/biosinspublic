@@ -28,3 +28,15 @@ test('Batches 01–06 have eighteen native comparison tables on the first contin
   assert.equal(pages.filter(p=>p.path.startsWith(url)).length,1);
  }
 });
+
+
+test('Atomic structure collection excludes irrelevant nuclear-particle trivia and avoids repeated mineral lists',()=>{
+ const tables=unit01Sections[0].tables;
+ assert.ok(!tables[0].rows.some(r=>['Internal composition','Particle class','Rest mass (kg, approx.)'].includes(r[0])));
+ assert.ok(!tables[1].rows.some(r=>r[0]==='Nuclear mass defect'));
+ assert.ok(!tables[6].rows.some(r=>r[0]==='Parity under inversion about nucleus'));
+ assert.equal(tables[12].headers.length,3);
+ assert.equal(tables[12].rows.length,6);
+ assert.ok(tables[4].rows.some(r=>r[0]==='³²P'));
+ assert.ok(tables[4].rows.some(r=>r[0]==='¹⁸F'));
+});

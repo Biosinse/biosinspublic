@@ -59,14 +59,9 @@ export const atomicBatch06 = [
         "L-threonine (2S,3R) and L-allothreonine (2S,3S)"
       ],
       [
-        "Geometric isomer example",
-        "Not generally applicable to simple E/Z alkene pairs",
-        "Oleic acid and elaidic acid"
-      ],
-      [
         "Number of stereoisomers",
-        "n independent tetrahedral stereocentres give at most 2ⁿ configurations in total",
-        "Internal symmetry can reduce that count; tartaric acid has three stereoisomers, including one meso form"
+        "For n independent tetrahedral stereocentres, at most 2ⁿ configurations in total; chiral forms may occur as mirror pairs",
+        "Internal symmetry may reduce the number; tartaric acid has three stereoisomers, including a meso form"
       ],
       [
         "Meso form",
@@ -189,11 +184,6 @@ export const atomicBatch06 = [
         "Same"
       ],
       [
-        "Bond order pattern",
-        "Can differ",
-        "Unchanged for ordinary conformational motions"
-      ],
-      [
         "Origin",
         "Different bonding arrangements",
         "Different spatial arrangements through rotations about formally single bonds, including coordinated ring motions"
@@ -207,11 +197,6 @@ export const atomicBatch06 = [
         "Energy",
         "Different structures with distinct energy landscapes",
         "Alternative conformations on the same molecular energy landscape; strict conformers correspond to local minima"
-      ],
-      [
-        "Small molecule example",
-        "Ethanol and dimethyl ether",
-        "Anti and gauche conformations of n-butane"
       ],
       [
         "Butane example",

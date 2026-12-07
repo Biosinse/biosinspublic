@@ -20,18 +20,6 @@ export const unit01Batch01 = [
             "0"
           ],
           [
-            "Charge (C)",
-            "−1.602176634 × 10⁻¹⁹",
-            "+1.602176634 × 10⁻¹⁹",
-            "0"
-          ],
-          [
-            "Rest mass (kg, approx.)",
-            "9.10938 × 10⁻³¹",
-            "1.67262 × 10⁻²⁷",
-            "1.67493 × 10⁻²⁷"
-          ],
-          [
             "Rest mass (u, approx.)",
             "0.000548580",
             "1.007276",
@@ -48,24 +36,6 @@ export const unit01Batch01 = [
             "Electronic cloud",
             "Nucleus",
             "Nucleus"
-          ],
-          [
-            "Particle class",
-            "Lepton",
-            "Baryon",
-            "Baryon"
-          ],
-          [
-            "Internal composition",
-            "Elementary (known)",
-            "Two up + one down valence quarks",
-            "One up + two down valence quarks"
-          ],
-          [
-            "Spin quantum number",
-            "½",
-            "½",
-            "½"
           ],
           [
             "Changing its count",
@@ -143,12 +113,6 @@ export const unit01Batch01 = [
             "1 u = m(neutral ¹²C)/12",
             "≈1.660539 × 10⁻²⁷ kg",
             "Neutral ¹²C has mass exactly 12 u"
-          ],
-          [
-            "Nuclear mass defect",
-            "Σ free nucleon masses − nuclear mass",
-            "Mass; binding energy = Δmc²",
-            "Use nuclear masses, not uncorrected atomic masses"
           ]
         ]
       },
@@ -180,18 +144,6 @@ export const unit01Batch01 = [
             "Same"
           ],
           [
-            "Proton count",
-            "Same",
-            "Different",
-            "Different"
-          ],
-          [
-            "Element identity",
-            "Same",
-            "Different",
-            "Different"
-          ],
-          [
             "Example pair",
             "¹²C and ¹³C",
             "¹⁴C and ¹⁴N",
@@ -214,12 +166,6 @@ export const unit01Batch01 = [
             "6, 7",
             "8, 7",
             "7, 7"
-          ],
-          [
-            "Neutral electron counts",
-            "6, 6",
-            "6, 7",
-            "6, 7"
           ],
           [
             "Chemical behaviour",

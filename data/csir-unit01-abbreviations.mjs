@@ -8,14 +8,6 @@ export const atomicAbbreviations = {
     [
       "fᵢ",
       "isotopic abundance fraction"
-    ],
-    [
-      "Δm",
-      "mass defect"
-    ],
-    [
-      "c",
-      "speed of light in vacuum"
     ]
   ],
   "3": [

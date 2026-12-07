@@ -60,46 +60,11 @@ export const atomicBatch04 = [
         "PF₅"
       ],
       [
-        "AX₄E",
-        "Trigonal bipyramidal",
-        "Seesaw",
-        "Distorted from ideal angles",
-        "SF₄"
-      ],
-      [
-        "AX₃E₂",
-        "Trigonal bipyramidal",
-        "T-shaped",
-        "Approximately 90°, 180°",
-        "ClF₃"
-      ],
-      [
-        "AX₂E₃",
-        "Trigonal bipyramidal",
-        "Linear",
-        "180°",
-        "XeF₂"
-      ],
-      [
         "AX₆",
         "Octahedral",
         "Octahedral",
         "90°, 180° (ideal)",
         "SF₆"
-      ],
-      [
-        "AX₅E",
-        "Octahedral",
-        "Square pyramidal",
-        "Approximately 90°, 180°",
-        "BrF₅"
-      ],
-      [
-        "AX₄E₂",
-        "Octahedral",
-        "Square planar",
-        "90°, 180° (ideal)",
-        "XeF₄"
       ]
     ]
   },
