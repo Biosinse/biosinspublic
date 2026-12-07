@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Batches 01–09 have 27 native comparison tables on two continuous topic pages',()=>{
+test('Batches 01–10 have 30 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,9]);
- assert.equal(unit01TableCount,27);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,12]);
+ assert.equal(unit01TableCount,30);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -20,7 +20,7 @@ test('Batches 01–09 have 27 native comparison tables on two continuous topic p
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
   assert.equal(imgs.length,s.tables.length);
-  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?3:9);
+  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?5:9);
   assert.doesNotMatch(html,/ATP<\/strong> — adenosine triphosphate/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/CIP<\/strong> — Cahn–Ingold–Prelog/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
@@ -47,4 +47,12 @@ test('Hydrogen bond tables distinguish conventional acceptors and intrachain/int
  assert.equal(s.tables[7].rows.find(r=>r[0]==='Backbone amide N–H')[2],'No');
  assert.match(s.tables[7].rows.find(r=>r[0]==='Histidine imidazole')[3],/protonated imidazolium/);
  assert.match(s.tables[8].rows.find(r=>r[0]==='Protein β sheet')[2],/separate polypeptides/);
+});
+
+
+test('Electrostatic comparison separates screening of repulsion and attraction',()=>{
+ const rows=unit01Sections[1].tables[11].rows;
+ assert.match(rows.find(r=>r[0]==='Ionic strength')[2],/30 mM/);
+ assert.match(rows.find(r=>r[0]==='Salt and DNA duplexes')[2],/raises duplex melting temperature/);
+ assert.match(rows.find(r=>r[0]==='Salt and protein–DNA binding')[2],/weakens association/);
 });
