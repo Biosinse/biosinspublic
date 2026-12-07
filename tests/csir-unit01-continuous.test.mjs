@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–039 have 39 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–040 have 40 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,21]);
- assert.equal(unit01TableCount,39);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,22]);
+ assert.equal(unit01TableCount,40);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -20,7 +20,7 @@ test('Tables 001–039 have 39 native comparison tables on two continuous topic 
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
   assert.equal(imgs.length,s.tables.length);
-  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?7:9);
+  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?8:9);
   assert.doesNotMatch(html,/ATP<\/strong> — adenosine triphosphate/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/CIP<\/strong> — Cahn–Ingold–Prelog/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
@@ -132,4 +132,13 @@ test('Ionic screening and dielectric polarization retain distinct mechanisms and
  assert.match(table.rows.find(r=>r[0]==='Requirement')[2],/Does not require dissolved ions/);
  assert.match(table.rows.find(r=>r[0]==='Quantitative example')[1],/3\.04 to 1\.52 nm/);
  assert.match(table.rows.find(r=>r[0]==='Characteristic length')[2],/does not by itself introduce a Debye screening length/);
+});
+
+test('Steric repulsion comparison distinguishes pair-potential terms and biological specificity',()=>{
+ const table=unit01Sections[1].tables[21];
+ assert.equal(table.title,'Steric repulsion vs attractive molecular interactions');
+ assert.match(table.rows.find(r=>r[0]==='Illustrative pair potential')[1],/empirical modelling choice/);
+ assert.match(table.rows.find(r=>r[0]==='Equilibrium separation')[2],/2¹ᐟ⁶σ/);
+ assert.match(table.rows.find(r=>r[0]==='Protein backbone conformation')[1],/Ramachandran plot/);
+ assert.match(table.rows.find(r=>r[0]==='Essential distinction')[1],/not necessarily the most stable/);
 });
