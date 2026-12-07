@@ -4,6 +4,7 @@ import {unit04Sections,unit04Previews,unit04Detailed} from '../data/csir-unit04-
 import {unit03Sections,unit03Detailed} from '../data/csir-unit03-detailed.mjs';
 import {revisionTables} from '../data/csir-revision-tables.mjs';
 import {escape} from './ui.mjs';
+import {revisionWorkspace} from './csir-revision-workspace.mjs';
 import {revisionNavigation,revisionTable} from './revision-reader-ui.mjs';
 import {unit02Overview,addUnit02Pages,countDetailedUnit02Tables} from './csir-unit02-revision.mjs';
 
@@ -19,7 +20,19 @@ function renderTable(title,rows){return revisionTable(title,['Concept','Core fac
 export function addHighYieldPages({add,card,grid,p,pc,unitSymbol}){
  if(p.units.length!==revisionTables.length)throw Error('Revision units do not match directory');
  const root=tableLibraryRoot,crumbs=[...pc,['Quick Revision',pc.at(-1)[1]+'quick-revision/'],['High-Yield Tables',root]];
- const addPage=(url,title,desc,trail,body)=>add(url,title,desc,trail,body,true);
+ const records=[];
+ const addPage=(url,title,desc,trail,body)=>{
+  const match=url.slice(root.length).match(/^unit-(\d+)\/(section-[^/]+)\/(subsection-[^/]+)\/(?:table-\d+\/)?$/);
+  if(match&&body.includes('class="hy-table-panel"')){
+   const [,unit,section,topic]=match;
+   const base=url.split('/').slice(0,-1);
+   const sectionLabel=trail.find(item=>item[1]===root+'unit-'+unit+'/'+section+'/')?.[0]||section;
+   const topicLabel=trail.find(item=>item[1]===root+'unit-'+unit+'/'+section+'/'+topic+'/')?.[0]||title;
+   records.push({unit,section,sectionLabel,topic:section+'/'+topic,topicLabel,url,title,body});
+   body='<div data-revision-source>'+body+'</div>';
+  }
+  return add(url,title,desc,trail,body,true);
+ };
  addPage(root,'High-Yield Tables','Select a unit, section and subsection to revise.',[...crumbs.slice(0,-1),['High-Yield Tables']],note+grid(p.units.map((u,i)=>card(tableUnitUrl(i),u,'Unit '+pad(i+1),i===1?countDetailedUnit02Tables()+' detailed tables · official A–E structure':i===2?detailedCount(unit03Detailed)+' detailed tables · official A–D structure':i===3?Object.keys(unit04Previews).length+' study pages · '+detailedCount(unit04Detailed)+' detailed tables':i===8?Object.keys(unit09Previews).length+' study pages · '+detailedCount(unit09Detailed)+' detailed tables':tableCount(revisionTables[i])+' starter tables · '+revisionTables[i].length+' sections',unitSymbol(u,p)))));
  revisionTables.forEach((sections,i)=>{
  const u=p.units[i],unit=tableUnitUrl(i),uc=[...crumbs,['Unit '+pad(i+1),unit]];
@@ -27,7 +40,7 @@ export function addHighYieldPages({add,card,grid,p,pc,unitSymbol}){
  const unit03=i===2?detailedUnit({root:unit,uc,addPage,card,grid,code:'03',title:'Fundamental processes',outline:unit03Sections,content:unit03Detailed,syllabusPage:4}):'';
  const unit04=i===3?detailedUnit({root:unit,uc,addPage,card,grid,code:'04',title:'Cell communication and cell signaling',outline:unit04Sections,content:unit04Detailed,syllabusPage:5,previews:unit04Previews}):'';
  const unit09=i===8?detailedUnit({root:unit,uc,addPage,card,grid,code:'09',title:'Evolution and diversity of life forms',outline:unit09Sections,content:unit09Detailed,syllabusPage:10,previews:unit09Previews}):'';
- addPage(unit,'Unit '+pad(i+1)+' · '+u,'Choose a revision section.',[...crumbs,['Unit '+pad(i+1)]],i===1?unit02Overview({root:unit,card,grid})+'<h2 class="directory-heading">Earlier starter material</h2><p>Preliminary comparisons retained until the detailed illustrated sections replace them.</p>'+starter:i===2?unit03+'<h2 class="directory-heading">Starter material</h2>'+starter:i===3?unit04+'<h2 class="directory-heading">Earlier starter material</h2>'+starter:i===8?unit09+'<h2 class="directory-heading">Earlier starter material</h2>'+starter:starter);
+ const unitPage=addPage(unit,'Unit '+pad(i+1)+' · '+u,'Choose a revision section.',[...crumbs,['Unit '+pad(i+1)]],i===1?unit02Overview({root:unit,card,grid})+'<h2 class="directory-heading">Earlier starter material</h2><p>Preliminary comparisons retained until the detailed illustrated sections replace them.</p>'+starter:i===2?unit03+'<h2 class="directory-heading">Starter material</h2>'+starter:i===3?unit04+'<h2 class="directory-heading">Earlier starter material</h2>'+starter:i===8?unit09+'<h2 class="directory-heading">Earlier starter material</h2>'+starter:starter);
  if(i===1)addUnit02Pages({root:unit,uc,addPage,card,grid});
  sections.forEach(([title,topics],j)=>{
  const section=sectionUrl(i,j),sc=[...uc,[title,section]];
@@ -37,5 +50,17 @@ export function addHighYieldPages({add,card,grid,p,pc,unitSymbol}){
  addPage(topicUrl(i,j,k),name,'Unit '+pad(i+1)+' · '+title+' · Quick revision for Parts B and C.',[...sc,[name]],revisionNavigation({...navigation,top:true})+renderTable(name,rows)+'<p class="hy-reference"><strong>Further reading:</strong> '+escape(references[i])+'.</p>'+revisionNavigation(navigation));
  });
  });
+ const entries=records.filter(e=>e.unit===pad(i+1)).sort((a,b)=>Number(/^section-\d/.test(a.section))-Number(/^section-\d/.test(b.section)));
+ const workspace=revisionWorkspace({units:p.units,unitIndex:i,root,entries});
+ if(workspace){
+  const boundary=unitPage.content.indexOf('</header>')+9;
+  if(boundary<9)throw Error('Missing unit introduction');
+  const directory=unitPage.content.slice(boundary,-6);
+  unitPage.content=unitPage.content.slice(0,boundary).replace('Choose a revision section.','Start revising immediately or select any topic.')+workspace+'<details class="revision-workspace-legacy"><summary>Full syllabus outline and original table directory</summary>'+directory+'</details></div>';
+  unitPage.description='Start revising immediately or select any topic.';
+  unitPage.bodyClass+=' revision-workspace-page';
+  unitPage.styles.push('/css/revision-workspace.css');
+  unitPage.scripts.push('/js/revision-workspace.js');
+ }
  });
 }

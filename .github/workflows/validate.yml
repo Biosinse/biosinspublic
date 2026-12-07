@@ -21,6 +21,8 @@ jobs:
           if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
             isolated=true
             header_only=true
+            workspace_only=true
+            workspace_changed=false
             header_changed=false
             photos_only=true
             photos_changed=false
@@ -30,6 +32,11 @@ jobs:
             view_changed=false
             page_changed=false
             while IFS= read -r file; do
+              case "$file" in
+                components/csir-revision-workspace.mjs|components/csir-revision-tables.mjs|css/revision-workspace.css|js/revision-workspace.js|js/revision-reader-v2.js|tests/csir-revision-workspace.test.mjs|tests/revision-workspace-browser.py|tests/revision-reader-browser.py) workspace_changed=true ;;
+                .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
+                *) workspace_only=false ;;
+              esac
               case "$file" in
                 components/ui.mjs|css/editorial-design.css|tests/sitewide-design.test.mjs|tests/minimal-header-browser.py) header_changed=true ;;
                 .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
@@ -66,13 +73,15 @@ jobs:
               scope=editorial-photos
             elif [ "$header_only" = true ] && [ "$header_changed" = true ]; then
               scope=header
+            elif [ "$workspace_only" = true ] && [ "$workspace_changed" = true ]; then
+              scope=revision-workspace
             fi
           fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - if: steps.scope.outputs.scope == 'full'
+      - if: steps.scope.outputs.scope == 'full' || steps.scope.outputs.scope == 'revision-workspace'
         run: npm run build
         env:
           BIOSINS_SITE_ORIGIN: https://www.biosins.com
@@ -92,3 +101,6 @@ jobs:
       - name: Verify shared header and exam selection
         if: steps.scope.outputs.scope == 'header'
         run: node --test tests/sitewide-design.test.mjs tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs
+      - name: Verify CSIR revision workspace and original content
+        if: steps.scope.outputs.scope == 'revision-workspace'
+        run: node --test tests/csir-revision-workspace.test.mjs tests/csir-revision-tables.test.mjs tests/quick-revision-hub.test.mjs

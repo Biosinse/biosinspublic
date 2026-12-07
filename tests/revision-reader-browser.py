@@ -82,6 +82,7 @@ def run(browser, width, height):
     no_overflow(page)
     unit03 = ROOT + "unit-03/"
     page.goto(ORIGIN + unit03)
+    page.locator(".revision-workspace-legacy > summary").click()
     page.locator('a[href="'+unit03+'section-a/"]').first.click()
     page.get_by_role("link", name="Open tables").first.click()
     table03 = unit03+"section-a/subsection-a1/table-01/"
@@ -319,6 +320,7 @@ def run(browser, width, height):
     no_overflow(page)
     unit04=ROOT+"unit-04/"
     page.goto(ORIGIN+unit04)
+    page.locator(".revision-workspace-legacy > summary").click()
     page.locator('a[href="'+unit04+'section-a/"]').first.click()
     page.locator('a[href="'+unit04+'section-a/subsection-a1/"]').first.click()
     expect(page.get_by_role("heading",name="Study focus")).to_be_visible()
@@ -806,6 +808,7 @@ def run(browser, width, height):
     no_overflow(page)
     unit09=unit04.replace("unit-04/","unit-09/")
     page.goto(ORIGIN+unit09)
+    page.locator(".revision-workspace-legacy > summary").click()
     no_overflow(page)
     for letter in "abcdefg":
         section09=unit09+"section-"+letter+"/"
@@ -834,6 +837,7 @@ def run(browser, width, height):
                 preview.close()
         no_overflow(page)
         page.goto(ORIGIN+unit09)
+        page.locator(".revision-workspace-legacy > summary").click()
     page.goto(ORIGIN+STARTER)
     expect(page.locator(".hy-view-controls")).to_be_visible()
     no_overflow(page)
