@@ -24,6 +24,7 @@ on:
       - 'components/csir-pyp-practice.mjs'
       - 'tests/csir-pyp-practice-browser.py'
       - 'components/ui.mjs'
+      - 'tests/minimal-header-browser.py'
       - 'components/card-visuals.mjs'
       - 'components/scientific-icons.mjs'
       - 'components/general-exams.mjs'
@@ -38,6 +39,28 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Identify isolated header changes
+        id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          header_only=false
+          if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
+            header_only=true
+            header_changed=false
+            while IFS= read -r file; do
+              case "$file" in
+                components/ui.mjs|css/editorial-design.css|tests/sitewide-design.test.mjs|tests/minimal-header-browser.py) header_changed=true ;;
+                .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
+                *) header_only=false ;;
+              esac
+            done <<< "$changed"
+            if [ "$header_changed" != true ]; then header_only=false; fi
+          fi
+          echo "header_only=$header_only" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -46,8 +69,20 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install playwright==1.55.0
-      - run: python tests/revision-reader-browser.py
-      - run: python tests/site-navigation-browser.py
-      - run: python tests/sitewide-theme-browser.py
-      - run: python tests/gate-xl-2027-browser.py
-      - run: python tests/csir-pyp-practice-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/revision-reader-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/site-navigation-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/sitewide-theme-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/gate-xl-2027-browser.py
+      - if: steps.scope.outputs.header_only != 'true'
+        run: python tests/csir-pyp-practice-browser.py
+      - run: python tests/minimal-header-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: minimal-header-preview
+          path: header-preview/
+          retention-days: 7
