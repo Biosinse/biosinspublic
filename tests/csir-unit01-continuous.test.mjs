@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Batch 01 has 65 native comparison tables on three continuous topic pages',()=>{
+test('Batch 01 has three native comparison tables on the first continuous topic page',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,24,23]);
- assert.equal(unit01TableCount,65);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[3]);
+ assert.equal(unit01TableCount,3);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
