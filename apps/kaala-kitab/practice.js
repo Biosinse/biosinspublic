@@ -1,7 +1,7 @@
 "use strict";
 
 let BANK=null; try{BANK=JSON.parse(document.getElementById('embedded-bank').textContent);}catch(e){BANK={version:1,leaves:[]};}
-let state={bank:BANK, selected:new Set(['A1']), perLeaf:{}, initialLetters:[], mode:'drills', order:'shuffled', countMode:'preset-50', count:50, studiedOnly:false, current:null, resultsFilter:'all', resultsSub:null, sortKey:'leaf', sortDir:1};
+let state={bank:BANK, selected:new Set(['A1']), perLeaf:{}, initialLetters:[], mode:'drills', order:'shuffled', countMode:'preset-50', count:50, studiedOnly:false, timingMode:'strict', current:null, resultsFilter:'all', resultsSub:null, sortKey:'leaf', sortDir:1};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function norm(s){return String(s==null?'':s).normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ');}
 function fmtDur(sec){sec=Math.max(0,Math.round(sec)); const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60; if(h>0) return h+' h '+String(m).padStart(2,'0')+' min '+String(s).padStart(2,'0')+' sec'; return m+' min '+String(s).padStart(2,'0')+' sec';}
@@ -211,9 +211,9 @@ function buildQuestions(){
   let requested;
   if(state.countMode==='all') requested=total;
   else requested=Number(state.count)||0;
-  if(total===0) return {questions:[], total, requested:0, warnings:[...warnings,'No eligible questions for '+state.mode+'.'], allocation:[]};
+  if(total===0) return {questions:[], total, requested:0, warnings:[...warnings,'No questions available for '+state.mode+'.'], allocation:[]};
   if(!Number.isInteger(requested)||requested<=0) return {questions:[], total, requested, warnings:[...warnings,'Choose a question count.'], allocation:[]};
-  if(requested>total) return {questions:[], total, requested, warnings:[...warnings,'Only '+total+' eligible question(s) in this scope. Use \u201CUse all eligible\u201D or reduce the count.'], allocation:[]};
+  if(requested>total) return {questions:[], total, requested, warnings:[...warnings,'Only '+total+' question(s) available in this scope. Use \u201CUse all\u201D or reduce the count.'], allocation:[]};
   const {alloc}=allocationFor(requested, groups);
   const seed=(Date.now()%2147483647)+Math.floor(Math.random()*100000);
   const rand=mulberry(seed);
@@ -374,7 +374,7 @@ function visibleLeaves() {
 }
 function renderBuilder() {
   const view=document.getElementById('view-builder');
-  view.innerHTML=`<div class="builder-intro"><div class="builder-copy"><span class="eyebrow">SSC ENGLISH · PRACTICE STUDIO</span><h2>Create a mock test</h2><p>Choose what you have studied. Build a test around your own pace and goals.</p><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div><div class="builder-art">${studioArt.book}</div></div>
+  view.innerHTML=`<div class="builder-intro"><div class="builder-copy"><h2>Master Your Vocabulary</h2><div class="builder-scoring"><span><strong>20s</strong> per question</span><span><strong>+2</strong> correct</span><span><strong>−0.5</strong> incorrect</span></div></div><div class="builder-art">${studioArt.book}</div></div>
     <div class="builder-layout"><section class="topic-panel"><div class="panel-heading"><h3><span class="step-index">01</span> Study topics</h3>
     <button class="text-action" type="button" id="clearSelBtn">Clear selection</button></div>
     <label class="search-field"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
@@ -461,7 +461,7 @@ function updateLeafCount(leaf) {
   const cfg=perLeafCfg(leaf.id);
   const total=filteredPool(leaf,state.mode).length;
   const range=cfg.from!=null||cfg.to!=null?' · '+(cfg.from??1)+'–'+(cfg.to??metadata(leaf).max):'';
-  node.textContent=total.toLocaleString('en-IN')+' eligible entries'+range;
+  node.textContent=total.toLocaleString('en-IN')+' questions'+range;
 }
 function renderConfig() {
   const el=document.getElementById('configCard');
@@ -475,7 +475,7 @@ function renderConfig() {
       '</div></section>' : '')+
     group('countMode','Questions',[...[10,20,25,50,100,200].map(n=>['preset-'+n,n]),['all','All'],['custom','Custom']],state.countMode)+
     (state.countMode==='custom'?'<label class="custom-field">Number of questions<input id="customCount" type="number" inputmode="numeric" min="1" step="1" value="'+esc(state.count||'')+'"></label>':'')+
-    group('order','Question order',[['source','Source order'],['shuffled','Random order']],state.order)+
+    group('order','Question order',[['source','Alphabetical order'],['shuffled','Random order']],state.order)+
     (state.mode==='drills'?'<details class="advanced"><summary>Answer options</summary><label><input type="checkbox" id="studiedOnly" '+(state.studiedOnly?'checked':'')+'>Use only words from my selected range</label><p class="small muted">Narrow ranges can use typed recall.</p></details>':'');
   function selectLetter(letter) {
     toggleBookLetter(letter);
@@ -512,7 +512,7 @@ function renderSummary(){
   const mixed=valid && groups.length>1?allocationFor(count,groups).alloc:[];
   const single=state.selected.size===1?leafById([...state.selected][0]):null;
   const replay=state.mode==='original' && single && perLeafCfg(single.id).set!=='ALL' && total>0;
-  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No eligible questions in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
+  const issue=!selected.length?'Select a topic to start.':!total?(letter?'No entries match '+letter+' in your selected topics and range.':'No questions available in this range.'):!valid?'Choose a whole number between 1 and '+total+'.':'';
   el.innerHTML=`<h3><span class="step-index">03</span> Your mock</h3><p class="summary-topics">${esc(selected.join(', ')||'No topics selected')}${letter?' · '+esc(letter):''}</p>
     <dl class="summary-metrics"><div><dt>Available</dt><dd>${total.toLocaleString('en-IN')}</dd></div>
     <div><dt>Questions</dt><dd>${valid?count:'—'}</dd></div><div><dt>Duration</dt><dd>${valid?fmtClock(count*20):'—'}</dd></div></dl>
@@ -520,9 +520,10 @@ function renderSummary(){
     ${dups?'<p class="small muted">'+dups+' duplicate questions excluded.</p>':''}
     ${issue?'<p role="status" class="scope-warning">'+esc(issue)+'</p>':''}
     <button class="btn start" id="startBtn" type="button" ${valid?'':'disabled'}>Start test</button>
-    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' eligible questions</button>':''}
+    ${!valid&&total?'<button class="text-action" type="button" id="useAllBtn">Use all '+total+' questions</button>':''}
     ${replay?'<button class="btn secondary" id="replayBtn" type="button">Replay this set in printed order</button>':''}
-    <p class="small muted">20 seconds per question. The timer continues while you are away.</p>`;
+    <label class="kk-timing">Test timing<select id="timingMode"><option value="strict"${state.timingMode==='strict'?' selected':''}>Strict exam · timer continues</option><option value="flexible"${state.timingMode==='flexible'?' selected':''}>Flexible learning · pause timer</option></select></label><p class="small muted">20 seconds per question. Flexible mode freezes the timer when you pause.</p>`;
+  el.querySelector('#timingMode').onchange=e=>{state.timingMode=e.target.value;};
   el.querySelector('#startBtn').onclick=()=>startTest(false);
   const all=el.querySelector('#useAllBtn');if(all)all.onclick=()=>{state.countMode='all';renderConfig();renderSummary();};
   const replayBtn=el.querySelector('#replayBtn');if(replayBtn)replayBtn.onclick=()=>startTest(true);
@@ -556,7 +557,7 @@ async function startTest(isReplay){
   if(built.questions.length!==built.requested){alert('The requested question count could not be generated. Adjust the range or count.');return;}
   if(!await allowNewAttempt())return;
   const now=new Date(); const durationSec=built.questions.length*20;
-  const att={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:state.mode, order:isReplay?'source':state.order, studiedOnly:state.studiedOnly, scope:{initialLetters:state.mode==='drills'?[...state.initialLetters]:[],initialLetter:state.mode==='drills'&&state.initialLetters.length===1?state.initialLetters[0]:'',leafIds:[...state.selected], perLeaf:JSON.parse(JSON.stringify(state.perLeaf)), requested:built.requested, capacity:built.total, allocation:built.allocation.map(a=>({leafId:a.leaf.id, count:a.count, take:a.take}))}, seed:built.seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:built.questions, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:null };
+  const att={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', timingMode:state.timingMode,pausedRemaining:null, mode:state.mode, order:isReplay?'source':state.order, studiedOnly:state.studiedOnly, scope:{initialLetters:state.mode==='drills'?[...state.initialLetters]:[],initialLetter:state.mode==='drills'&&state.initialLetters.length===1?state.initialLetters[0]:'',leafIds:[...state.selected], perLeaf:JSON.parse(JSON.stringify(state.perLeaf)), requested:built.requested, capacity:built.total, allocation:built.allocation.map(a=>({leafId:a.leaf.id, count:a.count, take:a.take}))}, seed:built.seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:built.questions, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:null };
   for(const q of built.questions) att.answers[q.qid]={selected:null, text:'', marked:false, activeMs:0, visited:false};
   await beginAttempt(att);
   }finally{attemptAction=false;}
@@ -564,12 +565,15 @@ async function startTest(isReplay){
 
 // ---------- Exam ----------
 let examTimer=null, activeStart=null, recallState={};
+function freezeAttempt(att){if(att?.status==='in-progress'&&att.timingMode==='flexible'&&att.pausedRemaining==null)att.pausedRemaining=Math.max(0,Date.parse(att.deadline)-Date.now());}
+function thawAttempt(att){if(att?.timingMode==='flexible'&&Number.isFinite(att.pausedRemaining)){const remaining=Math.max(0,Math.min(att.durationSec*1000,att.pausedRemaining));att.deadline=new Date(Date.now()+remaining).toISOString();att.startedAt=new Date(Date.parse(att.deadline)-att.durationSec*1000).toISOString();att.pausedRemaining=null;}}
 function stopTimer(){ if(examTimer) clearInterval(examTimer); examTimer=null; }
 function pauseActive(){ if(activeStart!=null && state.current){ const q=state.current.questions[state.current.currentIndex]; if(q){ const a=state.current.answers[q.qid]; a.activeMs+=Math.max(0,Math.min(Date.now(),Date.parse(state.current.deadline))-activeStart); } activeStart=null; } }
 function resumeActive(){ if(document.visibilityState==='visible' && state.current?.status==='in-progress' && location.hash==='#/exam' && activeStart==null) activeStart=Date.now(); }
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden'){pauseActive(); if(state.current?.status==='in-progress')saveInProgress(state.current);} else resumeActive(); });
-window.addEventListener('pagehide',()=>{pauseActive();if(state.current?.status==='in-progress')saveInProgress(state.current);});
-function timeLeftSec(att){ return Math.max(0, Math.ceil((new Date(att.deadline).getTime()-Date.now())/1000)); }
+window.addEventListener('pagehide',()=>{pauseActive();if(state.current?.status==='in-progress'){freezeAttempt(state.current);saveInProgress(state.current);}});
+window.addEventListener('pageshow',e=>{if(e.persisted&&location.hash==='#/exam'&&state.current?.status==='in-progress'){thawAttempt(state.current);resumeActive();saveInProgress(state.current);}});
+function timeLeftSec(att){ return Math.max(0, Math.ceil((att.timingMode==='flexible'&&Number.isFinite(att.pausedRemaining)?att.pausedRemaining:Date.parse(att.deadline)-Date.now())/1000)); }
 function updateTimerAppearance(att){
   const left=timeLeftSec(att),t=document.getElementById('timerEl'),clock=t?.closest('.exam-clock');
   if(t)t.textContent=fmtClock(left);
@@ -582,16 +586,16 @@ function updateTimerAppearance(att){
 async function renderExam(){
   const el=document.getElementById('view-exam');
   if(state.current?.status!=='in-progress'){ const prog=await loadInProgress(); if(location.hash!=='#/exam')return; if(prog?.status==='in-progress'){state.current=prog;recallState={};} else {state.current=null;location.hash='#/builder';return;} }
-  const att=state.current;
+  const att=state.current;thawAttempt(att);
   if(new Date(att.deadline).getTime()<=Date.now() && att.status==='in-progress'){ await submitAttempt(); return; }
   stopTimer();
-  el.innerHTML='<div class="exam-header"><div><div class="exam-eyebrow">SSC ENGLISH</div><h2 style="margin:0">Mock test</h2><div class="exam-count">'+att.questions.length+' questions</div></div><div class="exam-clock"><span class="small muted clock-label">'+studioIcon('clock')+' Time remaining</span><div class="timer" id="timerEl">'+fmtClock(timeLeftSec(att))+'</div><div class="muted small" id="progressEl"></div><progress id="answerProgress" value="0" max="'+att.questions.length+'" aria-label="Answered questions"></progress></div></div><div class="examgrid"><div><div class="card" id="qCard"></div><div class="exam-actions"><button class="btn secondary" id="prevBtn" type="button">'+studioIcon('left')+'<span>Previous</span></button><button class="btn" id="nextBtn" type="button">'+studioIcon('right')+'<span>Next</span></button><button class="btn secondary" id="clearBtn" type="button">'+studioIcon('clear')+'<span>Clear response</span></button><button class="btn secondary" id="markBtn" type="button">'+studioIcon('mark')+'<span>Mark for review</span></button><button class="btn" id="finishBtn" type="button">'+studioIcon('submit')+'<span>Submit test</span></button></div></div><div class="card palette-card"><h3 style="margin-top:0">Question palette</h3><div class="status-key"><span><i class="key-icon answered">✓</i>Answered</span><span><i class="key-icon skipped">○</i>Visited</span><span><i class="key-icon unseen">·</i>Not visited</span><span><i class="key-icon marked">⚑</i>Marked</span><span><i class="key-icon">✓ ⚑</i>Answered and marked</span></div><div class="palette" id="paletteEl"></div><button class="btn secondary small" id="saveExitBtn" type="button">'+studioIcon('save')+'<span>Save &amp; exit</span></button></div></div><dialog id="finishModal" aria-labelledby="finish-heading"><h3 id="finish-heading">Submit this test?</h3><div id="finishSummary"></div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn" id="confirmFinish" type="button">Submit</button><button class="btn secondary" id="cancelFinish" type="button">Keep answering</button></div></dialog>';
+  el.innerHTML='<div class="exam-header"><div><div class="exam-eyebrow">SSC ENGLISH</div><h2 style="margin:0">Mock test</h2><div class="exam-count">'+att.questions.length+' questions</div></div><div class="exam-clock"><span class="small muted clock-label">'+studioIcon('clock')+' Time remaining</span><div class="timer" id="timerEl">'+fmtClock(timeLeftSec(att))+'</div><div class="muted small" id="progressEl"></div><progress id="answerProgress" value="0" max="'+att.questions.length+'" aria-label="Answered questions"></progress></div></div><div class="examgrid"><div><div class="card" id="qCard"></div><div class="exam-actions"><button class="btn secondary" id="prevBtn" type="button">'+studioIcon('left')+'<span>Previous</span></button><button class="btn" id="nextBtn" type="button">'+studioIcon('right')+'<span>Next</span></button><button class="btn secondary" id="clearBtn" type="button">'+studioIcon('clear')+'<span>Clear response</span></button><button class="btn secondary" id="markBtn" type="button">'+studioIcon('mark')+'<span>Mark for review</span></button><button class="btn" id="finishBtn" type="button">'+studioIcon('submit')+'<span>Submit test</span></button></div></div><div class="card palette-card"><h3 style="margin-top:0">Question palette</h3><div class="status-key"><span><i class="key-icon answered">✓</i>Answered</span><span><i class="key-icon skipped">○</i>Visited</span><span><i class="key-icon unseen">·</i>Not visited</span><span><i class="key-icon marked">⚑</i>Marked</span><span><i class="key-icon">✓ ⚑</i>Answered and marked</span></div><div class="palette" id="paletteEl"></div><button class="btn secondary small" id="saveExitBtn" type="button">'+studioIcon('save')+'<span>Pause &amp; save</span></button></div></div><dialog id="finishModal" aria-labelledby="finish-heading"><h3 id="finish-heading">Submit this test?</h3><div id="finishSummary"></div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn" id="confirmFinish" type="button">Submit</button><button class="btn secondary" id="cancelFinish" type="button">Keep answering</button></div></dialog>';
   document.getElementById('prevBtn').addEventListener('click',()=>{ goTo(state.current.currentIndex-1); });
   document.getElementById('nextBtn').addEventListener('click',()=>{ goTo(state.current.currentIndex+1); });
   document.getElementById('clearBtn').addEventListener('click',()=>{ clearCurrent(); });
   document.getElementById('markBtn').addEventListener('click',()=>{ toggleMark(); });
   document.getElementById('finishBtn').addEventListener('click',()=>{ showFinishModal(); });
-  document.getElementById('saveExitBtn').addEventListener('click',()=>{ if(attemptAction)return;pauseActive();stopTimer();location.hash='#/builder'; });
+  document.getElementById('saveExitBtn').addEventListener('click',()=>{ if(attemptAction)return;pauseActive();freezeAttempt(state.current);stopTimer();location.hash='#/builder'; });
   document.getElementById('cancelFinish').addEventListener('click',()=>{ document.getElementById('finishModal').close(); });
   document.getElementById('confirmFinish').addEventListener('click',async()=>{ document.getElementById('finishModal').close(); await submitAttempt(); });
   updateTimerAppearance(att);
@@ -699,7 +703,7 @@ async function submitAttempt(){
   pauseActive(); stopTimer(); att.submittedAt=new Date(Math.min(Date.now(),Date.parse(att.deadline))).toISOString(); att.status='submitted';
   // prevent duplicate: check existing
   const existing=await loadAttempts(); if(existing.some(x=>x.id===att.id && x.status==='submitted')){ await saveInProgress(null);state.current=null;location.hash='#/results/'+att.id; return; }
-  await saveAttempt(att); await saveInProgress(null); const id=att.id; state.current=null; location.hash='#/results/'+id;
+  await saveAttempt(att);try{const {recordLearning}=await import('/js/learning-history.mjs');const score=scoreAttempt(att);recordLearning(localStorage,{id:'english:'+att.id,path:'/exams/english-practice/',title:'English vocabulary · Mock test',date:Date.parse(att.submittedAt),resultHash:'#/results/'+att.id,...score,rows:att.questions.map(q=>({topic:q.leafTitle,outcome:outcomeFor(att,q)}))});}catch{} await saveInProgress(null); const id=att.id; state.current=null; location.hash='#/results/'+id;
   }finally{attemptAction=false;}
 }
 // ---------- Results ----------
@@ -837,7 +841,7 @@ async function retryAttempt(att, kind, selection){
   const seed=(Date.now()%2147483647)+7; const rand=mulberry(seed);
   const newQs=qs.map((q,i)=>{ const nq=JSON.parse(JSON.stringify(q)); nq.qid='q'+(i+1); if(nq.type==='mcq' && att.mode==='drills'){ nq.options=shuffleArr(nq.options, rand); nq.correctIndex=nq.options.findIndex(o=>norm(o)===norm(nq.answerText)); } return nq; });
   const now=new Date(); const durationSec=newQs.length*20;
-  const natt={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', mode:att.mode, order:att.order, studiedOnly:att.studiedOnly, scope:{initialLetters:selectedLetters(att.scope),initialLetter:selectedLetters(att.scope).length===1?selectedLetters(att.scope)[0]:'',leafIds:[...new Set(newQs.map(q=>q.leafId))], perLeaf:att.scope.perLeaf, requested:newQs.length, capacity:newQs.length, allocation:[]}, seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:newQs, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:att.id };
+  const natt={ id:uid(), createdAt:now.toISOString(), startedAt:now.toISOString(), submittedAt:null, status:'in-progress', timingMode:att.timingMode||'strict',pausedRemaining:null, mode:att.mode, order:att.order, studiedOnly:att.studiedOnly, scope:{initialLetters:selectedLetters(att.scope),initialLetter:selectedLetters(att.scope).length===1?selectedLetters(att.scope)[0]:'',leafIds:[...new Set(newQs.map(q=>q.leafId))], perLeaf:att.scope.perLeaf, requested:newQs.length, capacity:newQs.length, allocation:[]}, seed, durationSec, deadline:new Date(now.getTime()+durationSec*1000).toISOString(), questions:newQs, answers:{}, currentIndex:0, scoring:{plus:2,minus:-0.5,zero:0}, retryOf:att.id };
   for(const q of newQs) natt.answers[q.qid]={selected:null, text:'', marked:false, activeMs:0, visited:false};
   await beginAttempt(natt);
   }finally{attemptAction=false;}
@@ -1003,7 +1007,7 @@ async function route(){
   if(h!=='#/exam'){
     const dialog=document.getElementById('finishModal');if(dialog?.open)dialog.close();
     pauseActive();stopTimer();const leaving=state.current;
-    if(leaving?.status==='in-progress'){await saveInProgress(leaving);if(state.current===leaving&&version===routeVersion){state.current=null;recallState={};}}
+    if(leaving?.status==='in-progress'){freezeAttempt(leaving);await saveInProgress(leaving);if(state.current===leaving&&version===routeVersion){state.current=null;recallState={};}}
   }
   if(version!==routeVersion||h!==(location.hash||'#/builder'))return;
   await updateResumeBtn();

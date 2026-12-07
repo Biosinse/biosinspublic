@@ -42,11 +42,31 @@ test('all generated pages have working local links, assets and fragment targets'
  }
  assert.deepEqual(failures,[]);
 });
-test('academic homepage keeps exam-only support areas within the exam pathway',async()=>{
+test('homepage links to separate exam hubs without placing exam support inside academics',async()=>{
  const homepage=await readFile(new URL('index.html',root),'utf8');
- assert.doesNotMatch(homepage,/Static GK|Teaching Aptitude|UPESSC/);
+ assert.match(homepage,/href="\/exams\/general\/"/);
+ assert.match(homepage,/class="hub-feature hub-science" href="\/biology\/"/);
+ const biology=await readFile(new URL("biology/index.html",root),"utf8");
+ for(const route of ["/academics/","/exams/","/explore/"])assert.ok(biology.includes('class="hub-item biology-pathway-card" href="'+route+'"'),route);
+ assert.doesNotMatch(homepage,/href="\/exams\/upessc\/"/);
+ assert.doesNotMatch(homepage,/Aptitude &amp; Exam Support|href="\/subjects\/state-gk\/"/);
+ const awareness=await readFile(new URL("exams/general/study/general-awareness/index.html",root),"utf8");
+ assert.match(awareness,/href="\/subjects\/state-gk\/"/);
+ const academics=await readFile(new URL('academics/index.html',root),'utf8');
+ assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
+ const general=await readFile(new URL('exams/general/index.html',root),'utf8');
+ assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/<h3>General Studies<\/h3>/);assert.match(general,/href="\/exams\/general\/study\/"/);
+ assert.match(general,/<h3>Recruitment Examinations<\/h3>/);
+ assert.doesNotMatch(general,/<h3>(?:Entrance Examinations|Eligibility &amp; Professional Examinations|Previous-year papers|Mock tests|Topic practice)<\/h3>|id="general-practice-title"|Practice at your pace|Test your preparation/);
+ assert.equal((general.match(/data-category-studio="(?:recruitment|general-studies)"/g)||[]).length,2);
+ assert.doesNotMatch(general,/studio-previous-papers-artwork/);
  const examPage=await readFile(new URL('exams/index.html',root),'utf8');
- assert.match(examPage,/Static GK/);assert.match(examPage,/UPESSC/);
+ assert.doesNotMatch(examPage,/href="\/exams\/static-gk\/"/);
+ assert.match(examPage,/href="\/exams\/category\/teaching\/"/);
+ assert.doesNotMatch(examPage,/href="\/exams\/upessc\/"/);
+ const teaching=await readFile(new URL('exams/category/teaching/index.html',root),'utf8');
+ assert.match(teaching,/UPESSC/);
+ assert.match(teaching,/href="\/exams\/upessc\/zoology\/"/);
 });
 test('public sitemap exposes readable reference pages and excludes unfinished or personal views',async()=>{
  const sitemap=await readFile(new URL('sitemap.xml',root),'utf8');

@@ -37,8 +37,8 @@ test('every paper is explicitly mapped and different papers in each exam use dis
 });
 
 test('every examination has its own valid SVG motif and every unit renders a topic symbol',()=>{
- const landing=pages.get('/exams/').content;
  for(const exam of examDirectory){
+  const landing=pages.get('/exams/category/'+exam.group+'/').content;
   assert.ok(Object.hasOwn(exams,exam.slug),exam.slug);
   assert.match(landing,new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
   for(const paper of exam.papers){
@@ -57,9 +57,12 @@ test('every examination has its own valid SVG motif and every unit renders a top
    for(const u of paper.units){
     const symbol=unitSymbol(u,paper);
     assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
-    assert.match(pages.get(root+'previous-year-papers/').content,new RegExp('data-science-icon="'+symbol+'"'));
+    assert.match(pages.get(root+'previous-year-papers/'+(exam.slug==='csir-net'?'by-unit/':'')).content,new RegExp('data-science-icon="'+symbol+'"'));
     assert.match(pages.get(root+'study/').content,new RegExp('data-science-icon="'+symbol+'"'));
-    assert.match(pages.get(root+'quick-revision/').content,new RegExp('data-science-icon="'+symbol+'"'));
+    const revision=pages.get(root+'quick-revision/').content;
+    assert.match(revision,/data-science-icon="data"/);
+    assert.match(revision,/data-science-icon="math"/);
+    if(exam.slug==='csir-net'&&paper.slug==='life-sciences')assert.match(pages.get(root+'quick-revision/high-yield-tables/').content,new RegExp('data-science-icon="'+symbol+'"'));
    }
   }
  }

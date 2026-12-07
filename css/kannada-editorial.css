@@ -1,0 +1,97 @@
+/* Scoped to the Kannada chapter; no changes to shared site styles. */
+@layer responsive {
+.ka-editorial.ge-study{grid-template-columns:minmax(185px,225px) minmax(0,1fr);gap:clamp(24px,4vw,58px)}
+.ka-editorial .ge-toc{background:transparent;border:0;border-right:1px solid var(--line);border-radius:0;padding:0 14px 0 0}
+.ka-editorial .ge-toc a{display:flex;gap:9px;font-size:13px;padding:10px 4px;align-items:baseline}
+.ka-editorial .ge-toc a span{color:#71816a;font-variant-numeric:tabular-nums}
+.ka-editorial .ge-lesson{background:transparent;font-size:18px;line-height:1.8}
+.ka-editorial .ge-study-section{border:0;background:none;border-radius:0;padding:28px 0 34px;margin:0;border-bottom:1px solid var(--line)}
+.ka-editorial .ge-study-section h2{display:flex;align-items:baseline;gap:12px;font-size:clamp(23px,2.7vw,32px);line-height:1.4;letter-spacing:-.025em;font-weight:700;margin-bottom:20px}
+.ka-editorial .ge-study-section h2 [lang=kn]{font-size:1em}
+.ka-section-number{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;background:var(--forest);color:#fffefa;font:650 18px/1 var(--sans);border-radius:9px;flex:none}
+.ka-editorial h3{font-size:clamp(19px,2.1vw,25px);color:var(--forest);margin:30px 0 14px;letter-spacing:-.015em;font-weight:650}
+.ka-editorial .ge-lesson p{margin:10px 0}
+.ka-chapter-kicker{font-weight:650;color:#356343;letter-spacing:.04em;font-size:15px}
+.ka-exam-line{font-size:15px;color:#7a602d!important}
+.ka-editorial .ge-table{border:0;border-radius:0;margin:20px 0}
+.ka-editorial .ge-table table{min-width:0;font-size:16px;line-height:1.6}
+.ka-editorial .ge-table th,.ka-editorial .ge-table td{padding:12px 14px;border-bottom:1px solid #dce3d6;overflow-wrap:normal}
+.ka-editorial .ge-table th{background:#e3ebd9;font-size:14px}
+.ka-editorial .ge-table tbody tr:nth-child(even){background:#f0f3eb}
+.ka-editorial .ge-table [lang=kn]{font-size:18px}
+.ka-exam-note{border-left:4px solid #b28d47;background:#f6efe1;padding:12px 16px;color:#5c4c2c!important;font-size:16px}
+.ka-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(54px,1fr));gap:8px;margin:12px 0}
+.ka-letter{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:66px;background:linear-gradient(150deg,#fffefa,#edf3e4);border:1px solid #d6e2ca;border-radius:9px;padding:7px 4px}
+.ka-letter strong{font-size:clamp(24px,3vw,34px)!important;color:#193c31;line-height:1.5}
+.ka-letter small{font-size:12px;color:var(--muted);text-align:center}
+.ka-chart h3{font-size:19px;margin-top:18px}
+.ka-row{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:10px}
+.ka-row .ka-tiles{grid-template-columns:repeat(5,minmax(0,1fr));margin:4px 0}
+.ka-row>strong{font-size:16px}
+.ka-tree{display:grid;justify-items:center;gap:16px;margin:20px 0}
+.ka-branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%}
+.ka-subbranches{grid-template-columns:repeat(2,minmax(0,1fr));width:66.6%;justify-self:end}
+.ka-stat{display:grid;justify-items:center;text-align:center;padding:13px 10px;border-radius:12px;background:#e7efdf;min-width:0}
+.ka-stat strong{font:650 clamp(30px,4vw,48px)/1.2 var(--serif);color:#173e32}
+.ka-stat span{font-size:17px;line-height:1.5}
+.ka-stat small{font-size:13px;color:var(--muted)}
+.ka-branches>.ka-stat:nth-child(2){background:#e3edf2}
+.ka-branches>.ka-stat:nth-child(3){background:#eee7f3}
+.ka-subbranches>.ka-stat:nth-child(2){background:#f4ead5}
+.ka-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.ka-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.ka-pair>div{min-width:0}
+.ka-pair h3{margin-top:0}
+.ka-positions{margin:18px 0}
+.ka-position-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:5px 0}
+.ka-position-row span{font-size:27px!important;text-align:center;padding:7px;border-radius:6px}
+.ka-pos-0,.ka-pos-2{background:#e4edd8}.ka-pos-1,.ka-pos-3{background:#f5e7d5}.ka-pos-4{background:#dcebea}
+.ka-duration>div{display:grid;grid-template-columns:72px minmax(0,1fr) 100px;align-items:center;gap:10px;margin:10px 0}
+.ka-duration-bar{height:12px;background:#66865c;border-radius:9px}
+.ka-duration-bar[data-duration="1"]{width:33.33%}.ka-duration-bar[data-duration="2"]{width:66.67%}.ka-duration-bar[data-duration="3"]{width:100%}
+.ka-equations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:16px 0;color:var(--forest);font-size:24px;text-align:center}
+.ka-kag select{margin:12px;padding:10px 18px;border:1px solid #b8c9af;border-radius:8px;background:var(--surface);font-size:23px;color:var(--ink)}
+.ka-kag .ka-tiles{grid-template-columns:repeat(auto-fit,minmax(76px,1fr))}
+.ka-editorial #ge-quiz fieldset{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;margin:0}
+.ka-editorial .ge-option{padding:8px 12px}.ka-editorial .ge-option:has(input:checked){background:#e5eddb}
+.ka-editorial progress{width:100%;accent-color:#356343;height:12px}
+#ka-sidebar-progress{font-size:13px;margin-top:12px}
+@media(max-width:900px){.ka-editorial.ge-study{display:block}.ka-editorial .ge-toc{max-height:170px;border-right:0;border-bottom:1px solid var(--line);padding-bottom:10px}.ka-editorial .ge-study-section{padding:22px 0 28px}.ka-editorial .ge-table table{min-width:360px}.ka-editorial .ge-lesson{font-size:17px}}
+@media(max-width:520px){.ka-pair{grid-template-columns:1fr}.ka-row{grid-template-columns:58px 1fr}.ka-letter{min-height:54px}.ka-row .ka-letter{padding:4px 0}.ka-branches{gap:5px}.ka-stat{padding:10px 4px}.ka-stat span{font-size:14px}.ka-subbranches{width:100%}.ka-editorial .ge-table th,.ka-editorial .ge-table td{padding:9px 8px}.ka-equations{font-size:19px}}
+}
+
+/* Continuous textbook reading; reserve panels for diagrams and exercises. */
+@layer responsive {
+.ka-editorial [hidden]{display:none!important}
+.ka-editorial .ge-study-section{padding-block:30px 34px;border-bottom:1px solid var(--line);background:transparent}
+.ka-editorial .ka-concept{margin:0 0 20px}
+.ka-editorial .ka-concept p{line-height:1.95;margin:0 0 14px}
+.ka-editorial .ge-lesson>section>p{line-height:1.9}
+.ka-editorial .ge-lesson [lang=kn]{font-family:'Noto Sans Kannada','Nirmala UI',sans-serif;font-size:1.05em;line-height:1.9}
+.ka-editorial .ge-lesson h2 [lang=kn],.ka-editorial .ge-lesson h3 [lang=kn]{font-size:1em;line-height:1.55}
+.ka-editorial .ge-toc a{gap:7px}
+.ka-editorial .ge-toc a .ka-bilingual,.ka-editorial .ge-toc a .ka-kannada{font-variant-numeric:normal;color:inherit}
+.ka-editorial .ka-language-control{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));right:calc(18px + env(safe-area-inset-right));z-index:100;display:flex;align-items:center;gap:3px;background:#fffefa;border:1px solid #c3d2b9;border-radius:999px;padding:5px;box-shadow:0 5px 24px #173e3226}
+.ka-editorial .ka-language-control button{border:0;border-radius:999px;min-height:44px;padding:8px 15px;background:transparent;color:#193c31;font:650 15px/1.5 'Noto Sans Kannada','Nirmala UI',sans-serif;cursor:pointer}
+.ka-editorial .ka-language-control button[aria-pressed=true]{background:#193c31;color:#fffefa}
+.ka-editorial .ka-language-control button:focus-visible{outline:2px solid #a47a30;outline-offset:3px}
+.ka-editorial .ge-lesson{padding-bottom:75px}
+.ka-editorial[data-ka-language=kn] .ge-lesson{font-family:'Noto Sans Kannada','Nirmala UI',sans-serif;font-size:19px}
+.ka-editorial .ge-study-section h2{align-items:flex-start}
+.ka-editorial .ka-section-number{margin-top:3px}
+@media(max-width:520px){.ka-editorial .ka-language-control{bottom:calc(10px + env(safe-area-inset-bottom));right:10px}.ka-editorial .ka-language-control button{font-size:14px;padding:7px 11px}.ka-editorial .ge-lesson,.ka-editorial[data-ka-language=kn] .ge-lesson{font-size:17px}}
+}
+
+/* Keep a consistent Kannada reading size even inside nested language spans. */
+@layer responsive {
+.ka-editorial .ge-lesson .ka-concept [lang=kn] [lang=kn],.ka-editorial .ge-lesson .ka-kannada [lang=kn]{font-size:inherit;line-height:inherit}
+.ka-editorial .ge-lesson .ka-concept p[lang=kn]{font-size:inherit}
+}
+
+/* Numbered artwork: explanation remains native, selectable HTML in both reading modes. */
+@layer responsive{
+.ka-numbered-figure{margin:20px auto;max-width:900px}
+.ka-numbered-figure img{display:block;width:100%;height:auto;border-radius:12px}
+.ka-editorial .ka-legend-en{display:block;font-size:.85em;color:var(--muted);line-height:1.6}
+.ka-editorial .ka-legend-en[hidden]{display:none!important}
+}

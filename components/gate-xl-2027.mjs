@@ -2,7 +2,8 @@ import {gateXLFoundations,gateXLGeneralAptitude} from '../data/gate-xl-2027-foun
 import {gateXLElectives} from '../data/gate-xl-2027-electives.mjs';
 import {practiceConfig,practicePanel} from './biology-practice.mjs';
 import {paperSymbol,scientificIcon,scientificSymbol} from './scientific-icons.mjs';
-import {escape,icon} from './ui.mjs';
+import {escape,icon,preparationBanner} from './ui.mjs';
+import {categoryStudioScene} from './category-studio-art.mjs';
 
 export const gateXLRoot='/exams/gate-xl/';
 const officialIndex='https://gate2027.iitm.ac.in/exam_papers_and_syllabus';
@@ -40,7 +41,7 @@ function subjectCard(subject){
    '<span class="gate-xl-card-icon" aria-hidden="true">'+scientificIcon(symbol)+'</span>'+
    '<span class="gate-xl-card-code">'+escape(subject.code+oldHint(subject))+'</span><h3>'+escape(subject.title)+'</h3>'+
    '<p>'+escape(marks(subject)+' marks · '+count(subject.sections.length,'syllabus section'))+'</p>'+
-   '<span class="gate-xl-card-link">Open subject '+icon('arrow')+'</span></a>';
+   '</a>';
 }
 
 export function gateXLHub(){
@@ -75,8 +76,8 @@ function subjectDashboard(subject){
  const href=subjectUrl(subject);
  return html('subject',subjectIntro(subject)+
    '<nav class="gate-xl-mode-nav" aria-label="'+escape(subject.title+' preparation methods')+'"><ul>'+
-   Object.entries(settings).map(([slug,[title,copy]])=>'<li><a href="'+escape(href+slug+'/')+'"><strong>'+escape(title)+'</strong><span>'+escape(copy)+'</span></a></li>').join('')+
-   '</ul></nav><section class="gate-xl-group" aria-labelledby="xl-sections">'+h2('xl-sections','Syllabus sections')+sectionList(subject,true)+'</section>');
+   Object.entries(settings).map(([slug,[title,copy]])=>{const route=href+slug+'/';const art=slug==='previous-year-papers'?'<span class="gate-xl-paper-art" aria-hidden="true">'+categoryStudioScene(route).svg+'</span>':'';return '<li><a href="'+escape(route)+'"'+(art?' data-paper-folder="true"':'')+'><strong>'+escape(title)+'</strong><span>'+escape(copy)+'</span>'+art+'</a></li>';}).join('')+
+   '</ul></nav>');
 }
 
 function studyIndex(subject){
@@ -104,16 +105,12 @@ function sectionPage(subject,i){
 
 function resourcePanel(subject,mode,exam,paper,unit=''){
  const href=subjectUrl(subject), syllabus=href+'study/';
- if(mode==='quick-revision')return html('revision',heading('Availability','Quick Revision notes not yet available',
-  'The revised 2027 syllabus is available to browse; this page does not have verified GATE XL revision notes yet.')+
-  '<p class="gate-xl-resources">'+actionLink(syllabus,'Open 2027 syllabus sections')+'</p>');
+ if(mode==='quick-revision')return html('revision',preparationBanner(syllabus,'Open 2027 syllabus sections'));
  if(mode==='previous-year-papers')return html('archive',heading('Official archive','Read past papers from IIT Madras',
   'BioSins has not imported full GATE XL papers here. Use the official downloads and look for Life Sciences (XL). Use the section codes printed on the paper for that year.')+
   '<p class="gate-xl-resources">'+external(officialArchive,'Open official GATE downloads')+' '+actionLink(syllabus,'View the 2027 syllabus')+'</p>');
  const practice=paper&&practiceConfig(exam,paper).questions.some(q=>!unit||q.unit===unit);
- return html('practice',heading('Availability',practice?'Original starter questions':'Practice set not yet available',practice?
-  'These BioSins questions use the earlier topic labels. They are not official papers or a complete 2027 syllabus question bank.':
-  'No reviewed BioSins starter questions are available for this subject or legacy topic yet.')+
+ return html('practice',(practice?heading('Availability','Original starter questions','These BioSins questions use the earlier topic labels. They are not official papers or a complete 2027 syllabus question bank.'):preparationBanner(syllabus,'Open syllabus'))+
   '<p class="gate-xl-resources">'+actionLink(syllabus,'View the 2027 syllabus')+' '+external(officialArchive,'Open official GATE downloads')+'</p>')+
   (practice?practicePanel(exam,paper,unit):'');
 }

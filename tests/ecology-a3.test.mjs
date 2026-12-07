@@ -61,7 +61,7 @@ test('A3 retains complete structure, reviewed figures, references and adjacent-n
  const reviewedFiles={
   'components/ecology-a1.html':'e7776a101ab56fdcb8c4f93e23c94150335cc2ca',
   'css/ecology-a2.css':'7bb3a7f89212c7fbf57971bbbc243d55c76b53c3',
-  'js/ecology-a2.js':'faa05cdf9294a8b569634e5a04c2db270f254a20',
+  'js/ecology-a2.js':'ee465fe21d35aa3e6ce4474f786baa6500d04335',
   'components/ecology-a2.html':'3c1d13020a0f24df5b54410d31245874501d4850'
  };
  for(const [file,expectedSha] of Object.entries(reviewedFiles)){
@@ -82,3 +82,5 @@ test('A3 reading palettes and figure labels maintain contrast in both themes',as
   }
  }
 });
+
+test('Ecology reader controls use the shared site appearance without altering the reviewed content',async()=>{for(const n of [2,3]){const script=await readFile(new URL('../js/ecology-a'+n+'.js',import.meta.url),'utf8');assert.match(script,/biosins-theme-request/);assert.match(script,/biosins-theme-change/);assert.match(script,/dataset\.readingDark/);}});

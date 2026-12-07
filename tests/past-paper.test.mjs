@@ -24,7 +24,7 @@ test('native year card and paper views are available, with no PDF embedding or p
  const map=new Map(makePages().map(x=>[x.path,x]));
  const year=map.get(base),reader=map.get(base+'view/'),mock=map.get(base+'attend/');
  assert.match(year.content,/Attend Mock/);assert.match(year.content,/View Paper/);
- assert.match(map.get(base.replace('2026/','')).content,/Original paper available/);
+ assert.match(map.get(base.replace('2026/','by-year/')).content,/Original paper available/);
  assert.equal((reader.content.match(/data-question-number="/g)||[]).length,145);
  assert.equal((reader.content.match(/<img /g)||[]).length,14);
  assert.equal((reader.content.match(/class="paper-stem"/g)||[]).length,145);
@@ -234,3 +234,5 @@ test('June 2024 Shift 1 has native questions, exact original figures and officia
  assert.doesNotMatch(page.content,/<(?:iframe|embed|object)\b|csir-2024-june-shift-1\/\d{3}\.jpg|Chosen Option|Application No/i);
  assert.equal((page.content.match(/\/assets\/papers\/csir-2024-june-shift-1\/figure-[^"]+\.png/g)||[]).length,36);
 });
+
+test('flexible paper mode retains bounded paused time while strict legacy attempts stay unchanged',()=>{const now=Date.now(),state={id:p.id,started:now,deadline:now+p.duration*60000,index:0,answers:{},flags:[],timingMode:'flexible',pausedRemaining:90000};assert.equal(sanitise(p,state).pausedRemaining,90000);assert.equal(sanitise(p,{...state,pausedRemaining:1e12}).pausedRemaining,p.duration*60000);assert.equal(sanitise(p,{...state,timingMode:'strict'}).timingMode,undefined);});

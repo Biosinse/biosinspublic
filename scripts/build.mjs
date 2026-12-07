@@ -1,12 +1,17 @@
+import {kannadaPracticeData} from '../data/kannada-practice-bank.mjs';
 import {csirPracticeTaxonomy,csirPracticeRecords,csirPracticeCoverage,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {paperAssets} from '../data/past-papers.mjs';
 import {mkdir,rm,writeFile,copyFile,cp,readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {compileEnglishBank} from './english-editorial.mjs';
+import {buildExamSelection} from '../components/exam-selection.mjs';
 import {makePages} from '../components/pages.mjs';
 import {shell} from '../components/ui.mjs';
 import {catalog,levels,exams,categories} from '../data/catalog.mjs';
+import {examDirectory} from '../data/exam-directory.mjs';
+import {releases} from '../components/open-library.mjs';
+import {buildLibraryData} from './library-index.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const out=path.join(root,'dist');
 const origin=new URL(process.env.BIOSINS_SITE_ORIGIN || 'https://biosins.goofyseal67.chatgpt.site').origin;
@@ -27,15 +32,22 @@ const mockPage=mockSource
   .replace('{{BANK}}',()=>JSON.stringify(mockBank).replaceAll('<','\\u003c'))
   .replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>')
   .replace('<main>','<main id="main">')
+  .replace('</head>','<link rel="stylesheet" href="/css/editorial-design.css"><script type="module" src="/js/open-library.js"></script></head>')
   .replace('</head>',`<meta name="robots" content="index, follow"><link rel="canonical" href="${origin}/exams/english-practice/"></head>`);
 if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion failed');
 await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
+await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
 await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
+await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));
+const library=buildLibraryData(pages,csirPracticeRecords,mockBank,examDirectory,releases);
+await writeFile(path.join(out,'data/library-index.json'),JSON.stringify(library.index));
+await writeFile(path.join(out,'data/library-questions.json'),JSON.stringify(library.questions));
+await writeFile(path.join(out,'data/library-summary.json'),JSON.stringify(library.summary));
 const sitemapPages=pages.filter(page=>page.indexable);
 await writeFile(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+sitemapPages.map(page=>`  <url><loc>${origin+page.path}</loc></url>`).join('\n')+'\n</urlset>\n');
 await writeFile(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /saved/\nDisallow: /404/\nSitemap: ${origin}/sitemap.xml\n`);
-await writeFile(path.join(out,'_headers'),`/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\n`);
+await writeFile(path.join(out,'_headers'),`/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://media.biosins.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\n`);
 console.log(JSON.stringify({pages:pages.length,referenceConcepts:new Set(catalog.map(item=>item.conceptId)).size,output:out}));
