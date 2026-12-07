@@ -1,0 +1,26 @@
+/* Shared BioSins typeface and reader palette; no new font downloads. */
+.hy-library-page.revision-workspace-page .exam-directory{width:min(1560px,calc(100% - 48px))}
+.revision-workspace{display:grid;grid-template-columns:minmax(230px,285px) minmax(0,1fr);gap:clamp(16px,2vw,30px);align-items:start;font-family:var(--sans);color:var(--hy-ink)}
+.revision-workspace-sidebar{position:sticky;top:105px;min-width:0}
+.revision-workspace-sidebar details,.revision-workspace-legacy{border:1px solid var(--hy-border);border-radius:16px;background:var(--hy-bg);padding:16px;min-width:0}
+.revision-workspace-sidebar summary,.revision-workspace-legacy summary{cursor:pointer;font:650 15px/1.5 var(--sans);color:var(--hy-ink);padding:4px 0}
+.revision-workspace-fields{display:grid;gap:14px;padding-top:14px}
+.revision-workspace-fields label{display:grid;gap:6px;font:650 13px/1.5 var(--sans);color:var(--hy-muted);min-width:0}
+.revision-workspace-fields select,.revision-workspace-fields input,.revision-workspace-controls button{width:100%;max-width:100%;min-width:0;min-height:44px;border:1px solid var(--hy-border);border-radius:10px;background:var(--hy-bg);color:var(--hy-ink);font:500 14px/1.4 var(--sans);padding:9px 10px}
+.revision-workspace-fields a,[data-rw-status] a{text-decoration:underline;text-underline-offset:3px;color:var(--hy-accent);font:550 13px/1.5 var(--sans)}
+[data-rw-results]{display:grid;gap:7px;max-height:240px;overflow:auto;padding:8px;border:1px solid var(--hy-border);border-radius:10px;overflow-wrap:anywhere}
+[data-rw-results][hidden]{display:none}
+.revision-workspace-reader{min-width:0}
+.revision-workspace-reader>h2{font:750 clamp(21px,3vw,32px)/1.22 var(--sans);letter-spacing:-.025em;color:var(--hy-ink);margin:0 0 15px;scroll-margin-top:110px}
+.revision-workspace-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 16px;color:var(--hy-muted);font:550 13px/1.5 var(--sans)}
+.revision-workspace-controls button{width:auto;cursor:pointer}
+.revision-workspace-controls button:disabled{opacity:.45;cursor:default}
+.revision-workspace-controls button:not(:disabled):hover{background:var(--hy-tint)}
+[data-rw-status]{font:500 13px/1.5 var(--sans);color:var(--hy-muted);margin:0 0 8px}
+[data-rw-status]:empty{display:none}
+[data-rw-content][aria-busy=true]{opacity:.6}
+.revision-workspace-legacy{margin-top:24px}
+.revision-workspace-legacy[open]>summary{margin-bottom:20px}
+@media(max-width:850px){.hy-library-page.revision-workspace-page .exam-directory{width:calc(100% - 28px)}.revision-workspace{grid-template-columns:minmax(0,1fr)}.revision-workspace-sidebar{position:static}.revision-workspace-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.revision-workspace-fields label:first-child,.revision-workspace-fields label:nth-child(2),[data-rw-results],.revision-workspace-fields label:has([data-rw-table]){grid-column:1/-1}.revision-workspace-reader>h2{scroll-margin-top:80px}}
+@media(max-width:360px){.revision-workspace-fields{grid-template-columns:minmax(0,1fr)}}
+@media print{.revision-workspace-sidebar,.revision-workspace-controls,.revision-workspace-legacy{display:none!important}.revision-workspace{display:block}}
