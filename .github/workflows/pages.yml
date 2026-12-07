@@ -106,6 +106,10 @@ jobs:
       - name: Verify shared header and exam selection
         if: steps.scope.outputs.scope == 'header'
         run: node --test tests/sitewide-design.test.mjs tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs
+      - name: Install pinned image encoder
+        run: npm install --no-package-lock --no-audit --no-fund
+      - name: Optimize approved artwork without replacing original masters
+        run: npm run optimize:images
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload generated website
