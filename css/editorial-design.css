@@ -126,7 +126,7 @@ html[data-reading-dark=true] a[data-card-treatment=unit]{background:linear-gradi
 @media print{.editorial-hero-art,.editorial-card-scene,.editorial-unit-number,.editorial-preparation-art{display:none!important}a[data-card-treatment]{background:white!important;box-shadow:none!important}}
 
 /* Accounts remain reachable in the mobile menu; avoid crowding narrow header rows. */
-@media(max-width:1100px){.header-actions .account-entry-link{display:none}}@media(min-width:1101px){.header-actions .account-entry-link{flex:none}}
+.header-actions .account-entry-link{display:inline-flex;flex:none}
 
 /* Two primary pathways on the general examination landing only. */
 .general-hub-page #exam-catalogue .directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
@@ -278,3 +278,11 @@ main a[data-category-studio=previous-papers]>.editorial-card-scene>img,.gate-xl-
 @media(max-width:900px){.academic-level-hub .level-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.academic-level-hub .level-grid{grid-template-columns:minmax(0,1fr)}.academic-level-hub .level-grid>a[data-category-studio^="academic-"]{min-height:210px}.academic-level-hub .studio-academic-level-artwork{max-height:180px}}
 @media print{.studio-academic-level-artwork{display:none!important}}
+
+/* The two learning pathways live on the homepage, not the universal header. */
+.site-header .header-inner{justify-content:space-between}
+.site-header .header-actions{margin-left:auto;flex-shrink:0}
+.site-header .header-actions .account-entry-link{display:inline-flex}
+@media(min-width:681px){.site-header .saved-link>span:not(.saved-count){display:inline}}
+@media(max-width:680px){.site-header .saved-link>span:not(.saved-count){display:none}}
+@media(max-width:360px){.site-header .header-inner{gap:5px;width:calc(100% - 20px)}.site-header .header-actions{gap:2px}.site-header .brand{gap:5px;font-size:24px}}
