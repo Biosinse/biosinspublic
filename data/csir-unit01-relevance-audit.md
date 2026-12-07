@@ -61,3 +61,7 @@ Potential question directions (editorial, not actual PYQs): isotope label retent
 - 16: added Anomers
 - 17: added Bacterial cell wall
 - 18: added Glucose ring conformation
+
+## Batch 08 — 022–024
+Syllabus verified directly from official revised LS&BT syllabus, page 2 (Unit 1 A, C, G, H, I): https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20260121115255869Merged_Syllabus_CSIR-DBT_21Jan2026.pdf .
+Source verification: OpenStax Chemistry 2e, section 7.5 Tables 7.2 and 7.3 (https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds), sections 8.1 and 8.3 (https://openstax.org/books/chemistry-2e/pages/8-1-valence-bond-theory ; https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds), Alberts et al. (https://www.ncbi.nlm.nih.gov/books/NBK26883/ ; https://www.ncbi.nlm.nih.gov/books/NBK26830/ ; https://www.ncbi.nlm.nih.gov/books/NBK26911/). The existing bond-order comparison uses the same reference values (345/611/837 kJ/mol). Potential question contexts: peptide planarity, denaturation versus hydrolysis, disulfide reduction, duplex melting, nonadditive binding energetics. These are syllabus-derived candidate question concepts, not claims of newly verified past question appearances.

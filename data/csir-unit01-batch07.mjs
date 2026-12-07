@@ -178,9 +178,9 @@ export const bondBatch07 = [
       ],
       [
         "Representative average C–C bond enthalpy",
-        "≈347 kJ/mol",
-        "≈614 kJ/mol",
-        "≈839 kJ/mol"
+        "≈345 kJ/mol",
+        "≈611 kJ/mol",
+        "≈837 kJ/mol"
       ],
       [
         "Bond rotation",
