@@ -397,7 +397,7 @@ export const advancedUnit01 = {
     ],
     [
       "Glutathione structure",
-      "Glutathione contains glutamate, cysteine and glycine linked by an unusual γ-glutamyl bond."
+      "Glutathione is γ-glutamyl-cysteinyl-glycine; its first peptide linkage uses glutamate’s side-chain carboxyl group."
     ],
     [
       "Glutathione redox",

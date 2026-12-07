@@ -1,0 +1,3 @@
+# Unit 01 advanced one-liner expansion
+
+Batch 02: 164 original statements (71 A, 93 B), total 326. Selected concepts checked against IUPAC Gold Book, NIST/CIAAW, Soderberg biological organic chemistry, UALR amino-acid chemistry, ExPASy ProtParam, Essentials of Glycobiology, LIPID MAPS, and Nature Protocols isotope-labeling paper. Reader links provide a source register; MIT course is further reading, not a claim of having inspected all course lectures. Statements use independent wording. Exact PYQ mapping and item-by-item external verification are not completed. A and B expanded, C–J starter coverage. Next: continue B, including protein chemistry, coenzymes and nucleotide derivatives, then expand C–D. No quota overrides relevance or factual accuracy.
