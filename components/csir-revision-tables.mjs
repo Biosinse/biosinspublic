@@ -19,7 +19,13 @@ function renderTable(title,rows){return revisionTable(title,['Concept','Core fac
 export function addHighYieldPages({add,card,grid,p,pc,unitSymbol}){
  if(p.units.length!==revisionTables.length)throw Error('Revision units do not match directory');
  const root=tableLibraryRoot,crumbs=[...pc,['Quick Revision',pc.at(-1)[1]+'quick-revision/'],['High-Yield Tables',root]];
- const addPage=(url,title,desc,trail,body)=>add(url,title,desc,trail,body,true);
+ const addPage=(url,title,desc,trail,body)=>{
+  // Keep a single parent link instead of a long breadcrumb trail.
+  const parent=url.slice(0,-1).slice(0,url.slice(0,-1).lastIndexOf('/')+1);
+  const segment=parent.split('/').filter(Boolean).at(-1);
+  const label=segment==='quick-revision'?'Quick Revision':segment==='high-yield-tables'?'High-Yield Tables':/^unit-\d+$/.test(segment)?'Unit '+segment.slice(5):/^section-/.test(segment)?'Section '+segment.slice(8).toUpperCase():/^subsection-/.test(segment)?'All '+segment.slice(11).toUpperCase()+' tables':'Back';
+  return add(url,title,desc,[[label,parent],[title]],body,true);
+ };
  addPage(root,'High-Yield Tables','Select a unit, section and subsection to revise.',[...crumbs.slice(0,-1),['High-Yield Tables']],note+grid(p.units.map((u,i)=>card(tableUnitUrl(i),u,'Unit '+pad(i+1),i===1?countDetailedUnit02Tables()+' detailed tables · official A–E structure':i===2?detailedCount(unit03Detailed)+' detailed tables · official A–D structure':i===3?Object.keys(unit04Previews).length+' study pages · '+detailedCount(unit04Detailed)+' detailed tables':i===8?Object.keys(unit09Previews).length+' study pages · '+detailedCount(unit09Detailed)+' detailed tables':tableCount(revisionTables[i])+' starter tables · '+revisionTables[i].length+' sections',unitSymbol(u,p)))));
  revisionTables.forEach((sections,i)=>{
  const u=p.units[i],unit=tableUnitUrl(i),uc=[...crumbs,['Unit '+pad(i+1),unit]];
@@ -31,7 +37,7 @@ export function addHighYieldPages({add,card,grid,p,pc,unitSymbol}){
  if(i===1)addUnit02Pages({root:unit,uc,addPage,card,grid});
  sections.forEach(([title,topics],j)=>{
  const section=sectionUrl(i,j),sc=[...uc,[title,section]];
- addPage(section,title,'Choose a subsection to open its revision table.',[...uc,[title]],grid(topics.map(([name,rows],k)=>card(topicUrl(i,j,k),name,'Subsection '+pad(j+1)+'.'+pad(k+1),rows.length+' concept comparisons','book'))));
+ addPage(section,title,'',[...uc,[title]],grid(topics.map(([name,rows],k)=>card(topicUrl(i,j,k),name,'Subsection '+pad(j+1)+'.'+pad(k+1),rows.length+' concept comparisons','book'))));
  topics.forEach(([name,rows],k)=>{
  const navigation={previous:k>0?{href:topicUrl(i,j,k-1),label:'Previous table'}:null,section:{href:section,label:'All section tables'},next:k+1<topics.length?{href:topicUrl(i,j,k+1),label:'Next table'}:j+1<sections.length?{href:sectionUrl(i,j+1),label:'Next section'}:i+1<p.units.length?{href:tableUnitUrl(i+1),label:'Next unit'}:{href:root,label:'All units'},position:k+1,total:topics.length};
  addPage(topicUrl(i,j,k),name,'Unit '+pad(i+1)+' · '+title+' · Quick revision for Parts B and C.',[...sc,[name]],revisionNavigation({...navigation,top:true})+renderTable(name,rows)+'<p class="hy-reference"><strong>Further reading:</strong> '+escape(references[i])+'.</p>'+revisionNavigation(navigation));
