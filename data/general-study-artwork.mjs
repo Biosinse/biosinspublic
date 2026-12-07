@@ -39,5 +39,37 @@ export const generalStudyArtwork=Object.freeze({
     "sha256": "28faeff658199dfdfc76438ff91d84be6514762ed8eda4b674f3af92edfd6737",
     "sourcePath": "assets/general-study/general-kannada.png",
     "bytes": 2142222
+  },
+  "environment-sustainability": {
+    "path": "https://media.biosins.com/media/v1/4a4a293cf57e211cc88eae29c3420c54d8d4845343af75160610bfa824132ec4/assets/general-study/environment-sustainability.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4a4a293cf57e211cc88eae29c3420c54d8d4845343af75160610bfa824132ec4",
+    "sourcePath": "assets/general-study/environment-sustainability.png",
+    "bytes": 1850648
+  },
+  "english": {
+    "path": "https://media.biosins.com/media/v1/949651c0d222535d2a9a5f9d9d91d7a61ba9cd7e763fddbf8bc098d4cd530bd2/assets/general-study/english.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "949651c0d222535d2a9a5f9d9d91d7a61ba9cd7e763fddbf8bc098d4cd530bd2",
+    "sourcePath": "assets/general-study/english.png",
+    "bytes": 1970536
+  },
+  "computer-knowledge": {
+    "path": "https://media.biosins.com/media/v1/a3e1f8a5c8e3c6bc2cd3fe154342512850e43286ad6bc4e247096af066ac1a25/assets/general-study/computer-knowledge.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "a3e1f8a5c8e3c6bc2cd3fe154342512850e43286ad6bc4e247096af066ac1a25",
+    "sourcePath": "assets/general-study/computer-knowledge.png",
+    "bytes": 2065530
+  },
+  "banking-financial-awareness": {
+    "path": "https://media.biosins.com/media/v1/f618524048f4e15762ebf95cb67e094331174d09da1882c1821db18d2358aa89/assets/general-study/banking-financial-awareness.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "f618524048f4e15762ebf95cb67e094331174d09da1882c1821db18d2358aa89",
+    "sourcePath": "assets/general-study/banking-financial-awareness.png",
+    "bytes": 897363
   }
 });
