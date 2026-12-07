@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Batches 01–10 have 30 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–031 have 31 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,12]);
- assert.equal(unit01TableCount,30);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,13]);
+ assert.equal(unit01TableCount,31);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -55,4 +55,11 @@ test('Electrostatic comparison separates screening of repulsion and attraction',
  assert.match(rows.find(r=>r[0]==='Ionic strength')[2],/30 mM/);
  assert.match(rows.find(r=>r[0]==='Salt and DNA duplexes')[2],/raises duplex melting temperature/);
  assert.match(rows.find(r=>r[0]==='Salt and protein–DNA binding')[2],/weakens association/);
+});
+
+test('Salt bridge comparison recognises overlapping interaction categories',()=>{
+ const table=unit01Sections[1].tables[12];
+ assert.equal(table.title,'Salt bridges and hydrogen bonds');
+ assert.match(table.rows.find(r=>r[0]==='Relationship between the two')[1],/both descriptions/);
+ assert.match(table.rows.find(r=>r[0]==='Charge requirement')[2],/not essential/);
 });
