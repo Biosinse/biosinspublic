@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–033 have 33 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–034 have 34 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,15]);
- assert.equal(unit01TableCount,33);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,16]);
+ assert.equal(unit01TableCount,34);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -79,4 +79,12 @@ test('Hydrophobic effect and dispersion are distinguished without a universal en
  assert.match(table.rows.find(r=>r[0]==='Entropy and temperature')[1],/vary with solute size and temperature/);
  assert.match(table.rows.find(r=>r[0]==='Distance dependence')[2],/r⁶/);
  assert.match(table.rows.find(r=>r[0]==='Relationship between effects')[2],/not synonymous/);
+});
+
+test('Interaction strengths distinguish covalent dissociation, solvent effects and collective binding',()=>{
+ const table=unit01Sections[1].tables[15];
+ assert.equal(table.title,'Relative strengths and biological significance of molecular interactions');
+ assert.match(table.rows.find(r=>r[0]==='Covalent bonds')[1],/not folding or binding free energies/);
+ assert.match(table.rows.find(r=>r[0]==='Hydrophobic effect')[1],/No universal bond energy/);
+ assert.match(table.rows.find(r=>r[0]==='Collective noncovalent association')[1],/need not be independent or additive/);
 });
