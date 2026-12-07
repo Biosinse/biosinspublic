@@ -16,12 +16,12 @@ for name in ('general-study-artwork.mjs', 'ssc-card-artwork.mjs'):
     entries = json.loads(text[text.index('({')+1:text.rindex('});')+1])
     for key, entry in entries.items():
         expected = 'https://media.biosins.com/media/v1/' + entry['sha256'] + '/' + entry['sourcePath']
-        if name == 'general-study-artwork.mjs' and key in {'environment-sustainability', 'english', 'computer-knowledge', 'banking-financial-awareness'}:
+        if name == 'general-study-artwork.mjs' and key in {'environment-sustainability', 'english', 'computer-knowledge', 'banking-financial-awareness', 'teaching-research-aptitude', 'quantitative-aptitude'}:
             expected += '?v=' + entry['sha256'][:12]
         assert entry['path'] == expected, entry['path']
         assert expected not in RECORDS
         RECORDS[expected] = entry
-assert len(RECORDS) == 19
+assert len(RECORDS) == 21
 
 @lru_cache(maxsize=32)
 def verified_image(url):

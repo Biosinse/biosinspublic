@@ -72,5 +72,21 @@ export const generalStudyArtwork=Object.freeze({
     "sha256": "f618524048f4e15762ebf95cb67e094331174d09da1882c1821db18d2358aa89",
     "sourcePath": "assets/general-study/banking-financial-awareness.png",
     "bytes": 897363
+  },
+  "teaching-research-aptitude": {
+    "path": "https://media.biosins.com/media/v1/1059bdcd1f5d90247b337924d03563b40c420c838a3210627cd68b5d0c2b8007/assets/general-study/teaching-research-aptitude.png?v=1059bdcd1f5d",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1059bdcd1f5d90247b337924d03563b40c420c838a3210627cd68b5d0c2b8007",
+    "sourcePath": "assets/general-study/teaching-research-aptitude.png",
+    "bytes": 1202663
+  },
+  "quantitative-aptitude": {
+    "path": "https://media.biosins.com/media/v1/cfe2b6e7d93ffc3a6f5dfd74dfc38a34dd2260a8173139431c575ed71b518d8f/assets/general-study/quantitative-aptitude.png?v=cfe2b6e7d93f",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "cfe2b6e7d93ffc3a6f5dfd74dfc38a34dd2260a8173139431c575ed71b518d8f",
+    "sourcePath": "assets/general-study/quantitative-aptitude.png",
+    "bytes": 983287
   }
 });

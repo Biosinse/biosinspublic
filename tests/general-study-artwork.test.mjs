@@ -3,18 +3,18 @@ import assert from 'node:assert/strict';
 import {decorateCards} from '../components/card-visuals.mjs';
 import {generalStudyArtwork} from '../data/general-study-artwork.mjs';
 import {makeGeneralStudyPages,generalStudyRoot} from '../components/general-study.mjs';
-test('nine owner-approved General Studies images retain exact original PNG bytes and card mappings',()=>{
+test('eleven owner-approved General Studies images retain exact original PNG bytes and card mappings',()=>{
  const pages=makeGeneralStudyPages(),p=pages.find(x=>x.path===generalStudyRoot);
  assert.ok(p);
  assert.match(p.bodyClass,/recruitment-hub-page/);
  assert.equal((p.content.match(/class="directory-card ge-category-card ge-study-card/g)||[]).length,10);
  assert.equal((p.content.match(/class="ge-category-medallion"/g)||[]).length,10);
- assert.equal((p.content.match(/class="editorial-card-scene"/g)||[]).length,8);
- assert.equal(Object.keys(generalStudyArtwork).length,9);
+ assert.equal((p.content.match(/class="editorial-card-scene"/g)||[]).length,10);
+ assert.equal(Object.keys(generalStudyArtwork).length,11);
  for(const [id,a] of Object.entries(generalStudyArtwork)){
   assert.match(a.sha256,/^[a-f0-9]{64}$/);
   const base='https://media.biosins.com/media/v1/'+a.sha256+'/'+a.sourcePath;
-  const versioned=['environment-sustainability','english','computer-knowledge','banking-financial-awareness'].includes(id);
+  const versioned=['environment-sustainability','english','computer-knowledge','banking-financial-awareness','teaching-research-aptitude','quantitative-aptitude'].includes(id);
   assert.equal(a.path,base+(versioned?'?v='+a.sha256.slice(0,12):''));
   assert.ok(a.sourcePath.startsWith('assets/general-study/')&&a.sourcePath.endsWith('.png'));
   assert.ok(a.bytes>0&&a.width>0&&a.height>0);
