@@ -1,3 +1,4 @@
+import {revisionCardArtwork,simplifyRevisionCard} from './revision-card-artwork.mjs';
 import {cardSymbol,scientificIcon} from './scientific-icons.mjs';
 import {objectScene} from './editorial-art.mjs';
 import {categoryStudioScene} from './category-studio-art.mjs';
@@ -43,9 +44,11 @@ export function decorateCards(html){
   if(names.includes('hub-quick-card'))body=body.replace(/<svg\b[^>]*class="icon [^"]*"[^>]*><path d="M5 12h14m-6-6 6 6-6 6"\/><\/svg>\s*$/,'');
   if(!names.includes('ge-ssc-art-card')&&!/data-science-icon=|ge-category-medallion|hub-letter|biology-pathway-symbol|collection-icon|class="card-art|class="icon /.test(body))body=scientificIcon(symbol)+body;
   const treatment=cardTreatment(names,href,title);
+  const revisionArt=revisionCardArtwork(href);
+  if(names.includes('directory-card'))body=simplifyRevisionCard(href,body);
   const num=numberFor(href,title,body);
   const studio=(names.includes('level-card')||treatment==='collection'||href==='/exams/general/study/'||/\/previous-year-papers\/$/.test(href))?categoryStudioScene(href):null;
-  const art=(names.includes('ge-ssc-card')||names.includes('ge-study-card'))?'':(studio||treatment==='collection')?'<span class="editorial-card-scene" aria-hidden="true">'+(studio?studio.svg:objectScene(sceneFor(title,href)))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
-  return '<a'+attrs+' data-card-treatment="'+treatment+'" data-card-tone="'+symbol+'"'+(studio?' data-category-studio="'+studio.kind+'"':'')+'>'+body+art+'</a>';
+  const art=revisionArt?'<span class="editorial-card-scene hy-card-artwork" aria-hidden="true"><img src="'+revisionArt+'" alt="" width="640" height="440" loading="lazy" decoding="async"></span>':(names.includes('ge-ssc-card')||names.includes('ge-study-card'))?'':(studio||treatment==='collection')?'<span class="editorial-card-scene" aria-hidden="true">'+(studio?studio.svg:objectScene(sceneFor(title,href)))+'</span>':treatment==='unit'&&num?'<span class="editorial-unit-number" aria-hidden="true">'+num+'</span>':'';
+  return '<a'+attrs+' data-card-treatment="'+treatment+'" data-card-tone="'+symbol+'"'+(studio?' data-category-studio="'+studio.kind+'"':'')+(revisionArt?' data-hy-artwork="true"':'')+'>'+body+art+'</a>';
  });
 }

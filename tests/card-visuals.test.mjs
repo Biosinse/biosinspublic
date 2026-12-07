@@ -22,7 +22,7 @@ test('card illustrations follow relevant subjects and preserve destinations',()=
 
 test('visual roles reflect navigation depth without repeating icon artwork',()=>{
  const roles=[['/exams/category/research/','collection'],['/exams/csir-net/life-sciences/','exam'],['/exams/general/study/reasoning/','subject'],['/exams/csir-net/life-sciences/quick-revision/high-yield-tables/unit-02/','unit'],['/exams/csir-net/life-sciences/quick-revision/high-yield-tables/unit-02/section-a/','editorial'],['/exams/csir-net/life-sciences/quick-revision/','revision'],['/exams/csir-net/life-sciences/practice/','practice']];
- for(const [href,role] of roles){assert.equal(cardTreatment(['directory-card'],href,'Example'),role);const output=decorateCards('<a class="directory-card" href="'+href+'"><h3>Example</h3></a>');assert.match(output,new RegExp('data-card-treatment="'+role+'"'));assert.equal(output.includes('editorial-card-scene'),role==='collection');assert.equal(output.includes('editorial-unit-number'),role==='unit');assert.equal(decorateCards(output),output);}
+ for(const [href,role] of roles){assert.equal(cardTreatment(['directory-card'],href,'Example'),role);const output=decorateCards('<a class="directory-card" href="'+href+'"><h3>Example</h3></a>');assert.match(output,new RegExp('data-card-treatment="'+role+'"'));assert.equal(output.includes('editorial-card-scene'),role==='collection'||role==='unit');assert.equal(output.includes('editorial-unit-number'),false);assert.equal(decorateCards(output),output);}
 });
 
 test('category studio selects a dedicated full scene without altering the destination',()=>{
@@ -134,4 +134,17 @@ test('academic levels use seven relevant and distinct stage icons without changi
   assert.ok(out.includes('src="/assets/biosins-academic-'+slug+'.webp"'));
   assert.equal(decorateCards(out),out);
  }
+});
+
+
+test('CSIR revision cards show artwork and titles rather than table counts',()=>{
+ const root="/exams/csir-net/life-sciences/quick-revision/high-yield-tables/";
+ for(const slug of ['',...Array.from({length:14},(_,i)=>'unit-'+String(i+1).padStart(2,'0')+'/'),'unit-01/atoms-and-molecular-structure/','unit-01/chemical-bonds/']){
+  const out=decorateCards('<a class="directory-card" href="'+root+slug+'"><span class="eyebrow">Unit 01</span><h3>Topic</h3><p>12 of 18 planned tables</p></a>');
+  assert.match(out,/data-hy-artwork="true"/);
+  assert.match(out,/<img src="\/assets\//);
+  assert.match(out,/<h3>Topic<\/h3>/);
+  assert.doesNotMatch(out,/planned tables|editorial-unit-number/);
+ }
+ assert.match(decorateCards('<a class="directory-card" href="/other/"><h3>Topic</h3><p>12 tables</p></a>'),/12 tables/);
 });
