@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–036 have 36 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–037 have 37 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,18]);
- assert.equal(unit01TableCount,36);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,19]);
+ assert.equal(unit01TableCount,37);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -20,7 +20,7 @@ test('Tables 001–036 have 36 native comparison tables on two continuous topic 
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
   assert.equal(imgs.length,s.tables.length);
-  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?5:9);
+  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?6:9);
   assert.doesNotMatch(html,/ATP<\/strong> — adenosine triphosphate/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/CIP<\/strong> — Cahn–Ingold–Prelog/);
   if(s.slug==='atoms-and-molecular-structure')assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
@@ -105,4 +105,13 @@ test('Aromatic interactions distinguish cation requirements, geometries and envi
  assert.match(table.rows.find(r=>r[0]==='Typical geometry')[2],/parallel-displaced.*edge-to-face/);
  assert.match(table.rows.find(r=>r[0]==='Distinction from related interactions')[1],/need not bear a negative formal charge/);
  assert.match(table.rows.find(r=>r[0]==='Relative strength')[2],/No universal ranking/);
+});
+
+test('Disulfide comparison distinguishes chemical reduction, unfolded-state entropy and SDS denaturation',()=>{
+ const table=unit01Sections[1].tables[18];
+ assert.equal(table.title,'Disulfide bonds vs noncovalent interactions in protein stability');
+ assert.match(table.rows.find(r=>r[0]==='Thermodynamic contribution')[1],/unfolded chain/);
+ assert.match(table.rows.find(r=>r[0]==='Effect of heat or chaotropes')[1],/connectivity intact/);
+ assert.match(table.rows.find(r=>r[0]==='Anfinsen experiment')[1],/four disulfide bonds/);
+ assert.match(table.rows.find(r=>r[0]==='Reducing vs nonreducing gel electrophoresis')[2],/do not by themselves establish native oligomeric state/);
 });
