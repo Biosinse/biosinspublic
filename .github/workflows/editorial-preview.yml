@@ -32,8 +32,8 @@ jobs:
             home_changed=false
             while IFS= read -r file; do
               case "$file" in
-                components/home.mjs|css/home-studio.css|tests/exam-selection.test.mjs|tests/homepage-refinement.test.mjs) home_changed=true ;;
-                tests/editorial-preview.py|.github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml) ;;
+                components/home.mjs|tests/exam-selection.test.mjs|tests/homepage-refinement.test.mjs|css/home-studio.css|css/explore-experiences.css|css/explore-publication.css|css/explore-stories.css|css/biology-discovery.css|css/daily-why.css|tests/editorial-photo-layout.py) home_changed=true ;;
+                tests/editorial-preview.py|.github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml|.github/workflows/editorial-photo-layout.yml) ;;
                 *) home_only=false ;;
               esac
             done <<< "$changed"
