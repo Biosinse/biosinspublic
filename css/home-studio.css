@@ -295,8 +295,8 @@ html[data-reading-dark=true] .home-page #main .studio-hero .hub-home-heading>p.h
 .home-page #main .home-explore{align-items:end;row-gap:clamp(18px,2.4vw,30px)}
 .home-page #main .home-featured-story{grid-column:1/-1;min-width:0;border-top:1px solid var(--home-rule);padding-top:clamp(16px,2.2vw,28px)}
 .home-page #main .home-story-link{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:clamp(20px,4vw,60px);align-items:center;color:var(--ink);text-decoration:none}
-.home-page #main .home-story-media{height:clamp(190px,23vw,320px);overflow:hidden;border-radius:8px;background:#19372b}
-.home-page #main .home-story-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 56%}
+.home-page #main .home-story-media{display:flex;align-items:center;justify-content:center;min-width:0;height:auto;background:transparent;overflow:visible}
+.home-page #main .home-story-media img{display:block;width:auto;height:auto;max-width:100%;max-height:clamp(260px,34vw,460px);aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:14px;margin:auto}
 .home-page #main .home-story-copy{min-width:0}
 .home-page #main .home-story-copy .home-story-kicker{font:650 12px/1.4 var(--sans);color:var(--home-quiet);margin:0 0 10px}
 .home-page #main .home-story-copy h3{font:400 clamp(25px,3.4vw,47px)/1.12 var(--serif);letter-spacing:-.035em;margin:0 0 12px;color:var(--ink)}
@@ -313,7 +313,7 @@ html[data-reading-dark=true] .home-page #main .studio-hero .hub-home-heading>p.h
 @media(max-width:680px){
  .home-page #main .studio-home>.my-exams{padding-block:6px 18px}
  .home-page #main .home-story-link,.home-page #main .home-principles{grid-template-columns:minmax(0,1fr)}
- .home-page #main .home-story-media{height:clamp(180px,58vw,280px)}
+ .home-page #main .home-story-media img{max-height:none}
  .home-page #main .home-principles dl{gap:18px}
  .home-page #main .home-principles dl>div{padding-left:10px}
 }
