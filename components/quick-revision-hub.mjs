@@ -1,5 +1,6 @@
 import {oneLinerOverview,addOneLinerUnits} from './csir-one-liners.mjs';
 import {escape, pageIntro, preparationBanner} from './ui.mjs';
+import {revisionModeArt,revisionStudioPage} from './revision-studio.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
 import {recruitmentSubgroups} from './general-exams.mjs';
 import {tableLibraryRoot} from './csir-revision-tables.mjs';
@@ -44,14 +45,15 @@ export function applyQuickRevisionHubs(pages){
   const desc='Choose how you want to revise.';
   const cats=categoriesFor(general);
   const target=c=>path+c[0]+'/';
-  const body=grid(cats.map(c=>card(target(c),c[1],c[2],c[3])));
+  const body='<div class="directory-grid revision-mode-grid">'+cats.map(c=>card(target(c),c[1],c[2],c[3]).replace('<a class="directory-card"','<a class="directory-card" data-revision-mode="'+c[0]+'"').replace('</a>',revisionModeArt(c[0])+'</a>')).join('')+'</div>';
   if(existing){const boundary=existing.content.indexOf('</header>');
    existing.content=boundary>=0?existing.content.slice(0,boundary+9)+body+'</div>':shell('Quick Revision · '+name,desc,[...base,['Quick Revision']],body);existing.description=desc;}
   else add(path,'Quick Revision · '+name,desc,[...base,['Quick Revision']],body);
+  revisionStudioPage(byPath.get(path),'hub');
   
   for(const c of cats){
    const url=target(c);
-   if(byPath.has(url))continue; // Keep the original CSIR table collection and all descendants.
+   if(byPath.has(url)){revisionStudioPage(byPath.get(url),c[0]);continue;} // Keep the original CSIR table collection and all descendants.
    let material='';
    if(c[0]==='one-liners'&&path===csirRoot){
     add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],oneLinerOverview(card,grid));
@@ -63,7 +65,7 @@ export function applyQuickRevisionHubs(pages){
    } else if(general&&c[0]==='formulae'){
     material='<section class="directory-notice"><h2>Arithmetic starter formulae</h2><p>Percentage = part ÷ whole × 100</p><p>Simple interest = P × R × T ÷ 100</p><p>Speed = distance ÷ time</p><p>Average = sum of observations ÷ number of observations</p></section>';
    }
-   add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],material+preparationBanner(path,'All revision methods'));
+   revisionStudioPage(add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],material+preparationBanner(path,'All revision methods')),c[0]);
   }
  }
  // Subject-level revision routes, including the separate GATE XL generator.

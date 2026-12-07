@@ -19,3 +19,14 @@ test('revision dashboards link to existing categories and preserve subject route
  assert.match(map.get(roots[0]+'one-liners/').content,/unit-01\//);
  assert.doesNotMatch(map.get(roots[0]+'one-liners/').content,/Something’s cooking!/);
 });
+
+test('revision studio decorates real modes and leaves unimplemented libraries explicitly pending',()=>{
+ const root='/exams/csir-net/life-sciences/quick-revision/';
+ const p=map.get(root);assert.ok(p.styles.includes('/css/revision-studio.css'));
+ assert.equal((p.content.match(/data-revision-mode=/g)||[]).length,10);
+ assert.equal((p.content.match(/class="revision-mode-art"/g)||[]).length,10);
+ for(const [slug] of revisionCategories){const mode=map.get(root+slug+'/');assert.ok(mode.styles.includes('/css/revision-studio.css'),slug);}
+ assert.match(map.get(root+'flashcards/').content,/<details class="directory-notice">/);
+ assert.match(map.get(root+'one-liners/').content,/Something’s cooking!/);
+ assert.ok(!map.get('/').styles.includes('/css/revision-studio.css'));
+});
