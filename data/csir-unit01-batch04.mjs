@@ -22,21 +22,14 @@ export const atomicBatch04 = [
         "Trigonal planar",
         "Trigonal planar",
         "120° (ideal)",
-        "BF₃; CO₃²⁻"
-      ],
-      [
-        "AX₂E",
-        "Trigonal planar",
-        "Bent",
-        "Typically <120°",
-        "SO₂"
+        "Carbonyl carbon in a peptide group; CO₃²⁻"
       ],
       [
         "AX₄",
         "Tetrahedral",
         "Tetrahedral",
         "109.47° (ideal)",
-        "CH₄; NH₄⁺"
+        "CH₄; NH₄⁺; amino acid α-carbon (approximate)"
       ],
       [
         "AX₃E",
@@ -53,18 +46,11 @@ export const atomicBatch04 = [
         "H₂O"
       ],
       [
-        "AX₅",
-        "Trigonal bipyramidal",
-        "Trigonal bipyramidal",
-        "90°, 120°, 180° (ideal)",
-        "PF₅"
-      ],
-      [
-        "AX₆",
-        "Octahedral",
-        "Octahedral",
-        "90°, 180° (ideal)",
-        "SF₆"
+        "AX₄ (phosphorus)",
+        "Tetrahedral",
+        "Tetrahedral",
+        "Approximately 109.5°",
+        "Phosphate group: four oxygen neighbours"
       ]
     ]
   },
@@ -90,12 +76,6 @@ export const atomicBatch04 = [
         "X(g) → X⁺(g) + e⁻"
       ],
       [
-        "Common units",
-        "Dimensionless (Pauling scale)",
-        "kJ/mol or eV",
-        "kJ/mol or eV"
-      ],
-      [
         "Sign convention",
         "Scale-dependent value",
         "Positive for energetically favourable attachment; attachment energy change has opposite sign",
@@ -114,22 +94,16 @@ export const atomicBatch04 = [
         "Generally decreases"
       ],
       [
-        "Fluorine vs chlorine",
-        "F 3.98 > Cl 3.16 (Pauling)",
-        "Cl ≈349 > F ≈328 kJ/mol",
-        "F ≈1681 > Cl ≈1251 kJ/mol"
-      ],
-      [
-        "Nitrogen vs oxygen",
-        "O 3.44 > N 3.04 (Pauling)",
-        "O ≈141 kJ/mol; attachment to N is unfavourable",
-        "N ≈1402 > O ≈1314 kJ/mol; 2p³ versus 2p⁴"
-      ],
-      [
         "Biochemical interpretation",
         "Helps explain polar bonds and charge distribution",
         "Gas-phase attachment; not aqueous reduction potential",
         "Gas-phase removal; not aqueous oxidation potential"
+      ],
+      [
+        "Biologically common atoms",
+        "Pauling: O 3.44 > N 3.04 > C 2.55 > H 2.20",
+        "Depends on gas-phase atomic state; not a measure of O–H bond polarity",
+        "Depends on isolated atomic state; not a measure of electron transfer between cofactors"
       ]
     ]
   },
@@ -218,7 +192,7 @@ export const atomicBatch04 = [
         "Zn — zinc",
         "Protein-bound Zn²⁺",
         "Lewis-acid catalysis; structural stabilisation",
-        "Carbonic anhydrase; zinc fingers"
+        "Carbonic anhydrase; cysteine/histidine coordination in zinc fingers"
       ],
       [
         "Cu — copper",
@@ -255,6 +229,12 @@ export const atomicBatch04 = [
         "Iodinated tyrosine derivatives",
         "Thyroid hormone synthesis in vertebrates",
         "T₃ and T₄"
+      ],
+      [
+        "Ni — nickel",
+        "Protein-bound Ni",
+        "Catalysis in selected microbial and plant enzymes",
+        "Urease; some hydrogenases"
       ]
     ]
   }

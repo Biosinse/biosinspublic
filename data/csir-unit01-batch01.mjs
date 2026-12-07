@@ -21,15 +21,9 @@ export const unit01Batch01 = [
           ],
           [
             "Rest mass (u, approx.)",
-            "0.000548580",
-            "1.007276",
-            "1.008665"
-          ],
-          [
-            "Mass relative to electron",
-            "1",
-            "≈1836.15",
-            "≈1838.68"
+            "0.00055",
+            "1.0073",
+            "1.0087"
           ],
           [
             "Location in atom",
@@ -45,9 +39,9 @@ export const unit01Batch01 = [
           ],
           [
             "Biological relevance",
-            "Bonding, redox and electron transfer",
-            "Nuclear charge; H⁺ in acid–base chemistry",
-            "Isotope tracers and nuclear stability"
+            "Electron transfer, valence bonding",
+            "Protonation and proton motive force",
+            "Stable and radioactive isotope labels"
           ]
         ]
       },
@@ -57,7 +51,7 @@ export const unit01Batch01 = [
           "Quantity",
           "Symbol / relation",
           "Nature / unit",
-          "Worked example: ¹³C²⁺"
+          "Example (carbon-13)"
         ],
         "rows": [
           [
@@ -93,14 +87,14 @@ export const unit01Batch01 = [
           [
             "Atomic mass of an isotope",
             "m(¹³C)",
-            "Mass; commonly u or Da",
-            "≈13.003355 u for neutral ¹³C"
+            "Mass in u or Da",
+            "Neutral ¹³C ≈13.0034 Da"
           ],
           [
             "Relative isotopic mass",
             "m(isotope)/mᵤ",
             "Dimensionless",
-            "≈13.003355 for neutral ¹³C"
+            "Neutral ¹³C ≈13.0034"
           ],
           [
             "Relative atomic mass of an element sample",
@@ -113,6 +107,12 @@ export const unit01Batch01 = [
             "1 u = m(neutral ¹²C)/12",
             "≈1.660539 × 10⁻²⁷ kg",
             "Neutral ¹²C has mass exactly 12 u"
+          ],
+          [
+            "Mass spectrometry example",
+            "m/z (mass-to-charge ratio)",
+            "For an ion of mass ≈13 Da and charge +2",
+            "Approximate m/z ≈6.5; not atomic number"
           ]
         ]
       },
@@ -169,9 +169,9 @@ export const unit01Batch01 = [
           ],
           [
             "Chemical behaviour",
-            "Usually similar; isotope effects possible",
-            "Not necessarily similar",
-            "Not necessarily similar"
+            "Similar chemistry; mass-dependent isotope effects possible",
+            "Different elements; chemical behaviour can differ",
+            "Different elements; chemical behaviour can differ"
           ]
         ]
       }
