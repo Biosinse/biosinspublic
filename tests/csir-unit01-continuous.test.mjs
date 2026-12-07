@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Batches 01–08 have 24 native comparison tables on two continuous topic pages',()=>{
+test('Batches 01–09 have 27 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,6]);
- assert.equal(unit01TableCount,24);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,9]);
+ assert.equal(unit01TableCount,27);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -39,4 +39,12 @@ test('Atomic structure collection excludes irrelevant nuclear-particle trivia an
  assert.equal(tables[12].rows.length,6);
  assert.ok(tables[4].rows.some(r=>r[0]==='³²P'));
  assert.ok(tables[4].rows.some(r=>r[0]==='¹⁸F'));
+});
+
+
+test('Hydrogen bond tables distinguish conventional acceptors and intrachain/interchain interactions',()=>{
+ const [,s]=unit01Sections;
+ assert.equal(s.tables[7].rows.find(r=>r[0]==='Backbone amide N–H')[2],'No');
+ assert.match(s.tables[7].rows.find(r=>r[0]==='Histidine imidazole')[3],/protonated imidazolium/);
+ assert.match(s.tables[8].rows.find(r=>r[0]==='Protein β sheet')[2],/separate polypeptides/);
 });
