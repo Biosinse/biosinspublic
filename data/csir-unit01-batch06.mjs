@@ -65,13 +65,23 @@ export const atomicBatch06 = [
       ],
       [
         "Meso form",
-        "Achiral despite stereocentres; mirror image is superimposable",
+        "A meso compound is not one of a pair of distinct enantiomers",
         "Meso-tartaric acid is a diastereomer of either chiral tartaric acid enantiomer"
       ],
       [
         "Separation",
         "Often requires chiral discrimination (e.g. chiral chromatography)",
         "Ordinary achiral separation can work if properties differ"
+      ],
+      [
+        "Racemic mixture",
+        "Equimolar enantiomers: net optical rotation cancels",
+        "A mixture of diastereomers need not have zero rotation"
+      ],
+      [
+        "Anomers",
+        "Not necessarily enantiomeric",
+        "α- and β-D-glucopyranose are diastereomers differing only at the anomeric carbon"
       ]
     ]
   },
@@ -152,6 +162,11 @@ export const atomicBatch06 = [
         "Biological context",
         "Useful for precise stereochemical naming",
         "Most chiral ribosomally incorporated amino acids are L; DNA/RNA sugars are of D configuration"
+      ],
+      [
+        "Bacterial cell wall",
+        "R/S can describe each chiral amino acid",
+        "D-alanine and D-glutamate occur in bacterial peptidoglycan; ribosomal protein amino acids are predominantly L"
       ]
     ],
     "abbreviations": [
@@ -227,6 +242,11 @@ export const atomicBatch06 = [
         "Distinction from configurational isomerism",
         "Different connectivity rather than different configuration",
         "Ordinary torsional changes preserve stereocentre configuration; slowly interconverting atropisomers require special treatment"
+      ],
+      [
+        "Glucose ring conformation",
+        "Glucose/fructose differ in constitution",
+        "A chair flip does not convert α-D-glucopyranose into β-D-glucopyranose"
       ]
     ],
     "abbreviations": [

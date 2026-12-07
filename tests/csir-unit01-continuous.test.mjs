@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Batches 01–06 have eighteen native comparison tables on the first continuous topic page',()=>{
+test('Batches 01–07 have 21 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18]);
- assert.equal(unit01TableCount,18);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,3]);
+ assert.equal(unit01TableCount,21);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -19,11 +19,11 @@ test('Batches 01–06 have eighteen native comparison tables on the first contin
   assert.ok(s.tables.every(t=>t.headers.length>=2&&t.rows.every(r=>r.length===t.headers.length&&r.every(Boolean))));
   for(let i=1;i<=s.tables.length;i++){const id='table-'+String(i).padStart(2,'0');assert.ok(html.includes('href="#'+id+'"'));assert.ok(html.includes('id="'+id+'"'));}
   const imgs=[...html.matchAll(/<img src="(\/assets\/csir\/unit01\/original\/[^"]+)"[^>]+loading="lazy"/g)];
-  assert.equal(imgs.length,18);
-  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,9);
+  assert.equal(imgs.length,s.tables.length);
+  assert.equal((html.match(/class="unit01-abbreviations"/g)||[]).length,s.slug==='chemical-bonds'?2:9);
   assert.doesNotMatch(html,/ATP<\/strong> — adenosine triphosphate/);
-  assert.match(html,/CIP<\/strong> — Cahn–Ingold–Prelog/);
-  assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
+  if(s.slug==='atoms-and-molecular-structure')assert.match(html,/CIP<\/strong> — Cahn–Ingold–Prelog/);
+  if(s.slug==='atoms-and-molecular-structure')assert.match(html,/VSEPR<\/strong> — valence-shell electron-pair repulsion/);
   for(const [,img] of imgs)assert.equal((readFileSync(new URL('..'+img,import.meta.url),'utf8').match(/Biosins\.com/g)||[]).length,15);
   assert.equal(pages.filter(p=>p.path.startsWith(url)).length,1);
  }

@@ -74,18 +74,18 @@ export const atomicBatch03 = [
         "n − 1"
       ],
       [
-        "Penetration towards nucleus (same n, typical many-electron atom)",
-        "Greatest",
-        "Less than s",
-        "Less than p",
-        "Least"
-      ],
-      [
         "Representative chemical role",
         "H 1s bonding",
         "C, N, O valence bonding and π systems",
         "Fe, Zn and other transition-metal chemistry",
         "Lanthanide electronic structure and specialised probes"
+      ],
+      [
+        "Maximum electrons in shell n",
+        "2n² across all allowed subshells",
+        "2n² across all allowed subshells",
+        "2n² across all allowed subshells",
+        "2n² across all allowed subshells"
       ]
     ]
   },
@@ -129,16 +129,16 @@ export const atomicBatch03 = [
         "Two other 2p orbitals remain singly occupied"
       ],
       [
-        "Common energy-order example",
-        "4s often fills before 3d in neutral atoms near K and Ca",
-        "Does not prescribe which subshell fills first",
-        "Does not establish relative energies of 4s and 3d"
-      ],
-      [
         "Biological relevance",
         "Predicts valence electron configurations",
         "Explains occupancy constraints",
         "Helps interpret unpaired electrons and paramagnetism; ligand fields can modify spin states"
+      ],
+      [
+        "Unpaired electrons in neutral atoms",
+        "C: 2; N: 3; O: 2 in their ground states",
+        "Opposite spin projections can share an orbital",
+        "Pairing occurs only after single occupation of the three degenerate p orbitals in these examples"
       ]
     ]
   },
@@ -207,9 +207,9 @@ export const atomicBatch03 = [
       ],
       [
         "Representative biological functional group",
-        "Alkynyl group in some natural products",
-        "Carbonyl carbon of a peptide bond; aromatic carbons",
-        "α-carbon of a typical amino acid"
+        "Alkynyl groups in specialised natural products",
+        "Carbonyl carbon, aromatic ring carbons, unsaturated fatty acid C=C",
+        "α-carbon of most amino acids; saturated fatty acid carbons"
       ],
       [
         "Protein backbone example",

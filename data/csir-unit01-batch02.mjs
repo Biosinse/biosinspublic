@@ -45,8 +45,8 @@ export const atomicBatch02 = [
       ],
       [
         "Detection in biological studies",
-        "Mass spectrometry, density separation or NMR where applicable",
-        "Liquid scintillation, autoradiography or radiation detectors suited to emission"
+        "Mass spectrometry, density-gradient separation or NMR for suitable isotopes",
+        "Scintillation counting, autoradiography or other emission-specific detection"
       ],
       [
         "Hydrogen isotopes",
@@ -72,6 +72,11 @@ export const atomicBatch02 = [
         "After three physical half-lives",
         "100% remains, if no other losses",
         "12.5% of initial parent nuclei remain"
+      ],
+      [
+        "Pulse–chase labelling",
+        "Track labelled material by mass or density where suitable",
+        "Track incorporation and subsequent movement or turnover of radiolabel; correct for physical decay if relevant"
       ]
     ]
   },
@@ -94,13 +99,13 @@ export const atomicBatch02 = [
         "¹³C",
         "Stable",
         "[U-¹³C₆]glucose",
-        "Glycolysis produces M+3 lactate from fully labelled glucose, before dilution or label redistribution"
+        "Direct glycolytic conversion to lactate gives three ¹³C atoms per lactate (M+3); dilution and metabolic redistribution alter observed labelling"
       ],
       [
         "¹⁵N",
         "Stable",
         "¹⁵NH₄Cl; ¹⁵N-labelled glutamine",
-        "Meselson–Stahl DNA density labelling; nitrogen incorporation into metabolites"
+        "Meselson–Stahl experiment: hybrid DNA after one generation in ¹⁴N; hybrid and light DNA after two generations"
       ],
       [
         "¹⁸O",
@@ -123,8 +128,8 @@ export const atomicBatch02 = [
       [
         "³²P",
         "β⁻; ≈14.3 days",
-        "[γ-³²P]ATP; labelled phage DNA",
-        "Kinase-mediated phosphate transfer; Hershey–Chase DNA labelling"
+        "[γ-³²P]ATP; [α-³²P]dNTP; labelled phage DNA",
+        "Kinases transfer γ-phosphate; DNA polymerases retain α-phosphate; Hershey–Chase DNA label"
       ],
       [
         "³⁵S",
@@ -179,21 +184,21 @@ export const atomicBatch02 = [
         "Orbital angular momentum (azimuthal)",
         "ℓ",
         "0, 1, …, n−1",
-        "Subshell; orbital angular momentum magnitude √[ℓ(ℓ+1)]ℏ",
+        "Subshell (s, p, d, f for ℓ=0,1,2,3)",
         "ℓ = 2"
       ],
       [
         "Magnetic orbital",
         "mℓ",
         "−ℓ, …, 0, …, +ℓ",
-        "Orbital angular momentum projection mℓℏ",
+        "Specifies angular momentum projection; 2ℓ+1 allowed values",
         "−2, −1, 0, +1 or +2"
       ],
       [
         "Spin projection",
         "mₛ",
         "+½ or −½",
-        "Electron spin angular momentum projection mₛℏ; spin quantum number s = ½",
+        "Two possible spin projections per spatial orbital",
         "Either +½ or −½"
       ]
     ]

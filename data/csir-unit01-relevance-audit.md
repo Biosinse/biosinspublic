@@ -18,3 +18,46 @@ Rows before: 227; after: 192.
 - Major and trace mineral elements in human nutrition: Repeated element-by-element functions already covered in Table 012; condensed into group comparison
 - Enantiomers and diastereomers: Geometric isomer example
 - Constitutional and conformational isomerism: Bond order pattern; Small molecule example
+
+## Syllabus-first revamp and Batch 07
+Official revised syllabus page 2 explicitly covers atoms, molecules, chemical bonds (A), biomolecule composition (B), and stabilising interactions (C). Cross-link isotope tracing to Methods in Biology and stereochemistry to biomolecule structure. Do not equate absent prior questions with exclusion from syllabus.
+Verified official paper: December 2018 Life Sciences booklet C, Q75, printed p.21, tests relative bond energies. Source: https://www.csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20190705141922696lifeC_Dec2018.pdf#page=21 . Treat ionic interaction energy as environment-dependent rather than a universal constant. Detailed energy comparison will follow in the scheduled bond energy table. No assertion of PYQ frequency or exact links for the other 20 tables.
+Scientific sources inspected: https://www.ncbi.nlm.nih.gov/books/NBK26883/ ; https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding ; https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds ; https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7486293/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4528797/ .
+Potential question directions (editorial, not actual PYQs): isotope label retention, molecular dipole cancellation, metal chelation, charge screening, peptide resonance, cis unsaturation, chirality recognition.
+
+- 1: revised Rest mass (u, approx.)
+- 1: removed Mass relative to electron
+- 1: revised Biological relevance
+- 2: revised Atomic mass of an isotope
+- 2: revised Relative isotopic mass
+- 2: added Mass spectrometry example
+- 3: revised Chemical behaviour
+- 4: revised Detection in biological studies
+- 4: added Pulse–chase labelling
+- 5: revised ¹³C
+- 5: revised ³²P
+- 5: revised ¹⁵N
+- 6: revised Orbital angular momentum (azimuthal)
+- 6: revised Magnetic orbital
+- 6: revised Spin projection
+- 7: added Maximum electrons in shell n
+- 7: removed Penetration towards nucleus (same n, typical many-electron atom)
+- 8: removed Common energy-order example
+- 8: added Unpaired electrons in neutral atoms
+- 9: revised Representative biological functional group
+- 10: revised AX₃
+- 10: revised AX₄
+- 10: removed AX₂E, AX₅, AX₆
+- 10: added AX₄ (phosphorus)
+- 11: removed Common units, Fluorine vs chlorine, Nitrogen vs oxygen
+- 11: added Biologically common atoms
+- 12: revised Zn — zinc
+- 12: added Ni — nickel
+- 14: revised Amide
+- 14: added Phosphoanhydride
+- 14: added Hemiacetal / hemiketal
+- 16: revised Meso form
+- 16: added Racemic mixture
+- 16: added Anomers
+- 17: added Bacterial cell wall
+- 18: added Glucose ring conformation

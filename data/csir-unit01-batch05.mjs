@@ -94,8 +94,8 @@ export const atomicBatch05 = [
       [
         "Amide",
         "R–C(=O)–NH–R′",
-        "Resonance-stabilised; usually neutral; carbonyl O accepts and N–H donates hydrogen bonds",
-        "Peptide backbone; asparagine side chain"
+        "Resonance; generally neutral; carbonyl O accepts H-bonds; N–H donates if present",
+        "Peptide backbone; asparagine and glutamine side chains"
       ],
       [
         "Thiol (sulfhydryl)",
@@ -156,6 +156,18 @@ export const atomicBatch05 = [
         "Five-membered aromatic ring with two N atoms",
         "Protonation can change near physiological pH; histidine side-chain pKa ≈6 in free amino acid",
         "Histidine; enzyme acid–base catalysis"
+      ],
+      [
+        "Phosphoanhydride",
+        "P–O–P linkage",
+        "Charged phosphate groups; favourable hydrolysis depends on reactants, products and conditions",
+        "ATP and other nucleoside triphosphates"
+      ],
+      [
+        "Hemiacetal / hemiketal",
+        "C bearing –OH and –OR at same former carbonyl centre",
+        "Ring closure can generate an anomeric centre",
+        "Cyclic glucose and fructose"
       ]
     ]
   },
