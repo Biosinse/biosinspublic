@@ -3,7 +3,24 @@ on:
   pull_request:
     paths:
       - 'components/csir-*-revision*.mjs'
+      - 'data/csir-unit01-*.mjs'
+      - 'assets/csir/unit01/original/**'
+      - 'tests/csir-unit01-continuous.test.mjs'
+      - 'tests/csir-unit01-tables-browser.py'
+      - 'tests/unit01-table-validation-scope.test.mjs'
+      - 'scripts/unit01-table-validation-scope.mjs'
+      - 'scripts/build-unit01-table-fixture.mjs'
       - 'components/csir-revision-tables.mjs'
+      - 'components/csir-one-liners.mjs'
+      - 'css/csir-one-liners.css'
+      - 'js/csir-one-liners.js'
+      - 'tests/csir-one-liners-browser.py'
+      - 'tests/csir-one-liners.test.mjs'
+      - 'data/csir-one-liners-*.mjs'
+      - 'data/csir-one-liners-*.md'
+      - 'scripts/build-one-liner-fixture.mjs'
+      - 'scripts/one-liner-validation-scope.mjs'
+      - 'tests/one-liner-validation-scope.test.mjs'
       - 'components/revision-reader-ui.mjs'
       - 'components/exam-directory.mjs'
       - 'css/revision-reader-v2.css'
@@ -24,6 +41,7 @@ on:
       - 'components/csir-pyp-practice.mjs'
       - 'tests/csir-pyp-practice-browser.py'
       - 'components/ui.mjs'
+      - 'tests/minimal-header-browser.py'
       - 'components/card-visuals.mjs'
       - 'components/scientific-icons.mjs'
       - 'components/general-exams.mjs'
@@ -38,16 +56,70 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm run build
+      - name: Identify isolated reader or header changes
+        id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          header_only=false
+          one_liner_only=false
+          unit01_tables_only=false
+          if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
+            if [ "$(git diff --name-only -z "$BASE" "$HEAD" | node scripts/one-liner-validation-scope.mjs)" = one-liners ]; then
+              one_liner_only=true
+            fi
+            if [ "$(git diff --name-only -z "$BASE" "$HEAD" | node scripts/unit01-table-validation-scope.mjs)" = unit01-tables ]; then
+              unit01_tables_only=true
+            fi
+            header_only=true
+            header_changed=false
+            while IFS= read -r file; do
+              case "$file" in
+                components/ui.mjs|css/editorial-design.css|tests/sitewide-design.test.mjs|tests/minimal-header-browser.py) header_changed=true ;;
+                .github/workflows/revision-reader-qa.yml|.github/workflows/validate.yml|.github/workflows/pages.yml) ;;
+                *) header_only=false ;;
+              esac
+            done <<< "$changed"
+            if [ "$header_changed" != true ]; then header_only=false; fi
+          fi
+          echo "header_only=$header_only" >> "$GITHUB_OUTPUT"
+          echo "one_liner_only=$one_liner_only" >> "$GITHUB_OUTPUT"
+          echo "unit01_tables_only=$unit01_tables_only" >> "$GITHUB_OUTPUT"
+      - if: steps.scope.outputs.one_liner_only == 'true'
+        run: node scripts/build-one-liner-fixture.mjs
+      - if: steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: npm run build
+      - if: steps.scope.outputs.unit01_tables_only == 'true'
+        run: node scripts/build-unit01-table-fixture.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install playwright==1.55.0
-      - run: python tests/revision-reader-browser.py
-      - run: python tests/site-navigation-browser.py
-      - run: python tests/sitewide-theme-browser.py
-      - run: python tests/gate-xl-2027-browser.py
-      - run: python tests/csir-pyp-practice-browser.py
+      - if: steps.scope.outputs.unit01_tables_only == 'true'
+        run: python tests/csir-unit01-tables-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/revision-reader-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/site-navigation-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/sitewide-theme-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/gate-xl-2027-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/csir-pyp-practice-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/csir-one-liners-browser.py
+      - if: steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/minimal-header-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        with:
+          name: minimal-header-preview
+          path: header-preview/
+          retention-days: 7

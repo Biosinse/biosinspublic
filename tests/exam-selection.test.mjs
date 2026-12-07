@@ -9,7 +9,8 @@ test('personal exam catalogue has real destinations and distinct stable identiti
  assert.ok(leaves.length>50);assert.equal(new Set(leaves.map(n=>n.id)).size,leaves.length);
  for(const path of ['/exams/csir-net/life-sciences/','/exams/general/central/ssc/cgl/','/exams/general/state/karnataka/fda-sda/'])assert.ok(leaves.some(n=>n.path===path),path);
  const home=pages.find(p=>p.path==='/');
- assert.ok(home.content.indexOf('id="my-exams"')>home.content.indexOf('id="home-general-title"'));
+ assert.ok(home.content.indexOf('id="my-exams"')>home.content.indexOf('id="studio-heading"'));
+ assert.ok(home.content.indexOf('id="my-exams"')<home.content.indexOf('id="home-general-title"'));
  assert.ok(home.scripts.includes('/js/exam-selection.js'));
  assert.doesNotMatch(home.content,/data-workspace-recent|data-workspace-favourites|data-continue/);
 });

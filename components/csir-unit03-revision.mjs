@@ -26,11 +26,11 @@ export function detailedUnit({
  }));
  outline.forEach(([l,heading,topics])=>{
   const path=section(root,l), sc=[...uc,['Section '+l,path]];
-  const toc='<section class="hy-outline">'+revisionHeading('Subsection roadmap','branch')+'<p class="hy-outline-intro">Open a concept for comparisons, figures and the exam takeaway.</p><ol>'+topics.map((name,i)=>{
+  const toc='<section class="hy-outline" aria-label="Subsections"><ol>'+topics.map((name,i)=>{
    const k=l+(i+1),n=content[k]?.length||0;
-   return '<li class="'+(n?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(n?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+k+'</span><strong>'+escape(name)+'</strong><span class="hy-topic-status">'+(n?n+(n===1?' table':' tables'):previews?'Table in preparation':'In preparation')+'</span></div>'+(n?revisionButton(topic(root,k),'Open tables',{primary:true}):previews?revisionButton(topic(root,k),'Open study page'):'<span class="hy-pending-label">Planned</span>')+'</li>';
-  }).join('')+'</ol></section><div class="hy-nav-buttons">'+revisionButton(root,'All unit sections',{back:true})+'</div>';
-  addPage(path,'Section '+l+' · '+heading,'Concept-wise comparison tables in syllabus order.',[...uc,['Section '+l]],toc);
+   return '<li class="'+(n?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(n?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+k+'</span><strong>'+escape(name)+'</strong><span class="hy-topic-status">'+(n?n+(n===1?' table':' tables'):previews?'Table in preparation':'In preparation')+'</span></div>'+(n?revisionButton(topic(root,k),'Open tables',{primary:true,symbol:null}):previews?revisionButton(topic(root,k),'Open study page',{symbol:null}):'<span class="hy-pending-label">Planned</span>')+'</li>';
+  }).join('')+'</ol></section>';
+  addPage(path,'Section '+l+' · '+heading,'',[...uc,['Section '+l]],toc);
   topics.forEach((name,j)=>{
    const k=l+(j+1),items=content[k]||[];if(!items.length&&!previews)return;
    const sub=topic(root,k),ac=[...sc,[k+' · '+name,sub]],ord=topicNavigation.findIndex(o=>o.k===k);

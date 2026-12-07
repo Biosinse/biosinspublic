@@ -125,10 +125,35 @@ export const literaryAwardsBank={
 2024|ಕೃಷ್ಣಮೂರ್ತಿ ಬಿಳಿಗೆರೆ|ಛೂಮಂತ್ರಯ್ಯನ ಕಥೆಗಳು · ಕಥಾಸಂಕಲನ; ಮೊದಲ ಪ್ರಕಟಣೆ 2021.|Short stories; first published in 2021.
 2025|ಕೆ. ಶಿವಲಿಂಗಪ್ಪ ಹಂದಿಹಾಳು|ನೋಟ್‌ಬುಕ್ · ಕಥಾಸಂಕಲನ; ಮೊದಲ ಪ್ರಕಟಣೆ 2021.|Notebook; first published in 2021.
 `),
- g('ಅನುವಾದ ಪುರಸ್ಕಾರ — ಆಯ್ದ ಕನ್ನಡ ದಾಖಲೆಗಳು','Selected Sahitya Akademi Translation Prize records, Kannada',`
+ g('ಅನುವಾದ ಪುರಸ್ಕಾರ — ಕನ್ನಡ','Sahitya Akademi Translation Prize, Kannada',`
+1990|ಎಸ್. ವಿ. ಪರಮೇಶ್ವರ ಭಟ್ಟ|ಕನ್ನಡ ಕಾಳಿದಾಸ ಮಹಾಸಂಪುಟ · ಕಾಳಿದಾಸನ ಸಂಸ್ಕೃತ ಕೃತಿಗಳ ಅನುವಾದ.|Kalidasa collection, Sanskrit to Kannada.
+1991|ಎಚ್. ಎಸ್. ವೆಂಕಟೇಶಮೂರ್ತಿ|ಋತುವಿಲಾಸ · ಕಾಳಿದಾಸನ ಋತುಸಂಹಾರದ ಅನುವಾದ.|Ritusamhara, Sanskrit poetry.
+1992|ಸರಸ್ವತಿ ಗಜಾನನ ರಿಸಬುಡ್|ವಾಲ್ಮೀಕಿ ರಾಮಾಯಣ ಶಾಪ ಮತ್ತು ವರ · ಶ್ರೀಪಾದ ರಘುನಾಥ ಭಿಡೆಯ ಮರಾಠಿ ಕೃತಿ.|Marathi work by Shripad Raghunath Bhide.
+1993|ಕೀರ್ತಿನಾಥ ಕುರ್ತಕೋಟಿ|ಮರಾಠಿ ಸಂಸ್ಕೃತಿ: ಕೆಲವು ಸಮಸ್ಯೆಗಳು · ಶಂ. ಬಾ. ಜೋಶಿಯವರ ಕೃತಿ.|Marathi literary and cultural criticism.
+1994|ಪ್ರಧಾನ ಗುರುದತ್ತ|ಜಯ ಯೌಧೇಯ · ರಾಹುಲ ಸಾಂಕೃತ್ಯಾಯನರ ಹಿಂದಿ ಕಾದಂಬರಿ.|Hindi novel by Rahul Sankrityayan.
+1995|ತಿಪ್ಪೇಸ್ವಾಮಿ|ನಿರ್ಮಲಾ · ಪ್ರೇಮಚಂದರ ಹಿಂದಿ ಕಾದಂಬರಿ.|Premchand's Nirmala.
+1996|ಶೇಷನಾರಾಯಣ|ಹದಿನೆಂಟನೆಯ ಅಕ್ಷರೇಖೆ · ಅಶೋಕಮಿತ್ರನ್ ಅವರ ತಮಿಳು ಕಾದಂಬರಿ.|Tamil novel by Ashokamitran.
 1997|ನೀರ್ಪಾಜೆ ಭೀಮ ಭಟ್ಟ|ಕಲ್ಹಣನ ರಾಜತರಂಗಿಣಿ (ಸಂಪುಟ 1–2) · ಸಂಸ್ಕೃತದಿಂದ ಕನ್ನಡಕ್ಕೆ.|Translated Kalhana’s Rajatarangini.
+1998|ಸಿ. ರಾಘವನ್|ಇಂದುಲೇಖಾ · ಒ. ಚಂದು ಮೆನನ್ ಅವರ ಮಲಯಾಳಂ ಕಾದಂಬರಿ.|Malayalam novel Indulekha.
+1999|ವಾಮನ ಡಿ. ಬೇಂದ್ರೆ|ಕೋಸಲಾ · ಭಾಲಚಂದ್ರ ನೆಮಾಡೆಯವರ ಮರಾಠಿ ಕಾದಂಬರಿ.|Marathi novel Kosala.
+2000|ಎಲ್. ಬಸವರಾಜು|ಬುದ್ಧ ಚರಿತೆ · ಅಶ್ವಘೋಷನ ಸಂಸ್ಕೃತ ಕಾವ್ಯ.|Buddhacharita by Ashvaghosha.
 2001|ಬನ್ನಂಜೆ ಗೋವಿಂದಾಚಾರ್ಯ|ಆವೆಯ ಮಣ್ಣಿನ ಆಟದ ಬಂಡಿ · ಶೂದ್ರಕನ ಮೃಚ್ಛಕಟಿಕದ ಕನ್ನಡ ಅನುವಾದ.|Kannada translation of Śūdraka’s Sanskrit play.
 2002|ವೀಣಾ ಶಾಂತೇಶ್ವರ|ನದಿ ದ್ವೀಪಗಳು · ಅಜ್ಞೇಯರ ಹಿಂದಿ ಕಾದಂಬರಿಯ ಅನುವಾದ.|Translated Agyeya’s Nadi Ke Dweep.
+2003|ಸ್ನೇಹಲತಾ ರೋಹಿಡೇಕರ್|ವಿಚಿತ್ರ ವರ್ಣ · ರಬಿ ಪಟ್ಟನಾಯಕ್ ಅವರ ಒಡಿಯಾ ಕಥೆಗಳು.|Odia short stories.
+2004|ಚಂದ್ರಕಾಂತ ಎಂ. ಪೋಕಳೆ|ಮಹಾನಾಯಕ · ವಿಶ್ವಾಸ ಪಾಟೀಲರ ಮರಾಠಿ ಕಾದಂಬರಿ.|Marathi novel Mahanayak.
+2005|ಪಂಚಾಕ್ಷರಿ ಹಿರೇಮಠ|ಹೇಮಂತ ಋತುವಿನ ಸ್ವರಗಳು · ಕುರ್ರತುಲ್‌ಐನ್ ಹೈದರ್ ಅವರ ಉರ್ದು ಕಥೆಗಳು.|Urdu stories by Qurratulain Hyder.
+2006|ಆರ್. ಎಸ್. ಲೋಕಾಪುರ|ಕನ್ನಡ ಜ್ಞಾನೇಶ್ವರಿ · ಜ್ಞಾನೇಶ್ವರರ ಮರಾಠಿ ಕೃತಿ.|Marathi Jnaneshwari.
+2007|ಆರ್. ಲಕ್ಷ್ಮೀನಾರಾಯಣ|ಕನ್ನಡ ವಕ್ರೋಕ್ತಿ · ಕುಂತಕನ ಸಂಸ್ಕೃತ ಕಾವ್ಯಶಾಸ್ತ್ರದ ಕೃತಿ.|Vakroktijivita, Sanskrit poetics.
+2008|ಹಸನ್ ನಯೀಂ ಸುರಕೋಡ|ರಸೀದಿ ಟಿಕೇಟು · ಅಮೃತಾ ಪ್ರೀತಂ ಅವರ ಆತ್ಮಕಥೆ.|Amrita Pritam's autobiography.
+2009|ಡಿ. ಎನ್. ಶ್ರೀನಾಥ್|ಭೀಷ್ಮ ಸಾಹ್ನಿಯವರ ಪ್ರಾತಿನಿಧಿಕ ಕಥೆಗಳು · ಹಿಂದಿಯಿಂದ ಕನ್ನಡಕ್ಕೆ.|Hindi stories by Bhisham Sahni.
+2010|ಎ. ಜಾನಕಿ|ಗೋದಾನ · ಪ್ರೇಮಚಂದರ ಹಿಂದಿ ಕಾದಂಬರಿ.|Premchand's Godan.
+2011|ತಮಿಳ್ ಸೆಲ್ವಿ|ನಾನು ಅವನಲ್ಲ... ಅವಳು...! · ಲಿವಿಂಗ್ ಸ್ಮೈಲ್ ವಿದ್ಯಾ ಅವರ ಆತ್ಮಕಥೆ.|Autobiography of Living Smile Vidya.
+2012|ಕೆ. ಕೆ. ನಾಯರ್ ಮತ್ತು ಅಶೋಕ್ ಕುಮಾರ್|ಹಗ್ಗ (ಮೂರು ಭಾಗಗಳು) · ತಕಳಿ ಶಿವಶಂಕರ ಪಿಳ್ಳೈ ಅವರ ಮಲಯಾಳಂ ಕಾದಂಬರಿ.|Kayar, Malayalam novel.
+2013|ಜೆ. ಪಿ. ದೊಡ್ಡಮನಿ|ಮಹಾತ್ಮ ಜ್ಯೋತಿರಾವ್ ಫುಲೆ · ಧನಂಜಯ ಕೀರ್ ಅವರ ಜೀವನಚರಿತ್ರೆ.|Biography by Dhananjay Keer.
+2014|ಜಿ. ಎನ್. ರಂಗನಾಥ ರಾವ್|ಮೋಹನ್ ದಾಸ್: ಒಂದು ಸತ್ಯ ಕಥೆ · ರಾಜಮೋಹನ್ ಗಾಂಧಿಯವರ ಇಂಗ್ಲಿಷ್ ಜೀವನಚರಿತ್ರೆ.|Biography by Rajmohan Gandhi.
+2015|ಎನ್. ದಾಮೋದರ ಶೆಟ್ಟಿ|ಕೊಚ್ಚರೇತಿ · ನಾರಾಯಣರ ಮಲಯಾಳಂ ಕಾದಂಬರಿ.|Malayalam novel Kocharethi.
+2016|ಒ. ಎಲ್. ನಾಗಭೂಷಣಸ್ವಾಮಿ|ಎ. ಕೆ. ರಾಮಾನುಜನ್: ಆಯ್ದ ಪ್ರಬಂಧಗಳು · ಇಂಗ್ಲಿಷ್ ಪ್ರಬಂಧಗಳ ಕನ್ನಡ ಅನುವಾದ.|Selected essays of A. K. Ramanujan.
+2017|ಎಚ್. ಎಸ್. ಶ್ರೀಮತಿ|ಮಹಾಶ್ವೇತಾ ದೇವಿಯವರ ಕಥಾಸಾಹಿತ್ಯ (ಭಾಗ 1 ಮತ್ತು 2) · ಬಂಗಾಳಿ ಕಥೆಗಳ ಅನುವಾದ.|Selected stories by Mahasweta Devi.
 2018|ಗಿರಡ್ಡಿ ಗೋವಿಂದರಾಜ|ಜಯ: ಮಹಾಭಾರತ ಸಚಿತ್ರ ಮರುಕಥನ · ದೇವದತ್ತ ಪಟ್ಟನಾಯಕ್ ಅವರ ಇಂಗ್ಲಿಷ್ ಕೃತಿಯ ಅನುವಾದ.|Translated Jaya from English.
 2019|ವಿಠಲರಾವ್ ಟಿ. ಗಾಯಕ್ವಾಡ್|ದಲಿತ ಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ ಪ್ರಜ್ಞೆ · ಶರಣ್‌ಕುಮಾರ್ ಲಿಂಬಾಳೆಯ ಮರಾಠಿ ಕೃತಿಯ ಅನುವಾದ.|Translated a book of Dalit literary criticism from Marathi.
 2020|ಎಸ್. ನಟರಾಜ ಬೂದಾಳು|ಸರಹಪಾದ · ತತ್ತ್ವ ಮತ್ತು ದೋಹೆಗಳ ಸಂಗ್ರಹದ ಅನುವಾದ.|Translation of Saraha’s philosophical works.
@@ -140,6 +165,57 @@ export const literaryAwardsBank={
  g('ಇತರ ಸಂಸ್ಥೆಗಳು — ಆಯ್ದ ದಾಖಲೆಗಳು','Selected awards from other institutions',`
 2007|ಎಂ. ವೀರಪ್ಪ ಮೊಯ್ಲಿ|ಭಾರತೀಯ ಜ್ಞಾನಪೀಠ ಸಂಸ್ಥೆಯ ಮೂರ್ತಿದೇವಿ ಪ್ರಶಸ್ತಿ (ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಗಿಂತ ಭಿನ್ನ).|Moortidevi Award, a different prize from Jnanpith.
 2025|ಬಾನು ಮುಷ್ತಾಕ್ (ಲೇಖಕಿ), ದೀಪಾ ಭಾಸ್ತಿ (ಅನುವಾದಕಿ)|ಹಾರ್ಟ್ ಲ್ಯಾಂಪ್ · ಅಂತರರಾಷ್ಟ್ರೀಯ ಬುಕರ್ ಪ್ರಶಸ್ತಿ; ಕನ್ನಡದ ಮೂಲ ಕಥೆಗಳ ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ್ಕೆ ನೀಡಿದ ಪ್ರಶಸ್ತಿ.|Heart Lamp won the International Booker Prize for a translation from Kannada.
+`),
+ g('ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್ — ಕನ್ನಡ','Sahitya Akademi Fellowship, Kannada',`
+1973|ಮಾಸ್ತಿ ವೆಂಕಟೇಶ ಅಯ್ಯಂಗಾರ್|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್; ವಾರ್ಷಿಕ ಕೃತಿ ಪ್ರಶಸ್ತಿಯಿಂದ ಭಿನ್ನ.|Fellowship, not an annual book award.
+1979|ಕುವೆಂಪು (ಕೆ. ವಿ. ಪುಟ್ಟಪ್ಪ)|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿಯ ಅತ್ಯುನ್ನತ ಸಾಹಿತ್ಯ ಗೌರವ.|Akademi Fellowship.
+1985|ಕೆ. ಶಿವರಾಮ ಕಾರಂತ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್; ಜ್ಞಾನಪೀಠದ ವರ್ಷ 1977.|Fellowship, distinct from Jnanpith.
+1989|ವಿ. ಕೃ. ಗೋಕಾಕ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+1994|ಪು. ತಿ. ನರಸಿಂಹಾಚಾರ್|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+1999|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+2004|ಯು. ಆರ್. ಅನಂತಮೂರ್ತಿ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+2014|ಎಸ್. ಎಲ್. ಭೈರಪ್ಪ|ಫೆಲೋಶಿಪ್‌ಗೆ ಆಯ್ಕೆಯಾದ ವರ್ಷ; ಪ್ರದಾನ ಸಮಾರಂಭ 2015ರಲ್ಲಿ ನಡೆಯಿತು.|Elected in 2014.
+2024|ಚಂದ್ರಶೇಖರ ಕಂಬಾರ|ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್.|Akademi Fellowship.
+`),
+ g('ಪಂಪ ಪ್ರಶಸ್ತಿ — ಕರ್ನಾಟಕ ಸರ್ಕಾರ','Pampa Award',`
+1987|ಕುವೆಂಪು (ಕೆ. ವಿ. ಪುಟ್ಟಪ್ಪ)|ಶ್ರೀರಾಮಾಯಣ ದರ್ಶನಂ; ಪಂಪ ಪ್ರಶಸ್ತಿಯ ಮೊದಲ ಪುರಸ್ಕೃತರು.|First recipient, for Sri Ramayana Darshanam.
+1988|ತೀ. ನಂ. ಶ್ರೀಕಂಠಯ್ಯ|ಭಾರತೀಯ ಕಾವ್ಯಮೀಮಾಂಸೆ.|Work on Indian poetics.
+1989|ಕೆ. ಶಿವರಾಮ ಕಾರಂತ|ಮೈ ಮನಗಳ ಸುಳಿಯಲ್ಲಿ.|Novel.
+1990|ಎಸ್. ಎಸ್. ಭೂಸನೂರಮಠ|ಶೂನ್ಯಸಂಪಾದನೆಯ ಪರಾಮರ್ಶೆ.|Study of Shunyasampadane.
+1991|ಪು. ತಿ. ನರಸಿಂಹಾಚಾರ್|ಶ್ರೀ ಹರಿಚರಿತೆ.|Poetic work.
+1992|ಅ. ನ. ಮೂರ್ತಿರಾವ್|ದೇವರು.|Work of reflection.
+1993|ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ|ಸುವರ್ಣ ಪುತ್ಥಳಿ.|Poetry.
+1994|ಸೇಡಿಯಾಪು ಕೃಷ್ಣಭಟ್ಟ|ವಿಚಾರ ಪ್ರಪಂಚ.|Essays.
+1995|ಕೆ. ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ|ದುಂಡು ಮಲ್ಲಿಗೆ.|Poetry.
+1996|ಎಂ. ಎಂ. ಕಲಬುರ್ಗಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+1997|ಜಿ. ಎಸ್. ಶಿವರುದ್ರಪ್ಪ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+1998|ದೇ. ಜವರೇಗೌಡ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+1999|ಚನ್ನವೀರ ಕಣವಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2000|ಎಲ್. ಬಸವರಾಜು|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2001|ಕೆ. ಪಿ. ಪೂರ್ಣಚಂದ್ರ ತೇಜಸ್ವಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2002|ಎಂ. ಚಿದಾನಂದಮೂರ್ತಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2003|ಚಂದ್ರಶೇಖರ ಕಂಬಾರ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2004|ಹೆಚ್. ಎಲ್. ನಾಗೇಗೌಡ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2005|ಎಸ್. ಎಲ್. ಭೈರಪ್ಪ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2006|ಜಿ. ಎಸ್. ಆಮೂರ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2007|ಯಶವಂತ ಚಿತ್ತಾಲ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2008|ಟಿ. ವಿ. ವೆಂಕಟಾಚಲ ಶಾಸ್ತ್ರಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2009|ಚಂದ್ರಶೇಖರ ಪಾಟೀಲ|ಜೀವಮಾನದ ಕೊಡುಗೆ; 2015ರಲ್ಲಿ ಪ್ರಶಸ್ತಿಯನ್ನು ಹಿಂದಿರುಗಿಸಿದರು.|Lifetime contribution; returned in 2015.
+2010|ಜಿ. ಎಚ್. ನಾಯಕ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2011|ಬರಗೂರು ರಾಮಚಂದ್ರಪ್ಪ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2012|ಡಿ. ಎನ್. ಶಂಕರ ಭಟ್ಟ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2013|ಕಯ್ಯಾರ ಕಿಞ್ಞಣ್ಣ ರೈ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2014|ಜಿ. ವೆಂಕಟಸುಬ್ಬಯ್ಯ|ಕನ್ನಡ ನಿಘಂಟುಶಾಸ್ತ್ರದ ಕೊಡುಗೆ.|Kannada lexicography.
+2015|ಬಿ. ಎ. ಸನದಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2016|ಹಂ. ಪ. ನಾಗರಾಜಯ್ಯ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2017|ಕೆ. ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2018|ಷ. ಶೆಟ್ಟರ್|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2019|ಸಿದ್ಧಲಿಂಗಯ್ಯ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2020|ಸಿ. ಪಿ. ಕೃಷ್ಣಕುಮಾರ್|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2021|ಎಸ್. ಆರ್. ರಾಮಸ್ವಾಮಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2022|ಬಾಬು ಕೃಷ್ಣಮೂರ್ತಿ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2023|ನಾ. ಡಿಸೋಜ|ಕನ್ನಡ ಸಾಹಿತ್ಯಕ್ಕೆ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಪಂಪ ಪ್ರಶಸ್ತಿ.|Lifetime contribution to Kannada literature.
+2025|ದೇವನೂರ ಮಹಾದೇವ|2025ನೇ ಸಾಲಿನ ಪ್ರಶಸ್ತಿಗೆ 2026ರಲ್ಲಿ ಆಯ್ಕೆಗೊಂಡರು.|Selected in 2026 for the 2025 award.
 `)
  ]
 };
