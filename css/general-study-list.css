@@ -43,7 +43,7 @@
   margin: 0;
   align-self: start;
 }
-.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .editorial-card-scene {
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card.ge-study-art-card > .editorial-card-scene {
   display: block;
   grid-column: 3;
   grid-row: 1 / span 2;
@@ -53,7 +53,7 @@
   height: 52px;
   margin: 0;
 }
-.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card .ge-study-artwork {
+.general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card.ge-study-art-card .ge-study-artwork {
   width: 100%;
   height: 100%;
   max-height: 52px;
@@ -74,9 +74,9 @@ html[data-reading-dark=true] .general-study-hub-page .ge-recruitment-categories 
     height: 30px;
   }
   .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > h3 {font-size: 16px}
-  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card > .editorial-card-scene {
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card.ge-study-art-card > .editorial-card-scene {
     width: 48px;
     height: 42px;
   }
-  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card .ge-study-artwork {max-height:42px}
+  .general-study-hub-page .ge-recruitment-categories .directory-grid[data-view="list"] > a.ge-study-card.ge-study-art-card .ge-study-artwork {max-height:42px}
 }
