@@ -5,11 +5,11 @@ import {makePages} from '../components/pages.mjs';
 import {unit01Sections,unit01TableCount,unit01Topics} from '../components/csir-unit01-revision.mjs';
 import {tableUnitUrl} from '../components/csir-revision-tables.mjs';
 const pages=makePages(),map=new Map(pages.map(p=>[p.path,p]));
-test('Tables 001–037 have 37 native comparison tables on two continuous topic pages',()=>{
+test('Tables 001–038 have 38 native comparison tables on two continuous topic pages',()=>{
  const root=tableUnitUrl(0);
  assert.equal(unit01Topics.length,18);
- assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,19]);
- assert.equal(unit01TableCount,37);
+ assert.deepEqual(unit01Sections.map(s=>s.tables.length),[18,20]);
+ assert.equal(unit01TableCount,38);
  for(const s of unit01Sections){
   const url=root+s.slug+'/',html=map.get(url).content;
   assert.ok(map.get(root).content.includes('href="'+url+'"'));
@@ -114,4 +114,13 @@ test('Disulfide comparison distinguishes chemical reduction, unfolded-state entr
  assert.match(table.rows.find(r=>r[0]==='Effect of heat or chaotropes')[1],/connectivity intact/);
  assert.match(table.rows.find(r=>r[0]==='Anfinsen experiment')[1],/four disulfide bonds/);
  assert.match(table.rows.find(r=>r[0]==='Reducing vs nonreducing gel electrophoresis')[2],/do not by themselves establish native oligomeric state/);
+});
+
+test('Metal coordination comparison distinguishes neutral ligands, specificity and diffuse screening',()=>{
+ const table=unit01Sections[1].tables[19];
+ assert.equal(table.title,'Metal coordination vs ionic interactions in biomolecules');
+ assert.match(table.rows.find(r=>r[0]==='Charge requirement')[1],/neutral ligands/);
+ assert.match(table.rows.find(r=>r[0]==='Protein catalysis')[1],/three histidine nitrogens/);
+ assert.match(table.rows.find(r=>r[0]==='Nucleotide and nucleic-acid roles')[2],/diffuse screening/);
+ assert.match(table.rows.find(r=>r[0]==='Essential relationship')[1],/not mutually exclusive/);
 });
