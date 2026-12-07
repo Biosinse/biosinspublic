@@ -10,7 +10,7 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
  assert.ok(root.content.includes('Upcoming units'));
  assert.equal(oneLinerCollections[1].length,10);
- assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),326);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),582);
  for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
  assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
  assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
@@ -18,12 +18,24 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.equal(map.size,pages.length);
 });
 
-test('Advanced expansion retains all starter facts, adds 164 unique terms, and strengthens A–B',()=>{
+test('Structured atomic reader preserves unique terms and remaining topic content',()=>{
  const sections=oneLinerCollections[1];
  const all=sections.flatMap(s=>s.items);
  assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
- assert.equal(sections[0].items.length,85);
+ assert.equal(sections[0].items.length,341);
  assert.equal(sections[1].items.length,122);
  assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
  assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
+});
+
+test('Approved atomic structure has all 285 entries in fifteen sequential linked subtopics',()=>{
+ const sections=oneLinerCollections[1],a=sections[0],groups=a.groups.slice(0,15);
+ assert.equal(groups.length,15);
+ assert.deepEqual(groups.map(g=>g.items.length),[20,14,16,20,20,18,13,24,26,15,10,15,29,33,12]);
+ assert.equal(groups.flatMap(g=>g.items).length,285);
+ assert.equal(a.items[0][0],'Matter');
+ assert.equal(groups[14].items.at(-1)[0],'Calvin–Benson cycle and carbon tracing');
+ assert.ok(a.items.find(([term])=>term==='Chirality')[1].startsWith('Chirality is'));
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ for(const g of a.groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
 });

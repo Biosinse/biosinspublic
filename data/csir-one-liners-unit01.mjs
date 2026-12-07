@@ -711,4 +711,233 @@ const starterUnit01 = [
   }
 ];
 
-export const unit01OneLiners = starterUnit01.map(section => ({...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]}));
+import {atomicPart01} from './csir-one-liners-atomic-part01.mjs';
+import {atomicPart02} from './csir-one-liners-atomic-part02.mjs';
+export const atomicStructureGroups = [...atomicPart01,...atomicPart02];
+const remainingAtomicDivision = [
+  [
+    "Hybridisation",
+    "Hybridisation is the mixing of atomic orbitals of the same atom to form new orbitals with specific shapes and orientations. In carbon, sp³, sp² and sp hybridisation generally produce tetrahedral, trigonal planar and linear arrangements, respectively."
+  ],
+  [
+    "Peptide resonance",
+    "Peptide resonance refers to electron delocalisation between the carbonyl group and the amide nitrogen of the peptide bond. This gives the C–N bond partial double-bond character and restricts rotation."
+  ],
+  [
+    "Covalent bond order",
+    "Bond order is a numerical measure of bonding between two atoms. For comparable carbon–carbon bonds, increasing bond order generally shortens and strengthens the bond."
+  ],
+  [
+    "Metal coordination",
+    "Metal coordination involves the formation of bonds between a metal centre and surrounding electron-pair-donating ligands. For example, zinc in carbonic anhydrase II is coordinated by three histidines and water or hydroxide."
+  ],
+  [
+    "Molecular polarity",
+    "Molecular polarity arises from an asymmetric distribution of electric charge that produces a net dipole moment. The dipoles cancel in linear CO₂ but not in bent water."
+  ],
+  [
+    "Chirality",
+    "Chirality is the property of a molecule that cannot be superimposed on its mirror image, similar to the relationship between left and right hands. Most standard amino acids are chiral because their α-carbon is attached to four different groups; glycine is an exception."
+  ],
+  [
+    "Cysteine stereochemistry",
+    "L-cysteine has R absolute configuration at its α-carbon, unlike most standard chiral L-amino acids."
+  ],
+  [
+    "Epimers",
+    "Epimers are diastereomers that differ in configuration at only one of their multiple stereogenic centres. Glucose and mannose are C2 epimers, whereas glucose and galactose are C4 epimers."
+  ],
+  [
+    "Anomers",
+    "Anomers are stereoisomers of a cyclic sugar that differ in configuration at the carbonyl-derived anomeric carbon. In D-glucopyranose, α and β forms differ at C1."
+  ],
+  [
+    "Optical rotation",
+    "Optical rotation is the angular rotation of plane-polarised light as it passes through an optically active substance. D/L and R/S notation alone cannot predict its direction."
+  ],
+  [
+    "Alcohol oxygen",
+    "Neutral alcohol oxygen usually has two bonds and two lone pairs."
+  ],
+  [
+    "Ammonium",
+    "The nitrogen of NH₄⁺ has four bonds and no free lone pair."
+  ],
+  [
+    "Coordinate bond",
+    "In the Lewis description, a ligand supplies both electrons in a donor–acceptor bond to a metal."
+  ],
+  [
+    "Sigma overlap",
+    "Head-on orbital overlap gives bonding electron density along the internuclear axis."
+  ],
+  [
+    "Pi overlap",
+    "Side-on orbital overlap generates π bonding and restricts rotation."
+  ],
+  [
+    "Carboxylate resonance",
+    "The C–O bonds of an ideal symmetric carboxylate are equivalent through electron delocalization."
+  ],
+  [
+    "Resonance drawings",
+    "Resonance contributors describe one electronic structure rather than distinct interconverting molecules."
+  ],
+  [
+    "Amide basicity",
+    "Delocalization of the nitrogen lone pair into a carbonyl reduces amide basicity."
+  ],
+  [
+    "Thioester reactivity",
+    "Thioesters generally have greater acyl-transfer potential than analogous oxygen esters."
+  ],
+  [
+    "Acyl phosphate",
+    "1,3-Bisphosphoglycerate contains an acyl phosphate linkage."
+  ],
+  [
+    "Phosphate ester types",
+    "A phosphomonoester has one organic oxygen substituent; a phosphodiester has two."
+  ],
+  [
+    "Thiolate reactivity",
+    "Deprotonated cysteine is usually a stronger nucleophile than its neutral thiol."
+  ],
+  [
+    "Carbonyl reactivity",
+    "The polarized carbonyl carbon is electrophilic."
+  ],
+  [
+    "Schiff base",
+    "A primary amine and carbonyl compound can form an imine with loss of water."
+  ],
+  [
+    "Hemiacetal",
+    "An aldose can cyclize to a carbon carrying both OH and OR substituents."
+  ],
+  [
+    "Conjugation",
+    "Adjacent p orbitals permit electron delocalization."
+  ],
+  [
+    "Aromaticity",
+    "A planar cyclic conjugated system with 4n+2 π electrons meets Hückel’s criterion."
+  ],
+  [
+    "Pyridine nitrogen",
+    "Its lone pair is outside the aromatic π system and can accept a proton."
+  ],
+  [
+    "Pyrrole nitrogen",
+    "Its lone pair participates in aromaticity, making it a poor conventional base."
+  ],
+  [
+    "Enantiomers",
+    "Nonsuperimposable mirror-image stereoisomers rotate plane-polarized light oppositely under identical conditions."
+  ],
+  [
+    "Diastereomers",
+    "Stereoisomers that are not mirror images can differ in ordinary physical properties."
+  ],
+  [
+    "Chiral enzyme recognition",
+    "An enzyme’s chiral active site can distinguish substrate enantiomers."
+  ],
+  [
+    "Racemate",
+    "An equimolar enantiomer mixture has zero net optical rotation."
+  ],
+  [
+    "Meso compound",
+    "Internal molecular symmetry can make a molecule with stereocentres achiral."
+  ],
+  [
+    "Stereoisomer maximum",
+    "n independent tetrahedral stereocentres permit up to 2ⁿ configurations; symmetry can reduce the count."
+  ],
+  [
+    "Fischer projection",
+    "Horizontal bonds point toward the observer and vertical bonds away."
+  ],
+  [
+    "Fischer rotation",
+    "A 180° rotation of an entire Fischer projection preserves configuration."
+  ],
+  [
+    "CIP priority",
+    "Higher atomic number wins at the first point of difference; among isotopes, higher mass number wins."
+  ],
+  [
+    "Absolute configuration",
+    "With priority four facing away, a clockwise 1→2→3 sequence denotes R."
+  ],
+  [
+    "D-sugar assignment",
+    "The highest-numbered stereocentre determines D or L in a standard sugar Fischer projection."
+  ],
+  [
+    "E/Z configuration",
+    "E places the higher-priority groups opposite across an alkene; Z places them together."
+  ],
+  [
+    "Conformation",
+    "Rotation about a single bond can alter molecular shape without changing connectivity."
+  ],
+  [
+    "Newman projection",
+    "Looking down a bond distinguishes staggered from eclipsed conformations."
+  ],
+  [
+    "Torsional strain",
+    "Eclipsed conformations generally have higher torsional energy than staggered conformations."
+  ],
+  [
+    "Steric strain",
+    "Unfavorable close contacts between nonbonded atoms raise conformational energy."
+  ],
+  [
+    "Chair flip",
+    "Cyclohexane inversion exchanges axial and equatorial sites while retaining up/down relationships."
+  ],
+  [
+    "Bulky substituents",
+    "Large groups generally prefer equatorial positions to avoid unfavorable 1,3-diaxial contacts."
+  ],
+  [
+    "Prochirality",
+    "A suitable achiral molecule becomes chiral after a single stereoselective transformation."
+  ],
+  [
+    "Enantiotopic groups",
+    "Separate replacement of two enantiotopic groups yields enantiomeric products."
+  ],
+  [
+    "Diastereotopic groups",
+    "Separate replacement of diastereotopic groups yields diastereomers."
+  ],
+  [
+    "Aconitase specificity",
+    "Asymmetric binding allows aconitase to distinguish citrate’s chemically equivalent arms."
+  ],
+  [
+    "Re and Si faces",
+    "For a trigonal centre, clockwise priority order viewed from a face defines Re; anticlockwise defines Si."
+  ],
+  [
+    "NADH stereospecificity",
+    "Different dehydrogenases transfer different stereotopic hydrogens from the reduced nicotinamide C4."
+  ],
+  [
+    "Constitutional isomers",
+    "Open-chain glucose and fructose share a formula but differ in carbonyl connectivity."
+  ],
+  [
+    "Tautomerism",
+    "Keto–enol tautomers differ in proton position and bond arrangement; they are not resonance contributors."
+  ],
+  [
+    "Nucleobase tautomerism",
+    "Rare tautomeric states can facilitate noncanonical pairing during DNA replication."
+  ]
+];
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,{slug:'other-chemistry',title:'Chemical bonding and stereochemistry (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
