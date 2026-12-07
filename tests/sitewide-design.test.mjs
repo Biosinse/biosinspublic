@@ -34,3 +34,18 @@ test('shared short-page footer uses dynamic viewport height and a flexible main 
  assert.match(css,/flex-direction:column;min-height:100vh;min-height:100dvh/);
  assert.match(css,/>main#main\{flex:1 0 auto;min-height:0\}/);
 });
+
+test('Header does not duplicate the exam picker; it remains available from My Exams and My Preparation',()=>{
+ for(const p of [{path:'/',pillar:''},{path:'/biology/',pillar:''},{path:'/exams/general/',pillar:'exams'}]){
+  const html=shell({title:'BioSins',description:'Free learning',content:'',...p});
+  const header=html.split('<header class="site-header">')[1].split('</header>')[0];
+  assert.doesNotMatch(header,/header-exam-select|#select-exam|Select your exam/);
+  for(const href of ['/biology/','/exams/general/','/library/','/saved/','/account/'])assert.ok(header.includes('href="'+href+'"'),href);
+ }
+ for(const path of ['/','/saved/']){
+  const page=pages.find(p=>p.path===path);
+  assert.ok(page,path);
+  assert.equal((page.content.match(/id="select-exam"/g)||[]).length,1);
+  assert.ok(page.content.includes('data-exam-selector'));
+ }
+});
