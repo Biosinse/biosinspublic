@@ -191,51 +191,155 @@ const starterUnit01 = [
     "items": [
       [
         "Hydrogen bond",
-        "A conventional donor bears an O–H or N–H group, and an acceptor provides available electron density."
+        "A hydrogen bond is an attractive interaction involving hydrogen attached to a donor group and an electron-rich acceptor. Its strength depends on geometry and the surrounding medium."
       ],
       [
         "Amide nitrogen",
-        "The peptide amide nitrogen is not a conventional hydrogen-bond acceptor."
+        "The peptide amide nitrogen generally cannot accept a hydrogen bond because its lone pair is delocalised into the carbonyl. An amide N–H can act as a donor."
       ],
       [
         "Proline",
-        "Internal proline lacks a backbone N–H donor but retains a carbonyl oxygen acceptor."
+        "An internal proline residue lacks a peptide N–H hydrogen-bond donor, but its backbone carbonyl oxygen remains an acceptor."
       ],
       [
         "Histidine",
-        "Neutral imidazole can donate and accept hydrogen bonds, while protonation removes its ordinary ring-nitrogen acceptor."
+        "Neutral histidine imidazole has a donor N–H and an acceptor nitrogen. Protonation removes its usual ring-nitrogen acceptor ability."
+      ],
+      [
+        "Hydrogen-bond directionality",
+        "Conventional hydrogen bonds are often strongest with a nearly linear donor–H–acceptor arrangement, although geometry and energy depend on the interacting groups."
+      ],
+      [
+        "Water hydrogen bonding",
+        "Water molecules can each donate two hydrogen bonds and accept two. The dynamic hydrogen-bond network contributes to water's unusual physical properties."
       ],
       [
         "Hydrophobic effect",
-        "Association of nonpolar surfaces in water is solvent-mediated rather than a new covalent bond."
+        "The hydrophobic effect is the solvent-mediated tendency for nonpolar surfaces to associate in water. It is not a separate attractive bond between nonpolar groups."
+      ],
+      [
+        "Hydrophobic hydration",
+        "Water near a small nonpolar solute reorganises without forming ordinary hydrogen bonds to the solute. The free-energy cost of hydration depends on solute size, shape and temperature."
+      ],
+      [
+        "Hydrophobic burial",
+        "Protein folding frequently buries nonpolar side chains away from water, but the net folding free energy also depends on packing, polar-group solvation and conformational entropy."
+      ],
+      [
+        "Amphipathic self-assembly",
+        "Amphipathic molecules can assemble into micelles or bilayers with hydrophobic regions shielded from water and polar headgroups exposed."
       ],
       [
         "London dispersion",
-        "Correlated electron-density fluctuations produce attractive dispersion interactions even between nonpolar molecules."
+        "Correlated fluctuations of electron density generate attractive dispersion interactions between atoms and molecules, including those with no permanent dipoles."
+      ],
+      [
+        "Dispersion distance dependence",
+        "For two isolated neutral atoms at suitable separations, the leading nonretarded dispersion attraction varies approximately as −C₆/r⁶."
+      ],
+      [
+        "Pauli repulsion",
+        "Strong overlap of occupied electron clouds at very short separation leads to repulsion associated with the Pauli exclusion principle."
+      ],
+      [
+        "Lennard–Jones potential",
+        "The Lennard–Jones 12–6 model combines a steep short-range repulsive term proportional to r⁻¹² and an attractive term proportional to −r⁻⁶."
+      ],
+      [
+        "van der Waals contact",
+        "Atoms at favourable nonbonded contact distances can gain dispersion stabilisation. Excessively close approach causes a rapid increase in repulsive energy."
+      ],
+      [
+        "Dipole–dipole interaction",
+        "Permanent molecular dipoles interact through orientation-dependent electrostatic forces. Their interaction may be attractive or repulsive depending on geometry."
+      ],
+      [
+        "Ion–dipole interaction",
+        "An ion interacts electrostatically with a polar molecule. Ion–dipole attractions contribute to hydration of charged species in water."
+      ],
+      [
+        "Dipole-induced dipole interaction",
+        "A permanent dipole can distort the electron distribution of a neighbouring species and induce a dipole, producing an attractive contribution."
       ],
       [
         "Salt bridge",
-        "Changing pH can disrupt a Lys–Asp interaction by neutralizing one charged group."
+        "A salt bridge is an interaction between oppositely charged groups, such as lysine ammonium and aspartate carboxylate. Its contribution to stability depends on solvation and local geometry."
+      ],
+      [
+        "Coulomb interaction",
+        "For point charges in a uniform dielectric medium, electrostatic interaction energy is proportional to q₁q₂/(εᵣr). Opposite charges attract and like charges repel."
+      ],
+      [
+        "Dielectric shielding",
+        "A polar dielectric medium reduces electrostatic interactions relative to vacuum. Water's high relative permittivity weakens interactions between dissolved charges."
       ],
       [
         "Electrostatic screening",
-        "Increasing ionic strength shortens the effective range of charge interactions."
-      ],
-      [
-        "DNA salt dependence",
-        "Increasing monovalent salt usually stabilizes a DNA duplex by screening phosphate repulsion."
-      ],
-      [
-        "Cation–π interaction",
-        "A positively charged group can interact favorably with an aromatic electron-rich surface."
-      ],
-      [
-        "Noncovalent binding",
-        "A favorable contact in a folded protein must be evaluated against the interactions lost with water."
+        "Mobile ions redistribute around charged molecules, reducing the effective range of electrostatic interactions. Increasing ionic strength generally enhances this screening."
       ],
       [
         "Ionic strength",
-        "At complete dissociation, 10 mM MgCl₂ has ionic strength 30 mM."
+        "Ionic strength equals ½Σcᵢzᵢ², where cᵢ is ion concentration and zᵢ its charge number. Fully dissociated 10 mM MgCl₂ has ionic strength 30 mM."
+      ],
+      [
+        "Debye length",
+        "The Debye screening length decreases approximately with the inverse square root of ionic strength in the dilute-solution limit at fixed temperature and solvent."
+      ],
+      [
+        "DNA salt dependence",
+        "Increasing monovalent salt often stabilises a DNA duplex by screening electrostatic repulsion between its negatively charged phosphate groups."
+      ],
+      [
+        "Cation–π interaction",
+        "A positively charged group can interact favourably with the electron distribution of an aromatic ring. Lysine or arginine can make such contacts with aromatic residues."
+      ],
+      [
+        "π–π interaction",
+        "Aromatic rings can associate in several geometries, including offset face-to-face and edge-to-face arrangements. Dispersion, electrostatics and the environment determine their stability."
+      ],
+      [
+        "Nucleobase stacking",
+        "Adjacent nucleobases can stabilise nucleic-acid helices through stacking interactions involving dispersion, electrostatics and solvation effects."
+      ],
+      [
+        "Base pairing versus stacking",
+        "Hydrogen-bond patterns contribute to base-pair recognition, while stacking contributes strongly to helix stability. Neither alone completely determines duplex stability."
+      ],
+      [
+        "Noncovalent binding",
+        "A favourable contact between a ligand and receptor must be compared with the interactions each loses with solvent. Counting contacts alone cannot predict binding affinity."
+      ],
+      [
+        "Desolvation penalty",
+        "Burial of charged or polar groups can be energetically costly when hydration interactions are lost and are not replaced by suitable contacts."
+      ],
+      [
+        "Binding entropy",
+        "Association may reduce translational, rotational and conformational freedom, while release of water or counterions can increase entropy. The net entropy change depends on the system."
+      ],
+      [
+        "Dissociation constant",
+        "For a simple equilibrium A + B ⇌ AB, Kd = [A][B]/[AB] in the dilute concentration convention. A smaller Kd indicates stronger equilibrium affinity under comparable conditions."
+      ],
+      [
+        "Affinity versus avidity",
+        "Affinity describes an individual binding interaction, whereas avidity describes the overall strength of multivalent association, influenced by geometry and rebinding."
+      ],
+      [
+        "Multivalent recognition",
+        "Multiple simultaneous contacts can enhance overall binding and specificity. Lectin–glycan and antibody–antigen systems often exploit multivalent recognition."
+      ],
+      [
+        "Covalent crosslink versus weak contact",
+        "A disulfide crosslink changes covalent connectivity, whereas an ordinary hydrogen bond or dispersion contact does not. These interactions respond differently to reducing conditions."
+      ],
+      [
+        "pH-dependent contacts",
+        "Changes in pH can alter the protonation of interacting groups and disrupt or create salt bridges and hydrogen bonds."
+      ],
+      [
+        "Temperature-dependent interactions",
+        "Temperature changes the balance of enthalpic and entropic contributions to folding and association. It does not affect all types of noncovalent interactions in the same way."
       ]
     ]
   },
@@ -716,56 +820,164 @@ import {atomicPart02} from './csir-one-liners-atomic-part02.mjs';
 export const atomicStructureGroups = [...atomicPart01,...atomicPart02];
 const remainingAtomicDivision = [
   [
-    "Hybridisation",
-    "Hybridisation is the mixing of atomic orbitals of the same atom to form new orbitals with specific shapes and orientations. In carbon, sp³, sp² and sp hybridisation generally produce tetrahedral, trigonal planar and linear arrangements, respectively."
+    "Chemical bond",
+    "A chemical bond is a stabilising interaction between atoms or groups of atoms that permits them to form a chemically connected structure."
   ],
   [
-    "Peptide resonance",
-    "Peptide resonance refers to electron delocalisation between the carbonyl group and the amide nitrogen of the peptide bond. This gives the C–N bond partial double-bond character and restricts rotation."
+    "Covalent bond",
+    "A covalent bond involves electron sharing between atoms. Covalent linkages define the backbone connectivity of proteins, nucleic acids and polysaccharides."
   ],
   [
-    "Covalent bond order",
-    "Bond order is a numerical measure of bonding between two atoms. For comparable carbon–carbon bonds, increasing bond order generally shortens and strengthens the bond."
+    "Ionic bond",
+    "Ionic bonding arises from electrostatic attraction between oppositely charged ions. In aqueous biological systems, hydration and other ions influence the strength of these attractions."
   ],
   [
-    "Metal coordination",
-    "Metal coordination involves the formation of bonds between a metal centre and surrounding electron-pair-donating ligands. For example, zinc in carbonic anhydrase II is coordinated by three histidines and water or hydroxide."
+    "Polar covalent bond",
+    "Unequal sharing of electrons produces partial charges on the bonded atoms. The O–H bond of water is polar because oxygen attracts bonding electrons more strongly than hydrogen."
+  ],
+  [
+    "Nonpolar covalent bond",
+    "A bond is nonpolar when its electron distribution produces no appreciable bond dipole. Bonds between identical atoms, such as the C–C bond in ethane, are nonpolar."
+  ],
+  [
+    "Bond dipole",
+    "A bond dipole arises from spatial separation of partial charges. Its magnitude depends on both the amount of charge separation and the distance between the charges."
   ],
   [
     "Molecular polarity",
-    "Molecular polarity arises from an asymmetric distribution of electric charge that produces a net dipole moment. The dipoles cancel in linear CO₂ but not in bent water."
+    "Molecular polarity depends on the vector sum of contributions to charge separation. Carbon dioxide has polar C=O bonds but no net permanent dipole, whereas bent water has a net dipole."
+  ],
+  [
+    "Lewis structure",
+    "A Lewis structure represents valence electrons as bonding pairs and lone pairs, helping predict connectivity and formal charges without giving a full quantum-mechanical description."
+  ],
+  [
+    "Formal charge",
+    "Formal charge equals the neutral atom's valence electron count minus its nonbonding electrons and half its bonding electrons. It is a bookkeeping quantity, not a measured partial charge."
   ],
   [
     "Coordinate bond",
-    "In the Lewis description, a ligand supplies both electrons in a donor–acceptor bond to a metal."
+    "In the Lewis description of a coordinate covalent bond, both shared electrons originate from the same donor. Once formed, the bond is not necessarily distinguishable from other covalent bonds."
+  ],
+  [
+    "Metal coordination",
+    "A metal centre can accept electron density from ligands. In human carbonic anhydrase II, Zn²⁺ is coordinated by three histidine residues and a water or hydroxide ligand."
+  ],
+  [
+    "Coordination number",
+    "Coordination number counts the donor atoms directly attached to a metal centre. It is not necessarily equal to the number of ligand molecules when multidentate ligands bind."
+  ],
+  [
+    "Chelation",
+    "A chelating ligand attaches to a metal through multiple donor atoms. Porphyrin binds iron through four nitrogen donors in heme."
+  ],
+  [
+    "Valence bond theory",
+    "Valence bond theory describes many covalent bonds using overlap of atomic or hybrid orbitals. It provides a useful localised picture of molecular connectivity."
   ],
   [
     "Sigma overlap",
-    "Head-on orbital overlap gives bonding electron density along the internuclear axis."
+    "A sigma bond has electron density along the internuclear axis and cylindrical symmetry about that axis in the idealised case. Ordinary single covalent bonds are sigma bonds."
   ],
   [
     "Pi overlap",
-    "Side-on orbital overlap generates π bonding and restricts rotation."
+    "A pi bond commonly results from lateral overlap of parallel p orbitals. A double bond typically contains one sigma and one pi bond, limiting free rotation."
+  ],
+  [
+    "Hybridisation",
+    "Hybridisation is a model in which atomic orbitals on the same atom combine into directed hybrid orbitals. Carbon commonly exhibits sp³, sp² and sp arrangements."
+  ],
+  [
+    "sp³ carbon geometry",
+    "An ideal sp³ carbon with four bonding groups has tetrahedral geometry and bond angles near 109.5°, as in methane and many saturated carbon centres."
+  ],
+  [
+    "sp² carbon geometry",
+    "An sp² carbon commonly has three coplanar sigma-bond directions separated by approximately 120°. An unhybridised p orbital remains available for pi bonding."
+  ],
+  [
+    "sp carbon geometry",
+    "An sp-hybridised carbon has two sigma-bond directions separated by approximately 180°. Two unhybridised p orbitals can participate in pi bonding."
+  ],
+  [
+    "Electron-pair geometry",
+    "The VSEPR model predicts molecular geometry from arrangements of valence electron domains. Lone pairs influence bond angles and can make molecular geometry differ from electron-domain geometry."
+  ],
+  [
+    "Water bond angle",
+    "Water has a bent molecular shape with an H–O–H angle of approximately 104.5°, smaller than the ideal tetrahedral angle."
+  ],
+  [
+    "Bond length",
+    "Bond length is the characteristic internuclear separation for a bonded pair. It depends on atom identity, bonding environment and bond order."
+  ],
+  [
+    "Covalent bond order",
+    "Increasing bond order for comparable bonds between the same elements usually produces shorter, stronger bonds. Electron delocalisation can yield fractional bond orders."
+  ],
+  [
+    "Bond dissociation enthalpy",
+    "Bond dissociation enthalpy is the enthalpy required to break a specified bond homolytically in the gas phase. Its value depends on the molecular environment."
+  ],
+  [
+    "Homolytic cleavage",
+    "Homolytic bond cleavage assigns one electron from the broken bond to each fragment, often generating radicals."
+  ],
+  [
+    "Heterolytic cleavage",
+    "Heterolytic cleavage transfers both bonding electrons to one fragment. Enzymatic reactions frequently use heterolytic electron-pair rearrangements."
+  ],
+  [
+    "Molecular orbital theory",
+    "Molecular orbital theory describes electrons using orbitals that can extend over multiple nuclei. It can explain properties not captured by simple localised Lewis structures."
+  ],
+  [
+    "Bonding molecular orbital",
+    "Constructive overlap of compatible atomic orbitals can generate a lower-energy bonding molecular orbital with enhanced electron density between nuclei."
+  ],
+  [
+    "Antibonding molecular orbital",
+    "An antibonding orbital has a node between the bonded nuclei and generally reduces bond stability when occupied."
+  ],
+  [
+    "Molecular orbital bond order",
+    "In the elementary molecular orbital model, bond order is half the difference between bonding and antibonding electron counts."
+  ],
+  [
+    "Oxygen paramagnetism",
+    "Ground-state O₂ has two unpaired electrons in degenerate π* antibonding orbitals, accounting for its paramagnetism."
   ],
   [
     "Resonance drawings",
-    "Resonance contributors describe one electronic structure rather than distinct interconverting molecules."
+    "Resonance contributors are alternative electron-bookkeeping representations of one delocalised structure. The molecule does not oscillate between these drawings."
   ],
   [
     "Conjugation",
-    "Adjacent p orbitals permit electron delocalization."
+    "A sequence of appropriately aligned p orbitals permits pi-electron delocalisation. Conjugation in retinal and other chromophores influences light absorption."
   ],
   [
     "Aromaticity",
-    "A planar cyclic conjugated system with 4n+2 π electrons meets Hückel’s criterion."
+    "A cyclic, planar, continuously conjugated system with 4n+2 pi electrons satisfies Hückel's aromaticity criterion. Aromatic stabilisation is important in many nucleobases and amino-acid side chains."
+  ],
+  [
+    "Antiaromaticity",
+    "A planar, cyclic, fully conjugated system with 4n pi electrons is antiaromatic. A molecule can avoid this destabilisation by losing planarity or continuous conjugation."
   ],
   [
     "Pyridine nitrogen",
-    "Its lone pair is outside the aromatic π system and can accept a proton."
+    "The pyridine nitrogen lone pair occupies an orbital outside the aromatic pi system, so it can accept a proton without destroying the ring's aromatic sextet."
   ],
   [
     "Pyrrole nitrogen",
-    "Its lone pair participates in aromaticity, making it a poor conventional base."
+    "The pyrrole nitrogen lone pair contributes two electrons to its aromatic pi system. It is consequently a poor conventional hydrogen-bond acceptor and much less basic than pyridine."
+  ],
+  [
+    "Peptide resonance",
+    "Electron delocalisation between the amide nitrogen and carbonyl produces partial C–N double-bond character. The peptide group is approximately planar and C–N rotation is restricted."
+  ],
+  [
+    "Peptide bond geometry",
+    "Most peptide bonds adopt a trans configuration, reducing steric crowding between adjacent α-carbons. Cis peptide bonds occur more frequently before proline than before most other residues."
   ]
 ];
 export const biologicalFunctionalGroups = {slug:'functional-groups',title:'Biological Functional Groups',items:[
@@ -1144,4 +1356,4 @@ export const isomerismStereochemistry = {slug:'stereochemistry',title:'Isomerism
     "Rare tautomeric forms of nucleobases can alter their hydrogen-bonding patterns and facilitate noncanonical pairing, which can contribute to replication errors."
   ]
 ]};
-export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,isomerismStereochemistry,{slug:'other-chemistry',title:'Chemical bonding (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...isomerismStereochemistry.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,isomerismStereochemistry,{slug:'other-chemistry',title:'Chemical Bonds',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...isomerismStereochemistry.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
