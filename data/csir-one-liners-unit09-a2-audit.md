@@ -19,3 +19,6 @@ Repository data-tree exact-fact scan in targeted tests; term matches reported fo
 All five use 15 background watermarks at 10% opacity, marked decorative for assistive technology, and enlarged labels. Browser tests now check pairwise text bounds, minimum rendered size, geometry, canvas contrast and actual R2 decoding on 390 and 1440 px, both themes. Existing content and A1 figures retained.
 
 Scientific checks: https://doi.org/10.1038/s41586-023-06186-2 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11627563/ ; https://doi.org/10.1146/annurev-arplant-050312-120144 ; https://doi.org/10.1007/s11120-014-0065-x .
+
+## Follow-up layout corrections
+The isolated browser run 48033697056 detected overlapping two-line archaeal labels. Increased baseline separation in the tree and proactively spaced other multiline labels in the stem, gene transfer and photosystem drawings. Retained all strict overlap and size assertions.
