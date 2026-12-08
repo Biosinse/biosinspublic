@@ -1,5 +1,6 @@
 // Approved Unit 09 A1 only. Editorial numbering follows the 65-subsection one-liner plan, not the separate comparison-table numbering.
 import {a1Figures} from './csir-one-liners-unit09-figures.mjs';
+import {a1Photos} from './csir-one-liners-unit09-photos.mjs';
 const groups=[
   [
     "early-earth",
@@ -384,5 +385,5 @@ const groups=[
     ]
   ]
 ];
-export const unit09OneLiners=[{slug:'evolution',title:'A · Evolution of life and life forms',groups:groups.map(([slug,title,items])=>({slug:'a1-'+slug,title,topic:'A1 — Origin of Life and Early Evolution',items:items.map(([term,fact,figure])=>figure?[term,fact,a1Figures[figure]]:[term,fact])})),items:groups.flatMap(g=>g[2].map(([term,fact])=>[term,fact]))}];
+export const unit09OneLiners=[{slug:'evolution',title:'A · Evolution of life and life forms',groups:groups.map(([slug,title,items])=>({slug:'a1-'+slug,title,topic:'A1 — Origin of Life and Early Evolution',items:items.map(([term,fact,figure])=>a1Photos[term]?[term,fact,figure?a1Figures[figure]:null,a1Photos[term]]:figure?[term,fact,a1Figures[figure]]:[term,fact])})),items:groups.flatMap(g=>g[2].map(([term,fact])=>[term,fact]))}];
 export const unit09A1Sources=[['CSIR-HRDG syllabus portal','https://csirhrdg.res.in/'],['Early Earth atmosphere and hydrosphere review','https://doi.org/10.1038/s43017-026-00803-0'],['Early Earth and origin-of-life open questions','https://pmc.ncbi.nlm.nih.gov/articles/PMC7615569/'],['Miller (1953), amino acid synthesis','https://doi.org/10.1126/science.117.3046.528'],['Johnson et al. (2008), volcanic spark discharge','https://doi.org/10.1126/science.1161527'],['Powner et al. (2009), activated pyrimidine ribonucleotides','https://doi.org/10.1038/nature08013'],['Patel et al. (2015), cyanosulfidic protometabolism','https://doi.org/10.1038/nchem.2202'],['Ferris et al. (1996), mineral-assisted oligomerization','https://doi.org/10.1038/381059a0'],['RNA-focused origin-of-life review','https://rnajournal.cshlp.org/content/29/8/1085.full'],['Lincoln and Joyce (2009), RNA cross-replication','https://doi.org/10.1126/science.1167856'],['Moody et al. (2024), LUCA reconstruction','https://doi.org/10.1038/s41559-024-02461-1'],['Geological evidence of early life','https://doi.org/10.1029/2022rg000789']];
