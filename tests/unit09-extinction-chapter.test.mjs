@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
+import {unit09ExtinctionChapter,unit09ExtinctionAssets} from '../components/unit09-extinction-chapter.mjs';
+const study='/exams/csir-net/life-sciences/unit-09/study/';
+const html=unit09ExtinctionChapter(study);
+test('Extinction chapter has six sections, a native reference table, and seven illustrations',()=>{
+ assert.deepEqual([...html.matchAll(/<section [^>]+id="extinction-(\d+)"/g)].map(x=>+x[1]),[1,2,3,4,5,6]);
+ assert.equal((html.match(/<figure /g)||[]).length,7);
+ assert.equal((html.match(/Open enlarged image \d+"/g)||[]).length,7);
+ assert.equal((html.match(/srcset=/g)||[]).length,2);
+ assert.match(html,/<caption>Reference intervals for the five major extinction crises<\/caption>/);
+ assert.match(html,/International Chronostratigraphic Chart/);
+ assert.match(html,/NASA\/JPL, PIA03379/);
+ assert.match(html,/Biandh \(Bernd Hettwig\)/);
+ assert.match(html,/href="https:[^"]+chicxulub-relief-3200\.webp"/);
+ assert.match(html,/class="u09-extinction-master" href="https:[^"]+chicxulub-relief\.jpg"/);
+ assert.doesNotMatch(html,/Working draft|Editorial note|Editorial map|editorial-drafts|—|--/);
+});
+test('all five original extinction visuals include a description and exactly 15 low-opacity marks',()=>{
+ const assets=unit09ExtinctionAssets();
+ assert.equal(assets.length,5);
+ for(const {path,bytes} of assets){
+  const s=bytes.toString('utf-8'),m=s.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]+?)<\/g>/);
+  assert.match(s,/<title[^>]*>[^<]+<\/title><desc[^>]*>[^<]+<\/desc>/);
+  assert.equal((m?.[1].match(/>BioSins\.com<\/text>/g)||[]).length,15,path);
+  assert.ok(html.includes('/'+path));
+ }
+});
+test('Extinction uses one indexable Study route and reciprocal Speciation navigation',()=>{
+ const p=makePages(), hub=p.find(x=>x.path===study),prev=p.find(x=>x.path===study+'a4/'), cur=p.find(x=>x.path===study+'a5/');
+ assert.equal(p.filter(x=>x.path===study+'a5/').length,1);
+ assert.ok(hub.content.includes(study+'a5/'));
+ assert.ok(prev.content.includes(study+'a5/')&&cur.content.includes(study+'a4/'));
+ assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
