@@ -1,5 +1,9 @@
 """Check responsive, hash-addressable one-liner topic reader, theme and print controls."""
 import mimetypes
+import hashlib
+import json
+from functools import lru_cache
+from urllib.request import Request, urlopen
 from pathlib import Path
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright, expect
@@ -8,6 +12,21 @@ DIST=Path(__file__).resolve().parents[1]/"dist"
 ORIGIN="https://one-liners.test"
 ROOT="/exams/csir-net/life-sciences/quick-revision/one-liners/"
 UNIT=ROOT+"unit-01/"
+PHOTO_MANIFEST=Path(__file__).resolve().parents[1]/"data/csir-one-liners-unit09-photos.mjs"
+PHOTOS={p["src"]:p for p in json.loads(PHOTO_MANIFEST.read_text().split("export const a1Photos=",1)[1].strip().removesuffix(";")).values()}
+assert len(PHOTOS)==6
+@lru_cache(maxsize=6)
+def verified_photo(url):
+    entry=PHOTOS[url]
+    with urlopen(Request(url,headers={"User-Agent":"BioSins-Media-Verification/1.0","Accept":entry["mime"]}),timeout=60) as response:
+        assert response.status==200 and response.headers.get_content_type()==entry["mime"],url
+        raw=response.read()
+    assert len(raw)==entry["bytes"] and hashlib.sha256(raw).hexdigest()==entry["sha256"],url
+    return raw
+def serve_photo(route):
+    url=route.request.url
+    route.fulfill(status=200,body=verified_photo(url),content_type=PHOTOS[url]["mime"])
+
 def serve(route):
     file=(DIST/urlsplit(route.request.url).path.lstrip("/")).resolve()
     if file.is_dir(): file=file/"index.html"
@@ -20,6 +39,7 @@ with sync_playwright() as p:
     for width,height in [(390,844),(1440,900)]:
         context=browser.new_context(viewport={"width":width,"height":height},reduced_motion="reduce")
         context.route(ORIGIN+"/**",serve)
+        for photo_url in PHOTOS: context.route(photo_url,serve_photo)
         page=context.new_page()
         errors=[]
         page.on("pageerror",lambda error:errors.append(str(error)))
@@ -170,6 +190,12 @@ with sync_playwright() as p:
         page.goto(ORIGIN+ROOT+"unit-09/")
         expect(page.locator(".one-liner-sidebar")).to_have_count(1)
         expect(page.locator(".one-liner-definition")).to_have_count(78)
+        expect(page.locator(".one-liner-photo")).to_have_count(6)
+        expect(page.locator(".one-liner-photo-credit")).to_have_count(6)
+        # Public R2 bytes are fetched and checksum-verified before browser decoding.
+        for photo in page.locator(".one-liner-photo img").all():
+            expect(photo).to_have_attribute("referrerpolicy","no-referrer")
+            expect(photo).to_have_attribute("loading","lazy")
         expect(page.locator(".one-liner-figure")).to_have_count(10)
         expect(page.locator("#evolution-a1-early-earth")).to_be_visible()
         expect(page.locator("#evolution-a1-luca")).to_be_hidden()
@@ -192,6 +218,31 @@ with sync_playwright() as p:
         page.locator(".theme-floater [data-theme-choice=light]").click()
         expect(page.locator('[data-figure="luca"] svg')).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        # Decode all real images in both themes and viewport sizes.
+        panels=page.locator(".one-liner-photo").evaluate_all("(photos) => [...new Set(photos.map(p=>p.closest('[data-one-liner-panel]').id))]")
+        for theme in ("light","dark"):
+            page.locator(f".theme-floater [data-theme-choice={theme}]").click()
+            count=0
+            for panel_id in panels:
+                page.goto(ORIGIN+ROOT+"unit-09/#"+panel_id)
+                for image in page.locator("#"+panel_id+" .one-liner-photo img").all():
+                    image.scroll_into_view_if_needed()
+                    expect(image).to_be_visible()
+                    image.evaluate("(img) => img.decode()",timeout=60000)
+                    src=image.get_attribute("src")
+                    entry=PHOTOS[src]
+                    assert image.evaluate("(img) => [img.naturalWidth,img.naturalHeight]")==[entry["width"],entry["height"]],src
+                    box=image.bounding_box()
+                    assert box and box["width"]>0 and box["height"]>0 and box["x"]>=0 and box["x"]+box["width"]<=width+1,src
+                    credit=image.locator("xpath=../figcaption//span")
+                    expect(credit).to_be_visible()
+                    expect(credit).to_contain_text(entry["credit"])
+                    expect(credit.locator("a").first).to_have_attribute("href",entry["source"])
+                    expect(credit.locator("a").last).to_have_attribute("href",entry["licenseUrl"])
+                    count+=1
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+            assert count==6,(theme,width,count)
+            print(f"All {count} original R2 photos decoded with credits at {width} × {height} ({theme})")
         assert not errors,errors
         context.close()
         print(f"One-liner sidebar passed at {width} × {height}")

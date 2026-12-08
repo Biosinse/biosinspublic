@@ -190,3 +190,25 @@ test('A3 illustration styling is scoped and stereochemical diagram labels retain
  assert.match(d['Torsion angle'].svg,/Plane ABC/);assert.match(d['Torsion angle'].svg,/Plane BCD/);
  for(const name of ['Alpha and beta D-glucopyranose','Alpha and beta L-glucopyranose']) assert.match(d[name].caption,/Other substituents are omitted/);
 });
+
+test('A1 prioritizes real source images with individual attribution and preserves all original notes',()=>{
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-09/');
+ const items=oneLinerCollections[9][0].groups.flatMap(g=>g.items);
+ const photos=items.filter(x=>x[3]);
+ assert.equal(photos.length,6);
+ assert.equal((unit.content.match(/class="one-liner-photo"/g)||[]).length,6);
+ for(const [term,fact,fig,p] of photos){
+  assert.ok(p.credit&&p.license&&p.source&&p.licenseUrl&&p.alt&&p.width&&p.height);
+  assert.match(p.sha256,/^[a-f0-9]{64}$/);
+  assert.equal(p.src,'https://media.biosins.com/media/v1/'+p.sha256+'/assets/csir/unit09/a1/'+p.filename);
+  assert.ok(p.bytes>0&&p.originalUrl.startsWith('https://upload.wikimedia.org/'));
+  assert.ok(['image/jpeg','image/png'].includes(p.mime));
+  const start=unit.content.indexOf('data-photo="'+p.id+'"');assert.ok(start>=0);
+  const markup=unit.content.slice(start,unit.content.indexOf('</figure>',start));
+  assert.ok(markup.includes('referrerpolicy="no-referrer"'));
+  assert.ok(markup.includes('Unmodified source image.'));
+  assert.ok(!markup.includes('BioSins.com'));
+  if(fig)assert.ok(start<unit.content.indexOf('data-figure="'+fig.id+'"'));
+ }
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,78);
+});

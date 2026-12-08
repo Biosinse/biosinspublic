@@ -95,3 +95,9 @@ html[data-reading-dark=true] .one-liner-svg .ol-band{fill:#68c9ae}
 .one-liner-figure[data-figure^="a3-"] svg{background:transparent;border:0;border-radius:0}
 .one-liner-figure[data-figure^="a3-"] figcaption{font:400 12px/1.5 var(--sans);color:var(--muted);text-align:center;margin-top:2px}
 @media(max-width:480px){.one-liner-figure[data-figure^="a3-"]{margin-top:8px;max-width:320px}}
+
+/* A1 photographic evidence: preserve aspect ratios, captions, scale bars and source credit. */
+.one-liner-photo{margin:16px 0 6px;max-width:640px;min-width:0}
+.one-liner-photo img{display:block;width:auto;max-width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:10px;border:1px solid var(--line)}
+.one-liner-photo figcaption{font:400 13px/1.6 var(--sans);color:var(--body);margin-top:8px;overflow-wrap:anywhere}
+.one-liner-photo-credit{display:block;color:var(--muted);font-size:12px}
