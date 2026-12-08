@@ -51,3 +51,17 @@ test('Explore questions show full question text, never URL metadata or decorativ
   const visible=html.replace(/<[^>]+>/g,' ');assert.doesNotMatch(visible,/https?:\/\//,path);
  }
 });
+
+test('every generated Explore page hides raw URLs and has no trailing decorative link symbols',()=>{
+ const pages=[...byPath.values()].filter(p=>p.path.startsWith('/explore/'));
+ assert.ok(pages.length>30);
+ for(const page of pages){
+  const html=page.content.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
+  const visible=html.replace(/<[^>]+>/g,' ');
+  assert.doesNotMatch(visible,/https?:\/\/|↗/,page.path);
+  for(const [,link] of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)){
+   assert.doesNotMatch(link.replace(/<[^>]+>/g,' ').trim(),/[→↗➜➝]\s*$/,page.path);
+  }
+ }
+ console.log('Explore text audit: '+pages.length+' generated pages checked');
+});
