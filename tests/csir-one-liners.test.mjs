@@ -10,7 +10,7 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
  assert.ok(root.content.includes('Upcoming units'));
  assert.equal(oneLinerCollections[1].length,10);
- assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),918);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),924);
  for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
  assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
  assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
@@ -22,7 +22,7 @@ test('Structured atomic reader preserves unique terms and remaining topic conten
  const sections=oneLinerCollections[1];
  const all=sections.flatMap(s=>s.items);
  assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
- assert.equal(sections[0].items.length,651);
+ assert.equal(sections[0].items.length,657);
  assert.equal(sections[1].items.length,122);
  assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
  assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
@@ -45,7 +45,7 @@ test('One-liner reader has a single sidebar, independent definitions, and no rep
  assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
  assert.ok(!unit.content.includes('one-liner-subindex'));
  assert.ok(!unit.content.includes('Back to section A topics'));
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,918);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,924);
  assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
  assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
  assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
@@ -86,11 +86,11 @@ test('Isomerism and Stereochemistry preserves prior groups and has its own reade
 test('Chemical bonds and molecular interactions retain independent syllabus placement',()=>{
  const a=oneLinerCollections[1][0],b=a.groups.find(g=>g.slug==='other-chemistry'),c=oneLinerCollections[1].find(s=>s.slug==='interactions');
  const a4=a.groups.filter(g=>g.topic==='Chemical Bonds');
- assert.equal(a4.flatMap(g=>g.items).length,105);
- assert.deepEqual(a4.map(g=>g.items.length),[8,10,8,7,9,10,14,12,10,17]);
+ assert.equal(a4.flatMap(g=>g.items).length,111);
+ assert.deepEqual(a4.map(g=>g.items.length),[8,12,8,7,9,10,14,12,10,21]);
  assert.equal(c.items.length,38);
  assert.equal(b.title,'Fundamental Principles of Chemical Bonding');
- assert.ok(a4.flatMap(g=>g.items).some(([term])=>term==='Oxygen paramagnetism'));
+ assert.ok(a4.flatMap(g=>g.items).some(([term])=>term==='Oxygen molecular orbitals'));
  assert.ok(c.items.some(([term])=>term==='Electrostatic screening'));
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  assert.ok(unit.content.includes('href="#atoms-other-chemistry"'));
@@ -103,7 +103,7 @@ test('Molecular structure supplements newer chemical bonds without duplicate ter
  const a=oneLinerCollections[1][0],groups=a.groups.filter(g=>g.topic==='Molecular Structure and Chemical Bonding');
  assert.equal(groups.length,8);
  assert.equal(groups.flatMap(g=>g.items).length,48);
- assert.equal(a.groups.filter(g=>g.topic==='Chemical Bonds').flatMap(g=>g.items).length,105);
+ assert.equal(a.groups.filter(g=>g.topic==='Chemical Bonds').flatMap(g=>g.items).length,111);
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  for(const g of groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
 });
@@ -220,7 +220,7 @@ test('A4 has ten ordered subtopics, unique terms and 55 compact accessible figur
  const {chemicalBondDiagrams}=await import('../data/csir-one-liners-chemical-bonds-diagrams.mjs');
  const groups=oneLinerCollections[1][0].groups.filter(g=>g.topic==='Chemical Bonds');
  const items=groups.flatMap(g=>g.items),figs=items.filter(x=>x[2]);
- assert.equal(items.length,105);assert.equal(figs.length,55);assert.equal(Object.keys(chemicalBondDiagrams).length,55);
+ assert.equal(items.length,111);assert.equal(figs.length,55);assert.equal(Object.keys(chemicalBondDiagrams).length,55);
  assert.equal(new Set(figs.map(x=>x[2].id)).size,55);
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  for(const g of groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
@@ -228,4 +228,15 @@ test('A4 has ten ordered subtopics, unique terms and 55 compact accessible figur
  assert.ok(!items.some(x=>['Pyridine nitrogen','Pyrrole nitrogen','Octet rule','Hydrogen bond'].includes(x[0])));
  assert.ok(items.some(x=>x[0]==='Oxygen species bond orders'));
  assert.ok(items.some(x=>x[0]==='Octahedral crystal-field splitting'));
+});
+
+
+test('Final A4 audit preserves all mapped figures and includes additional high-yield concepts',async()=>{
+ const {chemicalBondDiagrams:d}=await import('../data/csir-one-liners-chemical-bonds-diagrams.mjs');
+ const g=oneLinerCollections[1][0].groups.filter(g=>g.topic==='Chemical Bonds'),items=g.flatMap(g=>g.items);
+ assert.equal(items.length,111);
+ for(const k of ['Three-centre two-electron bonding','Three-centre four-electron bonding','Transition-metal d electron count','Square-planar ligand field','Spectrochemical series','Jahn–Teller distortion'])assert.ok(items.some(x=>x[0]===k),k);
+ assert.equal(Object.keys(d).length,55);assert.ok(d['Oxygen molecular orbitals']);assert.ok(!d['Oxygen paramagnetism']);
+ assert.match(d['Bond dipole'].caption,/centre-to-centre/);assert.match(d['Metal coordination'].caption,/His94/);assert.match(d['Heme axial coordination'].caption,/through one O atom/);
+ assert.ok(items.every(x=>!['Water bond angle','Symmetry and dipole cancellation','Pyridine nitrogen','Pyrrole nitrogen'].includes(x[0])));
 });
