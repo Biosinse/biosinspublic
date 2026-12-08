@@ -26,12 +26,22 @@ with sync_playwright() as p:
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
             page.goto(ORIGIN+ROOT)
+            expect(page.locator("#u09-intro-title")).to_be_visible()
+            assert page.locator(".u09-introduction").evaluate("e=>e.innerText.includes('natural selection') && e.innerText.includes('Common ancestry')")
+            assert page.locator(".u09-introduction ol").evaluate("e=>getComputedStyle(e).listStyleType")=="decimal"
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            Path("a1-preview").mkdir(exist_ok=True)
+            page.screenshot(path=f"a1-preview/intro-{width}-{theme}.png",full_page=True)
             page.locator('a[href="'+ROOT+'a1/"]').click()
             expect(page).to_have_url(ORIGIN+ROOT+"a1/")
             toggle=page.locator(".theme-floater [data-theme-choice="+theme+"]")
             if toggle.count(): toggle.click()
             expect(page.locator(".u09a1-reader section[id^='a1-']")).to_have_count(10)
             expect(page.locator(".u09a1-figure")).to_have_count(12)
+            expect(page.locator("#a1-5 h2")).to_have_text("1.5 Testing chemical evolution: the Miller–Urey experiment")
+            expect(page.locator("#a1-5 ol li")).to_have_count(6)
+            assert page.locator("#a1-5 ol").evaluate("e=>getComputedStyle(e).listStyleType")=="decimal"
+            assert page.locator("#a1-1 ul").evaluate("e=>getComputedStyle(e).listStyleType")=="disc"
             for img in page.locator(".u09a1-figure img").all():
                 assert img.get_attribute("src").startswith("https://media.biosins.com/media/v1/")
                 img.scroll_into_view_if_needed()
