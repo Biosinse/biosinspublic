@@ -7,7 +7,7 @@ import {generalHubPath} from './general-exam-hub.mjs';
 import {photos} from '../js/biology-discovery-data.js';
 import {stories,storyPathForImage} from '../js/explore-stories-data.js';
 
-const scienceExams=['CSIR NET','GATE','IIT JAM','NEET','SET Exams','DBT BET','ICMR JRF','CUET'];
+const scienceExams=['CSIR NET','GATE XL','GATE BT','GATE EY','NEET UG','CUET UG','KCET','SET','KSET'];
 const generalExams=['SSC','Railways','UPSC','Banking','State PSCs'];
 
 function featuredStory(){
