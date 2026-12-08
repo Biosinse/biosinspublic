@@ -45,7 +45,7 @@ function counts(){
   +'<tr><th scope="row">First</th><td>50</td><td>20</td><td>30</td><td>120 / 200</td><td>0.60</td></tr><tr><th scope="row">Second</th><td>36</td><td>48</td><td>16</td><td>120 / 200</td><td>0.60</td></tr></tbody></table></div>';
 }
 const figureAfter=[4,4,2,2,4,4];
-export function unit09MechanismsChapter(study){
+export function unit09MechanismsChapter(study,nextChapter){
  const sections=visuals.map((_,i)=>{
   const n=i+1,id='mechanisms-'+n;
   const raw=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim();
@@ -62,6 +62,6 @@ export function unit09MechanismsChapter(study){
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-mechanisms="1"><nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
   +sections.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.number+'</span> '+escape(s.title)+'</a></li>').join('')
   +'</ol></nav>'+sections.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.number+' '+escape(s.title)+'</h2>'+s.content+'</section>').join('')
-  +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a2/">Previous: Cellular Evolution and Multicellularity</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+  +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a2/">Previous: Cellular Evolution and Multicellularity</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(nextChapter?'<a href="'+escape(nextChapter)+'">Next: Speciation</a>':'')+'</nav></article>';
 }
 export const unit09MechanismsAssets=()=>visuals.slice(0,5).map(([file])=>({path:prefix.slice(1)+file,bytes:readFileSync(new URL('figures/'+file,dir))}));
