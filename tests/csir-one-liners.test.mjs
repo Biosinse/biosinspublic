@@ -130,3 +130,33 @@ test('Every illustration is attached to one A1/A2 definition and contains access
  assert.match(oneLinerDiagrams['Enolate ion'].svg,/↔/);
  assert.match(oneLinerDiagrams['Meselson–Stahl experiment'].svg,/Hybrid/);
 });
+
+test('Unit 09 exposes exactly the approved A1 collection and inline original figures',()=>{
+ const pages=makePages(),root=pages.find(p=>p.path===oneLinerRoot),unit=pages.find(p=>p.path===oneLinerRoot+'unit-09/');
+ assert.ok(root&&unit);
+ assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-09/"'));
+ assert.ok(root.content.includes('A1 · Origin of Life (78 one-liners)'));
+ const sections=oneLinerCollections[9];assert.equal(sections.length,1);
+ const s=sections[0];assert.equal(s.slug,'evolution');assert.equal(s.items.length,78);
+ assert.deepEqual(s.groups.map(g=>g.items.length),[8,8,5,8,9,5,8,9,9,9]);
+ assert.equal(new Set(s.items.map(([term])=>term.toLowerCase())).size,78);
+ assert.equal(new Set(s.items.map(([,fact])=>fact)).size,78);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,78);
+ assert.equal((unit.content.match(/class="one-liner-figure"/g)||[]).length,10);
+ assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
+ assert.ok(unit.content.includes('A1 is the only completed one-liner subsection'));
+ assert.ok(!unit.content.includes('Atomic Structure'));
+ const figs=s.groups.flatMap(g=>g.items).filter(x=>x[2]);
+ assert.equal(new Set(figs.map(x=>x[2].id)).size,10);
+ for(const [term,fact,fig] of figs){
+  assert.equal((fig.svg.match(/BioSins\.com/g)||[]).length,15);
+  assert.match(fig.svg,/opacity="\.10"/);
+  assert.match(fig.svg,/role="img"/);
+  assert.ok(!/<script|<foreignObject|\bon\w+=|https?:\/\/(?!www\.w3\.org)/i.test(fig.svg));
+  assert.ok(unit.content.includes('data-figure="'+fig.id+'"'));
+ }
+ for(const g of s.groups){assert.ok(unit.content.includes('id="evolution-'+g.slug+'"'));assert.ok(unit.content.includes('href="#evolution-'+g.slug+'"'));}
+ assert.ok(!unit.content.includes('id="evolution-a2-'));
+ const earlier=new Set(oneLinerCollections[1].flatMap(s=>s.items).map(([,fact])=>fact.trim().toLowerCase()));
+ for(const [,fact] of s.items)assert.ok(!earlier.has(fact.trim().toLowerCase()));
+});
