@@ -15,7 +15,7 @@ test('A1 uses six attributed source images and six original SVG figures',()=>{
  assert.equal((html.match(/Original source<\/a>/g)||[]).length,6);
  assert.equal((html.match(/Original BioSins scientific schematic/g)||[]).length,6);
  assert.equal((html.match(/<summary>Enlarge illustration<\/summary>/g)||[]).length,6);
- assert.equal((html.match(/opacity="\.10">BioSins\.com<\/text>/g)||[]).length,180);
+ assert.equal((html.match(/opacity="\.10"[^>]*>BioSins\.com<\/text>/g)||[]).length,180);
  for(const m of html.matchAll(/<img ([^>]+)>/g)){
   assert.match(m[1],/width="\d+"/);assert.match(m[1],/height="\d+"/);assert.match(m[1],/alt="[^"]+"/);assert.match(m[1],/loading="lazy"/);
  }
