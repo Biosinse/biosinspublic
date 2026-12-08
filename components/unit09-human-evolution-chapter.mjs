@@ -54,7 +54,7 @@ function photo(i,number,paired=false){
 function pair(label,a,b){
  return '<div class="u09-human-pair" role="group" aria-label="'+escape(label)+'">'+a+b+'</div>';
 }
-export function unit09HumanEvolutionChapter(study){
+export function unit09HumanEvolutionChapter(study,next){
  let fig=0;
  const sections=Array.from({length:6},(_,i)=>{
   const n=i+1,id='human-evolution-'+n;
@@ -80,6 +80,6 @@ export function unit09HumanEvolutionChapter(study){
  +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
  +sections.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.number+'</span> '+escape(s.title)+'</a></li>').join('')
  +'</ol></nav>'+sections.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.number+' '+escape(s.title)+'</h2>'+s.html+'</section>').join('')
- +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a7/">Previous: Coevolution and Evolutionary Arms Races</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+ +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a7/">Previous: Coevolution and Evolutionary Arms Races</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(next?'<a href="'+escape(next)+'">Next: Principles and Methods of Taxonomy</a>':'')+'</nav></article>';
 }
 export const unit09HumanEvolutionAssets=()=>diagrams.map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,source))}));
