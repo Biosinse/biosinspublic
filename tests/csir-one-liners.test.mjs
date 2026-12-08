@@ -133,23 +133,23 @@ test('Every illustration is attached to one A1/A2 definition and contains access
  assert.match(oneLinerDiagrams['Meselson–Stahl experiment'].svg,/Hybrid/);
 });
 
-test('Unit 09 exposes exactly the approved A1 collection and inline original figures',()=>{
+test('Unit 09 exposes the approved A1 and A2 collections and inline original figures',()=>{
  const pages=makePages(),root=pages.find(p=>p.path===oneLinerRoot),unit=pages.find(p=>p.path===oneLinerRoot+'unit-09/');
  assert.ok(root&&unit);
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-09/"'));
  assert.ok(root.content.includes('A1 · Origin of Life (78 one-liners)'));
  const sections=oneLinerCollections[9];assert.equal(sections.length,1);
- const s=sections[0];assert.equal(s.slug,'evolution');assert.equal(s.items.length,78);
- assert.deepEqual(s.groups.map(g=>g.items.length),[8,8,5,8,9,5,8,9,9,9]);
- assert.equal(new Set(s.items.map(([term])=>term.toLowerCase())).size,78);
- assert.equal(new Set(s.items.map(([,fact])=>fact)).size,78);
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,78);
- assert.equal((unit.content.match(/class="one-liner-figure"/g)||[]).length,10);
+ const s=sections[0];assert.equal(s.slug,'evolution');assert.equal(s.items.length,130);
+ assert.deepEqual(s.groups.map(g=>g.items.length),[8,8,5,8,9,5,8,9,9,9,5,9,9,10,5,7,7]);
+ assert.equal(new Set(s.items.map(([term])=>term.toLowerCase())).size,130);
+ assert.equal(new Set(s.items.map(([,fact])=>fact)).size,130);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,130);
+ assert.equal((unit.content.match(/class="one-liner-figure"/g)||[]).length,15);
  assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
- assert.ok(unit.content.includes('A1 is the only completed one-liner subsection'));
+ assert.ok(unit.content.includes('A1 and A2 are the completed one-liner subsections'));
  assert.ok(!unit.content.includes('Atomic Structure'));
  const figs=s.groups.flatMap(g=>g.items).filter(x=>x[2]);
- assert.equal(new Set(figs.map(x=>x[2].id)).size,10);
+ assert.equal(new Set(figs.map(x=>x[2].id)).size,15);
  for(const [term,fact,fig] of figs){
   assert.equal((fig.svg.match(/BioSins\.com/g)||[]).length,15);
   assert.match(fig.svg,/opacity="\.10"/);
@@ -158,7 +158,7 @@ test('Unit 09 exposes exactly the approved A1 collection and inline original fig
   assert.ok(unit.content.includes('data-figure="'+fig.id+'"'));
  }
  for(const g of s.groups){assert.ok(unit.content.includes('id="evolution-'+g.slug+'"'));assert.ok(unit.content.includes('href="#evolution-'+g.slug+'"'));}
- assert.ok(!unit.content.includes('id="evolution-a2-'));
+ assert.ok(!unit.content.includes('id="evolution-a3-'));
  const earlier=new Set(oneLinerCollections[1].flatMap(s=>s.items).map(([,fact])=>fact.trim().toLowerCase()));
  for(const [,fact] of s.items)assert.ok(!earlier.has(fact.trim().toLowerCase()));
 });
@@ -193,10 +193,10 @@ test('A3 illustration styling is scoped and stereochemical diagram labels retain
 
 test('A1 prioritizes real source images with individual attribution and preserves all original notes',()=>{
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-09/');
- const items=oneLinerCollections[9][0].groups.flatMap(g=>g.items);
+ const items=oneLinerCollections[9][0].groups.filter(g=>g.slug.startsWith('a1-')).flatMap(g=>g.items);
  const photos=items.filter(x=>x[3]);
  assert.equal(photos.length,6);
- assert.equal((unit.content.match(/class="one-liner-photo"/g)||[]).length,6);
+ assert.equal((unit.content.match(/class="one-liner-photo"/g)||[]).length,12);
  for(const [term,fact,fig,p] of photos){
   assert.ok(p.credit&&p.license&&p.source&&p.licenseUrl&&p.alt&&p.width&&p.height);
   assert.match(p.sha256,/^[a-f0-9]{64}$/);
@@ -210,5 +210,22 @@ test('A1 prioritizes real source images with individual attribution and preserve
   assert.ok(!markup.includes('BioSins.com'));
   if(fig)assert.ok(start<unit.content.indexOf('data-figure="'+fig.id+'"'));
  }
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,78);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,130);
+});
+
+test('A2 has 52 unique facts, seven groups, six exact R2 images and five watermarked diagrams',async()=>{
+ const {a2Groups,a2Items}=await import('../data/csir-one-liners-unit09-a2.mjs');
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-09/');
+ assert.equal(a2Items.length,52);assert.deepEqual(a2Groups.map(g=>g.items.length),[5,9,9,10,5,7,7]);
+ const items=a2Groups.flatMap(g=>g.items),photos=items.filter(x=>x[3]),figs=items.filter(x=>x[2]);
+ assert.equal(photos.length,6);assert.equal(figs.length,5);
+ for(const [term,fact,fig,p] of photos){assert.ok(p.credit&&p.license&&p.source&&p.licenseUrl&&p.alt&&p.bytes>0);assert.equal(p.src,'https://media.biosins.com/media/v1/'+p.sha256+'/assets/csir/unit09/a2/'+p.filename);const start=unit.content.indexOf('data-photo="'+p.id+'"');assert.ok(start>=0);if(fig)assert.ok(start<unit.content.indexOf('data-figure="'+fig.id+'"'));}
+ for(const g of a2Groups){assert.ok(unit.content.includes('href="#evolution-'+g.slug+'"'));}
+ // Scan all tracked educational data files for exact duplicate A2 fact strings and record candidate concept mentions.
+ const {readdirSync,readFileSync}=await import('node:fs');const {join}=await import('node:path');const root=new URL('../data/',import.meta.url);
+ const names=readdirSync(root,{recursive:true}).filter(n=>typeof n==='string'&&/\.(mjs|json|md)$/.test(n)&&!n.startsWith('csir-one-liners-unit09-a2'));
+ assert.ok(names.length>50,'Repository-wide scan must include educational data files');
+ let total=0;const candidates=[];const norm=x=>x.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+ for(const name of names){const raw=norm(readFileSync(new URL(name,root),'utf8'));total++;for(const [term,fact] of a2Items){assert.ok(!raw.includes(norm(fact)),name+': verbatim duplicate '+term);if(term.length>=14&&raw.includes(norm(term)))candidates.push(name+': '+term);}}
+ console.log('A2 exact-duplicate scan: '+total+' data files; '+candidates.length+' term matches for editorial review');console.log('A2 candidate overlap: '+JSON.stringify(candidates));
 });
