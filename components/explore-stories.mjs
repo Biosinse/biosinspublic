@@ -1,7 +1,7 @@
 import {escape as e} from './ui.mjs';
 import {readerMinutes,readerTools,readerContents,readerEnd,readerBreadcrumb,readerHeading} from './explore-reader.mjs';
 import {photos} from '../js/biology-discovery-data.js';
-import {additionalPhotos,stories,storyPathForImage} from '../js/explore-stories-data.js';
+import {additionalPhotos,stories,storyPathForImage,storyQuestions} from '../js/explore-stories-data.js';
 const all=[...photos,...additionalPhotos];
 const credit=p=>'<a href="'+e(p.source)+'">'+e(p.author)+'</a> · <a href="'+e(p.licenseUrl)+'">'+e(p.license)+'</a>';
 const picture=(p,caption=p.alt,small=false,hero=false)=>'<figure class="bio-story-figure'+(small?' bio-story-small':'')+'"><a href="'+e(p.url)+'" target="_blank" rel="noopener" aria-label="Open full resolution image: '+e(p.alt)+'"><img src="'+e(p.displayUrl||p.url)+'" width="'+p.width+'" height="'+p.height+'" alt="'+e(p.alt)+'" loading="'+(hero?'eager':'lazy')+'" decoding="async"'+(hero?' fetchpriority="high"':'')+'></a><figcaption>'+e(caption)+'<span class="bio-story-credit">'+credit(p)+(p.displayUrl?' · Reduced-resolution preview · <a href="':' · Original image · <a href="')+e(p.url)+'" target="_blank" rel="noopener">View full resolution</a></span></figcaption></figure>';
@@ -17,7 +17,7 @@ function originalIceFigure(){
 }
 function openQuestionSection(s){
  if(!s.openQuestions?.length)return '';
- return '<section class="bio-editorial-context" id="story-open-questions" aria-labelledby="story-open-questions-title"><h2 id="story-open-questions-title">What scientists still want to understand</h2><p>These are open research questions or problems where the evidence remains incomplete. They are not revision exercises with a known answer.</p><ol>'+s.openQuestions.map(([q,source])=>'<li><p>'+e(q)+(source?' <a href="'+e(source)+'">Research background</a>':'')+'</p></li>').join('')+'</ol></section>';
+ return '<section class="bio-editorial-context" id="story-open-questions" aria-labelledby="story-open-questions-title"><h2 id="story-open-questions-title">What scientists still want to understand</h2><p>These are open research questions or problems where the evidence remains incomplete. They are not revision exercises with a known answer.</p><ol>'+storyQuestions(s).map(({q,source})=>'<li><p>'+e(q)+(source?' <a href="'+e(source)+'">Research background</a>':'')+'</p></li>').join('')+'</ol></section>';
 }
 function studySection(s){
  const study=s.study;if(!study)return '';
