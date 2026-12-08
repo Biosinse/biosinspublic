@@ -10,7 +10,7 @@ ORIGIN = "https://theme.test"
 CSIR = "/exams/csir-net/life-sciences/"
 KANNADA = "/exams/general/state/karnataka/fda-sda/paper-2/kannada/"
 PAGES = [
-    "/", "/biology/", "/subjects/general-kannada/", "/exams/general/study/",
+    "/", "/biology/", "/explore/", "/explore/daily-why/", "/subjects/general-kannada/", "/exams/general/study/",
     "/exams/general/central/ssc/", "/exams/", "/exams/category/research/",
     CSIR, CSIR+"practice/", CSIR+"quick-revision/high-yield-tables/unit-02/",
     CSIR+"quick-revision/high-yield-tables/unit-02/section-a/subsection-a1/table-01/",

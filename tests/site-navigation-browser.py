@@ -36,8 +36,8 @@ def run(browser, width):
     expect(page.locator(".open-community .open-actions > .button")).to_have_count(3)
     expect(page.locator(".home-shared-subjects")).to_have_count(0)
     expect(page.locator("#my-exams")).to_have_count(0)
-    expect(page.locator("main a[href='/subjects/general-kannada/']")).to_be_visible()
-    expect(page.locator("main a[href='/exams/general/study/']")).to_be_visible()
+    expect(page.locator("main a[href='/subjects/general-kannada/']")).to_have_count(0)
+    expect(page.locator("main a[href='/exams/general/study/']")).to_have_count(0)
     page.locator(".studio-portals a[href='"+CSIR+"']").click()
     check(page, CSIR)
     page.goto(ORIGIN + "/saved/")
@@ -50,6 +50,12 @@ def run(browser, width):
     assert set(catalogue.evaluate_all("cards => cards.map(card => card.getAttribute('href'))")) == {
         "/exams/general/central/ssc/", "/exams/general/state/", "/exams/general/study/",
     }
+    page.locator("main a[href='/exams/general/study/']").click()
+    check(page, "/exams/general/study/")
+    page.locator("main a[href='/exams/general/study/languages/']").click()
+    check(page, "/exams/general/study/languages/")
+    page.locator("main a[href='/subjects/general-kannada/']").click()
+    check(page, "/subjects/general-kannada/")
     page.goto(ORIGIN + "/exams/general/recruitment/")
     check(page, "/exams/general/recruitment/")
     reference_card = page.locator('main a[href="/exams/general/central/ssc/"]')

@@ -44,7 +44,12 @@ test('all generated pages have working local links, assets and fragment targets'
 });
 test('homepage links to four focused priorities and shared general resources',async()=>{
  const h=await readFile(new URL('index.html',root),'utf8');
- for(const route of ['/exams/csir-net/life-sciences/','/exams/general/','/subjects/general-kannada/','/exams/general/study/'])assert.ok(h.includes('href="'+route+'"'),route);
+ for(const route of ['/exams/csir-net/life-sciences/','/exams/general/','/explore/'])assert.ok(h.includes('href="'+route+'"'),route);
+ for(const route of ['/subjects/general-kannada/','/exams/general/study/'])assert.ok(!h.includes('href="'+route+'"'),route);
+ const languages=await readFile(new URL('exams/general/study/languages/index.html',root),'utf8');
+ assert.ok(languages.includes('href="/subjects/general-kannada/"'));
+ const study=await readFile(new URL('exams/general/study/index.html',root),'utf8');
+ assert.ok(study.includes('href="/exams/general/study/languages/"'));
  const general=await readFile(new URL('exams/general/index.html',root),'utf8');
  for(const route of ['/exams/general/central/ssc/','/exams/general/state/','/exams/general/study/'])assert.ok(general.includes('href="'+route+'"'),route);
  assert.doesNotMatch(general,/href="\/exams\/general\/central\/(banking|railways|upsc)\//);
@@ -56,6 +61,6 @@ test('sitemap contains active readable routes and excludes local recovery',async
  const sitemap=await readFile(new URL('sitemap.xml',root),'utf8');
  const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]));
  assert.ok(urls.some(u=>u.pathname.startsWith('/exams/csir-net/')));
- for(const u of urls){assert.doesNotMatch(u.pathname,/^\/(explore|daily-why|academics|account|saved)\//);assert.doesNotMatch(u.pathname,/^\/exams\/(gate-|neet|cuet|upessc)/);const html=await readFile(new URL('.'+u.pathname+'index.html',root),'utf8');assert.match(html,/<meta name="robots" content="index, follow">/);}
+ for(const u of urls){assert.doesNotMatch(u.pathname,/^\/(academics|account|saved)\//);assert.doesNotMatch(u.pathname,/^\/exams\/(gate-|neet|cuet|upessc)/);const html=await readFile(new URL('.'+u.pathname+'index.html',root),'utf8');assert.match(html,/<meta name="robots" content="index, follow">/);}
  const saved=await readFile(new URL('saved/index.html',root),'utf8');assert.match(saved,/<meta name="robots" content="noindex, follow">/);
 });

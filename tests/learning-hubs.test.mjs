@@ -14,7 +14,7 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.match(portals[0][3],/Biology &amp;<br>Life Sciences/);
  assert.match(portals[0][3],/CSIR NET Life Sciences/);
  assert.match(portals[1][3],/General<br>Competitive<br>Exams/);
- assert.match(portals[1][3],/SSC · State Recruitment · General Studies · General Kannada/);
+ assert.match(portals[1][3],/SSC · State Recruitment/);
  assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|UPESSC|FDA|SDA|IIT JAM|DBT BET|ICMR JRF/);
  assert.doesNotMatch(html,/id="my-exams"/);
  assert.match(html,/class="container studio-home"/);
@@ -27,7 +27,7 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  assert.doesNotMatch(portals[1][3],/<svg\b/);
  assert.doesNotMatch(portals[1][3],/exam-gang\.webp/);
  assert.doesNotMatch(html,/home-shared-subjects|Aptitude &amp; Exam Support/);
- for(const href of ['/exams/english-practice/','/subjects/state-gk/'])assert.ok(!html.includes('href="'+href+'"'),href);
+ for(const href of ['/exams/english-practice/','/subjects/state-gk/','/subjects/general-kannada/','/exams/general/study/'])assert.ok(!html.includes('href="'+href+'"'),href);
 });
 test('general exam hub offers only Recruitment Examinations and General Studies',()=>{
  const html=generalExamHub();
