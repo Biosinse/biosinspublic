@@ -10,7 +10,7 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
  assert.ok(root.content.includes('Upcoming units'));
  assert.equal(oneLinerCollections[1].length,10);
- assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),807);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),853);
  for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
  assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
  assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
@@ -22,7 +22,7 @@ test('Structured atomic reader preserves unique terms and remaining topic conten
  const sections=oneLinerCollections[1];
  const all=sections.flatMap(s=>s.items);
  assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
- assert.equal(sections[0].items.length,540);
+ assert.equal(sections[0].items.length,586);
  assert.equal(sections[1].items.length,122);
  assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
  assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
@@ -45,7 +45,7 @@ test('One-liner reader has a single sidebar, independent definitions, and no rep
  assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
  assert.ok(!unit.content.includes('one-liner-subindex'));
  assert.ok(!unit.content.includes('Back to section A topics'));
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,807);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,853);
  assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
  assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
  assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
@@ -68,15 +68,17 @@ test('Biological functional groups has an independent linked topic outside Atomi
 
 test('Isomerism and Stereochemistry preserves prior groups and has its own reader panel',()=>{
  const a=oneLinerCollections[1][0],g=a.groups.find(g=>g.slug==='stereochemistry');
- assert.equal(g.items.length,57);
+ const stereo=a.groups.filter(g=>g.topic==='Isomerism and Stereochemistry');
+ assert.deepEqual(stereo.map(g=>g.items.length),[9,12,10,10,10,10,9,13,10,10]);
+ assert.equal(stereo.flatMap(g=>g.items).length,103);
  assert.equal(a.groups.slice(0,15).flatMap(g=>g.items).length,285);
  assert.equal(a.groups.filter(g=>g.topic==='Biological Functional Groups').flatMap(g=>g.items).length,110);
- assert.ok(g.items.some(([term,fact])=>term==='Cysteine stereochemistry'&&fact.includes('R absolute configuration')));
- assert.ok(g.items.some(([term])=>term==='Enantiotopic groups'));
+ assert.ok(stereo.flatMap(g=>g.items).some(([term,fact])=>term==='Cysteine stereochemistry'&&fact.includes('R absolute configuration')));
+ assert.ok(stereo.flatMap(g=>g.items).some(([term])=>term==='Enantiotopic groups'));
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  assert.ok(unit.content.includes('id="atoms-stereochemistry"'));
  assert.ok(unit.content.includes('href="#atoms-stereochemistry"'));
- assert.ok(unit.content.includes('<h3>Isomerism and Stereochemistry</h3>'));
+ assert.ok(unit.content.includes('<h3>Structural Isomerism</h3>'));
  assert.ok(!unit.content.split('<summary>Atomic Structure</summary>')[1].split('</details>')[0].includes('atoms-stereochemistry'));
 });
 
@@ -110,8 +112,8 @@ test('A1 and A2 have compact inline diagrams and ten ordered functional-group pa
  assert.deepEqual(fg.map(g=>g.items.length),[7,8,10,11,11,14,13,11,12,13]);
  assert.equal(fg.flatMap(g=>g.items).length,110);
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
- assert.equal((unit.content.match(/class="one-liner-figure"/g)||[]).length,98);
- assert.equal((unit.content.match(/class="one-liner-svg"/g)||[]).length,98);
+ assert.equal((unit.content.match(/class="one-liner-figure"/g)||[]).length,141);
+ assert.equal((unit.content.match(/class="one-liner-svg"/g)||[]).length,141);
  for(const g of fg){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
  assert.ok(unit.content.includes('aria-label="General carboxylic acid"'));
  assert.ok(unit.content.includes('aria-label="Schematic atom: nucleus and surrounding electron probability cloud"'));
@@ -159,4 +161,17 @@ test('Unit 09 exposes exactly the approved A1 collection and inline original fig
  assert.ok(!unit.content.includes('id="evolution-a2-'));
  const earlier=new Set(oneLinerCollections[1].flatMap(s=>s.items).map(([,fact])=>fact.trim().toLowerCase()));
  for(const [,fact] of s.items)assert.ok(!earlier.has(fact.trim().toLowerCase()));
+});
+
+
+test('Audited A3 replaces the prior panel with ten ordered groups and 43 unique accessible original figures',async()=>{
+ const {stereochemistryDiagrams}=await import('../data/csir-one-liners-stereochemistry-diagrams.mjs');
+ const a=oneLinerCollections[1][0],groups=a.groups.filter(g=>g.topic==='Isomerism and Stereochemistry'),items=groups.flatMap(g=>g.items),figs=items.filter(x=>x[2]);
+ assert.equal(items.length,103); assert.equal(figs.length,43); assert.equal(Object.keys(stereochemistryDiagrams).length,43);
+ assert.equal(new Set(figs.map(x=>x[2].id)).size,43);
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ for(const g of groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
+ for(const [term,fact,fig] of figs){assert.ok(fact&&fig.caption&&fig.svg.includes('role="img"')&&fig.svg.includes('<title>'),term);assert.ok(!/<(?:script|image|foreignObject)\\b|\\bon\\w+=/i.test(fig.svg),term);assert.ok(unit.content.includes('data-figure="'+fig.id+'"'));}
+ assert.ok(!items.some(x=>x[0]==='Mutarotation'));assert.ok(oneLinerCollections[1][1].items.some(x=>x[0]==='Mutarotation'));
+ assert.ok(items.some(x=>x[0]==='Atropisomers'));
 });
