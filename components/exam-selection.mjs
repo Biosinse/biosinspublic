@@ -1,4 +1,4 @@
-import {examDirectory,groups} from '../data/exam-directory.mjs';
+import {groups,activeExamsForGroup,activePapersForExam} from '../data/exam-directory.mjs';
 import {focusExams,focusWindow,recruitmentSubgroups,recruitmentGroups,purposeCategories} from './general-exams.mjs';
 const node=(label,children)=>({label,children});
 const leaf=(label,path,id=path,shared=false)=>({label,path,id,shared});
@@ -6,12 +6,10 @@ export function buildExamSelection(pages){
  const paths=new Set(pages.map(p=>p.path));
  const general='/exams/general/';
  const pick=(...options)=>options.find(p=>paths.has(p));
- const biology=groups.map(([group,label])=>node(label,examDirectory.flatMap(e=>{
-  const level=e.slug==='cuet'&&['ug','pg'].includes(group)?group:null;
-  if(e.slug==='cuet'&&!level||e.slug!=='cuet'&&e.group!==group)return [];
-  const name=level?'CUET '+level.toUpperCase():e.name;
+ const biology=groups.map(([group,label])=>node(label,activeExamsForGroup(group).flatMap(e=>{
+  const name=e.slug==='cuet'?'CUET UG':e.slug==='csir-net'?'Joint CSIR–UGC NET':e.name;
   const base='/exams/'+e.slug+'/';
-  const papers=e.papers.filter(p=>!level||p.slug.startsWith(level+'-')).flatMap(p=>{
+  const papers=activePapersForExam(e).flatMap(p=>{
    const href=pick(base+p.slug+'/',e.existing,base);return href?[leaf(p.name,href,base+p.slug+'/')]:[];
   });
   if(!papers.length)return [];
