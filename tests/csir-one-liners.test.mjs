@@ -116,3 +116,17 @@ test('A1 and A2 have compact inline diagrams and ten ordered functional-group pa
  assert.ok(unit.content.includes('aria-label="General carboxylic acid"'));
  assert.ok(unit.content.includes('aria-label="Schematic atom: nucleus and surrounding electron probability cloud"'));
 });
+
+test('Every illustration is attached to one A1/A2 definition and contains accessible local SVG markup',async()=>{
+ const {oneLinerDiagrams}=await import('../data/csir-one-liner-diagrams.mjs');
+ const a=oneLinerCollections[1][0],all=a.groups.filter(g=>['Atomic Structure','Biological Functional Groups'].includes(g.topic)).flatMap(g=>g.items);
+ assert.equal(Object.keys(oneLinerDiagrams).length,98);
+ for(const [term,d] of Object.entries(oneLinerDiagrams)){
+  assert.equal(all.filter(([t])=>t===term).length,1,term);
+  assert.ok(d.caption&&d.svg.includes('role="img"')&&d.svg.includes('<title>'),term);
+  assert.ok(!/<(?:script|image|foreignObject)\\b|\\bon\\w+=/i.test(d.svg),term);
+ }
+ assert.match(oneLinerDiagrams['Carboxylate resonance'].svg,/↔/);
+ assert.match(oneLinerDiagrams['Enolate ion'].svg,/↔/);
+ assert.match(oneLinerDiagrams['Meselson–Stahl experiment'].svg,/Hybrid/);
+});
