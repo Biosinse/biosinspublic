@@ -89,3 +89,9 @@ html[data-reading-dark=true] .one-liner-svg .ol-band{fill:#68c9ae}
 .one-liner-figure[data-figure]{margin:16px 0 4px;max-width:640px;min-width:0}
 .one-liner-figure[data-figure] svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#f7faf9}
 .one-liner-figure[data-figure] figcaption{font:400 13px/1.6 var(--sans);color:var(--muted);margin-top:8px;text-align:left}
+
+/* A3 uses per-definition figure IDs, but must retain Unit 01's compact, transparent reader style. */
+.one-liner-figure[data-figure^="a3-"]{margin:10px 0 2px;max-width:340px;width:100%;color:var(--ink)}
+.one-liner-figure[data-figure^="a3-"] svg{background:transparent;border:0;border-radius:0}
+.one-liner-figure[data-figure^="a3-"] figcaption{font:400 12px/1.5 var(--sans);color:var(--muted);text-align:center;margin-top:2px}
+@media(max-width:480px){.one-liner-figure[data-figure^="a3-"]{margin-top:8px;max-width:320px}}
