@@ -1,4 +1,5 @@
 """Validate both route navigation and every original-sized image for the Chapter 7 reader."""
+import hashlib
 import mimetypes
 import os
 from pathlib import Path
@@ -77,12 +78,21 @@ with sync_playwright() as p:
                 except Exception as exc:
                     raise AssertionError((img.evaluate("i=>({src:i.src,currentSrc:i.currentSrc,complete:i.complete,width:i.naturalWidth})"), failed_images)) from exc
                 assert img.evaluate("i=>{const r=i.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&getComputedStyle(i).objectFit==='contain'}")
-            for i in (0,1,2,4):
+            for i in range(8):
                 link=reader.locator('.u09-origin-enlarge').nth(i)
                 src=link.get_attribute('href')
-                with page.expect_navigation() as nav:
-                    link.click()
-                assert nav.value.ok and nav.value.headers['content-type'].startswith('image/')
+                # Wait for the image document response, not Chromium's optional
+                # standalone image viewer load event. Validate the received bytes.
+                with page.expect_navigation(wait_until="commit") as nav:
+                    link.click(no_wait_after=True)
+                response=nav.value
+                assert response.ok and response.headers['content-type'].startswith('image/')
+                data=response.body()
+                if urlsplit(src).netloc == 'media.biosins.com':
+                    digest=urlsplit(src).path.split('/')[3]
+                    assert hashlib.sha256(data).hexdigest()==digest,src
+                else:
+                    assert b'<svg' in data[:500],src
                 assert page.url.endswith(src)
                 page.goto(ORIGIN+ROOT+'a7/',wait_until='domcontentloaded')
             reader.locator('nav[aria-label="Chapter navigation"] a[href$="a6/"]').click()

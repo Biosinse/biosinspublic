@@ -59,7 +59,7 @@ function photo(i,n){
  return figure(small||master,master,w,h,alt,cap+(small?' Resized display; full-size source unchanged.':''),n,attr);
 }
 const place=new Map([[1,[2,0]],[3,[2,1]],[4,[2,2]],[5,[2,3]],[6,[2,4]]]);
-export function unit09CoevolutionChapter(study){
+export function unit09CoevolutionChapter(study,next){
  let figureNumber=0;
  const sections=Array.from({length:6},(_,i)=>{
   const n=i+1,id='coevolution-'+n;
@@ -81,6 +81,6 @@ export function unit09CoevolutionChapter(study){
  +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
  +sections.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.number+'</span> '+escape(s.title)+'</a></li>').join('')
  +'</ol></nav>'+sections.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.number+' '+escape(s.title)+'</h2>'+s.html+'</section>').join('')
- +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a6/">Previous: Adaptive Radiation and Convergence</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+ +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a6/">Previous: Adaptive Radiation and Convergence</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(next?'<a href="'+escape(next)+'">Next: Human Evolution</a>':'')+'</nav></article>';
 }
 export const unit09CoevolutionAssets=()=>original.map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,dir))}));

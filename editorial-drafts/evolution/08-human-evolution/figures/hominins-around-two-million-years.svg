@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="478" viewBox="0 0 1040 478" role="img" aria-labelledby="title desc">
+<title id="title">Named hominin groups overlap near two million years ago</title>
+<desc id="desc">A linear age axis shows selected fossil contexts, not species lifespan. At Malapa, Australopithecus sediba is dated to about 1.98 million years ago. A Drimolen site interval of roughly 2.04 to 1.95 million years includes remains assigned to Paranthropus robustus and a cranium with Homo erectus affinities.</desc>
+<rect width="1040" height="478" rx="28" fill="#f2f6f3"/>
+<g fill="#385951" opacity=".10" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle"><text x="90" y="144" transform="rotate(-22 90 144)">BioSins.com</text>
+<text x="270" y="144" transform="rotate(-22 270 144)">BioSins.com</text>
+<text x="454" y="144" transform="rotate(-22 454 144)">BioSins.com</text>
+<text x="664" y="144" transform="rotate(-22 664 144)">BioSins.com</text>
+<text x="872" y="144" transform="rotate(-22 872 144)">BioSins.com</text>
+<text x="95" y="264" transform="rotate(-22 95 264)">BioSins.com</text>
+<text x="286" y="264" transform="rotate(-22 286 264)">BioSins.com</text>
+<text x="466" y="264" transform="rotate(-22 466 264)">BioSins.com</text>
+<text x="667" y="264" transform="rotate(-22 667 264)">BioSins.com</text>
+<text x="899" y="264" transform="rotate(-22 899 264)">BioSins.com</text>
+<text x="105" y="397" transform="rotate(-22 105 397)">BioSins.com</text>
+<text x="295" y="397" transform="rotate(-22 295 397)">BioSins.com</text>
+<text x="481" y="397" transform="rotate(-22 481 397)">BioSins.com</text>
+<text x="677" y="397" transform="rotate(-22 677 397)">BioSins.com</text>
+<text x="887" y="397" transform="rotate(-22 887 397)">BioSins.com</text></g>
+<g font-family="system-ui,sans-serif" fill="#183a33">
+ <text x="55" y="59" font-size="29" font-weight="700">Three hominin groups near two million years ago</text>
+ <text x="57" y="88" font-size="17" fill="#385951">Dated fossil finds in South Africa, not complete species ranges</text>
+ <rect x="500" width="378" y="123" height="260" rx="14" fill="#d4e4dc" fill-opacity=".56"/>
+ <text x="689" y="148" font-size="15" text-anchor="middle">Drimolen fossil-bearing interval: about 2.04–1.95 Ma</text>
+ <path d="M416 385H920 M416 378V392 M500 378V392 M584 378V392 M668 378V392 M752 378V392 M836 378V392 M920 378V392" fill="none" stroke="#49615b" stroke-width="2"/>
+ <g text-anchor="middle" font-size="15">
+  <text x="416" y="410">2.06</text><text x="500" y="410">2.04</text><text x="584" y="410">2.02</text>
+  <text x="668" y="410">2.00</text><text x="752" y="410">1.98</text><text x="836" y="410">1.96</text><text x="920" y="410">1.94</text>
+  <text x="668" y="448" font-size="17">Millions of years ago (Ma)</text>
+ </g>
+ <g font-size="21" font-style="italic" font-weight="650">
+  <text x="56" y="206">Australopithecus sediba</text>
+  <text x="56" y="275">Paranthropus robustus</text>
+  <text x="56" y="344">Homo erectus <tspan font-style="normal">affinities</tspan></text>
+ </g>
+ <g font-size="15" fill="#385951">
+  <text x="57" y="229">Malapa fossils, about 1.98 Ma</text>
+  <text x="57" y="298">Drimolen specimen DNH 152</text>
+  <text x="57" y="367">Drimolen specimen DNH 134</text>
+ </g>
+ <circle cx="752" cy="199" r="10" fill="#9a512b" stroke="#fff" stroke-width="2"/>
+ <g fill="none" stroke="#236356" stroke-width="4" stroke-linecap="round"><path d="M500 261V277 M500 269H878 M878 261V277 M500 330V346 M500 338H878 M878 330V346"/></g>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 455" width="1040" height="455" role="img" aria-labelledby="title desc">
+<title id="title">Two kinds of age evidence for early Homo sapiens</title>
+<desc id="desc">At Jebel Irhoud in Morocco, heated stone artifacts associated with the fossil-bearing deposits provide an estimated age of 315,000 plus or minus 34,000 years. At Omo Kibish in Ethiopia the fossils were found below a dated ash bed, so 233,000 plus or minus 22,000 years is the estimated age of the eruption that provides a minimum age for the fossil, not a measurement of the fossil's age.</desc>
+<rect width="1040" height="455" rx="28" fill="#f2f6f3"/>
+<g fill="#385951" opacity=".10" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle"><text x="84" y="133" transform="rotate(-22 84 133)">BioSins.com</text>
+<text x="279" y="133" transform="rotate(-22 279 133)">BioSins.com</text>
+<text x="464" y="133" transform="rotate(-22 464 133)">BioSins.com</text>
+<text x="684" y="133" transform="rotate(-22 684 133)">BioSins.com</text>
+<text x="888" y="133" transform="rotate(-22 888 133)">BioSins.com</text>
+<text x="91" y="261" transform="rotate(-22 91 261)">BioSins.com</text>
+<text x="279" y="261" transform="rotate(-22 279 261)">BioSins.com</text>
+<text x="477" y="261" transform="rotate(-22 477 261)">BioSins.com</text>
+<text x="681" y="261" transform="rotate(-22 681 261)">BioSins.com</text>
+<text x="899" y="261" transform="rotate(-22 899 261)">BioSins.com</text>
+<text x="92" y="398" transform="rotate(-22 92 398)">BioSins.com</text>
+<text x="282" y="398" transform="rotate(-22 282 398)">BioSins.com</text>
+<text x="486" y="398" transform="rotate(-22 486 398)">BioSins.com</text>
+<text x="691" y="398" transform="rotate(-22 691 398)">BioSins.com</text>
+<text x="890" y="398" transform="rotate(-22 890 398)">BioSins.com</text></g>
+<g font-family="system-ui,sans-serif" fill="#183a33">
+ <text x="55" y="58" font-size="29" font-weight="700">Two ways to date fossil evidence</text>
+ <text x="57" y="87" font-size="16" fill="#385951">An estimate for an associated layer is not the same as a minimum fossil age.</text>
+ <text x="68" y="154" font-size="23" font-weight="650">Jebel Irhoud, Morocco</text>
+ <text x="550" y="154" font-size="23" font-weight="650">Omo Kibish, Ethiopia</text>
+ <g stroke-linejoin="round" stroke-width="2">
+  <rect x="67" y="175" width="420" height="56" rx="10" fill="#dceae5" fill-opacity=".78" stroke="#537d6e"/>
+  <rect x="549" y="175" width="420" height="56" rx="10" fill="#ebdbc9" fill-opacity=".78" stroke="#8a6747"/>
+  <rect x="549" y="231" width="420" height="56" rx="10" fill="#dceae5" fill-opacity=".78" stroke="#537d6e"/>
+ </g>
+ <g font-size="17" text-anchor="middle"><text x="277" y="209">Heated artifacts in the fossil-bearing deposits</text><text x="759" y="209">Volcanic ash above the fossil-bearing layer</text>
+ <text x="759" y="265">Fossil-bearing layer formed before the ash fell</text></g>
+ <text x="69" y="324" font-size="22" font-weight="650">315,000 ± 34,000 years</text>
+ <text x="551" y="324" font-size="22" font-weight="650">233,000 ± 22,000 years</text>
+ <g font-size="16" fill="#385951"><text x="69" y="353">Combined estimate from heated artifacts.</text><text x="551" y="353">Estimate for the eruption, not the fossil.</text>
+ <text x="69" y="379">It dates the archaeological context.</text><text x="551" y="379">The fossil must be older than the ash above it.</text></g>
+ <text x="55" y="427" font-size="14" fill="#385951">Layers are schematic and not to scale. Dates are estimates and include their published uncertainties.</text>
+</g></svg>
