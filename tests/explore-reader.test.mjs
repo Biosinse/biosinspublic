@@ -26,5 +26,5 @@ test('editorial reader preserves every original scientific paragraph, heading, r
  assert.ok(html.includes(escape(s.caption)));
  assert.equal((html.match(/class="bio-story-card"/g)||[]).length,2);
  }
- const visual=byPath.get(storyPath).content;assert.match(visual,/story-membrane/);assert.match(visual,/Continue with the evidence/);assert.match(visual,/Read about the membrane experiments/);
+ const visual=byPath.get(storyPath).content;assert.match(visual,/story-membrane/);assert.match(visual,/Continue with the evidence/);assert.match(visual,/Try the membrane experiments/);
 });

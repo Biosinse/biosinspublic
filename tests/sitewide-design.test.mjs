@@ -22,7 +22,10 @@ test('Universal header stays focused on shared tools while mobile Study remains 
   assert.ok(quick.includes('href="'+study+'"'));
  }
  const home=pages.find(p=>p.path==='/').content;
- for(const url of ['/exams/csir-net/life-sciences/','/exams/general/'])assert.ok(home.includes('href="'+url+'"'),url);
+ for(const url of ['/biology/','/exams/general/'])assert.ok(home.includes('href="'+url+'"'),url);
+ const biology=pages.find(p=>p.path==='/biology/').content;
+ for(const url of ['/academics/','/exams/','/explore/'])assert.ok(biology.includes('href="'+url+'"'),url);
+ assert.ok(pages.find(p=>p.path==='/exams/').content.includes('href="/exams/csir-net/life-sciences/"'));
 });
 test('responsive navigation CSS and script share a breakpoint',()=>{
  const css=readFileSync(new URL('../css/premium.css',import.meta.url),'utf8');

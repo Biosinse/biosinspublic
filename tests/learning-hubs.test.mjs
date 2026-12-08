@@ -8,11 +8,11 @@ import {groups} from '../data/general-exams.mjs';
 test('homepage has two clean clickable learning portals and keeps shared subjects inside General Competitive Exams',()=>{
  const html=premiumHome(()=>'<form action="/search/"></form>');
  const portals=[...html.matchAll(/<a class="hub-feature (hub-science|hub-general)" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
- assert.deepEqual(portals.map(m=>[m[1],m[2]]),[['hub-science','/exams/csir-net/life-sciences/'],['hub-general',generalHubPath]]);
+ assert.deepEqual(portals.map(m=>[m[1],m[2]]),[['hub-science','/biology/'],['hub-general',generalHubPath]]);
  for(const m of portals){assert.doesNotMatch(m[3],/<a\b|<button\b|hub-mini-grid|hub-exam-links/);assert.doesNotMatch(m[3],/class="hub-primary-link"/);assert.match(m[3],/class="hub-feature-art"/);}
  assert.doesNotMatch(portals.map(m=>m[3]).join(" "),/hub-feature-icon/);
  assert.match(portals[0][3],/Biology &amp;<br>Life Sciences/);
- assert.match(portals[0][3],/CSIR NET Life Sciences/);
+ assert.match(portals[0][3],/Academics · Competitive Exams · Explore/);
  assert.match(portals[1][3],/General<br>Competitive<br>Exams/);
  assert.match(portals[1][3],/SSC · State Recruitment/);
  assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|UPESSC|FDA|SDA|IIT JAM|DBT BET|ICMR JRF/);
@@ -50,7 +50,7 @@ test('general exam landing retains the recruitment emblem and approved artwork f
  assert.match(rendered,/studio-general-studies-artwork/);
 });
  
-test('Biology landing offers direct CSIR access only',()=>{const page=makePages().find(p=>p.path==='/biology/');assert.ok(page);assert.deepEqual([...page.content.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]),['/exams/csir-net/life-sciences/']);});
+test('Biology landing restores three pathways; competitive branch retains CSIR only',()=>{const pages=makePages(),page=pages.find(p=>p.path==='/biology/');assert.ok(page);assert.deepEqual([...page.content.matchAll(/<a class="hub-item biology-pathway-card" href="([^"]+)"/g)].map(m=>m[1]),['/academics/','/exams/','/explore/']);assert.deepEqual([...pages.find(p=>p.path==='/exams/').content.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]),['/exams/csir-net/life-sciences/']);});
 
 test('shared header keeps universal actions and excludes unrelated learning paths',()=>{
  for(const [path,pillar] of [['/',''],['/biology/',''],['/academics/','academics'],['/exams/','exams'],['/explore/','explore'],['/exams/general/','exams'],['/exams/general/subjects/','exams'],['/exams/english-practice/','exams'],['/exams/static-gk/','exams']]){
