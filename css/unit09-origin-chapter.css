@@ -1,0 +1,14 @@
+.u09-origin-contents{padding:1rem 1.2rem;margin:1.25rem 0 1.65rem;border:1px solid rgba(128,128,128,.32);border-radius:.8rem}
+.u09-origin-contents h2{font-size:1.18rem;line-height:1.4;margin:0 0 .55rem}
+.u09-origin-contents ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.32rem 1.2rem}
+.u09-origin-contents a{display:block;padding:.21rem 0;text-underline-offset:.2em}
+.u09-origin-number{font-variant-numeric:tabular-nums;font-weight:700;margin-inline-end:.22rem}
+.u09-origin .u09-legacy-anchor{display:block;scroll-margin-top:7rem}
+.u09-origin .u09-origin-enlarge{display:inline-block;padding:.3rem .1rem}
+.u09-origin .u09a1-table th[scope=row]{font-weight:600;background:transparent}
+.u09-origin .u09a1-table th,.u09-origin .u09a1-table td{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:640px){.u09-origin-contents ol{grid-template-columns:1fr}.u09-origin-contents{padding:.85rem .95rem}.u09-origin .u09a1-table th:first-child{width:auto}}
+/* A definite responsive width lets intrinsic dimensions reserve space before lazy images decode. */
+.u09-origin .u09-origin-figure img{width:100%;height:auto}
+.u09-origin .u09-origin-figure figcaption a{display:inline;cursor:auto}
+.u09-origin .u09-origin-figure figcaption .u09-origin-enlarge{display:inline-block;cursor:zoom-in}

@@ -19,16 +19,18 @@ test('A2 contains four attributed photographs and six expandable watermarked sch
    assert.match(m[1],/alt="[^"]+"/);assert.match(m[1],/loading="lazy"/);
  }
 });
-test('Unit 09 keeps A1 and A2 separate and links both without starting A3',()=>{
+test('Unit 09 publishes only the new chapter and preserves the unlisted A2 bookmark',()=>{
  const pages=makeDirectoryPages();
  const root='/exams/csir-net/life-sciences/unit-09/';
- const hub=pages.find(p=>p.path===root+'study/');
- for(const n of [1,2]){
-   const path=root+'study/a'+n+'/';
-   assert.equal(pages.filter(p=>p.path===path).length,1);
-   assert.ok(hub.content.includes(path));
-   assert.ok(pages.find(p=>p.path===path).content.includes('id="a'+n+'-10"'));
- }
+ const a1=root+'study/a1/',a2=root+'study/a2/';
+ const hub=pages.find(p=>p.path===root+'study/'),wait=pages.find(p=>p.path===a2);
+ assert.equal(pages.filter(p=>p.path===a2).length,1);
+ assert.ok(hub.content.includes(a1));
+ assert.ok(!hub.content.includes(a2));
+ assert.match(wait.content,/Earlier draft notes are not part/);
+ assert.doesNotMatch(wait.content,/id="a2-\d+"/);
+ assert.equal(wait.indexable,false);
+ assert.equal(wait.libraryHidden,true);
  assert.ok(pages.some(p=>p.path===root+'quick-revision/'));
  assert.ok(!pages.some(p=>p.path===root+'study/a3/'));
 });
