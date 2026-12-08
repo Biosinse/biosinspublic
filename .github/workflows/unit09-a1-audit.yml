@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci
+      - run: npm install --no-package-lock --no-audit --no-fund
       - run: node --test tests/unit09-a1-study.test.mjs
       - run: npm run build
       - uses: actions/setup-python@v5
@@ -39,9 +39,10 @@ jobs:
       - name: Download six licensed original files and verify dimensions
         run: |
           python - <<'PY'
-          import hashlib, pathlib, subprocess
+          import hashlib, pathlib, time
           from urllib.parse import quote
           from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
           from PIL import Image
           import xml.etree.ElementTree as ET
           files = [
@@ -57,8 +58,18 @@ jobs:
           for dest,name,size,sha1 in files:
               h=hashlib.md5(name.encode()).hexdigest()
               url='https://upload.wikimedia.org/wikipedia/commons/'+h[0]+'/'+h[:2]+'/'+quote(name)
-              with urlopen(Request(url,headers={'User-Agent':'BioSins scientific education image audit (biosins.com)'}),timeout=60) as response:
-                  raw=response.read(20_000_001)
+              for attempt in range(5):
+                  try:
+                      with urlopen(Request(url,headers={'User-Agent':'BioSins scientific education image audit (biosins.com)'}),timeout=60) as response:
+                          raw=response.read(20_000_001)
+                      break
+                  except (HTTPError, URLError) as error:
+                      if attempt==4 or isinstance(error,HTTPError) and error.code not in (429,500,502,503,504): raise
+                      retry=error.headers.get('Retry-After','') if isinstance(error,HTTPError) else ''
+                      delay=max(15*2**attempt,int(retry) if retry.isdigit() else 0)
+                      if delay>180: raise
+                      time.sleep(delay)
+              time.sleep(2)
               assert len(raw)<20_000_001
               if sha1: assert hashlib.sha1(raw).hexdigest()==sha1, name
               target=folder/dest
