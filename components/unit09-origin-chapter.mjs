@@ -1,0 +1,105 @@
+import {readFileSync} from 'node:fs';
+import {escape} from './ui.mjs';
+
+const directory=new URL('../editorial-drafts/evolution/01-origin-of-life/',import.meta.url);
+const assetRoot='/assets/study/unit09/chapter01/';
+const sources=[
+ ['01-early-explanations.md',[1,3]],
+ ['02-early-earth-atmosphere.md',[2]],
+ ['03-chemical-evolution-and-miller.md',[4,5]],
+ ['04-building-blocks-and-polymers.md',[6,7]],
+ ['05-compartments-and-protocells.md',[8]],
+ ['06-heredity-and-rna-world.md',[9]],
+ ['07-possible-environments.md',[]],
+ ['08-evidence-of-ancient-life.md',[10]]
+];
+const originals=[
+ 'redi-controlled-comparison.svg','zircon-two-lines-of-evidence.svg','miller-circulation.svg',
+ 'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg'
+];
+const media=[
+ ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
+ ['d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55','a1/pasteur.jpg'],
+ ['1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8','chapter01/strelley-pool.jpg']
+].map(([hash,path])=>'https://media.biosins.com/media/v1/'+hash+'/assets/study/unit09/'+path);
+const assets=[...originals.map(name=>'figures/'+name),...media];
+
+export const chapterTitle='1. Origin of Life and Early Evolution';
+export const chapterDescription='From early Earth and the first experiments to heredity and the evidence of ancient life.';
+export const unit09ChapterAssets=()=>originals.map(name=>({
+ path:assetRoot.slice(1)+name, bytes:readFileSync(new URL('figures/'+name,directory))
+}));
+
+function sourceUrl(v){
+ const u=new URL(v);
+ if(u.protocol!=='https:'||u.username||u.password)throw Error('Unsafe chapter reference URL');
+ return escape(u.href);
+}
+// This reader accepts a deliberately narrow subset of the checked chapter's Markdown.
+// All ordinary text is escaped and the image set is explicitly allowlisted.
+function inline(s){
+ const tokens=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\[([^\]\n]+)\]\((https:\/\/[^\s()]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*|<(sub|sup)>([^<>]+)<\/\7>/g;
+ let out='', at=0;
+ for(const m of s.matchAll(tokens)){
+  out+=escape(s.slice(at,m.index));
+  if(m[1]||m[3])out+='<a href="'+sourceUrl(m[1]||m[4])+'">'+escape(m[2]||m[3])+'</a>';
+  else if(m[5])out+='<strong>'+inline(m[5])+'</strong>';
+  else if(m[6])out+='<em>'+inline(m[6])+'</em>';
+  else out+='<'+m[7]+'>'+escape(m[8])+'</'+m[7]+'>';
+  at=m.index+m[0].length;
+ }
+ return out+escape(s.slice(at));
+}
+function figure(block,number){
+ const m=block.match(/^<figure>\s*<a href="([^"]+)"><img src="([^"]+)"([^>]*)><\/a>\s*<figcaption>([\s\S]+)<\/figcaption>\s*<\/figure>$/);
+ if(!m||m[1]!==m[2]||!assets.includes(m[1]))throw Error('Unexpected Chapter 1 figure');
+ const values=Object.fromEntries([...m[3].matchAll(/\b(width|height|alt)="([^"]+)"/g)].map(x=>x.slice(1)));
+ if(!values.alt||!/^\d+$/.test(values.width)||!/^\d+$/.test(values.height))throw Error('Missing Chapter 1 image metadata');
+ const u=escape(m[1].startsWith('figures/')?assetRoot+m[1].slice(8):m[1]);
+ return '<figure class="u09a1-figure u09-origin-figure" data-chapter-figure="'+number+'">'
+  +'<img src="'+u+'" width="'+values.width+'" height="'+values.height+'" loading="lazy" decoding="async" alt="'+escape(values.alt)+'">'
+  +'<figcaption>'+inline(m[4])+' <a class="u09-origin-enlarge" href="'+u+'" aria-label="Open full-size image '+number+'">Open full-size image</a></figcaption></figure>';
+}
+function table(block){
+ const [head,separator,...rows]=block.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(c=>c.trim()));
+ if(!separator.every(c=>/^:?-+:?$/.test(c))||!rows.every(r=>r.length===head.length))throw Error('Malformed Chapter 1 table');
+ return '<div class="u09a1-table"><table><thead><tr>'+head.map(c=>'<th scope="col">'+inline(c)+'</th>').join('')
+  +'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((c,i)=>i===0?'<th scope="row">'+inline(c)+'</th>':'<td>'+inline(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function readSections(){
+ let item=0;
+ return sources.map(([path,aliases],index)=>{
+  const raw=readFileSync(new URL(path,directory),'utf8').trim().replace(/^# [^\n]+\n+/, '');
+  const [,number,title,body]=raw.match(/^## (1\.\d+) ([^\n]+)\s*\n([\s\S]*)$/)||[];
+  if(number!=='1.'+(index+1))throw Error('Chapter 1 sections are not in reading order');
+  const html=body.split(/\n\s*\n/).map(b=>{
+   if(b.startsWith('<figure>'))return figure(b,++item);
+   if(b.startsWith('### '))return '<h3>'+inline(b.slice(4))+'</h3>';
+   if(b.startsWith('|'))return table(b);
+   if(/^(?:- |\d+\. )/.test(b)){
+    const ordered=/^\d+\./.test(b),tag=ordered?'ol':'ul';
+    const markers=ordered?/^\d+\. /:/^- /, lines=b.split('\n');
+    if(!lines.every(l=>markers.test(l)))throw Error('Malformed Chapter 1 list');
+    return '<'+tag+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(markers,''))+'</li>').join('')+'</'+tag+'>';
+   }
+   return '<p>'+inline(b.replaceAll('\n',' '))+'</p>';
+  }).join('\n');
+  return {id:'origin-'+(index+1),number,title,html,aliases};
+ });
+}
+
+export function unit09OriginChapter(){
+ const sections=readSections();
+ return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-origin="1">'
+ +'<nav aria-label="Chapter contents" class="u09-origin-contents"><h2>Chapter contents</h2><ol>'
+ +sections.map(({id,number,title})=>'<li><a href="#'+id+'"><span class="u09-origin-number">'+number+'</span> '+escape(title)+'</a></li>').join('')
+ +'</ol></nav>'
+ +sections.map(({id,number,title,html,aliases})=>'<section class="u09a1-section" id="'+id+'" aria-labelledby="'+id+'-title">'
+ +aliases.map(n=>'<span class="u09-legacy-anchor" id="a1-'+n+'" aria-hidden="true"></span>').join('')
+ +'<h2 id="'+id+'-title">'+number+' '+escape(title)+'</h2>'+html+'</section>').join('')
+ +'</article>';
+}
+
+export function unit09WithheldChapter(studyUrl){
+ return '<p>This chapter is being rebuilt. Earlier draft notes are not part of the current textbook.</p><p><a href="'+escape(studyUrl)+'">Back to Unit 09 Study</a></p>';
+}

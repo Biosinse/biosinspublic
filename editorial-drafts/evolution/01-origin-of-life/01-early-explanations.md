@@ -8,7 +8,7 @@ Two related but different questions arise here. How did the first living systems
 
 ### Earlier explanations
 
-For centuries, people had no means of observing microscopic organisms or the earliest stages of insect development. When larvae appeared on decaying meat, it was easy to suppose that the meat itself had produced them. This belief was called **spontaneous generation**. Aristotle accepted spontaneous generation in some animals. Much later, Jan Baptista van Helmont claimed that wheat and a worn shirt could produce mice. The materials actually provided food and shelter for mice already living nearby; the appearance of the animals did not demonstrate their formation from nonliving matter.
+For centuries, people had no means of observing microscopic organisms or the earliest stages of insect development. When larvae appeared on decaying meat, it was easy to suppose that the meat itself had produced them. This belief was called **spontaneous generation**. Aristotle accepted spontaneous generation in some animals. Much later, Jan Baptista van Helmont claimed that wheat and a worn shirt could produce mice. The wheat and worn cloth could attract mice already living nearby. A report of mice appearing did not show that they had formed from nonliving matter.
 
 Several other explanations were proposed before the modern study of prebiotic chemistry developed.
 

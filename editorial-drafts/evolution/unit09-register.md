@@ -1,12 +1,12 @@
 # Unit 09 Study rebuild: chapter and scope register
 
-Editorial working record. Drafts under this directory are not public Study pages. Previous Year Papers and Quick Revision are separate and are not being changed.
+Editorial working record. Only the eight explicitly registered and audited Chapter 1 sections are emitted; unregistered drafts and this register are not student-facing. Previous Year Papers and Quick Revision are separate and are not being changed.
 
 Official coverage: [CSIR–DBT revised LS&BT syllabus, Unit 09](https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20260121115255869Merged_Syllabus_CSIR-DBT_21Jan2026.pdf#page=10). Verify the applicability notices before changing any syllabus UI. Do not use the older reference numbering as site numbering.
 
 | Syllabus section | Provisional chapter group | Status |
 | --- | --- | --- |
-| A | Origin of life and evidence for early life | In progress; 1.1–1.8 drafted; seven original figures reviewed and two licensed originals verified on R2; integration and final QA pending |
+| A | Origin of life and evidence for early life | In progress; Eight sections and ten visuals reviewed; release candidate integrated, pending production verification |
 | A | Cellular systems, oxygenation, origin of eukaryotic cells and multicellularity | Not started |
 | A | Evidence, evolutionary thinking, mutation, selection, drift and gene flow | Not started |
 | A/B | Species concepts, isolation and speciation (cross-link taxonomy rather than duplicating) | Not started |

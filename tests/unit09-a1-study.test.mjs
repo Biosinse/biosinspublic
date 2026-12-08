@@ -33,14 +33,16 @@ test('Unit 09 Study links to exactly one A1 reader and retains Unit 09 quick rev
  const route=root+'study/a1/';
  const matches=pages.filter(p=>p.path===route);
  assert.equal(matches.length,1);
- assert.ok(matches[0].content.includes('id="a1-10"'));
+ assert.match(matches[0].content,/id="a1-10"/);
+ assert.match(matches[0].content,/data-unit09-origin="1"/);
+ assert.equal((matches[0].content.match(/<section class="u09a1-section" id="origin-[1-8]"/g)||[]).length,8);
  assert.ok(matches[0].styles.includes('/css/unit09-a1-study.css'));
  assert.ok(pages.find(p=>p.path===root+'study/').content.includes(route));
  assert.ok(pages.some(p=>p.path===root+'quick-revision/'));
  assert.doesNotMatch(matches[0].content,/id="a2-/);
 });
 
-test('Study landing page introduces evolution before chapter selection; A2 remains separate',()=>{
+test('Study landing page introduces evolution before the audited chapter; A2 stays off the menu',()=>{
  const pages=makeDirectoryPages();
  const root='/exams/csir-net/life-sciences/unit-09/study/';
  const hub=pages.find(p=>p.path===root);
@@ -51,7 +53,7 @@ test('Study landing page introduces evolution before chapter selection; A2 remai
  assert.match(hub.content,/Genetic drift/);
  assert.match(hub.content,/10% to 50%/);
  assert.doesNotMatch(hub.content.match(/<article class="u09a1-reader u09-textbook u09-introduction"[\s\S]*?<\/article>/)[0],/—|--/);
- assert.ok(hub.content.includes(root+'a2/'));
+ assert.ok(!hub.content.includes(root+'a2/'));
  assert.ok(!pages.some(p=>p.path===root+'a3/'));
  const chapter=pages.find(p=>p.path===root+'a1/');
  assert.ok(chapter.styles.includes('/css/unit09-textbook.css'));
