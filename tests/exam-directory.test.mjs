@@ -1,12 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
-import {examDirectory,groups,yearSlots} from '../data/exam-directory.mjs';
+import {examDirectory,groups,yearSlots,activeExamsForGroup,activeBiologyExamSlugs} from '../data/exam-directory.mjs';
 const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
 test('all exam groups and routes exist without duplicate URLs',()=>{
  assert.equal(byPath.size,pages.length);
  for(const e of examDirectory){
-  assert.ok(groups.some(([g])=>g===e.group));
+  assert.ok(groups.some(([g])=>g===e.group)||e.group==='applied');
+  if(!activeBiologyExamSlugs.has(e.slug)){assert.equal(byPath.get('/exams/'+e.slug+'/').indexable,false);assert.equal(byPath.get('/exams/'+e.slug+'/').libraryHidden,true);}
   const base='/exams/'+e.slug+'/';
   assert.ok(byPath.has(base),base);
   for(const p of e.papers){
@@ -21,9 +22,10 @@ test('all exam groups and routes exist without duplicate URLs',()=>{
   }
  }
 });
-test('CUET UG and PG are distinct and GATE 2027 sections have current codes',()=>{
+test('CUET UG alone is active, archived PG remains distinct, and GATE has current codes',()=>{
  assert.match(byPath.get('/exams/cuet/').content,/CUET UG/);
- assert.match(byPath.get('/exams/cuet/').content,/CUET PG/);
+ assert.doesNotMatch(byPath.get('/exams/cuet/').content,/href="\/exams\/cuet\/pg\/"/);
+ assert.equal(byPath.get('/exams/cuet/pg/').libraryHidden,true);
  assert.match(byPath.get('/exams/gate-xl/').content,/XL4/);
 });
 test('archive placeholders are not described as published papers',()=>{
@@ -73,20 +75,20 @@ test('single-paper CSIR card opens the four-mode dashboard directly, including l
  }
 });
 
-test('biology exam landing contains only the five category directory cards',()=>{
+test('biology exam landing contains only the four approved category cards',()=>{
  const cardLinks=html=>[...html.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);
  assert.deepEqual(cardLinks(byPath.get('/exams/').content),groups.map(([key])=>'/exams/category/'+key+'/'));
  for(const [key] of groups){
   const actual=cardLinks(byPath.get('/exams/category/'+key+'/').content);
-  const expected=examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?['/exams/cuet/'+key+'/']:[]):e.group===key?[e.existing||(e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug)?'/exams/'+e.slug+'/'+e.papers[0].slug+'/':'/exams/'+e.slug+'/')]:[]);
+  const expected=activeExamsForGroup(key).map(e=>e.slug==='cuet'?'/exams/cuet/ug/':e.existing||(e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug)?'/exams/'+e.slug+'/'+e.papers[0].slug+'/':'/exams/'+e.slug+'/'));
   assert.deepEqual(actual,expected,key);
   for(const href of actual)assert.ok(byPath.has(href),href);
  }
 });
-test('CUET UG and PG each have a separate card and a level-specific subject page',()=>{
+test('CUET only advertises UG; archived PG and UG retain level-specific destinations',()=>{
  const cardLinks=html=>[...html.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);
  const cuet=examDirectory.find(e=>e.slug==='cuet');
- assert.deepEqual(cardLinks(byPath.get('/exams/cuet/').content),['/exams/cuet/ug/','/exams/cuet/pg/']);
+ assert.deepEqual(cardLinks(byPath.get('/exams/cuet/').content),['/exams/cuet/ug/']);
  for(const level of ['ug','pg'])assert.deepEqual(cardLinks(byPath.get('/exams/cuet/'+level+'/').content),cuet.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>'/exams/cuet/'+p.slug+'/'));
 });
 
