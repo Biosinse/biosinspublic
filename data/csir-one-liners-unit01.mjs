@@ -714,51 +714,8 @@ const starterUnit01 = [
 import {atomicPart01} from './csir-one-liners-atomic-part01.mjs';
 import {atomicPart02} from './csir-one-liners-atomic-part02.mjs';
 export const atomicStructureGroups = [...atomicPart01,...atomicPart02];
+import {molecularBondingGroups} from './csir-one-liners-molecular-bonding.mjs';
 const remainingAtomicDivision = [
-  [
-    "Hybridisation",
-    "Hybridisation is the mixing of atomic orbitals of the same atom to form new orbitals with specific shapes and orientations. In carbon, sp³, sp² and sp hybridisation generally produce tetrahedral, trigonal planar and linear arrangements, respectively."
-  ],
-  [
-    "Peptide resonance",
-    "Peptide resonance refers to electron delocalisation between the carbonyl group and the amide nitrogen of the peptide bond. This gives the C–N bond partial double-bond character and restricts rotation."
-  ],
-  [
-    "Covalent bond order",
-    "Bond order is a numerical measure of bonding between two atoms. For comparable carbon–carbon bonds, increasing bond order generally shortens and strengthens the bond."
-  ],
-  [
-    "Metal coordination",
-    "Metal coordination involves the formation of bonds between a metal centre and surrounding electron-pair-donating ligands. For example, zinc in carbonic anhydrase II is coordinated by three histidines and water or hydroxide."
-  ],
-  [
-    "Molecular polarity",
-    "Molecular polarity arises from an asymmetric distribution of electric charge that produces a net dipole moment. The dipoles cancel in linear CO₂ but not in bent water."
-  ],
-  [
-    "Coordinate bond",
-    "In the Lewis description, a ligand supplies both electrons in a donor–acceptor bond to a metal."
-  ],
-  [
-    "Sigma overlap",
-    "Head-on orbital overlap gives bonding electron density along the internuclear axis."
-  ],
-  [
-    "Pi overlap",
-    "Side-on orbital overlap generates π bonding and restricts rotation."
-  ],
-  [
-    "Resonance drawings",
-    "Resonance contributors describe one electronic structure rather than distinct interconverting molecules."
-  ],
-  [
-    "Conjugation",
-    "Adjacent p orbitals permit electron delocalization."
-  ],
-  [
-    "Aromaticity",
-    "A planar cyclic conjugated system with 4n+2 π electrons meets Hückel’s criterion."
-  ],
   [
     "Pyridine nitrogen",
     "Its lone pair is outside the aromatic π system and can accept a proton."
@@ -1144,4 +1101,5 @@ export const isomerismStereochemistry = {slug:'stereochemistry',title:'Isomerism
     "Rare tautomeric forms of nucleobases can alter their hydrogen-bonding patterns and facilitate noncanonical pairing, which can contribute to replication errors."
   ]
 ]};
-export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,isomerismStereochemistry,{slug:'other-chemistry',title:'Chemical bonding (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...isomerismStereochemistry.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
+const sectionAGroups = [...atomicStructureGroups.map(g=>({...g,topic:'Atomic Structure'})),...molecularBondingGroups,{...biologicalFunctionalGroups,topic:'Biological Functional Groups'},{...isomerismStereochemistry,topic:'Isomerism and Stereochemistry'},{slug:'other-chemistry',title:'Additional heterocyclic nitrogen concepts',topic:'Additional heterocyclic nitrogen concepts',items:remainingAtomicDivision}];
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:sectionAGroups,items:sectionAGroups.flatMap(g=>g.items)}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});

@@ -11,3 +11,6 @@ Added a dedicated 36-entry topic with 11 rewritten/moved legacy entries and 25 a
 
 ## Isomerism and Stereochemistry
 Independent topic: 57 entries, including 32 migrated and rewritten legacy entries and 25 new terms; total 632 (Section A 391). Existing atomic and functional group data untouched; chemical bonding remains at its previous anchor. Exact case-insensitive term uniqueness checked across the unit. Selected references retrieved: OpenStax Organic Chemistry chapter 5 summary, 5.11 and 25.2; Essentials of Glycobiology 4e, Monosaccharide Diversity. These are selected checks, not exhaustive verification or exact PYQ mapping. Targeted regression and mobile/desktop browser tests updated; CI pending.
+
+## Molecular Structure and Chemical Bonding — reconciled with current 632-entry reader
+Integrated 80 approved explanations in eight subtopics, preserving all 285 atomic, 36 functional-group and 57 stereochemistry entries. Replaced 11 superseded legacy bonding statements; retained both remaining heterocyclic nitrogen statements. Two overlapping concept headings remain differentiated. Total 701 entries (Section A 460); targeted QA pending. No new exhaustive external or PYQ verification claimed.
