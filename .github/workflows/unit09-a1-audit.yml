@@ -1,0 +1,34 @@
+name: Unit 09 A1 isolated audit
+on:
+  push:
+    branches: ['study/unit09-a1-origin-of-life']
+    paths: ['.github/workflows/unit09-a1-audit.yml', 'components/unit09-a1-study.mjs', 'tests/unit09-a1*', 'css/unit09-a1-study.css', 'components/exam-directory.mjs']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-a1-audit
+  cancel-in-progress: true
+jobs:
+  qa:
+    if: github.ref == 'refs/heads/study/unit09-a1-origin-of-life'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-package-lock --no-audit --no-fund
+      - run: node --test tests/unit09-a1-study.test.mjs
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python tests/unit09-a1-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: a1-browser-previews
+          path: a1-preview/
+          if-no-files-found: warn
