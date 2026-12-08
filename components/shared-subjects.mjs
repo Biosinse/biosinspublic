@@ -28,7 +28,6 @@ export const sharedSubjects=[
  ['Static General Knowledge','National general knowledge subject outline.','/exams/static-gk/','globe'],
  ['General Study','Browse quantitative aptitude, reasoning, languages and other common subjects.','/exams/general/study/','branch'],
  ['General Awareness','Browse history, geography, polity and economy.','/exams/general/study/general-awareness/','globe'],
- ['Teaching and research aptitude','UGC NET Paper I study outline.','/exams/ugc-net-paper-1/','book']
 ];
 export function sharedSubjectCards(){return grid(sharedSubjects.map(s=>card(...s)));}
 const figure=p=>'<figure class="state-gk-photo"><a href="'+e(p.source)+'"><img src="'+e(p.image)+'" alt="'+e(p.caption)+'" loading="lazy" decoding="async"></a><figcaption><strong>'+e(p.caption)+'</strong><br>Photograph: '+e(p.author)+' · <a href="'+e(p.source)+'">Original source</a> · <a href="'+e(p.licenseUrl)+'">'+e(p.license)+'</a>. Display scaled to fit; no cropping or retouching.</figcaption></figure>';
