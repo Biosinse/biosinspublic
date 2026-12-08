@@ -174,8 +174,8 @@ for(const e of examDirectory){
   const a1=ur+'study/a1/';
   add(a1,'1. Origin of Life and Early Evolution','From the properties of life to the emergence of hereditary cellular systems.',[...uc,['Study',ur+'study/'],['Chapter 1']],unit09A1Study(),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
   const a2=ur+'study/a2/';
-  add(a2,'A2 — Evolution of Cellular Structures and Functions','CSIR NET study notes on metabolic innovations, eukaryogenesis and endosymbiosis.',[...uc,['Study',ur+'study/'],['A2']],unit09A2Study(),true).styles.push('/css/unit09-a1-study.css');
-  existing=unit09StudyIntroduction()+grid([card(a1,'1. Origin of Life and Early Evolution','Study','Living systems, early Earth, origin-of-life experiments and the first cells.','book'),card(a2,'A2 — Evolution of Cellular Structures and Functions','Study notes','Cellular diversification, oxygenation, eukaryogenesis and organelle evolution.','book')]);
+  add(a2,'2. Evolution of Cellular Structures and Functions','From cellular diversification and energy metabolism to the origin of complex cells.',[...uc,['Study',ur+'study/'],['Chapter 2']],unit09A2Study(),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
+  existing=unit09StudyIntroduction()+grid([card(a1,'1. Origin of Life and Early Evolution','Study','Living systems, early Earth, origin-of-life experiments and the first cells.','book'),card(a2,'2. Evolution of Cellular Structures and Functions','Study','Cellular diversification, oxygenation, eukaryogenesis and organelle evolution.','book')]);
  }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
