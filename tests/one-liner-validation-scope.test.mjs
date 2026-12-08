@@ -20,3 +20,9 @@ test('shared, mixed, unknown and empty changes retain their normal validation sc
  ['data/csir-one-liners-unexpected.json']
  ])assert.equal(oneLinerOnly(paths),false);
 });
+
+
+test('original one-liner diagram data remains isolated',()=>{
+ assert.equal(oneLinerOnly(['data/csir-one-liner-diagrams.mjs']),true);
+ assert.equal(oneLinerOnly(['data/csir-one-liner-diagrams.mjs','css/site.css']),false);
+});
