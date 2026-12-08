@@ -67,7 +67,7 @@ function timeTable(){
   +timeRows.map(([name,age,context])=>'<tr><th scope="row">'+escape(name)+'</th><td>'+escape(age)+'</td><td>'+escape(context)+'</td></tr>').join('')+'</tbody></table></div>';
 }
 const place=new Map([[1,[4,0]],[2,[1,1]],[3,[4,2]],[4,[3,3]],[6,[3,4]]]);
-export function unit09ExtinctionChapter(study){
+export function unit09ExtinctionChapter(study,nextChapter){
  let figs=0;
  const parts=Array.from({length:6},(_,i)=>{
    const n=i+1,id='extinction-'+n;
@@ -91,6 +91,6 @@ export function unit09ExtinctionChapter(study){
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-extinction="1"><nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
  +parts.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.number+'</span> '+escape(s.title)+'</a></li>').join('')
  +'</ol></nav>'+parts.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.number+' '+escape(s.title)+'</h2>'+s.content+'</section>').join('')
- +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a4/">Previous: Speciation</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+ +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a4/">Previous: Speciation</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(nextChapter?'<a href="'+escape(nextChapter)+'">Next: Adaptive Radiation and Convergence</a>':'')+'</nav></article>';
 }
 export const unit09ExtinctionAssets=()=>originals.map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,dir))}));

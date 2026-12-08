@@ -1,6 +1,7 @@
 import {kannadaPracticeData} from '../data/kannada-practice-bank.mjs';
 import {csirPracticeTaxonomy,csirPracticeRecords,csirPracticeCoverage,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {paperAssets} from '../data/past-papers.mjs';
+import {unit09RadiationAssets} from '../components/unit09-radiation-chapter.mjs';
 import {unit09ExtinctionAssets} from '../components/unit09-extinction-chapter.mjs';
 import {unit09SpeciationAssets} from '../components/unit09-speciation-chapter.mjs';
 import {unit09MechanismsAssets} from '../components/unit09-mechanisms-chapter.mjs';
@@ -22,7 +23,7 @@ const out=path.join(root,'dist');
 const origin=new URL(process.env.BIOSINS_SITE_ORIGIN || 'https://biosins.goofyseal67.chatgpt.site').origin;
 await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
 for(const directory of ['css','js','assets']) await cp(path.join(root,directory),path.join(out,directory),{recursive:true});
-for(const asset of [...paperAssets(),...unit09ChapterAssets(),...unit09CellularAssets(),...unit09MechanismsAssets(),...unit09SpeciationAssets(),...unit09ExtinctionAssets()]){const target=path.join(out,asset.path);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,asset.bytes);}
+for(const asset of [...paperAssets(),...unit09ChapterAssets(),...unit09CellularAssets(),...unit09MechanismsAssets(),...unit09SpeciationAssets(),...unit09ExtinctionAssets(),...unit09RadiationAssets()]){const target=path.join(out,asset.path);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,asset.bytes);}
 const pages=makePages();
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin}));}
 // Publish the self-contained mock application at its existing English Practice route.
