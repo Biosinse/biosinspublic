@@ -3,8 +3,8 @@ const arrow=(direction='right')=>icon('arrow',direction==='left'?'hy-arrow-back'
 export function revisionButton(href,label,{primary=false,symbol='arrow',back=false,external=false}={}){
  return '<a class="hy-btn'+(primary?' hy-btn-primary':'')+'" href="'+escape(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+ (back?arrow('left'):symbol&&symbol!=='arrow'?icon(symbol):'')+'<span>'+escape(label)+'</span>'+(!back&&symbol==='arrow'?arrow():'')+'</a>';
 }
-export function revisionNavigation({previous,section,next,position,total,top=false}){
- const progress=total?'<div class="hy-progress"><span>Table '+position+' of '+total+'</span><progress value="'+position+'" max="'+total+'" aria-label="Position in subsection"></progress></div>':'';
+export function revisionNavigation({previous,section,next,position,total,top=false,progressLabel='Position in subsection'}){
+ const progress=total?'<div class="hy-progress"><span>Table '+position+' of '+total+'</span><progress value="'+position+'" max="'+total+'" aria-label="'+escape(progressLabel)+'"></progress></div>':'';
  return '<nav class="hy-nav hy-nav-'+(top?'top':'bottom')+'" aria-label="'+(top?'Top':'Bottom')+' table navigation">'+progress+'<div class="hy-nav-buttons">'+(previous?revisionButton(previous.href,previous.label,{back:true}):'')+revisionButton(section.href,section.label,{symbol:'book'})+(next?revisionButton(next.href,next.label,{primary:true}):'')+'</div></nav>';
 }
 export function revisionTable(title,headers,rows,{detailed=false,compact=false}={}){

@@ -360,7 +360,9 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.doesNotMatch(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.match(page, /26 detailed tables · 25 of 25 conceptual subsections covered/);
+ const registered=Object.values(unit03Detailed).flat().length;
+ assert.ok(page.includes(registered+' detailed tables · 25 of 25 conceptual subsections covered'));
+ assert.equal(pages.filter(p=>p.path.startsWith(unit)&&/\/subsection-[a-d]\d+\/table-\d+\/$/.test(p.path)).length,registered);
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -376,8 +378,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const fork=byPath.get(section+'subsection-a2/table-01/').content;
  assert.match(fork,/leading-and-lagging-strands-biosins[.]webp/);
  assert.match(fork,/Pol α–primase/);
- assert.ok(html.includes(section+'subsection-a2/'));
- assert.ok(fork.includes(sub));
+ assert.ok(html.includes(section+'subsection-a2/table-01/'));
+ assert.ok(fork.includes(sub+'table-01/'));
  const fidelity=byPath.get(section+'subsection-a3/table-01/').content;
  assert.match(fidelity,/replication-fidelity-biosins[.]webp/);
  assert.match(fidelity,/Terminal mismatch/);
@@ -388,10 +390,10 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const locations=byPath.get(section+'subsection-a4/table-01/').content;
  assert.match(locations,/where-cellular-dna-resides-biosins[.]webp/);
  assert.match(locations,/Semiautonomy/);
- assert.ok(telomere.includes(section+'subsection-a4/'));
+ assert.ok(telomere.includes(section+'subsection-a4/table-01/'));
 
 
- assert.ok(fork.includes(section+'subsection-a3/'));
+ assert.ok(fork.includes(section+'subsection-a2/table-02/'));
 
  const lesion=byPath.get(unit+'section-a/subsection-a5/table-01/').content;
  assert.match(lesion,/dna-lesion-comparison-biosins[.]webp/);
@@ -543,4 +545,12 @@ test('replication comparisons have explicit aligned columns and no exam-distinct
  assert.match(polymerases,/Principal function/);
  assert.match(polymerases,/proofreading/);
  for(const p of pages.filter(p=>p.path.startsWith(tableLibraryRoot)))assert.doesNotMatch(p.content,/<th scope="col">Exam distinction<\/th>/i,p.path);
+});
+
+
+test('Unit 03 continuous reader follows registry order and preserves a direct topic picker',()=>{
+ const unit=tableUnitUrl(2);
+ const sequence=Object.entries(unit03Detailed).flatMap(([k,items])=>items.map((_,i)=>unit+'section-'+k[0].toLowerCase()+'/subsection-'+k.toLowerCase()+'/table-'+pad(i+1)+'/'));
+ const link=(html,label)=>{const nav=html.match(/<nav class="hy-nav hy-nav-top"[\s\S]*?<\/nav>/)[0];return [...nav.matchAll(/<a [^>]*href="([^"]+)"[^>]*>[\s\S]*?<span>([^<]+)<\/span>[\s\S]*?<\/a>/g)].find(x=>x[2]===label)?.[1];};
+ sequence.forEach((path,i)=>{const html=byPath.get(path).content;assert.equal(link(html,'Previous'),sequence[i-1],path);assert.equal(link(html,'Next'),sequence[i+1],path);assert.ok(html.includes('Table '+(i+1)+' of '+sequence.length));assert.ok(html.includes('href="'+path+'" aria-current="page"'));assert.ok(html.includes('Browse tables'));});
 });
