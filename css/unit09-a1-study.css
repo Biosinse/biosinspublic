@@ -23,3 +23,6 @@
 
 /* A transparent published SVG has black labels: keep its intended light canvas in both themes. */
 .u09a1-figure .u09a1-published-svg{background:#fff}
+
+/* Fit short comparison tables to the reading column on phones. */
+@media(max-width:600px){.u09a1-table table{table-layout:fixed;min-width:0;width:100%}.u09a1-table th,.u09a1-table td{white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:none;line-height:1.45}.u09a1-table th:first-child{width:37%}}
