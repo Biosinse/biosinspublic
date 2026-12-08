@@ -1,4 +1,5 @@
 import {contactEmail} from './contact.mjs';
+import {sscArtwork} from '../data/ssc-card-artwork.mjs';
 import {grammarChapters} from '../data/kannada-grammar.mjs';
 import {grammarBody} from './kannada-grammar.mjs';
 import {kannadaAlphabetBody} from './kannada-alphabet.mjs';
@@ -7,9 +8,9 @@ import {escape,pageIntro,icon,preparationBanner} from './ui.mjs';
 const base=[['General Competitive Exams',root]];
 const path=(...parts)=>root+parts.join('/')+'/';
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
-const card=(title,description,url,mark='book',meta='Study pathway')=>{
- const inner=icon(mark,'ge-mark')+'<span class="eyebrow">'+(url&&!/^(?:study\s*[·–-]?\s*available|outline available|available|explore subjects|browse topics|study pathway)$/i.test(meta)?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p>';
- return url?'<a class="directory-card" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
+const card=(title,description,url,mark='book',meta='Study pathway',art=null)=>{
+ const inner=(art?'<img class="ge-ssc-artwork" src="'+escape(art.path)+'" alt="" width="'+art.width+'" height="'+art.height+'" loading="lazy" decoding="async">':icon(mark,'ge-mark'))+'<span class="eyebrow">'+(url&&!/^(?:study\s*[·–-]?\s*available|outline available|available|explore subjects|browse topics|study pathway)$/i.test(meta)?escape(meta):'')+'</span><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p>';
+ return url?'<a class="directory-card'+(art?' ge-ssc-art-card':'')+'" href="'+escape(url)+'">'+inner+'</a>':'<article class="directory-card ge-planned">'+inner+'</article>';
 };
 const page=(url,title,description,crumbs,body)=>({path:url,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General exam preparation',title:escape(title),description:escape(description),crumbs})+body+'</div>',indexable:false});
 const section=(title,body)=>'<section class="directory-group"><h2>'+escape(title)+'</h2>'+body+'</section>';
@@ -19,6 +20,17 @@ const purposeFamilies={entrance:[['Law','entrance/law'],['Management','entrance/
 const purposeDirectory=kind=>focusNotice+section('Choose your examination category',grid(purposeFamilies[kind].map(([label,route])=>card(label,'Browse scheduled examinations.',path(...route.split('/')),'book','Exam category'))));
 // Eight original vector emblems, scoped to the general examination landing page.
 const categoryGlyphs={
+  // Ten original role-specific SSC line glyphs; existing medallion styling is shared.
+  "ssc-briefcase":"<rect x=\"3\" y=\"10\" width=\"26\" height=\"18\" rx=\"3\"/><path d=\"M11 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M3 17l11 3m4 0 11-3\"/><rect x=\"14\" y=\"17\" width=\"4\" height=\"5\" rx=\"1\"/>",
+  "ssc-certificate":"<path d=\"M7 4h18v21H7zM11 9h10m-10 4h10m-10 4h5\"/><circle cx=\"21\" cy=\"23\" r=\"4\"/><path d=\"m18 26-1 4 4-2 4 2-1-4\"/>",
+  "ssc-toolkit":"<rect x=\"3\" y=\"12\" width=\"26\" height=\"16\" rx=\"3\"/><path d=\"M11 12V8h10v4M3 18h26m-19 0v4m12-4v4M7 7l3-3 3 3M22 4l3 3-3 3\"/>",
+  "ssc-security-shield":"<path d=\"M16 3 5 7v9c0 6 5 10 11 13 6-3 11-7 11-13V7z\"/><path d=\"m10 16 4 4 8-9\"/>",
+  "ssc-police-badge":"<path d=\"m16 3 4 6 7-1-2 7 4 5-7 2-6 7-6-7-7-2 4-5-2-7 7 1z\"/><circle cx=\"16\" cy=\"16\" r=\"5\"/><path d=\"m13.5 16 1.8 1.8 3.5-4\"/>",
+  "ssc-engineering-compass":"<circle cx=\"16\" cy=\"6\" r=\"3\"/><path d=\"m14 9-8 20 7-8m5-12 8 20-7-8M10 19h12M16 16v6M16 3V1\"/>",
+  "ssc-selection-checklist":"<rect x=\"6\" y=\"5\" width=\"20\" height=\"24\" rx=\"2\"/><rect x=\"11\" y=\"3\" width=\"10\" height=\"5\" rx=\"1\"/><path d=\"m10 13 2 2 3-4m3 3h4m-12 7 2 2 3-4m3 3h4\"/>",
+  "ssc-steno-notebook":"<rect x=\"5\" y=\"4\" width=\"20\" height=\"25\" rx=\"2\"/><path d=\"M9 2v5m5-5v5m5-5v5M9 12q3-5 6 0t6 0M9 17q3-5 6 0t4 0M9 22h6m7 3 6-9 3 2-6 9-4 2z\"/>",
+  "ssc-translation-book":"<path d=\"M3 6q8-3 13 2 5-5 13-2v17q-8-3-13 2-5-5-13-2zM16 8v17M7 12h6m-3 0v7m10-1 2-6 3 6m-4-2h3M9 28h14m-3-2 3 2-3 2\"/>",
+  "ssc-police-cap":"<path d=\"M3 14 6 9l10-5 10 5 3 5-4 6H7zM7 20h18l3 5q-12 5-24 0zM7 16h18\"/><path d=\"m16 9 3 2-1 4h-4l-1-4z\"/>",
   "ssc":"<rect x=\"7\" y=\"4\" width=\"18\" height=\"24\" rx=\"2\"/><path d=\"M11 10h10M11 15h10M11 20h5m3 3 2 2 4-5\"/>",
   "banking":"<ellipse cx=\"16\" cy=\"7\" rx=\"10\" ry=\"4\"/><path d=\"M6 7v6c0 5 20 5 20 0V7M6 13v6c0 5 20 5 20 0v-6M6 19v6c0 5 20 5 20 0v-6\"/>",
   "railways":"<rect x=\"6\" y=\"4\" width=\"20\" height=\"21\" rx=\"5\"/><path d=\"M6 15h20M16 4v11M11 25l-4 5m14-5 4 5M9 29h14\"/><circle cx=\"11\" cy=\"20\" r=\"1.5\"/><circle cx=\"21\" cy=\"20\" r=\"1.5\"/>",
@@ -31,8 +43,8 @@ const categoryGlyphs={
   "entrance": "<path d=\"M6 28V13a10 10 0 0 1 20 0v15M3 29h26M10 28V13a6 6 0 0 1 12 0v15M13 19h9m-4-4 4 4-4 4\"/><path d=\"M16 3v4\"/>",
   "professional": "<rect x=\"5\" y=\"3.5\" width=\"22\" height=\"23\" rx=\"2.5\"/><path d=\"M10 9h12m-12 4h12m-12 4h6\"/><circle cx=\"22\" cy=\"22\" r=\"5\"/><path d=\"m19 26-1 4 4-2 4 2-1-4m-5-4 1.5 1.5 2.5-3\"/>"
 };
-const categoryIcon=slug=>{
- const id='ge-gold-'+slug;
+const categoryIcon=(slug,instance=slug)=>{
+ const id='ge-gold-'+instance;
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
 export const purposeCategories=[
@@ -333,7 +345,14 @@ export const recruitmentSubgroups={
  ]
 };
 const subgroupRecords=([slug,title,detail,pattern])=>recruitmentExams.filter(e=>pattern.test(e.title));
-const subgroupCards=group=>section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window'))));
+// SSC uses the same illustrated category-card composition as Recruitment.
+const sscEmblems={"cgl":"ssc-briefcase","chsl":"ssc-certificate","mts":"ssc-toolkit","gd":"ssc-security-shield","cpo":"ssc-police-badge","je":"ssc-engineering-compass","selection-post":"ssc-selection-checklist","stenographer":"ssc-steno-notebook","cht":"ssc-translation-book","delhi-police":"ssc-police-cap"};
+const sscCategoryCard=t=>{
+ const [slug,title,description]=t,art=sscArtwork[slug],meta=subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window';
+ const scene=art?'<span class="editorial-card-scene" aria-hidden="true"><img class="studio-recruitment-group-artwork ge-ssc-artwork" src="'+escape(art.path)+'" alt="" width="'+art.width+'" height="'+art.height+'" loading="lazy" decoding="async"></span>':'';
+ return '<a class="directory-card ge-category-card ge-ssc-card'+(art?' ge-ssc-art-card':'')+'" href="'+escape(path('central','ssc',slug))+'">'+categoryIcon(sscEmblems[slug],'ssc-'+slug)+'<h3>'+escape(title)+'</h3><p>'+escape(description)+'<small class="ge-ssc-schedule">'+escape(meta)+'</small></p>'+scene+'</a>';
+};
+const subgroupCards=group=>group==='central/ssc'?'<div class="ge-home-catalogue ge-recruitment-categories ge-ssc-categories">'+section('Choose your examination',grid(recruitmentSubgroups[group].map(sscCategoryCard)))+'</div>':section('Choose your examination',grid(recruitmentSubgroups[group].map(t=>card(t[1],t[2],path(...group.split('/'),t[0]),group==='central/railways'?'branch':'book',subgroupRecords(t).length?'Scheduled entries available':'Schedule not verified for this window'))));
 const preparationLinks=()=>section('Start with shared preparation',grid([card('English vocabulary','Customisable vocabulary practice.','/exams/english-practice/','book','Available'),card('Shared study subjects','General studies, reasoning and aptitude.',path('subjects'),'book','Browse topics'),card('Test your preparation','Previous-year papers, mocks and topic practice.',path('practice'),'check','Practice tools')]));
 // Set only to the public contact address supplied by the website owner.
 export const stateExamRequestEmail=contactEmail;
@@ -384,7 +403,8 @@ export function makeGeneralExamPages(){
          pages.push(page(familyUrl,'UPSC — Prelims','Civil Services Preliminary Examination only. Shared study resources and syllabus outlines; dedicated UPSC notes and practice are in development.',[...recruitmentCrumbs,['UPSC — Prelims']],focusView(civil)+links));
        }else if(recruitmentSubgroups[familyKey]){
          const title=familyGroup?.title||f.title;
-         pages.push(page(familyUrl,title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[title]],focusNotice+subgroupCards(familyKey)));
+         const familyPage=page(familyUrl,title,'Choose a major examination or recruiting body.',[...recruitmentCrumbs,[title]],focusNotice+subgroupCards(familyKey));
+         pages.push(familyKey==='central/ssc'?{...familyPage,bodyClass:'general-exams-page recruitment-hub-page ssc-hub-page'}:familyPage);
          for(const t of recruitmentSubgroups[familyKey]){
            const records=subgroupRecords(t);
            const body=focusNotice+(records.length?examRows(records):'<div class="directory-notice"><strong>Schedule not verified</strong><p>No examination date within the current preparation window has been established in this catalogue. This page is a study pathway, not an announcement of an upcoming examination.</p></div>')+preparationLinks();

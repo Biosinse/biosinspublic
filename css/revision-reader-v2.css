@@ -136,3 +136,21 @@
 .hy-library-page .hy-enlarge-figure{display:grid;justify-items:center;gap:.5rem;text-decoration:none;cursor:zoom-in}
 .hy-library-page .hy-enlarge-label{position:relative;z-index:2;padding:.36rem .75rem;border:1px solid var(--hy-border);border-radius:999px;background:#fff;color:var(--hy-accent);font-size:.84rem;font-weight:650}
 .hy-library-page .hy-enlarge-figure:hover .hy-enlarge-label{text-decoration:underline;text-underline-offset:3px}
+
+/* Compact, readable section index: a clear heading, no explanatory filler, and a quiet action. */
+.hy-library-page .hy-outline{padding:0;border:0;background:transparent;box-shadow:none;margin:0 0 24px}
+.hy-library-page .hy-outline li,.hy-library-page .hy-outline li.hy-ready{background:#fff;border:1px solid #d3e2d9}
+.hy-library-page .hy-outline li .hy-topic-copy strong{font:650 17px/1.45 var(--sans);color:#203a30}
+.hy-library-page .hy-outline li .hy-kicker{font:700 12px/1.35 var(--sans);color:#37664f}
+.hy-library-page .hy-outline li .hy-topic-status{font:400 13px/1.45 var(--sans);color:#4d6258}
+.hy-library-page .hy-outline li>.hy-btn{min-width:118px;background:#e0eee4;color:#17452f;border:1px solid #a9cbb4;box-shadow:none;text-decoration:none;font:700 14px/1.35 var(--sans)}
+.hy-library-page .hy-outline li>.hy-btn>span{color:inherit;font:inherit}
+html[data-reading-dark=true] .hy-library-page .hy-outline{background:transparent;border:0;box-shadow:none}
+html[data-reading-dark=true] .hy-library-page .hy-outline li{background:var(--surface);border-color:var(--line)}
+html[data-reading-dark=true] .hy-library-page .hy-outline li .hy-topic-copy strong{color:var(--ink)}
+html[data-reading-dark=true] .hy-library-page .hy-outline li .hy-kicker{color:#b8d9bd}
+html[data-reading-dark=true] .hy-library-page .hy-outline li .hy-topic-status{color:var(--muted)}
+html[data-reading-dark=true] .hy-library-page .hy-outline li>.hy-btn{background:#dcece3!important;color:#17452f!important;border-color:#a9cbb4}
+html[data-reading-dark=true] .hy-library-page .hy-outline li>.hy-btn>span{color:inherit!important;font:inherit}
+@media(hover:hover) and (pointer:fine){.hy-library-page .hy-outline li>.hy-btn:hover{background:#cce3d3!important;color:#17452f!important;border-color:#83ae91;text-decoration:none}}
+@media(max-width:700px){.hy-library-page .hy-outline li .hy-topic-copy strong{font-size:16px}.hy-library-page .hy-outline li>.hy-btn{min-height:44px}}

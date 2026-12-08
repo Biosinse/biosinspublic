@@ -2,12 +2,14 @@
 import mimetypes
 from pathlib import Path
 from urllib.parse import urlsplit
+from r2_artwork import serve_r2_artwork
 from playwright.sync_api import sync_playwright, expect
 DIST = Path(__file__).resolve().parents[1] / "dist"
 ORIGIN = "https://navigation.test"
 CSIR = "/exams/csir-net/life-sciences/"
 KANNADA = "/exams/general/state/karnataka/fda-sda/paper-2/kannada/"
 def serve(route):
+    if serve_r2_artwork(route): return
     url = urlsplit(route.request.url)
     if url.netloc != "navigation.test":
         return route.abort()
@@ -62,7 +64,45 @@ def run(browser, width):
     expect(page.locator("[data-selected-exams] a")).to_have_count(1)
     page.goto(ORIGIN + "/exams/general/")
     check(page, "/exams/general/")
-    expect(page.locator(".ge-home-catalogue [data-category-studio]")).to_have_count(3)
+    catalogue = page.locator(".ge-home-catalogue a[data-category-studio]")
+    assert set(catalogue.evaluate_all("cards => cards.map(card => card.getAttribute('href'))")) == {
+        "/exams/general/recruitment/", "/exams/general/study/",
+    }
+    page.goto(ORIGIN + "/exams/general/recruitment/")
+    check(page, "/exams/general/recruitment/")
+    reference_card = page.locator('main a[href="/exams/general/central/ssc/"]')
+    layout_metrics = """el => {
+        const s = getComputedStyle(el);
+        const icon = el.querySelector('.ge-category-medallion'), scene = el.querySelector('.editorial-card-scene');
+        const i = getComputedStyle(icon), a = getComputedStyle(scene), img = getComputedStyle(scene.querySelector('img'));
+        return {display:s.display, columns:s.gridTemplateColumns, rows:s.gridTemplateRows, gap:s.gap,
+          minHeight:s.minHeight, padding:s.padding, background:s.backgroundImage,
+          iconWidth:i.width, iconHeight:i.height, iconColumn:i.gridColumn, iconRow:i.gridRow,
+          sceneColumn:a.gridColumn, sceneRow:a.gridRow, sceneAlign:a.alignSelf, maxHeight:img.maxHeight, fit:img.objectFit};
+    }"""
+    reference = reference_card.evaluate(layout_metrics)
+    assert reference["iconWidth"] == "46px" and reference["iconHeight"] == "46px", reference
+    page.goto(ORIGIN + "/exams/general/central/ssc/")
+    check(page, "/exams/general/central/ssc/")
+    expect(page.locator("main a.ge-ssc-card")).to_have_count(10)
+    expect(page.locator("main a.ge-ssc-card > .ge-category-medallion")).to_have_count(10)
+    expect(page.locator("main a.ge-ssc-card > .editorial-card-scene")).to_have_count(10)
+    for exam in ("cgl", "chsl", "mts", "gd", "cpo", "je", "selection-post", "stenographer", "cht", "delhi-police"):
+        card = page.locator(f'main a[href="/exams/general/central/ssc/{exam}/"]')
+        artwork = card.locator("img.ge-ssc-artwork")
+        artwork.scroll_into_view_if_needed()
+        expect(artwork).to_be_visible()
+        artwork.evaluate("image => image.decode()")
+        assert artwork.evaluate("image => image.naturalWidth === Number(image.getAttribute('width'))")
+        actual = card.evaluate(layout_metrics)
+        for key in reference:
+            if key not in ("columns", "rows"):
+                assert actual[key] == reference[key], (exam, width, key, actual, reference)
+        assert card.evaluate("""c => {
+            const r=c.getBoundingClientRect(), a=c.querySelector('.editorial-card-scene').getBoundingClientRect();
+            const h=c.querySelector('h3').getBoundingClientRect(), p=c.querySelector('p').getBoundingClientRect();
+            return a.width>0 && a.height>0 && a.right<=r.right+1 && a.bottom<=r.bottom+1 && a.left>=Math.max(h.right,p.right)-1;
+        }"""), (exam, width)
     page.goto(ORIGIN + "/biology/")
     expect(page.locator(".biology-pathway-grid [data-category-studio]")).to_have_count(3)
     page.locator('a[href="/exams/"].biology-pathway-card').click()

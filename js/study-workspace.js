@@ -8,7 +8,7 @@ let state=clean(read());
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));return true;}catch{return false;}};
 const path=location.pathname,main=document.querySelector('main'),title=(document.querySelector('h1')?.textContent||document.title).trim();
 const node=(tag,txt)=>{const el=document.createElement(tag);if(txt)el.textContent=txt;return el;};
-const isLesson=valid(path)&&!!main?.querySelector('.note-content,.ge-lesson,.hy-table-panel,.paper-reader,.up-note-article,.gate-xl[data-gate-xl="section"],.ecology-note')&&!main.querySelector('.preparation-banner');
+const isLesson=!path.includes('/quick-revision/one-liners/')&&valid(path)&&!!main?.querySelector('.note-content,.ge-lesson,.hy-table-panel,.paper-reader,.up-note-article,.gate-xl[data-gate-xl="section"],.ecology-note')&&!main.querySelector('.preparation-banner');
 function updateList(key){const item={path,title,scroll:scrollY};state[key]=[item,...state[key].filter(x=>x.path!==path)].slice(0,key==='recent'?12:250);return save();}
 if(isLesson){
  const previous=state.recent.find(x=>x.path===path);

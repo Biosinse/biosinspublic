@@ -108,3 +108,139 @@ html[data-reading-dark=true] .card-illustration{filter:saturate(.85);opacity:.94
 
 .header-exam-select{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:650;color:var(--ink);white-space:nowrap;background:var(--surface)}
 @media(max-width:900px){.header-exam-select{display:none}}
+
+/* One compact layout for all directory grids with the view switch.
+   General Studies retains its previously verified dedicated layout. */
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-auto-rows: auto;
+  gap: 8px;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card {
+  --list-icon: 36px;
+  --list-thumb: 64px;
+  --list-thumb-height: 52px;
+  --list-inset: 14px;
+  --list-leading: 0px;
+  --list-trailing: 0px;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: center !important;
+  gap: 3px !important;
+  position: relative !important;
+  grid-column: 1 / -1 !important;
+  grid-row: auto !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 76px !important;
+  aspect-ratio: auto !important;
+  box-sizing: border-box;
+  padding: 10px calc(var(--list-inset) + var(--list-trailing)) 10px calc(var(--list-inset) + var(--list-leading)) !important;
+  border-radius: 14px;
+  text-align: start;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card:has(> :is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,.biology-pathway-symbol,svg.icon)) {
+  --list-leading: calc(var(--list-icon) + 12px);
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card:has(> :is(.editorial-card-scene,.card-illustration,.editorial-unit-number)) {
+  --list-trailing: calc(var(--list-thumb) + 12px);
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card[data-category-studio]:has(> .editorial-card-scene) {
+  --list-leading: 0px;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :not(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,.biology-pathway-symbol,svg.icon,.editorial-card-scene,.card-illustration,.editorial-unit-number) {
+  position: relative !important;
+  inset: auto !important;
+  order: 0 !important;
+  flex: none !important;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0 !important;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(h2,h3,h4) {
+  font-size: 17px !important;
+  line-height: 1.3 !important;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > p {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,.biology-pathway-symbol,svg.icon) {
+  position: absolute !important;
+  inset: 50% auto auto var(--list-inset) !important;
+  transform: translateY(-50%) !important;
+  translate: none !important;
+  width: var(--list-icon) !important;
+  height: var(--list-icon) !important;
+  margin: 0 !important;
+  border-radius: 10px;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(.science-icon,.directory-icon,.ge-mark,.ge-category-medallion,.biology-pathway-symbol) svg {
+  width: 21px !important;
+  height: 21px !important;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(.editorial-card-scene,.card-illustration,.editorial-unit-number) {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: absolute !important;
+  inset: 50% var(--list-inset) auto auto !important;
+  transform: translateY(-50%) !important;
+  translate: none !important;
+  width: var(--list-thumb) !important;
+  height: var(--list-thumb-height) !important;
+  max-width: var(--list-thumb) !important;
+  max-height: var(--list-thumb-height) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  aspect-ratio: auto !important;
+  background: none !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(.editorial-card-scene,.card-illustration)::before,
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(.editorial-card-scene,.card-illustration)::after {display:none !important}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(.editorial-card-scene,.card-illustration) :is(img,svg) {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+  margin: 0 !important;
+}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > .editorial-unit-number {
+  font-size: 24px !important;
+  line-height: 1 !important;
+}
+@media(max-width:520px) {
+  body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card {
+    --list-icon: 30px;
+    --list-thumb: 48px;
+    --list-thumb-height: 42px;
+    --list-inset: 10px;
+  }
+  body:not(.general-study-hub-page) #main .directory-grid[data-view="list"] > a.directory-card > :is(h2,h3,h4) {font-size:16px !important}
+}
+
+/* CSIR revision catalogue: native card typography, isolated visual slot instead of a giant count. */
+#main .directory-card[data-hy-artwork]{position:relative;isolation:isolate;min-height:230px;overflow:hidden}
+#main .directory-card[data-hy-artwork]>.hy-card-artwork{display:flex;position:relative;inset:auto;align-items:center;justify-content:center;order:-1;width:100%;height:clamp(118px,14vw,168px);max-height:none;margin:0 0 9px;padding:0;background:none;border:0;pointer-events:none;overflow:hidden}
+#main .directory-card[data-hy-artwork]>.hy-card-artwork::before,#main .directory-card[data-hy-artwork]>.hy-card-artwork::after{display:none!important}
+#main .directory-card[data-hy-artwork]>.hy-card-artwork img{display:block;position:static;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 7px 9px #24453a14)}
+#main .directory-card[data-hy-artwork]>:is(.science-icon,.directory-icon,svg.icon){display:none!important}
+#main .directory-card[data-hy-artwork]>.eyebrow{margin:0;position:relative;z-index:1}
+#main .directory-card[data-hy-artwork]>h3{position:relative;z-index:1;margin:0;overflow-wrap:anywhere;padding:0}
+@media(max-width:520px){#main .directory-card[data-hy-artwork]{min-height:190px}#main .directory-card[data-hy-artwork]>.hy-card-artwork{height:110px}}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"]>a.directory-card[data-hy-artwork]{--list-leading:0px;min-height:76px!important}
+body:not(.general-study-hub-page) #main .directory-grid[data-view="list"]>a.directory-card[data-hy-artwork]>.hy-card-artwork{order:0}

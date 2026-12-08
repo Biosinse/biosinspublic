@@ -79,11 +79,11 @@ export function addUnit02Pages({root,uc,addPage,card,grid}){
  const ordered=unit02Sections.flatMap(([l,,topics])=>topics.map((name,i)=>({code:l+(i+1),name}))).filter(x=>topicTables(x.code).length);
  unit02Sections.forEach(([letter,title,topics])=>{
   const url=sectionPath(root,letter),sc=[...uc,['Section '+letter,url]];
-  const outline='<section class="hy-outline">'+revisionHeading('Subsection roadmap','branch')+'<p class="hy-outline-intro">Pick a concept to open its exam-focused comparisons.</p><ol>'+topics.map((topic,i)=>{
+  const outline='<section class="hy-outline" aria-label="Subsections"><ol>'+topics.map((topic,i)=>{
    const code=letter+(i+1),items=topicTables(code),ready=!!items.length;
-   return '<li class="'+(ready?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(ready?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+code+'</span><strong>'+escape(topic)+'</strong><span class="hy-topic-status">'+(ready?items.length+(items.length===1?' table':' tables'):'In preparation')+'</span></div>'+(ready?revisionButton(topicPath(root,code),'Open tables',{primary:true}):'<span class="hy-pending-label">Planned</span>')+'</li>';
-  }).join('')+'</ol></section><div class="hy-nav-buttons">'+revisionButton(root,'All unit sections',{back:true})+'</div>';
-  addPage(url,'Section '+letter+' · '+title,'Concept-wise table collection in official syllabus order.',[...uc,['Section '+letter]],outline);
+   return '<li class="'+(ready?'hy-ready':'hy-pending')+'"><div class="hy-topic-icon">'+icon(ready?'book':'cell')+'</div><div class="hy-topic-copy"><span class="hy-kicker">'+code+'</span><strong>'+escape(topic)+'</strong><span class="hy-topic-status">'+(ready?items.length+(items.length===1?' table':' tables'):'In preparation')+'</span></div>'+(ready?revisionButton(topicPath(root,code),'Open tables',{primary:true,symbol:null}):'<span class="hy-pending-label">Planned</span>')+'</li>';
+  }).join('')+'</ol></section>';
+  addPage(url,'Section '+letter+' · '+title,'',[...uc,['Section '+letter]],outline);
   topics.forEach((name,j)=>{
    const code=letter+(j+1),items=topicTables(code);
    if(!items.length)return;
