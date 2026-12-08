@@ -39,6 +39,7 @@ with sync_playwright() as p:
                 img.scroll_into_view_if_needed()
                 img.evaluate("i=>i.decode()")
                 assert img.evaluate("i=>i.currentSrc.startsWith('https://media.biosins.com/') && i.naturalWidth>0 && getComputedStyle(i).objectFit==='contain' && Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<0.03 && i.closest('a').href.startsWith('https://media.biosins.com/')"),img.get_attribute("src")
+            expect(page.locator(".u09a1-figure img[srcset]")).to_have_count(2)
             for img in page.locator(".u09a1-figure img[srcset]").all():
                 assert img.evaluate("i=>i.currentSrc.endsWith('.webp') && i.closest('a').href.endsWith('.jpg')")
             for fig in page.locator(".u09a1-figure:has(>svg)").all():
