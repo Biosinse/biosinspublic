@@ -1,4 +1,3 @@
-import {focusBiologyExam} from '../data/focus-scope.mjs';
 import {kannadaPracticeData} from '../data/kannada-practice-bank.mjs';
 import {csirPracticeTaxonomy,csirPracticeRecords,csirPracticeCoverage,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {paperAssets} from '../data/past-papers.mjs';
@@ -40,11 +39,10 @@ await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
 await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
-await writeFile(path.join(out,'data/active-routes.json'),JSON.stringify(pages.map(p=>p.path)));
-await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog:catalog.filter(item=>pages.some(p=>p.path===item.url)),levels:[],exams:exams.filter(focusBiologyExam),categories:[]}));
+await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
 await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));
-const library=buildLibraryData(pages,csirPracticeRecords,mockBank,examDirectory.filter(focusBiologyExam),releases);
+const library=buildLibraryData(pages,csirPracticeRecords,mockBank,examDirectory,releases);
 await writeFile(path.join(out,'data/library-index.json'),JSON.stringify(library.index));
 await writeFile(path.join(out,'data/library-questions.json'),JSON.stringify(library.questions));
 await writeFile(path.join(out,'data/library-summary.json'),JSON.stringify(library.summary));

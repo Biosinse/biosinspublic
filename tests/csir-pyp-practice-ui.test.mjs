@@ -14,7 +14,7 @@ const b=record('second','C',tag('u02','u02-a','u02-a-01'),[tag('u01','u01-b','u0
 const hold=record('held','B',tag('u01','u01-a','u01-a-01'),[],'unreviewed');
 const unsupported=record('aptitude','A',a.primary);
 
-test('practice UI is on the subject and all unit routes; deferred exams are not generated',()=>{
+test('practice UI is on the subject and all unit routes; unrelated exams preserve starter practice',()=>{
  const pages=makeDirectoryPages();
  const csir=pages.filter(page=>page.path.startsWith(root)&&page.path.endsWith('/practice/'));
  assert.equal(csir.length,15);
@@ -28,7 +28,8 @@ test('practice UI is on the subject and all unit routes; deferred exams are not 
   assert.deepEqual(page.scripts,['/js/csir-pyp-practice.js']);
  }
  const legacy=pages.find(page=>page.path==='/exams/upessc/zoology/practice/');
- assert.equal(legacy,undefined);
+ assert.ok(legacy?.content.includes('data-biology-practice'));
+ assert.deepEqual(legacy.scripts,['/js/biology-practice.js']);
 });
 
 test('filter by part and a complete syllabus tag; never include holds or canonical duplicates',()=>{

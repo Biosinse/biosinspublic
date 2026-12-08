@@ -42,25 +42,39 @@ test('all generated pages have working local links, assets and fragment targets'
  }
  assert.deepEqual(failures,[]);
 });
-test('homepage links to four focused priorities and shared general resources',async()=>{
- const h=await readFile(new URL('index.html',root),'utf8');
- for(const route of ['/biology/','/exams/general/','/explore/'])assert.ok(h.includes('href="'+route+'"'),route);
- for(const route of ['/subjects/general-kannada/','/exams/general/study/'])assert.ok(!h.includes('href="'+route+'"'),route);
- const languages=await readFile(new URL('exams/general/study/languages/index.html',root),'utf8');
- assert.ok(languages.includes('href="/subjects/general-kannada/"'));
- const study=await readFile(new URL('exams/general/study/index.html',root),'utf8');
- assert.ok(study.includes('href="/exams/general/study/languages/"'));
- const general=await readFile(new URL('exams/general/index.html',root),'utf8');
- for(const route of ['/exams/general/central/ssc/','/exams/general/state/','/exams/general/study/'])assert.ok(general.includes('href="'+route+'"'),route);
- assert.doesNotMatch(general,/href="\/exams\/general\/central\/(banking|railways|upsc)\//);
- const awareness=await readFile(new URL('exams/general/study/general-awareness/index.html',root),'utf8');
+test('homepage links to separate exam hubs without placing exam support inside academics',async()=>{
+ const homepage=await readFile(new URL('index.html',root),'utf8');
+ assert.match(homepage,/href="\/exams\/general\/"/);
+ assert.match(homepage,/class="hub-feature hub-science" href="\/biology\/"/);
+ const biology=await readFile(new URL("biology/index.html",root),"utf8");
+ for(const route of ["/academics/","/exams/","/explore/"])assert.ok(biology.includes('class="hub-item biology-pathway-card" href="'+route+'"'),route);
+ assert.doesNotMatch(homepage,/href="\/exams\/upessc\/"/);
+ assert.doesNotMatch(homepage,/Aptitude &amp; Exam Support|href="\/subjects\/state-gk\/"/);
+ const awareness=await readFile(new URL("exams/general/study/general-awareness/index.html",root),"utf8");
  assert.match(awareness,/href="\/subjects\/state-gk\/"/);
+ const academics=await readFile(new URL('academics/index.html',root),'utf8');
+ assert.doesNotMatch(academics,/Static GK|Teaching Aptitude|UPESSC/);
+ const general=await readFile(new URL('exams/general/index.html',root),'utf8');
+ assert.match(general,/FDA &amp; SDA/);assert.match(general,/SSC/);assert.match(general,/<h3>General Studies<\/h3>/);assert.match(general,/href="\/exams\/general\/study\/"/);
+ assert.match(general,/<h3>Recruitment Examinations<\/h3>/);
+ assert.doesNotMatch(general,/<h3>(?:Entrance Examinations|Eligibility &amp; Professional Examinations|Previous-year papers|Mock tests|Topic practice)<\/h3>|id="general-practice-title"|Practice at your pace|Test your preparation/);
+ assert.equal((general.match(/data-category-studio="(?:recruitment|general-studies)"/g)||[]).length,2);
+ assert.doesNotMatch(general,/studio-previous-papers-artwork/);
+ const examPage=await readFile(new URL('exams/index.html',root),'utf8');
+ assert.doesNotMatch(examPage,/href="\/exams\/static-gk\/"/);
+ assert.match(examPage,/href="\/exams\/category\/teaching\/"/);
+ assert.doesNotMatch(examPage,/href="\/exams\/upessc\/"/);
+ const teaching=await readFile(new URL('exams/category/teaching/index.html',root),'utf8');
+ assert.match(teaching,/href="\/exams\/set-slet\/"/);
+ assert.match(teaching,/href="\/exams\/kset\/"/);
+ assert.doesNotMatch(teaching,/UPESSC|href="\/exams\/upessc\/zoology\/"|ASRB|UGC NET/);
+ assert.doesNotMatch(examPage,/href="\/exams\/category\/applied\/"/);
 });
-
-test('sitemap contains active readable routes and excludes local recovery',async()=>{
+test('public sitemap exposes readable reference pages and excludes unfinished or personal views',async()=>{
  const sitemap=await readFile(new URL('sitemap.xml',root),'utf8');
- const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]));
- assert.ok(urls.some(u=>u.pathname.startsWith('/exams/csir-net/')));
- for(const u of urls){assert.doesNotMatch(u.pathname,/^\/(account|saved)\//);assert.doesNotMatch(u.pathname,/^\/exams\/(gate-|neet|cuet|upessc)/);const html=await readFile(new URL('.'+u.pathname+'index.html',root),'utf8');assert.match(html,/<meta name="robots" content="index, follow">/);}
- const saved=await readFile(new URL('saved/index.html',root),'utf8');assert.match(saved,/<meta name="robots" content="noindex, follow">/);
+ const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>new URL(match[1]));
+ assert.ok(urls.some(url=>url.pathname===catalog[0].url));
+ assert.ok(!urls.some(url=>['/search/','/saved/','/academics/foundation/','/exams/neet-ug/'].includes(url.pathname)));
+ for(const url of urls){const html=await readFile(new URL('.'+url.pathname+'index.html',root),'utf8');assert.match(html,/<meta name="robots" content="index, follow">/);}
+ const emptyPathway=await readFile(new URL('academics/foundation/index.html',root),'utf8');assert.match(emptyPathway,/<meta name="robots" content="noindex, follow">/);
 });

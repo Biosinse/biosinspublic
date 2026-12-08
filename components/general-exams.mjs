@@ -1,4 +1,3 @@
-import {focusRecruitmentGroup,focusRecruitmentExam} from '../data/focus-scope.mjs';
 import {contactEmail} from './contact.mjs';
 import {sscArtwork} from '../data/ssc-card-artwork.mjs';
 import {grammarChapters} from '../data/kannada-grammar.mjs';
@@ -49,13 +48,13 @@ const categoryIcon=(slug,instance=slug)=>{
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
 export const purposeCategories=[
- {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'SSC and State Recruitment.'},
+ {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'SSC, state recruitment, banking and insurance, railways, and UPSC Prelims.'},
  {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, CLAT, XAT, CMAT, NIFT and CUET PG.'},
  {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, CA Foundation & Intermediate, and GATE engineering.'}
 ];
 const categoryCard=g=>'<a class="directory-card ge-category-card" href="'+escape(path(g.slug))+'">'+categoryIcon(g.emblem||g.slug)+'<h3>'+escape(g.title)+'</h3><p>'+escape(g.description)+'</p></a>';
 export function generalCatalogueSection(studyCard=''){
- return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination and study pathways">'+grid(recruitmentGroups.filter(focusRecruitmentGroup).map(categoryCard).concat(studyCard?[studyCard]:[]))+'</section></div>';
+ return '<div class="exam-directory ge-portal ge-home-catalogue" id="exam-catalogue"><section class="directory-group" aria-label="Examination and study pathways">'+grid(purposeCategories.filter(g=>g.slug==='recruitment').map(categoryCard).concat(studyCard?[studyCard]:[]))+'</section></div>';
 }
 
 // Editorial focus: actual examination dates, not notice or application dates.
@@ -284,7 +283,7 @@ export const focusExams=[
     "Official schedule"
   ]
 ].map(([category,route,title,start,end,dates,source,status,study])=>({category,route,title,start,end,dates,source,status,study}));
-const activeExams=focusExams.filter(e=>focusRecruitmentExam(e)&&e.route!=='central/government-organisations'&&e.end>=focusWindow.from&&e.start<=focusWindow.through);
+const activeExams=focusExams.filter(e=>e.route!=='central/government-organisations'&&e.end>=focusWindow.from&&e.start<=focusWindow.through);
 const focusNotice='<p class="ge-schedule-footnote">Exam dates can change. Use the source icon to verify the published or reported dates.</p>';
 const examRows=items=>'<div class="ge-focus-grid">'+items.map(e=>'<article class="directory-card ge-focus-card"><a class="ge-focus-main" href="'+(e.study?path(...e.study.split('/')):path('subjects'))+'"><span class="eyebrow">'+escape(e.status)+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p></a><a class="ge-schedule-source" href="'+escape(e.source)+'" title="Examination date source" aria-label="Examination date source for '+escape(e.title)+'">'+icon('globe')+'</a></article>').join('')+'</div>';
 const focusView=items=>focusNotice+examRows(items);
@@ -298,7 +297,7 @@ export const recruitmentGroups=[
 ];
 const recruitmentExams=activeExams.filter(e=>e.category==='recruitment');
 const recruitmentGroupExams=g=>recruitmentExams.filter(g.matches);
-const recruitmentGroupCards=()=>'<div class="ge-home-catalogue ge-recruitment-categories">'+grid(recruitmentGroups.filter(focusRecruitmentGroup).map(g=>categoryCard({...g,description:g.description})))+'</div>';
+const recruitmentGroupCards=()=>'<div class="ge-home-catalogue ge-recruitment-categories">'+grid(recruitmentGroups.map(g=>categoryCard({...g,description:g.description})))+'</div>';
 const recruitmentCrumbs=[...base,['Recruitment Examinations',path('recruitment')]];
 
 // Major exam families are browseable preparation pathways. A missing date is not an announced exam.
@@ -365,7 +364,7 @@ export const preparationModes=[
  {slug:'mock-tests',title:'Mock tests',description:'Practise under timed conditions and review your performance.',mark:'check'},
  {slug:'topic-practice',title:'Topic practice',description:'Work on one subject or concept at a time, at your own pace.',mark:'branch'}
 ];
-const preparationCards=()=>grid(preparationModes.filter(t=>t.slug!=='previous-year-papers').map(t=>card(t.title,t.description,path('practice',t.slug),t.mark,'Preparation tool')));
+const preparationCards=()=>grid(preparationModes.map(t=>card(t.title,t.description,path('practice',t.slug),t.mark,'Preparation tool')));
 
 export function makeGeneralExamPages(){
  const pages=[];
@@ -384,7 +383,7 @@ export function makeGeneralExamPages(){
    const url=path(g.slug);
    if(g.slug==='practice'){pages.push(page(url,'Test your preparation','Previous-year papers, mock tests and topic practice.',[...base,['Test your preparation']],preparationCards()));for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Choose a preparation tool.',[...practiceCrumbs,[f.title]],preparationCards()));}
    else if(g.slug==='subjects'){
-     const cards=g.families.filter(f=>f.slug!=='specialised-subjects').map(f=>card(f.title,'Shared study subjects.',path(g.slug,f.slug),'book','Explore subjects'));
+     const cards=g.families.map(f=>card(f.title,'Shared study subjects.',path(g.slug,f.slug),'book','Explore subjects'));
      pages.push(page(url,g.title,g.description,[...base,[g.title]],grid(cards)));
      for(const f of g.families)pages.push(page(path(g.slug,f.slug),f.title,'Shared topics for multiple examinations.',[...base,[g.title,url],[f.title]],(f.slug==='general-studies'?grid([card('Static GK','Topic outline.','/exams/static-gk/','globe','Outline available'),card('State & UT GK','Regional study library.','/subjects/state-gk/','globe','Browse regions')]):f.slug==='specialised-subjects'?grid([card('UGC NET Paper I','Common teaching and research aptitude outline.','/exams/ugc-net-paper-1/','book','Outline available'),card('CSIR NET Part A','General aptitude outline.','/exams/csir-net-part-a/','spark','Outline available')]):'')+entryList(f.entries)+preparationBanner(root,'Browse other subjects')));
    }else{

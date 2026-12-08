@@ -22,7 +22,6 @@ PAGES={
  "11-practice":"/exams/csir-net/life-sciences/practice/",
  "12-english-practice":"/exams/english-practice/",
  "13-daily-why":"/explore/daily-why/",
- "16-explore":"/explore/",
  "14-ssc":"/exams/general/central/ssc/",
  "15-general-study-languages":"/exams/general/study/languages/",
 }
@@ -55,9 +54,8 @@ with sync_playwright() as p:
                 if path in ("/","/explore/daily-why/"):
                     if path=="/":
                         assert page.locator("#paths").evaluate("(e)=>e.nextElementSibling.classList.contains('dw-home')")
-                        assert page.locator(".studio-hero").evaluate("e=>e.nextElementSibling.id==='paths'")
-                        assert page.locator("#my-exams,.hub-quick-grid").count()==0
-                        assert page.locator("main a[href='/subjects/general-kannada/'],main a[href='/exams/general/study/']").count()==0
+                        assert page.locator(".studio-hero").evaluate("e=>e.nextElementSibling.id==='my-exams'")
+                        assert page.locator("#my-exams").evaluate("e=>e.nextElementSibling.id==='paths'")
                         assert page.locator(".home-access-note").inner_text()=="Free access · No compulsory registration"
                         assert page.locator(".home-principles dt").count()==4
                         story=page.locator(".home-featured-story")
@@ -67,6 +65,12 @@ with sync_playwright() as p:
                         image.scroll_into_view_if_needed()
                         image.evaluate("i=>i.decode()")
                         assert image.evaluate("i=>i.naturalWidth>0")
+                        opener=page.locator("#select-exam")
+                        opener.click()
+                        assert page.locator("[data-exam-selector]").is_visible()
+                        assert page.locator("[data-exam-options] input").count()>0
+                        page.locator("[data-exam-select-close]").click()
+                        assert not page.locator("[data-exam-selector]").is_visible()
                         page.evaluate("window.scrollTo(0,0)")
                         # Homepage rhythm, actual published counts and retained artwork.
                         assert page.locator(".studio-hero-landscape").evaluate("i=>i.complete && i.naturalWidth>0")
@@ -78,9 +82,9 @@ with sync_playwright() as p:
                         assert page.locator(".open-stats").evaluate("e=>[...e.querySelectorAll('[data-stat]')].every(x=>/^[0-9,]+$/.test(x.textContent))")
                         assert page.evaluate("""() => {
                             const css=s=>getComputedStyle(document.querySelector(s));
-                            return css('.studio-paths').borderRadius==='0px' &&
+                            return css('#my-exams').borderRadius==='0px' &&
                                 css('.open-community').borderRadius==='0px' &&
-                                css('.studio-hero').borderRadius!==css('.studio-paths').borderRadius &&
+                                css('.studio-hero').borderRadius!==css('#my-exams').borderRadius &&
                                 css('.home-library-band').backgroundColor!==css('.hub-home-footer').backgroundColor &&
                                 document.documentElement.scrollWidth<=innerWidth+1;
                         }""")
