@@ -87,6 +87,48 @@ with sync_playwright() as p:
         page.goto(ORIGIN+UNIT+"#atoms-fg-phosphorus")
         expect(page.locator("#atoms-fg-phosphorus .one-liner-svg").first).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        # Exhaustive layout and theme checks for all 98 actual inline illustrations.
+        panels=page.locator("[data-one-liner-panel]:has(.one-liner-svg)").evaluate_all("(panels) => panels.map(p => p.id)")
+        for theme in ("light","dark"):
+            page.locator(f".theme-floater [data-theme-choice={theme}]").click()
+            if theme=="dark":
+                expect(page.locator("html")).to_have_attribute("data-reading-dark","true")
+            else:
+                expect(page.locator("html")).not_to_have_attribute("data-reading-dark","true")
+            count=0
+            for panel_id in panels:
+                page.goto(ORIGIN+UNIT+"#"+panel_id)
+                expect(page.locator("#"+panel_id)).to_be_visible()
+                issues=page.locator("#"+panel_id+" .one-liner-svg").evaluate_all("""svgs => {
+                  const issues=[];
+                  const rgb=s=>(s.match(/[\\d.]+/g)||[]).slice(0,3).map(Number);
+                  const lum=c=>c.map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
+                  for (const svg of svgs) {
+                    const term=svg.closest('.one-liner-definition').querySelector('dt').textContent;
+                    const b=svg.getBoundingClientRect(),v=svg.viewBox.baseVal;
+                    const bg=rgb(getComputedStyle(svg.closest('.one-liner-topic')).backgroundColor);
+                    if(!b.width||!b.height||b.right>innerWidth+1||b.left<0)issues.push(term+': out of viewport');
+                    if(!svg.getAttribute('aria-label')||!svg.querySelector('title'))issues.push(term+': missing description');
+                    for(const t of svg.querySelectorAll('text')) {
+                      if(!t.textContent.trim())continue;
+                      const g=t.getBBox(), style=getComputedStyle(t);
+                      if(g.x<-1||g.y<-1||g.x+g.width>v.width+1||g.y+g.height>v.height+1)issues.push(term+': clipped '+t.textContent);
+                      if(parseFloat(style.fontSize)*b.width/v.width<10.5)issues.push(term+': tiny label '+t.textContent);
+                      if(!t.matches('.ol-on-fill')&&bg.length===3) {
+                        const fg=rgb(style.fill); if(fg.length===3) {
+                          const a=lum(fg),z=lum(bg),ratio=(Math.max(a,z)+.05)/(Math.min(a,z)+.05);
+                          if(ratio<4.5)issues.push(term+': low contrast '+t.textContent+' '+ratio.toFixed(2));
+                        }
+                      }
+                    }
+                  }
+                  return issues;
+                }""")
+                assert not issues,(theme,width,panel_id,issues)
+                count+=page.locator("#"+panel_id+" .one-liner-svg").count()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+            assert count==98,(theme,width,count)
+            print(f"All {count} A1/A2 diagrams passed {theme} layout checks at {width} × {height}")
         page.goto(ORIGIN+UNIT+"#enzymes")
         page.emulate_media(media="print")
         expect(page.locator(".one-liner-layout")).to_be_hidden()
