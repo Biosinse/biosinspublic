@@ -1,0 +1,60 @@
+name: Restored homepage and Explore live QA
+on:
+  push:
+    branches: ['verify/restored-home-explore-live-413']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.55.0
+      - name: Verify live navigation in both themes and viewport sizes
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import urlsplit
+          origin = "https://www.biosins.com"
+          sections = ["wonders","visual-science","unanswered","discoveries","scale","read","trails","notebook","daily-why"]
+          def visit(page, path):
+              response=page.goto(origin+path,wait_until="domcontentloaded",timeout=45000)
+              assert response and response.status==200, (path,response.status if response else None)
+              assert urlsplit(page.url).path==path,(path,page.url)
+              assert page.locator("main h1").count()==1,path
+              assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),path
+          def link(page,path):
+              return page.locator('main a[href="'+path+'"]')
+          with sync_playwright() as p:
+              browser=p.chromium.launch(channel="chrome",args=["--no-sandbox"])
+              for width,height in [(1440,1000),(390,844)]:
+                  for theme in ["light","dark"]:
+                      ctx=browser.new_context(viewport={"width":width,"height":height},color_scheme=theme)
+                      page=ctx.new_page()
+                      visit(page,"/")
+                      page.locator(".theme-floater [data-theme-choice="+theme+"]").click()
+                      assert page.locator(".studio-portals .hub-feature").count()==2
+                      assert page.locator("#my-exams,.hub-quick-grid").count()==0
+                      assert link(page,"/subjects/general-kannada/").count()==0
+                      assert link(page,"/exams/general/study/").count()==0
+                      assert page.locator(".dw-home").is_visible()
+                      assert page.locator(".home-explore").is_visible()
+                      assert link(page,"/explore/").count()>0
+                      for path,next_path in [("/exams/general/","/exams/general/study/"),("/exams/general/study/","/exams/general/study/languages/"),("/exams/general/study/languages/","/subjects/general-kannada/")]:
+                          visit(page,path)
+                          assert link(page,next_path).first.is_visible(),next_path
+                      visit(page,"/subjects/general-kannada/")
+                      visit(page,"/explore/")
+                      for section in sections:
+                          path="/explore/"+section+"/"
+                          assert link(page,path).count()>0,path
+                      for section in sections:
+                          visit(page,"/explore/"+section+"/")
+                      visit(page,"/explore/discoveries/life-without-sunlight/")
+                      assert page.locator("[data-explore-reader]").count()==1
+                      print("PASS live homepage, General Kannada navigation, all nine Explore destinations and featured article",width,theme,flush=True)
+                      ctx.close()
+              browser.close()
+          PY
