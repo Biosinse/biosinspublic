@@ -1,0 +1,64 @@
+name: Verify Unit 09 Chapter 5 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter05-transfer']
+    paths: ['.github/workflows/unit09-chapter05-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter05-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter05-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage and verify original site and relief imagery
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter05
+          mkdir -p "$dest"
+          curl -fLsS --retry 1 --max-time 70 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/0/0f/Der_Aufschluss_der_KP-Grenze_bei_Gubbio_%2843.36555_N%2C_12.58266_E%29._Proben_von_diesem_Ort_zeigten_erstmals_die_Iridium-Anomalie%2C_die_zur_Annahme_eines_Asteroideneinschlags_f%C3%BChrte.jpg' -o "$dest/gubbio-boundary.jpg"
+          curl -fLsS --retry 1 --max-time 90 --proto '=https' --proto-redir '=https' 'https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA03379.jpg' -o "$dest/chicxulub-relief.jpg"
+          printf '%s  %s\n' 'fd2bd10ff0726fbd9dfa2192ab51488ff229132de9dfec805abf3fd6f829e2e6' "$dest/gubbio-boundary.jpg" '7bc2c509fe3865c0ddc20113c5392bff4f721fa3633b9a3f9e3a3b7465fde490' "$dest/chicxulub-relief.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root=Path('assets/study/unit09/chapter05')
+          configs=[('gubbio-boundary',(1872,1836),(900,1500)),('chicxulub-relief',(18001,11438),(900,1500,3200))]
+          # Only the two exact checksummed assets are opened by the image decoder.
+          Image.MAX_IMAGE_PIXELS=210000000
+          for name,dims,widths in configs:
+              with Image.open(root/(name+'.jpg')) as im:
+                  assert im.size == dims and im.format == 'JPEG'
+                  im.verify()
+              for width in widths:
+                  with Image.open(root/(name+'.jpg')) as im:
+                      im.thumbnail((width,dims[1]), Image.Resampling.LANCZOS)
+                      im.save(root/f'{name}-{width}.webp','WEBP',quality=90,method=6)
+          PY
+      - name: Transfer to BioSins media and verify anonymous delivery
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for path in assets/study/unit09/chapter05/*; do paths+=(--path "$path"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter05-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter05-media
+          path: unit09-chapter05-media.json
+          if-no-files-found: error
