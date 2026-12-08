@@ -102,7 +102,7 @@ ${button('Start learning','/')}
 };
 export function makePages(){
 const pages=[];const add=(path,title,description,pillar,content,bodyClass='',extra={})=>pages.push({path,title,description,pillar,content,bodyClass,...extra});
-add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css','/css/home-studio.css'],scripts:[]});
+add('/','BioSins','Free learning for life sciences, biology and general competitive examinations.','',''+home(),'home-page',{styles:['/css/learning-hubs.css','/css/shared-subjects.css','/css/home-studio.css','/css/daily-why.css'],scripts:['/js/daily-why.js']});
 add('/biology/','Biology & Life Sciences','Focused CSIR NET Life Sciences preparation.','',biologyLanding(),'biology-landing-page',{styles:['/css/learning-hubs.css','/css/category-studio.css','/css/biology-discovery.css'],scripts:['/js/biology-discovery.js']});
 add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css','/css/category-studio.css']});
 add(generalHubPath,'General Competitive Exams','SSC, State Recruitment and shared General Studies.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css','/css/category-studio.css'],scripts:['/js/general-applications.js']});
@@ -111,6 +111,21 @@ pages.push(...makeEcologyPages());
 // Keep all existing Ecology lessons and URLs; the subject landing is now supplied by the directory.
 for(const page of makeDirectoryPages()){const i=pages.findIndex(p=>p.path===page.path);if(i>=0){if(page.path==='/exams/csir-net/life-sciences/')pages[i]=page;else throw new Error('Duplicate exam route: '+page.path);}else pages.push(page);}
 for(const e of examSupport){if(e.slug==='english-practice'){add('/exams/english-practice/','BioSins | English Vocabulary Practice','Timed vocabulary mock tests and performance analysis.','exams','','',{indexable:true});}else add('/exams/'+e.slug+'/',e.name,'A dedicated '+e.label.toLowerCase()+' pathway, currently in preparation.','exams',supportPathway(e));}
+const publicationOptions={styles:['/css/explore-publication.css','/css/daily-why.css','/css/explore-experiences.css']};
+const dailyOptions={styles:['/css/daily-why.css'],scripts:['/js/daily-why.js']};
+add(dailyWhyPath,'The Daily Why','Illustrated explanations of everyday scientific questions.','explore',dailyWhyLanding(),'daily-why-page',dailyOptions);
+for(const q of dailyQuestions)add(questionPath(q),q.title,q.deck,'explore',dailyWhyArticle(q),'daily-why-page',dailyOptions);
+add('/explore/','Explore','Extraordinary discoveries, remarkable stories and original scientific ideas.','explore',exploreLanding(),'explore-publication-page',publicationOptions);
+for(const [key,title,description] of experienceSections)add('/explore/'+key+'/',title,description,'explore',experiencePage(key),'explore-publication-page',{...publicationOptions,indexable:true,scripts:['/js/explore-experiences.js']});
+add('/explore/contribute/','Contribute to Explore','Share an original idea or article with BioSins Editorial.','explore',exploreContribution(),'explore-publication-page',publicationOptions);
+add('/explore/contribute/idea/','Share an idea','Send an original scientific question or observation by email.','explore',exploreContribution('idea'),'explore-publication-page',{...publicationOptions,scripts:['/js/explore-contributor.js']});
+add('/explore/contribute/article/','Submit an article','Send a scientific essay, blog or research story by email.','explore',exploreContribution('article'),'explore-publication-page',{...publicationOptions,scripts:['/js/explore-contributor.js']});
+add('/explore/editorial-policy/','Editorial principles','BioSins editorial review, attribution and corrections.','explore',exploreEditorialPolicy(),'explore-publication-page',publicationOptions);
+const exploreReaderOptions={styles:['/css/explore-stories.css'],scripts:['/js/explore-reader.js']};
+for(const s of stories)add(storyPathForImage(s.image),s.title,s.deck,'explore',discoveryStory(s),'explore-discovery-page',exploreReaderOptions);
+// Retain old category URLs as entry points into the publication; no empty syllabus directories.
+for(const c of categories){if(c.slug==='discoveries')continue;add('/explore/'+c.slug+'/',c.name,c.description,'explore',exploreArchive('Explore the publication'),'explore-publication-page',{...publicationOptions,indexable:false,libraryHidden:true});}
+add(storyPath,'A cell’s living boundary','Explore how a lipid bilayer becomes a functional cell boundary.','explore',exploreStory(),'explore-discovery-page',exploreReaderOptions);
 add('/search/','Search','Find reference pages by learning mode and topic.','',searchPage());
 add('/library/','Open library','Search across published resources and reviewed questions.','',libraryPage(),'open-library-page',{indexable:false});
 add('/updates/','Library updates','Published highlights and BioSins development priorities.','',updatesPage());
