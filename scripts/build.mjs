@@ -1,3 +1,4 @@
+import {applyStudyPublicationHold,shouldWithdrawStudyPage} from './study-publication-hold.mjs';
 import {kannadaPracticeData} from '../data/kannada-practice-bank.mjs';
 import {csirPracticeTaxonomy,csirPracticeRecords,csirPracticeCoverage,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {paperAssets} from '../data/past-papers.mjs';
@@ -18,7 +19,10 @@ const origin=new URL(process.env.BIOSINS_SITE_ORIGIN || 'https://biosins.goofyse
 await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
 for(const directory of ['css','js','assets']) await cp(path.join(root,directory),path.join(out,directory),{recursive:true});
 for(const asset of paperAssets()){const target=path.join(out,asset.path);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,asset.bytes);}
-const pages=makePages();
+const sourcePages=makePages();
+const withdrawnPaths=new Set(sourcePages.filter(shouldWithdrawStudyPage).map(p=>p.path));
+const pages=applyStudyPublicationHold(sourcePages);
+console.log(JSON.stringify({studyPublicationHold:[...withdrawnPaths]}));
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin}));}
 // Publish the self-contained mock application at its existing English Practice route.
 const mockSource=await readFile(path.join(root,'apps/kaala-kitab/index.html'),'utf8');
@@ -39,7 +43,7 @@ await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
 await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
-await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
+await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog:catalog.filter(item=>!withdrawnPaths.has(item.url)),levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
 await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));
 const library=buildLibraryData(pages,csirPracticeRecords,mockBank,examDirectory,releases);
