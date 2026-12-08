@@ -1,0 +1,71 @@
+name: Verify Unit 09 Chapter 9 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter09-transfer']
+    paths: ['.github/workflows/unit09-chapter09-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter09-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter09-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter09
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/8/8e/Cynara_cyrenaica_-_holotype_%28herbarium_specimen_MNHN-P-P00084074%29.jpg' -o "$dest/cynara-type-p00084074.jpg"
+          printf '%s  %s\n' '46d26f26ccb667cfb1e9e16cc7328dc5cd9b229c58733c47436c0346d0a8cd3e' "$dest/cynara-type-p00084074.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://cdn.ncbi.nlm.nih.gov/pmc/blobs/db66/4448810/e8a2b41bf34a/rsos140458-g3.jpg' -o "$dest/seadragon-radiographs-fig3.jpg"
+          printf '%s  %s\n' '99745785bf5204e77d786769c802ed4750222a46f3d69e7189ca38dca6ac04fd' "$dest/seadragon-radiographs-fig3.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root=Path('assets/study/unit09/chapter09')
+          for name,w,h in [['cynara-type-p00084074',3660,5160],['seadragon-radiographs-fig3',638,826]]:
+              path=root/(name+'.jpg')
+              with Image.open(path) as image:
+                  assert image.size == (w,h) and image.format == 'JPEG'
+                  image.verify()
+              if name == 'seadragon-radiographs-fig3':
+                  continue
+              with Image.open(path) as original:
+                  image=original.convert('RGB')
+                  for width in (640,1280):
+                      size=(width,round(h*width/w))
+                      out=root/f'{name}-{width}.webp'
+                      image.resize(size,Image.Resampling.LANCZOS).save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size == size and derivative.format == 'WEBP'
+                          derivative.verify()
+          PY
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter09/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter09-media.json
+          cat unit09-chapter09-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter09-media
+          path: unit09-chapter09-media.json
+          if-no-files-found: error
