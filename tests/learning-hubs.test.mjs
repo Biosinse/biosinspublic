@@ -12,10 +12,10 @@ test('homepage has two clean clickable learning portals and keeps shared subject
  for(const m of portals){assert.doesNotMatch(m[3],/<a\b|<button\b|hub-mini-grid|hub-exam-links/);assert.doesNotMatch(m[3],/class="hub-primary-link"/);assert.match(m[3],/class="hub-feature-art"/);}
  assert.doesNotMatch(portals.map(m=>m[3]).join(" "),/hub-feature-icon/);
  assert.match(portals[0][3],/Biology &amp;<br>Life Sciences/);
- assert.match(portals[0][3],/CSIR NET · GATE · IIT JAM · NEET · SET Exams/);
+ assert.match(portals[0][3],/CSIR NET · GATE XL · GATE BT · GATE EY · NEET UG · CUET UG · KCET · SET · KSET/);
  assert.match(portals[1][3],/General<br>Competitive<br>Exams/);
  assert.match(portals[1][3],/SSC · Railways · UPSC · Banking · State PSCs/);
- assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|KSET|UPESSC|FDA|SDA/);
+ assert.doesNotMatch(portals.map(m=>m[3]).join(' '),/KPSC|UPESSC|FDA|SDA|IIT JAM|DBT BET|ICMR JRF/);
  assert.match(html,/id="my-exams"/);
  assert.match(html,/class="container studio-home"/);
  assert.match(html,/class="studio-hero-art"/);
@@ -106,5 +106,5 @@ test('top-level general hub uses a clean heading, five-row previews and six auth
  assert.equal((html.match(/class="general-official-link"/g)||[]).length,6);
  for(const domain of ['ssc.gov.in','cetonline.karnataka.gov.in','kpsc.karnataka.gov.in','www.ibps.in','rrb.indianrailways.gov.in','www.upsc.gov.in'])assert.ok(html.includes('https://'+domain+'/'),domain);
  const p=makePages().find(p=>p.path===generalHubPath+'recruitment/');assert.match(p.content,/class="breadcrumbs breadcrumb-back"/);assert.doesNotMatch(p.content,/BioSins \/ General exam preparation|Choose your recruitment group|Exam dates can change/);
- const output=shell(p);assert.equal((output.match(/class="studio-recruitment-group-artwork"/g)||[]).length,6);
+ const output=shell(p);assert.equal((output.match(/class="studio-recruitment-group-artwork"/g)||[]).length,5);
 });
