@@ -1,4 +1,5 @@
 import {escape,icon} from './ui.mjs';
+import {oneLinerDiagrams} from '../data/csir-one-liner-diagrams.mjs';
 import {unit01OneLiners} from '../data/csir-one-liners-unit01.mjs';
 export const oneLinerRoot='/exams/csir-net/life-sciences/quick-revision/one-liners/';
 export const oneLinerUnits=["Structure and function of biomolecules","Cellular organization","Fundamental processes","Cell communication and cell signaling","Developmental biology","System physiology – plant","System physiology – animal","Inheritance biology","Evolution and diversity of life forms","Ecology and behavioural biology","Bioinformatics and computational biology","Biochemical engineering and industrial biotechnology","Advances in biotechnology","Methods in biology"];
@@ -10,7 +11,8 @@ export function oneLinerOverview(card,grid){
  const planned=oneLinerUnits.flatMap((title,i)=>oneLinerCollections[i+1]?[]:['<li>Unit '+String(i+1).padStart(2,'0')+' · '+escape(title)+'</li>']);
  return grid(ready)+(planned.length?'<details class="directory-notice"><summary>Upcoming units</summary><ol class="one-liner-planned">'+planned.join('')+'</ol></details>':'');
 }
-const renderItems=items=>'<dl class="one-liner-definitions">'+items.map(([term,fact])=>'<div class="one-liner-definition"><dt>'+escape(term)+'</dt><dd>'+escape(fact)+'</dd></div>').join('')+'</dl>';
+const renderDiagram=(term,enabled)=>{const d=enabled&&Object.hasOwn(oneLinerDiagrams,term)?oneLinerDiagrams[term]:null;return d?'<figure class="one-liner-figure">'+d.svg+'<figcaption>'+escape(d.caption)+'</figcaption></figure>':'';};
+const renderItems=(items,illustrated=false)=>'<dl class="one-liner-definitions">'+items.map(([term,fact])=>'<div class="one-liner-definition"><dt>'+escape(term)+'</dt><dd>'+escape(fact)+renderDiagram(term,illustrated)+'</dd></div>').join('')+'</dl>';
 const groupId=(section,group)=>section.slug+'-'+group.slug;
 const topicLink=(id,title,cls='')=>'<a class="one-liner-link '+cls+'" href="#'+escape(id)+'">'+escape(title)+'</a>';
 function renderSidebar(sections){
@@ -24,7 +26,7 @@ function renderSidebar(sections){
  return '<aside class="one-liner-sidebar"><details class="one-liner-menu" open><summary>'+icon('menu')+'<span class="one-liner-menu-label">Topics</span><span class="one-liner-mobile-topic" aria-hidden="true"></span></summary><nav aria-label="Select a revision topic" class="one-liner-nav"><ul class="one-liner-tree">'+tree+'</ul><a class="one-liner-units-link" href="'+oneLinerRoot+'">'+icon('arrow','one-liner-arrow-back')+'All units</a></nav></details></aside>';
 }
 function renderSection(s){
- const inner=s.groups?s.groups.map(g=>'<section class="one-liner-subtopic" id="'+groupId(s,g)+'" data-one-liner-panel><div class="one-liner-topic-heading"><p class="one-liner-context">'+escape(g.topic||s.title)+'</p><h3>'+escape(g.title)+'</h3></div>'+renderItems(g.items)+'</section>').join(''):renderItems(s.items);
+ const inner=s.groups?s.groups.map(g=>'<section class="one-liner-subtopic" id="'+groupId(s,g)+'" data-one-liner-panel><div class="one-liner-topic-heading"><p class="one-liner-context">'+escape(g.topic||s.title)+'</p><h3>'+escape(g.title)+'</h3></div>'+renderItems(g.items,['Atomic Structure','Biological Functional Groups'].includes(g.topic))+'</section>').join(''):renderItems(s.items);
  return '<section class="one-liner-topic" id="'+s.slug+'"'+(s.groups?'':' data-one-liner-panel')+'><h2>'+escape(s.title)+'</h2>'+inner+'</section>';
 }
 export function addOneLinerUnits(add,base,revisionPath){

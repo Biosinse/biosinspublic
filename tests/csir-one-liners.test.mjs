@@ -10,7 +10,7 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
  assert.ok(root.content.includes('Upcoming units'));
  assert.equal(oneLinerCollections[1].length,10);
- assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),733);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),807);
  for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
  assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
  assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
@@ -22,7 +22,7 @@ test('Structured atomic reader preserves unique terms and remaining topic conten
  const sections=oneLinerCollections[1];
  const all=sections.flatMap(s=>s.items);
  assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
- assert.equal(sections[0].items.length,466);
+ assert.equal(sections[0].items.length,540);
  assert.equal(sections[1].items.length,122);
  assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
  assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
@@ -45,7 +45,7 @@ test('One-liner reader has a single sidebar, independent definitions, and no rep
  assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
  assert.ok(!unit.content.includes('one-liner-subindex'));
  assert.ok(!unit.content.includes('Back to section A topics'));
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,733);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,807);
  assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
  assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
  assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
@@ -54,13 +54,13 @@ test('One-liner reader has a single sidebar, independent definitions, and no rep
 
 test('Biological functional groups has an independent linked topic outside Atomic Structure',()=>{
  const a=oneLinerCollections[1][0],g=a.groups.find(g=>g.slug==='functional-groups');
- assert.equal(g.items.length,36);
+ assert.equal(a.groups.filter(g=>g.topic==='Biological Functional Groups').flatMap(g=>g.items).length,110);
  assert.equal(a.groups.slice(0,15).flatMap(g=>g.items).length,285);
- assert.ok(g.items.some(([term,fact])=>term==='Thioester reactivity'&&fact.includes('Acetyl-CoA')));
+ assert.ok(a.groups.filter(g=>g.topic==='Biological Functional Groups').flatMap(g=>g.items).some(([term,fact])=>term==='Thioester reactivity'&&fact.includes('Acetyl-CoA')));
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  assert.ok(unit.content.includes('id="atoms-functional-groups"'));
  assert.ok(unit.content.includes('href="#atoms-functional-groups"'));
- assert.ok(unit.content.includes('<h3>Biological Functional Groups</h3>'));
+ assert.ok(unit.content.includes('<h3>Fundamental Concepts of Functional Groups</h3>'));
  const branch=unit.content.split('<summary>Atomic Structure</summary>')[1].split('</details>')[0];
  assert.ok(!branch.includes('atoms-functional-groups'));
 });
@@ -70,7 +70,7 @@ test('Isomerism and Stereochemistry preserves prior groups and has its own reade
  const a=oneLinerCollections[1][0],g=a.groups.find(g=>g.slug==='stereochemistry');
  assert.equal(g.items.length,57);
  assert.equal(a.groups.slice(0,15).flatMap(g=>g.items).length,285);
- assert.equal(a.groups.find(g=>g.slug==='functional-groups').items.length,36);
+ assert.equal(a.groups.filter(g=>g.topic==='Biological Functional Groups').flatMap(g=>g.items).length,110);
  assert.ok(g.items.some(([term,fact])=>term==='Cysteine stereochemistry'&&fact.includes('R absolute configuration')));
  assert.ok(g.items.some(([term])=>term==='Enantiotopic groups'));
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
@@ -102,4 +102,31 @@ test('Molecular structure supplements newer chemical bonds without duplicate ter
  assert.equal(a.groups.find(g=>g.slug==='other-chemistry').items.length,40);
  const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
  for(const g of groups){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
+});
+
+
+test('A1 and A2 have compact inline diagrams and ten ordered functional-group panels',()=>{
+ const a=oneLinerCollections[1][0],fg=a.groups.filter(g=>g.topic==='Biological Functional Groups');
+ assert.deepEqual(fg.map(g=>g.items.length),[7,8,10,11,11,14,13,11,12,13]);
+ assert.equal(fg.flatMap(g=>g.items).length,110);
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ assert.equal((unit.content.match(/class="one-liner-figure"/g)||[]).length,98);
+ assert.equal((unit.content.match(/class="one-liner-svg"/g)||[]).length,98);
+ for(const g of fg){assert.ok(unit.content.includes('id="atoms-'+g.slug+'"'));assert.ok(unit.content.includes('href="#atoms-'+g.slug+'"'));}
+ assert.ok(unit.content.includes('aria-label="General carboxylic acid"'));
+ assert.ok(unit.content.includes('aria-label="Schematic atom: nucleus and surrounding electron probability cloud"'));
+});
+
+test('Every illustration is attached to one A1/A2 definition and contains accessible local SVG markup',async()=>{
+ const {oneLinerDiagrams}=await import('../data/csir-one-liner-diagrams.mjs');
+ const a=oneLinerCollections[1][0],all=a.groups.filter(g=>['Atomic Structure','Biological Functional Groups'].includes(g.topic)).flatMap(g=>g.items);
+ assert.equal(Object.keys(oneLinerDiagrams).length,98);
+ for(const [term,d] of Object.entries(oneLinerDiagrams)){
+  assert.equal(all.filter(([t])=>t===term).length,1,term);
+  assert.ok(d.caption&&d.svg.includes('role="img"')&&d.svg.includes('<title>'),term);
+  assert.ok(!/<(?:script|image|foreignObject)\\b|\\bon\\w+=/i.test(d.svg),term);
+ }
+ assert.match(oneLinerDiagrams['Carboxylate resonance'].svg,/↔/);
+ assert.match(oneLinerDiagrams['Enolate ion'].svg,/↔/);
+ assert.match(oneLinerDiagrams['Meselson–Stahl experiment'].svg,/Hybrid/);
 });
