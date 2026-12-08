@@ -1,0 +1,66 @@
+name: Verify Unit 09 Chapter 7 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter07-transfer']
+    paths: ['.github/workflows/unit09-chapter07-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter07-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter07-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter07
+          mkdir -p "$dest"
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://www.fws.gov/sites/default/files/images/2003-07/1706.jpg' -o "$dest/crossbill-fws-b.jpg"
+          printf '%s  %s\n' 'bc115062f760aecac975308a5385d957776b8104b87092c96e14130477fb8dfd' "$dest/crossbill-fws-b.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/Day1_LodgepoleConeClosed_RKlinger.JPG' -o "$dest/lodgepole-usgs.jpg"
+          printf '%s  %s\n' 'd8718a6d944f6e768fde6ff1d68481e204087d6933050b8b90c9e3cab180420b' "$dest/lodgepole-usgs.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/0/04/Tegeticula_yuccasella_140102004.jpg' -o "$dest/yucca-moth-wiegersma.jpg"
+          printf '%s  %s\n' '15f54d1f721f2f1041aded796664893cd1a9e5cb2e344a0f43508a965ca7033d' "$dest/yucca-moth-wiegersma.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root=Path('assets/study/unit09/chapter07')
+          for name,w,h in [["crossbill-fws-b",3416,2558],["lodgepole-usgs",3456,2592],["yucca-moth-wiegersma",2048,1365]]:
+              with Image.open(root/(name+'.jpg')) as image:
+                  assert image.size == (w,h) and image.format == 'JPEG'
+                  image.verify()
+              for width in (800,1440):
+                  if width >= w:
+                      continue
+                  with Image.open(root/(name+'.jpg')) as image:
+                      image.thumbnail((width,h), Image.Resampling.LANCZOS)
+                      image.save(root/f'{name}-{width}.webp','WEBP',quality=89,method=6)
+          PY
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter07/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter07-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter07-media
+          path: unit09-chapter07-media.json
+          if-no-files-found: error
