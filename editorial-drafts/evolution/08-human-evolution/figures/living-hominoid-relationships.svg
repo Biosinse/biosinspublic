@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="530" viewBox="0 0 1040 530" role="img" aria-labelledby="title desc">
+<title id="title">Relationships among living apes</title>
+<desc id="desc">A cladogram, not a time scale. Humans share their most recent common ancestor with chimpanzees and bonobos. Gorilla, orangutan and gibbon lineages branch in that order as one traces ancestry further back. All tips terminate at the present.</desc>
+<rect x="0" y="0" width="1040" height="530" rx="28" fill="#f2f6f3"/>
+<g fill="#385951" opacity=".10" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle"><text x="105" y="125" transform="rotate(-22 105 125)">BioSins.com</text>
+<text x="305" y="125" transform="rotate(-22 305 125)">BioSins.com</text>
+<text x="497" y="125" transform="rotate(-22 497 125)">BioSins.com</text>
+<text x="701" y="125" transform="rotate(-22 701 125)">BioSins.com</text>
+<text x="883" y="125" transform="rotate(-22 883 125)">BioSins.com</text>
+<text x="84" y="272" transform="rotate(-22 84 272)">BioSins.com</text>
+<text x="275" y="272" transform="rotate(-22 275 272)">BioSins.com</text>
+<text x="469" y="272" transform="rotate(-22 469 272)">BioSins.com</text>
+<text x="673" y="272" transform="rotate(-22 673 272)">BioSins.com</text>
+<text x="840" y="272" transform="rotate(-22 840 272)">BioSins.com</text>
+<text x="108" y="437" transform="rotate(-22 108 437)">BioSins.com</text>
+<text x="305" y="437" transform="rotate(-22 305 437)">BioSins.com</text>
+<text x="506" y="437" transform="rotate(-22 506 437)">BioSins.com</text>
+<text x="685" y="437" transform="rotate(-22 685 437)">BioSins.com</text>
+<text x="878" y="437" transform="rotate(-22 878 437)">BioSins.com</text></g>
+<g font-family="system-ui,sans-serif" fill="#183a33">
+ <text x="55" y="59" font-size="29" font-weight="700">Relationships among living apes</text>
+ <text x="56" y="89" font-size="16" fill="#385951">The branching order shows kinship. Horizontal distance does not show time.</text>
+ <g fill="none" stroke="#315e55" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 268H158 M158 143V370 M158 143H731 M158 370H307 M307 207V410 M307 207H731 M307 410H440 M440 271V449 M440 271H731 M440 449H580 M580 335V468 M580 335H731 M580 468H645 M645 401V468 M645 401H731 M645 468H731"/>
+ </g>
+ <g fill="#295a4e">
+  <circle cx="158" cy="268" r="5"/><circle cx="307" cy="370" r="5"/><circle cx="440" cy="410" r="5"/><circle cx="580" cy="449" r="5"/><circle cx="645" cy="468" r="5"/>
+  <circle cx="731" cy="143" r="5"/><circle cx="731" cy="207" r="5"/><circle cx="731" cy="271" r="5"/><circle cx="731" cy="335" r="5"/><circle cx="731" cy="401" r="5"/><circle cx="731" cy="468" r="5"/>
+ </g>
+ <g font-size="23" font-weight="650">
+  <text x="757" y="150">Gibbons</text><text x="757" y="214">Orangutans</text><text x="757" y="278">Gorillas</text>
+  <text x="757" y="342">Humans</text><text x="757" y="408">Common chimpanzees</text><text x="757" y="475">Bonobos</text>
+ </g>
+ <text x="56" y="242" font-size="15" fill="#385951">Shared ancestry</text>
+ <text x="555" y="511" font-size="15" fill="#385951">Each tip represents a lineage living today.</text>
+ <circle cx="580" cy="449" r="7" fill="#9a512b" stroke="#f2f6f3" stroke-width="2"/>
+ <circle cx="65" cy="506" r="6" fill="#9a512b"/>
+ <text x="81" y="511" font-size="15" fill="#6e493b">Common ancestor of humans and the genus Pan</text>
+</g></svg>
