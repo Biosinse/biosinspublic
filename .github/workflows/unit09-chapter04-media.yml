@@ -1,0 +1,61 @@
+name: Verify Unit 09 Chapter 4 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter04-transfer']
+    paths: ['.github/workflows/unit09-chapter04-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter04-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter04-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original photographs
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter04
+          mkdir -p "$dest"
+          curl -fLsS --retry 1 --max-time 70 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/9/93/Carrion_Crow_Corvus_corone%2C_Amsterdam_4690.jpg' -o "$dest/carrion-crow.jpg"
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/9/94/Hooded_Crow_-_Corvus_cornix.jpg' -o "$dest/hooded-crow.jpg"
+          printf '%s  %s\n' 'd6f71ecb482f4a00488c77235eaef4d21b4c52a1ce07036072ca9f9a8be64210' "$dest/carrion-crow.jpg" '4e73579b3dfde727b16cf240971fd955a2e3540f1f7dc73414c9fb66e074768e' "$dest/hooded-crow.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root=Path('assets/study/unit09/chapter04')
+          for name,dims in [('carrion-crow',(5563,3546)),('hooded-crow',(2036,1942))]:
+              with Image.open(root/(name+'.jpg')) as image:
+                  assert image.size == dims and image.format == 'JPEG'
+                  image.verify()
+              for width in (800,1440):
+                  with Image.open(root/(name+'.jpg')) as image:
+                      image.thumbnail((width,dims[1]), Image.Resampling.LANCZOS)
+                      image.save(root/f'{name}-{width}.webp','WEBP',quality=89,method=6)
+          PY
+      - name: Transfer to BioSins media and verify exact public bytes
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for f in assets/study/unit09/chapter04/*; do paths+=(--path "$f"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter04-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter04-media
+          path: unit09-chapter04-media.json
+          if-no-files-found: error
