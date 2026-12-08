@@ -1,0 +1,48 @@
+"""A1 only: use built pages; check image decode and responsive, uncropped layout."""
+from pathlib import Path
+from urllib.parse import urlsplit
+import mimetypes
+from playwright.sync_api import sync_playwright, expect
+DIST = Path(__file__).resolve().parents[1] / "dist"
+ROOT = "/exams/csir-net/life-sciences/unit-09/study/"
+ORIGIN = "https://a1-preview.test"
+def serve(route):
+    url=urlsplit(route.request.url)
+    if url.netloc in {"upload.wikimedia.org","thumb.wikimedia.org","media.biosins.com"}:
+        return route.continue_()
+    if url.netloc!=urlsplit(ORIGIN).netloc:
+        return route.abort()
+    f=(DIST/url.path.lstrip("/")).resolve()
+    if f.is_dir(): f=f/"index.html"
+    if DIST not in f.parents or not f.is_file(): return route.fulfill(status=404,body="Missing fixture")
+    return route.fulfill(path=f,content_type=mimetypes.guess_type(f)[0] or "application/octet-stream")
+with sync_playwright() as p:
+    browser=p.chromium.launch(args=["--no-sandbox"])
+    for width in (390,1440):
+        for theme in ("light","dark"):
+            ctx=browser.new_context(viewport={"width":width,"height":900},color_scheme=theme)
+            ctx.route("**/*",serve)
+            page=ctx.new_page()
+            errors=[]
+            page.on("pageerror",lambda e:errors.append(str(e)))
+            page.goto(ORIGIN+ROOT)
+            page.locator('a[href="'+ROOT+'a1/"]').click()
+            expect(page).to_have_url(ORIGIN+ROOT+"a1/")
+            toggle=page.locator(".theme-floater [data-theme-choice="+theme+"]")
+            if toggle.count(): toggle.click()
+            expect(page.locator(".u09a1-reader section[id^='a1-']")).to_have_count(10)
+            expect(page.locator(".u09a1-figure")).to_have_count(12)
+            for img in page.locator(".u09a1-figure img").all():
+                img.scroll_into_view_if_needed()
+                img.evaluate("i=>i.decode()")
+                assert img.evaluate("i=>i.naturalWidth>0 && getComputedStyle(i).objectFit==='contain' && Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<0.03"), img.get_attribute("src")
+            for fig in page.locator(".u09a1-figure:has(>svg)").all():
+                assert fig.locator(":scope > svg text[opacity='.10']").count()==15
+                fig.locator("summary").click()
+                expect(fig.locator(".u09a1-zoom")).to_be_visible()
+                fig.locator("summary").click()
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            assert not errors,errors
+            ctx.close()
+            print("A1 browser passed:",width,theme,flush=True)
+    browser.close()
