@@ -118,5 +118,5 @@ export function officialResources(){
 }
 export function generalExamHub(){
  const studyCard='<a class="hub-item" href="'+generalStudyRoot+'">'+icon('book')+'<h3>General Studies</h3><p>General Awareness, Reasoning, Quantitative Aptitude, English, Languages, Science, Computer Knowledge and more.</p></a>';
- return `<div class="container hub-page"><header class="hub-intro"><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}${generalDashboardPreview()}${officialResources()}</div>`;
+ return `<div class="container hub-page"><header class="hub-intro"><h1>General Competitive Examinations</h1></header>${generalCatalogueSection(studyCard)}</div>`;
 }

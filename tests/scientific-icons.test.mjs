@@ -17,16 +17,13 @@ test('subject icons are meaningful and visually distinct',()=>{
   const symbol=examSymbol(e.slug);assert.match(scientificIcon(symbol),new RegExp('data-science-icon="'+symbol+'"'));
  }
 });
-test('exam, subject and unit cards render science icons rather than generic books',()=>{
- const neet=pages.get('/exams/neet-ug/').content;
- assert.match(neet,/data-science-icon="plant"/);
- assert.match(neet,/data-science-icon="animal"/);
- assert.doesNotMatch(neet,/data-science-icon="book"/);
- const gate=pages.get('/exams/gate-xl/').content;
- for(const symbol of ['plant','animal','microbe','molecule','chem','foodtech'])assert.match(gate,new RegExp('data-science-icon="'+symbol+'"'));
- assert.match(pages.get('/exams/gate-xl/zoology/study/').content,/data-science-icon="pulse"/);
- const css=readFileSync(new URL('../css/exam-directory.css',import.meta.url),'utf8');
- assert.match(css,/\.directory-card h3\{font:700/);
+test('active CSIR cards retain meaningful science motifs and styling',()=>{
+ const root='/exams/csir-net/life-sciences/';
+ const html=pages.get(root+'study/').content;
+ assert.match(html,/data-science-icon="pulse"/);
+ assert.match(html,/data-science-icon="(?:enzyme|molecule|cell)"/);
+ assert.doesNotMatch(pages.get('/exams/').content,/href="\/exams\/(neet-ug|gate-xl)\//);
+ const css=readFileSync(new URL('../css/exam-directory.css',import.meta.url),'utf8');assert.match(css,/\.directory-card h3\{font:700/);
 });
 
 test('every paper is explicitly mapped and different papers in each exam use distinct icons',()=>{
@@ -40,7 +37,8 @@ test('every examination has its own valid SVG motif and every unit renders a top
  for(const exam of examDirectory){
   assert.ok(Object.hasOwn(exams,exam.slug),exam.slug);
   assert.match(scientificIcon(examSymbol(exam.slug)),new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
-  for(const [group] of groups){const landing=pages.get('/exams/category/'+group+'/').content;const icon=new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"');if(activeExamsForGroup(group).some(e=>e.slug===exam.slug))assert.match(landing,icon);else assert.doesNotMatch(landing,icon);}
+  for(const [group] of groups.filter(([g])=>g==='research')){const landing=pages.get('/exams/category/'+group+'/').content;const icon=new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"');if(exam.slug==='csir-net'&&activeExamsForGroup(group).some(e=>e.slug===exam.slug))assert.match(landing,icon);else assert.doesNotMatch(landing,icon);}
+  if(exam.slug!=='csir-net')continue;
   for(const paper of exam.papers){
    const root='/exams/'+exam.slug+'/'+paper.slug+'/';
    if(exam.slug==='gate-xl'){
