@@ -48,7 +48,7 @@ const categoryIcon=(slug,instance=slug)=>{
  return '<span class="ge-category-medallion" data-emblem="'+escape(slug)+'" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="url(#'+id+')" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ba"/><stop offset=".45" stop-color="#eac477"/><stop offset="1" stop-color="#b78a40"/></linearGradient></defs>'+categoryGlyphs[slug]+'</svg></span>';
 };
 export const purposeCategories=[
- {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'SSC, state recruitment, banking and insurance, railways, UPSC Prelims and other central recruitment.'},
+ {slug:'recruitment',emblem:'central',title:'Recruitment Examinations',description:'SSC, state recruitment, banking and insurance, railways, and UPSC Prelims.'},
  {slug:'entrance',emblem:'entrance',title:'Entrance Examinations',description:'JEE, CLAT, XAT, CMAT, NIFT and CUET PG.'},
  {slug:'eligibility',emblem:'professional',title:'Eligibility & Professional Examinations',description:'CTET, CA Foundation & Intermediate, and GATE engineering.'}
 ];
@@ -283,7 +283,7 @@ export const focusExams=[
     "Official schedule"
   ]
 ].map(([category,route,title,start,end,dates,source,status,study])=>({category,route,title,start,end,dates,source,status,study}));
-const activeExams=focusExams.filter(e=>e.end>=focusWindow.from&&e.start<=focusWindow.through);
+const activeExams=focusExams.filter(e=>e.route!=='central/government-organisations'&&e.end>=focusWindow.from&&e.start<=focusWindow.through);
 const focusNotice='<p class="ge-schedule-footnote">Exam dates can change. Use the source icon to verify the published or reported dates.</p>';
 const examRows=items=>'<div class="ge-focus-grid">'+items.map(e=>'<article class="directory-card ge-focus-card"><a class="ge-focus-main" href="'+(e.study?path(...e.study.split('/')):path('subjects'))+'"><span class="eyebrow">'+escape(e.status)+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.dates)+'</p></a><a class="ge-schedule-source" href="'+escape(e.source)+'" title="Examination date source" aria-label="Examination date source for '+escape(e.title)+'">'+icon('globe')+'</a></article>').join('')+'</div>';
 const focusView=items=>focusNotice+examRows(items);
@@ -293,8 +293,7 @@ export const recruitmentGroups=[
  {slug:'state',emblem:'state',title:'State Recruitment',description:'State PSC, Group B/C, FDA, SDA, VAO and other state-level examinations.',matches:e=>e.route==='state/karnataka'},
  {slug:'central/banking',emblem:'banking',title:'Banking & Insurance',description:'IBPS, SBI, RBI, NABARD and public-sector insurance recruitment.',matches:e=>e.route==='central/banking'||e.route==='central/insurance'},
  {slug:'central/railways',emblem:'railways',title:'Railways',description:'Railway Recruitment Board and RPF examinations.',matches:e=>e.route==='central/railways'},
- {slug:'central/upsc',emblem:'central',title:'UPSC — Prelims',description:'Civil Services Preliminary Examination: General Studies and CSAT only.',matches:e=>/^UPSC Civil Services /.test(e.title)},
- {slug:'central/government-organisations',emblem:'professional',title:'Other Central Recruitment',description:'Selected EPFO, ESIC, FCI, Intelligence Bureau and ISRO administrative recruitment.',matches:e=>e.route==='central/government-organisations'}
+ {slug:'central/upsc',emblem:'central',title:'UPSC — Prelims',description:'Civil Services Preliminary Examination: General Studies and CSAT only.',matches:e=>/^UPSC Civil Services /.test(e.title)}
 ];
 const recruitmentExams=activeExams.filter(e=>e.category==='recruitment');
 const recruitmentGroupExams=g=>recruitmentExams.filter(g.matches);
