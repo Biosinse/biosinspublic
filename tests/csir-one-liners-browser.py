@@ -14,7 +14,9 @@ ROOT="/exams/csir-net/life-sciences/quick-revision/one-liners/"
 UNIT=ROOT+"unit-01/"
 PHOTO_MANIFEST=Path(__file__).resolve().parents[1]/"data/csir-one-liners-unit09-photos.mjs"
 PHOTOS={p["src"]:p for p in json.loads(PHOTO_MANIFEST.read_text().split("export const a1Photos=",1)[1].strip().removesuffix(";")).values()}
-assert len(PHOTOS)==6
+A2_MANIFEST=PHOTO_MANIFEST.with_name("csir-one-liners-unit09-a2-photos.mjs")
+PHOTOS.update({p["src"]:p for p in json.loads(A2_MANIFEST.read_text().split("export const a2Photos=",1)[1].strip().removesuffix(";")).values()})
+assert len(PHOTOS)==12
 @lru_cache(maxsize=6)
 def verified_photo(url):
     entry=PHOTOS[url]
@@ -186,17 +188,17 @@ with sync_playwright() as p:
         expect(page.locator(".one-liner-print-message")).to_be_visible()
         page.emulate_media(media="screen")
         expect(page.locator("#enzymes")).to_be_visible()
-        # Unit 09 uses the identical reader and serves the approved A1 only.
+        # Unit 09 uses the identical reader and serves approved A1 and A2.
         page.goto(ORIGIN+ROOT+"unit-09/")
         expect(page.locator(".one-liner-sidebar")).to_have_count(1)
-        expect(page.locator(".one-liner-definition")).to_have_count(78)
-        expect(page.locator(".one-liner-photo")).to_have_count(6)
-        expect(page.locator(".one-liner-photo-credit")).to_have_count(6)
+        expect(page.locator(".one-liner-definition")).to_have_count(130)
+        expect(page.locator(".one-liner-photo")).to_have_count(12)
+        expect(page.locator(".one-liner-photo-credit")).to_have_count(12)
         # Public R2 bytes are fetched and checksum-verified before browser decoding.
         for photo in page.locator(".one-liner-photo img").all():
             expect(photo).to_have_attribute("referrerpolicy","no-referrer")
             expect(photo).to_have_attribute("loading","lazy")
-        expect(page.locator(".one-liner-figure")).to_have_count(10)
+        expect(page.locator(".one-liner-figure")).to_have_count(15)
         expect(page.locator("#evolution-a1-early-earth")).to_be_visible()
         expect(page.locator("#evolution-a1-luca")).to_be_hidden()
         expect(page.locator('[data-figure="timeline"] svg')).to_be_visible()
@@ -212,7 +214,11 @@ with sync_playwright() as p:
         expect(page.locator("#evolution-a1-miller-urey")).to_be_visible()
         page.goto(ORIGIN+ROOT+"unit-09/#evolution-a1-luca")
         expect(page.locator("#evolution-a1-luca")).to_be_visible()
-        expect(page.locator("[data-one-liner-next]")).to_be_hidden()
+        expect(page.locator("[data-one-liner-next]")).to_be_visible()
+        page.locator("[data-one-liner-next]").click()
+        expect(page.locator("#evolution-a2-cellular-divergence")).to_be_visible()
+        page.locator("[data-one-liner-prev]").click()
+        expect(page.locator("#evolution-a1-luca")).to_be_visible()
         expect(page.locator('[data-figure="luca"] svg')).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         page.locator(".theme-floater [data-theme-choice=light]").click()
@@ -241,8 +247,56 @@ with sync_playwright() as p:
                     expect(credit.locator("a").last).to_have_attribute("href",entry["licenseUrl"])
                     count+=1
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
-            assert count==6,(theme,width,count)
+            assert count==12,(theme,width,count)
             print(f"All {count} original R2 photos decoded with credits at {width} × {height} ({theme})")
+        # A2 original diagrams: check navigation, dimensions, labels, watermark and viewport in both themes.
+        panels=page.locator('[data-figure^="a2-"]').evaluate_all("(figs)=>[...new Set(figs.map(f=>f.closest('[data-one-liner-panel]').id))]")
+        for theme in ("light","dark"):
+            page.locator(f".theme-floater [data-theme-choice={theme}]").click()
+            count=0
+            for panel_id in panels:
+                page.goto(ORIGIN+ROOT+"unit-09/#"+panel_id)
+                for svg in page.locator("#"+panel_id+' [data-figure^="a2-"] svg').all():
+                    svg.scroll_into_view_if_needed()
+                    expect(svg).to_be_visible()
+                    assert svg.locator("g[opacity='.10'] text").count()==15
+                    assert svg.locator("title").count()==1
+                    assert svg.evaluate("(s)=>{const b=s.getBoundingClientRect();return b.width>0&&b.height>0&&b.left>=0&&b.right<=innerWidth+1}")
+                    issues=svg.evaluate("""s=>{
+                        const v=s.viewBox.baseVal, scale=s.getBoundingClientRect().width/v.width;
+                        const issues=[], boxes=[];
+                        const bounds=(b)=>b.x>=-1&&b.y>=-1&&b.x+b.width<=v.width+1&&b.y+b.height<=v.height+1;
+                        for(const t of s.querySelectorAll('text')){
+                            const b=t.getBBox();
+                            if(!bounds(b))issues.push('clipped text: '+t.textContent);
+                            if(t.closest('g[opacity]'))continue;
+                            if(parseFloat(getComputedStyle(t).fontSize)*scale<10.5)issues.push('small label: '+t.textContent);
+                            boxes.push({x:b.x,y:b.y,w:b.width,h:b.height,label:t.textContent});
+                        }
+                        for(let i=0;i<boxes.length;i++)for(let j=i+1;j<boxes.length;j++){
+                            const a=boxes[i],b=boxes[j];
+                            const w=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),h=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);
+                            if(w>1&&h>1)issues.push('overlap: '+a.label+' / '+b.label);
+                        }
+                        for(const el of s.querySelectorAll('path,line,rect,circle,ellipse')){
+                            if(!bounds(el.getBBox()))issues.push('clipped geometry: '+el.tagName);
+                        }
+                        // Fixed pale background and dark label ink are identical in both themes.
+                        const rgb=s=>s.match(/[0-9.]+/g).slice(0,3).map(Number);
+                        const lum=c=>c.map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
+                        const bg=lum(rgb(getComputedStyle(s.querySelector('rect')).fill));
+                        for(const t of s.querySelectorAll('text:not(g[opacity] text)')){
+                            const fg=lum(rgb(getComputedStyle(t).fill));
+                            if((Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05)<4.5)issues.push('low contrast: '+t.textContent);
+                        }
+                        return issues;
+                    }""")
+                    assert not issues,(theme,width,panel_id,svg.locator("title").text_content(),issues)
+                    count+=1
+            assert count==5,(theme,width,count)
+            print(f"All {count} A2 SVGs passed label-overlap, minimum-size, geometry and canvas-contrast checks in {theme} at {width} × {height}")
+        page.goto(ORIGIN+ROOT+"unit-09/#evolution-a2-oxygenation")
+        expect(page.locator("[data-one-liner-next]")).to_be_hidden()
         assert not errors,errors
         context.close()
         print(f"One-liner sidebar passed at {width} × {height}")
