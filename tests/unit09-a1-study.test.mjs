@@ -32,5 +32,5 @@ test('Unit 09 Study links to exactly one A1 reader and retains Unit 09 quick rev
  assert.ok(matches[0].styles.includes('/css/unit09-a1-study.css'));
  assert.ok(pages.find(p=>p.path===root+'study/').content.includes(route));
  assert.ok(pages.some(p=>p.path===root+'quick-revision/'));
- assert.ok(!pages.some(p=>p.path===root+'study/a2/'));
+ assert.doesNotMatch(matches[0].content,/id="a2-/);
 });

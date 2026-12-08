@@ -1,0 +1,116 @@
+name: Unit 09 A2 draft checks
+on:
+  push:
+    branches: ['study/unit09-a2-cellular-evolution']
+    paths: ['.github/workflows/unit09-a2-draft.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-a2-draft
+  cancel-in-progress: false
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-package-lock --no-audit --no-fund
+      - run: node --test tests/unit09-a1-study.test.mjs tests/unit09-a2-study.test.mjs
+      - run: npm run build
+  media:
+    if: github.ref == 'refs/heads/study/unit09-a2-cellular-evolution'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow 'boto3>=1.36,<2'
+      - name: Download licensed originals, validate dimensions and preserve original bytes
+        run: |
+          python - <<'PY'
+          import hashlib, pathlib, time
+          from email.utils import parsedate_to_datetime
+          from datetime import datetime, timezone
+          from urllib.parse import quote
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+          from PIL import Image, ImageOps, ImageChops, ImageStat
+          files=[
+              ('cyanobacteria.jpg','CSIRO_ScienceImage_6737_Anabaena_chain.jpg',(1841,1191),'01e0e3061856d62e52750d175c2f8af46a942b3d'),
+              ('banded-iron.jpg','Banded_iron_formation_(BIF)_(Lower_Middleback_Iron-Formation,_Paleoproterozoic,_1.81_or_1.859-1.945_Ga;_hillslope_3_km_west_of_Iron_Duke_Mine,_South_Middleback_Range,_Eyre_Peninsula,_South_Australia)_1_(15056339991).jpg',(1730,1000),None),
+              ('mitochondrion-tem.jpg','Mitochondria_-_TEM.jpg',(640,480),None),
+              ('chloroplasts.jpg','Lime_chloroplasts.jpg',(2570,2616),None),
+          ]
+          folder=pathlib.Path('assets/study/unit09/a2')
+          folder.mkdir(parents=True,exist_ok=True)
+          for dest,name,dims,sha1 in files:
+              h=hashlib.md5(name.encode()).hexdigest()
+              url='https://upload.wikimedia.org/wikipedia/commons/'+h[0]+'/'+h[:2]+'/'+quote(name)
+              for attempt in range(5):
+                  try:
+                      with urlopen(Request(url,headers={'User-Agent':'BioSins scientific education image audit (biosins.com)'}),timeout=60) as response:
+                          raw=response.read(20_000_001)
+                      break
+                  except (HTTPError,URLError) as error:
+                      if attempt==4 or isinstance(error,HTTPError) and error.code not in (429,500,502,503,504): raise
+                      retry=error.headers.get('Retry-After','') if isinstance(error,HTTPError) else ''
+                      delay=60*2**attempt
+                      if retry.isdigit(): delay=max(delay,int(retry))
+                      elif retry:
+                          try: delay=max(delay,(parsedate_to_datetime(retry)-datetime.now(timezone.utc)).total_seconds())
+                          except (ValueError,TypeError): pass
+                      if delay>600: raise
+                      print('Source throttled; respecting retry interval:',round(delay),flush=True)
+                      time.sleep(delay)
+              assert len(raw)<20_000_001
+              if sha1: assert hashlib.sha1(raw).hexdigest()==sha1
+              target=folder/dest
+              target.write_bytes(raw)
+              with Image.open(target) as im:
+                  assert im.size==dims,(name,im.size,dims)
+                  im.verify()
+              print(dest,len(raw),hashlib.sha256(raw).hexdigest(),flush=True)
+              # Only large photos get separate uncropped display renditions.
+              if len(raw)>500_000:
+                  with Image.open(target) as im:
+                      im=ImageOps.exif_transpose(im)
+                      profile=im.info.get('icc_profile')
+                      im=im.convert('RGB')
+                      for width in (768,1440):
+                          variant=im.copy()
+                          variant.thumbnail((width,round(im.height*width/im.width)),Image.Resampling.LANCZOS)
+                          assert abs(variant.width/variant.height-im.width/im.height)<.005
+                          out=folder/(target.stem+'-'+str(width)+'.webp')
+                          options={'quality':95,'method':6}
+                          if profile: options['icc_profile']=profile
+                          variant.save(out,'WEBP',**options)
+                          with Image.open(out) as encoded:
+                              assert encoded.size==variant.size
+                              error=sum(ImageStat.Stat(ImageChops.difference(variant,encoded.convert('RGB'))).mean)/3
+                              assert error<3.0,(dest,width,error)
+                          if out.stat().st_size>=len(raw):
+                              out.unlink()
+                              continue
+                          print(out.name,out.stat().st_size,variant.size,round(error,3),flush=True)
+              time.sleep(5)
+          PY
+      - name: Verify and upload immutable R2 media
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          python scripts/r2-migrate.py --workers 4 --manifest a2-r2-verified.json $(printf -- '--path %s ' assets/study/unit09/a2/*)
+          cat a2-r2-verified.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: a2-r2-verified
+          path: a2-r2-verified.json
+          if-no-files-found: error
