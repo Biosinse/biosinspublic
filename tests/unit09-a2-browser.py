@@ -31,9 +31,17 @@ with sync_playwright() as p:
             page.locator('a[href="'+ROOT+'a2/"]').click()
             expect(page).to_have_url(ORIGIN+ROOT+"a2/")
             toggle=page.locator(".theme-floater [data-theme-choice="+theme+"]")
-            if toggle.count(): toggle.click()
+            expect(toggle).to_be_visible()
+            toggle.click()
+            expect(toggle).to_have_attribute("aria-pressed","true")
+            value=page.evaluate("""()=>{const s=getComputedStyle(document.body).backgroundColor;const rgb=s.match(/\\d+/g);return rgb?rgb.slice(0,3).map(Number).reduce((a,b)=>a+b,0)/3:-1}""")
+            assert (value>150 if theme=="light" else 0<=value<100),(theme,value)
             expect(page.locator(".u09a1-reader section[id^='a2-']")).to_have_count(10)
-            expect(page.locator(".u09a1-figure")).to_have_count(10)
+            expect(page.locator(".u09a1-figure")).to_have_count(20)
+            expect(page.locator(".u09a1-figure:has(>svg)")).to_have_count(16)
+            for section in page.locator(".u09a1-reader section[id^='a2-']").all():
+                assert section.locator(".u09a1-figure").count()>0
+            assert page.locator("#a2-2 ol").evaluate("e=>getComputedStyle(e).listStyleType")=="decimal"
             expect(page.locator(".u09a1-figure img")).to_have_count(4)
             for img in page.locator(".u09a1-figure img").all():
                 img.scroll_into_view_if_needed()
