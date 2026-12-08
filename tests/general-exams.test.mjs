@@ -117,7 +117,7 @@ test('recruitment opens five prioritised group cards and preserves archived date
  assert.doesNotMatch(recruitment.content,/class="directory-card ge-focus-card"/);
  assert.deepEqual(recruitmentGroups.map(g=>g.title),['SSC','State Recruitment','Banking & Insurance','Railways','UPSC — Prelims']);
  const entries=focusExams.filter(e=>e.category==='recruitment'&&e.route!=='central/government-organisations');
- assert.ok(focusExams.some(e=>e.route==='central/government-organisations'),'archive records retained');
+ assert.deepEqual(recruitmentSubgroups['central/government-organisations'].map(s=>s[0]),['epfo','esic','fci','ib','isro-admin'],'archived recruiting-body definitions retained');
  assert.doesNotMatch(recruitment.content,/Other Central Recruitment|href="[^" ]*central\/government-organisations\//);
  for(const e of entries)assert.ok(recruitmentGroups.filter(g=>g.matches(e)).length<=1,e.title);
  for(const g of recruitmentGroups){
