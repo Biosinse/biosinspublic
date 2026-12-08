@@ -1,0 +1,62 @@
+name: Verify live Unit 09 A1
+on:
+  push:
+    branches: ['verify/unit09-a1-production']
+    paths: ['.github/workflows/verify-unit09-a1-live.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install chromium
+      - name: Verify live page in desktop and mobile browsers
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright, expect
+          from pathlib import Path
+          root = 'https://www.biosins.com/exams/csir-net/life-sciences/unit-09/study/'
+          Path('live-a1-previews').mkdir(exist_ok=True)
+          with sync_playwright() as p:
+              browser=p.chromium.launch(args=['--no-sandbox'])
+              for width in (390,1440):
+                  for theme in ('light','dark'):
+                      ctx=browser.new_context(viewport={'width':width,'height':900},color_scheme=theme)
+                      page=ctx.new_page()
+                      response=page.goto(root,wait_until='domcontentloaded',timeout=45000)
+                      assert response.status==200,(response.status,page.url)
+                      page.locator('a[href$="/unit-09/study/a1/"]').click(timeout=15000)
+                      expect(page).to_have_url(__import__('re').compile(r'/unit-09/study/a1/$'))
+                      toggle=page.locator('.theme-floater [data-theme-choice='+theme+']')
+                      if toggle.count(): toggle.click()
+                      expect(page.locator(".u09a1-reader section[id^='a1-']")).to_have_count(10)
+                      expect(page.locator('.u09a1-figure')).to_have_count(12)
+                      for img in page.locator('.u09a1-figure img').all():
+                          img.scroll_into_view_if_needed()
+                          img.evaluate('i=>i.decode()')
+                          assert img.evaluate("i=>i.currentSrc.startsWith('https://media.biosins.com/') && i.naturalWidth>0 && getComputedStyle(i).objectFit==='contain' && Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<0.03"),img.get_attribute('src')
+                      variants=page.locator('.u09a1-figure img[srcset]')
+                      expect(variants).to_have_count(3)
+                      for img in variants.all():
+                          assert img.evaluate("i=>i.currentSrc.endsWith('.webp') && i.closest('a').href.endsWith('.jpg') && i.srcset.includes('768w') && i.srcset.includes('1440w')")
+                      for fig in page.locator('.u09a1-figure:has(>svg)').all():
+                          assert fig.locator(":scope > svg text[opacity='.10']").count()==15
+                      if width==390:
+                          assert page.locator('.u09a1-table').evaluate_all('xs=>xs.every(e=>e.scrollWidth<=e.clientWidth+1)')
+                      assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                      page.evaluate('window.scrollTo(0,0)')
+                      page.screenshot(path=f'live-a1-previews/{width}-{theme}.png',full_page=True)
+                      print(f'LIVE VERIFIED {width} {theme}: 10 groups, 12 figures, six R2 images, three responsive WebP images, navigation passed',flush=True)
+                      ctx.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-a1-previews
+          path: live-a1-previews/
+          if-no-files-found: warn
