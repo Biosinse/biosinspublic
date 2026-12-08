@@ -1,3 +1,4 @@
+import {csirMechanisms,csirFormulae,csirRecall} from '../data/csir-quick-revision-seeds.mjs';
 import {oneLinerOverview,addOneLinerUnits} from './csir-one-liners.mjs';
 import {escape, pageIntro, preparationBanner} from './ui.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
@@ -26,6 +27,7 @@ const shell=(title,desc,crumbs,body)=>'<div class="container exam-directory">'+p
 const flashcards=(items,label)=>'<section class="directory-group"><h2>'+escape(label)+'</h2><p>Recall the answer before opening each card. Close it to try again.</p>'+items.map(([q,a])=>'<details class="directory-notice"><summary><strong>'+escape(q)+'</strong></summary><p>'+escape(a)+'</p></details>').join('')+'</section>';
 const biologyRecall=[['Which bacterial DNA polymerase is the principal replicative enzyme in E. coli?','DNA polymerase III.'],['Which eukaryotic polymerase primarily synthesizes the leading strand?','DNA polymerase ε.'],['What is the function of PCNA?','It is the eukaryotic sliding clamp that increases polymerase processivity.'],['Which ETC complex does not pump protons?','Complex II.'],['Which caspase initiates the intrinsic apoptotic pathway?','Caspase-9.']];
 const generalRecall=[['What is 15% of 200?','30.'],['What is the formula for simple interest?','Principal × rate × time / 100, with annual rate in percent and time in years.'],['What is a synonym of concise?','Brief or succinct.'],['What is the difference between a ratio and a proportion?','A ratio compares quantities; a proportion states that two ratios are equal.']];
+const studyEntries=items=>items.map(([title,main,note])=>'<section class="directory-notice"><h2>'+escape(title)+'</h2><p><strong>'+escape(main)+'</strong></p><p>'+escape(note)+'</p></section>').join('');
 function insertLink(page,url){
  const link='<section class="directory-group"><h2>Quick Revision</h2>'+grid([card(url,'Quick Revision','Tables, visual summaries and concise concept review.','spark')])+'</section>';
  const at=page.content.lastIndexOf('</div>');
@@ -58,12 +60,16 @@ export function applyQuickRevisionHubs(pages){
     addOneLinerUnits(add,base,path);
     continue;
    }
-   if(c[0]==='flashcards'&&(path===csirRoot||general)){
-    material=flashcards(general?generalRecall:biologyRecall,'Starter recall cards');
+   if(path===csirRoot&&c[0]==='mechanisms'){
+    material=studyEntries(csirMechanisms);
+   } else if(path===csirRoot&&c[0]==='formulae'){
+    material=studyEntries(csirFormulae);
+   } else if(c[0]==='flashcards'&&(path===csirRoot||general)){
+    material=flashcards(general?generalRecall:[...biologyRecall,...csirRecall],general?'Starter recall cards':'Unit-spanning recall cards');
    } else if(general&&c[0]==='formulae'){
     material='<section class="directory-notice"><h2>Arithmetic starter formulae</h2><p>Percentage = part ÷ whole × 100</p><p>Simple interest = P × R × T ÷ 100</p><p>Speed = distance ÷ time</p><p>Average = sum of observations ÷ number of observations</p></section>';
    }
-   add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],material+preparationBanner(path,'All revision methods'));
+   add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],material?(material+'<p class="directory-notice">Initial collection; more topics will be added. <a href="'+escape(path)+'">All revision methods</a></p>'):preparationBanner(path,'All revision methods'));
   }
  }
  // Subject-level revision routes, including the separate GATE XL generator.

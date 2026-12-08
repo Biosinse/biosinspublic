@@ -19,3 +19,12 @@ test('revision dashboards link to existing categories and preserve subject route
  assert.match(map.get(roots[0]+'one-liners/').content,/unit-01\//);
  assert.doesNotMatch(map.get(roots[0]+'one-liners/').content,/Something’s cooking!/);
 });
+
+
+test('CSIR starter mechanisms, formulae and active recall are published without changing the one-liner reader',()=>{
+ const root='/exams/csir-net/life-sciences/quick-revision/';
+ assert.match(map.get(root+'mechanisms/').content,/apoptosome/);
+ assert.match(map.get(root+'formulae/').content,/Michaelis–Menten/);
+ assert.equal((map.get(root+'flashcards/').content.match(/<details class="directory-notice">/g)||[]).length,19);
+ for(const slug of ['mechanisms','formulae','flashcards'])assert.doesNotMatch(map.get(root+slug+'/').content,/Something’s cooking!/);
+});
