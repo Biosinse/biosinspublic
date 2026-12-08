@@ -29,8 +29,8 @@ test('the only current Chapter 1 is reached from the existing Unit 09 Study rout
  assert.ok(hub.content.includes(root+'study/a1/'));
  assert.equal(a1.title,chapterTitle);
  assert.equal(a1.indexable,true);
- assert.equal(a2.indexable,false);
- assert.equal(a2.libraryHidden,true);
- assert.doesNotMatch(a2.content,/<(?:img|figure)|id="a2-\d/);
+ assert.equal(a2.indexable,true);
+ assert.match(a2.content,/data-unit09-cellular="1"/);
+ assert.ok(a1.content.includes(root+'study/a2/'));
  for(const path of ['practice/','previous-year-papers/','quick-revision/'])assert.ok(pages.some(p=>p.path===root+path),path);
 });

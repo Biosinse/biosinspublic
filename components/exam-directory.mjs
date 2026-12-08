@@ -1,5 +1,6 @@
 import {unit09StudyIntroduction} from './unit09-study-introduction.mjs';
-import {chapterTitle,chapterDescription,unit09OriginChapter,unit09WithheldChapter} from './unit09-origin-chapter.mjs';
+import {chapterTitle,chapterDescription,unit09OriginChapter} from './unit09-origin-chapter.mjs';
+import {cellularChapterTitle,cellularChapterDescription,unit09CellularChapter} from './unit09-cellular-chapter.mjs';
 import {addGateXLPages} from './gate-xl-2027.mjs';
 import {csirPypPracticePanel} from './csir-pyp-practice.mjs';
 import {originalPaper} from '../data/past-papers.mjs';
@@ -175,10 +176,9 @@ for(const e of examDirectory){
  const isUnit09=lsArchive(e,p)&&i===8;
  if(isUnit09){
   const study=ur+'study/',a1=study+'a1/',a2=study+'a2/';
-  add(a1,chapterTitle,chapterDescription,[...uc,['Study',study],['Chapter 1']],unit09OriginChapter(),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
-  // Keep legacy bookmarks usable without exposing the previous unpublished A2 draft.
-  add(a2,'Evolution of Cellular Structures and Functions','Unit 09 Study',[...uc,['Study',study]],unit09WithheldChapter(study),false).libraryHidden=true;
-  existing=unit09StudyIntroduction()+grid([card(a1,chapterTitle,'Study','Historical experiments, early Earth, cellular origins and evidence of ancient life.','book')]);
+  add(a1,chapterTitle,chapterDescription,[...uc,['Study',study],['Chapter 1']],unit09OriginChapter()+'<nav class="study-pager" aria-label="Chapter navigation">'+button('Next: Cellular Evolution and Multicellularity',a2,'outline')+'</nav>',true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
+  add(a2,cellularChapterTitle,cellularChapterDescription,[...uc,['Study',study],['Chapter 2']],unit09CellularChapter(study),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
+  existing=unit09StudyIntroduction()+grid([card(a1,chapterTitle,'Study','Historical experiments, early Earth, cellular origins and evidence of ancient life.','book'),card(a2,cellularChapterTitle,'Study',cellularChapterDescription,'book')]);
  }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
