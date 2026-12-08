@@ -65,8 +65,10 @@ test('homepage links to separate exam hubs without placing exam support inside a
  assert.match(examPage,/href="\/exams\/category\/teaching\/"/);
  assert.doesNotMatch(examPage,/href="\/exams\/upessc\/"/);
  const teaching=await readFile(new URL('exams/category/teaching/index.html',root),'utf8');
- assert.match(teaching,/UPESSC/);
- assert.match(teaching,/href="\/exams\/upessc\/zoology\/"/);
+ assert.match(teaching,/href="\/exams\/set-slet\/"/);
+ assert.match(teaching,/href="\/exams\/kset\/"/);
+ assert.doesNotMatch(teaching,/UPESSC|href="\/exams\/upessc\/zoology\/"|ASRB|UGC NET/);
+ assert.doesNotMatch(examPage,/href="\/exams\/category\/applied\/"/);
 });
 test('public sitemap exposes readable reference pages and excludes unfinished or personal views',async()=>{
  const sitemap=await readFile(new URL('sitemap.xml',root),'utf8');

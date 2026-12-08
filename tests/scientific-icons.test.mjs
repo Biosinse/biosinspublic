@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePages} from '../components/pages.mjs';
 import {examSymbol,paperSymbol,scientificSymbol,scientificIcon,papers,exams,unitSymbol} from '../components/scientific-icons.mjs';
-import {examDirectory} from '../data/exam-directory.mjs';
+import {examDirectory,groups,activeExamsForGroup} from '../data/exam-directory.mjs';
 import {gateXLSubjects} from '../components/gate-xl-2027.mjs';
 import {readFileSync} from 'node:fs';
 const pages=new Map(makePages().map(p=>[p.path,p]));
@@ -38,9 +38,9 @@ test('every paper is explicitly mapped and different papers in each exam use dis
 
 test('every examination has its own valid SVG motif and every unit renders a topic symbol',()=>{
  for(const exam of examDirectory){
-  const landing=pages.get('/exams/category/'+exam.group+'/').content;
   assert.ok(Object.hasOwn(exams,exam.slug),exam.slug);
-  assert.match(landing,new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
+  assert.match(scientificIcon(examSymbol(exam.slug)),new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"'));
+  for(const [group] of groups){const landing=pages.get('/exams/category/'+group+'/').content;const icon=new RegExp('data-science-icon="'+examSymbol(exam.slug)+'"');if(activeExamsForGroup(group).some(e=>e.slug===exam.slug))assert.match(landing,icon);else assert.doesNotMatch(landing,icon);}
   for(const paper of exam.papers){
    const root='/exams/'+exam.slug+'/'+paper.slug+'/';
    if(exam.slug==='gate-xl'){
