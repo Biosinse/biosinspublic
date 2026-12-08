@@ -19,15 +19,15 @@ const references=['Lehninger Principles of Biochemistry','Molecular Biology of t
 function renderTable(title,rows){return revisionTable(title,['Concept','Defining property','Related function or relationship'],rows);}
 export function addHighYieldPages({add,card,grid,p,pc,unitSymbol}){
  if(p.units.length!==revisionTables.length)throw Error('Revision units do not match directory');
- const root=tableLibraryRoot,crumbs=[...pc,['Quick Revision',pc.at(-1)[1]+'quick-revision/'],['High-Yield Tables',root]];
+ const root=tableLibraryRoot,crumbs=[...pc,['Quick Revision',pc.at(-1)[1]+'quick-revision/'],['Comparison Tables',root]];
  const addPage=(url,title,desc,trail,body)=>{
   // Keep a single parent link instead of a long breadcrumb trail.
   const parent=url.slice(0,-1).slice(0,url.slice(0,-1).lastIndexOf('/')+1);
   const segment=parent.split('/').filter(Boolean).at(-1);
-  const label=segment==='quick-revision'?'Quick Revision':segment==='high-yield-tables'?'High-Yield Tables':/^unit-\d+$/.test(segment)?'Unit '+segment.slice(5):/^section-/.test(segment)?'Section '+segment.slice(8).toUpperCase():/^subsection-/.test(segment)?'All '+segment.slice(11).toUpperCase()+' tables':'Back';
+  const label=segment==='quick-revision'?'Quick Revision':segment==='high-yield-tables'?'Comparison Tables':/^unit-\d+$/.test(segment)?'Unit '+segment.slice(5):/^section-/.test(segment)?'Section '+segment.slice(8).toUpperCase():/^subsection-/.test(segment)?'All '+segment.slice(11).toUpperCase()+' tables':'Back';
   return add(url,title,desc,[[label,parent],[title]],body,true);
  };
- addPage(root,'High-Yield Tables','Select a unit, section and subsection to revise.',[...crumbs.slice(0,-1),['High-Yield Tables']],note+grid(p.units.map((u,i)=>card(tableUnitUrl(i),u,'Unit '+pad(i+1),i===0?unit01TableCount+' tables · continuous topic pages':i===1?countDetailedUnit02Tables()+' detailed tables · official A–E structure':i===2?detailedCount(unit03Detailed)+' detailed tables · official A–D structure':i===3?Object.keys(unit04Previews).length+' study pages · '+detailedCount(unit04Detailed)+' detailed tables':i===8?Object.keys(unit09Previews).length+' study pages · '+detailedCount(unit09Detailed)+' detailed tables':tableCount(revisionTables[i])+' starter tables · '+revisionTables[i].length+' sections',unitSymbol(u,p)))));
+ addPage(root,'Comparison Tables','Select a unit, section and subsection to revise.',[...crumbs.slice(0,-1),['Comparison Tables']],note+grid(p.units.map((u,i)=>card(tableUnitUrl(i),u,'Unit '+pad(i+1),i===0?unit01TableCount+' tables · continuous topic pages':i===1?countDetailedUnit02Tables()+' detailed tables · official A–E structure':i===2?detailedCount(unit03Detailed)+' detailed tables · official A–D structure':i===3?Object.keys(unit04Previews).length+' study pages · '+detailedCount(unit04Detailed)+' detailed tables':i===8?Object.keys(unit09Previews).length+' study pages · '+detailedCount(unit09Detailed)+' detailed tables':tableCount(revisionTables[i])+' starter tables · '+revisionTables[i].length+' sections',unitSymbol(u,p)))));
  revisionTables.forEach((sections,i)=>{
  const u=p.units[i],unit=tableUnitUrl(i),uc=[...crumbs,['Unit '+pad(i+1),unit]];
  const starter=grid(sections.map(([title,topics],j)=>card(sectionUrl(i,j),title,'Starter section '+pad(j+1),topics.length+' preliminary tables','book')));

@@ -76,7 +76,9 @@ def run(browser,width):
     expect(page.get_by_role('link',name='Open official GATE downloads',exact=False)).to_have_attribute('href','https://gate2027.iitm.ac.in/download')
     expect(page.get_by_text('BioSins has not imported full GATE XL papers here.',exact=False)).to_be_visible()
     page.goto(ORIGIN+ROOT+'chemistry/quick-revision/')
-    page.get_by_role('link',name='High-Yield Tables',exact=False).click()
+    expect(page.locator('main a.directory-card')).to_have_count(0)
+    # Empty revision categories are hidden, but legacy direct links remain valid.
+    page.goto(ORIGIN+ROOT+'chemistry/quick-revision/high-yield-tables/')
     expect(page.get_by_text('Something’s cooking!',exact=True)).to_be_visible()
     page.goto(ORIGIN+ROOT+'general-aptitude/practice/')
     expect(page.get_by_text('Something’s cooking!',exact=True)).to_be_visible()
