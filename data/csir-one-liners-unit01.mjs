@@ -736,26 +736,6 @@ const remainingAtomicDivision = [
     "Molecular polarity arises from an asymmetric distribution of electric charge that produces a net dipole moment. The dipoles cancel in linear CO₂ but not in bent water."
   ],
   [
-    "Chirality",
-    "Chirality is the property of a molecule that cannot be superimposed on its mirror image, similar to the relationship between left and right hands. Most standard amino acids are chiral because their α-carbon is attached to four different groups; glycine is an exception."
-  ],
-  [
-    "Cysteine stereochemistry",
-    "L-cysteine has R absolute configuration at its α-carbon, unlike most standard chiral L-amino acids."
-  ],
-  [
-    "Epimers",
-    "Epimers are diastereomers that differ in configuration at only one of their multiple stereogenic centres. Glucose and mannose are C2 epimers, whereas glucose and galactose are C4 epimers."
-  ],
-  [
-    "Anomers",
-    "Anomers are stereoisomers of a cyclic sugar that differ in configuration at the carbonyl-derived anomeric carbon. In D-glucopyranose, α and β forms differ at C1."
-  ],
-  [
-    "Optical rotation",
-    "Optical rotation is the angular rotation of plane-polarised light as it passes through an optically active substance. D/L and R/S notation alone cannot predict its direction."
-  ],
-  [
     "Coordinate bond",
     "In the Lewis description, a ligand supplies both electrons in a donor–acceptor bond to a metal."
   ],
@@ -786,114 +766,6 @@ const remainingAtomicDivision = [
   [
     "Pyrrole nitrogen",
     "Its lone pair participates in aromaticity, making it a poor conventional base."
-  ],
-  [
-    "Enantiomers",
-    "Nonsuperimposable mirror-image stereoisomers rotate plane-polarized light oppositely under identical conditions."
-  ],
-  [
-    "Diastereomers",
-    "Stereoisomers that are not mirror images can differ in ordinary physical properties."
-  ],
-  [
-    "Chiral enzyme recognition",
-    "An enzyme’s chiral active site can distinguish substrate enantiomers."
-  ],
-  [
-    "Racemate",
-    "An equimolar enantiomer mixture has zero net optical rotation."
-  ],
-  [
-    "Meso compound",
-    "Internal molecular symmetry can make a molecule with stereocentres achiral."
-  ],
-  [
-    "Stereoisomer maximum",
-    "n independent tetrahedral stereocentres permit up to 2ⁿ configurations; symmetry can reduce the count."
-  ],
-  [
-    "Fischer projection",
-    "Horizontal bonds point toward the observer and vertical bonds away."
-  ],
-  [
-    "Fischer rotation",
-    "A 180° rotation of an entire Fischer projection preserves configuration."
-  ],
-  [
-    "CIP priority",
-    "Higher atomic number wins at the first point of difference; among isotopes, higher mass number wins."
-  ],
-  [
-    "Absolute configuration",
-    "With priority four facing away, a clockwise 1→2→3 sequence denotes R."
-  ],
-  [
-    "D-sugar assignment",
-    "The highest-numbered stereocentre determines D or L in a standard sugar Fischer projection."
-  ],
-  [
-    "E/Z configuration",
-    "E places the higher-priority groups opposite across an alkene; Z places them together."
-  ],
-  [
-    "Conformation",
-    "Rotation about a single bond can alter molecular shape without changing connectivity."
-  ],
-  [
-    "Newman projection",
-    "Looking down a bond distinguishes staggered from eclipsed conformations."
-  ],
-  [
-    "Torsional strain",
-    "Eclipsed conformations generally have higher torsional energy than staggered conformations."
-  ],
-  [
-    "Steric strain",
-    "Unfavorable close contacts between nonbonded atoms raise conformational energy."
-  ],
-  [
-    "Chair flip",
-    "Cyclohexane inversion exchanges axial and equatorial sites while retaining up/down relationships."
-  ],
-  [
-    "Bulky substituents",
-    "Large groups generally prefer equatorial positions to avoid unfavorable 1,3-diaxial contacts."
-  ],
-  [
-    "Prochirality",
-    "A suitable achiral molecule becomes chiral after a single stereoselective transformation."
-  ],
-  [
-    "Enantiotopic groups",
-    "Separate replacement of two enantiotopic groups yields enantiomeric products."
-  ],
-  [
-    "Diastereotopic groups",
-    "Separate replacement of diastereotopic groups yields diastereomers."
-  ],
-  [
-    "Aconitase specificity",
-    "Asymmetric binding allows aconitase to distinguish citrate’s chemically equivalent arms."
-  ],
-  [
-    "Re and Si faces",
-    "For a trigonal centre, clockwise priority order viewed from a face defines Re; anticlockwise defines Si."
-  ],
-  [
-    "NADH stereospecificity",
-    "Different dehydrogenases transfer different stereotopic hydrogens from the reduced nicotinamide C4."
-  ],
-  [
-    "Constitutional isomers",
-    "Open-chain glucose and fructose share a formula but differ in carbonyl connectivity."
-  ],
-  [
-    "Tautomerism",
-    "Keto–enol tautomers differ in proton position and bond arrangement; they are not resonance contributors."
-  ],
-  [
-    "Nucleobase tautomerism",
-    "Rare tautomeric states can facilitate noncanonical pairing during DNA replication."
   ]
 ];
 export const biologicalFunctionalGroups = {slug:'functional-groups',title:'Biological Functional Groups',items:[
@@ -1042,4 +914,234 @@ export const biologicalFunctionalGroups = {slug:'functional-groups',title:'Biolo
     "At a pH above a group's pKa, its deprotonated form predominates; below that pKa, its protonated form predominates. Local protein environments can shift pKa values."
   ]
 ]};
-export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,{slug:'other-chemistry',title:'Chemical bonding and stereochemistry (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
+export const isomerismStereochemistry = {slug:'stereochemistry',title:'Isomerism and Stereochemistry',items:[
+  [
+    "Isomerism",
+    "Isomers have the same molecular formula but differ in the connectivity or spatial arrangement of their atoms. These differences can change their biological functions."
+  ],
+  [
+    "Constitutional isomers",
+    "Constitutional isomers differ in atomic connectivity. Open-chain glucose and fructose have the same molecular formula but contain an aldehyde and a ketone, respectively."
+  ],
+  [
+    "Stereoisomers",
+    "Stereoisomers share atomic connectivity but differ in spatial arrangement. Their classification includes configurational and conformational differences."
+  ],
+  [
+    "Configuration",
+    "Configuration describes the spatial arrangement of atoms that distinguishes configurational stereoisomers. Unlike ordinary bond rotation, changing it requires a configurational transformation."
+  ],
+  [
+    "Conformation",
+    "Conformations are spatial arrangements that can usually interconvert by rotation around single bonds or ring deformation without changing configuration."
+  ],
+  [
+    "Chirality",
+    "Chirality is the property of an object or molecule that cannot be superimposed on its mirror image. Glycine is achiral, whereas most standard amino acids are chiral."
+  ],
+  [
+    "Stereogenic centre",
+    "A stereogenic centre is an atom at which exchanging two substituents produces a stereoisomer. A tetrahedral carbon with four different substituents is a common example."
+  ],
+  [
+    "Enantiomers",
+    "Enantiomers are stereoisomers that are nonsuperimposable mirror images. In identical achiral environments they have identical ordinary physical properties but opposite optical rotations."
+  ],
+  [
+    "Diastereomers",
+    "Diastereomers are stereoisomers that are not mirror images of one another. They may differ in solubility, melting point and chemical reactivity even in achiral surroundings."
+  ],
+  [
+    "Meso compound",
+    "A meso compound contains stereogenic centres but is achiral overall because of its internal symmetry. Its lack of optical activity is not caused by mixing enantiomers."
+  ],
+  [
+    "Stereoisomer maximum",
+    "For n independent tetrahedral stereocentres the maximum number of configurations is 2ⁿ. Internal symmetry can reduce this number."
+  ],
+  [
+    "Racemate",
+    "A racemate contains equal amounts of two enantiomers. Their opposite optical rotations cancel under the same measurement conditions."
+  ],
+  [
+    "Optical rotation",
+    "A chiral substance can rotate plane-polarised light. The direction is designated (+) or (−) and cannot be inferred from D/L or R/S notation."
+  ],
+  [
+    "Enantiomeric excess",
+    "For a mixture of two enantiomers, enantiomeric excess is the absolute difference between their mole percentages. A 70:30 mixture has 40% enantiomeric excess."
+  ],
+  [
+    "Specific optical rotation",
+    "Specific rotation normalises observed rotation by path length and concentration under stated solvent, temperature and wavelength conditions. It can be used to estimate enantiomeric composition under appropriate conditions."
+  ],
+  [
+    "Fischer projection",
+    "In a Fischer projection, horizontal bonds extend towards the observer and vertical bonds extend away. This representation is especially useful for carbohydrates and amino acids."
+  ],
+  [
+    "Fischer rotation",
+    "Rotating an entire Fischer projection by 180° in its plane preserves configuration; rotating it by 90° generally does not."
+  ],
+  [
+    "Fischer interchange",
+    "Exchanging any two substituents at a tetrahedral stereocentre in a Fischer projection inverts its configuration. Two successive exchanges preserve it."
+  ],
+  [
+    "CIP priority",
+    "Cahn–Ingold–Prelog rules rank substituents by atomic number at the first point of difference. For isotopes of the same element, the greater mass number has priority."
+  ],
+  [
+    "Absolute configuration",
+    "With the lowest-priority group pointing away, a clockwise sequence from priority 1 to 2 to 3 is R and an anticlockwise sequence is S. Reverse the apparent result if priority 4 points towards the observer."
+  ],
+  [
+    "D/L configuration",
+    "The D/L system describes relative configuration using glyceraldehyde as the reference. It is independent of the sign of optical rotation."
+  ],
+  [
+    "D-sugar assignment",
+    "In a conventional Fischer projection of a monosaccharide with its carbonyl end at the top, an OH to the right at the highest-numbered stereocentre designates D; to the left designates L."
+  ],
+  [
+    "Amino acid D/L assignment",
+    "For a standard α-amino acid Fischer projection with COOH at the top and side chain at the bottom, an amino group on the left designates L and on the right designates D."
+  ],
+  [
+    "Cysteine stereochemistry",
+    "L-cysteine has R absolute configuration because the sulfur-containing side chain outranks the carboxyl group under CIP rules. Most other standard chiral L-amino acids are S at the α-carbon."
+  ],
+  [
+    "Isoleucine and threonine stereocentres",
+    "Isoleucine and threonine each have two stereogenic carbons. Their natural protein-incorporated L forms are (2S,3S) and (2S,3R), respectively."
+  ],
+  [
+    "Biological D-amino acids",
+    "D-amino acids occur naturally despite the predominance of L-amino acids in ribosomally synthesised proteins. Bacterial peptidoglycan commonly contains D-alanine and D-glutamate."
+  ],
+  [
+    "Epimers",
+    "Epimers are diastereomers differing at only one of multiple stereogenic centres. D-mannose and D-galactose are the C2 and C4 epimers of D-glucose, respectively."
+  ],
+  [
+    "Anomeric carbon",
+    "Cyclisation of an ordinary aldose or 2-ketose converts its carbonyl carbon into the anomeric carbon. It is C1 in glucose and C2 in fructose."
+  ],
+  [
+    "Anomers",
+    "Anomers differ in configuration at the carbonyl-derived stereocentre of a cyclic sugar. α- and β-D-glucopyranose differ at C1."
+  ],
+  [
+    "Haworth projection",
+    "A Haworth projection depicts a cyclic sugar with substituents above or below the approximate ring plane. It communicates relative configuration rather than an accurate three-dimensional ring conformation."
+  ],
+  [
+    "Alpha and beta D-glucopyranose",
+    "In the conventional Haworth drawing of D-glucopyranose, the α anomer has its C1 hydroxyl opposite the C5 hydroxymethyl group; the β anomer has these groups on the same side."
+  ],
+  [
+    "Anomeric effect",
+    "An electronegative substituent at the anomeric carbon of certain pyranoses can favour an axial orientation more than steric reasoning predicts. Orbital interactions, electrostatics and solvent influence this preference."
+  ],
+  [
+    "Glucopyranose chair",
+    "In the usual ⁴C₁ chair of β-D-glucopyranose, the hydroxyl groups and hydroxymethyl group occupy equatorial positions. This arrangement minimises many steric interactions."
+  ],
+  [
+    "Glycosidic stereochemistry",
+    "The α or β configuration of an O-glycosidic linkage describes the configuration at the participating anomeric centre. Starch and cellulose differ in the configurations of their principal glucose linkages."
+  ],
+  [
+    "Geometric isomerism",
+    "Restricted rotation around a double bond or within a ring can yield distinct cis and trans stereoisomers. These arrangements can alter the geometry of fatty acids and membrane lipids."
+  ],
+  [
+    "E/Z configuration",
+    "E describes an alkene with the higher-CIP-priority group on each double-bond carbon on opposite sides; Z places them on the same side. E/Z is more general than cis/trans nomenclature."
+  ],
+  [
+    "Retinal photoisomerisation",
+    "Absorption of light by rhodopsin converts its 11-cis-retinal chromophore to an all-trans configuration, initiating conformational changes involved in visual signalling."
+  ],
+  [
+    "Newman projection",
+    "A Newman projection represents a molecule viewed along a bond axis. It allows comparison of staggered, eclipsed, anti and gauche arrangements."
+  ],
+  [
+    "Torsional strain",
+    "Torsional strain is the energy penalty associated with unfavourable torsional arrangements, such as eclipsed bonds in ethane."
+  ],
+  [
+    "Steric strain",
+    "Steric strain arises when nonbonded atoms are forced into unfavourably close contact. It influences molecular conformation and the accessibility of enzyme substrates."
+  ],
+  [
+    "Chair flip",
+    "A cyclohexane chair inversion exchanges axial and equatorial positions while retaining the up/down orientation and configuration of substituents."
+  ],
+  [
+    "Bulky substituents",
+    "Large substituents generally favour equatorial positions in cyclohexane chairs because these reduce unfavourable 1,3-diaxial contacts."
+  ],
+  [
+    "Prochirality",
+    "A prochiral molecule can become chiral through a single chemical transformation. Enzymes frequently discriminate between otherwise equivalent positions or faces of a prochiral substrate."
+  ],
+  [
+    "Enantiotopic groups",
+    "Replacing one or the other of two enantiotopic groups independently with the same distinguishable substituent gives enantiomeric products. A chiral enzyme may distinguish the groups."
+  ],
+  [
+    "Diastereotopic groups",
+    "Replacing either of two diastereotopic groups independently with the same distinguishable substituent gives diastereomeric products. Such groups can have different NMR signals even in an achiral medium."
+  ],
+  [
+    "Homotopic groups",
+    "Replacing either of two homotopic groups with the same distinguishable substituent produces identical molecules. They cannot be distinguished by such a substitution experiment."
+  ],
+  [
+    "Pro-R and pro-S groups",
+    "At a prochiral tetrahedral centre with two identical groups, the group whose hypothetical priority increase gives R is pro-R; the other is pro-S, using the CIP convention."
+  ],
+  [
+    "Re and Si faces",
+    "Looking at a trigonal centre, clockwise order of substituent priorities identifies the Re face and anticlockwise order identifies Si. Attack on different faces can produce different stereoisomers."
+  ],
+  [
+    "Chiral enzyme recognition",
+    "A chiral enzyme active site can bind and transform one enantiomer differently from the other because the corresponding enzyme–substrate complexes are diastereomeric."
+  ],
+  [
+    "Stereospecific reaction",
+    "A stereospecific reaction maps different stereoisomeric starting materials to different stereoisomeric products. This differs from merely favouring one possible product stereoisomer."
+  ],
+  [
+    "Stereoselectivity",
+    "A stereoselective reaction preferentially forms one stereoisomer among possible products. Enzymatic catalysis often produces strong stereoselectivity."
+  ],
+  [
+    "Aconitase specificity",
+    "Aconitase distinguishes the two enantiotopic arms of citrate in its asymmetric active site, so its dehydration and rehydration proceed stereospecifically."
+  ],
+  [
+    "NADH stereospecificity",
+    "Dehydrogenases can transfer a particular one of the two stereotopic hydrogens at C4 of the reduced nicotinamide ring. Isotopic labelling can identify which hydrogen is transferred."
+  ],
+  [
+    "Lactate dehydrogenase stereoselectivity",
+    "Mammalian L-lactate dehydrogenase interconverts pyruvate and L-lactate with NADH/NAD⁺. Distinct D-lactate dehydrogenases occur in other biological systems."
+  ],
+  [
+    "Racemase versus epimerase",
+    "A racemase interconverts enantiomers; an epimerase changes configuration at a single stereogenic centre of a substrate with multiple such centres. Alanine racemase and UDP-glucose 4-epimerase are examples."
+  ],
+  [
+    "Tautomerism",
+    "Tautomers are constitutional isomers that interconvert through changes in proton position and bonding, as in keto–enol tautomerism. They are distinct from resonance contributors."
+  ],
+  [
+    "Nucleobase tautomerism",
+    "Rare tautomeric forms of nucleobases can alter their hydrogen-bonding patterns and facilitate noncanonical pairing, which can contribute to replication errors."
+  ]
+]};
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,isomerismStereochemistry,{slug:'other-chemistry',title:'Chemical bonding (earlier notes, pending full rewrite)',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...isomerismStereochemistry.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
