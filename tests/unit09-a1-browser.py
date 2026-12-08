@@ -37,6 +37,12 @@ with sync_playwright() as p:
                 img.scroll_into_view_if_needed()
                 img.evaluate("i=>i.decode()")
                 assert img.evaluate("i=>i.naturalWidth>0 && getComputedStyle(i).objectFit==='contain' && Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<0.03"), img.get_attribute("src")
+            variants=page.locator(".u09a1-figure img[srcset]")
+            expect(variants).to_have_count(3)
+            for img in variants.all():
+                assert img.evaluate("i=>i.currentSrc.endsWith('.webp') && i.closest('a').href.endsWith('.jpg') && i.srcset.includes('768w') && i.srcset.includes('1440w')")
+            if width==390:
+                assert page.locator(".u09a1-table").evaluate_all("xs=>xs.every(e=>e.scrollWidth<=e.clientWidth+1)")
             assert page.locator(".u09a1-published-svg").evaluate("i=>getComputedStyle(i).backgroundColor")=="rgb(255, 255, 255)"
             for fig in page.locator(".u09a1-figure:has(>svg)").all():
                 assert fig.locator(":scope > svg text[opacity='.10']").count()==15
