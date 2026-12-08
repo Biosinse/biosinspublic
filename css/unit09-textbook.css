@@ -1,0 +1,10 @@
+/* Textbook typography only. The established A1/A2 figure and table styles remain unchanged. */
+.u09-textbook h3{font-size:clamp(1.05rem,2vw,1.23rem);line-height:1.45;margin:1.5rem 0 .65rem}
+.u09-textbook .u09a1-teaching-list{padding-inline-start:1.6rem;margin:.4rem 0 1.25rem;line-height:1.7}
+.u09-textbook ul.u09a1-teaching-list{list-style:disc outside}
+.u09-textbook ol.u09a1-teaching-list{list-style:decimal outside}
+.u09-textbook .u09a1-teaching-list li{margin:.55rem 0;padding-inline-start:.25rem}
+.u09-textbook .u09a1-teaching-list li::marker{font-weight:600}
+.u09-introduction{margin-bottom:2rem}
+.u09-textbook .u09a1-section{scroll-margin-top:6rem}
+@media(max-width:600px){.u09-textbook .u09a1-teaching-list{padding-inline-start:1.35rem}.u09-textbook h3{margin-top:1.25rem}}

@@ -1,0 +1,33 @@
+name: Unit 09 textbook reconstruction QA
+on:
+  push:
+    branches: ['study/unit09-a1-textbook-reconstruction']
+    paths: ['components/unit09-a1-study.mjs','components/unit09-study-introduction.mjs','components/exam-directory.mjs','css/unit09-textbook.css','tests/unit09-a1*','.github/workflows/unit09-textbook-qa.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-textbook-reconstruction
+  cancel-in-progress: true
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-package-lock --no-audit --no-fund
+      - run: node --test tests/unit09-a1-study.test.mjs tests/unit09-a2-study.test.mjs
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python tests/unit09-a1-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unit09-textbook-previews
+          path: a1-preview/
+          if-no-files-found: warn

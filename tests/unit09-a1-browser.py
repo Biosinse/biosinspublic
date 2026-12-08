@@ -16,6 +16,14 @@ def serve(route):
     if f.is_dir(): f=f/"index.html"
     if DIST not in f.parents or not f.is_file(): return route.fulfill(status=404,body="Missing fixture")
     return route.fulfill(path=f,content_type=mimetypes.guess_type(f)[0] or "application/octet-stream")
+def select_theme(page,theme):
+    toggle=page.locator(".theme-floater [data-theme-choice="+theme+"]")
+    expect(toggle).to_be_visible()
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed","true")
+    # Require genuinely distinct page canvas colours, not just named screenshot files.
+    value=page.evaluate("""()=>{const s=getComputedStyle(document.body).backgroundColor;const rgb=s.match(/\\d+/g);return rgb?rgb.slice(0,3).map(Number).reduce((a,b)=>a+b,0)/3:-1}""")
+    assert (value>150 if theme=="light" else 0<=value<100),(theme,value)
 with sync_playwright() as p:
     browser=p.chromium.launch(args=["--no-sandbox"])
     for width in (390,1440):
@@ -26,12 +34,22 @@ with sync_playwright() as p:
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
             page.goto(ORIGIN+ROOT)
+            select_theme(page,theme)
+            expect(page.locator("#u09-intro-title")).to_be_visible()
+            assert page.locator(".u09-introduction").evaluate("e=>e.innerText.includes('natural selection') && e.innerText.includes('Common ancestry')")
+            assert page.locator(".u09-introduction ol").evaluate("e=>getComputedStyle(e).listStyleType")=="decimal"
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            Path("a1-preview").mkdir(exist_ok=True)
+            page.screenshot(path=f"a1-preview/intro-{width}-{theme}.png",full_page=True)
             page.locator('a[href="'+ROOT+'a1/"]').click()
             expect(page).to_have_url(ORIGIN+ROOT+"a1/")
-            toggle=page.locator(".theme-floater [data-theme-choice="+theme+"]")
-            if toggle.count(): toggle.click()
+            select_theme(page,theme)
             expect(page.locator(".u09a1-reader section[id^='a1-']")).to_have_count(10)
             expect(page.locator(".u09a1-figure")).to_have_count(12)
+            expect(page.locator("#a1-5 h2")).to_have_text("1.5 Testing chemical evolution: the Miller–Urey experiment")
+            expect(page.locator("#a1-5 ol li")).to_have_count(6)
+            assert page.locator("#a1-5 ol").evaluate("e=>getComputedStyle(e).listStyleType")=="decimal"
+            assert page.locator("#a1-1 ul").evaluate("e=>getComputedStyle(e).listStyleType")=="disc"
             for img in page.locator(".u09a1-figure img").all():
                 assert img.get_attribute("src").startswith("https://media.biosins.com/media/v1/")
                 img.scroll_into_view_if_needed()
