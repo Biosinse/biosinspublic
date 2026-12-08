@@ -137,7 +137,7 @@ test('Unit 09 exposes exactly the approved A1 collection and inline original fig
  const pages=makePages(),root=pages.find(p=>p.path===oneLinerRoot),unit=pages.find(p=>p.path===oneLinerRoot+'unit-09/');
  assert.ok(root&&unit);
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-09/"'));
- assert.ok(root.content.includes('A1 · Origin of Life (78 one-liners)'));
+ assert.ok(root.content.includes('A1 · Origin of Life (78 pointers)'));
  const sections=oneLinerCollections[9];assert.equal(sections.length,1);
  const s=sections[0];assert.equal(s.slug,'evolution');assert.equal(s.items.length,78);
  assert.deepEqual(s.groups.map(g=>g.items.length),[8,8,5,8,9,5,8,9,9,9]);

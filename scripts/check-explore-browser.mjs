@@ -89,9 +89,11 @@ try{
    await until(()=>evaluate('location.href==='+JSON.stringify(url)+' && !!document.querySelector("[data-ex-page]")'),'experience '+key);
    const layout=await evaluate(`(()=>{const el=document.querySelector('[data-ex-page]'),b=el.getBoundingClientRect();return {left:b.left,right:b.right,width:document.documentElement.clientWidth,overflow:el.scrollWidth-el.clientWidth}})()`);
    assert.ok(layout.left>=-1&&layout.right<=layout.width+1&&layout.overflow<=2,key+' overflow at '+width);
-   if(key==='scale'){await evaluate(`(()=>{const el=document.querySelector('[data-scale-select]');el.value='6';el.dispatchEvent(new Event('change'));})()`);assert.equal(await evaluate('document.querySelector("[data-scale-panel=\\\"6\\\"]").hidden'),false);}
+   const visible=await evaluate('document.querySelector("[data-ex-page]").innerText');
+   assert.doesNotMatch(visible,/https?:\/\/|↗/,key+' exposes URLs or decorative arrows');
+   if(key==='scale'){await until(()=>evaluate(`document.querySelector('[data-scale-dot="3"]').getAttribute('r')==='9'`),'scale selector initialized');await evaluate(`(()=>{const el=document.querySelector('[data-scale-select]');el.value='6';el.dispatchEvent(new Event('change'));})()`);assert.equal(await evaluate('document.querySelector("[data-scale-panel=\\\"6\\\"]").hidden'),false);}
    if(key==='read'){await until(()=>evaluate('!document.querySelector("[data-ex-filter]").hidden'),'search enabled');await evaluate(`(()=>{const el=document.querySelector('[data-ex-query]');el.value='regeneration';el.dispatchEvent(new Event('input'));})()`);assert.ok(await evaluate('document.querySelectorAll("[data-ex-search]:not([hidden])").length>0 && document.querySelectorAll("[data-ex-search][hidden]").length>0'));}
-   if(key==='visual-science'){await evaluate('document.querySelector("[data-component=channel]").click()');assert.equal(await evaluate('document.querySelector("[data-component=channel]").getAttribute("aria-pressed")'),'true');}
+   if(key==='visual-science'){await until(()=>evaluate('document.readyState==="complete"'),'visual science scripts initialized',30000);await evaluate('document.querySelector("[data-component=channel]").click()');assert.equal(await evaluate('document.querySelector("[data-component=channel]").getAttribute("aria-pressed")'),'true');}
   }
  };
  const magazineUrl=origin+'/explore/';
@@ -101,6 +103,7 @@ try{
   await until(()=>evaluate('location.href==='+JSON.stringify(magazineUrl)+' && !!document.querySelector(".ep-magazine")'),'magazine landing');
   const result=await evaluate(`(()=>{const root=document.querySelector('.ep-magazine'),nav=root.querySelector('.ep-issue-nav');const b=root.getBoundingClientRect();const cover=root.querySelector('.ex-cover-link');return {left:b.left,right:b.right,width:document.documentElement.clientWidth,overflow:root.scrollWidth-root.clientWidth,headings:[...root.querySelectorAll('h1')].map(x=>x.textContent),anchors:[...nav.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1))),daily:!!root.querySelector('a[href="/explore/daily-why/"]'),dailyArticles:root.querySelectorAll('a[href^="/explore/daily-why/why-"]').length,stories:root.querySelectorAll('[data-ex-gateway]').length,columns:getComputedStyle(cover).gridTemplateColumns.split(' ').length}})()`);
   assert.ok(result.left>=-1&&result.right<=result.width+1&&result.overflow<=2,'magazine overflows viewport at '+width);
+  assert.doesNotMatch(await evaluate('document.querySelector(".ep-magazine").innerText'),/https?:\/\/|↗/,'magazine exposes URLs or decorative arrows');
   assert.equal(result.headings.length,1);assert.equal(result.anchors,true);assert.equal(result.daily,true);assert.equal(result.dailyArticles,0);assert.equal(result.stories,9);assert.equal(result.columns,width<681?1:2);
  };
  await magazine(360);

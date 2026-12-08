@@ -1,12 +1,12 @@
 import {escape as e} from './ui.mjs';
 import {readerMinutes,readerTools,readerContents,readerEnd,readerBreadcrumb,readerHeading} from './explore-reader.mjs';
 import {photos} from '../js/biology-discovery-data.js';
-import {additionalPhotos,stories,storyPathForImage} from '../js/explore-stories-data.js';
+import {additionalPhotos,stories,storyPathForImage,storyQuestions} from '../js/explore-stories-data.js';
 const all=[...photos,...additionalPhotos];
 const credit=p=>'<a href="'+e(p.source)+'">'+e(p.author)+'</a> · <a href="'+e(p.licenseUrl)+'">'+e(p.license)+'</a>';
 const picture=(p,caption=p.alt,small=false,hero=false)=>'<figure class="bio-story-figure'+(small?' bio-story-small':'')+'"><a href="'+e(p.url)+'" target="_blank" rel="noopener" aria-label="Open full resolution image: '+e(p.alt)+'"><img src="'+e(p.displayUrl||p.url)+'" width="'+p.width+'" height="'+p.height+'" alt="'+e(p.alt)+'" loading="'+(hero?'eager':'lazy')+'" decoding="async"'+(hero?' fetchpriority="high"':'')+'></a><figcaption>'+e(caption)+'<span class="bio-story-credit">'+credit(p)+(p.displayUrl?' · Reduced-resolution preview · <a href="':' · Original image · <a href="')+e(p.url)+'" target="_blank" rel="noopener">View full resolution</a></span></figcaption></figure>';
 
-export function exploreStoryCards(exclude=-1){return '<div class="bio-story-card-grid">'+stories.filter(s=>s.image!==exclude).map(s=>{const p=all[s.image];return '<article class="bio-story-card"><a class="bio-story-card-link" href="'+storyPathForImage(s.image)+'"><img src="'+e(p.displayUrl||p.url)+'" width="'+p.width+'" height="'+p.height+'" alt="'+e(p.alt)+'" loading="lazy" decoding="async"><div><p class="eyebrow">'+e(s.kicker)+'</p><h3>'+e(s.title)+'</h3><p>'+e(s.deck)+'</p><span class="bio-story-read">Read the story →</span></div></a><div class="bio-story-credit">'+credit(p)+'</div></article>'}).join('')+'</div>';}
+export function exploreStoryCards(exclude=-1){return '<div class="bio-story-card-grid">'+stories.filter(s=>s.image!==exclude).map(s=>{const p=all[s.image];return '<article class="bio-story-card"><a class="bio-story-card-link" href="'+storyPathForImage(s.image)+'"><img src="'+e(p.displayUrl||p.url)+'" width="'+p.width+'" height="'+p.height+'" alt="'+e(p.alt)+'" loading="lazy" decoding="async"><div><p class="eyebrow">'+e(s.kicker)+'</p><h3>'+e(s.title)+'</h3><p>'+e(s.deck)+'</p><span class="bio-story-read">Read the story</span></div></a><div class="bio-story-credit">'+credit(p)+'</div></article>'}).join('')+'</div>';}
 export function exploreDiscoveries(){return '<section class="bio-story-library" aria-labelledby="bio-stories-title"><p class="eyebrow">Science in the world</p><h2 id="bio-stories-title">Stories worth discovering.</h2><p>Take a closer look at extraordinary life, Earth and the universe.</p>'+exploreStoryCards()+'</section>';}
 // Pair related stories by shared scientific themes, not by publication order.
 const relatedImages={0:[3,14],1:[10,2],2:[10,12],3:[0,12],10:[1,2],12:[3,2],14:[16,18],16:[0,18],18:[16,14],20:[10,1]};
@@ -17,7 +17,7 @@ function originalIceFigure(){
 }
 function openQuestionSection(s){
  if(!s.openQuestions?.length)return '';
- return '<section class="bio-editorial-context" id="story-open-questions" aria-labelledby="story-open-questions-title"><h2 id="story-open-questions-title">What scientists still want to understand</h2><p>These are open research questions or problems where the evidence remains incomplete. They are not revision exercises with a known answer.</p><ol>'+s.openQuestions.map(([q,source])=>'<li><p>'+e(q)+(source?' <a href="'+e(source)+'">Research background</a>':'')+'</p></li>').join('')+'</ol></section>';
+ return '<section class="bio-editorial-context" id="story-open-questions" aria-labelledby="story-open-questions-title"><h2 id="story-open-questions-title">What scientists still want to understand</h2><p>These are open research questions or problems where the evidence remains incomplete. They are not revision exercises with a known answer.</p><ol>'+storyQuestions(s).map(({q,source})=>'<li><p>'+e(q)+(source?' <a href="'+e(source)+'">Research background</a>':'')+'</p></li>').join('')+'</ol></section>';
 }
 function studySection(s){
  const study=s.study;if(!study)return '';

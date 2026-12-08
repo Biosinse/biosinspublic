@@ -1,6 +1,6 @@
 import {escape as e,breadcrumbs} from './ui.mjs';
 import {photos as originalPhotos} from '../js/biology-discovery-data.js';
-import {additionalPhotos,stories,storyPathForImage} from '../js/explore-stories-data.js';
+import {additionalPhotos,stories,storyPathForImage,storyQuestions} from '../js/explore-stories-data.js';
 import {storyPath} from '../data/catalog.mjs';
 import {membraneExplorer} from './diagrams.mjs';
 import {readerMinutes} from './explore-reader.mjs';
@@ -9,11 +9,11 @@ const bySlug=slug=>{const s=stories.find(x=>x.slug===slug);if(!s)throw Error('Mi
 const path=s=>storyPathForImage(s.image);
 const photo=(s,cls='')=>{const p=photos[s.image];return '<img class="'+cls+'" src="'+e(p.displayUrl||p.url)+'" width="'+p.width+'" height="'+p.height+'" alt="'+e(p.alt)+'" loading="lazy" decoding="async">';};
 const credit=s=>{const p=photos[s.image];return '<small class="ex-credit"><a href="'+e(p.source)+'">'+e(p.author)+'</a> · <a href="'+e(p.licenseUrl)+'">'+e(p.license)+'</a></small>';};
-const link=(label,url,cls='ex-link')=>'<a class="'+cls+'" href="'+e(url)+'">'+e(label)+' <span aria-hidden="true">↗</span></a>';
+const link=(label,url,cls='ex-link')=>'<a class="'+cls+'" href="'+e(url)+'">'+e(label)+'</a>';
 const all=[...stories].reverse();
 const natural=all.filter(s=>![14,16,18].includes(s.image)&&s.slug!=='the-microscopic-world');
 const research=[bySlug('the-ocean-floor-that-records-earths-magnetic-history'),bySlug('the-air-trapped-in-ancient-ice'),bySlug('a-telescope-that-looks-into-the-past'),bySlug('the-plant-that-counts'),bySlug('the-salamander-that-rebuilds-a-limb')];
-const questions=all.flatMap(s=>(s.openQuestions||[]).map(q=>({q,s})));
+const questions=all.flatMap(s=>storyQuestions(s).map(({q})=>({q,s})));
 export const experienceSections=[
  ['wonders','Wonders of Nature','Remarkable organisms and the adaptations that make them extraordinary.'],
  ['visual-science','The Science Behind It','Explore living structures through interactive scientific illustrations.'],
@@ -26,9 +26,9 @@ export const experienceSections=[
 ];
 const route=key=>'/explore/'+key+'/';
 function pictureCard(s){return '<article class="ex-picture"><a href="'+path(s)+'">'+photo(s)+'<div><p class="ex-tag">'+e(s.kicker)+'</p><h3>'+e(s.title)+'</h3><p>'+e(s.deck)+'</p></div></a>'+credit(s)+'</article>';}
-function line(s){return '<article class="ex-line" data-ex-search="'+e([s.title,s.kicker,s.deck].join(' ').toLowerCase())+'"><a href="'+path(s)+'">'+photo(s)+'<div><p class="ex-tag">'+e(s.kicker)+' · '+readerMinutes(s.blocks.filter(Array.isArray).map(b=>b.join(' ')))+' min read</p><h3>'+e(s.title)+'</h3><p>'+e(s.deck)+'</p></div><span aria-hidden="true">↗</span></a>'+credit(s)+'</article>';}
-const visualLink='<article class="ex-line" data-ex-search="cell living boundary membrane lipids visual science"><a href="'+storyPath+'"><div class="ex-line-symbol" aria-hidden="true">◎</div><div><p class="ex-tag">Interactive visual essay</p><h3>A cell’s living boundary</h3><p>Explore the molecular architecture of the plasma membrane.</p></div><span aria-hidden="true">↗</span></a></article>';
-const qList=(list)=>'<ol class="ex-questions">'+list.map(({q,s})=>'<li><a href="'+path(s)+'"><h3>'+e(q)+'</h3><p>'+e(s.title)+' <span aria-hidden="true">↗</span></p></a></li>').join('')+'</ol>';
+function line(s){return '<article class="ex-line" data-ex-search="'+e([s.title,s.kicker,s.deck].join(' ').toLowerCase())+'"><a href="'+path(s)+'">'+photo(s)+'<div><p class="ex-tag">'+e(s.kicker)+' · '+readerMinutes(s.blocks.filter(Array.isArray).map(b=>b.join(' ')))+' min read</p><h3>'+e(s.title)+'</h3><p>'+e(s.deck)+'</p></div></a>'+credit(s)+'</article>';}
+const visualLink='<article class="ex-line" data-ex-search="cell living boundary membrane lipids visual science"><a href="'+storyPath+'"><div class="ex-line-symbol" aria-hidden="true">◎</div><div><p class="ex-tag">Interactive visual essay</p><h3>A cell’s living boundary</h3><p>Explore the molecular architecture of the plasma membrane.</p></div></a></article>';
+const qList=(list)=>'<ol class="ex-questions">'+list.map(({q,s})=>'<li><a href="'+path(s)+'"><h3>'+e(q)+'</h3><p>'+e(s.title)+'</p></a></li>').join('')+'</ol>';
 const scaleData=[
  ['Atom','0.1 nm',-10,'A representative atomic diameter; atoms have no sharply defined boundary.'],
  ['DNA double helix','2 nm',Math.log10(2e-9),'Approximate diameter of the common B-form DNA helix.'],
@@ -44,8 +44,8 @@ const trails=[
  {name:'Cells that sense and rebuild',intro:'Follow cellular responses from electrical signals to tissue regeneration.',steps:[['A plant that senses touch','the-plant-that-counts','Electrical and calcium signals link touch to a physiological response.'],['Rebuilding a limb','the-salamander-that-rebuilds-a-limb','Cell identity and positional signals coordinate regeneration.'],['Reversing development','the-jellyfish-that-turns-back-time','A distinct example of developmental plasticity.']]},
  {name:'Reading the past',intro:'Three different physical records of events we cannot observe directly.',steps:[['Magnetic stripes','the-ocean-floor-that-records-earths-magnetic-history','Magnetized oceanic rocks preserve evidence of past polarity and plate movement.'],['Ancient air','the-air-trapped-in-ancient-ice','Ice cores preserve climate-related evidence, including gases in trapped bubbles.'],['Distant light','a-telescope-that-looks-into-the-past','Light travel time allows astronomers to observe earlier cosmic epochs.']]}
 ];
-function trailList(){return trails.map(t=>'<section class="ex-trail"><h2>'+e(t.name)+'</h2><p>'+e(t.intro)+'</p><ol>'+t.steps.map(([title,slug,copy])=>'<li><a href="'+path(bySlug(slug))+'"><h3>'+e(title)+'</h3><p>'+e(copy)+'</p><span aria-hidden="true">↗</span></a></li>').join('')+'</ol></section>').join('');}
-function gateway(key,title,desc,art,extra=''){return '<section class="ex-gateway ex-'+key+'" data-ex-gateway="'+key+'"><a class="ex-gateway-link" href="'+route(key)+'"><div class="ex-gateway-copy"><h2>'+e(title)+'</h2><p>'+e(desc)+'</p><span class="ex-cta">Explore this collection ↗</span></div>'+art+'</a>'+extra+'</section>';}
+function trailList(){return trails.map(t=>'<section class="ex-trail"><h2>'+e(t.name)+'</h2><p>'+e(t.intro)+'</p><ol>'+t.steps.map(([title,slug,copy])=>'<li><a href="'+path(bySlug(slug))+'"><h3>'+e(title)+'</h3><p>'+e(copy)+'</p></a></li>').join('')+'</ol></section>').join('');}
+function gateway(key,title,desc,art,extra=''){return '<section class="ex-gateway ex-'+key+'" data-ex-gateway="'+key+'"><a class="ex-gateway-link" href="'+route(key)+'"><div class="ex-gateway-copy"><h2>'+e(title)+'</h2><p>'+e(desc)+'</p><span class="ex-cta">Explore this collection</span></div>'+art+'</a>'+extra+'</section>';}
 const portraits=natural.slice(0,2);
 export function experiencePreviews(){return '<div class="ex-preview-stack">'+
 gateway('wonders','Wonders of Nature','Extraordinary adaptations, hidden ecosystems and living organisms.', '<div class="ex-portrait-pair">'+portraits.map(s=>'<div>'+photo(s)+'<span>'+e(s.title)+'</span></div>').join('')+'</div>', '<div class="ex-preview-credits">'+portraits.map(credit).join('')+'</div>')+
