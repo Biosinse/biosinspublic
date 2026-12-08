@@ -1,0 +1,43 @@
+name: Verify Unit 09 Origin of Life media
+on:
+  push:
+    branches: ['study/reference-led-evolution-rebuild']
+    paths: ['.github/workflows/unit09-origin-of-life-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-origin-of-life-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/study/reference-led-evolution-rebuild'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed originals
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter01
+          mkdir -p "$dest"
+          curl -fLsS --retry 1 --max-time 60 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/e/e2/Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg' -o "$dest/pasteur-wellcome.jpg"
+          curl -fLsS --retry 1 --max-time 60 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/8/8c/Silicified_stromatolite_%28Strelley_Pool_Formation%2C_Paleoarchean%2C_3.35-3.46_Ga%3B_East_Strelley_Greenstone_Belt%2C_Pilbara_Craton%2C_Western_Australia%29_%2815177778617%29.jpg' -o "$dest/strelley-pool.jpg"
+          printf '%s  %s\n' '9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d' "$dest/pasteur-wellcome.jpg" '1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8' "$dest/strelley-pool.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2'
+      - name: Transfer to BioSins media and verify exact public bytes
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: python scripts/r2-migrate.py --path assets/study/unit09/chapter01/pasteur-wellcome.jpg --path assets/study/unit09/chapter01/strelley-pool.jpg --workers 2 --manifest unit09-origin-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-origin-media
+          path: unit09-origin-media.json
+          if-no-files-found: error
