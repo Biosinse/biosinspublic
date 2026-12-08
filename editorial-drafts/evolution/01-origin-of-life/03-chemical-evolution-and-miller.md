@@ -16,6 +16,11 @@ Harold Urey was interested in a strongly reducing model for the early atmosphere
 
 The apparatus circulated materials through a closed glass system. A heated flask represented a source of water vapour. The vapour mixed with methane, ammonia and hydrogen and passed through a region with an electrical discharge. The discharge stood in for one possible natural source of energy, such as lightning. A condenser cooled the mixture so that water and soluble products could collect. The liquid could return to the heated flask, whereas the less volatile products tended to accumulate in the water phase. This arrangement linked evaporation, a gas-phase energy source and condensation without claiming to reproduce the full early Earth.
 
+<figure>
+<a href="figures/miller-circulation.svg"><img src="figures/miller-circulation.svg" width="1440" height="675" loading="lazy" alt="Water vapour mixes with gases, passes through an electrical discharge, cools in a condenser and returns as liquid with soluble products." /></a>
+<figcaption>The gas mixture circulated through the discharge. Cooling moved some of the products into the liquid, where they could accumulate. The schematic follows the material rather than copying the shape of the original glassware.</figcaption>
+</figure>
+
 The atmosphere was an input to the test, not an outcome. The system did not contain the air we breathe, and it was not a model of every possible early atmosphere. The closed system and boiling during the experiment helped address the possibility that organisms had supplied the products. When comparing variants today, otherwise comparable setups without an energy input, tests of the starting mixture and checks for contamination each address a different alternative explanation. It would be incorrect to present all of these modern comparison controls as separately reported in the original short paper.
 
 ### How the products were identified

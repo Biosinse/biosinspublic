@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="675" viewBox="0 0 1440 675" role="img" aria-labelledby="title desc">
+<title id="title">How material circulates in Miller's experiment</title>
+<desc id="desc">Water vapour rises from a heated flask and mixes with methane, ammonia and hydrogen. The gases pass through an electrical discharge, then through a condenser. Water and soluble products collect and return to the flask. Some products accumulate in the liquid.</desc>
+<defs><linearGradient id="shape" x2="0" y2="1"><stop stop-color="#f9fffa"/><stop offset="1" stop-color="#d4e8df"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#366c65"/></marker></defs>
+<rect width="1440" height="675" fill="#f4f9f5"/>
+<g fill="#2e6465" opacity=".10" text-anchor="middle" font-size="21" font-family="Arial, sans-serif">
+<text x="113" y="80" transform="rotate(-17 113 80)">BioSins.com</text><text x="390" y="77" transform="rotate(-17 390 77)">BioSins.com</text><text x="699" y="96" transform="rotate(-17 699 96)">BioSins.com</text><text x="1009" y="80" transform="rotate(-17 1009 80)">BioSins.com</text><text x="1320" y="93" transform="rotate(-17 1320 93)">BioSins.com</text><text x="128" y="217" transform="rotate(-17 128 217)">BioSins.com</text><text x="411" y="215" transform="rotate(-17 411 215)">BioSins.com</text><text x="735" y="215" transform="rotate(-17 735 215)">BioSins.com</text><text x="1038" y="220" transform="rotate(-17 1038 220)">BioSins.com</text><text x="1317" y="218" transform="rotate(-17 1317 218)">BioSins.com</text><text x="120" y="508" transform="rotate(-17 120 508)">BioSins.com</text><text x="434" y="497" transform="rotate(-17 434 497)">BioSins.com</text><text x="709" y="512" transform="rotate(-17 709 512)">BioSins.com</text><text x="1030" y="509" transform="rotate(-17 1030 509)">BioSins.com</text><text x="1290" y="515" transform="rotate(-17 1290 515)">BioSins.com</text></g>
+<g fill="#1c3831" text-anchor="middle" font-family="Arial, sans-serif">
+ <text x="720" y="64" font-size="39" font-weight="700">Miller's closed circulation system</text>
+ <text x="720" y="109" font-size="24">Conceptual diagram, not a scale drawing of the apparatus</text>
+ <g fill="none" stroke="#366c65" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"><path d="M325 325H397"/><path d="M679 325H746"/><path d="M1027 325H1096"/><path d="M1245 417V549H192V424"/></g>
+ <g stroke="#73998d" stroke-width="2" fill="url(#shape)"><rect x="60" y="244" width="260" height="167" rx="29"/><rect x="410" y="244" width="260" height="167" rx="29"/><rect x="760" y="244" width="260" height="167" rx="29"/><rect x="1110" y="244" width="260" height="167" rx="29"/></g>
+ <g font-size="26" font-weight="700"><text x="190" y="289">Heat water</text><text x="540" y="289">Mix gases</text><text x="890" y="289">Apply discharge</text><text x="1240" y="289">Cool and collect</text></g>
+ <g font-size="22">
+  <text x="190" y="338">Vapour rises</text>
+  <text x="540" y="335"><tspan x="540">Methane, ammonia,</tspan><tspan x="540" dy="31">hydrogen and vapour</tspan></text>
+  <text x="890" y="335"><tspan x="890">Electrical energy</tspan><tspan x="890" dy="31">drives reactions</tspan></text>
+  <text x="1240" y="335"><tspan x="1240">A condenser returns</tspan><tspan x="1240" dy="31">water to liquid form</tspan></text>
+  <text x="720" y="525">Liquid returns. Some soluble reaction products accumulate in the water.</text>
+ </g>
+ <text x="720" y="623" font-size="24">The products are analysed separately. A colour change alone does not identify amino acids.</text>
+</g></svg>
