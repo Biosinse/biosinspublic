@@ -79,8 +79,8 @@ with sync_playwright() as p:
             assert nav.value.ok and nav.value.headers["content-type"].startswith("image/svg+xml")
             assert page.url.endswith(src)
             page.goto(ORIGIN + ROOT + "a2/", wait_until="domcontentloaded")
-            expect(page.get_by_text("This chapter is being rebuilt.", exact=False)).to_be_visible()
-            assert not page.locator('[id^="a2-"]').count()
+            expect(page.locator('[data-unit09-cellular="1"]')).to_be_visible()
+            assert not page.locator('.u09a1-note').count()
             assert not errors, errors
             print(f"Chapter release checks passed: {mode}, {w}px")
             c.close()

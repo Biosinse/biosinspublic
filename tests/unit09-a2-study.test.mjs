@@ -19,18 +19,17 @@ test('A2 contains four attributed photographs and six expandable watermarked sch
    assert.match(m[1],/alt="[^"]+"/);assert.match(m[1],/loading="lazy"/);
  }
 });
-test('Unit 09 publishes only the new chapter and preserves the unlisted A2 bookmark',()=>{
+test('Unit 09 Study lists the new Chapter 2 at the stable bookmark',()=>{
  const pages=makeDirectoryPages();
  const root='/exams/csir-net/life-sciences/unit-09/';
  const a1=root+'study/a1/',a2=root+'study/a2/';
- const hub=pages.find(p=>p.path===root+'study/'),wait=pages.find(p=>p.path===a2);
+ const hub=pages.find(p=>p.path===root+'study/'),chapter=pages.find(p=>p.path===a2);
  assert.equal(pages.filter(p=>p.path===a2).length,1);
- assert.ok(hub.content.includes(a1));
- assert.ok(!hub.content.includes(a2));
- assert.match(wait.content,/Earlier draft notes are not part/);
- assert.doesNotMatch(wait.content,/id="a2-\d+"/);
- assert.equal(wait.indexable,false);
- assert.equal(wait.libraryHidden,true);
+ assert.ok(hub.content.includes(a1)&&hub.content.includes(a2));
+ assert.match(chapter.content,/data-unit09-cellular="1"/);
+ assert.doesNotMatch(chapter.content,/Earlier draft notes|class="u09a1-note"/);
+ assert.equal(chapter.indexable,true);
+ assert.notEqual(chapter.libraryHidden,true);
  assert.ok(pages.some(p=>p.path===root+'quick-revision/'));
  assert.ok(!pages.some(p=>p.path===root+'study/a3/'));
 });
