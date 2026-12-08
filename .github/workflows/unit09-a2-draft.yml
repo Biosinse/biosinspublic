@@ -22,7 +22,7 @@ jobs:
   media:
     if: github.ref == 'refs/heads/study/unit09-a2-cellular-evolution'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,8 @@ jobs:
         run: |
           python - <<'PY'
           import hashlib, pathlib, time
+          from email.utils import parsedate_to_datetime
+          from datetime import datetime, timezone
           from urllib.parse import quote
           from urllib.request import Request, urlopen
           from urllib.error import HTTPError, URLError
@@ -56,8 +58,13 @@ jobs:
                   except (HTTPError,URLError) as error:
                       if attempt==4 or isinstance(error,HTTPError) and error.code not in (429,500,502,503,504): raise
                       retry=error.headers.get('Retry-After','') if isinstance(error,HTTPError) else ''
-                      delay=max(15*2**attempt,int(retry) if retry.isdigit() else 0)
-                      if delay>180: raise
+                      delay=60*2**attempt
+                      if retry.isdigit(): delay=max(delay,int(retry))
+                      elif retry:
+                          try: delay=max(delay,(parsedate_to_datetime(retry)-datetime.now(timezone.utc)).total_seconds())
+                          except (ValueError,TypeError): pass
+                      if delay>600: raise
+                      print('Source throttled; respecting retry interval:',round(delay),flush=True)
                       time.sleep(delay)
               assert len(raw)<20_000_001
               if sha1: assert hashlib.sha1(raw).hexdigest()==sha1
@@ -85,8 +92,11 @@ jobs:
                               assert encoded.size==variant.size
                               error=sum(ImageStat.Stat(ImageChops.difference(variant,encoded.convert('RGB'))).mean)/3
                               assert error<3.0,(dest,width,error)
+                          if out.stat().st_size>=len(raw):
+                              out.unlink()
+                              continue
                           print(out.name,out.stat().st_size,variant.size,round(error,3),flush=True)
-              time.sleep(2)
+              time.sleep(5)
           PY
       - name: Verify and upload immutable R2 media
         env:
