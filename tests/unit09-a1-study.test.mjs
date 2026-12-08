@@ -8,6 +8,11 @@ const html=unit09A1Study();
 test('A1 covers exactly ten distinct sequential study groups',()=>{
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])),Array.from({length:10},(_,i)=>i+1));
  assert.equal((html.match(/class="u09a1-note"/g)||[]).length,10);
+ assert.deepEqual([...html.matchAll(/<h2>1\.(\d+) /g)].map(m=>Number(m[1])),Array.from({length:10},(_,i)=>i+1));
+ assert.doesNotMatch(html,/A1\.\d+|—|--|Exam focus:/);
+ assert.ok((html.match(/<ol class="u09a1-teaching-list">/g)||[]).length>=4);
+ assert.ok((html.match(/<ul class="u09a1-teaching-list">/g)||[]).length>=5);
+ assert.ok((html.replace(/<[^>]*>/g,' ').match(/\S+/g)||[]).length>3000);
  assert.doesNotMatch(html,/id="a2-/);
 });
 test('A1 uses six attributed source images and six original SVG figures',()=>{
@@ -33,4 +38,22 @@ test('Unit 09 Study links to exactly one A1 reader and retains Unit 09 quick rev
  assert.ok(pages.find(p=>p.path===root+'study/').content.includes(route));
  assert.ok(pages.some(p=>p.path===root+'quick-revision/'));
  assert.doesNotMatch(matches[0].content,/id="a2-/);
+});
+
+test('Study landing page introduces evolution before chapter selection; A2 remains separate',()=>{
+ const pages=makeDirectoryPages();
+ const root='/exams/csir-net/life-sciences/unit-09/study/';
+ const hub=pages.find(p=>p.path===root);
+ assert.ok(hub.content.indexOf('Introduction to Evolution')>=0);
+ assert.ok(hub.content.indexOf('Introduction to Evolution')<hub.content.indexOf(root+'a1/'));
+ assert.ok(hub.styles.includes('/css/unit09-textbook.css'));
+ assert.match(hub.content,/Heritable variation/);
+ assert.match(hub.content,/Genetic drift/);
+ assert.ok(hub.content.includes(root+'a2/'));
+ assert.ok(!pages.some(p=>p.path===root+'a3/'));
+ const chapter=pages.find(p=>p.path===root+'a1/');
+ assert.ok(chapter.styles.includes('/css/unit09-textbook.css'));
+ const miller=html.slice(html.indexOf('id="a1-5"'),html.indexOf('id="a1-6"'));
+ assert.match(miller,/<h3>Experimental procedure<\/h3><ol/);
+ assert.equal((miller.match(/<ol class="u09a1-teaching-list">.*?<\/ol>/g)||[]).length,1);
 });
