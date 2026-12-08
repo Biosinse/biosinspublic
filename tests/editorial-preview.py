@@ -22,6 +22,7 @@ PAGES={
  "11-practice":"/exams/csir-net/life-sciences/practice/",
  "12-english-practice":"/exams/english-practice/",
  "13-daily-why":"/explore/daily-why/",
+ "16-explore":"/explore/",
  "14-ssc":"/exams/general/central/ssc/",
  "15-general-study-languages":"/exams/general/study/languages/",
 }
@@ -56,6 +57,7 @@ with sync_playwright() as p:
                         assert page.locator("#paths").evaluate("(e)=>e.nextElementSibling.classList.contains('dw-home')")
                         assert page.locator(".studio-hero").evaluate("e=>e.nextElementSibling.id==='paths'")
                         assert page.locator("#my-exams,.hub-quick-grid").count()==0
+                        assert page.locator("main a[href='/subjects/general-kannada/'],main a[href='/exams/general/study/']").count()==0
                         assert page.locator(".home-access-note").inner_text()=="Free access · No compulsory registration"
                         assert page.locator(".home-principles dt").count()==4
                         story=page.locator(".home-featured-story")
@@ -78,7 +80,7 @@ with sync_playwright() as p:
                             const css=s=>getComputedStyle(document.querySelector(s));
                             return css('.studio-paths').borderRadius==='0px' &&
                                 css('.open-community').borderRadius==='0px' &&
-                                css('.studio-hero').borderRadius!==css('#my-exams').borderRadius &&
+                                css('.studio-hero').borderRadius!==css('.studio-paths').borderRadius &&
                                 css('.home-library-band').backgroundColor!==css('.hub-home-footer').backgroundColor &&
                                 document.documentElement.scrollWidth<=innerWidth+1;
                         }""")
