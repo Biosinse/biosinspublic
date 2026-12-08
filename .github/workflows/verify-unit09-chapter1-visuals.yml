@@ -1,0 +1,47 @@
+name: Verify live Chapter 1 visual expansion
+on:
+  push:
+    branches: ['verify/unit09-chapter1-visual-production']
+    paths: ['.github/workflows/verify-unit09-chapter1-visuals.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Check the published reconstruction and verify both pages in four configurations
+        run: |
+          python - <<'PY'
+          from urllib.request import urlopen, Request
+          import time
+          from pathlib import Path
+          origin='https://www.biosins.com'
+          root='/exams/csir-net/life-sciences/unit-09/study/'
+          for attempt in range(30):
+              try:
+                  with urlopen(Request(origin+root+'a1/?verify=c1e3f09',headers={'Cache-Control':'no-cache','User-Agent':'BioSins production verification'}),timeout=15) as response:
+                      html=response.read().decode('utf-8')
+                  if 'Origin (sample line)' in html and 'Cross-section of a simplified fatty-acid bilayer' in html:
+                      print('Published reconstruction detected',flush=True)
+                      break
+              except Exception as error:
+                  print(type(error).__name__,str(error)[:120],flush=True)
+              if attempt==29: raise RuntimeError('New textbook not detected on published site')
+              time.sleep(10)
+          path=Path('tests/unit09-a1-browser.py')
+          source=path.read_text().replace('ORIGIN = "https://a1-preview.test"','ORIGIN = "https://www.biosins.com"').replace('            ctx.route("**/*",serve)\n','')
+          source=source.replace('            select_theme(page,theme)\n            expect(page.locator("#u09-intro-title"))', '            select_theme(page,theme)\n            assert "10% to 50%" in page.locator(".u09-introduction").inner_text()\n            expect(page.locator("#u09-intro-title"))')
+          exec(compile(source,str(path),'exec'),{'__file__':str(path.resolve()),'__name__':'__main__'})
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-chapter1-visual-previews
+          path: a1-preview/
+          if-no-files-found: warn
