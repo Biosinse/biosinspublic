@@ -10,7 +10,7 @@ import {practicePanel} from './biology-practice.mjs';
 import {scientificIcon,scientificSymbol,examSymbol,paperSymbol,unitSymbol} from './scientific-icons.mjs';
 import {upesscRoot,zoologyUnits,unitUrl} from '../data/upessc.mjs';
 
-import {examDirectory,groups,yearSlots} from '../data/exam-directory.mjs';
+import {examDirectory,groups,yearSlots,activeExamsForGroup} from '../data/exam-directory.mjs';
 import {pageIntro,escape,icon,button,preparationBanner} from './ui.mjs';
 import {ecologyRoot} from '../data/ecology.mjs';
 const root=e=>'/exams/'+e.slug+'/';
@@ -67,12 +67,14 @@ const lsYearGrid=url=>grid(lsYears.map(y=>{const cycles=lsEntries(y);return card
 const lsNotice='<div class="directory-notice"><strong>Session and shift archive</strong><p>Years follow the official examination cycle, not the calendar date on which the exam took place. Distinct shifts, merged cycles and regional re-examinations are listed separately. Printed booklet codes A, B and C are variants of an examination, not additional shifts. Additional booklet codes require source verification. Pending entries are not yet playable; no duplicate or invented papers are created.</p></div>';
 
 const categoryRoot=key=>'/exams/category/'+key+'/';
-const categoryInfo={ug:['Undergraduate entrance exams','NEET, CUET UG, IISER, NEST and KCET.','cap'],pg:['Postgraduate entrance exams','CUET PG, GATE, IIT JAM, GAT-B and AIIMS.','flask'],research:['Research & PhD entrances','Research fellowships, eligibility and doctoral entrances.','microscope'],teaching:['Teaching & eligibility exams','UGC NET, KSET, SET and assistant professor exams.','chalkboard'],applied:['Agriculture, health & applied biosciences','Specialised agricultural, biomedical and pharmacy pathways.','farm']};
+const categoryInfo={ug:['Undergraduate examinations','KCET, CUET UG and NEET UG; quick access to KSET eligibility.','cap'],pg:['Postgraduate examinations','GATE Life Sciences, Biotechnology and Ecology & Evolution.','flask'],research:['Research & PhD examinations','CSIR NET and GATE Life Sciences and Biotechnology.','microscope'],teaching:['Teaching & eligibility examinations','SET and Karnataka SET.','chalkboard'],applied:['Agriculture, health & applied biosciences','Specialised agricultural, biomedical and pharmacy pathways.','farm']};
 const cuetLevelRoot=level=>'/exams/cuet/'+level+'/';
 const cuetPapers=(e,level)=>e.papers.filter(p=>p.slug.startsWith(level+'-'));
 const cuetCard=(e,level)=>card(cuetLevelRoot(level),'CUET '+level.toUpperCase(),e.cycle||'Exam pathway',cuetPapers(e,level).length+' subject or paper pathways',examSymbol(e.slug));
 const directSubject=e=>e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug);
-const categoryExams=key=>examDirectory.flatMap(e=>e.slug==='cuet'?(key==='ug'||key==='pg'?[cuetCard(e,key)]:[]):e.group===key?[card(e.existing||(directSubject(e)?paperRoot(e,e.papers[0]):root(e)),e.name,e.cycle||'Exam pathway',directSubject(e)?e.papers[0].name:e.papers.length+' subject or paper pathways',examSymbol(e.slug))]:[]);
+const categoryExamCard=(e,key)=>e.slug==='cuet'?cuetCard(e,'ug'):card(e.existing||(directSubject(e)?paperRoot(e,e.papers[0]):root(e)),e.slug==='csir-net'?'Joint CSIR–UGC NET':e.name,e.slug==='kset'&&key==='ug'?'Teaching eligibility (not UG entrance)':e.cycle||'Exam pathway',directSubject(e)?e.papers[0].name:e.papers.length+' subject or paper pathways',examSymbol(e.slug));
+const categoryExams=key=>activeExamsForGroup(key).map(e=>categoryExamCard(e,key));
+const categoryBody=key=>key==='research'?'<h2 class="directory-heading">Research eligibility</h2>'+grid(activeExamsForGroup(key).filter(e=>e.slug==='csir-net').map(e=>categoryExamCard(e,key)))+'<h2 class="directory-heading">PhD entrance pathways</h2>'+grid(activeExamsForGroup(key).filter(e=>e.slug!=='csir-net').map(e=>categoryExamCard(e,key))):grid(categoryExams(key));
 export function directoryLanding(){return grid(groups.map(([key])=>{const [title,copy,symbol]=categoryInfo[key];const count=categoryExams(key).length;return card(categoryRoot(key),title,count+' exam pathways',copy,symbol);}));}
 const actions=(url,unit=false)=>'<div class="directory-grid directory-actions">'+[card(url+'study/','Study','Learn','Detailed lessons and concept explanations.','book'),card(url+'quick-revision/','Quick Revision','Review','Concise revision material.','spark'),card(url+'previous-year-papers/','Previous Year Papers','Explore archives',unit?'Unit-tagged questions by year.':'Browse examination papers by year.','paper'),card(url+'practice/','Practice at Your Own Pace','Personalise','Choose units, sections, topics and question count.','practice')].join('')+'</div>';
 const yearGrid=(url,exam,paper)=>grid(yearSlots.map(y=>{const py=exam&&paper?originalPaper(exam.slug,paper.slug,y):null;return card(url+y+'/',String(y),py?'Original paper available':'Archive year',py?py.session+' · '+py.questions.length+' questions · Attend or view':'Check paper availability.','calendar');}));
@@ -96,13 +98,13 @@ const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>{
 };
 for(const [key] of groups){
  const [title,copy]=categoryInfo[key];
- add(categoryRoot(key),title,'Choose an examination to continue.',[...base,[title]],grid(categoryExams(key)),true);
+ add(categoryRoot(key),title,'Choose an examination to continue.',[...base,[title]],categoryBody(key),true);
 }
 for(const e of examDirectory){
  if(e.existing)continue;
  if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base:[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]],yearSlots});continue;}
  const er=root(e), categoryCrumbs=[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]], ec=[...categoryCrumbs,[e.name,er]];
- if(!(directSubject(e)))add(er,e.name,e.slug==='cuet'?'Choose your examination level.':'Choose your subject or examination paper.',[...categoryCrumbs,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?grid(['ug','pg'].map(level=>cuetCard(e,level))):(['kset','ugc-net-biosciences'].includes(e.slug)?grid([card(e.slug==='kset'?er+'paper-1/':'/exams/ugc-net-paper-1/','Paper I','Common paper','Teaching and research aptitude','chalkboard'),card(er+'paper-ii/','Paper II','Subject paper','Choose a subject','book')]):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))))),e.slug==='csir-net'||e.slug==='upessc');
+ if(!(directSubject(e)))add(er,e.slug==='cuet'?'CUET UG':e.name,e.slug==='cuet'?'Undergraduate subject pathways.':'Choose your subject or examination paper.',[...categoryCrumbs,[e.name]],(e.note?'<p class="directory-notice">'+escape(e.note)+'</p>':'')+source(e.source)+(e.legacy?'<p>'+button('Existing Assistant Professor subject directory',e.legacy,'outline')+'</p>':'')+(e.slug==='cuet'?grid([cuetCard(e,'ug')]):(['kset','ugc-net-biosciences'].includes(e.slug)?grid([card(e.slug==='kset'?er+'paper-1/':'/exams/ugc-net-paper-1/','Paper I','Common paper','Teaching and research aptitude','chalkboard'),card(er+'paper-ii/','Paper II','Subject paper','Choose a subject','book')]):grid(e.papers.map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))))),e.slug==='csir-net'||e.slug==='upessc');
  if(e.slug==='cuet')for(const level of ['ug','pg']){
   const title='CUET '+level.toUpperCase(), categoryTitle=categoryInfo[level][0];
   add(cuetLevelRoot(level),title,'Choose your subject or examination paper.',[...base,[categoryTitle,categoryRoot(level)],[title]],source(cuetPapers(e,level)[0]?.source||e.source)+grid(cuetPapers(e,level).map(p=>card(paperRoot(e,p),p.name,p.code,p.units.length+' study units',paperSymbol(p.slug,p.name)))),true);
