@@ -10,6 +10,11 @@ The first part of Earth's history is called the **Hadean**. Collisions between g
 
 A grain of zircon from the Jack Hills of Western Australia was dated to about 4.40 billion years ago. The zircon is older than the sedimentary material in which it was later deposited. Its uranium and lead isotopes help determine when it crystallised. Its oxygen isotopes tell us something different. The measured ratio is consistent with the zircon forming from a melt that incorporated crust previously altered by low-temperature interaction with water. This is indirect evidence that liquid water could already occur near the surface. It is not a fossil or a direct measurement of the size, depth or temperature of an early ocean.
 
+<figure>
+<a href="figures/zircon-two-lines-of-evidence.svg"><img src="figures/zircon-two-lines-of-evidence.svg" width="1440" height="660" loading="lazy" alt="The uranium and lead measurements estimate the crystallisation age, while the oxygen-isotope ratio provides indirect evidence of earlier interaction between rock and liquid water." /></a>
+<figcaption>Two measurements on zircon answer different questions. The age dates the crystal itself; the oxygen ratio tells us something about the material from which the crystal formed. This schematic does not show measured ratios or a dated timeline for the first ocean.</figcaption>
+</figure>
+
 Rain and flowing water also change the chemistry of a landscape. As water reacts with rock, it carries dissolved ions into streams, lakes or seas. Some ions later precipitate back into minerals, so a body of water is not simply a one-way collection of everything weathered from the land. Water can bring chemical ingredients together, but it can also dilute them. A shallow pool that loses water through evaporation offers quite different possibilities from a well-mixed ocean. This difference matters when we ask how small molecules could have met one another often enough to form larger ones.
 
 ### What gases surrounded the early Earth?
