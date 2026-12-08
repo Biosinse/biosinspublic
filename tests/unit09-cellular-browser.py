@@ -64,7 +64,15 @@ with sync_playwright() as p:
             expect(reader.locator('#cellular-4 h2')).to_be_in_viewport()
             for img in reader.locator('img').all():
                 img.scroll_into_view_if_needed()
-                assert img.evaluate("async i=>{await i.decode();return i.naturalWidth>0 && i.naturalHeight>0}")
+                # Firefox can defer the initial lazy-image request after scrolling.
+                # Wait for actual loaded dimensions before checking the decoder.
+                image_handle = img.element_handle()
+                try:
+                    page.wait_for_function("i=>i.complete && i.currentSrc && i.naturalWidth>0 && i.naturalHeight>0",
+                                           arg=image_handle, timeout=12000)
+                    assert img.evaluate("async i=>{await i.decode();return i.naturalWidth>0 && i.naturalHeight>0}")
+                except Exception as exc:
+                    raise AssertionError(img.evaluate("i=>({src:i.src,currentSrc:i.currentSrc,complete:i.complete,width:i.naturalWidth})")) from exc
                 assert img.evaluate("i=>{const r=i.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&getComputedStyle(i).objectFit==='contain'}")
             for i in (0,4):
                 link=reader.locator('.u09-origin-enlarge').nth(i)
