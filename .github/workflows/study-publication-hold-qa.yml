@@ -1,0 +1,33 @@
+name: Non-Kannada study withdrawal QA
+on:
+  push:
+    branches: ['maintenance/withdraw-non-kannada-study-notes']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/study-publication-hold.test.mjs
+      - run: npm run build
+      - name: Check public HTML and search metadata
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          import {makePages} from './components/pages.mjs';
+          import {shouldWithdrawStudyPage} from './scripts/study-publication-hold.mjs';
+          const paths=makePages().filter(shouldWithdrawStudyPage).map(p=>p.path);
+          const catalogue=JSON.parse(readFileSync('dist/data/catalog.json','utf8')).catalog;
+          const library=JSON.parse(readFileSync('dist/data/library-index.json','utf8'));
+          const sitemap=readFileSync('dist/sitemap.xml','utf8');
+          for(const p of paths){
+            const html=readFileSync('dist'+p+'index.html','utf8');
+            if(!html.includes('Study material is currently unavailable')||html.includes('u09a1-reader'))throw Error(p+' still has reading content');
+            if(sitemap.includes(p+'</loc>')||catalogue.some(x=>x.url===p)||JSON.stringify(library).includes('"url":"'+p+'"'))throw Error(p+' still indexed');
+          }
+          console.log('Verified withdrawn public routes:',paths.length);
+          JS
