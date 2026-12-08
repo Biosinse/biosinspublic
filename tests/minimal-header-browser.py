@@ -41,7 +41,7 @@ with sync_playwright() as p:
                 else:
                     expect(header.locator(".menu-toggle")).not_to_be_visible()
                 if path=="/":
-                    expect(page.locator('.studio-portals a[href="/exams/csir-net/life-sciences/"]')).to_be_visible()
+                    expect(page.locator('.studio-portals a[href="/biology/"]')).to_be_visible()
                     expect(page.locator('.studio-portals a[href="/exams/general/"]')).to_be_visible()
                     expect(page.locator("#select-exam")).to_have_count(0)
                     header.screenshot(path=str(OUT/f"{width}-{theme}.png"))
