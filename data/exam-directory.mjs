@@ -16,7 +16,7 @@ const environment=['Ecology','Biodiversity and conservation','Environmental chem
 const agriculture=['Agronomy','Genetics and plant breeding','Soil science','Plant pathology','Entomology','Horticulture','Agricultural biotechnology'];
 const p=(slug,name,code,units,extra={})=>({slug,name,code,units,...extra});
 const e=(slug,name,group,source,papers,extra={})=>({slug,name,group,source,papers,...extra});
-export const groups=[['ug','Undergraduate & integrated science entrances'],['pg','Postgraduate & technical entrances'],['research','Research fellowships & PhD entrances'],['teaching','Teaching & eligibility examinations'],['applied','Agriculture, health & applied biosciences']];
+export const groups=[['ug','Undergraduate examinations'],['pg','Postgraduate examinations'],['research','Research & PhD examinations'],['teaching','Teaching & eligibility examinations']];
 export const examDirectory=[
  e('neet-ug','NEET UG','ug','https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/',[p('botany','Botany','Study division', ['Plant diversity','Structural organisation in plants','Cell structure and function','Plant physiology','Sexual reproduction in flowering plants','Genetics and evolution','Biotechnology','Ecology and environment']),p('zoology','Zoology','Study division',['Animal diversity','Structural organisation in animals','Cell structure and function','Human physiology','Human reproduction and reproductive health','Genetics and evolution','Human health and disease','Biotechnology','Ecology and environment'])],{cycle:'2026',note:'Botany and Zoology are BioSins study divisions of the official combined Biology syllabus; shared units may appear in both.'}),
  e('cuet','CUET UG & PG','ug',ntaPG,[p('ug-biology','CUET UG · Biology / Biological Science / Biotechnology / Biochemistry','304',['Reproduction','Genetics and evolution','Biology and human welfare','Biotechnology and its applications','Ecology and environment'],{source:ntaUG,cycle:'2026'}),p('ug-agriculture','CUET UG · Agriculture','302',agriculture,{source:ntaUG}),p('ug-environment','CUET UG · Environmental Science','307',environment,{source:ntaUG}),p('ug-anthropology','CUET UG · Anthropology','303',['Human evolution','Human genetics','Biological anthropology','Culture and society'],{source:ntaUG}),p('ug-home-science','CUET UG · Home Science','315',['Food and nutrition','Human development','Textiles','Resource management'],{source:ntaUG}), ...[
@@ -49,3 +49,14 @@ export const examDirectory=[
  e('upessc','Assistant Professor · UPESSC / UPHESC','teaching','',[p('zoology','Zoology','72',zoologySyllabusUnits.map(u=>u.title))],{legacy:'/exams/assistant-professor/',note:'Existing subject directory and syllabus pages are preserved.'})
 ];
 export const yearSlots=[2026,2025,2024,2023,2022,2021];
+
+ // Active navigation only. Original exam definitions remain available for future expansion.
+export const activeExamSlugs=Object.freeze({
+ ug:['kcet','cuet','neet-ug','kset'],
+ pg:['gate-xl','gate-bt','gate-ey'],
+ research:['csir-net','gate-xl','gate-bt'],
+ teaching:['set-slet','kset']
+});
+export const activeExamsForGroup=group=>(activeExamSlugs[group]||[]).map(slug=>examDirectory.find(e=>e.slug===slug)).filter(Boolean);
+export const activePapersForExam=e=>e.slug==='cuet'?e.papers.filter(p=>p.slug.startsWith('ug-')):e.papers;
+export const activeBiologyExamSlugs=new Set(Object.values(activeExamSlugs).flat());
