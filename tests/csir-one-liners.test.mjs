@@ -175,3 +175,18 @@ test('Audited A3 replaces the prior panel with ten ordered groups and 43 unique 
  assert.ok(!items.some(x=>x[0]==='Mutarotation'));assert.ok(oneLinerCollections[1][1].items.some(x=>x[0]==='Mutarotation'));
  assert.ok(items.some(x=>x[0]==='Atropisomers'));
 });
+
+
+test('A3 illustration styling is scoped and stereochemical diagram labels retain their reviewed conventions',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const css=readFileSync(new URL('../css/csir-one-liners.css',import.meta.url),'utf8');
+ assert.match(css,/\.one-liner-figure\[data-figure\^="a3-"\] svg\{background:transparent;border:0/);
+ const {stereochemistryDiagrams:d}=await import('../data/csir-one-liners-stereochemistry-diagrams.mjs');
+ assert.equal(Object.keys(d).length,43);
+ assert.match(d['R and S assignment'].svg,/R · clockwise/);
+ assert.match(d['R and S assignment'].svg,/S · anticlockwise/);
+ assert.match(d['Pro-R and pro-S groups'].caption,/Right H is pro-R and left H is pro-S/);
+ assert.match(d['Cysteine stereochemistry'].caption,/CH₂SH \(2\), COOH \(3\)/);
+ assert.match(d['Torsion angle'].svg,/Plane ABC/);assert.match(d['Torsion angle'].svg,/Plane BCD/);
+ for(const name of ['Alpha and beta D-glucopyranose','Alpha and beta L-glucopyranose']) assert.match(d[name].caption,/Other substituents are omitted/);
+});
