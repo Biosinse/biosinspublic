@@ -100,6 +100,8 @@ for(const [key] of groups){
  const [title,copy]=categoryInfo[key];
  add(categoryRoot(key),title,'Choose an examination to continue.',[...base,[title]],categoryBody(key),true);
 }
+// Retain the legacy category URL for existing breadcrumbs, without a visible landing card.
+add(categoryRoot('applied'),'Agriculture, health & applied biosciences','This pathway is reserved for future expansion.',[...base,['Archived category']],preparationBanner('/exams/','Browse current examinations'),false).libraryHidden=true;
 for(const e of examDirectory){
  if(e.existing)continue;
  if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base:[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]],yearSlots});continue;}
