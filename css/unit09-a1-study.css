@@ -20,3 +20,6 @@
 .u09a1-zoom{overflow:auto;max-width:100%;padding:.5rem 0}
 .u09a1-zoom svg{width:1000px;max-width:none}
 @media(max-width:600px){.u09a1-section{padding:1.1rem 0}.u09a1-figure{margin:1rem 0 1.4rem}.u09a1-table th,.u09a1-table td{padding:.5rem;font-size:.86rem}}
+
+/* A transparent published SVG has black labels: keep its intended light canvas in both themes. */
+.u09a1-figure .u09a1-published-svg{background:#fff}
