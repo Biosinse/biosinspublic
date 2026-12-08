@@ -7,7 +7,7 @@ const readerPaths=new Set([
  'components/csir-one-liners.mjs','css/csir-one-liners.css','js/csir-one-liners.js',
  'tests/csir-one-liners.test.mjs','tests/csir-one-liners-browser.py',
  'scripts/build-one-liner-fixture.mjs','scripts/one-liner-validation-scope.mjs',
- 'tests/one-liner-validation-scope.test.mjs'
+ 'tests/one-liner-validation-scope.test.mjs','data/csir-one-liner-diagrams.mjs'
 ]);
 const workflowPaths=new Set([
  '.github/workflows/validate.yml','.github/workflows/pages.yml',
