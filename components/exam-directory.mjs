@@ -1,3 +1,4 @@
+import {unit09StudyIntroduction} from './unit09-study-introduction.mjs';
 import {unit09A2Study} from './unit09-a2-study.mjs';
 import {unit09A1Study} from './unit09-a1-study.mjs';
 import {addGateXLPages} from './gate-xl-2027.mjs';
@@ -171,12 +172,13 @@ for(const e of examDirectory){
  const isUnit09=lsArchive(e,p)&&i===8;
  if(isUnit09){
   const a1=ur+'study/a1/';
-  add(a1,'A1 — Origin of Life and Early Evolution','CSIR NET study notes, from prebiotic chemistry to early cellular ancestry.',[...uc,['Study',ur+'study/'],['A1']],unit09A1Study(),true).styles.push('/css/unit09-a1-study.css');
+  add(a1,'1. Origin of Life and Early Evolution','From the properties of life to the emergence of hereditary cellular systems.',[...uc,['Study',ur+'study/'],['Chapter 1']],unit09A1Study(),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
   const a2=ur+'study/a2/';
   add(a2,'A2 — Evolution of Cellular Structures and Functions','CSIR NET study notes on metabolic innovations, eukaryogenesis and endosymbiosis.',[...uc,['Study',ur+'study/'],['A2']],unit09A2Study(),true).styles.push('/css/unit09-a1-study.css');
-  existing=grid([card(a1,'A1 — Origin of Life and Early Evolution','Study notes','Early Earth, chemical evolution, protocells, RNA world and LUCA.','book'),card(a2,'A2 — Evolution of Cellular Structures and Functions','Study notes','Cellular diversification, oxygenation, eukaryogenesis and organelle evolution.','book')]);
+  existing=unit09StudyIntroduction()+grid([card(a1,'1. Origin of Life and Early Evolution','Study','Living systems, early Earth, origin-of-life experiments and the first cells.','book'),card(a2,'A2 — Evolution of Cellular Structures and Functions','Study notes','Cellular diversification, oxygenation, eukaryogenesis and organelle evolution.','book')]);
  }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
+ if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
  if(lsArchive(e,p)){const target=pages.find(page=>page.path===tableUnitUrl(i));pages.push({...target,path:ur+'quick-revision/',indexable:false});}else add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
  add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+(lsArchive(e,p)?lsYearGrid(ua):yearGrid(ua))+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
