@@ -45,7 +45,11 @@ with sync_playwright() as p:
             expect(page).to_have_url(ORIGIN+ROOT+"a1/")
             select_theme(page,theme)
             expect(page.locator(".u09a1-reader section[id^='a1-']")).to_have_count(10)
-            expect(page.locator(".u09a1-figure")).to_have_count(12)
+            expect(page.locator(".u09a1-figure")).to_have_count(21)
+            expect(page.locator(".u09a1-figure img")).to_have_count(6)
+            expect(page.locator(".u09a1-figure:has(>svg)")).to_have_count(15)
+            for section in page.locator(".u09a1-reader section[id^='a1-']").all():
+                assert section.locator(".u09a1-figure").count()>0
             expect(page.locator("#a1-5 h2")).to_have_text("1.5 Testing chemical evolution: the Miller–Urey experiment")
             expect(page.locator("#a1-5 ol li")).to_have_count(6)
             assert page.locator("#a1-5 ol").evaluate("e=>getComputedStyle(e).listStyleType")=="decimal"
@@ -64,6 +68,7 @@ with sync_playwright() as p:
             assert page.locator(".u09a1-published-svg").evaluate("i=>getComputedStyle(i).backgroundColor")=="rgb(255, 255, 255)"
             for fig in page.locator(".u09a1-figure:has(>svg)").all():
                 assert fig.locator(":scope > svg text[opacity='.10']").count()==15
+                assert fig.locator(":scope > svg").evaluate("""s=>[...s.querySelectorAll('text:not([opacity])')].every(t=>{const b=t.getBBox();return b.x>=0&&b.y>=0&&b.x+b.width<=720&&b.y+b.height<=350})"""),fig.locator(":scope > svg").get_attribute("aria-label")
                 fig.locator("summary").click()
                 expect(fig.locator(".u09a1-zoom")).to_be_visible()
                 fig.locator("summary").click()
