@@ -154,7 +154,7 @@ def run(browser, width):
     expect(page.locator(".directory-grid[data-view=list]").first).to_be_visible()
     expect(page.locator("main a.directory-card")).to_have_count(14)
     page.get_by_role("button",name="Card view",exact=True).click()
-    expect(page.locator(".directory-grid[data-view=card]").first).to_be_visible()
+    expect(page.locator(".directory-grid[data-view=cards]").first).to_be_visible()
     expect(page.locator("main a.directory-card")).to_have_count(14)
     page.locator('main a[href="'+CSIR+'quick-revision/high-yield-tables/unit-02/"]').click()
     check(page, CSIR+"quick-revision/high-yield-tables/unit-02/")
