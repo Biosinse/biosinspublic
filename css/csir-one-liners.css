@@ -73,3 +73,14 @@
 .one-liner-figure figcaption{font:400 12px/1.5 var(--sans);color:var(--muted);text-align:center;margin-top:2px}
 html[data-reading-dark=true] .one-liner-svg .chem-o{fill:#ff9999}html[data-reading-dark=true] .one-liner-svg .chem-n{fill:#90c6ff}html[data-reading-dark=true] .one-liner-svg .chem-s{fill:#f2d06d}html[data-reading-dark=true] .one-liner-svg .chem-p{fill:#ffc18a}
 @media(max-width:480px){.one-liner-figure{margin-top:8px;max-width:320px}}
+
+/* SVGs are schematic; phase symbols are explicit, and colors are not the sole carrier of meaning. */
+.one-liner-svg{overflow:hidden}
+.one-liner-svg .ol-lone-pair{fill:currentColor}
+.one-liner-svg .ol-inner-lobe{fill:color-mix(in srgb,var(--surface) 66%,#5ca6d3);fill-opacity:1}
+html[data-reading-dark=true] .one-liner-svg .ol-proton{fill:#df737b}
+html[data-reading-dark=true] .one-liner-svg .ol-neutron{fill:#a6b2c3}
+html[data-reading-dark=true] .one-liner-svg .ol-electron{fill:#83b8ee}
+html[data-reading-dark=true] .one-liner-svg .ol-on-fill{fill:#141c26}
+html[data-reading-dark=true] .one-liner-svg .ol-band{fill:#68c9ae}
+.one-liner-svg .ol-on-fill{font-weight:700}
