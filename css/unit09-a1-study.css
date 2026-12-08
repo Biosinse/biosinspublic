@@ -5,7 +5,7 @@
 .u09a1-section h2{font-size:clamp(1.18rem,2.5vw,1.65rem);line-height:1.35;margin:0 0 1rem}
 .u09a1-figure{max-width:700px;margin:1.4rem auto 1.8rem;text-align:center}
 .u09a1-figure a:first-child{display:block;width:fit-content;max-width:100%;margin:0 auto;cursor:zoom-in}
-.u09a1-figure img,.u09a1-figure svg{display:block;max-width:100%;width:auto;height:auto;object-fit:contain;border-radius:8px;margin:auto}
+.u09a1-figure img,.u09a1-figure svg{display:block;max-width:100%;width:auto;height:auto;object-fit:contain;border-radius:0;margin:auto}
 .u09a1-figure svg{width:100%;min-width:0}
 .u09a1-figure figcaption{font-size:.92rem;line-height:1.5;margin:.7rem auto 0}
 .u09a1-figure figcaption small{display:block;font-size:.8rem;margin:.35rem 0 0;line-height:1.5}
