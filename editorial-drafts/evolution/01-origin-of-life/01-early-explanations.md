@@ -32,7 +32,12 @@ Francesco Redi tested whether maggots arise from decaying meat or from adult fli
 | Covered with gauze | Yes | No | Larvae do not appear on the meat; eggs or larvae may be present on the gauze. |
 | Sealed | No free exchange | No | No fly larvae develop on the meat. |
 
-The gauze-covered container is particularly important. Air can still enter, but adult flies cannot reach the meat. If the meat and air were sufficient to produce maggots, larvae should have appeared on the protected meat. Instead, their occurrence depended on access by the parent insects. The meat was a source of food for the larvae, not their source of origin.
+<figure>
+<a href="figures/redi-controlled-comparison.svg"><img src="figures/redi-controlled-comparison.svg" width="1440" height="660" loading="lazy" alt="Three meat containers compared: open, gauze-covered and sealed. Flies reach the meat only in the open container. Eggs may remain on the gauze." /></a>
+<figcaption>An original reconstruction of the experimental comparison, not a historical photograph. The gauze is the crucial control: it admits air but keeps adult flies away from the meat.</figcaption>
+</figure>
+
+The gauze-covered container is particularly important. Air can still enter, but adult flies cannot reach the meat. If the meat and air were sufficient to produce maggots, larvae should have appeared on the protected meat. Instead, their occurrence depended on access by the parent insects. The meat was food for the larvae, not their source of origin. Redi described several trials; the three containers here represent the key comparisons rather than a record of a single trial. His <a href="https://www.biodiversitylibrary.org/bibliography/8123">published experiments</a> describe the comparison in more detail.
 
 Redi's experiment dealt with insects. It did not settle the question of microorganisms, which cannot ordinarily be seen without a microscope.
 
@@ -60,7 +65,7 @@ Pasteur's flask had an open neck with a deep bend. This shape allowed the air in
 
 <figure>
 <a href="https://media.biosins.com/media/v1/d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55/assets/study/unit09/a1/pasteur.jpg"><img src="https://media.biosins.com/media/v1/d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55/assets/study/unit09/a1/pasteur.jpg" alt="Comparison of broth protected by a bent neck with broth exposed after the neck is removed" width="938" height="703" loading="lazy"></a>
-<figcaption>Comparison of the intact and broken-neck conditions. Credit: Carmel830, <a href="https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg">source and licensing</a>. Existing unmodified BioSins media copy.</figcaption>
+<figcaption>Comparison of the intact and broken-neck conditions. Credit: Carmel830, <a href="https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg">source and licensing</a>. Public-domain dedication by the creator. Unmodified.</figcaption>
 </figure>
 
 The important result was not simply that boiling prevented growth. Both experimental conditions began with heated broth. The difference was whether contamination could reach the broth afterwards. The open, intact flask also removed the earlier objection that air had been excluded.

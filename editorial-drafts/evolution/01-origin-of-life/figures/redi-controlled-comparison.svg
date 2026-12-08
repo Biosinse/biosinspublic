@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="660" viewBox="0 0 1440 660" role="img" aria-labelledby="title desc">
+<title id="title">Redi's controlled comparison of fly access to meat</title>
+<desc id="desc">Three glass containers hold meat. Adult flies reach the meat and larvae develop there in the open container. Air crosses the gauze but adult flies are blocked; eggs can remain on top. A sealed lid blocks flies and free air exchange. No larvae develop on meat in either covered condition.</desc>
+<defs>
+ <linearGradient id="glass"><stop stop-color="#6f9892" stop-opacity=".45"/><stop offset=".16" stop-color="#edf9f3" stop-opacity=".63"/><stop offset=".5" stop-color="#e4f6ed" stop-opacity=".16"/><stop offset=".84" stop-color="#c0ddd3" stop-opacity=".32"/><stop offset="1" stop-color="#7aa59c" stop-opacity=".48"/></linearGradient>
+ <linearGradient id="meat" x2="0" y2="1"><stop stop-color="#d9896a"/><stop offset="1" stop-color="#7d403b"/></linearGradient>
+ <linearGradient id="lid" x2="0" y2="1"><stop stop-color="#caa77e"/><stop offset="1" stop-color="#ac7752"/></linearGradient>
+ <radialGradient id="shade"><stop stop-color="#314643" stop-opacity=".35"/><stop offset="1" stop-color="#314643" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 0H7M0 0V7" stroke="#516c66" stroke-width="1.5"/></pattern>
+ <marker id="small-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#338179"/></marker>
+ <g id="fly"><ellipse cx="-7" cy="-3" rx="8" ry="4" fill="#dfefed" stroke="#597874" transform="rotate(22 -7 -3)"/><ellipse cx="7" cy="-3" rx="8" ry="4" fill="#dfefed" stroke="#597874" transform="rotate(-22 7 -3)"/><ellipse rx="5.3" ry="10" fill="#253d3b"/><circle cy="-7" r="3.6" fill="#593e36"/><path d="M-4 2l-8 5m8-1l-8 6m16-10l8 5m-8-1l8 6" fill="none" stroke="#304741" stroke-width="1.5"/></g>
+ <g id="meat-piece"><path d="M-62 -1Q-44 -27-21 -22T24-21Q57-23 64-5L60 13Q37 25 8 19L-33 23Q-58 17-62-1Z" fill="url(#meat)" stroke="#81413b" stroke-width="2"/><path d="M-45 0Q-25-14-7-6T33-8L50-3" fill="none" stroke="#f0be9b" stroke-width="3.5" stroke-linecap="round"/></g>
+ <g id="jar"><ellipse cy="168" rx="124" ry="23" fill="url(#shade)"/><path d="M-102 5V141C-102 178 102 178 102 141V5C102-25-102-25-102 5Z" fill="url(#glass)" stroke="#66908b" stroke-width="3"/><ellipse rx="102" ry="24" fill="#bdd9d0" fill-opacity=".18" stroke="#689892" stroke-width="3"/><path d="M-82 25V127Q-81 143-68 148M81 39V128" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/><ellipse cy="141" rx="94" ry="18" fill="none" stroke="#89b0a6" stroke-opacity=".55" stroke-width="2"/></g>
+</defs>
+<rect width="1440" height="660" fill="#f7faf6"/>
+
+<g fill="#2e6465" opacity=".10" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">
+<text x="132" y="79" transform="rotate(-17 132 79)">BioSins.com</text>
+<text x="432" y="65" transform="rotate(-17 432 65)">BioSins.com</text>
+<text x="713" y="92" transform="rotate(-17 713 92)">BioSins.com</text>
+<text x="992" y="68" transform="rotate(-17 992 68)">BioSins.com</text>
+<text x="1285" y="87" transform="rotate(-17 1285 87)">BioSins.com</text>
+<text x="108" y="258" transform="rotate(-17 108 258)">BioSins.com</text>
+<text x="411" y="229" transform="rotate(-17 411 229)">BioSins.com</text>
+<text x="727" y="264" transform="rotate(-17 727 264)">BioSins.com</text>
+<text x="1029" y="237" transform="rotate(-17 1029 237)">BioSins.com</text>
+<text x="1297" y="263" transform="rotate(-17 1297 263)">BioSins.com</text>
+<text x="142" y="444" transform="rotate(-17 142 444)">BioSins.com</text>
+<text x="420" y="431" transform="rotate(-17 420 431)">BioSins.com</text>
+<text x="715" y="459" transform="rotate(-17 715 459)">BioSins.com</text>
+<text x="1020" y="435" transform="rotate(-17 1020 435)">BioSins.com</text>
+<text x="1305" y="451" transform="rotate(-17 1305 451)">BioSins.com</text>
+</g><g font-family="Arial, sans-serif" text-anchor="middle" fill="#1e3a36"><text x="720" y="62" font-size="38" font-weight="700">Can adult flies reach the meat?</text><path d="M480 104V570M960 104V570" stroke="#c9d8d0" stroke-width="2"/>
+<g transform="translate(240 0)"><text y="137" font-size="29" font-weight="700">Open container</text><use href="#jar" y="312"/><use href="#meat-piece" y="435"/>
+<use href="#fly" x="-33" y="221"/><use href="#fly" x="20" y="277"/><path d="M-29 243Q-5 248 12 260M44 290Q66 336 28 411" fill="none" stroke="#338179" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#small-arrow)"/><g fill="none" stroke="#fff2c5" stroke-width="5.5" stroke-linecap="round"><path d="M-36 430q-7-4 1-10t9 3m16 10q6 4 8-3t9-4m12 10q10-9 15-2"/></g>
+<text y="533" font-size="25" font-weight="700">Flies reach the meat</text><text y="567" font-size="23">Larvae develop on the meat</text></g>
+<g transform="translate(720 0)"><text y="137" font-size="29" font-weight="700">Gauze-covered container</text><use href="#jar" y="312"/><use href="#meat-piece" y="435"/>
+<use href="#fly" x="43" y="269"/><path d="M-102 310q8 20 10 36c42 10 141 10 182 0q3-17 12-36Z" fill="#d9e8dd" fill-opacity=".75" stroke="#718b7b" stroke-width="2"/><ellipse cy="310" rx="103" ry="24" fill="#dbeae0" stroke="#6e8b7e" stroke-width="3"/><ellipse cy="309" rx="101" ry="23" fill="url(#mesh)"/><g fill="#f6e6ad" stroke="#7d7359"><ellipse cx="25" cy="303" rx="4" ry="2"/><ellipse cx="34" cy="305" rx="4" ry="2"/><ellipse cx="28" cy="308" rx="4" ry="2"/></g><path d="M-47 252q-27 37-9 88m42-86q-20 44-7 85" fill="none" stroke="#338179" stroke-width="2.8" stroke-dasharray="7 6" marker-end="url(#small-arrow)"/>
+<text y="533" font-size="25" font-weight="700">Air passes, flies are blocked</text><text y="567" font-size="23">Eggs may remain on the gauze</text></g>
+<g transform="translate(1200 0)"><text y="137" font-size="29" font-weight="700">Sealed container</text><use href="#jar" y="312"/><use href="#meat-piece" y="435"/>
+<use href="#fly" x="-23" y="234"/><path d="M-107 286v27c0 33 214 33 214 0v-27" fill="url(#lid)" stroke="#946a4a" stroke-width="3"/><ellipse cy="286" rx="107" ry="25" fill="#dfc497" stroke="#946a4a" stroke-width="3"/><path d="M-100 320Q0 351 100 320" fill="none" stroke="#79533c" stroke-width="3"/>
+<text y="533" font-size="25" font-weight="700">No free air exchange</text><text y="567" font-size="23">No larvae develop on the meat</text></g>
+<text x="720" y="624" font-size="23">Adult flies are the source of the eggs. The meat is food for the larvae.</text></g></svg>
