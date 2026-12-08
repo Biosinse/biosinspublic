@@ -1,0 +1,54 @@
+name: Verify Unit 09 Chapter 2 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter02-transfer']
+    paths: ['.github/workflows/unit09-chapter02-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter02-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter02-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage and verify the licensed, unmodified Wellcome original
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter02
+          mkdir -p "$dest"
+          curl -fLsS --retry 1 --max-time 60 --proto '=https' --proto-redir '=https' 'https://iiif.wellcomecollection.org/image/B0004209/full/full/0/default.jpg' -o "$dest/mike-kayser-wellcome-tem.jpg"
+          printf '%s  %s\n' 'b0d7d5f14331aac2648cf8f951e168c160f6b8095bf351f5c64fe11ac599f925' "$dest/mike-kayser-wellcome-tem.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          out=Path('assets/study/unit09/chapter02')
+          with Image.open(out/'mike-kayser-wellcome-tem.jpg') as im:
+              assert im.size == (3534, 2832) and im.format == 'JPEG'
+              im.verify()
+          for width in (960,1600):
+              with Image.open(out/'mike-kayser-wellcome-tem.jpg') as im:
+                  im.thumbnail((width,2832), Image.Resampling.LANCZOS)
+                  im.save(out/f'mike-kayser-wellcome-tem-{width}.webp','WEBP',quality=90,method=6)
+          PY
+      - name: Transfer to BioSins media and verify exact public bytes
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: python scripts/r2-migrate.py --path assets/study/unit09/chapter02/mike-kayser-wellcome-tem.jpg --path assets/study/unit09/chapter02/mike-kayser-wellcome-tem-960.webp --path assets/study/unit09/chapter02/mike-kayser-wellcome-tem-1600.webp --workers 3 --manifest unit09-chapter02-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter02-media
+          path: unit09-chapter02-media.json
+          if-no-files-found: error
