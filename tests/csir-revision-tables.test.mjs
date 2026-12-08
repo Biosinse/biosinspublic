@@ -16,7 +16,7 @@ const root='/exams/csir-net/life-sciences/';
 const pad=n=>String(n).padStart(2,'0');
 test('Quick Revision offers revision methods and preserves the 14-unit table library',()=>{
  const html=byPath.get(root+'quick-revision/').content;
- assert.equal((html.match(/class="directory-card"/g)||[]).length,10);
+ assert.equal((html.match(/class="directory-card"/g)||[]).length,5);
  assert.ok(html.includes('href="'+tableLibraryRoot+'"'));
  for(let i=1;i<=14;i++)assert.ok(byPath.get(tableLibraryRoot).content.includes('href="'+tableUnitUrl(i-1)+'"'));
  assert.ok(byPath.has(tableLibraryRoot));

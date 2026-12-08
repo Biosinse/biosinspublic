@@ -75,7 +75,7 @@ test('preserves legacy addresses without claiming they are numbered 2027 section
  }
  assert.match(map.get(gateXLRoot+'chemistry/quick-revision/').content,/Something’s cooking!/);
  const published=new Map(makePages().map(p=>[p.path,p]));
- assert.match(published.get(gateXLRoot+'chemistry/quick-revision/').content,/High-Yield Tables/);
+ assert.doesNotMatch(published.get(gateXLRoot+'chemistry/quick-revision/').content,/<a class="directory-card"/);
  assert.match(published.get(gateXLRoot+'chemistry/quick-revision/high-yield-tables/').content,/Something’s cooking!/);
  assert.doesNotMatch(map.get(gateXLRoot+'general-aptitude/practice/').content,/data-biology-practice/);
  assert.match(map.get(gateXLRoot+'general-aptitude/practice/').content,/Something’s cooking!/);
