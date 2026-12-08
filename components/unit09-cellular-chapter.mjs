@@ -67,12 +67,12 @@ function readContent(){
   });
 }
 export const unit09CellularAssets=()=>originals.map(file=>({path:assetRoot.slice(1)+file,bytes:readFileSync(new URL('figures/'+file,directory))}));
-export function unit09CellularChapter(study){
+export function unit09CellularChapter(study,nextChapter){
   const content=readContent();
   return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-cellular="1">'
     +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
     +content.map(({title,id,num})=>'<li><a href="#'+id+'"><span class="u09-origin-number">'+num+'</span> '+escape(title)+'</a></li>').join('')
     +'</ol></nav>'
     +content.map(({title,id,num,html,aliases})=>'<section class="u09a1-section" id="'+id+'" aria-labelledby="'+id+'-title">'+aliases.map(n=>'<span class="u09-legacy-anchor" id="a2-'+n+'" aria-hidden="true"></span>').join('')+'<h2 id="'+id+'-title">'+num+' '+escape(title)+'</h2>'+html+'</section>').join('')
-    +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a1/">Previous: Origin of Life</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+    +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a1/">Previous: Origin of Life</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(nextChapter?'<a href="'+escape(nextChapter)+'">Next: Mechanisms of Evolution</a>':'')+'</nav></article>';
 }
