@@ -1,0 +1,84 @@
+name: Verify live focused exam navigation
+on:
+  push:
+    branches: ['verify/focused-exam-navigation-live']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Verify production navigation, layouts and themes
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright, expect
+          from urllib.request import urlopen, Request
+          from pathlib import Path
+          import time, json
+          origin='https://www.biosins.com'
+          root='/exams/category/'
+          for n in range(40):
+              try:
+                  with urlopen(Request(origin+root+'pg/?verify=76fb375',headers={'Cache-Control':'no-cache','User-Agent':'BioSins production QA'}),timeout=15) as response:
+                      html=response.read().decode()
+                  if 'Postgraduate examinations' in html and 'GATE Life Sciences, Biotechnology and Ecology' in html or ('Postgraduate examinations' in html and 'href="/exams/gate-ey/ecology-evolution/"' in html and 'href="/exams/cuet/pg/"' not in html):
+                      print('New production navigation detected',flush=True)
+                      break
+              except Exception as e: print(str(e),flush=True)
+              if n==39: raise RuntimeError('New production version not detected')
+              time.sleep(10)
+          paths={'ug':['/exams/kcet/biology/','/exams/cuet/ug/','/exams/neet-ug/','/exams/kset/'],'pg':['/exams/gate-xl/','/exams/gate-bt/biotechnology/','/exams/gate-ey/ecology-evolution/'],'research':['/exams/csir-net/life-sciences/','/exams/gate-xl/','/exams/gate-bt/biotechnology/'],'teaching':['/exams/set-slet/','/exams/kset/']}
+          Path('live-previews').mkdir(exist_ok=True)
+          with sync_playwright() as p:
+              browser=p.chromium.launch(args=['--no-sandbox'])
+              for width in (390,1440):
+                  for theme in ('light','dark'):
+                      ctx=browser.new_context(viewport={'width':width,'height':900},color_scheme=theme)
+                      page=ctx.new_page()
+                      errors=[]
+                      page.on('pageerror',lambda e:errors.append(str(e)))
+                      def verify_page(path,label):
+                          response=page.goto(origin+path+'?verify=76fb375',wait_until='domcontentloaded')
+                          assert response and response.status==200,path
+                          toggle=page.locator('.theme-floater [data-theme-choice="'+theme+'"]')
+                          expect(toggle).to_be_visible()
+                          toggle.click()
+                          expect(toggle).to_have_attribute('aria-pressed','true')
+                          value=page.evaluate("()=>{const s=getComputedStyle(document.body).backgroundColor;const rgb=s.match(/\\d+/g);return rgb?rgb.slice(0,3).map(Number).reduce((a,b)=>a+b,0)/3:-1}")
+                          assert (value>150 if theme=='light' else 0<=value<100),(path,theme,value)
+                          assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),path
+                          page.screenshot(path=f'live-previews/{label}-{width}-{theme}.png',full_page=True)
+                      verify_page('/exams/','biology')
+                      cards=page.locator('a.directory-card[href^="/exams/category/"]').evaluate_all('xs=>xs.map(x=>x.getAttribute("href"))')
+                      assert cards==[root+k+'/' for k in paths],cards
+                      for key,expected in paths.items():
+                          verify_page(root+key+'/',key)
+                          cards=page.locator('a.directory-card').evaluate_all('xs=>xs.map(x=>x.getAttribute("href"))')
+                          assert cards==expected,(key,cards)
+                      verify_page('/exams/general/recruitment/','recruitment')
+                      assert page.get_by_text('Other Central Recruitment',exact=True).count()==0
+                      for label in ['SSC','State Recruitment','Banking & Insurance','Railways','UPSC — Prelims']:
+                          expect(page.locator('a.directory-card').get_by_role('heading',name=label,exact=True)).to_be_visible()
+                      assert not errors,errors
+                      print('Production navigation passed:',width,theme,flush=True)
+                      ctx.close()
+              browser.close()
+          with urlopen(origin+'/data/exam-selection.json?verify=76fb375',timeout=30) as response:
+              data=json.load(response)
+          biology=next(x for x in data if x['label']=='Biology & Life Sciences')
+          assert [len(x['children']) for x in biology['children']]==[4,3,3,2]
+          assert 'Other Central Recruitment' not in json.dumps(data)
+          print('Published exam selector passed',flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-focused-navigation-previews
+          path: live-previews/
+          if-no-files-found: warn
