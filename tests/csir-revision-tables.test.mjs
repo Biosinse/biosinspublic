@@ -107,7 +107,14 @@ test('all high-yield pages load the isolated reader stylesheet and script; every
   if(unit01Sections.some(s=>p.path===tableUnitUrl(0)+s.slug+'/')){assert.match(p.content,/unit01-table-index/);assert.match(p.content,/hy-nav-bottom/);continue;}
   assert.match(p.content,/hy-nav-top/);
   assert.match(p.content,/hy-nav-bottom/);
-  assert.match(p.content,/class="hy-btn hy-btn-primary"/);
+  const unit03Routes=Object.entries(unit03Detailed).flatMap(([k,items])=>items.map((_,i)=>tableUnitUrl(2)+'section-'+k[0].toLowerCase()+'/subsection-'+k.toLowerCase()+'/table-'+pad(i+1)+'/'));
+  if(p.path===unit03Routes.at(-1)){
+   const nav=p.content.match(/<nav class="hy-nav hy-nav-top"[\s\S]*?<\/nav>/)[0];
+   assert.doesNotMatch(nav,/class="hy-btn hy-btn-primary"/);
+   assert.ok(nav.includes('href="'+unit03Routes.at(-2)+'"'));
+   assert.match(nav,/<span>Previous<\/span>/);
+   assert.ok(p.content.includes('Table '+unit03Routes.length+' of '+unit03Routes.length));
+  }else assert.match(p.content,/class="hy-btn hy-btn-primary"/);
   assert.match(p.content,/<progress value="/);
  }
  const section=byPath.get(tableUnitUrl(1)+'section-a/').content;
@@ -527,8 +534,17 @@ test('high-yield section indexes omit filler and long trails, with text-only tab
   assert.equal((nav[1].match(/<a /g)||[]).length,1,p.path);
   if(!p.content.includes('class="hy-outline"'))continue;
   assert.doesNotMatch(p.content,/Subsection roadmap|Pick a concept to open|Open a concept for comparisons|Concept-wise (?:table collection|comparison tables)|class="hy-outline-intro"|class="lede"/);
-  for(const [,button] of p.content.matchAll(/<a class="hy-btn hy-btn-primary"[^>]*>([\s\S]*?)<\/a>/g)){
+  const buttons=[...p.content.matchAll(/<a class="hy-btn hy-btn-primary" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  const letter=p.path.startsWith(tableUnitUrl(2))?p.path.match(/\/section-([a-d])\/$/)?.[1]:null;
+  if(letter){
+   const first=Object.keys(unit03Detailed).find(k=>k[0].toLowerCase()===letter);
+   assert.equal(buttons[0][1],p.path+'subsection-'+first.toLowerCase()+'/table-01/');
+   assert.equal(buttons[0][2],'<span>Start reading</span>');
+   assert.equal(buttons.filter(x=>x[2]==='<span>Start reading</span>').length,1);
+  }
+  for(const [,href,button] of buttons.slice(letter?1:0)){
    assert.equal(button,'<span>Open tables</span>',p.path);
+   assert.ok(byPath.has(href),href);
   }
  }
 });
