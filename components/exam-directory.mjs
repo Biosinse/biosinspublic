@@ -4,6 +4,7 @@ import {cellularChapterTitle,cellularChapterDescription,unit09CellularChapter} f
 import {mechanismsChapterTitle,mechanismsChapterDescription,unit09MechanismsChapter} from './unit09-mechanisms-chapter.mjs';
 import {speciationChapterTitle,speciationChapterDescription,unit09SpeciationChapter} from './unit09-speciation-chapter.mjs';
 import {extinctionChapterTitle,extinctionChapterDescription,unit09ExtinctionChapter} from './unit09-extinction-chapter.mjs';
+import {radiationChapterTitle,radiationChapterDescription,unit09RadiationChapter} from './unit09-radiation-chapter.mjs';
 import {addGateXLPages} from './gate-xl-2027.mjs';
 import {csirPypPracticePanel} from './csir-pyp-practice.mjs';
 import {originalPaper} from '../data/past-papers.mjs';
@@ -178,13 +179,14 @@ for(const e of examDirectory){
  addPracticeAssets(pages.at(-1),e,p);
  const isUnit09=lsArchive(e,p)&&i===8;
  if(isUnit09){
-  const study=ur+'study/',a1=study+'a1/',a2=study+'a2/',a3=study+'a3/',a4=study+'a4/',a5=study+'a5/';
+  const study=ur+'study/',a1=study+'a1/',a2=study+'a2/',a3=study+'a3/',a4=study+'a4/',a5=study+'a5/',a6=study+'a6/';
   add(a1,chapterTitle,chapterDescription,[...uc,['Study',study],['Chapter 1']],unit09OriginChapter()+'<nav class="study-pager" aria-label="Chapter navigation">'+button('Next: Cellular Evolution and Multicellularity',a2,'outline')+'</nav>',true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
   add(a2,cellularChapterTitle,cellularChapterDescription,[...uc,['Study',study],['Chapter 2']],unit09CellularChapter(study,a3),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
   add(a3,mechanismsChapterTitle,mechanismsChapterDescription,[...uc,['Study',study],['Chapter 3']],unit09MechanismsChapter(study,a4),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
   add(a4,speciationChapterTitle,speciationChapterDescription,[...uc,['Study',study],['Chapter 4']],unit09SpeciationChapter(study,a5),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css','/css/unit09-speciation-chapter.css');
-  add(a5,extinctionChapterTitle,extinctionChapterDescription,[...uc,['Study',study],['Chapter 5']],unit09ExtinctionChapter(study),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
-  existing=unit09StudyIntroduction()+grid([card(a1,chapterTitle,'Study','Historical experiments, early Earth, cellular origins and evidence of ancient life.','book'),card(a2,cellularChapterTitle,'Study',cellularChapterDescription,'book'),card(a3,mechanismsChapterTitle,'Study',mechanismsChapterDescription,'book'),card(a4,speciationChapterTitle,'Study',speciationChapterDescription,'book'),card(a5,extinctionChapterTitle,'Study',extinctionChapterDescription,'book')]);
+  add(a5,extinctionChapterTitle,extinctionChapterDescription,[...uc,['Study',study],['Chapter 5']],unit09ExtinctionChapter(study,a6),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css');
+  add(a6,radiationChapterTitle,radiationChapterDescription,[...uc,['Study',study],['Chapter 6']],unit09RadiationChapter(study),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css','/css/unit09-radiation-chapter.css');
+  existing=unit09StudyIntroduction()+grid([card(a1,chapterTitle,'Study','Historical experiments, early Earth, cellular origins and evidence of ancient life.','book'),card(a2,cellularChapterTitle,'Study',cellularChapterDescription,'book'),card(a3,mechanismsChapterTitle,'Study',mechanismsChapterDescription,'book'),card(a4,speciationChapterTitle,'Study',speciationChapterDescription,'book'),card(a5,extinctionChapterTitle,'Study',extinctionChapterDescription,'book'),card(a6,radiationChapterTitle,'Study',radiationChapterDescription,'book')]);
  }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
