@@ -1,3 +1,4 @@
+import {unit09A1Study} from './unit09-a1-study.mjs';
 import {addGateXLPages} from './gate-xl-2027.mjs';
 import {csirPypPracticePanel} from './csir-pyp-practice.mjs';
 import {originalPaper} from '../data/past-papers.mjs';
@@ -166,6 +167,12 @@ for(const e of examDirectory){
  add(ur,u,'Choose how to prepare this topic.',[...pc,[u]],actions(ur,true)+existing);
  add(ur+'practice/',u+' · Practice at Your Own Pace','Build a session with this unit preselected.',[...uc,['Practice at Your Own Pace']],practiceBody(e,p,String(i+1).padStart(2,'0')));
  addPracticeAssets(pages.at(-1),e,p);
+ const isUnit09=lsArchive(e,p)&&i===8;
+ if(isUnit09){
+  const a1=ur+'study/a1/';
+  add(a1,'A1 — Origin of Life and Early Evolution','CSIR NET study notes, from prebiotic chemistry to early cellular ancestry.',[...uc,['Study',ur+'study/'],['A1']],unit09A1Study(),true).styles.push('/css/unit09-a1-study.css');
+  existing=grid([card(a1,'A1 — Origin of Life and Early Evolution','Study notes','Early Earth, chemical evolution, protocells, RNA world and LUCA.','book')]);
+ }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(lsArchive(e,p)){const target=pages.find(page=>page.path===tableUnitUrl(i));pages.push({...target,path:ur+'quick-revision/',indexable:false});}else add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
