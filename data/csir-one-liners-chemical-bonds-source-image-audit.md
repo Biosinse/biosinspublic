@@ -106,3 +106,16 @@ Six exact source images inspected via the original file previews and licences. T
 ```
 
 Review remaining A4 concepts for relevant reusable published figures, including orbital evidence, vibrational and bonding spectra, aromatic systems, crystal-field and ligand-field measurements. Exclude merely decorative photographs, misleading images, low-quality figures without educational value, and third-party panels excluded from article licences. Original 55 SVGs are preserved pending source-based selection, not automatically approved as the final image set.
+
+## Superseding selection rule — explanatory value first
+User clarified that “real images” means existing scientifically accurate published explanatory diagrams, not photographs merely related to the subject. Do not integrate the earlier six-photo batch by default. The liquid oxygen magnet photograph demonstrates a consequence but does not explain the MO occupancy; sodium chloride and copper photos do not explain bonding. Treat these as rejected standalone teaching images. Prioritize figures that directly show the mechanism, electron arrangement, geometry or relationship stated in the definition; supplementary evidence only if needed. The following are verified source locations, not cleared or uploaded assets:
+- A4.1/9: OpenStax Chemistry 2e §7.2 Fig 7.4 (H2 energy-distance curve), §7.5 (bond strengths): https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding
+- A4.2: §7.4 formal charge and resonance https://openstax.org/books/chemistry-2e/pages/7-4-formal-charges-and-resonance
+- A4.3/6: §7.6 Fig 7.27 (CO2/H2O dipole vector comparison) https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity
+- A4.4: §7.5 Fig 7.13 Born–Haber energy cycle https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds
+- A4.5: §8.1 Figs 8.4, 8.5 sigma/pi orbital overlaps https://openstax.org/books/chemistry-2e/pages/8-1-valence-bond-theory
+- A4.6: §8.2 Fig 8.10 sp2 hybridisation https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals
+- A4.7: original 2015 OpenStax art explicitly credited CC BY 4.0 in Thompson Rivers University open textbook, figs 4,5,9,10,11,14 and attribution list: https://openintrochemistry.pressbooks.tru.ca/chapter/topic-4-4/ (O2 Fig 14, original Fig 8.40). Review each figure and caption; simplified He2 statement excludes dispersion binding.
+- A4.8: Organic Chemistry §15.3 aromatic orbital energy explanations https://openstax.org/books/organic-chemistry/pages/15-3-aromaticity-and-the-huckel-4n-2-rule
+- A4.10: §19.3 crystal field and spin occupancy https://openstax.org/books/chemistry-2e/pages/19-3-spectroscopic-and-magnetic-properties-of-coordination-compounds ; Fig 19.35 online caption has a 5d typo for Fe(II) (should be 3d). Do not blindly reuse erroneous captions.
+Licensing caveat: current OpenStax Chemistry 2e preface https://openstax.org/books/chemistry-2e/pages/preface states CC BY-NC-SA 4.0. Do not assume commercial reuse or that every image is covered. Prefer identifiable older CC BY releases with individual credit or other suitable licences. Preserve existing SVGs until accurate, legally reusable alternatives are checked; no R2 transfer, integration, merge or deployment in this source-selection step.
