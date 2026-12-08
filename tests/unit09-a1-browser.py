@@ -8,7 +8,7 @@ ROOT = "/exams/csir-net/life-sciences/unit-09/study/"
 ORIGIN = "https://a1-preview.test"
 def serve(route):
     url=urlsplit(route.request.url)
-    if url.netloc in {"upload.wikimedia.org","thumb.wikimedia.org","media.biosins.com"}:
+    if url.netloc == "media.biosins.com":
         return route.continue_()
     if url.netloc!=urlsplit(ORIGIN).netloc:
         return route.abort()
@@ -33,9 +33,11 @@ with sync_playwright() as p:
             expect(page.locator(".u09a1-reader section[id^='a1-']")).to_have_count(10)
             expect(page.locator(".u09a1-figure")).to_have_count(12)
             for img in page.locator(".u09a1-figure img").all():
+                assert img.get_attribute("src").startswith("https://media.biosins.com/media/v1/")
                 img.scroll_into_view_if_needed()
                 img.evaluate("i=>i.decode()")
                 assert img.evaluate("i=>i.naturalWidth>0 && getComputedStyle(i).objectFit==='contain' && Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<0.03"), img.get_attribute("src")
+            assert page.locator(".u09a1-published-svg").evaluate("i=>getComputedStyle(i).backgroundColor")=="rgb(255, 255, 255)"
             for fig in page.locator(".u09a1-figure:has(>svg)").all():
                 assert fig.locator(":scope > svg text[opacity='.10']").count()==15
                 fig.locator("summary").click()
@@ -43,6 +45,9 @@ with sync_playwright() as p:
                 fig.locator("summary").click()
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             assert not errors,errors
+            page.evaluate("window.scrollTo(0,0)")
+            Path("a1-preview").mkdir(exist_ok=True)
+            page.screenshot(path=f"a1-preview/a1-{width}-{theme}.png", full_page=True)
             ctx.close()
             print("A1 browser passed:",width,theme,flush=True)
     browser.close()
