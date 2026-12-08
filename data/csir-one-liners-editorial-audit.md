@@ -8,3 +8,6 @@ User approved the full 285-concept draft in 15 subtopics. Preserved all 285 subj
 
 ## Biological Functional Groups
 Added a dedicated 36-entry topic with 11 rewritten/moved legacy entries and 25 additional entries; 607 total. Preserved all 285 Atomic Structure entries and all other syllabus sections. Selected concept checks: OpenStax Biology 2e 2.3, OpenStax Organic Chemistry 3.1, Alberts Chemical Components of a Cell, Soderberg acyl phosphate and acyl substitution material. No exact PYQ frequency claim. Earlier chemistry and stereochemistry notes remain pending their own editorial rewrite. Data uniqueness and counts checked before commit; CI and browser validation pending.
+
+## Isomerism and Stereochemistry
+Independent topic: 57 entries, including 32 migrated and rewritten legacy entries and 25 new terms; total 632 (Section A 391). Existing atomic and functional group data untouched; chemical bonding remains at its previous anchor. Exact case-insensitive term uniqueness checked across the unit. Selected references retrieved: OpenStax Organic Chemistry chapter 5 summary, 5.11 and 25.2; Essentials of Glycobiology 4e, Monosaccharide Diversity. These are selected checks, not exhaustive verification or exact PYQ mapping. Targeted regression and mobile/desktop browser tests updated; CI pending.
