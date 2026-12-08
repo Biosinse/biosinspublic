@@ -1,0 +1,75 @@
+name: Verify Unit 09 Chapter 8 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter08-transfer']
+    paths: ['.github/workflows/unit09-chapter08-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter08-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter08-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter08
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' https://iiif.elifesciences.org/lax:19568%2Felife-19568-fig7-v1.jpg/full/full/0/default.jpg -o "$dest/laetoli-site-s.jpg"
+          printf '%s  %s\n' '8df94a7c0cea7abbf01c1afcc6632e7fa89c79e22c60b966102f860edb0fcc9b' "$dest/laetoli-site-s.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' https://iiif.elifesciences.org/lax:19568%2Felife-19568-fig4-v1.jpg/full/full/0/default.jpg -o "$dest/laetoli-l8-depth.jpg"
+          printf '%s  %s\n' 'c24dcf957e5ac0db00cc48d40d60f3f1b349bfbadab240d39b36c996add0ff12' "$dest/laetoli-l8-depth.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' https://upload.wikimedia.org/wikipedia/commons/b/be/Australopithecus_africanus_-_Cast_of_taung_child.jpg -o "$dest/taung-cast-descouens.jpg"
+          printf '%s  %s\n' '5e1c65f9207a15ed159a4dff3f555125b1a4bcd1558d6b601e453afcaca79c12' "$dest/taung-cast-descouens.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' https://upload.wikimedia.org/wikipedia/commons/f/f6/Paranthropus_boisei_skull.jpg -o "$dest/boisei-casts-durova.jpg"
+          printf '%s  %s\n' 'a97f558c3e8fd01219cbb74c97e045f20d6292c9a91809084c78a3d39b02f990' "$dest/boisei-casts-durova.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' https://upload.wikimedia.org/wikipedia/commons/3/31/Dmanisi_hominin_skull_D4500_and_mandible_D2600._National_Museum_of_Georgia.jpg -o "$dest/dmanisi-skull-kober.jpg"
+          printf '%s  %s\n' '648cace8d8f09e2a9dc862e63eb6eccb6411d82b2cdcf32fa5e56c8d2f7f04ea' "$dest/dmanisi-skull-kober.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root=Path('assets/study/unit09/chapter08')
+          for name,w,h in [["laetoli-site-s", 1792, 1193], ["laetoli-l8-depth", 2180, 2900], ["taung-cast-descouens", 5928, 4912], ["boisei-casts-durova", 1494, 2296], ["dmanisi-skull-kober", 2906, 2891]]:
+              path=root/(name+'.jpg')
+              with Image.open(path) as image:
+                  assert image.size == (w,h) and image.format == 'JPEG'
+                  image.verify()
+              with Image.open(path) as original:
+                  image=original.convert('RGB')
+                  for width in (640,1280):
+                      size=(width,round(h*width/w))
+                      out=root/f'{name}-{width}.webp'
+                      image.resize(size,Image.Resampling.LANCZOS).save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size == size and derivative.format == 'WEBP'
+                          derivative.verify()
+          PY
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter08/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter08-media.json
+          cat unit09-chapter08-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter08-media
+          path: unit09-chapter08-media.json
+          if-no-files-found: error
