@@ -9,7 +9,7 @@ if(root){
  function renderSaved(){
   list.replaceChildren();
   if(!saved.length){const p=el('p','No exams selected yet. Add your first exam.');p.className='my-exams-empty';list.append(p);return;}
-  for(const id of saved){const item=available.get(id);if(!item)continue;
+  for(const id of saved){const item=available.get(id);if(!item){const card=el('article');card.className='my-exam-card';card.append(el('span','Archived selection: '+id),el('small','Saved locally; available again when restored.'));list.append(card);continue;}
    const card=el('article');card.className='my-exam-card';
    const link=el('a',item.display);link.href=item.path;card.append(link);
    if(item.shared)card.append(el('small','Shared preparation pathway'));
@@ -43,7 +43,7 @@ if(root){
   tree=data;
   function visit(items,parents=[]){for(const item of items){if(item.children)visit(item.children,[...parents,item.label]);else if(/^\/exams\/[a-z0-9/_-]+\/$/.test(item.path)){available.set(item.id,{...item,display:parents.length>=3&&parents[0]==='Biology & Life Sciences'?parents.at(-1)+' · '+item.label:item.label});}}}
   visit(tree);
-  try{const stored=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(stored))saved=[...new Set(stored.filter(id=>available.has(id)))];}catch{}
+  try{const stored=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(stored))saved=[...new Set(stored.filter(id=>typeof id==='string'))];}catch{}
   renderSaved();opener.disabled=false;
   function openFromHeader(){if(location.hash==='#select-exam'&&!root.open)opener.click();}
   addEventListener('hashchange',openFromHeader);openFromHeader();

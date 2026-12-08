@@ -10,15 +10,14 @@ ORIGIN = "https://theme.test"
 CSIR = "/exams/csir-net/life-sciences/"
 KANNADA = "/exams/general/state/karnataka/fda-sda/paper-2/kannada/"
 PAGES = [
-    "/", "/biology/", "/academics/", "/academics/undergraduate/cell-biology/cell-membrane/",
-    "/explore/visual-biology/a-cells-living-boundary/", "/exams/", "/exams/category/research/",
+    "/", "/biology/", "/subjects/general-kannada/", "/exams/general/study/",
+    "/exams/general/central/ssc/", "/exams/", "/exams/category/research/",
     CSIR, CSIR+"practice/", CSIR+"quick-revision/high-yield-tables/unit-02/",
     CSIR+"quick-revision/high-yield-tables/unit-02/section-a/subsection-a1/table-01/",
     CSIR+"ecology/a1-ecology-and-levels-of-organisation/",
     CSIR+"ecology/a2-physical-environment/",
     CSIR+"ecology/a3-ecological-factors-and-organism-responses/",
-    "/exams/gate-xl/zoology/", "/exams/gate-xl/zoology/study/section-01/",
-    "/exams/upessc/zoology/cell-membrane/", "/exams/general/",
+    "/exams/general/state/", "/exams/general/central/ssc/cgl/", "/exams/general/",
     KANNADA, KANNADA+"alphabet/", KANNADA+"sandhi/", KANNADA+"literary-awards/",
     "/exams/english-practice/", "/library/", "/saved/", "/about/"
 ]

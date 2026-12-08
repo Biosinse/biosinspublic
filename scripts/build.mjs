@@ -40,6 +40,7 @@ await writeFile(path.join(mockRoute,'index.html'),mockPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
 await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
+await writeFile(path.join(out,'data/active-routes.json'),JSON.stringify(pages.map(p=>p.path)));
 await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog:catalog.filter(item=>pages.some(p=>p.path===item.url)),levels:[],exams:exams.filter(focusBiologyExam),categories:[]}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
 await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));

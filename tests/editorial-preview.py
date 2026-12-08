@@ -21,7 +21,7 @@ PAGES={
  "10-kannada":"/subjects/general-kannada/",
  "11-practice":"/exams/csir-net/life-sciences/practice/",
  "12-english-practice":"/exams/english-practice/",
- "13-daily-why":"/explore/daily-why/",
+ "13-state-recruitment":"/exams/general/state/",
  "14-ssc":"/exams/general/central/ssc/",
  "15-general-study-languages":"/exams/general/study/languages/",
 }
@@ -51,66 +51,19 @@ with sync_playwright() as p:
             for label,path in PAGES.items():
                 response=page.goto(ORIGIN+path,wait_until="networkidle")
                 assert response.status==200,(path,response.status)
-                if path in ("/","/explore/daily-why/"):
-                    if path=="/":
-                        assert page.locator("#paths").evaluate("(e)=>e.nextElementSibling.classList.contains('dw-home')")
-                        assert page.locator(".studio-hero").evaluate("e=>e.nextElementSibling.id==='my-exams'")
-                        assert page.locator("#my-exams").evaluate("e=>e.nextElementSibling.id==='paths'")
-                        assert page.locator(".home-access-note").inner_text()=="Free access · No compulsory registration"
-                        assert page.locator(".home-principles dt").count()==4
-                        story=page.locator(".home-featured-story")
-                        assert story.locator(".home-story-link").get_attribute("href")=="/explore/discoveries/life-without-sunlight/"
-                        assert story.locator(".home-story-credit a").count()==2
-                        image=story.locator("img")
-                        image.scroll_into_view_if_needed()
+                if path=="/":
+                    assert page.locator(".home-access-note").inner_text()=="Free access · No compulsory registration"
+                    assert page.locator(".home-principles dt").count()==4
+                    assert page.locator(".home-explore,.dw-home,#my-exams").count()==0
+                    assert page.locator(".studio-portals .hub-feature").count()==2
+                    assert page.locator("main a[href='/subjects/general-kannada/']").is_visible()
+                    assert page.locator("main a[href='/exams/general/study/']").is_visible()
+                    page.locator(".open-stats").wait_for(state="visible")
+                    assert page.locator(".open-stats [data-stat]").count()==3
+                    for image in page.locator(".studio-hero-landscape,.studio-portals .hub-feature-art img").all():
                         image.evaluate("i=>i.decode()")
                         assert image.evaluate("i=>i.naturalWidth>0")
-                        opener=page.locator("#select-exam")
-                        opener.click()
-                        assert page.locator("[data-exam-selector]").is_visible()
-                        assert page.locator("[data-exam-options] input").count()>0
-                        page.locator("[data-exam-select-close]").click()
-                        assert not page.locator("[data-exam-selector]").is_visible()
-                        page.evaluate("window.scrollTo(0,0)")
-                        # Homepage rhythm, actual published counts and retained artwork.
-                        assert page.locator(".studio-hero-landscape").evaluate("i=>i.complete && i.naturalWidth>0")
-                        assert page.locator(".studio-portals .hub-feature").count()==2
-                        assert page.locator(".home-explore-link").get_attribute("href")=="/explore/"
-                        assert page.locator(".home-explore").is_visible()
-                        page.locator(".open-stats").wait_for(state="visible")
-                        assert page.locator(".open-stats [data-stat]").count()==3
-                        assert page.locator(".open-stats").evaluate("e=>[...e.querySelectorAll('[data-stat]')].every(x=>/^[0-9,]+$/.test(x.textContent))")
-                        assert page.evaluate("""() => {
-                            const css=s=>getComputedStyle(document.querySelector(s));
-                            return css('#my-exams').borderRadius==='0px' &&
-                                css('.open-community').borderRadius==='0px' &&
-                                css('.studio-hero').borderRadius!==css('#my-exams').borderRadius &&
-                                css('.home-library-band').backgroundColor!==css('.hub-home-footer').backgroundColor &&
-                                document.documentElement.scrollWidth<=innerWidth+1;
-                        }""")
-                        for image in page.locator(".studio-portals .hub-feature-art img").all():
-                            image.evaluate("i=>i.decode()")
-                            assert image.evaluate("i=>i.naturalWidth>0")
-                    feature=page.locator(".dw-feature:not([hidden])").first
-                    assert feature.count()==1
-                    assert feature.evaluate("""e=>{
-                        const frame=e.querySelector('.dw-feature-media'),image=frame?.querySelector('img');
-                        if(!image)return false;
-                        const r=e.getBoundingClientRect(),f=frame.getBoundingClientRect(),i=image.getBoundingClientRect(),s=getComputedStyle(frame);
-                        return i.width>0&&i.height>0&&f.left-r.left>=16&&r.right-f.right>=16&&
-                            f.top-r.top>=16&&r.bottom-f.bottom>=16&&s.overflow==='hidden'&&
-                            parseFloat(s.borderTopLeftRadius)>=18&&getComputedStyle(image).objectFit==='contain'&&
-                            i.left>=f.left-1&&i.right<=f.right+1&&i.top>=f.top-1&&i.bottom<=f.bottom+1;
-                    }""")
-                    if path!="/":
-                        for card in page.locator(".dw-card").all():
-                            assert card.evaluate("""e=>{
-                                const f=e.querySelector('.dw-card-media'),image=f?.querySelector('img');
-                                if(!image)return false;
-                                const r=e.getBoundingClientRect(),i=f.getBoundingClientRect(),s=getComputedStyle(f);
-                                return i.left-r.left>=16&&r.right-i.right>=16&&i.top-r.top>=16&&
-                                    r.bottom-i.bottom>=16&&s.overflow==='hidden'&&parseFloat(s.borderTopLeftRadius)>=16;
-                            }""")
+                    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
                 if label in ('06-general-study','14-ssc','15-general-study-languages'):
                     images=page.locator('img.ge-study-artwork,img.ge-ssc-artwork')
                     assert images.count()=={'06-general-study':10,'14-ssc':10,'15-general-study-languages':1}[label]
