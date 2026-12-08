@@ -107,7 +107,14 @@ test('all high-yield pages load the isolated reader stylesheet and script; every
   if(unit01Sections.some(s=>p.path===tableUnitUrl(0)+s.slug+'/')){assert.match(p.content,/unit01-table-index/);assert.match(p.content,/hy-nav-bottom/);continue;}
   assert.match(p.content,/hy-nav-top/);
   assert.match(p.content,/hy-nav-bottom/);
-  assert.match(p.content,/class="hy-btn hy-btn-primary"/);
+  const unit03Routes=Object.entries(unit03Detailed).flatMap(([k,items])=>items.map((_,i)=>tableUnitUrl(2)+'section-'+k[0].toLowerCase()+'/subsection-'+k.toLowerCase()+'/table-'+pad(i+1)+'/'));
+  if(p.path===unit03Routes.at(-1)){
+   const nav=p.content.match(/<nav class="hy-nav hy-nav-top"[\s\S]*?<\/nav>/)[0];
+   assert.doesNotMatch(nav,/class="hy-btn hy-btn-primary"/);
+   assert.ok(nav.includes('href="'+unit03Routes.at(-2)+'"'));
+   assert.match(nav,/<span>Previous<\/span>/);
+   assert.ok(p.content.includes('Table '+unit03Routes.length+' of '+unit03Routes.length));
+  }else assert.match(p.content,/class="hy-btn hy-btn-primary"/);
   assert.match(p.content,/<progress value="/);
  }
  const section=byPath.get(tableUnitUrl(1)+'section-a/').content;
@@ -360,7 +367,9 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const section=unit+'section-a/', sub=section+'subsection-a1/';
  assert.ok(byPath.get(section).content.includes(sub));
  assert.doesNotMatch(byPath.get(unit+'section-b/').content,/In preparation/);
- assert.match(page, /26 detailed tables · 25 of 25 conceptual subsections covered/);
+ const registered=Object.values(unit03Detailed).flat().length;
+ assert.ok(page.includes(registered+' detailed tables · 25 of 25 conceptual subsections covered'));
+ assert.equal(pages.filter(p=>p.path.startsWith(unit)&&/\/subsection-[a-d]\d+\/table-\d+\/$/.test(p.path)).length,registered);
  const initiation=byPath.get(unit+'section-b/subsection-b2/table-01/').content;
  assert.match(initiation,/transcription-regulatory-landmarks-biosins[.]webp/);
  assert.match(initiation,/General transcription factors/);
@@ -376,8 +385,8 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const fork=byPath.get(section+'subsection-a2/table-01/').content;
  assert.match(fork,/leading-and-lagging-strands-biosins[.]webp/);
  assert.match(fork,/Pol α–primase/);
- assert.ok(html.includes(section+'subsection-a2/'));
- assert.ok(fork.includes(sub));
+ assert.ok(html.includes(section+'subsection-a2/table-01/'));
+ assert.ok(fork.includes(sub+'table-01/'));
  const fidelity=byPath.get(section+'subsection-a3/table-01/').content;
  assert.match(fidelity,/replication-fidelity-biosins[.]webp/);
  assert.match(fidelity,/Terminal mismatch/);
@@ -388,10 +397,10 @@ test('Unit 03 publishes only reviewed illustrated topics and preserves starter l
  const locations=byPath.get(section+'subsection-a4/table-01/').content;
  assert.match(locations,/where-cellular-dna-resides-biosins[.]webp/);
  assert.match(locations,/Semiautonomy/);
- assert.ok(telomere.includes(section+'subsection-a4/'));
+ assert.ok(telomere.includes(section+'subsection-a4/table-01/'));
 
 
- assert.ok(fork.includes(section+'subsection-a3/'));
+ assert.ok(fork.includes(section+'subsection-a2/table-02/'));
 
  const lesion=byPath.get(unit+'section-a/subsection-a5/table-01/').content;
  assert.match(lesion,/dna-lesion-comparison-biosins[.]webp/);
@@ -525,8 +534,39 @@ test('high-yield section indexes omit filler and long trails, with text-only tab
   assert.equal((nav[1].match(/<a /g)||[]).length,1,p.path);
   if(!p.content.includes('class="hy-outline"'))continue;
   assert.doesNotMatch(p.content,/Subsection roadmap|Pick a concept to open|Open a concept for comparisons|Concept-wise (?:table collection|comparison tables)|class="hy-outline-intro"|class="lede"/);
-  for(const [,button] of p.content.matchAll(/<a class="hy-btn hy-btn-primary"[^>]*>([\s\S]*?)<\/a>/g)){
+  const buttons=[...p.content.matchAll(/<a class="hy-btn hy-btn-primary" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  const letter=p.path.startsWith(tableUnitUrl(2))?p.path.match(/\/section-([a-d])\/$/)?.[1]:null;
+  if(letter){
+   const first=Object.keys(unit03Detailed).find(k=>k[0].toLowerCase()===letter);
+   assert.equal(buttons[0][1],p.path+'subsection-'+first.toLowerCase()+'/table-01/');
+   assert.equal(buttons[0][2],'<span>Start reading</span>');
+   assert.equal(buttons.filter(x=>x[2]==='<span>Start reading</span>').length,1);
+  }
+  for(const [,href,button] of buttons.slice(letter?1:0)){
    assert.equal(button,'<span>Open tables</span>',p.path);
+   assert.ok(byPath.has(href),href);
   }
  }
+});
+
+
+test('replication comparisons have explicit aligned columns and no exam-distinction heading',()=>{
+ const root=tableUnitUrl(2)+'section-a/subsection-a2/';
+ const bacterial=byPath.get(root+'table-02/').content;
+ const polymerases=byPath.get(root+'table-03/').content;
+ assert.match(bacterial,/Typical eukaryotic nuclear replication/);
+ assert.match(bacterial,/DnaB/);assert.match(bacterial,/CMG/);
+ assert.equal(unit03Detailed.A2[1].rows.length,9);
+ assert.equal(unit03Detailed.A2[2].rows.length,11);
+ assert.match(polymerases,/Principal function/);
+ assert.match(polymerases,/proofreading/);
+ for(const p of pages.filter(p=>p.path.startsWith(tableLibraryRoot)))assert.doesNotMatch(p.content,/<th scope="col">Exam distinction<\/th>/i,p.path);
+});
+
+
+test('Unit 03 continuous reader follows registry order and preserves a direct topic picker',()=>{
+ const unit=tableUnitUrl(2);
+ const sequence=Object.entries(unit03Detailed).flatMap(([k,items])=>items.map((_,i)=>unit+'section-'+k[0].toLowerCase()+'/subsection-'+k.toLowerCase()+'/table-'+pad(i+1)+'/'));
+ const link=(html,label)=>{const nav=html.match(/<nav class="hy-nav hy-nav-top"[\s\S]*?<\/nav>/)[0];return [...nav.matchAll(/<a [^>]*href="([^"]+)"[^>]*>[\s\S]*?<span>([^<]+)<\/span>[\s\S]*?<\/a>/g)].find(x=>x[2]===label)?.[1];};
+ sequence.forEach((path,i)=>{const html=byPath.get(path).content;assert.equal(link(html,'Previous'),sequence[i-1],path);assert.equal(link(html,'Next'),sequence[i+1],path);assert.ok(html.includes('Table '+(i+1)+' of '+sequence.length));assert.ok(html.includes('href="'+path+'" aria-current="page"'));assert.ok(html.includes('Browse tables'));});
 });

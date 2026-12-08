@@ -89,3 +89,30 @@ Sources checked:
 - Official Booker record https://thebookerprizes.com/the-booker-library/prize-years/international/2025 confirms Heart Lamp, Banu Mushtaq, Deepa Bhasthi and 2025 award; no edit required.
 - Existing gamaka and amshi classifications agree with the consulted teaching source; no reclassification.
 Unresolved: independent historical attestations for all word pairs, complete literary/award register review, and unrecovered original findings. A proposed ಕುುಂಬಳಕಾಯಿ typo did not occur in the source and was not changed or counted.
+
+
+## Batch 06 — historical pathways and literary classifications (9 replacements; three content files)
+| ID | Location | Before → after / rationale |
+|---|---|---|
+| 57 | grammar | Tadbhava definition omitted intermediate languages → explicitly explain Prakrit mediation in Kannada. |
+| 58 | grammar | English definition omitted intermediate languages → clarify ultimate Sanskrit source and mediated borrowing. |
+| 59 | mega-batch02 | ಸಹಸ್ರ–ಸಾವಿರ example omitted historical form → document ಸಾಸಿರ and Prakrit transmission. |
+| 60 | mega-batch02 | ಆರ್ಯ–ಅಜ್ಜ example omitted Prakrit connection → explain attested Prakrit ajja. |
+| 61 | mega-batch02 | Old Kannada bank lacked orthographic caveat → identify normalized modern-script forms, not diplomatic inscription transcriptions; p-to-h is not a universal replacement rule. |
+| 62 | author-work-bank | ಹರಿಶ್ಚಂದ್ರಕಾವ್ಯ identified only as Shatpadi → specify predominantly Vardhaka Shatpadi. |
+| 63 | author-work-bank | ಜೈಮಿನಿ ಭಾರತ identified only as Shatpadi → distinguish Vardhaka from Kumaravyasa's Bhamini. |
+| 64 | author-work-bank | ತೆರೆದ ಬಾಗಿಲು generic description → identify official 1977 award and genre. |
+| 65 | author-work-bank | ನುಡಿಗಳ ಅಳಿವು generic criticism description → distinguish its language-loss subject from the official literary-criticism award classification. |
+
+Evidence:
+- https://www.sciencedirect.com/topics/social-sciences/dravidian-languages (South Dravidian borrowing of thousand via Prakrit).
+- https://alar.ink/dictionary/kannada/english/ಸಾಸಿರ (dictionary cross-reference to ಸಾವಿರ).
+- https://shastriyakannada.org/database/english/language/KANNADA%20AND%20PRAKRIT%20HTML.htm (Prakrit ajja in spoken Kannada).
+- https://pustakalaya-org.github.io/vol10_sabda/chapter11_dravidian_grammars.html (Sanskrit and Prakrit vocabulary in Dravidian grammatical traditions).
+- https://en.wikipedia.org/wiki/Kannada_grammar and https://en.wikipedia.org/wiki/Kannada (secondary overview of historical phonology; not proof of every individual form).
+- https://shastriyakannada.org/database/english/literature/HARISHCHANDRAKAYAM%20HTML.htm (Vardhaka, occasional ragale).
+- https://shastriyakannada.org/database/kannada/literature/JAIMINI%20BHARATA.html (Lakshmisha, Vardhaka).
+- https://www.sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp (official award register indexed search results: Tereda Baagilu, 1977, poetry; Nudigala Alivu, 2024, criticism; full direct page fetch unavailable).
+- https://www.newindianexpress.com/amp/story/states/karnataka/2026/Nov/07/kannada-linguist-kv-narayan-dies-at-78 (subject of language loss and preservation).
+
+Retained after spot-check: ಸಹಸ್ರ–ಸಾವಿರ is a legitimate pair, not a native-word misclassification; Nagavarma I's Karnataka Kadambari attribution; B.G.L. Swamy's Hasuru Honnu as travelogue; Rahamath Tarikere's Kattiyanchina Daari as criticism. These are verification/precision improvements, not nine proven false statements. Individual historical spellings still require source attestations; no row-count or layout changes.

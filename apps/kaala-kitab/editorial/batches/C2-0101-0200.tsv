@@ -55,7 +55,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 154	@quarantine	The headword is missing or reduced to ae. Booklover alone cannot identify the intended entry.
 155	@quarantine	The corrupted headword Situs, ated and incomplete meaning cannot securely establish the original word.
 156	@quarantine	The headword is severely corrupted and cannot be recovered with confidence.
-157	@quarantine	Bing may represent Bind, but the headword is corrupted and the printed source has not been checked.
+157	Fasten	Choose the synonym of BIND in the expression "bind the loose pages together with thread".	Separate	Scatter	Unfold	Bind means fasten or tie together in this context. The extracted Bing is consistent with an OCR error for Bind and the surviving gloss. Independently authored practice from the extracted entry, not a verified printed question.
 158	Babble	Select the synonym of BLABBER as used in the expression "blabber about trivial matters".	Whisper	Explain	Discuss	In this expression, blabber means babble.
 159	Combine	Select the synonym of BLEND as used in the expression "blend the ingredients".	Separate	Distil	Extract	In this expression, blend means combine.
 160	Flash	Select the synonym of BLINK as used in the expression "the warning light began to blink".	Glow	Reflect	Shine	In this expression, blink means flash.

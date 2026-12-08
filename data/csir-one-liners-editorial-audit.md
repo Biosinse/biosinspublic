@@ -14,3 +14,6 @@ Independent topic: 57 entries, including 32 migrated and rewritten legacy entrie
 
 ## Chemical Bonds and Stabilizing Molecular Interactions
 Section A Chemical Bonds: 40 entries, including 13 rewritten legacy terms. Section C: 38 entries, including all 12 rewritten starter terms. 53 net additional entries; 685 total. Existing Atomic Structure, functional groups, stereochemistry and other syllabus sections preserved. Selected references consulted: OpenStax Chemistry 2e sections 7.2, 8.1, 8.2, 8.4; Alberts et al., The Chemical Components of a Cell (NCBI Bookshelf). Independent wording; no exhaustive source audit or exact PYQ mapping. Existing anchors and reader design retained; targeted tests updated.
+
+## Consolidated molecular bonding release
+Preserved all 685 entries from the newer Chemical Bonds and Stabilizing Molecular Interactions update. The 80-entry molecular bonding proposal overlaps 32 existing entries (exact terms or closely synonymous concepts); retain newer definitions, add 48 complementary entries across eight subtopics. Total 733; Section A 466. Preserve the existing Chemical Bonds and Section C anchors. No claim of exhaustive external verification.

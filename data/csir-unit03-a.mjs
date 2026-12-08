@@ -39,6 +39,44 @@ export const unit03A={
   takeaway:'Find the fork movement arrow first. Leading synthesis follows it, whereas individual lagging fragments extend away from it. Both are made 5′ to 3′.',
   reading:[['Eukaryotic replisome architecture and strand assignments','https://pmc.ncbi.nlm.nih.gov/articles/PMC5800748/'],['Primary study: establishment of leading strands at origins','https://pmc.ncbi.nlm.nih.gov/articles/PMC6344338/']],
   originalFigure:{src:'/assets/csir/unit03/original/leading-and-lagging-strands-biosins.webp',width:1536,height:1024,caption:'This fork moves right. The continuous leading strand extends toward the fork, while individual lagging fragments extend left away from it. The short primers mark where fragments start. Proteins and DNA ends are omitted from the schematic.'}
+ },
+ {
+  title:'DNA replication: E. coli versus eukaryotic nuclear chromosomes',
+  headers:['Feature','E. coli','Typical eukaryotic nuclear replication'],
+  rows:[
+   ['Chromosomal origins','One principal origin, oriC, on the circular chromosome.','Multiple licensed origins on each linear chromosome; a subset fires during S phase.'],
+   ['Initiation proteins','DnaA recognizes oriC; DnaB is loaded with assistance from DnaC.','ORC, Cdc6 and Cdt1 license MCM2–7; activation forms the CMG helicase.'],
+   ['Helicase and ssDNA protection','DnaB and bacterial SSB.','CMG helicase and RPA.'],
+   ['Priming','DnaG synthesizes RNA primers.','Pol α–primase makes an RNA primer followed by a short DNA extension.'],
+   ['Bulk DNA synthesis','Pol III holoenzyme synthesizes leading and lagging strands.','Pol ε primarily copies leading DNA; Pol δ primarily copies lagging DNA.'],
+   ['Sliding clamp','β clamp, loaded by the clamp-loader complex.','PCNA, loaded by RFC.'],
+   ['Okazaki fragments','Typically about 1–2 kb.','Typically about 100–200 nucleotides.'],
+   ['Primer removal','Pol I removes RNA with 5′→3′ exonuclease activity and fills gaps.','RNase H and FEN1 participate in primer processing; Pol δ fills DNA.'],
+   ['Chromosome ends','Circular chromosome has no telomeres.','Linear chromosome ends require specialized maintenance; telomerase acts in many cells.']
+  ],
+  takeaway:'Both systems synthesize DNA 5′→3′ and use leading and lagging strands, but the proteins, origin organization and chromosome-end constraints differ.',
+  reading:[['NCBI Bookshelf: DNA replication','https://www.ncbi.nlm.nih.gov/books/NBK26850/']],
+  originalFigure:{src:'/assets/csir/unit03/original/leading-and-lagging-strands-biosins.webp',width:1536,height:1024,caption:'Shared fork geometry for the comparison: leading synthesis follows fork movement, and lagging synthesis occurs in fragments. Organism-specific proteins are compared in the table.'}
+ },
+ {
+  title:'DNA polymerases: bacterial and eukaryotic functions',
+  headers:['Polymerase','System','Principal function','Intrinsic 3′→5′ proofreading'],
+  rows:[
+   ['Pol I','E. coli','RNA-primer removal and gap filling; repair.','Yes'],
+   ['Pol II','E. coli','Repair and replication restart; backup synthesis.','Yes'],
+   ['Pol III','E. coli','Principal chromosomal replicase on both strands.','Yes, via ε subunit'],
+   ['Pol IV (DinB)','E. coli','Translesion synthesis across selected lesions.','No'],
+   ['Pol V (UmuD′₂C)','E. coli','SOS-associated translesion synthesis.','No'],
+   ['Pol α','Eukaryotic nucleus','Extends RNA primers with short DNA segments.','No'],
+   ['Pol δ','Eukaryotic nucleus','Predominantly lagging-strand synthesis; repair.','Yes'],
+   ['Pol ε','Eukaryotic nucleus','Predominantly leading-strand synthesis.','Yes'],
+   ['Pol β','Eukaryotic nucleus','Short-patch base excision repair.','No'],
+   ['Pol γ','Eukaryotic mitochondria','Mitochondrial DNA replication and repair.','Yes'],
+   ['Pol η','Eukaryotic nucleus','Translesion synthesis, notably across UV-induced cyclobutane pyrimidine dimers.','No']
+  ],
+  takeaway:'Polymerase names are organism-specific. Replication, priming, repair and lesion bypass are separate functional roles; proofreading is not universal.',
+  reading:[['NCBI Bookshelf: DNA replication','https://www.ncbi.nlm.nih.gov/books/NBK26850/']],
+  originalFigure:{src:'/assets/csir/unit03/original/leading-and-lagging-strands-biosins.webp',width:1536,height:1024,caption:'Reference fork geometry for the replicative polymerases. Repair and translesion polymerases are not individually depicted.'}
  }],
  A3:[{
   title:'Replication fidelity: selection, proofreading and mismatch repair',

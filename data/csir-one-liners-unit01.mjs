@@ -1356,4 +1356,6 @@ export const isomerismStereochemistry = {slug:'stereochemistry',title:'Isomerism
     "Rare tautomeric forms of nucleobases can alter their hydrogen-bonding patterns and facilitate noncanonical pairing, which can contribute to replication errors."
   ]
 ]};
-export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:[...atomicStructureGroups,biologicalFunctionalGroups,isomerismStereochemistry,{slug:'other-chemistry',title:'Chemical Bonds',items:remainingAtomicDivision}],items:[...atomicStructureGroups.flatMap(group=>group.items),...biologicalFunctionalGroups.items,...isomerismStereochemistry.items,...remainingAtomicDivision]}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
+import {molecularBondingGroups} from './csir-one-liners-molecular-bonding.mjs';
+const sectionAGroups = [...atomicStructureGroups.map(g=>({...g,topic:'Atomic Structure'})),{...biologicalFunctionalGroups,topic:'Biological Functional Groups'},{...isomerismStereochemistry,topic:'Isomerism and Stereochemistry'},{slug:'other-chemistry',title:'Chemical Bonds',topic:'Chemical Bonds',items:remainingAtomicDivision},...molecularBondingGroups];
+export const unit01OneLiners = starterUnit01.map(section => section.slug==='atoms'?{...section,groups:sectionAGroups,items:sectionAGroups.flatMap(g=>g.items)}:{...section,items:[...section.items,...(advancedUnit01[section.slug]??[])]});
