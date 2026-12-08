@@ -538,3 +538,6 @@ stories.push(...curiosityStories,...earthStories);
 applyScientificRevisions(stories);
 export const storySlugs=stories.map(s=>s.slug);
 export const storyPathForImage=i=>'/explore/discoveries/'+(stories.find(s=>s.image===i)?.slug??'')+'/';
+
+// Older stories use plain questions; newer stories pair questions with research URLs.
+export const storyQuestions=s=>(s.openQuestions||[]).map(item=>Array.isArray(item)?{q:item[0],source:item[1]||''}:{q:item,source:''});
