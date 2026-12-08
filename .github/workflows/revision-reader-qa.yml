@@ -110,6 +110,8 @@ jobs:
       - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
         run: python tests/sitewide-theme-browser.py
       - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
+        run: python tests/gate-xl-2027-browser.py
+      - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.one_liner_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
         run: python tests/csir-pyp-practice-browser.py
       - if: steps.scope.outputs.header_only != 'true' && steps.scope.outputs.unit01_tables_only != 'true'
         run: python tests/csir-one-liners-browser.py

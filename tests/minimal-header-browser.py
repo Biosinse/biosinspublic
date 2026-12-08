@@ -27,7 +27,7 @@ with sync_playwright() as p:
                 assert page.goto(ORIGIN+path,wait_until="domcontentloaded").status==200
                 header=page.locator(".site-header")
                 expect(header.locator('a[href="/biology/"],a[href="/exams/general/"],a[href="/#select-exam"]')).to_have_count(0)
-                for selector in (".brand",".search-link"):
+                for selector in (".brand",".search-link",".saved-link",".account-entry-link"):
                     expect(header.locator(selector)).to_be_visible()
                 assert header.evaluate("""h=>{
                     const b=h.querySelector('.brand').getBoundingClientRect(),a=h.querySelector('.header-actions').getBoundingClientRect();
@@ -43,7 +43,7 @@ with sync_playwright() as p:
                 if path=="/":
                     expect(page.locator('.studio-portals a[href="/biology/"]')).to_be_visible()
                     expect(page.locator('.studio-portals a[href="/exams/general/"]')).to_be_visible()
-                    expect(page.locator("#select-exam")).to_have_count(0)
+                    expect(page.locator("#select-exam")).to_be_visible()
                     header.screenshot(path=str(OUT/f"{width}-{theme}.png"))
                 elif path=="/saved/":
                     expect(page.locator("#select-exam")).to_be_visible()

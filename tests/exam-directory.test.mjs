@@ -5,7 +5,7 @@ import {examDirectory,groups,yearSlots,activeExamsForGroup,activeBiologyExamSlug
 const pages=makePages(), byPath=new Map(pages.map(p=>[p.path,p]));
 test('all exam groups and routes exist without duplicate URLs',()=>{
  assert.equal(byPath.size,pages.length);
- for(const e of examDirectory.filter(e=>e.slug==='csir-net')){
+ for(const e of examDirectory){
   assert.ok(groups.some(([g])=>g===e.group)||e.group==='applied');
   if(!activeBiologyExamSlugs.has(e.slug)){assert.equal(byPath.get('/exams/'+e.slug+'/').indexable,false);assert.equal(byPath.get('/exams/'+e.slug+'/').libraryHidden,true);}
   const base='/exams/'+e.slug+'/';
@@ -22,12 +22,22 @@ test('all exam groups and routes exist without duplicate URLs',()=>{
   }
  }
 });
-test('deferred exam routes are not generated',()=>{for(const e of examDirectory.filter(e=>e.slug!=='csir-net'))assert.ok(!pages.some(p=>p.path.startsWith('/exams/'+e.slug+'/')),e.slug);});
-
-test('deferred GATE archive placeholders are absent',()=>assert.ok(!byPath.has('/exams/gate-xl/zoology/previous-year-papers/2026/')));
+test('CUET UG alone is active, archived PG remains distinct, and GATE has current codes',()=>{
+ assert.match(byPath.get('/exams/cuet/').content,/CUET UG/);
+ assert.doesNotMatch(byPath.get('/exams/cuet/').content,/href="\/exams\/cuet\/pg\/"/);
+ assert.equal(byPath.get('/exams/cuet/pg/').libraryHidden,true);
+ assert.match(byPath.get('/exams/gate-xl/').content,/XL4/);
+});
+test('archive placeholders are not described as published papers',()=>{
+ const page=byPath.get('/exams/gate-xl/zoology/previous-year-papers/2026/');
+ assert.match(page.content,/BioSins has not imported full GATE XL papers here/);
+ assert.match(page.content,/Open official GATE downloads/);
+ assert.doesNotMatch(page.content,/data-paper-exam/);
+ assert.equal(page.indexable,false);
+});
 
 test('every subject dashboard offers exactly four modes and no duplicate unit grid',()=>{
- for(const e of examDirectory.filter(e=>e.slug==='csir-net'))for(const p of e.papers){
+ for(const e of examDirectory)for(const p of e.papers){
   const root='/exams/'+e.slug+'/'+p.slug+'/';
   const html=byPath.get(root).content;
   const gateXL=e.slug==='gate-xl';
@@ -45,7 +55,13 @@ test('every subject dashboard offers exactly four modes and no duplicate unit gr
   assert.doesNotMatch(practice,csirPYQ?/data-biology-practice/:/data-csir-pace/);
  }
 });
-test('KSET and KCET source definitions remain distinct while neither is published',()=>{const kcet=examDirectory.find(e=>e.slug==='kcet'),kset=examDirectory.find(e=>e.slug==='kset');assert.equal(kcet.group,'ug');assert.equal(kset.group,'teaching');assert.equal(kset.papers.find(p=>p.slug==='life-sciences').units.length,13);assert.ok(!byPath.has('/exams/kset/'));assert.ok(!byPath.has('/exams/kcet/'));});
+test('KSET is a separate teaching eligibility pathway from KCET',()=>{
+ const kcet=examDirectory.find(e=>e.slug==='kcet'),kset=examDirectory.find(e=>e.slug==='kset');
+ assert.equal(kcet.group,'ug');assert.equal(kset.group,'teaching');
+ assert.equal(kset.papers.find(p=>p.slug==='life-sciences').units.length,13);
+ assert.match(byPath.get('/exams/kset/paper-ii/').content,/Paper II · 28/);
+ assert.match(byPath.get('/exams/kcet/').content,/Biology/);
+});
 
 test('single-paper CSIR card opens the four-mode dashboard directly, including legacy URL',()=>{
  const root='/exams/csir-net/life-sciences/';
@@ -59,12 +75,25 @@ test('single-paper CSIR card opens the four-mode dashboard directly, including l
  }
 });
 
-test('biology exam landing opens CSIR directly',()=>{const links=h=>[...h.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);for(const p of ['/exams/','/exams/category/research/'])assert.deepEqual(links(byPath.get(p).content),['/exams/csir-net/life-sciences/']);for(const group of ['ug','pg','teaching','applied'])assert.ok(!byPath.has('/exams/category/'+group+'/'));});
-
-test('CUET source retains separate undergraduate and postgraduate papers without public routes',()=>{const e=examDirectory.find(e=>e.slug==='cuet');for(const level of ['ug','pg'])assert.ok(e.papers.some(p=>p.slug.startsWith(level+'-')));assert.ok(!pages.some(p=>p.path.startsWith('/exams/cuet/')));});
+test('biology exam landing contains only the four approved category cards',()=>{
+ const cardLinks=html=>[...html.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(cardLinks(byPath.get('/exams/').content),groups.map(([key])=>'/exams/category/'+key+'/'));
+ for(const [key] of groups){
+  const actual=cardLinks(byPath.get('/exams/category/'+key+'/').content);
+  const expected=activeExamsForGroup(key).map(e=>e.slug==='cuet'?'/exams/cuet/ug/':e.existing||(e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug)?'/exams/'+e.slug+'/'+e.papers[0].slug+'/':'/exams/'+e.slug+'/'));
+  assert.deepEqual(actual,expected,key);
+  for(const href of actual)assert.ok(byPath.has(href),href);
+ }
+});
+test('CUET only advertises UG; archived PG and UG retain level-specific destinations',()=>{
+ const cardLinks=html=>[...html.matchAll(/<a class="directory-card" href="([^"]+)"/g)].map(m=>m[1]);
+ const cuet=examDirectory.find(e=>e.slug==='cuet');
+ assert.deepEqual(cardLinks(byPath.get('/exams/cuet/').content),['/exams/cuet/ug/']);
+ for(const level of ['ug','pg'])assert.deepEqual(cardLinks(byPath.get('/exams/cuet/'+level+'/').content),cuet.papers.filter(p=>p.slug.startsWith(level+'-')).map(p=>'/exams/cuet/'+p.slug+'/'));
+});
 
 test('single-subject exam legacy links expose the same four modes without another subject card',()=>{
- for(const e of examDirectory.filter(e=>e.slug==='csir-net'&&e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug))){
+ for(const e of examDirectory.filter(e=>e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug))){
  const path='/exams/'+e.slug+'/',subject=path+e.papers[0].slug+'/',html=byPath.get(path).content;
  assert.equal((html.match(/class="directory-card"/g)||[]).length,4,path);
  for(const mode of ['study/','quick-revision/','previous-year-papers/','practice/'])assert.ok(html.includes('href="'+subject+mode+'"'),path+mode);

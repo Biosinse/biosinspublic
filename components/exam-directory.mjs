@@ -1,4 +1,3 @@
-import {focusBiologyExam} from '../data/focus-scope.mjs';
 import {unit09StudyIntroduction} from './unit09-study-introduction.mjs';
 import {unit09A2Study} from './unit09-a2-study.mjs';
 import {unit09A1Study} from './unit09-a1-study.mjs';
@@ -75,8 +74,8 @@ const cuetCard=(e,level)=>card(cuetLevelRoot(level),'CUET '+level.toUpperCase(),
 const directSubject=e=>e.papers.length===1&&!['niper-jee','set-slet'].includes(e.slug);
 const categoryExamCard=(e,key)=>e.slug==='cuet'?cuetCard(e,'ug'):card(e.existing||(directSubject(e)?paperRoot(e,e.papers[0]):root(e)),e.slug==='csir-net'?'Joint CSIR–UGC NET':e.name,e.slug==='kset'&&key==='ug'?'Teaching eligibility (not UG entrance)':e.cycle||'Exam pathway',directSubject(e)?e.papers[0].name:e.papers.length+' subject or paper pathways',examSymbol(e.slug));
 const categoryExams=key=>activeExamsForGroup(key).map(e=>categoryExamCard(e,key));
-const categoryBody=key=>grid(activeExamsForGroup(key).filter(focusBiologyExam).map(e=>categoryExamCard(e,key)));
-export function directoryLanding(){return categoryBody('research');}
+const categoryBody=key=>key==='research'?'<h2 class="directory-heading">Research eligibility</h2>'+grid(activeExamsForGroup(key).filter(e=>e.slug==='csir-net').map(e=>categoryExamCard(e,key)))+'<h2 class="directory-heading">PhD entrance pathways</h2>'+grid(activeExamsForGroup(key).filter(e=>e.slug!=='csir-net').map(e=>categoryExamCard(e,key))):grid(categoryExams(key));
+export function directoryLanding(){return grid(groups.map(([key])=>{const [title,copy,symbol]=categoryInfo[key];const count=categoryExams(key).length;return card(categoryRoot(key),title,count+' exam pathways',copy,symbol);}));}
 const actions=(url,unit=false)=>'<div class="directory-grid directory-actions">'+[card(url+'study/','Study','Learn','Detailed lessons and concept explanations.','book'),card(url+'quick-revision/','Quick Revision','Review','Concise revision material.','spark'),card(url+'previous-year-papers/','Previous Year Papers','Explore archives',unit?'Unit-tagged questions by year.':'Browse examination papers by year.','paper'),card(url+'practice/','Practice at Your Own Pace','Personalise','Choose units, sections, topics and question count.','practice')].join('')+'</div>';
 const yearGrid=(url,exam,paper)=>grid(yearSlots.map(y=>{const py=exam&&paper?originalPaper(exam.slug,paper.slug,y):null;return card(url+y+'/',String(y),py?'Original paper available':'Archive year',py?py.session+' · '+py.questions.length+' questions · Attend or view':'Check paper availability.','calendar');}));
 const yearNote=(e,unit=false)=>'<div class="directory-notice"><strong>Archive status</strong><p>Year cards are navigation slots. No paper is claimed as hosted or verified until an individual paper and its session have been checked.'+(unit?' Unit-tagged questions have not been extracted.':'')+'</p></div>'+source(e.archive||e.source,e.archive?'Official paper archive (choose year and paper)':'Official examination source');
@@ -97,13 +96,13 @@ const pages=[];const add=(path,title,description,crumbs,body,indexable=false)=>{
  const page={path,title,description,pillar:'exams',content:wrap(title,description,crumbs,body),bodyClass:'exam-directory-page'+(path.startsWith(tableLibraryRoot)?' hy-library-page':''),styles:['/css/exam-directory.css',...(path.startsWith(tableLibraryRoot)?['/css/revision-reader-v2.css']:[])],...(path.startsWith(tableLibraryRoot)?{scripts:['/js/revision-reader-v2.js']}:{}),indexable};
  pages.push(page);return page;
 };
-for(const [key] of groups.filter(([key])=>key==='research')){
+for(const [key] of groups){
  const [title,copy]=categoryInfo[key];
  add(categoryRoot(key),title,'Choose an examination to continue.',[...base,[title]],categoryBody(key),true);
 }
 // Retain the legacy category URL for existing breadcrumbs, without a visible landing card.
 add(categoryRoot('applied'),'Agriculture, health & applied biosciences','This pathway is reserved for future expansion.',[...base,['Archived category']],preparationBanner('/exams/','Browse current examinations'),false).libraryHidden=true;
-for(const e of examDirectory.filter(focusBiologyExam)){
+for(const e of examDirectory){
  if(e.existing)continue;
  if(e.slug==='gate-xl'){addGateXLPages({add,exam:e,base:[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]],yearSlots});continue;}
  const er=root(e), categoryCrumbs=[...base,[categoryInfo[e.group][0],categoryRoot(e.group)]], ec=[...categoryCrumbs,[e.name,er]];
