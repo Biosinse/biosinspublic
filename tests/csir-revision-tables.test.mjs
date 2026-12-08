@@ -1,3 +1,4 @@
+import {unit01Sections,unit01TableCount} from '../components/csir-unit01-revision.mjs';
 import {readFileSync} from 'node:fs';
 import {unit09Sections,unit09Previews,unit09Detailed} from '../data/csir-unit09-detailed.mjs';
 import {unit04Sections,unit04Previews,unit04Detailed} from '../data/csir-unit04-detailed.mjs';
@@ -20,7 +21,7 @@ test('Quick Revision offers revision methods and preserves the 14-unit table lib
  for(let i=1;i<=14;i++)assert.ok(byPath.get(tableLibraryRoot).content.includes('href="'+tableUnitUrl(i-1)+'"'));
  assert.ok(byPath.has(tableLibraryRoot));
  assert.equal(revisionTables.length,14);
- assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,130+Object.keys(unit09Previews).length+Object.values(unit09Detailed).flat().length+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
+ assert.equal(pages.filter(p=>p.path.startsWith(tableLibraryRoot)).length,130+unit01Sections.length+Object.keys(unit09Previews).length+Object.values(unit09Detailed).flat().length+Object.keys(unit04Previews).length+Object.values(unit04Detailed).flat().length+Object.keys(unit03Detailed).length+Object.values(unit03Detailed).flat().length+Object.keys(unit02Extended).length+Object.values(unit02Extended).flat().length);
  assert.equal(byPath.size,pages.length);
 });
 test('all unit, section, and subsection routes contain real native tables and valid links',()=>{
@@ -103,6 +104,7 @@ test('all high-yield pages load the isolated reader stylesheet and script; every
   assert.match(p.content,/data-hy-view="cards"/);
   assert.match(p.content,/data-hy-view="table"/);
   assert.match(p.content,/hy-cell-label/);
+  if(unit01Sections.some(s=>p.path===tableUnitUrl(0)+s.slug+'/')){assert.match(p.content,/unit01-table-index/);assert.match(p.content,/hy-nav-bottom/);continue;}
   assert.match(p.content,/hy-nav-top/);
   assert.match(p.content,/hy-nav-bottom/);
   assert.match(p.content,/class="hy-btn hy-btn-primary"/);
@@ -515,6 +517,20 @@ test('Unit 09 has seven syllabus sections and navigable study pages with distinc
   }
  }
 });
+
+test('high-yield section indexes omit filler and long trails, with text-only table actions',()=>{
+ for(const p of pages.filter(p=>p.path.startsWith(tableLibraryRoot))){
+  const nav=p.content.match(/<nav class="breadcrumbs breadcrumb-back"[^>]*>([\s\S]*?)<\/nav>/);
+  assert.ok(nav,p.path);
+  assert.equal((nav[1].match(/<a /g)||[]).length,1,p.path);
+  if(!p.content.includes('class="hy-outline"'))continue;
+  assert.doesNotMatch(p.content,/Subsection roadmap|Pick a concept to open|Open a concept for comparisons|Concept-wise (?:table collection|comparison tables)|class="hy-outline-intro"|class="lede"/);
+  for(const [,button] of p.content.matchAll(/<a class="hy-btn hy-btn-primary"[^>]*>([\s\S]*?)<\/a>/g)){
+   assert.equal(button,'<span>Open tables</span>',p.path);
+  }
+ }
+});
+
 
 test('replication comparisons have explicit aligned columns and no exam-distinction heading',()=>{
  const root=tableUnitUrl(2)+'section-a/subsection-a2/';

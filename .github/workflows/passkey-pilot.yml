@@ -1,0 +1,27 @@
+name: Build private passkey Worker
+on:
+  push:
+    branches: [main]
+    paths: ['backend/accounts/**', '.github/workflows/passkey-pilot.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend/accounts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: private-passkey-worker
+          path: backend/accounts/out/worker.js
+          if-no-files-found: error

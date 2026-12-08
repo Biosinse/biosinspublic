@@ -116,7 +116,18 @@ export function scientificIcon(symbol){const name=Object.hasOwn(shapes,symbol)?s
 
 // Original card artwork: muted flat-isometric compositions, drawn from the subject icon vocabulary.
 const artColors={green:['#426d50','#a9c59b','#e1edda'],teal:['#326b66','#8bc0b3','#dceee8'],amber:['#92713c','#dab97d','#f3e7ce'],violet:['#705b94','#b5a2d4','#ece5f6'],blue:['#456d99','#a4bfdb','#e1ebf7'],rose:['#9b5a63','#d9a4a8','#f6e4e4']};
+// Academic level cards use intentional stage-specific icons rather than generic title matches.
+const academicLevelSymbols=Object.freeze({
+ '/academics/life-and-nature/':'plant',
+ '/academics/foundation/':'molecule',
+ '/academics/school/':'microscope',
+ '/academics/senior-secondary/':'book',
+ '/academics/undergraduate/':'cap',
+ '/academics/postgraduate/':'certificate',
+ '/academics/advanced/':'flask'
+});
 export function cardSymbol(title,href=''){
+ if(Object.hasOwn(academicLevelSymbols,href))return academicLevelSymbols[href];
  const s=(title+' '+href).toLowerCase().replace(/&amp;/g,'&');
  const rules=[[/quick revision|revision table|comparison|summary/,'spark'],[/previous.year|past paper|paper archive|year.wise|\b20\d\d\b/,'paper'],[/practice|mock test|test your|aptitude|reasoning/,'practice'],[/alphabet|spelling|ವರ್ಣಮಾಲೆ/,'alphabet'],[/punctuation|virama/,'punctuation'],[/grammar|sandhi|samasa|gender|noun|verb|case|tense|sentence|pronoun/,'grammar'],[/kannada|ಕನ್ನಡ|language|english|vocabulary|synonym|antonym/,'language'],[/computer|information technology|digital|ict/,'circuit'],[/bank|finance|econom|account|insurance/,'chart'],[/railway|engineering|technical|psu/,'engineering'],[/government|recruit|civil service|upsc|ssc|kpsc|state|judiciary|polity|constitution|defence/,'certificate'],[/history|constitution|polity/,'history'],[/geography|general knowledge|static gk|current affairs/,'ecology'],[/teaching|teacher|education|assistant professor/,'chalkboard'],[/entrance|admission|undergraduate|postgraduate|eligibility|school|university/,'cap'],[/schedule|calendar/,'calendar'],[/study|notes|learn/,'book']];
  const titleOnly=title.toLowerCase();

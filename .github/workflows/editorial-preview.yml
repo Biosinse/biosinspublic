@@ -1,0 +1,59 @@
+name: Editorial redesign visual review
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'css/editorial-design.css'
+      - 'components/editorial-art.mjs'
+      - 'components/card-visuals.mjs'
+      - 'components/home.mjs'
+      - 'css/home-studio.css'
+      - 'tests/exam-selection.test.mjs'
+      - 'tests/editorial-preview.py'
+      - '.github/workflows/editorial-preview.yml'
+permissions:
+  contents: read
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Select homepage-only preview when applicable
+        id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          home_only=false
+          if changed="$(git diff --name-only "$BASE" "$HEAD")"; then
+            home_only=true
+            home_changed=false
+            while IFS= read -r file; do
+              case "$file" in
+                components/home.mjs|tests/exam-selection.test.mjs|tests/homepage-refinement.test.mjs|css/home-studio.css|css/explore-experiences.css|css/explore-publication.css|css/explore-stories.css|css/biology-discovery.css|css/daily-why.css|tests/editorial-photo-layout.py) home_changed=true ;;
+                tests/editorial-preview.py|.github/workflows/validate.yml|.github/workflows/pages.yml|.github/workflows/editorial-preview.yml|.github/workflows/editorial-photo-layout.yml) ;;
+                *) home_only=false ;;
+              esac
+            done <<< "$changed"
+            if [ "$home_changed" != true ]; then home_only=false; fi
+          fi
+          echo "home_only=$home_only" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.55.0
+      - run: python tests/editorial-preview.py
+        env:
+          BIOSINS_PREVIEW_HOME_ONLY: ${{ steps.scope.outputs.home_only }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BioSins-page-by-page-preview
+          path: design-preview/
+          retention-days: 14

@@ -1,0 +1,115 @@
+/* BioSins science magazine: generous reading measure, original photographs and native themes. */
+.bio-story-page,.explore-discovery-page .container{max-width:1320px;margin-inline:auto}
+.bio-story-article{padding-block:clamp(20px,4vw,52px)}
+.bio-story-header{max-width:860px;margin:0 auto 34px}
+.bio-story-header h1{font-size:clamp(42px,6.2vw,80px);line-height:1.03;letter-spacing:-.045em;margin:14px 0 22px;color:var(--ink)}
+.bio-story-header .eyebrow,.bio-story-byline{color:var(--muted)}
+.bio-story-deck{font-size:clamp(18px,2.1vw,25px);line-height:1.5;color:var(--body);max-width:66ch}
+.bio-story-byline{font-size:13px;margin-top:22px}
+.bio-story-figure{margin:30px auto 38px;max-width:1000px}
+.bio-story-figure>a{display:block;background:transparent;border-radius:18px;overflow:visible}
+.bio-story-figure img{display:block;width:auto;max-width:100%;height:auto;max-height:750px;aspect-ratio:auto;object-fit:contain;margin:auto;border-radius:14px}
+.bio-story-figure figcaption{font:400 13px/1.6 var(--sans);color:var(--body);margin-top:11px}
+.bio-story-credit{display:block;font:400 11px/1.55 var(--sans);color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+.bio-story-credit a,.bio-story-sources a{text-decoration:underline;text-underline-offset:3px;color:inherit}
+.bio-story-prose{max-width:760px;margin:auto;font-family:var(--sans)}
+.bio-story-prose>p{font-size:clamp(17px,1.5vw,19px);line-height:1.85;color:var(--body);margin:0 0 24px}
+.bio-story-prose>p:first-child:first-letter{float:left;font:400 3.5em/.82 var(--serif);padding:8px 7px 0 0;color:var(--ink)}
+.bio-story-prose>h2{font-family:var(--serif);font-size:clamp(27px,3.2vw,39px);line-height:1.2;margin:45px 0 16px;color:var(--ink);font-weight:400}
+.bio-story-prose .bio-story-figure{margin-block:30px}
+.bio-story-prose .bio-story-small{max-width:460px}
+.bio-story-small img{width:auto;max-width:100%;max-height:500px}
+.bio-story-sources{border-top:1px solid var(--line);margin-top:45px;padding-top:24px}
+.bio-story-sources h2{font-size:25px;margin:0 0 14px}
+.bio-story-sources p{font-size:14px;line-height:1.6;margin:8px 0;overflow-wrap:anywhere}
+.bio-story-library{border-top:1px solid var(--line);padding:36px 0 46px}
+.bio-story-library>h2{font:400 clamp(29px,4vw,46px)/1.1 var(--serif);margin:10px 0 16px}
+.bio-story-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.bio-story-card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface);min-width:0}
+.bio-story-card-link{display:block;color:inherit}
+.bio-story-card-link img{width:auto;max-width:calc(100% - 24px);height:auto;max-height:320px;object-fit:contain;display:block;margin:12px auto 0;border-radius:12px;background:transparent}
+.bio-story-card-link>div{padding:20px}
+.bio-story-card h3{font:400 clamp(23px,2.7vw,34px)/1.2 var(--serif);margin:9px 0 12px;color:var(--ink)}
+.bio-story-card-link p:not(.eyebrow){color:var(--body);font-size:15px;line-height:1.6}
+.bio-story-card>.bio-story-credit{padding:0 20px 16px}
+.bio-story-read,.biology-landing-page .bio-article-link{display:inline-flex;align-items:center;gap:8px;margin-top:15px;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:650;color:var(--ink)}
+.biology-landing-page .bio-discover-card a.bio-discover-image-link{display:block}
+.biology-landing-page .bio-discover-card h3 a{color:inherit}
+.biology-landing-page .bio-fact-image>a{display:block;flex:1 1 auto;min-height:0}
+@media(min-width:1200px){.bio-story-card-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bio-story-card h3{font-size:25px}}
+@media(max-width:680px){.bio-story-card-grid{grid-template-columns:1fr}.bio-story-header{margin-bottom:22px}.bio-story-figure>a{border-radius:12px}.bio-story-prose>h2{margin-top:32px}}
+
+/* Dedicated publication reader; the existing sitewide reading preferences remain authoritative. */
+.bio-story-page{--reader-accent:#285b43;--reader-scale:1;max-width:1320px}
+html[data-reading-dark=true] .bio-story-page{--reader-accent:#c6dbbd}
+html[data-reading-size=large] .bio-story-page{--reader-scale:1.15}
+html[data-reading-size=larger] .bio-story-page{--reader-scale:1.3}
+.bio-story-page [hidden]{display:none!important}
+.bio-story-header .bio-story-byline{font-weight:650;letter-spacing:.02em}
+.bio-reader-tools{border-block:1px solid var(--line);padding:13px 0;margin-top:23px;color:var(--ink)}
+.bio-reader-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bio-reader-tools :is(button,summary,.bio-reader-actions>a){font:650 13px/1.4 var(--sans);display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:var(--ink);background:var(--surface);cursor:pointer;text-decoration:none}
+.bio-reader-tools :is(button,summary,.bio-reader-actions>a):hover{border-color:var(--reader-accent)}
+.bio-reader-tools [aria-pressed=true]{border-color:var(--reader-accent);color:var(--reader-accent)}
+.bio-story-page :is(a,button,select,summary):focus-visible{outline:2px solid var(--reader-accent);outline-offset:3px}
+.bio-reader-settings{position:relative}
+.bio-reader-settings-inner{display:grid;gap:12px;padding:14px 0;max-width:100%}
+.bio-reader-settings-inner label{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.bio-reader-settings-inner select,.bio-share-fallback input{max-width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+.bio-reader-status,.bio-share-fallback{font-size:13px;color:var(--body);margin:12px 0}
+.bio-share-fallback{display:grid;gap:6px}
+.bio-reader-tools [data-story-resume]{margin-top:12px}
+.bio-reading-meter{display:flex;align-items:center;gap:12px;margin-top:14px;color:var(--muted);font:12px/1.4 var(--sans)}
+.bio-reading-meter progress{flex:1;min-width:0;height:6px;accent-color:var(--reader-accent)}
+.bio-reader-layout{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(24px,5vw,66px);justify-content:center;align-items:start}
+.bio-reader-contents{position:sticky;top:105px;max-height:calc(100vh - 130px);overflow:auto;min-width:0;border-left:1px solid var(--line);padding:0 0 0 16px;color:var(--body)}
+.bio-reader-contents summary{font:650 14px/1.5 var(--sans);cursor:pointer;color:var(--ink);padding:8px 0}
+.bio-reader-contents ol{padding-left:20px;margin:8px 0}
+.bio-reader-contents li{font:400 13px/1.5 var(--sans);padding:5px 0;overflow-wrap:break-word}
+.bio-reader-contents a{color:var(--body);text-decoration:none}
+.bio-reader-contents a:hover{text-decoration:underline}
+.bio-reader-contents a[aria-current=location]{color:var(--reader-accent);font-weight:650}
+.bio-story-page .bio-story-prose{width:100%;min-width:0;margin:0}
+.bio-story-page .bio-story-prose>p{font-size:calc(clamp(17px,1.5vw,19px)*var(--reader-scale));line-height:1.85;overflow-wrap:break-word}
+.bio-story-page .bio-story-prose>h2{font-size:calc(clamp(25px,3vw,36px)*var(--reader-scale));scroll-margin-top:110px}
+.bio-story-page .bio-story-sources{scroll-margin-top:110px;overflow-wrap:anywhere}
+.bio-story-sources ol{padding-left:22px}
+.bio-story-sources li{font-size:calc(14px*var(--reader-scale));line-height:1.65;margin:10px 0;color:var(--body)}
+.bio-story-page .bio-story-credit{overflow-wrap:anywhere}
+.bio-reader-end{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:clamp(20px,4vw,36px);margin:30px auto;max-width:1000px;color:var(--body)}
+.bio-reader-end h2{font:400 clamp(25px,3vw,36px)/1.2 var(--serif);color:var(--ink);margin:8px 0 14px}
+.bio-reader-end>div{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px}
+.bio-reader-end a,.bio-reader-archive a{color:var(--reader-accent);text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.bio-reader-related .bio-story-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bio-reader-archive{margin:20px 0;text-align:center;font-size:14px}
+.bio-visual-prose .membrane-explorer{max-width:100%;min-width:0}
+@media(max-width:900px){.bio-reader-layout{grid-template-columns:minmax(0,760px);gap:24px}.bio-reader-contents{position:static;max-height:none;border:1px solid var(--line);padding:10px 16px;border-radius:9px}.bio-reader-contents li{font-size:14px}.bio-story-page .bio-story-prose>h2,.bio-story-page .bio-story-sources{scroll-margin-top:88px}}
+@media(max-width:680px){.bio-story-header h1{font-size:clamp(36px,9vw,52px)}.bio-reader-related .bio-story-card-grid{grid-template-columns:1fr}.bio-reader-actions{gap:6px}.bio-reader-tools :is(button,summary,.bio-reader-actions>a){font-size:12px;padding:8px 10px}.bio-reader-end>div{gap:12px}}
+@media print{.bio-reader-tools,.bio-reader-contents,.bio-reader-end,.bio-reader-related,.bio-reader-archive{display:none!important}.bio-reader-layout{display:block}.bio-story-page .bio-story-prose{max-width:none}.bio-story-figure>a{background:white}}
+
+/* Research context remains part of the article, with no implication of formal peer review. */
+.bio-editorial-context{border-top:1px solid var(--line);margin-top:36px;padding-top:22px;scroll-margin-top:110px}
+.bio-editorial-context h2{font:400 calc(clamp(25px,3vw,36px)*var(--reader-scale))/1.2 var(--serif);color:var(--ink);margin:8px 0 18px;overflow-wrap:break-word}
+.bio-editorial-context p:not(.eyebrow){font-size:calc(clamp(17px,1.5vw,19px)*var(--reader-scale));line-height:1.85;color:var(--body);margin:0 0 24px;overflow-wrap:break-word}
+.bio-editorial-context a{color:var(--reader-accent);text-decoration:underline;text-underline-offset:3px}
+
+/* Optional deeper reading, visually separate from the narrative. */
+.bio-study-dossier{margin:42px 0 30px;padding:clamp(18px,4vw,32px);border:1px solid var(--line);border-radius:16px;background:var(--surface);scroll-margin-top:110px;color:var(--body)}
+.bio-study-dossier h2{font:400 calc(clamp(26px,3vw,36px)*var(--reader-scale))/1.2 var(--serif);color:var(--ink);margin:8px 0 14px;overflow-wrap:anywhere}
+.bio-study-dossier h3{color:var(--ink);font:650 calc(17px*var(--reader-scale))/1.5 var(--sans);margin:26px 0 12px}
+.bio-study-dossier p,.bio-study-dossier dd,.bio-study-dossier li{font-size:calc(15px*var(--reader-scale));line-height:1.65;overflow-wrap:anywhere}
+.bio-study-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;margin:0}
+.bio-study-facts>div{min-width:0;border-top:1px solid var(--line);padding:12px 0}
+.bio-study-facts dt{font-size:calc(12px*var(--reader-scale));font-weight:700;color:var(--reader-accent);margin:0 0 4px}
+.bio-study-facts dd{margin:0}
+.bio-study-flow{list-style:none;counter-reset:study;margin:0;padding:0;display:grid;gap:10px}
+.bio-study-flow li{counter-increment:study;border-left:2px solid var(--reader-accent);padding:10px 14px;background:var(--bg,var(--surface));border-radius:0 8px 8px 0;position:relative}
+.bio-study-flow strong{display:block;color:var(--ink)}
+.bio-study-flow strong::before{content:counter(study,decimal-leading-zero) " · ";color:var(--reader-accent)}
+.bio-study-flow span{display:block}
+.bio-study-questions details{border-top:1px solid var(--line);padding:12px 0}
+.bio-study-questions summary{cursor:pointer;min-height:44px;box-sizing:border-box;padding:8px 0;font-weight:650;color:var(--ink);font-size:calc(15px*var(--reader-scale));overflow-wrap:anywhere}
+.bio-study-questions p{margin:8px 0 12px}
+.bio-study-dossier .bio-study-note{color:var(--muted);font-size:calc(12px*var(--reader-scale));margin-top:20px}
+@media(max-width:550px){.bio-study-facts{grid-template-columns:1fr}.bio-study-dossier{padding:16px;scroll-margin-top:88px}}
+@media print{.bio-study-dossier{break-inside:auto;background:white}}

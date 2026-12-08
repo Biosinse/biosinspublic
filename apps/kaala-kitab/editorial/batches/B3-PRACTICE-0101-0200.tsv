@@ -9,11 +9,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 108	@original	{}	Be unable to think clearly or rationally.
 109	@original	{}	Diagonally opposite.
 110	@original	{"options":["A situation where a small good thing makes everyone happy.","The less important or subsidiary factor, person, or thing dominates a situation.","A person who is always happy to meet you.","Even smaller tasks become important if the whole project is to succeed."]}	A subordinate element improperly controls a larger whole.
-111	@quarantine	The options for shoot through span two positions and this recorded key is inconsistent with the recoverable definition.
+111	@original	{"stem":"In informal Australian English: He decided to shoot through before the meeting began.","options":["Finish the meeting early","Interrupt the discussion","Leave hurriedly","Make an unexpected announcement"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Shoot through is informal Australian usage for departing quickly, often to avoid something.
 112	@quarantine	This continuation lacks a separate identifiable stem; restore against the printed page.
 113	@original	{"stem":"It's not rocket science","options":["A task so difficult that it has a slim chance of success.","Speak in jargon that is not understandable by laypeople.","Used to say that you do not think that something is very difficult to do or understand.","Refuse something that someone wants on a false pretext."]}	Something is not particularly difficult to understand or do.
 114	@original	{"stem":"Pass the buck","options":["Pass a person by awarding a few grace marks.","Borrow small amounts of money from your friends.","Offer help even without the other person asking for it.","Shift the responsibility for something to someone else."]}	Shift responsibility or blame to another person.
-115	@quarantine	Two recovered options can describe stopping a failing activity, so the keyed answer is not sufficiently distinct.
+115	@original	{"stem":"The sponsors pulled the plug on the unprofitable exhibition.","options":["Expand the activity to a new market","Postpone a decision about the activity","Withdraw support and bring the activity to an end","Replace the activity's organisers"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Pull the plug means discontinue an activity or withdraw the support needed to continue it.
 116	@original	{}	Be intoxicated; the expression can also mean very elated in other contexts.
 117	@original	{"stem":"Cross that bridge when you come to it","options":["A bridge is a path to a different world.","Deal with a problem when and if it arises.","It is always better to plan for an eventuality rather than face it when unprepared.","If you are brave then you can overcome all hurdles."]}	Deal with a possible problem only when it actually arises.
 118	@original	{"stem":"A little bird told me","options":["A secret which is known by everybody.","Used to indicate that the speaker knows something but chooses to keep the identity of their informant secret.","Have a strong network of spies from whom you get reliable information from which you can profit.","A person unknowingly letting out a secret."]}	Indicate that information came from an unnamed source.
@@ -23,8 +23,8 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 122	@original	{}	Drive at full speed.
 123	@original	{}	Ask someone to listen attentively.
 124	@original	{}	Lose energy, enthusiasm or momentum.
-125	@quarantine	The source key points to the wrong option: the definition is in the fourth choice, not the third.
-126	@quarantine	Both bankruptcy and dying can be covered by this expression in informal contexts; the question has no disambiguating context.
+125	@original	{"stem":"Last but not least, I wish to thank our laboratory assistants.","options":["Included solely as a formality","Mentioned last because of inferior performance","Mentioned last but no less important","Omitted from the main discussion"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Last but not least signals that the final person or item mentioned deserves equal consideration.
+126	@original	{"stem":"The retailer went belly up after several years of heavy losses.","options":["Went bankrupt","Expanded into new markets","Changed its trading name","Reduced its operating hours"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. In this commercial context, go belly up means become insolvent or fail financially.
 127	@original	{"stem":"A shot in the arm"}	Something that provides encouragement or renewed energy.
 128	@original	{}	One's allotted time has ended or disaster is imminent.
 129	@original	{}	Something will never happen.
@@ -82,11 +82,11 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 181	@original	{"stem":"Man in the street","options":["Man of talent.","A foolish man.","Simple man.","A dutiful person."]}	An ordinary member of the public.
 182	@original	{}	Occasionally.
 183	@original	{}	Valuable and effective service or assistance.
-184	@quarantine	Both a definitive ending and permanence are represented by choices; the isolated phrase does not support a unique keyed answer.
+184	@original	{"stem":"The new agreement settled the dispute once and for all.","options":["Definitively, with no need to revisit the issue","Temporarily, pending another discussion","Repeatedly, at regular intervals","Provisionally, subject to a further vote"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Once and for all means finally and conclusively.
 185	@original	{"stem":"In the soup","options":["Avoiding responsibility.","Making progress.","In a difficult situation.","Giving a chance."]}	Be in trouble.
 186	@original	{"options":["In search of something","Just in time","In a hurry.","After a long period of time"]}	Just before it is too late.
 187	@original	{"stem":"At any cost","options":["Personally","In a miserable situation.","Secretly","Under any circumstances"]}	Regardless of the cost or consequences.
-188	@quarantine	A firm opinion is not equivalent to strong determination; the intended answer is not present.
+188	@original	{"stem":"Despite repeated setbacks, she demonstrated an iron will.","options":["Unyielding determination","Unquestioning obedience","Unusually strict judgement","Unrestrained enthusiasm"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. An iron will is exceptionally strong resolve, rather than merely a firm opinion.
 189	@original	{}	At the last possible moment.
 190	@original	{"options":["A day when one feels lazy","A day that is pleasantly noteworthy or memorable.","A sorrowful day","Most dangerous day of one's life"]}	A memorable or especially happy day.
 191	@quarantine	The stem and option boundaries are too damaged to identify the expression with confidence.

@@ -9,7 +9,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 8	@original	{"stem":"Forgo, as in forgo an opportunity to attend the course","options":["Forfeit","Relinquish","Accept","Pass up"]}	Adapted practice item with revised context and choices. To forgo an opportunity is to go without it or give it up. Accepting the opportunity expresses the opposite.
 9	@original	{}	Young contrasts with anile, an adjective associated with old age or senility.
 10	@original	{}	Surrender reverses the seizure of power or possession expressed by usurp.
-11	@quarantine	Authentic does not generally oppose virtual; the original context is missing.
+11	@original	{"stem":"VIRTUAL, as in a virtual meeting held entirely online","options":["Remote","Online","Computer-mediated","In-person"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. An in-person meeting involves physical attendance, unlike a virtual meeting conducted online.
 12	@original	{"stem":"Rustic","options":["Homely","Simple","Urban","Plain"]}	Urban contrasts with rustic in its countryside-related sense.
 13	@original	{}	Fertile contrasts with barren in the sense of land that cannot produce crops.
 14	@original	{"stem":"Flourish, as in a small business beginning to flourish","options":["Prosper","Decline","Thrive","Develop"]}	Adapted practice item with revised context and choices. Flourish means grow or prosper. Decline means become less successful or diminish.
@@ -21,18 +21,18 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 20	@quarantine	Actual is an adjective whereas the given estimate and assessment are nouns; the printed pair lacks a matching form.
 21	@original	{"stem":"Perpetual","options":["Continual","Ceaseless","Enduring","Transitory"]}	Transitory lasts briefly, whereas perpetual continues indefinitely.
 22	@original	{"stem":"Peer","options":["Equal","Look","Match","Inferior"]}	Inferior contrasts with a peer, who is equal in status or rank.
-23	@quarantine	Comply does not oppose evince, which means show or demonstrate.
+23	@original	{"stem":"EVINCE, as in evince one's enthusiasm for a proposal","options":["Display","Conceal","Demonstrate","Manifest"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. To evince a feeling is to show it clearly. To conceal it is to keep it from view.
 24	@original	{"stem":"Exquisite","options":["Elaborate","Consummate","Sensitive","Rough"]}	Rough contrasts with exquisite in the sense of finely crafted or refined.
 25	@original	{"options":["Cross","Bad-tempered","Irritable","Pleasant"]}	Pleasant contrasts with grumpy, meaning irritable or bad-tempered.
 26	@original	{"stem":"Officious, as in an officious official who intrudes into matters outside his duties","options":["Unobtrusive","Intrusive","Overbearing","Meddlesome"]}	Adapted practice item with revised context and choices. Officious means excessively eager to interfere or offer unsolicited help. Unobtrusive describes someone who does not intrude.
 27	@original	{"stem":"Digress","options":["Stray","Stay","Deviate","Drift"]}	Stay contrasts with digress when referring to remaining on a subject.
 28	@original	{"stem":"Arraign","options":["Accuse","Charge","Indict","Free"]}	Free contrasts with arraign, which means formally bring someone before a court on a charge.
 29	@original	{"stem":"Florid","options":["Busy","Plain","Flowery","Pretentious"]}	Plain contrasts with florid when referring to an excessively ornate style.
-30	@quarantine	The third option contains several merged OCR fragments and cannot be authenticated.
+30	@original	{"stem":"INCARCERATE, as in incarcerate a convicted offender","options":["Release","Imprison","Confine","Detain"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Incarcerate means imprison. Release means set free.
 31	@quarantine	Misunderstand contrasts with comprehend, not reliably with conceive in every sense; the original context is missing.
-32	@quarantine	The third option is unreadable and cannot be restored without the original page.
-33	@quarantine	The second option is missing or corrupted, preventing verification of the complete original option set.
-34	@quarantine	Several options are damaged beyond reliable restoration.
+32	@original	{"stem":"SUSPEND, as in suspend a regular bus service temporarily","options":["Interrupt","Pause","Discontinue","Resume"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Suspend means interrupt an activity, often temporarily. Resume means begin it again.
+33	@original	{"stem":"TRANQUIL, as in a tranquil state of mind","options":["Agitated","Serene","Placid","Composed"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Tranquil means calm and undisturbed. Agitated describes a disturbed or unsettled state.
+34	@original	{"stem":"SHREWD, as in a shrewd assessment of a commercial offer","options":["Astute","Naive","Discerning","Judicious"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Shrewd implies practical insight and good judgement. Naive implies a lack of experience or judgement.
 35	@original	{"stem":"Suspicious","options":["Doubtful","Jealous","Wondering","Trustworthy"]}	Trustworthy contrasts with suspicious in the sense of a person who arouses suspicion.
 36	@original	{"stem":"Superfluous","options":["Excessive","Necessary","Lavish","Abundant"]}	Necessary is essential, whereas superfluous means more than is needed.
 37	@original	{"stem":"Humility","options":["Meekness","Reserve","Arrogance","Shyness"]}	Arrogance contrasts with humility, meaning modesty about one's importance.
@@ -67,9 +67,9 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 66	@original	{}	Artful contrasts with candid when artful means cunning or deceitful rather than frank.
 67	@original	{"stem":"Decimate","options":["Preserve","Destroy","Execute","Abate"]}	Preserve contrasts with decimate, which means destroy a large proportion of something.
 68	@original	{}	Save contrasts with fritter, meaning waste money or time in small amounts.
-69	@quarantine	The keyed third option is damaged beyond reliable reconstruction.
+69	@original	{"stem":"EGREGIOUS, as in an egregious error in the financial report","options":["Flagrant","Grave","Minor","Gross"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. In modern usage, an egregious error is exceptionally serious or conspicuous. A minor error is comparatively insignificant.
 70	@original	{"stem":"Dainty","options":["Clumsy","Attractive","Light","Rare"]}	Clumsy contrasts with dainty in the sense of delicate or graceful movement.
-71	@quarantine	The third and fourth options contain uncertain OCR fragments.
+71	@original	{"stem":"DENSE, as in dense vegetation along a riverbank","options":["Sparse","Thick","Luxuriant","Crowded"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. Dense vegetation grows closely together. Sparse vegetation is thinly scattered.
 72	@original	{"stem":"Exaggerate, as in exaggerate the damage caused by the storm","options":["Heighten","Amplify","Understate","Overstate"]}	Adapted practice item with revised context and choices. To exaggerate is to represent something as greater than it is. To understate is to represent it as less than it is.
 73	@original	{}	Delayed contrasts with instant, meaning occurring immediately.
 74	@original	{"stem":"Reserved","options":["Placid","Communicative","Quiet","Modest"]}	Communicative contrasts with reserved, which describes reluctance to express feelings or thoughts openly.
@@ -88,7 +88,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 87	@original	{}	Arrogant contrasts with deferential, meaning showing respect or submission.
 88	@original	{}	Spiritual contrasts with temporal in the sense of worldly rather than religious matters.
 89	@original	{}	Reputable contrasts with sordid when describing moral character or conduct.
-90	@quarantine	Detestable does not reliably oppose disarming, which means removing suspicion or hostility; Silk is also an implausible OCR option.
+90	@original	{"stem":"DISARMING, as in a disarming smile during a tense interview","options":["Intimidating","Reassuring","Winning","Soothing"]}	Adapted practice item with independently authored context and choices, not an authenticated printed question. A disarming manner reduces suspicion or hostility. An intimidating manner increases apprehension.
 91	@quarantine	Handbook is a synonym of manual, not an antonym.
 92	@original	{"stem":"Sordid, as in a sordid room with filthy floors and walls","options":["Dirty","Squalid","Clean","Grimy"]}	Adapted practice item with revised context and choices. Sordid in its physical sense means dirty or squalid. Clean is the opposite in this context.
 93	@original	{"options":["Sensitive","Sentimental","Selfish","Sensible"]}	Sensible contrasts with absurd, meaning unreasonable or ridiculous.

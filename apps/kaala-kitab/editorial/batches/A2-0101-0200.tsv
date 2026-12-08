@@ -26,7 +26,7 @@ position	answer	stem	distractor1	distractor2	distractor3	explanation
 125	@reuse	A1:26	exact
 126	@reuse	A1:33	exact
 127	Agenda	The ordered list of matters that a committee intends to discuss at its forthcoming meeting.	Minutes	Quorum	Resolution	An agenda sets out matters for discussion. Minutes record what took place at the meeting.
-128	@quarantine	The immutable row carries a merged-rows flag. Verify the printed source before releasing this item.
+128	Alien	Which traditional legal noun denotes a person who is not a citizen or national of the country concerned?	Citizen	Diplomat	Domiciliary	Alien is a traditional legal term for a noncitizen. Modern legal usage often prefers noncitizen. This question isolates the nationality sense rather than combining the source senses. Independently authored practice from the extracted entry, not a verified printed question.
 129	@reuse	A1:46	exact
 130	@reuse	A1:61	exact
 131	@reuse	A1:69	exact

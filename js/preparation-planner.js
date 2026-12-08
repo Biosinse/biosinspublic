@@ -1,0 +1,8 @@
+const root=document.querySelector('[data-prep-planner]');
+if(root){
+ const key='biosins.preparation.planner.v1',form=root.querySelector('form'),list=root.querySelector('[data-planner-list]'),status=root.querySelector('[data-planner-status]');
+ let tasks=[];try{const raw=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(raw))tasks=raw.filter(t=>typeof t?.id==='string'&&typeof t.task==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(t.date)).slice(0,200);}catch{}
+ const save=()=>{try{localStorage.setItem(key,JSON.stringify(tasks));status.textContent='Saved on this device.';}catch{status.textContent='Browser storage unavailable. Changes are temporary.';}};
+ const render=()=>{list.replaceChildren();for(const t of tasks.slice().sort((a,b)=>a.date.localeCompare(b.date))){const li=document.createElement('li'),label=document.createElement('label'),check=document.createElement('input'),remove=document.createElement('button');check.type='checkbox';check.checked=!!t.done;check.onchange=()=>{t.done=check.checked;save();render();};label.append(check,document.createTextNode(t.task+' · '+t.date));if(t.done)label.classList.add('planner-done');remove.type='button';remove.textContent='Remove';remove.setAttribute('aria-label','Remove '+t.task);remove.onclick=()=>{tasks=tasks.filter(x=>x.id!==t.id);save();render();};li.append(label,remove);list.append(li);}if(!tasks.length){const li=document.createElement('li');li.textContent='No study tasks yet.';list.append(li);}};
+ form.addEventListener('submit',e=>{e.preventDefault();const task=form.elements.task.value.trim(),date=form.elements.date.value;if(!task||!date||tasks.length>=200)return;tasks.push({id:crypto.randomUUID(),task,date,done:false});save();form.reset();render();});render();
+}
