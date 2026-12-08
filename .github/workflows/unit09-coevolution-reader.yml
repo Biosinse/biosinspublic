@@ -1,0 +1,39 @@
+name: Unit 09 Coevolution browser QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/unit09-coevolution-reader.yml'
+      - 'components/unit09-coevolution-chapter.mjs'
+      - 'components/exam-directory.mjs'
+      - 'css/unit09-origin-chapter.css'
+      - 'css/unit09-coevolution-chapter.css'
+      - 'scripts/build.mjs'
+      - 'editorial-drafts/evolution/07-coevolution/**'
+      - 'tests/unit09-coevolution*'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+        env:
+          BIOSINS_SITE_ORIGIN: https://www.biosins.com
+      - run: node --test tests/unit09-coevolution-chapter.test.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'playwright==1.57.0' && python -m playwright install --with-deps "${{ matrix.engine }}"
+      - run: python tests/unit09-coevolution-browser.py
+        env:
+          BIOSINS_BROWSER_ENGINE: "${{ matrix.engine }}"

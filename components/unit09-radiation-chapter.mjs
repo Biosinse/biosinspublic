@@ -63,7 +63,7 @@ function photo(i,n){
  return figure(small||master,master,w,h,alt,cap+(small?' Resized display; full-size source unchanged.':''),n,attr);
 }
 const placement=new Map([[1,[3,0]],[2,[3,1]],[4,[2,2]],[5,[3,3]],[6,[3,4]]]);
-export function unit09RadiationChapter(study){
+export function unit09RadiationChapter(study,nextChapter){
  let nFig=0;
  const list=Array.from({length:6},(_,i)=>{
   const n=i+1,id='radiation-'+n;
@@ -85,6 +85,6 @@ export function unit09RadiationChapter(study){
  +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
  +list.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.number+'</span> '+escape(s.title)+'</a></li>').join('')
  +'</ol></nav>'+list.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.number+' '+escape(s.title)+'</h2>'+s.html+'</section>').join('')
- +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a5/">Previous: Extinction and Recovery</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+ +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a5/">Previous: Extinction and Recovery</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(nextChapter?'<a href="'+escape(nextChapter)+'">Next: Coevolution and Evolutionary Arms Races</a>':'')+'</nav></article>';
 }
 export const unit09RadiationAssets=()=>originals.map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,dir))}));
