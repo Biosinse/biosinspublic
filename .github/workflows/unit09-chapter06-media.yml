@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 6 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter06-transfer']
+    paths: ['.github/workflows/unit09-chapter06-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter06-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter06-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter06
+          mkdir -p "$dest"
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/silversword_pic2.jpg' -o "$dest/silversword-usgs.jpg"
+          printf '%s  %s\n' '17cbf67a5be0aa1f2c0298713634cfc48d3a67539da2bc1977ef08301a5b9e8d' "$dest/silversword-usgs.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/3/34/Starr_060929-9248_Dubautia_menziesii.jpg' -o "$dest/dubautia-starr.jpg"
+          printf '%s  %s\n' '896e5b0b380cda805b06c787ac45ad29337e5f2276a059624f15bc778d44babe' "$dest/dubautia-starr.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/9/9a/Tursiops.jpg' -o "$dest/dolphin-noaa.jpg"
+          printf '%s  %s\n' '622bfb82e72c7a3b4d4557429e898c7e7ffade7437819fef9bdcec8d64712c25' "$dest/dolphin-noaa.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 1 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/archive/7/74/20120304211214%21Isurus_oxyrinchus_by_mark_conlin.jpg' -o "$dest/mako-conlin.jpg"
+          printf '%s  %s\n' '376c879713bae0694ec7627e26b2f0d0aa6f306b184dea4bb39fc195d073d623' "$dest/mako-conlin.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          root=Path('assets/study/unit09/chapter06')
+          for name,w,h in [["silversword-usgs",1762,2349],["dubautia-starr",2592,1944],["dolphin-noaa",3008,1960],["mako-conlin",893,595]]:
+              with Image.open(root/(name+'.jpg')) as image:
+                  assert image.size == (w,h) and image.format == 'JPEG'
+                  image.verify()
+              for width in (800,1440):
+                  if width >= w:
+                      continue
+                  with Image.open(root/(name+'.jpg')) as image:
+                      image.thumbnail((width,h), Image.Resampling.LANCZOS)
+                      image.save(root/f'{name}-{width}.webp','WEBP',quality=89,method=6)
+          PY
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter06/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter06-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter06-media
+          path: unit09-chapter06-media.json
+          if-no-files-found: error
