@@ -1,0 +1,22 @@
+/* Scoped to Unit 09 A1 study reader. Preserve all image edges and labels. */
+.u09a1-reader{max-width:860px;margin:0 auto 4rem;line-height:1.75;overflow-wrap:break-word}
+.u09a1-reader p{margin:0 0 1rem}
+.u09a1-section{padding:1.6rem 0;scroll-margin-top:6rem;border-bottom:1px solid currentColor;border-color:rgba(128,128,128,.23)}
+.u09a1-section h2{font-size:clamp(1.18rem,2.5vw,1.65rem);line-height:1.35;margin:0 0 1rem}
+.u09a1-figure{max-width:700px;margin:1.4rem auto 1.8rem;text-align:center}
+.u09a1-figure a:first-child{display:block;width:fit-content;max-width:100%;margin:0 auto;cursor:zoom-in}
+.u09a1-figure img,.u09a1-figure svg{display:block;max-width:100%;width:auto;height:auto;object-fit:contain;border-radius:8px;margin:auto}
+.u09a1-figure svg{width:100%;min-width:0}
+.u09a1-figure figcaption{font-size:.92rem;line-height:1.5;margin:.7rem auto 0}
+.u09a1-figure figcaption small{display:block;font-size:.8rem;margin:.35rem 0 0;line-height:1.5}
+.u09a1-figure figcaption a,.u09a1-reader a{color:inherit;text-decoration:underline;text-underline-offset:.15em}
+.u09a1-note{padding:.8rem 1rem;border-inline-start:3px solid #389586;background:rgba(56,149,134,.09);border-radius:4px}
+.u09a1-table{max-width:100%;overflow-x:auto;margin:1.2rem 0}
+.u09a1-table table{border-collapse:collapse;width:100%;font-size:.95rem}
+.u09a1-table th,.u09a1-table td{padding:.65rem .8rem;text-align:left;vertical-align:top;border:1px solid rgba(128,128,128,.3)}
+.u09a1-table th{background:rgba(56,149,134,.12)}
+.u09a1-figure details{margin:.5rem auto;max-width:100%}
+.u09a1-figure summary{cursor:zoom-in;font-size:.85rem;text-decoration:underline}
+.u09a1-zoom{overflow:auto;max-width:100%;padding:.5rem 0}
+.u09a1-zoom svg{width:1000px;max-width:none}
+@media(max-width:600px){.u09a1-section{padding:1.1rem 0}.u09a1-figure{margin:1rem 0 1.4rem}.u09a1-table th,.u09a1-table td{padding:.5rem;font-size:.86rem}}
