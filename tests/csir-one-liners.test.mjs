@@ -10,7 +10,7 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
  assert.ok(root.content.includes('Upcoming units'));
  assert.equal(oneLinerCollections[1].length,10);
- assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),676);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),701);
  for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
  assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
  assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
@@ -22,7 +22,7 @@ test('Structured atomic reader preserves unique terms and remaining topic conten
  const sections=oneLinerCollections[1];
  const all=sections.flatMap(s=>s.items);
  assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
- assert.equal(sections[0].items.length,435);
+ assert.equal(sections[0].items.length,460);
  assert.equal(sections[1].items.length,122);
  assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
  assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
@@ -45,7 +45,7 @@ test('One-liner reader has a single sidebar, independent definitions, and no rep
  assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
  assert.ok(!unit.content.includes('one-liner-subindex'));
  assert.ok(!unit.content.includes('Back to section A topics'));
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,676);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,701);
  assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
  assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
  assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
@@ -63,6 +63,21 @@ test('Biological functional groups has an independent linked topic outside Atomi
  assert.ok(unit.content.includes('<h3>Biological Functional Groups</h3>'));
  const branch=unit.content.split('<summary>Atomic Structure</summary>')[1].split('</details>')[0];
  assert.ok(!branch.includes('atoms-functional-groups'));
+});
+
+
+test('Isomerism and Stereochemistry preserves prior groups and has its own reader panel',()=>{
+ const a=oneLinerCollections[1][0],g=a.groups.find(g=>g.slug==='stereochemistry');
+ assert.equal(g.items.length,57);
+ assert.equal(a.groups.slice(0,15).flatMap(g=>g.items).length,285);
+ assert.equal(a.groups.find(g=>g.slug==='functional-groups').items.length,36);
+ assert.ok(g.items.some(([term,fact])=>term==='Cysteine stereochemistry'&&fact.includes('R absolute configuration')));
+ assert.ok(g.items.some(([term])=>term==='Enantiotopic groups'));
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ assert.ok(unit.content.includes('id="atoms-stereochemistry"'));
+ assert.ok(unit.content.includes('href="#atoms-stereochemistry"'));
+ assert.ok(unit.content.includes('<h3>Isomerism and Stereochemistry</h3>'));
+ assert.ok(!unit.content.split('<summary>Atomic Structure</summary>')[1].split('</details>')[0].includes('atoms-stereochemistry'));
 });
 
 test('Molecular bonding is a separate topic with eighty approved concepts and preserved atomic content',()=>{

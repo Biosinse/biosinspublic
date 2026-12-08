@@ -67,3 +67,25 @@ Scope: study lessons and reference banks, not the separate imported dictionary o
 | 48 | indeclinables | ಬೇಗನೆ explanation repeats ಬೇಗ → specify short duration or earlier completion. |
 
 Batch 04 refinements to four definitions are included in the corresponding rows rather than counted twice. A replacement may contain several small fixes; totals are not a percentage of the original audit. No new historical pair, proverb or literary attribution is certified solely on the basis of this log. Pending: source-sensitive findings, full row-by-row verification, regression and public site spot checks.
+
+
+## Batch 05 — source-based audit (8 replacements; three content files)
+| ID | Location | Before → after / rationale |
+|---|---|---|
+| 49 | mega-batch02 | ಅಕ್ಕರ gloss → distinguish the homonymous affection sense from letter/writing. |
+| 50 | mega-batch02 | Generic literary-use example → identify the alphabet/writing sense explicitly. |
+| 51 | mega-batch02 | ಇಚ್ಚೆ described without qualification → retain the historical classroom pair ಇಚ್ಛಾ–ಇಚ್ಚೆ, note standard modern spelling ಇಚ್ಛೆ. |
+| 52 | mega-batch02 | ಚೌಕ as any four-sided figure → equal sides and right angles. |
+| 53 | mega-batch02 | English square or quadrangle → square in the geometric sense. |
+| 54 | mega-batch02 | ಕಂಚು as generic copper alloy → traditional copper–tin bronze. |
+| 55 | author-work-bank | Neminathapurana summary → include Harivamsha and Kuruvamsha narratives, retain author and alternate title. |
+| 56 | grammar | Kriya samasa overly broad description → normally accusative nominal first member and verbal second member; other case relationships possible. |
+
+Sources checked:
+- Alar: https://alar.ink/dictionary/kannada/english/ಅಕ್ಕರ ; https://alar.ink/dictionary/kannada/english/ಇಚ್ಚೆ ; https://alar.ink/dictionary/kannada/english/ಚೌಕ ; https://alar.ink/dictionary/kannada/english/ಕಂಚು (lexical senses and spelling).
+- Kannada Deevige: https://kannadadeevige.in/ತತ್ಸಮ-ತದ್ಭವ-kannada-tatsama-tadbhava-kannada-grammer/ (traditional ಇಚ್ಛಾ–ಇಚ್ಚೆ pair; classroom source, not independent etymological proof).
+- Centre for Classical Kannada: https://shastriyakannada.org/database/english/literature/NEMICHANDRA%20HTML.htm (author, alternate title and narrative scope).
+- MindPalace grammar: https://themindpalace.in/index.php/2021/08/20/kannada-grammer-samasa/ (traditional compound classification; secondary teaching source).
+- Official Booker record https://thebookerprizes.com/the-booker-library/prize-years/international/2025 confirms Heart Lamp, Banu Mushtaq, Deepa Bhasthi and 2025 award; no edit required.
+- Existing gamaka and amshi classifications agree with the consulted teaching source; no reclassification.
+Unresolved: independent historical attestations for all word pairs, complete literary/award register review, and unrecovered original findings. A proposed ಕುುಂಬಳಕಾಯಿ typo did not occur in the source and was not changed or counted.
