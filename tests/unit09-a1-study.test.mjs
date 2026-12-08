@@ -7,7 +7,7 @@ import {readFileSync} from 'node:fs';
 const html=unit09A1Study();
 test('A1 covers exactly ten distinct sequential study groups',()=>{
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])),Array.from({length:10},(_,i)=>i+1));
- assert.equal((html.match(/class="u09a1-note"/g)||[]).length,10);
+ assert.equal((html.match(/class="u09a1-note"/g)||[]).length,5);
  assert.deepEqual([...html.matchAll(/<h2>1\.(\d+) /g)].map(m=>Number(m[1])),Array.from({length:10},(_,i)=>i+1));
  assert.doesNotMatch(html,/A1\.\d+|—|--|Exam focus:/);
  assert.ok((html.match(/<ol class="u09a1-teaching-list">/g)||[]).length>=4);
@@ -49,6 +49,8 @@ test('Study landing page introduces evolution before chapter selection; A2 remai
  assert.ok(hub.styles.includes('/css/unit09-textbook.css'));
  assert.match(hub.content,/Heritable variation/);
  assert.match(hub.content,/Genetic drift/);
+ assert.match(hub.content,/10% to 50%/);
+ assert.doesNotMatch(hub.content.match(/<article class="u09a1-reader u09-textbook u09-introduction"[\s\S]*?<\/article>/)[0],/—|--/);
  assert.ok(hub.content.includes(root+'a2/'));
  assert.ok(!pages.some(p=>p.path===root+'a3/'));
  const chapter=pages.find(p=>p.path===root+'a1/');
