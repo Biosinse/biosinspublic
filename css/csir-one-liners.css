@@ -60,3 +60,16 @@
  .one-liner-reader-page .one-liner-layout,.one-liner-reader-page .page-intro,.one-liner-reader-page .breadcrumbs{display:none!important}
  .one-liner-reader-page .one-liner-print-message{display:block!important;color:#222;padding:24px}
 }
+
+/* Compact original revision illustrations. Inherit the page theme; no external requests. */
+.one-liner-figure{margin:10px 0 2px;max-width:340px;width:100%;color:var(--ink)}
+.one-liner-svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--sans);color:var(--ink)}
+.one-liner-svg text{fill:currentColor}
+.one-liner-svg .chem-o{fill:#b43a3e}.one-liner-svg .chem-n{fill:#245c9e}.one-liner-svg .chem-s{fill:#846000}.one-liner-svg .chem-p{fill:#8c4e16}
+.one-liner-svg .ol-proton{fill:#b43a3e}.one-liner-svg .ol-neutron{fill:#687585}.one-liner-svg .ol-electron{fill:#245c9e}
+.one-liner-svg .ol-on-fill{fill:#fff}.one-liner-svg .ol-cloud{fill:#4c87c5;opacity:.15}
+.one-liner-svg .ol-lobe-plus{fill:#5ca6d3;fill-opacity:.44;stroke:#4387b0}.one-liner-svg .ol-lobe-minus{fill:#e3a46a;fill-opacity:.45;stroke:#bd783b}
+.one-liner-svg .ol-spectrum{fill:#202832}.one-liner-svg .ol-highlight{fill:#79ad9e;fill-opacity:.42;stroke:currentColor}.one-liner-svg .ol-band{fill:#378f7a}
+.one-liner-figure figcaption{font:400 12px/1.5 var(--sans);color:var(--muted);text-align:center;margin-top:2px}
+html[data-reading-dark=true] .one-liner-svg .chem-o{fill:#ff9999}html[data-reading-dark=true] .one-liner-svg .chem-n{fill:#90c6ff}html[data-reading-dark=true] .one-liner-svg .chem-s{fill:#f2d06d}html[data-reading-dark=true] .one-liner-svg .chem-p{fill:#ffc18a}
+@media(max-width:480px){.one-liner-figure{margin-top:8px;max-width:320px}}
