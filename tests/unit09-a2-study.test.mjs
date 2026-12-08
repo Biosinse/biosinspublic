@@ -31,5 +31,5 @@ test('Unit 09 Study lists the new Chapter 2 at the stable bookmark',()=>{
  assert.equal(chapter.indexable,true);
  assert.notEqual(chapter.libraryHidden,true);
  assert.ok(pages.some(p=>p.path===root+'quick-revision/'));
- assert.ok(!pages.some(p=>p.path===root+'study/a3/'));
+ assert.match(pages.find(p=>p.path===root+'study/a3/').content,/data-unit09-mechanisms="1"/);
 });
