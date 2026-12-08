@@ -52,7 +52,7 @@ function photo(p,index){
 }
 const after=new Map([[2,2],[3,2],[4,4],[5,2],[6,3]]);
 const slot=new Map([[2,0],[3,1],[4,2],[5,3],[6,4]]);
-export function unit09SpeciationChapter(study){
+export function unit09SpeciationChapter(study,nextChapter){
  let image=0;
  const parts=Array.from({length:6},(_,i)=>{
   const n=i+1,id='speciation-'+n;
@@ -80,6 +80,6 @@ export function unit09SpeciationChapter(study){
   +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
   +parts.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.number+'</span> '+escape(s.title)+'</a></li>').join('')
   +'</ol></nav>'+parts.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.number+' '+escape(s.title)+'</h2>'+s.content+'</section>').join('')
-  +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a3/">Previous: Mechanisms of Evolution</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+  +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a3/">Previous: Mechanisms of Evolution</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(nextChapter?'<a href="'+escape(nextChapter)+'">Next: Extinction and Recovery</a>':'')+'</nav></article>';
 }
 export const unit09SpeciationAssets=()=>originals.map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,dir))}));
