@@ -10,7 +10,7 @@ import {makeSharedSubjectPages} from './shared-subjects.mjs';
 import {applyQuickRevisionHubs} from './quick-revision-hub.mjs';
 import {makeGeneralExamPages} from './general-exams.mjs';
 import {directoryLanding,makeDirectoryPages} from './exam-directory.mjs';
-import {examDirectory} from '../data/exam-directory.mjs';
+import {examDirectory,activeBiologyExamSlugs} from '../data/exam-directory.mjs';
 import {makeGeneralStudyPages} from './general-study.mjs';
 import {addExamGuides} from './exam-guides.mjs';
 import {premiumHome} from './home.mjs';
@@ -29,7 +29,7 @@ export function searchBox(large=false){return `<div class="search-box ${large?'s
 export function home(){return premiumHome(searchBox);}
 
 function statusBadge(active){return active?tag('Reference available','green'):'';}
-function biologyLanding(){const pathways=[['Academics','/academics/','book','School to university','Build a foundation in biology, from school concepts to advanced study.'],['Competitive Examinations','/exams/','flask','Exam preparation','Explore CSIR NET, GATE, NEET, IIT JAM and other biology examinations.'],['Explore','/explore/','leaf','Beyond the syllabus','Discover remarkable organisms, scientific ideas and the living world.']];return `<div class="container hub-page biology-pathways">${pageIntro({eyebrow:'BIOLOGY & LIFE SCIENCES',title:'Find your kind of <em>biology.</em>',description:'Choose how you want to learn.',crumbs:[['Biology & Life Sciences']]})}<section class="biology-pathway-grid" aria-label="Biology learning pathways">${pathways.map(([label,url,symbol,kicker,description])=>`<a class="hub-item biology-pathway-card" href="${url}"><span class="biology-pathway-symbol">${icon(symbol)}</span><span class="eyebrow">${kicker}</span><h2>${label}</h2><p>${description}</p></a>`).join('')}</section>${biologyDiscovery()}</div>`;}
+function biologyLanding(){const pathways=[['Academics','/academics/','book','School to university','Build a foundation in biology, from school concepts to advanced study.'],['Competitive Examinations','/exams/','flask','Exam preparation','Explore CSIR NET, GATE, NEET, CUET UG, KCET, SET and KSET.'],['Explore','/explore/','leaf','Beyond the syllabus','Discover remarkable organisms, scientific ideas and the living world.']];return `<div class="container hub-page biology-pathways">${pageIntro({eyebrow:'BIOLOGY & LIFE SCIENCES',title:'Find your kind of <em>biology.</em>',description:'Choose how you want to learn.',crumbs:[['Biology & Life Sciences']]})}<section class="biology-pathway-grid" aria-label="Biology learning pathways">${pathways.map(([label,url,symbol,kicker,description])=>`<a class="hub-item biology-pathway-card" href="${url}"><span class="biology-pathway-symbol">${icon(symbol)}</span><span class="eyebrow">${kicker}</span><h2>${label}</h2><p>${description}</p></a>`).join('')}</section>${biologyDiscovery()}</div>`;}
 function academicLanding(){return `<div class="container academic-level-hub">${pageIntro({eyebrow:'01 / Academics',title:'Meet Biology<br><em>at your level.</em>',description:'A structured place to learn, from early curiosity to university mechanisms. Begin with our undergraduate Cell Biology reference.',crumbs:[['Academics']]})}<div class="level-grid" aria-label="Academic levels">${levels.map(l=>`<a class="level-card ${l.status==='available'?'level-featured':''}" href="/academics/${l.slug}/"><div>${tag(l.label)}</div><h3>${l.name}</h3><p>${l.description}</p></a>`).join('')}</div></div>`;}
 function levelPage(l){
  const content=l.status==='available'
@@ -54,7 +54,7 @@ const info={
 <h2>Two learning worlds, one platform</h2>
 <h3>Biology &amp; Life Sciences</h3>
 <p>For school and university learners, life science graduates and aspiring researchers, BioSins brings together academic notes, competitive examination preparation and exploratory Biology. Our scope includes cell biology, biochemistry, molecular biology, genetics, microbiology, immunology, biotechnology, physiology, developmental biology, ecology, evolution and research methods.</p>
-<p>Our examination pathways cover or are being developed for CSIR NET, GATE XL and BT, IIT JAM, NEET, SET examinations, DBT BET, biomedical research entrances, CUET and other relevant university and research entrance examinations. Academic collections are organised by learning level, subject and concept rather than treating every learner as having the same background.</p>
+<p>Our examination pathways cover CSIR NET, GATE XL, BT and EY, NEET UG, CUET UG, KCET, SET and KSET. Academic collections are organised by learning level, subject and concept rather than treating every learner as having the same background.</p>
 <p><a href="/academics/">Academic Biology</a> · <a href="/exams/">Biology examination pathways</a> · <a href="/explore/">Explore Biology</a></p>
 <h3>General Competitive Exams</h3>
 <p>BioSins is also building a dedicated preparation space for SSC, Railways, UPSC, Banking, State PSCs and other government recruitment examinations. The aim is to organise common subjects once, then connect them to the examinations that require them.</p>
@@ -153,5 +153,8 @@ const unlisted=new Set(['/search/','/saved/','/404/',
  ...exams.filter(e=>!e.active).map(e=>'/exams/'+e.slug+'/'),
  ...examSupport.map(e=>'/exams/'+e.slug+'/'),
  ...categories.filter(c=>c.slug!=='visual-biology').map(c=>'/explore/'+c.slug+'/')]);
-return pages.map(page=>({...page,indexable:page.indexable??!unlisted.has(page.path)}));
+// Preserve old routes for bookmarks and future restoration, but do not advertise inactive examinations.
+const inactiveExams=new Set(examDirectory.filter(e=>!activeBiologyExamSlugs.has(e.slug)).map(e=>e.slug));
+const archived=path=>{const s=path.split('/');return s[1]==='exams'&&(inactiveExams.has(s[2])||s[2]==='assistant-professor'||s[2]==='ugc-net-paper-1'||(s[2]==='cuet'&&(s[3]==='pg'||s[3]?.startsWith('pg-')))||path.startsWith('/exams/category/applied/')||path.startsWith('/exams/general/central/government-organisations/'));};
+return pages.map(page=>({...page,indexable:archived(page.path)?false:page.indexable??!unlisted.has(page.path),...(archived(page.path)?{libraryHidden:true}:{} )}));
 }
