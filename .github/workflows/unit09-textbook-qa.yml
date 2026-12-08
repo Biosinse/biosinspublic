@@ -1,12 +1,12 @@
-name: Unit 09 textbook reconstruction QA
+name: Chapter 1 visual expansion QA
 on:
   push:
-    branches: ['study/unit09-a1-textbook-reconstruction']
+    branches: ['study/unit09-chapter1-visual-expansion']
     paths: ['components/unit09-a1-study.mjs','components/unit09-study-introduction.mjs','components/exam-directory.mjs','css/unit09-textbook.css','tests/unit09-a1*','.github/workflows/unit09-textbook-qa.yml']
 permissions:
   contents: read
 concurrency:
-  group: unit09-textbook-reconstruction
+  group: unit09-chapter1-visual-expansion
   cancel-in-progress: true
 jobs:
   qa:
