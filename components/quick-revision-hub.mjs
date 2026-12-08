@@ -3,24 +3,36 @@ import {oneLinerOverview,addOneLinerUnits} from './csir-one-liners.mjs';
 import {escape, pageIntro, preparationBanner} from './ui.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
 import {recruitmentSubgroups} from './general-exams.mjs';
-import {tableLibraryRoot} from './csir-revision-tables.mjs';
 
+// Stable slugs keep all existing bookmarks and artwork intact.
 export const revisionCategories=[
- ['high-yield-tables','High-Yield Tables','Compare related concepts, classifications and functions.','data'],
- ['one-liners','High-Yield One-Liners','Recall concise facts and essential definitions.','book'],
- ['mechanisms','Mechanisms & Flowcharts','Follow processes, pathways and reasoning step by step.','signal'],
- ['images','High-Yield Images','Explore labelled diagrams, structures and visual summaries.','microscope'],
- ['formulae','Formulae & Constants','Revise equations, units, quantities and numerical methods.','math'],
+ ['high-yield-tables','Comparison Tables','Compare related concepts, classifications and functions.','data'],
+ ['one-liners','Pointers','Recall concise facts, definitions and key concepts.','book'],
+ ['mechanisms','Mechanisms & Processes','Follow pathways and processes step by step.','signal'],
+ ['images','Visual Revision','Explore diagrams, graphs, maps and illustrations.','microscope'],
+ ['formulae','Formulas & Calculations','Revise equations, units and numerical methods.','math'],
+ ['flashcards','Flashcards','Recall answers before revealing them.','paper'],
+ ['common-mistakes','Common Mistakes','Review misconceptions and exam traps.','brain'],
+ ['revision-sheets','Revision Sheets','Review condensed chapter summaries.','book'],
+ ['grammar-rules','Grammar Rules','Review grammar rules and usage.','book'],
+ ['vocabulary','Vocabulary','Revise words, meanings and expressions.','book'],
+ ['timelines','Timelines','Review events in chronological order.','chart'],
+ ['shortcuts','Shortcuts & Techniques','Review efficient problem-solving methods.','math']
+];
+// Preserve former category routes, but do not advertise empty or redundant methods.
+const legacyCategories=[
  ['graphs','Graphs & Data Interpretation','Read plots, charts and evidence.','chart'],
  ['experimental-predictions','Experimental Predictions','Predict results of changes to biological or physical systems.','flask'],
- ['mnemonics','Mnemonics & Memory Aids','Recall classifications, sequences and difficult facts.','brain'],
- ['concept-maps','Concept Maps','Connect related ideas and see the bigger picture.','sequences'],
- ['flashcards','Active Recall Flashcards','Reveal answers and practise recalling key concepts.','paper']
+ ['mnemonics','Mnemonics & Memory Aids','Recall classifications and difficult facts.','brain'],
+ ['concept-maps','Concept Maps','Connect related ideas.','sequences']
 ];
-const generalRoot='/exams/general/quick-revision/';
 const csirRoot='/exams/csir-net/life-sciences/quick-revision/';
-const generalCategories=revisionCategories.filter(c=>c[0]!=='experimental-predictions').map(c=>c[0]==='mechanisms'?[c[0],'Methods & Flowcharts','Follow grammar rules, reasoning methods and problem-solving steps.',c[3]]:c[0]==='images'?[c[0],'High-Yield Images & Maps','Revise maps, timelines and visual concepts.',c[3]]:c);
-const categoriesFor=(general)=>general?generalCategories:revisionCategories;
+const fdaRoot='/exams/general/state/karnataka/fda-sda/quick-revision/';
+const originalSlugs=new Set(['high-yield-tables','one-liners','mechanisms','images','formulae','flashcards',...legacyCategories.map(c=>c[0])]);
+const noArithmetic=/\/central\/ssc\/(?:stenographer|cht)\/quick-revision\/$/;
+const mixedRecall=/\/central\/(?:banking\/[^/]+|ssc\/(?:cgl|chsl|mts|gd|cpo|selection-post|delhi-police))\/quick-revision\/$/;
+const vocabularyRoot='/subjects/general-kannada/reference/';
+const vocabularySlugs=['synonyms','antonyms','multiple-meanings','idioms','proverbs','tadbhava-tatsama'];
 const card=(url,title,copy,symbol)=>'<a class="directory-card" href="'+escape(url)+'">'+scientificIcon(symbol)+'<h3>'+escape(title)+'</h3><p>'+escape(copy)+'</p></a>';
 const grid=items=>'<div class="directory-grid">'+items.join('')+'</div>';
 const shell=(title,desc,crumbs,body)=>'<div class="container exam-directory">'+pageIntro({eyebrow:'BioSins / Quick Revision',title:escape(title),description:escape(desc),crumbs})+body+'</div>';
@@ -40,18 +52,26 @@ export function applyQuickRevisionHubs(pages){
   const p={path,title,description:desc,pillar:'exams',content:shell(title,desc,crumbs,body),bodyClass:'exam-directory-page',styles:['/css/exam-directory.css'],indexable:false,libraryHidden:true};
   pages.push(p);byPath.set(path,p);return p;
  };
- function hub(path,parent,general,shared=false,existing=null){
+ function hub(path,parent,general,existing=null){
   const parentPath=parent.path, name=parent.title;
   const base=[['Competitive Exams','/exams/'],...(general&&parentPath!=='/exams/general/'?[['General Competitive Exams','/exams/general/']]:[]),[name,parentPath]];
   const desc='Choose how you want to revise.';
-  const cats=categoriesFor(general);
   const target=c=>path+c[0]+'/';
-  const body=grid(cats.map(c=>card(target(c),c[1],c[2],c[3])));
+  const vocabulary=path===fdaRoot?vocabularySlugs.map(slug=>byPath.get(vocabularyRoot+slug+'/')).filter(Boolean):[];
+  const available=new Set();
+  if(path===csirRoot)for(const slug of ['high-yield-tables','one-liners','mechanisms','formulae','flashcards'])available.add(slug);
+  if(general&&path!==fdaRoot&&!noArithmetic.test(path))available.add('formulae');
+  if(general&&mixedRecall.test(path))available.add('flashcards');
+  if(vocabulary.length)available.add('vocabulary');
+  const cats=revisionCategories.filter(c=>available.has(c[0]));
+  const body=cats.length?grid(cats.map(c=>card(target(c),c[1],c[2],c[3]))):preparationBanner(parentPath,'Back to examination');
+  // Legacy endpoints remain reachable by direct URL, never as empty cards.
+  const routes=[...revisionCategories,...legacyCategories].filter(c=>available.has(c[0])||(originalSlugs.has(c[0])&&(!general||c[0]!=='experimental-predictions')));
   if(existing){const boundary=existing.content.indexOf('</header>');
    existing.content=boundary>=0?existing.content.slice(0,boundary+9)+body+'</div>':shell('Quick Revision · '+name,desc,[...base,['Quick Revision']],body);existing.description=desc;}
   else add(path,'Quick Revision · '+name,desc,[...base,['Quick Revision']],body);
   
-  for(const c of cats){
+  for(const c of routes){
    const url=target(c);
    if(byPath.has(url))continue; // Keep the original CSIR table collection and all descendants.
    let material='';
@@ -60,7 +80,9 @@ export function applyQuickRevisionHubs(pages){
     addOneLinerUnits(add,base,path);
     continue;
    }
-   if(path===csirRoot&&c[0]==='mechanisms'){
+   if(c[0]==='vocabulary'&&vocabulary.length){
+    material=grid(vocabulary.map(p=>card(p.path,p.title,p.description,'book')));
+   } else if(path===csirRoot&&c[0]==='mechanisms'){
     material=studyEntries(csirMechanisms);
    } else if(path===csirRoot&&c[0]==='formulae'){
     material=studyEntries(csirFormulae);
@@ -76,7 +98,7 @@ export function applyQuickRevisionHubs(pages){
  for(const p of [...pages]){
   if(!p.path.startsWith('/exams/')||!p.path.endsWith('/quick-revision/')||/\/unit-\d+\/quick-revision\/$/.test(p.path))continue;
   const parent=byPath.get(p.path.slice(0,-'quick-revision/'.length));
-  if(parent)hub(p.path,parent,false,false,p);
+  if(parent)hub(p.path,parent,false,p);
  }
  // Only concrete exam routes receive Quick Revision. Existing scientific subject and unit routes remain intact.
  const generalPaths=new Set(['/exams/general/state/karnataka/fda-sda/',...Object.entries(recruitmentSubgroups).flatMap(([group,items])=>items.map(item=>'/exams/general/'+group+'/'+item[0]+'/'))]);
