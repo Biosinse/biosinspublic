@@ -84,3 +84,8 @@ html[data-reading-dark=true] .one-liner-svg .ol-electron{fill:#83b8ee}
 html[data-reading-dark=true] .one-liner-svg .ol-on-fill{fill:#141c26}
 html[data-reading-dark=true] .one-liner-svg .ol-band{fill:#68c9ae}
 .one-liner-svg .ol-on-fill{font-weight:700}
+
+/* Unit 09 origin-of-life figures: preserve Unit 01 diagram sizing and theme rules. */
+.one-liner-figure[data-figure]{margin:16px 0 4px;max-width:640px;min-width:0}
+.one-liner-figure[data-figure] svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#f7faf9}
+.one-liner-figure[data-figure] figcaption{font:400 13px/1.6 var(--sans);color:var(--muted);margin-top:8px;text-align:left}
