@@ -10,7 +10,7 @@ test('CSIR one-liners have a direct unit reader and ten syllabus topic anchors',
  assert.ok(root.content.includes('href="'+oneLinerRoot+'unit-01/"'));
  assert.ok(root.content.includes('Upcoming units'));
  assert.equal(oneLinerCollections[1].length,10);
- assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),632);
+ assert.equal(oneLinerCollections[1].reduce((n,s)=>n+s.items.length,0),685);
  for(const s of oneLinerCollections[1]){assert.ok(unit.content.includes('id="'+s.slug+'"'));assert.ok(unit.content.includes('href="#'+s.slug+'"'));assert.ok(s.items.every(([term,fact])=>term&&fact));}
  assert.equal((unit.content.match(/class="one-liner-topic"/g)||[]).length,10);
  assert.ok(unit.styles.includes('/css/csir-one-liners.css'));
@@ -22,7 +22,7 @@ test('Structured atomic reader preserves unique terms and remaining topic conten
  const sections=oneLinerCollections[1];
  const all=sections.flatMap(s=>s.items);
  assert.equal(new Set(all.map(([term])=>term.toLowerCase())).size,all.length);
- assert.equal(sections[0].items.length,391);
+ assert.equal(sections[0].items.length,418);
  assert.equal(sections[1].items.length,122);
  assert.ok(sections[0].items.some(([term])=>term==='Enantiotopic groups'));
  assert.ok(sections[1].items.some(([term])=>term==='Extinction coefficient estimate'));
@@ -45,7 +45,7 @@ test('One-liner reader has a single sidebar, independent definitions, and no rep
  assert.equal((unit.content.match(/class="one-liner-sidebar"/g)||[]).length,1);
  assert.ok(!unit.content.includes('one-liner-subindex'));
  assert.ok(!unit.content.includes('Back to section A topics'));
- assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,632);
+ assert.equal((unit.content.match(/class="one-liner-definition"/g)||[]).length,685);
  assert.ok(unit.content.includes('<dt>Matter</dt><dd>Matter is'));
  assert.ok(unit.scripts.includes('/js/csir-one-liners.js'));
  assert.ok(unit.bodyClass.includes('one-liner-reader-page'));
@@ -78,4 +78,18 @@ test('Isomerism and Stereochemistry preserves prior groups and has its own reade
  assert.ok(unit.content.includes('href="#atoms-stereochemistry"'));
  assert.ok(unit.content.includes('<h3>Isomerism and Stereochemistry</h3>'));
  assert.ok(!unit.content.split('<summary>Atomic Structure</summary>')[1].split('</details>')[0].includes('atoms-stereochemistry'));
+});
+
+
+test('Chemical bonds and molecular interactions retain independent syllabus placement',()=>{
+ const a=oneLinerCollections[1][0],b=a.groups.find(g=>g.slug==='other-chemistry'),c=oneLinerCollections[1].find(s=>s.slug==='interactions');
+ assert.equal(b.items.length,40);
+ assert.equal(c.items.length,38);
+ assert.equal(b.title,'Chemical Bonds');
+ assert.ok(b.items.some(([term])=>term==='Oxygen paramagnetism'));
+ assert.ok(c.items.some(([term])=>term==='Electrostatic screening'));
+ const unit=makePages().find(p=>p.path===oneLinerRoot+'unit-01/');
+ assert.ok(unit.content.includes('href="#atoms-other-chemistry"'));
+ assert.ok(unit.content.includes('href="#interactions"'));
+ assert.ok(unit.content.includes('<h3>Chemical Bonds</h3>'));
 });
