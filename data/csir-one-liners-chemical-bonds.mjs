@@ -1,4 +1,4 @@
-// A4: sequential chemical bonding concepts; first legacy anchor is preserved.
+// A4: audited sequential chemical bonding concepts; first legacy anchor preserved.
 export const chemicalBondTopics = [
   {
     "slug": "other-chemistry",
@@ -7,7 +7,7 @@ export const chemicalBondTopics = [
     "items": [
       [
         "Chemical bond",
-        "A chemical bond is a stabilising interaction connecting atoms or groups of atoms into a chemical structure. Attraction and repulsion together determine the stable arrangement."
+        "A chemical bond is a stabilising interaction associated with a molecular or extended chemical structure. Its existence reflects the total electronic and nuclear energy, not a single universal attractive force."
       ],
       [
         "Covalent bond",
@@ -27,7 +27,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Internuclear potential energy",
-        "At large separation atoms interact weakly; as they approach, attractions can lower energy, while very short separations cause strong repulsion. A bound state corresponds to an energy minimum."
+        "A bound diatomic potential well lies below the separated-fragment reference at its minimum. Short-range repulsion raises energy at small distances; the depth of the well is not necessarily equal to the dissociation enthalpy."
       ],
       [
         "Equilibrium bond distance",
@@ -35,7 +35,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Bond stretching",
-        "A bonded pair can vibrate about its equilibrium separation. The curvature of its potential-energy minimum describes the local stiffness of the bond."
+        "Stretching changes internuclear separation while retaining the bond. Near equilibrium the restoring force is approximately −kΔr; large displacements require an anharmonic description."
       ]
     ]
   },
@@ -62,11 +62,11 @@ export const chemicalBondTopics = [
       ],
       [
         "Formal-charge placement",
-        "Among otherwise comparable Lewis contributors, small formal-charge magnitudes and placement of negative charge on more electronegative atoms often improve the contribution. Octet completion and other structural factors can override this heuristic."
+        "When comparing contributors of the same structure, prefer reasonable valence-shell configurations and minimise unnecessary charge separation; all else equal, negative formal charge is favoured on more electronegative atoms. This is a qualitative heuristic."
       ],
       [
         "Oxidation state versus formal charge",
-        "Formal charge divides bonding electrons equally between atoms; oxidation-state bookkeeping assigns heteronuclear bond electrons according to ionic approximation. Water has formal charges zero, but oxidation states H +1 and O −2."
+        "Formal charge assigns half of each shared electron pair to each partner. Oxidation-state bookkeeping approximates heteronuclear bonds as ionic, assigning electrons to the more electronegative partner under the appropriate rules. Water has zero formal charges, but O has oxidation state −2 and H +1."
       ],
       [
         "Electron-deficient Lewis structure",
@@ -78,7 +78,15 @@ export const chemicalBondTopics = [
       ],
       [
         "Hypervalent Lewis representation",
-        "Some heavier main-group atoms are represented with more than eight electrons around them, as in PF₅. Such drawings do not require the assumption of substantial valence d-orbital hybridisation."
+        "Lewis representations of some heavier main-group compounds, such as PF₅, assign more than eight electrons to the central atom. This bookkeeping does not demonstrate literal expansion into occupied valence d hybrids."
+      ],
+      [
+        "Three-centre two-electron bonding",
+        "A three-centre two-electron (3c–2e) bond shares two electrons across three centres; the bridging B–H–B groups of diborane are standard examples of electron-deficient bonding."
+      ],
+      [
+        "Three-centre four-electron bonding",
+        "In a simple three-orbital model of a linear 3c–4e interaction, four electrons occupy bonding and nonbonding combinations while the antibonding combination remains empty. Triiodide illustrates this model without requiring valence d hybridisation."
       ],
       [
         "Lewis-structure limitations",
@@ -105,7 +113,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Molecular polarity",
-        "The molecular electric dipole reflects the complete distribution of nuclei and electrons. Symmetry can cancel individual bond-dipole contributions, as in linear CO₂."
+        "The permanent electric dipole of a neutral molecule reflects its entire nuclear and electronic charge distribution. A bond-dipole vector sum is a useful approximation, not a unique decomposition; a molecule with polar bonds may have zero net dipole."
       ],
       [
         "Chemical dipole arrow",
@@ -117,11 +125,11 @@ export const chemicalBondTopics = [
       ],
       [
         "Percent ionic character",
-        "For a simple diatomic molecule, μobserved/(er) × 100 estimates ionic character using a unit-charge point-ion model. It is a model-dependent estimate, not a literal fraction of an electron transferred."
+        "For a neutral heteronuclear diatomic molecule, 100μobs/(er) compares the observed dipole magnitude with the magnitude for point charges +e and −e separated by the same internuclear distance. It is a model-dependent estimate."
       ],
       [
-        "Symmetry and dipole cancellation",
-        "Symmetry-equivalent bond dipoles can cancel when arranged oppositely or symmetrically about a centre. Polar bonds therefore do not necessarily make a polar molecule."
+        "Inversion symmetry and dipoles",
+        "A neutral molecule with a centre of inversion cannot have a permanent electric dipole in that geometry, because the dipole changes sign under inversion. Linear CO₂ is an example; absence of inversion symmetry alone does not guarantee polarity."
       ]
     ]
   },
@@ -148,11 +156,11 @@ export const chemicalBondTopics = [
       ],
       [
         "Hydration enthalpy of ions",
-        "Hydration enthalpy describes the enthalpy change when gaseous ions become hydrated in water. Individual-ion values depend on a reference convention; charge density strongly influences hydration."
+        "The standard hydration enthalpy describes transfer of gaseous ions into aqueous solution at the specified standard state. Individual-ion values require a convention; charge density and water coordination affect their magnitudes."
       ],
       [
         "Ionic dissolution energetics",
-        "Separating an ionic solid costs lattice dissociation enthalpy, while ion hydration commonly releases enthalpy. The overall dissolution tendency also depends on entropy and activities, not these enthalpies alone."
+        "At consistent standard states, dissolution enthalpy is the sum of lattice dissociation enthalpy and the combined ion hydration enthalpies, weighted by stoichiometry. Dissolution spontaneity additionally depends on entropy and composition."
       ],
       [
         "Fajans' rules",
@@ -171,15 +179,15 @@ export const chemicalBondTopics = [
       ],
       [
         "Orbital overlap integral",
-        "Overlap S = ∫ψA*ψB dτ measures spatial overlap of two normalised wavefunctions. Its sign depends on orbital phases; symmetry can force the integral to zero."
+        "S = ∫ψA*ψB dτ measures overlap of normalised orbital wavefunctions. Its magnitude is at most one; the sign or phase depends on the chosen wavefunction convention, and symmetry can make the integral zero."
       ],
       [
         "Sigma overlap",
-        "End-on orbital overlap can form a σ bond, with electron density concentrated along the internuclear region. In a diatomic description it has zero angular momentum projection about the bond axis."
+        "End-on overlap of suitable orbital components can yield a σ bond. The bonding orbital has no angular node containing the internuclear axis in the elementary diatomic picture; density can extend along that axis."
       ],
       [
         "Pi overlap",
-        "Side-by-side overlap of appropriately oriented p orbitals can form a π bond with a nodal plane containing the internuclear axis. It requires alignment of the relevant orbital components."
+        "Side-on overlap of appropriately oriented p functions can form π bonding. A real π orbital in an elementary diatomic picture has a nodal plane containing the internuclear axis."
       ],
       [
         "s–s sigma overlap",
@@ -195,11 +203,11 @@ export const chemicalBondTopics = [
       ],
       [
         "Orthogonal orbital overlap",
-        "Orbitals of incompatible symmetry can have zero net overlap even when their probability regions are spatially close. Positive and negative wavefunction contributions cancel in the integral."
+        "Two orthogonal wavefunctions have overlap integral zero. For real orbitals, positive and negative contributions may cancel even if the orbitals occupy the same spatial region; zero overlap alone does not exclude every possible electronic interaction."
       ],
       [
         "Pi-bond rotation constraint",
-        "Rotating two bonded p orbitals out of alignment reduces their π overlap. This electronic constraint explains why ordinary alkene configurations are relatively stable; A3 covers their stereochemical naming."
+        "Twisting a conventional localised alkene changes the relative orientation of its two p orbitals and weakens π overlap. At a 90° twist the ideal parallel-axis π overlap vanishes; A3 addresses the configurational consequences."
       ]
     ]
   },
@@ -226,7 +234,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Hybrid orbital s-character",
-        "Ideal sp, sp² and sp³ hybrids contain 50%, 33⅓% and 25% s-character respectively. Greater s-character generally brings electron density closer to the nucleus for comparable orbitals on one atom."
+        "The ideal equivalent sp, sp² and sp³ sets have respectively 50%, 33⅓% and 25% s-character per hybrid. Actual hybrids can have unequal s-character; these fractions are not universal experimentally measured orbital populations."
       ],
       [
         "Electron-pair geometry",
@@ -241,8 +249,8 @@ export const chemicalBondTopics = [
         "Lone-pair and bonding domains need not have the same spatial requirements. In the simple VSEPR picture lone pairs can compress bond angles, as in NH₃ and H₂O."
       ],
       [
-        "Water bond angle",
-        "Gas-phase water has an H–O–H angle near 104.5°, compared with about 109.5° in ideal tetrahedral methane. Liquid-water structures fluctuate with their environment."
+        "AXE notation",
+        "In elementary VSEPR, AXmEn denotes a central atom A bonded to m surrounding atoms X with n lone pairs E. Water is AX₂E₂, ammonia AX₃E and methane AX₄; their electron-domain arrangements are tetrahedral in the model."
       ],
       [
         "Hypervalent geometry without d hybridisation",
@@ -273,7 +281,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Antibonding molecular orbital",
-        "A corresponding antibonding combination generally has an internuclear node and higher energy than its bonding partner. Occupying it can reduce bond order."
+        "An antibonding combination of two interacting atomic orbitals has reduced density in the bonding region and a node between the nuclei in the elementary homonuclear case. Its occupation opposes the corresponding bonding contribution."
       ],
       [
         "Molecular orbital bond order",
@@ -285,7 +293,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Helium dimer orbital occupancy",
-        "The hypothetical covalently bonded He₂ has σ1s²σ*1s² and elementary bond order zero. Weak van der Waals helium dimers can nevertheless exist under suitable conditions."
+        "The simple 1s MO occupancy for He₂ is σ1s²σ*1s², giving formal covalent bond order zero. This elementary covalent model does not include the weak dispersion binding of actual helium dimers."
       ],
       [
         "Dihydrogen cation",
@@ -300,8 +308,8 @@ export const chemicalBondTopics = [
         "For N₂, ten valence electrons occupy σ2s² σ*2s² π2p⁴ σ2p². Its elementary bond order is 3, with all electrons paired."
       ],
       [
-        "Oxygen paramagnetism",
-        "In the valence MO diagram of ground-state O₂, the two highest occupied electrons occupy separate degenerate π*2p orbitals. Its elementary bond order is 2."
+        "Oxygen molecular orbitals",
+        "The valence configuration of ground-state O₂ is σ2s² σ*2s² σ2p² π2p⁴ π*2p². The last two electrons singly occupy separate degenerate π* orbitals; the elementary MO bond order is 2. A1 covers the magnetic consequence."
       ],
       [
         "Oxygen species bond orders",
@@ -340,7 +348,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Antiaromaticity",
-        "A simple planar cyclic continuously conjugated system with 4n π electrons (n ≥ 1) can be antiaromatic. Distortion or interruption of conjugation may avoid this destabilisation."
+        "A simple planar cyclic fully conjugated 4n-electron π system (n ≥ 1) can show antiaromatic destabilisation. Loss of planarity or interruption of cyclic conjugation can avoid antiaromaticity; bond-length alternation alone need not eliminate it."
       ],
       [
         "Nonaromatic systems",
@@ -348,7 +356,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Aromatic electron counting",
-        "Count electrons participating in the cyclic π system, not every lone pair or π bond in the molecule. Benzene and cyclopentadienyl anion each have six cyclic π electrons."
+        "For a simple cyclic conjugated system, count the electrons in the participating p-orbital circuit. Pyridine contributes one π electron from N; its in-plane lone pair is excluded. Pyrrole contributes two from its participating lone pair; A2 covers their chemical behaviour."
       ],
       [
         "Aromatic ions",
@@ -356,7 +364,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Peptide resonance",
-        "Amide electron delocalisation gives the peptide C–N bond partial double-bond character. The resulting rotational barrier helps maintain an approximately planar peptide group."
+        "Electron donation from amide nitrogen into the adjacent carbonyl π system produces partial C–N double-bond character. The associated torsional barrier favours a near-planar peptide group and slows cis–trans interconversion."
       ],
       [
         "Peptide bond geometry",
@@ -375,11 +383,11 @@ export const chemicalBondTopics = [
     "items": [
       [
         "Bond length",
-        "Bond length is the characteristic internuclear separation of bonded atoms. It varies with atomic identity, electronic structure, bond multiplicity and environment."
+        "A bond length characterises the internuclear separation of a bonded pair; equilibrium, vibrationally averaged and experimentally fitted values can differ. Compare values using consistent structural conventions."
       ],
       [
         "Covalent bond order",
-        "Within localised Lewis descriptions, a single, double or triple bond has formal multiplicity 1, 2 or 3. Delocalised bonding can yield fractional effective bond orders; the value depends on the definition used."
+        "Formal Lewis multiplicity counts shared electron pairs; effective bond orders derived from delocalised electronic structure can be fractional and depend on the definition. These are not interchangeable with every computed bond index."
       ],
       [
         "Bond order and length",
@@ -395,7 +403,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Bond formation and cleavage energetics",
-        "Breaking an ordinary stable bond requires energy, whereas formation of that bond from the same separated fragments releases energy. Net reaction enthalpy depends on all bonds and other interactions changed."
+        "For homolysis of a specified ordinary stable gas-phase bond into its separated fragments, dissociation is endothermic and the reverse formation exothermic. Overall reaction enthalpy depends on every transformation and interaction changed."
       ],
       [
         "Homolytic cleavage",
@@ -407,11 +415,11 @@ export const chemicalBondTopics = [
       ],
       [
         "Force constant and vibration",
-        "In a harmonic approximation, vibrational wavenumber is ṽ = (1/2πc)√(k/μ), with force constant k and reduced mass μ. Stronger stiffness or lower reduced mass raises the frequency, all else equal."
+        "For an ideal harmonic diatomic stretch, ṽ = (1/2πc)√(k/μred), with force constant k and reduced mass μred = m₁m₂/(m₁+m₂). If c is in cm/s and angular frequency in s⁻¹, ṽ is in cm⁻¹."
       ],
       [
         "Infrared-active bond vibration",
-        "A molecular vibration absorbs infrared radiation when it changes the molecular electric dipole moment. Thus a homonuclear diatomic stretch is ordinarily IR-inactive despite having a vibration."
+        "A fundamental normal vibration is electric-dipole IR active when its coordinate changes the molecular dipole to first order. An isolated homonuclear diatomic stretch is ordinarily inactive in this approximation."
       ]
     ]
   },
@@ -430,7 +438,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Metal coordination",
-        "Protein metal centres bind donor atoms from residues, cofactors or water. Human carbonic anhydrase II typically coordinates Zn²⁺ with three histidine nitrogens and water or hydroxide."
+        "Metal ions can bind donor atoms of residues, cofactors and solvent. The resting Zn²⁺ site in human carbonic anhydrase II is approximately tetrahedral with His94, His96 and His119 nitrogen donors plus water or hydroxide."
       ],
       [
         "Coordination number",
@@ -453,24 +461,40 @@ export const chemicalBondTopics = [
         "Common ideal coordination shapes include linear (two), tetrahedral or square planar (four), trigonal bipyramidal (five) and octahedral (six). Actual complexes can be distorted."
       ],
       [
+        "Transition-metal d electron count",
+        "For common transition-metal ions, the formal d count is group number minus oxidation state. Fe²⁺ is d⁶, Fe³⁺ d⁵ and Zn²⁺ d¹⁰; these are formal counts, not measured populations."
+      ],
+      [
+        "Square-planar ligand field",
+        "A square-planar d-orbital splitting pattern commonly places dx²−y² highest because its lobes point toward in-plane donors. Many d⁸ complexes of Pt²⁺ and Pd²⁺ are square planar; not every d⁸ ion adopts this geometry."
+      ],
+      [
         "Crystal field theory",
         "Crystal field theory approximates metal–ligand interactions electrostatically and predicts splitting of metal d orbital energies in different ligand arrangements."
       ],
       [
         "Octahedral crystal-field splitting",
-        "In the elementary octahedral model, dxy, dxz and dyz form the lower t₂g set, while dz² and dx²−y² form the upper eg set. Their separation is Δoct."
+        "In an ideal octahedral field, dxy, dxz and dyz form lower t₂g (−0.4Δoct per orbital); dz² and dx²−y² form upper eg (+0.6Δoct per orbital). The degeneracy-weighted barycentre is unchanged."
       ],
       [
         "Tetrahedral crystal-field splitting",
-        "In the elementary tetrahedral model, dz² and dx²−y² form the lower e set and dxy, dxz and dyz the higher t₂ set. For comparable ideal cases Δtet is approximately 4/9 Δoct."
+        "In the ideal tetrahedral model, dz² and dx²−y² form lower e; dxy, dxz and dyz form upper t₂. Relative to the barycentre, each e orbital is −0.6Δtet and each t₂ orbital +0.4Δtet; the simple point-charge estimate Δtet ≈ 4Δoct/9 assumes comparable metal–ligand conditions."
       ],
       [
         "High-spin versus low-spin complexes",
-        "In octahedral d⁴–d⁷ complexes, small splitting relative to pairing cost favours higher spin; larger splitting can favour lower spin. Actual occupancy also depends on metal, oxidation state and ligand."
+        "For ordinary octahedral d⁴–d⁷ configurations, a smaller splitting relative to the relevant pairing/exchange cost favours higher spin. Larger splitting can favour lower spin; intermediates and distortions require more detailed models."
+      ],
+      [
+        "Spectrochemical series",
+        "The spectrochemical series orders ligands approximately by the splitting they produce under comparable coordination conditions. CN⁻ usually produces a stronger field than H₂O or F⁻; metal identity and oxidation state also affect splitting."
+      ],
+      [
+        "Jahn–Teller distortion",
+        "A nonlinear complex in an orbitally degenerate electronic state can distort to lower its energy. Octahedral Cu²⁺ (d⁹) commonly exhibits tetragonal elongation, lifting degeneracies; other distortions can occur."
       ],
       [
         "Crystal-field stabilisation energy",
-        "In an octahedral model, CFSE = (−0.4nt₂g + 0.6neg)Δoct, relative to the unsplit d-level barycentre. Pairing contributions are accounted for separately."
+        "Using signed energy relative to the octahedral barycentre, CFSE = (−0.4nt₂g + 0.6neg)Δoct. Negative values indicate stabilisation; some conventions quote its positive magnitude. Account for pairing energy separately."
       ],
       [
         "Ligand field theory",
@@ -486,7 +510,7 @@ export const chemicalBondTopics = [
       ],
       [
         "Heme axial coordination",
-        "The four porphyrin nitrogens provide equatorial donors to heme iron. Axial ligands vary with the protein and state, such as histidine and oxygen in oxygenated globins."
+        "Four porphyrin nitrogens bind heme iron equatorially. The axial sites depend on the protein and ligand state: oxygenated globins have a proximal histidine donor and an O₂ ligand bound through one oxygen at the other axial site."
       ]
     ]
   }
