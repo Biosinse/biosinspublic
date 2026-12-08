@@ -1,0 +1,36 @@
+name: Editorial photo layout
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'css/home-studio.css'
+      - 'css/explore-*.css'
+      - 'css/biology-discovery.css'
+      - 'css/daily-why.css'
+      - 'components/explore-*.mjs'
+      - 'components/home.mjs'
+      - 'tests/editorial-photo-layout.py'
+      - '.github/workflows/editorial-photo-layout.yml'
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.55.0
+      - run: python tests/editorial-photo-layout.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uncropped-editorial-photo-review
+          path: editorial-photo-preview/
+          retention-days: 7
