@@ -2,11 +2,12 @@ name: Unit 09 A2 draft checks
 on:
   push:
     branches: ['study/unit09-a2-cellular-evolution']
+    paths: ['.github/workflows/unit09-a2-draft.yml']
 permissions:
   contents: read
 concurrency:
   group: unit09-a2-draft
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   qa:
     runs-on: ubuntu-latest
