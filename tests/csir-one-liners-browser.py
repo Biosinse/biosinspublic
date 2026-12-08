@@ -28,9 +28,9 @@ with sync_playwright() as p:
         expect(page.locator("#atoms-fundamentals")).to_be_visible()
         expect(page.locator("#atoms-isotopes")).to_be_hidden()
         expect(page.locator(".reading-preferences,.workspace-reader,.workspace-prefs")).to_have_count(0)
-        expect(page.locator(".one-liner-definition")).to_have_count(807)
+        expect(page.locator(".one-liner-definition")).to_have_count(853)
         expect(page.locator("#atoms-functional-groups .one-liner-definition")).to_have_count(7)
-        expect(page.locator(".one-liner-figure")).to_have_count(98)
+        expect(page.locator(".one-liner-figure")).to_have_count(141)
         expect(page.locator("#atoms-fundamentals .one-liner-figure")).to_have_count(2)
         expect(page.locator("#atoms-fundamentals .one-liner-svg").first).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
@@ -59,12 +59,16 @@ with sync_playwright() as p:
         page.goto(ORIGIN+UNIT+"#atoms-fg-reactivity")
         page.locator("[data-one-liner-next]").click()
         expect(page.locator("#atoms-stereochemistry")).to_be_visible()
-        expect(page.locator("#atoms-stereochemistry .one-liner-definition")).to_have_count(57)
+        expect(page.locator("#atoms-stereochemistry .one-liner-definition")).to_have_count(9)
         expect(page.locator("#atoms-functional-groups")).to_be_hidden()
         expect(page.locator('.one-liner-link[href="#atoms-stereochemistry"]')).to_have_attribute("aria-current","location")
-        expect(page.locator("#atoms-stereochemistry h3")).to_have_text("Isomerism and Stereochemistry")
+        expect(page.locator("#atoms-stereochemistry h3")).to_have_text("Structural Isomerism")
         page.goto(ORIGIN+UNIT+"#atoms-stereochemistry")
         expect(page.locator("#atoms-stereochemistry")).to_be_visible()
+        page.locator("[data-one-liner-next]").click()
+        expect(page.locator("#atoms-stereo-fundamentals")).to_be_visible()
+        page.goto(ORIGIN+UNIT+"#atoms-stereo-biological")
+        expect(page.locator("#atoms-stereo-biological .one-liner-svg")).to_be_visible()
         page.locator("[data-one-liner-next]").click()
         expect(page.locator("#atoms-other-chemistry")).to_be_visible()
         expect(page.locator("#atoms-other-chemistry .one-liner-definition")).to_have_count(40)
@@ -87,7 +91,7 @@ with sync_playwright() as p:
         page.goto(ORIGIN+UNIT+"#atoms-fg-phosphorus")
         expect(page.locator("#atoms-fg-phosphorus .one-liner-svg").first).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
-        # Exhaustive layout and theme checks for all 98 actual inline illustrations.
+        # Exhaustive layout and theme checks for all 141 actual inline illustrations.
         panels=page.locator("[data-one-liner-panel]:has(.one-liner-svg)").evaluate_all("(panels) => panels.map(p => p.id)")
         for theme in ("light","dark"):
             page.locator(f".theme-floater [data-theme-choice={theme}]").click()
@@ -96,17 +100,31 @@ with sync_playwright() as p:
             else:
                 expect(page.locator("html")).not_to_have_attribute("data-reading-dark","true")
             count=0
+            a3_count=0
             for panel_id in panels:
                 page.goto(ORIGIN+UNIT+"#"+panel_id)
                 expect(page.locator("#"+panel_id)).to_be_visible()
                 issues=page.locator("#"+panel_id+" .one-liner-svg").evaluate_all("""svgs => {
                   const issues=[];
-                  const rgb=s=>(s.match(/[\\d.]+/g)||[]).slice(0,3).map(Number);
+                  const rgba=s=>(s.match(/[\\d.]+/g)||[]).map(Number);
+                  const rgb=s=>rgba(s).slice(0,3);
+                  const background=el=>{
+                    const layers=[];
+                    for(let a=el;a;a=a.parentElement){
+                      const color=rgba(getComputedStyle(a).backgroundColor);
+                      if(color.length>=3){layers.push(color);if((color[3]??1)>=1)break;}
+                    }
+                    return layers.reverse().reduce((base,c)=>base.map((v,i)=>v*(1-(c[3]??1))+c[i]*(c[3]??1)),[255,255,255]);
+                  };
                   const lum=c=>c.map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
                   for (const svg of svgs) {
                     const term=svg.closest('.one-liner-definition').querySelector('dt').textContent;
                     const b=svg.getBoundingClientRect(),v=svg.viewBox.baseVal;
-                    const bg=rgb(getComputedStyle(svg.closest('.one-liner-topic')).backgroundColor);
+                    const bg=background(svg);
+                    const a3=svg.closest('figure').dataset.figure?.startsWith('a3-');
+                    if(a3 && rgba(getComputedStyle(svg).backgroundColor)[3]!==0)issues.push(term+': A3 SVG background is not transparent');
+                    if(a3 && b.width>340.5)issues.push(term+': A3 SVG is too wide');
+                    const boxes=[];
                     if(!b.width||!b.height||b.right>innerWidth+1||b.left<0)issues.push(term+': out of viewport');
                     if(!svg.getAttribute('aria-label')||!svg.querySelector('title'))issues.push(term+': missing description');
                     for(const t of svg.querySelectorAll('text')) {
@@ -114,6 +132,7 @@ with sync_playwright() as p:
                       const g=t.getBBox(), style=getComputedStyle(t);
                       if(g.x<-1||g.y<-1||g.x+g.width>v.width+1||g.y+g.height>v.height+1)issues.push(term+': clipped '+t.textContent);
                       if(parseFloat(style.fontSize)*b.width/v.width<10.5)issues.push(term+': tiny label '+t.textContent);
+                      if(a3)boxes.push({label:t.textContent,x:g.x,y:g.y,w:g.width,h:g.height});
                       if(!t.matches('.ol-on-fill')&&bg.length===3) {
                         const fg=rgb(style.fill); if(fg.length===3) {
                           const a=lum(fg),z=lum(bg),ratio=(Math.max(a,z)+.05)/(Math.min(a,z)+.05);
@@ -121,14 +140,26 @@ with sync_playwright() as p:
                         }
                       }
                     }
+                    if(a3){
+                      for(let i=0;i<boxes.length;i++)for(let j=i+1;j<boxes.length;j++){
+                        const a=boxes[i],c=boxes[j];
+                        const w=Math.min(a.x+a.w,c.x+c.w)-Math.max(a.x,c.x),h=Math.min(a.y+a.h,c.y+c.h)-Math.max(a.y,c.y);
+                        if(w>2 && h>2)issues.push(term+': overlapping labels '+a.label+' / '+c.label);
+                      }
+                      const body=svg.getBBox();
+                      if(body.x<-1||body.y<-1||body.x+body.width>v.width+1||body.y+body.height>v.height+1)issues.push(term+': clipped diagram geometry');
+                    }
                   }
                   return issues;
                 }""")
                 assert not issues,(theme,width,panel_id,issues)
                 count+=page.locator("#"+panel_id+" .one-liner-svg").count()
+                a3_count+=page.locator("#"+panel_id+' [data-figure^="a3-"] svg').count()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
-            assert count==98,(theme,width,count)
-            print(f"All {count} A1/A2 diagrams passed {theme} layout checks at {width} × {height}")
+            assert count==141,(theme,width,count)
+            assert a3_count==43,(theme,width,a3_count)
+            print(f"All {a3_count} A3 figures passed label-overlap, geometry, actual-background contrast and sizing checks in {theme} at {width} × {height}")
+            print(f"All {count} A1/A2/A3 diagrams passed {theme} layout checks at {width} × {height}")
         page.goto(ORIGIN+UNIT+"#enzymes")
         page.emulate_media(media="print")
         expect(page.locator(".one-liner-layout")).to_be_hidden()
