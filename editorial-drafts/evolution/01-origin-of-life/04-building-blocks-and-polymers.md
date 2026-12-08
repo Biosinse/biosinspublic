@@ -28,6 +28,11 @@ Minerals can change what happens in water in another way. **Adsorption** means t
 
 These examples separate three problems that are often collapsed into a single arrow. A compound can be made without being concentrated, concentrated without being linked, and linked without being functional. In proteins and nucleic acids, function depends strongly on the order and arrangement of the units. A random mixture cannot yet maintain a particular sequence or pass it on. The next question is how molecules could remain together long enough for useful reactions to recur.
 
+<figure>
+<a href="figures/from-building-block-to-chain.svg"><img src="figures/from-building-block-to-chain.svg" width="1440" height="660" loading="lazy" alt="Four distinct problems: producing a small molecule, keeping it nearby, forming links and retaining a useful order." /></a>
+<figcaption>A laboratory result at one stage does not prove that the next stage followed. The coloured shapes are not chemical structures.</figcaption>
+</figure>
+
 ### Sources for the experiments
 
 - [Oró and Kimball's adenine synthesis](https://doi.org/10.1016/0003-9861(61)90033-9)

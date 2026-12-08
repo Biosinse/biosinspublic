@@ -8,6 +8,11 @@ A **stromatolite** is a layered structure that grows by the addition of new laye
 
 Layered and domed structures can also arise without life. Researchers look at the surrounding deposits, the three-dimensional shapes and the ways different structures occur together. In the Strelley Pool Formation in Western Australia, about 3.43 billion years old, Abigail Allwood and colleagues described a range of layered structures across a former shallow-water setting. The relationship between the shapes and the local environments made a biological interpretation stronger than it would have been for one isolated cone. That evidence does not identify which organisms produced the structures, and it does not establish that those organisms released oxygen.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8/assets/study/unit09/chapter01/strelley-pool.jpg"><img src="https://media.biosins.com/media/v1/1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8/assets/study/unit09/chapter01/strelley-pool.jpg" width="1353" height="1242" loading="lazy" alt="Polished rock slice with closely spaced pale and dark laminae that bend around a visible fracture." /></a>
+<figcaption>A cut and polished silicified stromatolite sample from the Strelley Pool Formation. The thin light and dark bands are the laminae. The fracture is not a fossil. Photo: James St. John, <a href="https://commons.wikimedia.org/wiki/File:Silicified_stromatolite_(Strelley_Pool_Formation,_Paleoarchean,_3.35-3.46_Ga;_East_Strelley_Greenstone_Belt,_Pilbara_Craton,_Western_Australia)_(15177778617).jpg">original photograph</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Unmodified.</figcaption>
+</figure>
+
 The debate over roughly 3.7-billion-year-old rocks from Isua in Greenland shows why context matters. A team interpreted shapes in the rocks as layered structures possibly formed with microbial activity. A later study examined the shapes and their surrounding rocks in more detail and concluded that deformation could explain the structures. Both studies address the same kind of evidence, but they disagree on the process that made it. The disputed claim should not be treated as a confirmed date for life.
 
 ### Microscopic structures and chemical traces

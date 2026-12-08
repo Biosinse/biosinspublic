@@ -6,7 +6,7 @@ Official coverage: [CSIR–DBT revised LS&BT syllabus, Unit 09](https://csirhrdg
 
 | Syllabus section | Provisional chapter group | Status |
 | --- | --- | --- |
-| A | Origin of life and evidence for early life | In progress; 1.1–1.8 drafted; four original figures reviewed; media, integration and final QA pending |
+| A | Origin of life and evidence for early life | In progress; 1.1–1.8 drafted; seven original figures reviewed and two licensed originals verified on R2; integration and final QA pending |
 | A | Cellular systems, oxygenation, origin of eukaryotic cells and multicellularity | Not started |
 | A | Evidence, evolutionary thinking, mutation, selection, drift and gene flow | Not started |
 | A/B | Species concepts, isolation and speciation (cross-link taxonomy rather than duplicating) | Not started |

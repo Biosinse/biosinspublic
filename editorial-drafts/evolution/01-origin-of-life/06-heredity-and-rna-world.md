@@ -8,6 +8,11 @@ RNA is made from a chain of nucleotides. The order of its bases is a sequence, a
 
 Parts of one RNA strand can pair with other parts of the same strand. The molecule can fold into stems, loops and more complex structures. Some of those shapes create a site where the RNA helps a chemical reaction occur. An RNA that catalyses a reaction is a **ribozyme**. Not every RNA is a ribozyme, and catalytic activity does not mean an RNA can copy itself. But a single class of molecule can carry information in its sequence and perform chemistry through its shape. This makes RNA a plausible participant in an early system that had not yet divided those jobs among different kinds of molecules.
 
+<figure>
+<a href="figures/rna-information-and-shape.svg"><img src="figures/rna-information-and-shape.svg" width="1440" height="660" loading="lazy" alt="One panel shows a chain in sequence; another shows a notional folded RNA holding a reactant close to a possible reaction site." /></a>
+<figcaption>Information is a property of sequence. Catalytic activity depends on the structure that some sequences can form. The drawing is not a specific RNA molecule.</figcaption>
+</figure>
+
 ### Evidence that RNA can catalyse reactions
 
 In 1982, Kelly Kruger, Thomas Cech and their colleagues studied a precursor to ribosomal RNA from the single-celled eukaryote *Tetrahymena*. Part of the precursor, called an **intron**, is removed while the neighbouring pieces are joined. The researchers found that the activity was intrinsic to the RNA under their experimental conditions. An enzyme made of protein was not required for that self-splicing reaction. The RNA removed a piece from itself; it did not produce a second copy of its sequence.

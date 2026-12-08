@@ -87,3 +87,9 @@ Opened the graduation PDF pp. 11–12, hand notes p. 4, Exam Map p. 7, IFAS pp. 
 - Stage real Strelley Pool silicified specimen: James St. John, CC BY 2.0, visible laminae and faults; Wikimedia file page and Flickr owner/credit both recorded. Original dimensions 1353 × 1242 pixels and SHA-256 1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8. The material is a cut, polished sample, presented for the layering only. Verify R2 retrieval before adding the image to release HTML.
 
 Chapter text now drafted in 1.1–1.8. Figure audit, verified original image delivery, original supporting diagrams where they teach more clearly, final conceptual and reference coverage check, integration and browser QA remain. No draft is published.
+
+Visual follow-up: added and rendered original 1.4 building-blocks versus chains figure, 1.6 RNA sequence versus fold schematic, and 1.7 contrasting origin settings. The labelled concepts are explanatory rather than depictions of actual reaction products or research reconstructions. Revised arrows for both fluid and vapour flow; all seven SVGs retain 15 background marks at 10% opacity. Final website layout/enlargement and image license checks still apply.
+
+### Verified original media delivery
+
+Exact branch workflow [48144281280](https://github.com/Biosinse/biosinspublic/actions/runs/48144281280) passed. Anonymous HTTPS GET independently verified both exact SHA-256 hashes and JPEG content types on media.biosins.com: Wellcome Pasteur 1,321,601 bytes and Strelley Pool 1,821,403 bytes. Draft pages now point to the verified originals for enlargement. Add responsive view encodings if useful, without discarding the masters. The narrowly scoped workflow does not publish site pages or change configuration; remove its branch-only trigger file from the final site PR's diff after the media checkpoint is recorded if no longer needed.

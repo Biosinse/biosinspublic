@@ -54,7 +54,7 @@ A difficulty remained. A supporter of spontaneous generation could argue that he
 Pasteur's flask had an open neck with a deep bend. This shape allowed the air inside the flask to communicate with the surrounding atmosphere. It also provided a place where airborne dust and microorganisms could settle before reaching the liquid.
 
 <figure>
-<a href="https://upload.wikimedia.org/wikipedia/commons/e/e2/Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg" alt="Archival photograph of a round glass flask with a long bent open neck" width="4040" height="2904" loading="lazy"></a>
+<a href="https://media.biosins.com/media/v1/9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d/assets/study/unit09/chapter01/pasteur-wellcome.jpg"><img src="https://media.biosins.com/media/v1/9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d/assets/study/unit09/chapter01/pasteur-wellcome.jpg" alt="Archival photograph of a round glass flask with a long bent open neck" width="4040" height="2904" loading="lazy"></a>
 <figcaption>Historical swan-neck flask from the Wellcome image collection. Notice the low bend between the opening and the broth chamber. Credit: Wellcome Library, London, M0012521. <a href="https://commons.wikimedia.org/wiki/File:Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg">Original image</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unmodified.</figcaption>
 </figure>
 

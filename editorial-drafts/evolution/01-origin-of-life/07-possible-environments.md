@@ -18,6 +18,11 @@ Clay and other mineral surfaces provide a more general idea that can operate in 
 
 Ancient rocks in the Dresser Formation preserve deposits interpreted as hot-spring environments. Their possible microbial traces are evidence about where some early organisms may have lived. Even a well-supported trace from a hot spring is not direct evidence that the first living system formed there; the organisms that left it might have arrived after life began elsewhere.
 
+<figure>
+<a href="figures/contrasting-origin-settings.svg"><img src="figures/contrasting-origin-settings.svg" width="1440" height="660" loading="lazy" alt="A vent pore shows fluid mixing at a mineral surface. A shallow pool shows water evaporating from the surface." /></a>
+<figcaption>The right conditions for concentrating or reacting compounds can occur in different settings. Neither setting is established as the birthplace of life.</figcaption>
+</figure>
+
 ### Did metabolism, heredity or a boundary come first?
 
 In a **metabolism-first** model, networks of reactions came before a fully developed system for copying a sequence. Some reactions could have helped regenerate starting materials or make compounds needed by other reactions. To be more than a temporary reaction mixture, the network would need a continuing source of matter and energy and some way to resist losing its products. An **information-first** model instead puts copying and inherited differences at the centre of the transition. A **compartment-first** model asks whether boundaries helped chemical systems persist before reliable copying emerged. These categories describe priorities in a hypothesis, not three established historical stages.
