@@ -48,7 +48,7 @@ function illustration(name,num){
  const attrs=' srcset="'+escape(m.small)+' 640w, '+escape(m.large)+' 1100w" sizes="(max-width: 720px) 90vw, 690px"';
  return figure(m.small,m.original,m.width,m.height,alt,caption,num,attrs);
 }
-export function unit09GymnospermsChapter(study){
+export function unit09GymnospermsChapter(study,next){
  let f=0;
  const sections=Array.from({length:6},(_,i)=>{
   const n=i+1,id='gymnosperms-'+n;
@@ -68,6 +68,6 @@ export function unit09GymnospermsChapter(study){
  +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
  +sections.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.num+'</span> '+escape(s.title)+'</a></li>').join('')
  +'</ol></nav>'+sections.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.num+' '+escape(s.title)+'</h2>'+s.content+'</section>').join('')
- +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'f2/">Previous: Ferns and Seedless Vascular Plants</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+'</nav></article>';
+ +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'f2/">Previous: Ferns and Seedless Vascular Plants</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(next?'<a href="'+escape(next)+'">Next: Flowering Plants</a>':'')+'</nav></article>';
 }
 export const unit09GymnospermsAssets=()=>Object.values(figures).map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,source))}));
