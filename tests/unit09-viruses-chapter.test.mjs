@@ -43,3 +43,17 @@ test('Viruses 11.1 and 11.2 retain native structural comparisons and contextual 
  assert.match(groups,/<strong>Baltimore classification<\/strong>[\s\S]+<caption>Seven genome-to-message groups/);
  assert.doesNotMatch(structure+groups,/\{\{|\*\*/);
 });
+
+test('Viruses 11.3 to 11.6 distinguish ecological inference from counts and appearance',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="viruses-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [cycles,carbon,agents,impact]=[3,4,5,6].map(part);
+ for(const s of [cycles,carbon,agents,impact]){
+  assert.match(s,/<strong>/);
+  assert.match(s,/<table>/);
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(cycles,/<ol type="a" class="u09a1-teaching-list">/);
+ assert.match(carbon,/<\/table><\/div>\s*<figure[^>]+data-viruses-figure="3"/);
+ assert.match(agents,/<strong>Prion<\/strong>/);
+ assert.match(impact,/<ol class="u09a1-teaching-list">/);
+});
