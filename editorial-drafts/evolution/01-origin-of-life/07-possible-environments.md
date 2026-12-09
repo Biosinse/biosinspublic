@@ -1,33 +1,52 @@
-## 1.7 Where might the first living systems have formed?
+## 1.7 Possible environments for the origin of life
 
-Different models of life's origin begin with different problems. Some begin with the supply of organic compounds, some with a source of energy that can sustain reactions, and others with the need for a boundary. They are not necessarily competing descriptions of the same step. Organic materials might have formed in one place, been carried elsewhere, and entered a compartment only later. The challenge is to show that the required steps could connect without destroying their products.
+Prebiotic reactions required sources of organic compounds, energy and conditions that permitted the concentration and retention of reaction products. Different stages of chemical evolution may have occurred in different environments.
 
-### Seafloor hydrothermal systems
+### Hydrothermal vent hypothesis
 
-Water circulating through fractures in the ocean floor reacts with rock. At some sites it emerges with a very different chemistry from that of the surrounding seawater. At Lost City in the modern Atlantic Ocean, the reaction of water with certain minerals in mantle rock, called **serpentinisation**, helps produce alkaline, hydrogen-rich fluids. *Alkaline* means that the fluid has a higher pH than a neutral solution. Where these fluids meet seawater, minerals precipitate and can form porous carbonate chimneys.
+**Serpentinisation** is the reaction of water with certain minerals in mantle rocks. At the modern Lost City hydrothermal field, this process produces alkaline, hydrogen-rich fluids.
 
-Such a setting suggests two useful features for chemistry before cells. First, the pores can hold molecules close together while fluid continues to pass through. Second, fluids on the two sides of a mineral surface can differ in pH and in the kinds of substances they contain. A maintained difference in composition is a **chemical gradient**. If coupled to the right reaction, such a difference can supply energy. It does not automatically make energy available to every reaction nearby. In modern cells, membranes and specialised proteins help couple gradients to chemical work. A vent model has to explain how a simpler system could use a gradient before those structures evolved.
+1. Seawater circulates through fractures and reacts with rock.
+2. Alkaline fluids rich in hydrogen emerge from the seafloor.
+3. Mixing with seawater causes mineral precipitation and the formation of porous carbonate chimneys.
+4. Mineral pores can retain dissolved compounds while fluids continue to circulate.
+5. Differences in pH and chemical composition across mineral surfaces establish **chemical gradients** that can supply energy when coupled to suitable reactions.
 
-Not all hydrothermal vents are alike. The extremely hot, often acidic outflow of a black smoker is not the same setting as the alkaline carbonate structures of Lost City. Molecules could encounter lower temperatures at mixing zones or in pores. Even there, a model must explain how products avoid dispersal, and how a system held within rock pores could eventually maintain itself after leaving them. A living community at a modern vent shows that life can inhabit such places, not that life originated there.
+Modern cells use membranes and specialised proteins to couple gradients to chemical work. A prebiotic vent model must account for comparable coupling without these evolved structures.
 
-### Pools, mineral surfaces and changing water levels
+| Feature | Alkaline vents such as Lost City | Black smokers |
+|---|---|---|
+| Fluid conditions | Alkaline, relatively cooler | Often acidic, extremely hot at the outlet |
+| Structures | Porous carbonate chimneys | Commonly metal-sulfide deposits |
+| Potential prebiotic significance | Hydrogen-rich fluids, pores and chemical gradients | Mineral surfaces and cooler fluid-mixing zones |
 
-At the surface, wetting and drying can concentrate reactants and then let them move again. Shallow pools may experience repeated changes in water level. Minerals on their floors can hold some molecules more readily than others. Sunlight can supply energy for reactions not available in the deep ocean. Surface settings can also expose molecules to damaging ultraviolet light or to changes in temperature, acidity and salt concentration.
+Vent models must explain the retention of organic compounds and the emergence of self-maintaining systems outside mineral pores. Modern vent communities demonstrate habitability, not the location of life's origin.
 
-Clay and other mineral surfaces provide a more general idea that can operate in both surface and underwater settings. A surface that adsorbs a molecule may favour a particular encounter, as in the assembly experiments in Section 1.4. The trade-off is that a compound that binds too strongly may not be available for the next step. Some hypotheses, sometimes called *mineral-first*, go beyond simple adsorption and suggest that mineral surfaces or structures helped organise early chemistry. Such proposals do not establish that minerals themselves served as the first inherited information system.
+### Surface pools and mineral surfaces
 
-Ancient rocks in the Dresser Formation preserve deposits interpreted as hot-spring environments. Their possible microbial traces are evidence about where some early organisms may have lived. Even a well-supported trace from a hot spring is not direct evidence that the first living system formed there; the organisms that left it might have arrived after life began elsewhere.
+a. **Wet–dry cycles:** Evaporation concentrates dissolved reactants, and rewetting redistributes reactants and products.
+b. **Mineral adsorption:** Clay and other surfaces can retain molecules and favour particular molecular encounters (Section 1.4). Strong binding may prevent their subsequent release.
+c. **Solar radiation:** Sunlight supplies energy for some reactions, but ultraviolet radiation can also destroy organic compounds.
+d. **Environmental variation:** Changes in temperature, acidity and salt concentration may influence molecular stability and reaction products.
+
+Mineral-first hypotheses propose that minerals helped organise early chemical reactions. Their role as the first hereditary information system has not been established.
+
+The Dresser Formation contains deposits interpreted as ancient hot-spring environments. Possible microbial traces indicate where early organisms may have lived, but do not demonstrate that life originated in hot springs.
 
 <figure>
 <a href="figures/contrasting-origin-settings.svg"><img src="figures/contrasting-origin-settings.svg" width="1440" height="660" loading="lazy" alt="A vent pore shows fluid mixing at a mineral surface. A shallow pool shows water evaporating from the surface." /></a>
 <figcaption>The right conditions for concentrating or reacting compounds can occur in different settings. Neither setting is established as the birthplace of life.</figcaption>
 </figure>
 
-### Did metabolism, heredity or a boundary come first?
+### Alternative models of chemical organisation
 
-In a **metabolism-first** model, networks of reactions came before a fully developed system for copying a sequence. Some reactions could have helped regenerate starting materials or make compounds needed by other reactions. To be more than a temporary reaction mixture, the network would need a continuing source of matter and energy and some way to resist losing its products. An **information-first** model instead puts copying and inherited differences at the centre of the transition. A **compartment-first** model asks whether boundaries helped chemical systems persist before reliable copying emerged. These categories describe priorities in a hypothesis, not three established historical stages.
+| Hypothesis | Proposed early development | Requirement or limitation |
+|---|---|---|
+| **Metabolism-first** | Interconnected reaction networks before reliable sequence replication. | Continuing supply of matter and energy, regeneration of reactants and retention of products. |
+| **Information-first** | Molecular copying and inherited differences. | Formation, replication and persistence of information-bearing molecules. |
+| **Compartment-first** | Physical boundaries that retain chemical systems before reliable copying. | Stable compartments compatible with internal reactions and the transmission of useful contents. |
 
-Minerals, reaction networks, RNA-like molecules and membranes could also have developed together and made one another more useful. Material delivered by meteorites is compatible with several models. It is a source of ingredients, not an explanation of how they assembled or evidence for panspermia. The decisive question for any model is how it connects a plausible environment to sustained chemical organisation and heredity.
+These models are not established successive stages. Minerals, reaction networks, RNA-like molecules and membranes could have developed together. Meteorites could supply organic ingredients without delivering living organisms; such delivery is distinct from panspermia.
 
 ### Sources for the environments
 
