@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 72 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 74 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,72);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,72);
+ assert.equal((html.match(/<img /g)||[]).length,74);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,74);
  assert.equal((html.match(/<table>/g)||[]).length,50);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
@@ -54,6 +54,7 @@ test('audited chapter renders all eight text sections, an introduction, 72 image
  for (const name of ['redi-realistic.png','needham-spallanzani-realistic.png','pasteur-realistic.png','early-earth-realistic.png','classical-atmosphere-realistic.png']) assert.ok(html.includes(name),name);
  for (const url of ["https://media.biosins.com/media/v1/e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6/assets/study/unit09/chapter01/jack-hills-zircon-bse.jpg","https://media.biosins.com/media/v1/6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02/assets/study/unit09/chapter01/noaa-ozone-uv-q2-1.jpg","https://media.biosins.com/media/v1/8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e/assets/study/unit09/chapter01/usgs-firehole-spring.jpg","https://media.biosins.com/media/v1/de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1/assets/study/unit09/chapter01/montmorillonite-ibrzulya.jpg"]) assert.ok(html.includes(url),url);
  for (const url of ["https://media.biosins.com/media/v1/75bbb9a34dfe42e718b605048936f49ecbadd108738fb04e34c3a40a32ceb1e2/assets/study/unit09/chapter01/nasa-ames-chemical-evolution.jpg","https://media.biosins.com/media/v1/10e3a89d05b584428ef885e8385d3d799f1c78133b9a852d5652c43f1c92e779/assets/study/unit09/chapter01/hud-nucleotide-formation-fig1.jpg","https://media.biosins.com/media/v1/7f3aff673cf35c3a904c3a7af4950287246f0e5b560c4de8404d67235ad6e722/assets/study/unit09/chapter01/hammerhead-5eaq.png","https://media.biosins.com/media/v1/5e1667c41e852d7d01a5b8c3d0e5bbf05f6b61757bef9f925d6fdc85063ccee5/assets/study/unit09/chapter01/rnase-p-3q1q.png","https://media.biosins.com/media/v1/3bded9b318769e413e4583ee1267c78eff6ded575355beab21a7cc0ff4c2cb31/assets/study/unit09/chapter01/ribosomal-subunit-1ffk.png","https://media.biosins.com/media/v1/f8de93e4e3602a5991a8a397d5a93d86207b920de5456c34b5caaa01789e5ec7/assets/study/unit09/chapter01/east-pacific-rise-black-smoker.jpg","https://media.biosins.com/media/v1/f12bb9d8a0ad708972fc495f3dc758d8fe05793046cf9f8a0b215a9fa39da4db/assets/study/unit09/chapter01/lost-city-carbonate-tower.jpg","https://media.biosins.com/media/v1/9581bd97c2abb9fdc3184ae670c1a012a5acb56823d1c7645075033426c829e4/assets/study/unit09/chapter01/grand-prismatic-spring.jpg","https://media.biosins.com/media/v1/9e42da9f4c7874ef17f4dcdcfcbf91248460b31635079fa093853023ae59a68a/assets/study/unit09/chapter01/hamelin-pool-stromatolites.jpg","https://media.biosins.com/media/v1/8b30cd9738f7620396133da8a4160dd9427affec24c0f43fc8d63878d066e233/assets/study/unit09/chapter01/temagami-banded-iron.jpg"]) assert.ok(html.includes(url),url);
+ for (const url of ["https://media.biosins.com/media/v1/91bbe60a0565986243e623afe5f2992b14e2a5ab14c99f059c7b0c4b26a12e97/assets/study/unit09/chapter01/nakashima-coacervate-growth-fig3.jpg","https://media.biosins.com/media/v1/f52429573e2a97cda06720b6dc2f2d7f679d00ed565a3727b6979209b8923522/assets/study/unit09/chapter01/wacey-dresser-pseudofossils-fig5.jpg"]) assert.ok(html.includes(url),url);
  const owned=unit09ChapterAssets();assert.equal(owned.length,47);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
