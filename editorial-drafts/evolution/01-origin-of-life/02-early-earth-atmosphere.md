@@ -10,9 +10,9 @@ Earth formed approximately **4.54 billion years ago**. Much of its earliest crus
 
 The first part of Earth's history is called the **Hadean**. 
 
-- **Sources of heat:** Collisions during planetary growth, radioactive decay and separation of dense metal into the core.
-- **Cooling:** Formation of solid crust and condensation of water vapour where temperature and pressure permitted liquid water.
-- **Impacts:** Large collisions could disrupt local environments. The precise distribution of the earliest land and water remains uncertain.
+- Sources of heat: Collisions during planetary growth, radioactive decay and separation of dense metal into the core.
+- Cooling: Formation of solid crust and condensation of water vapour where temperature and pressure permitted liquid water.
+- Impacts: Large collisions could disrupt local environments. The precise distribution of the earliest land and water remains uncertain.
 
 A **zircon** grain from the Jack Hills of Western Australia crystallised approximately 4.40 billion years ago, before its deposition in younger sediment.
 
@@ -37,7 +37,7 @@ A young planet can capture some light gas from the material around the forming S
 - **Anoxic environment:** Contains little or no free molecular oxygen (O₂).
 - **Reducing environment:** Contains substances capable of supplying electrons to other substances. Classical models propose abundant methane (CH₄), ammonia (NH₃) and hydrogen (H₂).
 
-Anoxia does not establish a strongly reducing atmosphere. CO₂ and N₂ can be abundant despite the absence of free oxygen. Carbon in CO₂ is already highly oxidised.
+**Anoxia does not establish a strongly reducing atmosphere.** CO₂ and N₂ can be abundant despite the absence of free oxygen. Carbon in CO₂ is already highly oxidised.
 
 Geochemists use ancient minerals to constrain the types of gases a magma might have released. One study examined how the rare-earth element cerium was incorporated into Hadean zircon. Comparing the ancient grains with experimentally calibrated material helped infer the oxidation state of the melts from which they crystallised. Some estimates are consistent with volcanism releasing substantial H₂O and CO₂, with appreciable N₂ possible. The zircon is evidence about a melt, not a sealed sample of ancient air. The proportions of gases in the real atmosphere still depended on factors such as pressure, escape, impacts, chemical reactions and exchange with water and rock. No single mixture is known to have prevailed over the entire Hadean.
 
@@ -45,7 +45,7 @@ Methane, ammonia, hydrogen, carbon monoxide and sulphur-bearing gases still matt
 
 ### Energy, climate and chemical settings
 
-The young Sun emitted less total light than it does now. Models put the early output near seven tenths of the present value, yet ancient mineral and rock evidence points to liquid water at least at some times. This is the faint young Sun problem. Greenhouse gases such as CO₂, and possibly methane, could have helped the surface retain heat. Their past concentrations and the exact state of early climates remain uncertain. Lower total brightness also does not tell us how much ultraviolet radiation reached a particular surface. Very little O₂ would have limited the formation of an ozone shield like today's, while water, minerals or atmospheric particles could still have provided local shielding.
+The young Sun emitted less total light than it does now. Models put the early output near seven tenths of the present value, yet ancient mineral and rock evidence points to liquid water at least at some times. This is the **faint young Sun problem**. Greenhouse gases such as CO₂, and possibly methane, could have helped the surface retain heat. Their past concentrations and the exact state of early climates remain uncertain. Lower total brightness also does not tell us how much ultraviolet radiation reached a particular surface. Very little O₂ would have limited the formation of an ozone shield like today's, while water, minerals or atmospheric particles could still have provided local shielding.
 
 **Potential sources of energy:** Ultraviolet radiation, lightning and geothermal heat could drive prebiotic reactions but could also destroy organic products.
 
