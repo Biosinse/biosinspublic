@@ -53,18 +53,18 @@ export function unit09TaxonomyChapter(study,next){
   const n=i+1,id='taxonomy-'+n;
   const [,num,title,body]=readFileSync(new URL('0'+n+'.md',source),'utf8').trim().match(/^# (9\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(num!=='9.'+n)throw Error('Invalid Taxonomy sequence');
-  let p=0; const placed=new Set();
+  const placed=new Set();
   const content=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
    if(s==='{{character-matrix}}')return characterTable();
-   if(n<=4){
-    if(['{{rank-figure}}','{{type-specimen}}','{{key-figure}}','{{seadragons}}'].includes(s)){
+    if(['{{rank-figure}}','{{type-specimen}}','{{key-figure}}','{{seadragons}}','{{figure}}'].includes(s)){
      if(placed.has(s))throw Error('Duplicate taxonomy figure marker');
      placed.add(s);
      if(n===1&&s==='{{rank-figure}}')return vector(0,++f);
      if(n===3&&s==='{{type-specimen}}')return photo(0,++f);
      if(n===4&&s==='{{key-figure}}')return vector(1,++f);
      if(n===4&&s==='{{seadragons}}')return photo(1,++f);
+     if(n>=5&&s==='{{figure}}')return vector(n-3,++f);
      throw Error('Unexpected taxonomy figure marker');
     }
       if(s.startsWith('|')){
@@ -78,14 +78,9 @@ export function unit09TaxonomyChapter(study,next){
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
 
-    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
-   }
-   p++; let extra='';
-   if(n===5&&p===6)extra=vector(2,++f);
-   if(n===6&&p===3)extra=vector(3,++f);
-   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
+   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
-  if(n<=4&&placed.size!==[1,0,1,2][i])throw Error('Missing taxonomy figure marker');
+  if(placed.size!==[1,0,1,2,1,1][i])throw Error('Missing taxonomy figure marker');
   return {id,num,title,content};
  });
  if(f!==6)throw Error('A Taxonomy figure placement was omitted');

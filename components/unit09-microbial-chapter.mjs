@@ -15,7 +15,7 @@ const photos={
  'halo-photo':['halo','A phase contrast micrograph of a flat, roughly square archaeal cell. Bright dots mark gas vesicles, and a scale bar is visible.','The photographed *Haloquadratum walsbyi* cell is about 10 micrometres across. The scale bar is 1 micrometre. [Sublimi Saponetti and colleagues, PLOS ONE, figure 1](https://doi.org/10.1371/journal.pone.0018653.g001); [Creative Commons Attribution, as stated by the publisher](https://doi.org/10.1371/journal.pone.0018653). The enlargement is a pixel-identical PNG of the publisher TIFF.'],
  'heterocyst-photo':['heterocyst','A micrograph of several curved cyanobacterial filaments made of chains of cells.','Cyanobacterial filaments identified as *Anabaena* by the source. The cells form chains, with occasional cells differentiated as heterocysts. [Berkshire Community College Bioscience Image Library](https://commons.wikimedia.org/wiki/File:Heterocyst_in_Anaboena_%2834993459942%29.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The source provides magnification but no scale bar.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -59,6 +59,16 @@ export function unit09MicrobialChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed microbial table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed microbial list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};
