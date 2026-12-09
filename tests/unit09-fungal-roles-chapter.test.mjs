@@ -38,3 +38,12 @@ test('Wood-decay comparison distinguishes chemical patterns from fungal taxa',()
  assert.match(page,/<th scope="row"><strong>White rot<\/strong><\/th>/);
  assert.match(page,/<th scope="row"><strong>Brown rot<\/strong><\/th>[\s\S]*altered lignin/);
 });
+
+test('Fungal roles 17.2 to 17.6 distinguish interfaces, effects, and levels of description',()=>{
+ const section=n=>page.match(new RegExp('<section[^>]+id="fungal-roles-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(section(2),/<th scope="row">Typical ectomycorrhiza<\/th>[\s\S]*Hartig net/);
+ assert.match(section(3),/<ol[^>]*>[\s\S]*Fleming[\s\S]*Florey, Chain/);
+ assert.match(section(4),/<strong>causation<\/strong>[\s\S]*<ul/);
+ assert.match(section(5),/<strong>presence and disease<\/strong>/);
+ assert.match(section(6),/<ol type="a"[^>]*>[\s\S]*<strong>Growth form:<\/strong>/);
+});
