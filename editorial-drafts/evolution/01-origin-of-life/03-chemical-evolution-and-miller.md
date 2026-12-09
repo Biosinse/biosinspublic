@@ -1,76 +1,188 @@
-## 1.3 Chemical evolution and the first experimental evidence
+## 1.3 Chemical Evolution and the Miller–Urey Experiment
 
-**Chemical evolution** refers to the formation and organisation of increasingly complex chemical systems before cellular life. **Prebiotic chemistry** studies reactions that could occur before living cells existed, without their enzymes. Enzymes are biological catalysts that accelerate chemical reactions.
+The previous section described environmental conditions on primitive Earth. Before living systems could arise, simple substances had to react to form organic molecules, which could then interact and become organised into more complex systems.
 
-### Oparin and Haldane
+**Chemical evolution** refers to the formation and organisation of increasingly complex chemical systems before cellular life. Prebiotic chemistry studies reactions that could occur before living cells and their enzymes existed. Organic molecules do not have to originate in living organisms.
 
-In the 1920s, Aleksandr Oparin argued that a long period of chemical change had preceded living cells. His proposals changed over time. In his later account, simple carbon compounds could form under reducing conditions and contribute to more complex mixtures. Some of those mixtures could collect into droplets with an inside distinct from the surrounding water. Oparin did not regard the mere appearance of a carbon compound as the appearance of an organism.
+### A. The Oparin–Haldane hypothesis
 
-J. B. S. Haldane independently described a chemical origin in 1929. He gave ultraviolet radiation a prominent role. Without a substantial oxygen-derived ozone shield, more ultraviolet light could reach environments where it could drive chemical reactions. Haldane proposed that some of the resulting compounds could accumulate in water before organisms were present to consume them. The expression *primordial soup* refers to this broad idea of an environment enriched in organic reaction products. It is not evidence that the whole ocean attained one concentration or that all reactions took place in the same setting.
+During the 1920s, Aleksandr Oparin and J. B. S. Haldane independently proposed that life was preceded by a prolonged period of chemical change. Under suitable conditions, simple chemical substances could give rise to organic compounds without living organisms.
 
-The **Oparin–Haldane hypothesis** proposes chemical evolution before biological evolution. The major requirements are:
+#### a. Oparin's hypothesis
 
-1. Abiotic formation and accumulation of small organic molecules.
-2. Formation of larger molecules through chemical bonding.
-3. Organisation of molecules into compartments.
-4. Emergence of hereditary information and replication.
+In 1924, Oparin proposed a chemical explanation for the origin of life. In his later work, he investigated coacervates: droplets formed through the association of molecules, with an interior distinct from the surrounding water. Coacervates were not living cells, but demonstrated how chemical systems could become organised.
 
-This is a conceptual model rather than an established historical sequence. Conditions favourable for one stage may be unsuitable for another. Drying, for example, may favour some joining reactions but prevent reactions requiring liquid water.
+#### b. Haldane's hypothesis
 
-### Miller–Urey experiment (1953)
+In 1929, Haldane independently proposed that ultraviolet radiation could drive chemical reactions involving simple substances. The resulting organic compounds could accumulate in water because living organisms were not yet present to consume them. This proposed accumulation is commonly called the **primordial soup**. It does not imply that the entire ocean had a uniform or known concentration of organic molecules.
 
-Harold Urey was interested in a strongly reducing model for the early atmosphere. Stanley Miller, working with Urey's guidance, asked a narrower question: could an electrical discharge acting on a selected mixture of simple gases yield amino acids without living organisms? The experiment is commonly named after both scientists, although the 1953 paper reporting it was written by Miller alone.
+| Feature | Oparin | Haldane |
+|---|---|---|
+| Early proposal | 1924 | 1929 |
+| Fundamental idea | Chemical evolution preceded life | Chemical evolution preceded life |
+| Emphasis | Formation and organisation of organic substances | UV-driven synthesis and accumulation |
+| Associated concept | Coacervates in later research | Primordial soup |
 
-**Experimental procedure**
+Both hypotheses offered a natural chemical explanation for the origin of life. Experimental evidence was still needed to determine whether organic molecules could form under such conditions.
 
-1. Water in a heated flask evaporated, supplying water vapour to the closed system.
-2. Water vapour mixed with **methane (CH₄), ammonia (NH₃) and hydrogen (H₂)**.
-3. An electrical discharge supplied energy to the gas mixture, representing a possible natural source of energy such as lightning.
-4. A condenser cooled the gases and vapour, allowing soluble products to collect in the liquid phase.
-5. Liquid circulated back to the heated flask, while less volatile products accumulated in water.
+### B. Major stages of chemical evolution
+
+The development of living systems would have required several changes in chemical organisation.
+
+1. Simple chemical substances react to form organic building blocks, such as amino acids, sugars and nitrogenous bases.
+2. Small molecules accumulate and join to form larger molecules, including peptides and other polymers.
+3. Molecules assemble into compartments with interiors distinct from their surroundings.
+4. Chemical systems acquire mechanisms of replication and heredity, allowing variation to be transmitted and evolution to occur.
+
+These are conceptual requirements, not a proven historical sequence. The processes may have overlapped, and conditions favourable for one reaction may have been unsuitable for another.
+
+The first requirement, abiotic synthesis of organic building blocks, was tested experimentally by Stanley Miller in 1953.
+
+### C. The Miller–Urey experiment (1953)
+
+Stanley Miller, working under Harold Urey at the University of Chicago, investigated whether organic compounds could form from simple substances under simulated prebiotic conditions. Miller reported his findings as the sole author of a paper published in Science on 15 May 1953.
+
+<a href="https://commons.wikimedia.org/wiki/File:Miller-Urey_Experiment.jpg">Photograph of a Miller–Urey type apparatus</a>. NASA, public domain. <a href="https://commons.wikimedia.org/wiki/File:NASA-Ames_Experiment.jpg">Photograph of a later chemical evolution experiment at NASA Ames</a>. NASA Ames, photo ARC-1964-AC-33753-7, public domain. Neither is presented as a photograph of the exact 1953 experimental run.
+
+#### a. Objective
+
+To determine whether amino acids and other organic molecules could form without living organisms when a selected mixture of simple substances was exposed to an energy source.
+
+#### b. Components of the experimental apparatus
+
+<figure>
+<a href="https://media.biosins.com/media/v1/fa4e88a2166a5b2b0bf7fcd42ee9594b89797f995af26c5f4021af9f453590c6/assets/study/unit09/a1/miller-urey.svg"><img src="https://media.biosins.com/media/v1/fa4e88a2166a5b2b0bf7fcd42ee9594b89797f995af26c5f4021af9f453590c6/assets/study/unit09/a1/miller-urey.svg" width="652" height="607" loading="lazy" alt="Miller–Urey apparatus showing heated water, electrical discharge chamber, condenser and collection region." /></a>
+<figcaption>Apparatus diagram: YassineMrabet, based on Carny; subsequent Wikimedia contributors. <a href="https://commons.wikimedia.org/wiki/File:Miller-Urey_experiment-en.svg">Original illustration and attribution</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Unmodified.</figcaption>
+</figure>
+
+| Apparatus component | Function |
+|---|---|
+| Water flask | Represents a primitive water body |
+| Heating system | Produces water vapour |
+| Gas chamber | Contains the selected atmospheric mixture |
+| Electrodes | Provide electrical discharge, representing lightning |
+| Condenser | Cools the circulating gases and vapour |
+| Collection region | Allows dissolved reaction products to accumulate |
+
+#### c. Substances used
+
+| Substance | Formula | Role |
+|---|---|---|
+| Methane | CH₄ | Carbon source |
+| Ammonia | NH₃ | Nitrogen source |
+| Hydrogen | H₂ | Contributes reducing conditions |
+| Water | H₂O | Provides vapour and aqueous reaction medium |
+
+Free molecular oxygen was not included in the classical mixture.
+
+#### d. Experimental mechanism
 
 <figure>
 <a href="figures/miller-circulation.svg"><img src="figures/miller-circulation.svg" width="1440" height="675" loading="lazy" alt="Water vapour mixes with gases, passes through an electrical discharge, cools in a condenser and returns as liquid with soluble products." /></a>
 <figcaption>The gas mixture circulated through the discharge. Cooling moved some of the products into the liquid, where they could accumulate. The schematic follows the material rather than copying the shape of the original glassware.</figcaption>
 </figure>
 
-The atmosphere was an **input to the test, not an outcome**. The system did not contain the air we breathe, and it was not a model of every possible early atmosphere. The closed system and boiling during the experiment helped address the possibility that organisms had supplied the products. When comparing variants today, otherwise comparable setups without an energy input, tests of the starting mixture and checks for contamination each address a different alternative explanation. It would be incorrect to present all of these modern comparison controls as separately reported in the original short paper.
+1. Water in the lower flask was heated, producing water vapour.
+2. Water vapour mixed with methane, ammonia and hydrogen.
+3. Electrical sparks supplied energy, generating reactive chemical intermediates.
+4. The condenser cooled the gases and vapour, allowing water to condense.
+5. Water-soluble organic products accumulated in the liquid.
+6. Water recirculated through the system, allowing further reactions.
 
-### Identification of reaction products
+The experiment continued for approximately one week. Its closed arrangement helped limit contamination. The gas mixture was selected before the experiment, rather than discovered as its result.
 
-The water changed colour, but colour alone did not identify any molecule. Miller used **paper chromatography**, a method that separates dissolved compounds because they travel different distances on paper as a solvent moves through it. He compared the colours, shapes and positions of spots from the sample with those from known amino acids. He also checked whether mixing a candidate with the known compound gave a matching spot and tested the assignments in more than one solvent system.
+### D. Observations and identification of products
 
-The **retention factor (R<sub>f</sub>)** is a dimensionless ratio used in chromatography.
+The liquid changed colour as chemical products accumulated. Colour alone did not establish that amino acids were present, so Miller used paper chromatography to analyse the products.
 
-**R<sub>f</sub> = distance travelled by solute / distance travelled by solvent front**
+#### a. Paper chromatography
 
-Example:
+**Paper chromatography** separates dissolved substances because they travel differently with a solvent moving through paper. The separated substances appear as spots after appropriate detection. Miller used ninhydrin to help detect amino acids, compared their spots with known compounds and tested assignments using different solvent systems.
 
-- Distance travelled by solute = 3 cm.
-- Distance travelled by solvent front = 6 cm.
-- **R<sub>f</sub> = 3/6 = 0.50.**
+<figure>
+<a href="figures/miller-chromatography-comparison.svg"><img src="figures/miller-chromatography-comparison.svg" width="1000" height="560" loading="lazy" alt="Illustrative chromatogram with a sample line, solvent front, known amino acid standards and reaction mixture spots at corresponding positions." /></a>
+<figcaption>Conceptual chromatogram showing comparison with standards. The spots and their positions are illustrative, not Miller's original data. Similar migration alone does not establish a molecule's identity.</figcaption>
+</figure>
 
-Compounds must be compared under identical chromatographic conditions. Different compounds can have similar R<sub>f</sub> values, so Miller used several comparisons.
+The relative migration of a spot is called its retention factor (R<sub>f</sub>). Identification requires comparison under the same conditions, and further checks when compounds have similar migration.
 
-**Observations in the 1953 report**
+#### b. Amino acids identified
 
-- Strongly identified products: **glycine, α-alanine and β-alanine**.
-- Tentative identifications: aspartic acid and α-amino-*n*-butyric acid (faint spots).
-- Other spots remained unidentified.
+| Product | Condensed structural formula | Identification in the 1953 report |
+|---|---|---|
+| Glycine | H₂N–CH₂–COOH | Strong identification |
+| α-Alanine | H₂N–CH(CH₃)–COOH | Strong identification |
+| β-Alanine | H₂N–CH₂–CH₂–COOH | Strong identification |
+| Aspartic acid | H₂N–CH(CH₂COOH)–COOH | Tentative identification |
+| α-Amino-n-butyric acid | H₂N–CH(CH₂CH₃)–COOH | Tentative identification |
 
-α-Alanine is a standard protein-forming amino acid. In β-alanine, the amino group is attached to a different carbon. β-Alanine is not a standard amino acid incorporated into proteins by ribosomes.
+Other reaction products remained unidentified. The formation of amino acids was significant because many amino acids are the building blocks of proteins.
 
-### Experimental conclusion and limitations
+#### Difference between α-alanine and β-alanine
 
-The products show that some compounds used by living cells can form through chemistry alone. They do not show that Miller made proteins, hereditary material or a living cell. Nor do they show that the gases in his flask had the same proportions as gases in the ancient atmosphere. A laboratory arrangement tests whether a process can occur under defined assumptions; evidence from geology is needed to judge where those assumptions were plausible.
+<figure>
+<a href="figures/alanine-alpha-beta.svg"><img src="figures/alanine-alpha-beta.svg" width="1000" height="450" loading="lazy" alt="Alpha-alanine and beta-alanine showing the amino group attached to the alpha carbon and beta carbon respectively." /></a>
+<figcaption>The α carbon lies next to the carboxyl group; the β carbon is the following carbon. The highlighted amino group occupies different positions in the two compounds.</figcaption>
+</figure>
 
-Changing the apparatus or the gas mixture changed the products. In 2008, Johnson and colleagues used modern analytical methods to examine preserved samples from a different Miller setup that also exposed the gases to a jet of steam. They detected 22 amino acids and five amines in the archived samples from that setup. This was a reanalysis of a variant, not the number observed in the 1953 report. It is consistent with the idea that a local environment, such as a volcanic plume, might yield a wider set of products than a single global-atmosphere model suggests. It does not show that such a plume gave rise to life.
+α-Alanine is a standard protein-forming amino acid. β-Alanine is not a standard amino acid incorporated into proteins by ribosomes.
 
-Experiments using less strongly reducing mixtures have also produced organic compounds. In a separate study, Cleaves and colleagues found that nitrite and nitrate could reduce the apparent yield by oxidising products during sample processing. How a sample is handled can therefore affect an estimate of how much was produced. The experiments support several possible routes to organic building blocks. Accumulation and polymer formation require additional evidence.
+### E. Significance of the experiment
 
-### Sources for the experiments
+Miller demonstrated **abiotic organic synthesis**: biologically relevant organic molecules could form without living organisms.
 
-- [Miller's original 1953 experiment](https://doi.org/10.1126/science.117.3046.528)
-- [Johnson and colleagues' reanalysis of Miller's volcanic experiment](https://pubmed.ncbi.nlm.nih.gov/18927386/)
-- [Cleaves and colleagues' tests of less reducing models](https://pubmed.ncbi.nlm.nih.gov/18204914/)
-- [Historical review of the Oparin and Haldane proposals](https://pmc.ncbi.nlm.nih.gov/articles/PMC2964185/)
+| Demonstrated | Not demonstrated |
+|---|---|
+| Abiotic formation of amino acids | Formation of a living organism |
+| Organic synthesis from simple substances | Formation of complete proteins |
+| Chemical reactions driven by electrical energy | Formation of a complete hereditary system |
+| Chemical evolution under selected conditions | Exact composition of the ancient atmosphere |
+
+The experiment supports an early stage of chemical evolution; it does not explain the complete origin of life.
+
+### F. Subsequent experiments
+
+#### a. Miller's volcanic experiment
+
+In 2008, Johnson and colleagues reanalysed preserved samples from another experimental arrangement Miller had developed. That apparatus used a jet of steam entering the discharge region. Modern analytical methods detected 22 amino acids and five amines in samples from this volcanic experimental variant.
+
+This finding must not be confused with the results of the original 1953 paper. It shows how changing experimental conditions can alter the diversity of organic products, not that a volcanic setting was necessarily the birthplace of life.
+
+#### b. Alternative gas mixtures
+
+Later experiments tested mixtures containing carbon dioxide, nitrogen and other substances. Organic synthesis proved possible under several conditions, although yields and product distributions varied. Local chemical environments could have supported synthesis even if the global atmosphere was not strongly reducing. Studies also show that sample processing can affect estimated yields by degrading some products.
+
+### G. Pasteur and Miller–Urey: different questions
+
+| Feature | Pasteur | Miller–Urey |
+|---|---|---|
+| Objective | Test spontaneous generation | Test abiotic organic synthesis |
+| Starting materials | Nutrient broth | Simple gases and water |
+| Conditions | Ordinary biological conditions | Selected prebiotic conditions |
+| Observation | Growth depended on contamination | Organic compounds formed without organisms |
+| Significance | Supported biogenesis | Supported chemical evolution |
+
+The experiments do not contradict each other. Pasteur tested the appearance of organisms in broth; Miller tested the chemical formation of building blocks.
+
+### H. CSIR NET previous-year question
+
+June 2020, Shift 1, Part C, Question 131 (paraphrased).
+
+A researcher conducts a Miller–Urey type experiment using ammonia, methane, carbon monoxide and hydrogen with an electrical discharge. Which essential ingredient is missing?
+
+a. O₂
+b. H₂O
+c. HCN
+d. CHO
+
+**Answer: H₂O.** Water supplies vapour and a medium in which soluble products accumulate. Molecular oxygen was not needed in the classical mixture. This question tests the role of the experimental ingredients rather than simply their names.
+
+The Miller–Urey experiment demonstrated that organic building blocks can form abiotically. However, amino acids alone are not proteins and nucleotides alone are not hereditary systems. The next section explains how smaller molecules could become building blocks of larger biological systems.
+
+### Scientific references
+
+- [Miller's original 1953 report](https://doi.org/10.1126/science.117.3046.528)
+- [Johnson and colleagues: the Miller volcanic experiment](https://pubmed.ncbi.nlm.nih.gov/18927386/)
+- [Cleaves and colleagues: alternative atmospheric models](https://pubmed.ncbi.nlm.nih.gov/18204914/)
+- [Historical review of Oparin and Haldane](https://pmc.ncbi.nlm.nih.gov/articles/PMC2964185/)
+- [Parker and colleagues: Conducting Miller–Urey Experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC4089479/)
