@@ -12,7 +12,7 @@ ORIGIN = LIVE or "https://origin-study-fixture.test"
 
 def serve(route):
     u = urlsplit(route.request.url)
-    if u.netloc == "media.biosins.com":
+    if u.netloc == "media.biosins.com" or route.request.url in ["https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ","https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg"]:
         return route.continue_()
     if u.netloc != urlsplit(ORIGIN).netloc:
         return route.abort()
@@ -66,8 +66,10 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-4 h2")).to_have_text("1.4 Formation of Biological Building Blocks and Polymers")
             expect(reader.locator("#origin-5 h2")).to_have_text("1.5 Coacervates, Microspheres and Protocells")
             expect(reader.locator("#origin-6 h2")).to_have_text("1.6 Origin of Heredity and the RNA World Hypothesis")
-            expect(reader.locator("figure")).to_have_count(43)
-            expect(reader.locator("table")).to_have_count(38)
+            expect(reader.locator("#origin-7 h2")).to_have_text("1.7 Possible Environments for the Origin of Life")
+            expect(reader.locator("#origin-7 figure")).to_have_count(11)
+            expect(reader.locator("figure")).to_have_count(53)
+            expect(reader.locator("table")).to_have_count(42)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
             assert reader.locator("ol[type=a]").first.evaluate("e => getComputedStyle(e).listStyleType") == "lower-alpha"

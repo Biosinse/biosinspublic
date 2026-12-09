@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 43 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 53 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,43);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,43);
- assert.equal((html.match(/<table>/g)||[]).length,38);
+ assert.equal((html.match(/<img /g)||[]).length,53);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,53);
+ assert.equal((html.match(/<table>/g)||[]).length,42);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
  assert.match(html,/<h4>a\. Francesco Redi&#39;s experiment \(1668\)<\/h4>/);
@@ -20,6 +20,11 @@ test('audited chapter renders all eight text sections, an introduction, 43 image
  assert.match(html,/<strong>mutually dependent RNA enzymes<\/strong>/);
  assert.doesNotMatch(html,/<strong>Heredity<\/strong>/);
  assert.match(html,/<strong>biosignature<\/strong>/);
+ assert.match(html,/<h2 id="origin-7-title">1\.7 Possible Environments for the Origin of Life<\/h2>/);
+ assert.match(html,/10,000:1/);
+ assert.match(html,/40 mM/);
+ assert.match(html,/CC BY-SA 4\.0/);
+ assert.match(html,/Figure 5d/);
  assert.match(html,/<strong>Serpentinisation<\/strong>/);
  assert.match(html,/<ol type="a" class="u09a1-teaching-list">/);
  assert.match(html,/<strong>Chemical evolution<\/strong>/);
@@ -40,7 +45,7 @@ test('audited chapter renders all eight text sections, an introduction, 43 image
  assert.match(html,/not establish autonomous replication/);
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
- const owned=unit09ChapterAssets();assert.equal(owned.length,36);
+ const owned=unit09ChapterAssets();assert.equal(owned.length,43);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
   const group=s.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]*?)<\/g>/);
