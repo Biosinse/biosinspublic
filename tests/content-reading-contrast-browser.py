@@ -77,12 +77,16 @@ with sync_playwright() as p:
                 result=el.evaluate(MEASURE)
                 assert result['ratio']>=4.5 and result['opacity']>=.99,(item,mode,width,result)
                 print(item['name'],mode,width,result)
+            # Compare settled styles, not unrelated hover/entry animations.
+            # Educational samples above intentionally run with normal motion.
+            page.emulate_media(reduced_motion='reduce')
             for route in ('/','/exams/','/academics/','/explore/','/privacy/'):
                 page.goto(ORIGIN+route,wait_until='domcontentloaded')
-                snapshot="""()=>Array.from(document.querySelectorAll('body,#main h1,#main h2,#main h3,#main p,#main a,.site-header a,.site-footer p')).slice(0,120).map(e=>{const c=getComputedStyle(e);return [c.color,c.opacity,c.backgroundColor,c.fontWeight]})"""
+                snapshot="""()=>Array.from(document.querySelectorAll('body,#main h1,#main h2,#main h3,#main p,#main a,.site-header a,.site-footer p')).slice(0,120).map(e=>{const c=getComputedStyle(e);return [e.tagName,e.className,e.textContent.trim().slice(0,60),c.color,c.opacity,c.backgroundColor,c.fontWeight]})"""
+                page.evaluate('()=>document.fonts.ready')
                 before=page.evaluate(snapshot)
                 page.locator('link[href="/css/content-reading-contrast.css"]').evaluate('e=>e.disabled=true')
                 after=page.evaluate(snapshot)
-                assert before==after,(route,mode,width,'Non-content style changed')
+                assert before==after,(route,mode,width,'Non-content style changed',[(a,b) for a,b in zip(before,after) if a!=b][:10])
             context.close()
     browser.close()
