@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 18 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter18-transfer']
+    paths: ['.github/workflows/unit09-chapter18-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter18-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter18-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter18
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Sporophytes_of_the_moss_Funaria_hygrometrica_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg' -o "$dest/moss-funaria-documentary.jpg"
+          printf '%s  %s\n' '0462bc3ac38a5a799d03b0015d2d32ade4d99546932d9709f44ae6547d8f045a' "$dest/moss-funaria-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/7/7e/Marchantia_polymorpha_thallus_and_gemmae_cups%2C_Stewarton%2C_Ayrshire.JPG' -o "$dest/liverwort-cups-documentary.jpg"
+          printf '%s  %s\n' 'af021c43e9837faaf9ddaa08d8a9577531817048494d7e80c4d60b864f204485' "$dest/liverwort-cups-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/6/62/Anthoceros_sporophyte.jpg' -o "$dest/hornwort-section-documentary.jpg"
+          printf '%s  %s\n' 'ba98d53af91d3ad2eda512b4c5c5b680f8eb06f7d39e823b0e97535be077acac' "$dest/hornwort-section-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter18')
+          for name,size in [('moss-funaria', (4193, 3744)), ('liverwort-cups', (2919, 3197)), ('hornwort-section', (1200, 886))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB') and not original.getexif().get_ifd(34853)
+                  for w in (640,1100):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter18/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter18-media.json
+          cat unit09-chapter18-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter18-media
+          path: unit09-chapter18-media.json
+          if-no-files-found: error
