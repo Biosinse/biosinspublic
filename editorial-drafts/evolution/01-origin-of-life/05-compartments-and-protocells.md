@@ -1,4 +1,4 @@
-## 1.5 Keeping molecules together: early compartments
+## 1.5 Compartmentalisation and protocells
 
 **Compartmentalisation** limits the dispersal of molecules and concentrates reactants within a restricted space. Possible prebiotic compartments include coacervates, self-assembled polymer particles, lipid vesicles and mineral pores.
 
@@ -6,10 +6,10 @@
 
 **Coacervates** are concentrated aqueous droplets formed by liquid–liquid phase separation.
 
-- A mixture separates into a molecule-rich phase and a dilute aqueous phase.
-- Attraction between oppositely charged molecules can drive droplet formation.
-- Both phases contain water; coacervates are distinct from oil droplets.
-- Salt concentration, pH and molecular composition influence droplet stability.
+a. A mixture separates into a molecule-rich phase and a dilute aqueous phase.
+b. Attraction between oppositely charged molecules can drive droplet formation.
+c. Both phases contain water; coacervates are distinct from oil droplets.
+d. Salt concentration, pH and molecular composition influence droplet stability.
 
 **Oparin's model:** Coacervates demonstrate several properties relevant to primitive organisation:
 
