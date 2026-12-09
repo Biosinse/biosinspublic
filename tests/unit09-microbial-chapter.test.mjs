@@ -53,3 +53,12 @@ test('Microbial 10.1 to 10.3 preserve the morphology evidence and use semantic c
  assert.match(form,/data-microbial-figure="2"[\s\S]+<strong>gas vesicles<\/strong>/);
  assert.match(nutrition,/<caption>Energy, electron and carbon sources[\s\S]+<ol class="u09a1-teaching-list">/);
 });
+
+test('Microbial 10.4 to 10.6 retain ecosystem evidence and process comparisons',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="microbial-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [diversity,archaea,cycles]=[4,5,6].map(part);
+ assert.match(diversity,/<ol class="u09a1-teaching-list">[\s\S]+data-microbial-figure="3"[\s\S]+data-microbial-figure="4"/);
+ assert.match(archaea,/<table>[\s\S]+methanotrophs/);
+ assert.match(cycles,/<table>[\s\S]+data-microbial-figure="5"/);
+ assert.doesNotMatch(diversity+archaea+cycles,/\{\{|\*\*/);
+});
