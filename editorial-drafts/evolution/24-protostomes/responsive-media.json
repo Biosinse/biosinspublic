@@ -1,0 +1,30 @@
+{
+  "marine-annelid": {
+    "width": 900,
+    "height": 583,
+    "small": "https://media.biosins.com/media/v1/ff8684d8b173ebe6c003025c69374338fa953d0b2091ce3beec1a0daeb83e6cd/assets/study/unit09/chapter24/marine-annelid-480.webp",
+    "large": "https://media.biosins.com/media/v1/79f935a409c04eb81883d8c12cb6f3c20e2f5b2dbf83597510a7cbc54e8850a1/assets/study/unit09/chapter24/marine-annelid-850.webp",
+    "original": "https://media.biosins.com/media/v1/6c63e606f01edb2a059490ce577a27e1a8a27bbaa39341ca2f4d921d83988632/assets/study/unit09/chapter24/marine-annelid-documentary.jpg"
+  },
+  "chiton": {
+    "width": 4304,
+    "height": 2852,
+    "small": "https://media.biosins.com/media/v1/ddabb45e774ec2b75574da2dd65a976d51649f59d52f660004e38036ad83174e/assets/study/unit09/chapter24/chiton-480.webp",
+    "large": "https://media.biosins.com/media/v1/8eceb7afdffacef34472469f93d38ada4b2b24427ef15e2a552cbd0eed810f8b/assets/study/unit09/chapter24/chiton-850.webp",
+    "original": "https://media.biosins.com/media/v1/ac16f1bcd1aa50fbc94b589ea6a5dc961d28a5e1052d68b1c1e7ab198c36469c/assets/study/unit09/chapter24/chiton-documentary.jpg"
+  },
+  "centipede": {
+    "width": 2560,
+    "height": 1704,
+    "small": "https://media.biosins.com/media/v1/e3c28d2d383614d7b00d20044b31239c9271272862049cb8ebd615d0ab56d880/assets/study/unit09/chapter24/centipede-480.webp",
+    "large": "https://media.biosins.com/media/v1/23f0305b7ca8b94be43cdcb02431b84d0d4425cb95839a7677c6aab56fd6f223/assets/study/unit09/chapter24/centipede-850.webp",
+    "original": "https://media.biosins.com/media/v1/b32bda9a2028ae9ffb678c4bddf6f194430acc303f3736ed512da47d9ee18f1c/assets/study/unit09/chapter24/centipede-documentary.jpg"
+  },
+  "velvet-worm-single": {
+    "width": 2304,
+    "height": 3028,
+    "small": "https://media.biosins.com/media/v1/9e6be9d6b8c28d53237063252de84e9a686e2010420effb3930d5d5802f7b835/assets/study/unit09/chapter24/velvet-worm-single-480.webp",
+    "large": "https://media.biosins.com/media/v1/90859974f0aace416ee54e674afbbeeb50cf95efc4d931d5fc1c332976be41d9/assets/study/unit09/chapter24/velvet-worm-single-850.webp",
+    "original": "https://media.biosins.com/media/v1/c8783111bfaf81044747bc69eae8e9fc1375e57ebae39cef4ee5ca5457ae37e9/assets/study/unit09/chapter24/velvet-worm-single-documentary.jpg"
+  }
+}
