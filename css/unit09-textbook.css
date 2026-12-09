@@ -3,6 +3,7 @@
 .u09-textbook .u09a1-teaching-list{padding-inline-start:1.6rem;margin:.4rem 0 1.25rem;line-height:1.7}
 .u09-textbook ul.u09a1-teaching-list{list-style:disc outside}
 .u09-textbook ol.u09a1-teaching-list{list-style:decimal outside}
+.u09-textbook ol.u09a1-teaching-list[type="a"]{list-style:lower-alpha outside}
 .u09-textbook .u09a1-teaching-list li{margin:.55rem 0;padding-inline-start:.25rem}
 .u09-textbook .u09a1-teaching-list li::marker{font-weight:600}
 .u09-introduction{margin-bottom:2rem}
