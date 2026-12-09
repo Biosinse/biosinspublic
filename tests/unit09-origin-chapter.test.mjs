@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 35 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 43 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,35);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,35);
- assert.equal((html.match(/<table>/g)||[]).length,33);
+ assert.equal((html.match(/<img /g)||[]).length,43);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,43);
+ assert.equal((html.match(/<table>/g)||[]).length,38);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
  assert.match(html,/<h4>a\. Francesco Redi&#39;s experiment \(1668\)<\/h4>/);
@@ -34,9 +34,13 @@ test('audited chapter renders all eight text sections, an introduction, 35 image
  assert.match(html,/original practice questions, not previous-year questions/);
  assert.match(html,/<h2 id="origin-5-title">1\.5 Coacervates, Microspheres and Protocells<\/h2>/);
  assert.match(html,/<strong>Liquid–liquid phase separation \(LLPS\)<\/strong>/);
+ assert.match(html,/<h2 id="origin-6-title">1\.6 Origin of Heredity and the RNA World Hypothesis<\/h2>/);
+ assert.match(html,/<strong>Answer: Option 3 — A and B\.<\/strong>/);
+ assert.match(html,/<strong>Answer: Option 3 — A, C and D\.<\/strong>/);
+ assert.match(html,/not establish autonomous replication/);
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
- const owned=unit09ChapterAssets();assert.equal(owned.length,28);
+ const owned=unit09ChapterAssets();assert.equal(owned.length,36);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
   const group=s.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]*?)<\/g>/);

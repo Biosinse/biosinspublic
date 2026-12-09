@@ -65,8 +65,9 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-3 h2")).to_have_text("1.3 Chemical Evolution and the Miller–Urey Experiment")
             expect(reader.locator("#origin-4 h2")).to_have_text("1.4 Formation of Biological Building Blocks and Polymers")
             expect(reader.locator("#origin-5 h2")).to_have_text("1.5 Coacervates, Microspheres and Protocells")
-            expect(reader.locator("figure")).to_have_count(35)
-            expect(reader.locator("table")).to_have_count(33)
+            expect(reader.locator("#origin-6 h2")).to_have_text("1.6 Origin of Heredity and the RNA World Hypothesis")
+            expect(reader.locator("figure")).to_have_count(43)
+            expect(reader.locator("table")).to_have_count(38)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
             assert reader.locator("ol[type=a]").first.evaluate("e => getComputedStyle(e).listStyleType") == "lower-alpha"

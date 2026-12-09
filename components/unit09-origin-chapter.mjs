@@ -19,7 +19,8 @@ const originals=[
  'early-earth-water-sequence.svg','classical-atmosphere-gases.svg','early-earth-uv-shielding.svg','prebiotic-molecule-concentration.svg',
  'miller-chromatography-comparison.svg','alanine-alpha-beta.svg',
  'monomers-to-polymers.svg', 'adenine-purine-structure.svg', 'base-nucleoside-nucleotide.svg', 'peptide-bond-condensation.svg', 'fox-proteinoid-sequence.svg', 'wet-dry-polymerisation.svg', 'mineral-assisted-oligomers.svg',
- 'compartment-concentration.svg', 'coacervate-phase-separation.svg', 'fatty-acid-amphiphile.svg', 'amphiphile-assemblies.svg', 'vesicle-growth-division.svg', 'clay-rna-encapsulation.svg', 'protocell-functional-model.svg'
+ 'compartment-concentration.svg', 'coacervate-phase-separation.svg', 'fatty-acid-amphiphile.svg', 'amphiphile-assemblies.svg', 'vesicle-growth-division.svg', 'clay-rna-encapsulation.svg', 'protocell-functional-model.svg',
+ 'rna-template-pairing.svg', 'group-i-ii-splicing.svg', 'rnase-p-processing.svg', 'ribosomal-peptide-transfer.svg', 'rna-template-copying-cycle.svg', 'rna-cross-replication.svg', 'rna-catalysed-selection.svg', 'rna-dna-sugar-comparison.svg'
 ];
 const media=[
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
