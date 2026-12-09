@@ -67,22 +67,26 @@ function timeTable(){
  return '<div class="u09a1-table"><table><caption>Reference intervals for the five major extinction crises</caption><thead><tr><th scope="col">Interval</th><th scope="col">Reference age</th><th scope="col">Geological context</th></tr></thead><tbody>'
   +timeRows.map(([name,age,context])=>'<tr><th scope="row">'+escape(name)+'</th><td>'+escape(age)+'</td><td>'+escape(context)+'</td></tr>').join('')+'</tbody></table></div>';
 }
-const place=new Map([[4,[3,3]],[6,[3,4]]]);
 export function unit09ExtinctionChapter(study,nextChapter){
  let figs=0;
  const parts=Array.from({length:6},(_,i)=>{
    const n=i+1,id='extinction-'+n;
    const raw=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim(),[,number,title,body]=raw.match(/^# (5\.\d+) (.+)\n([\s\S]+)$/)||[];
    if(number!=='5.'+n)throw Error('Out-of-order extinction section');
-   let para=0,placed=false,tablePlaced=false;
+   const media=new Set();
+   let tablePlaced=false;
    const content=body.trim().split(/\n\s*\n/).map(s=>{
       if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
-      if(n<=3){
+      if(['{{figure}}','{{boundary-photo}}','{{relief-photo}}'].includes(s)){
+       if(media.has(s))throw Error('Duplicate extinction figure marker');
+       media.add(s);
        if(s==='{{figure}}'){
-        if(placed)throw Error('Duplicate extinction figure marker');
-        placed=true;
-        return draw(n-1,++figs);
+        if(n===5)throw Error('Unexpected extinction illustration marker');
+        return draw(n<=4?n-1:4,++figs);
        }
+       if(n!==5)throw Error('Unexpected extinction photograph marker');
+       return photo(s==='{{boundary-photo}}'?0:1,++figs);
+      }
        if(s==='{{reference-table}}'){
         if(n!==2||tablePlaced)throw Error('Unexpected extinction reference table marker');
         tablePlaced=true;
@@ -98,18 +102,9 @@ export function unit09ExtinctionChapter(study,nextChapter){
         const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed extinction list');
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
-       return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
-      }
-      para++;let extra='';
-      const placement=place.get(n);
-      if(placement?.[0]===para){
-        extra+=draw(placement[1],++figs);
-      }
-      if(n===5&&para===2)extra+=photo(0,++figs);
-      if(n===5&&para===3)extra+=photo(1,++figs);
-      return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
+      return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
    }).join('\n');
-   if(n<=3&&!placed||n===2&&!tablePlaced)throw Error('Missing extinction media or table');
+   if(media.size!==(n===5?2:1)||n===2&&!tablePlaced)throw Error('Missing extinction media or table');
    return {id,number,title,content};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-extinction="1"><nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
