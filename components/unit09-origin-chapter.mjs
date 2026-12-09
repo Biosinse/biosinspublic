@@ -25,6 +25,8 @@ const originals=[
  "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
+ ['91bbe60a0565986243e623afe5f2992b14e2a5ab14c99f059c7b0c4b26a12e97','chapter01/nakashima-coacervate-growth-fig3.jpg'],
+ ['f52429573e2a97cda06720b6dc2f2d7f679d00ed565a3727b6979209b8923522','chapter01/wacey-dresser-pseudofossils-fig5.jpg'],
  ['75bbb9a34dfe42e718b605048936f49ecbadd108738fb04e34c3a40a32ceb1e2','chapter01/nasa-ames-chemical-evolution.jpg'],
  ['10e3a89d05b584428ef885e8385d3d799f1c78133b9a852d5652c43f1c92e779','chapter01/hud-nucleotide-formation-fig1.jpg'],
  ['7f3aff673cf35c3a904c3a7af4950287246f0e5b560c4de8404d67235ad6e722','chapter01/hammerhead-5eaq.png'],
