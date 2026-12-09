@@ -1,13 +1,13 @@
-name: Transfer BioSinema first film soundtrack
+name: Transfer BioSinema evolution soundtrack
 on:
   push:
-    branches: [biosinema-media-transfer-20261209]
-    paths: ['.github/workflows/biosinema-transfer.yml', 'transfer/within-us.mp3']
+    branches: [biosinema-evolution-media-transfer]
+    paths: ['.github/workflows/biosinema-transfer.yml', 'transfer/audio-*.part']
 permissions:
   contents: read
 jobs:
   transfer:
-    if: github.ref == 'refs/heads/biosinema-media-transfer-20261209'
+    if: github.ref == 'refs/heads/biosinema-evolution-media-transfer'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -29,9 +29,10 @@ jobs:
           endpoint="${endpoint%/biosins-media}"
           [[ "$endpoint" =~ ^https://[a-f0-9]{32}\.r2\.cloudflarestorage\.com$ ]]
           echo "::add-mask::$endpoint"
-          hash=2ebd426b74dd62209ae901ae27b712139bf255c59e62937ac8e976e795251922
-          file=transfer/within-us.mp3
-          key="biosinema/within-us/$hash.mp3"
+          hash=5f1607ff336870b9f4835bf74426f617d651597b12941ee2844be453433c6c7c
+          file=/tmp/introduction-to-evolution.mp3
+          cat transfer/audio-*.part > "$file"
+          key="biosinema/introduction-to-evolution/$hash.mp3"
           echo "$hash  $file" | sha256sum -c -
           aws --endpoint-url "$endpoint" s3api put-object --bucket biosins-media --key "$key" --body "$file" --content-type audio/mpeg --cache-control 'public, max-age=31536000, immutable' >/dev/null
           curl --fail --silent --show-error --retry 4 --retry-all-errors "https://media.biosins.com/$key" -o /tmp/verified.mp3
