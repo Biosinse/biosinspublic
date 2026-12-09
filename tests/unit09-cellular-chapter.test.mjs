@@ -35,3 +35,12 @@ test('both study chapters are indexed and link to each other on their stable rou
  assert.equal(a2.indexable,true); assert.notEqual(a2.libraryHidden,true);
  assert.equal(p.filter(x=>x.path===route+'a2/').length,1);
 });
+
+test('reconstructed sections render semantic emphasis, classification and ordered mechanisms',()=>{
+ assert.match(html,/<strong>Autotroph<\/strong>/);
+ assert.match(html,/<strong>Photosynthesis<\/strong>/);
+ assert.equal((html.match(/<table>/g)||[]).length,12);
+ assert.equal((html.match(/<ol type="a" class="u09a1-teaching-list">/g)||[]).length,5);
+ assert.equal((html.match(/<ol class="u09a1-teaching-list">/g)||[]).length,5);
+ assert.doesNotMatch(html,/\{\{figure-|\*\*/);
+});
