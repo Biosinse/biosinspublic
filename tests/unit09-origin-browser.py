@@ -73,10 +73,12 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-1 figure")).to_have_count(5)
             for name in ("redi-realistic.png","needham-spallanzani-realistic.png","pasteur-realistic.png"):
                 expect(reader.locator(f'#origin-1 img[src$="{name}"]')).to_have_count(1)
-            expect(reader.locator("#origin-2 figure")).to_have_count(6)
+            expect(reader.locator("#origin-2 figure")).to_have_count(10)
             for name in ("early-earth-realistic.png","classical-atmosphere-realistic.png"):
                 expect(reader.locator(f'#origin-2 img[src$="{name}"]')).to_have_count(1)
-            expect(reader.locator("figure")).to_have_count(63)
+            for url in ["https://media.biosins.com/media/v1/e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6/assets/study/unit09/chapter01/jack-hills-zircon-bse.jpg","https://media.biosins.com/media/v1/6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02/assets/study/unit09/chapter01/noaa-ozone-uv-q2-1.jpg","https://media.biosins.com/media/v1/8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e/assets/study/unit09/chapter01/usgs-firehole-spring.jpg","https://media.biosins.com/media/v1/de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1/assets/study/unit09/chapter01/montmorillonite-ibrzulya.jpg"]:
+                expect(reader.locator(f'#origin-2 img[src="{url}"]')).to_have_count(1)
+            expect(reader.locator("figure")).to_have_count(67)
             expect(reader.locator("table")).to_have_count(50)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3

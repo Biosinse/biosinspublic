@@ -25,6 +25,10 @@ const originals=[
  "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
+ ['e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6','chapter01/jack-hills-zircon-bse.jpg'],
+ ['6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02','chapter01/noaa-ozone-uv-q2-1.jpg'],
+ ['8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e','chapter01/usgs-firehole-spring.jpg'],
+ ['de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1','chapter01/montmorillonite-ibrzulya.jpg'],
  ['46b92c8fdea19f65827828406577a517c55ef6e480a4200b3df19a77b7a56262','chapter01/early-earth-realistic.png'],
  ['555579d73a2dc160022b34918000c7c004d728ca7b49eb04795159c1c8558d0d','chapter01/classical-atmosphere-realistic.png'],
  ['16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a','chapter01/redi-realistic.png'],

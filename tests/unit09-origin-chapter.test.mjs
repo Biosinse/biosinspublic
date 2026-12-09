@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 63 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 67 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,63);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,63);
+ assert.equal((html.match(/<img /g)||[]).length,67);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,67);
  assert.equal((html.match(/<table>/g)||[]).length,50);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
@@ -52,6 +52,7 @@ test('audited chapter renders all eight text sections, an introduction, 63 image
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
  for (const name of ['redi-realistic.png','needham-spallanzani-realistic.png','pasteur-realistic.png','early-earth-realistic.png','classical-atmosphere-realistic.png']) assert.ok(html.includes(name),name);
+ for (const url of ["https://media.biosins.com/media/v1/e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6/assets/study/unit09/chapter01/jack-hills-zircon-bse.jpg","https://media.biosins.com/media/v1/6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02/assets/study/unit09/chapter01/noaa-ozone-uv-q2-1.jpg","https://media.biosins.com/media/v1/8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e/assets/study/unit09/chapter01/usgs-firehole-spring.jpg","https://media.biosins.com/media/v1/de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1/assets/study/unit09/chapter01/montmorillonite-ibrzulya.jpg"]) assert.ok(html.includes(url),url);
  const owned=unit09ChapterAssets();assert.equal(owned.length,47);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
