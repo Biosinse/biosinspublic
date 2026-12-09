@@ -12,7 +12,7 @@ ORIGIN = LIVE or "https://origin-study-fixture.test"
 
 def serve(route):
     u = urlsplit(route.request.url)
-    if u.netloc == "media.biosins.com" or route.request.url in ["https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ","https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg","https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg","https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg"]:
+    if u.netloc == "media.biosins.com" or route.request.url in ["https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg","https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/images/rgb/Q2-1rgb.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Firehole_Spring_landscape_20240905.jpg","https://upload.wikimedia.org/wikipedia/commons/6/69/Montmorillonite1.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ","https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg","https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg","https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg"]:
         return route.continue_()
     if u.netloc != urlsplit(ORIGIN).netloc:
         return route.abort()
@@ -73,10 +73,12 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-1 figure")).to_have_count(5)
             for name in ("redi-realistic.png","needham-spallanzani-realistic.png","pasteur-realistic.png"):
                 expect(reader.locator(f'#origin-1 img[src$="{name}"]')).to_have_count(1)
-            expect(reader.locator("#origin-2 figure")).to_have_count(6)
+            expect(reader.locator("#origin-2 figure")).to_have_count(10)
             for name in ("early-earth-realistic.png","classical-atmosphere-realistic.png"):
                 expect(reader.locator(f'#origin-2 img[src$="{name}"]')).to_have_count(1)
-            expect(reader.locator("figure")).to_have_count(63)
+            for url in ["https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg","https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/images/rgb/Q2-1rgb.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Firehole_Spring_landscape_20240905.jpg","https://upload.wikimedia.org/wikipedia/commons/6/69/Montmorillonite1.jpg"]:
+                expect(reader.locator(f'#origin-2 img[src="{url}"]')).to_have_count(1)
+            expect(reader.locator("figure")).to_have_count(67)
             expect(reader.locator("table")).to_have_count(50)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
