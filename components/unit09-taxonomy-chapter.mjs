@@ -19,7 +19,7 @@ const documentary=[
  'Radiographs of (a) leafy seadragon, (b) common seadragon and (c) the named ruby seadragon holotype. Bars are 1 cm. Look at the shaped trunk rings and directions of the enlarged dorsal projections. [Stiller, Wilson and Rouse, figure 3](https://doi.org/10.1098/rsos.140458); radiographs by Phil Hastings, Scripps Institution of Oceanography. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).'],
 ];
 const matrix=[[1,1,1,0,0,1],[1,1,1,0,0,0],[0,0,0,1,1,1],[0,0,0,1,1,0]];
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -53,19 +53,39 @@ export function unit09TaxonomyChapter(study,next){
   const n=i+1,id='taxonomy-'+n;
   const [,num,title,body]=readFileSync(new URL('0'+n+'.md',source),'utf8').trim().match(/^# (9\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(num!=='9.'+n)throw Error('Invalid Taxonomy sequence');
-  let p=0;
+  let p=0; const placed=new Set();
   const content=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
    if(s==='{{character-matrix}}')return characterTable();
+   if(n<=4){
+    if(['{{rank-figure}}','{{type-specimen}}','{{key-figure}}','{{seadragons}}'].includes(s)){
+     if(placed.has(s))throw Error('Duplicate taxonomy figure marker');
+     placed.add(s);
+     if(n===1&&s==='{{rank-figure}}')return vector(0,++f);
+     if(n===3&&s==='{{type-specimen}}')return photo(0,++f);
+     if(n===4&&s==='{{key-figure}}')return vector(1,++f);
+     if(n===4&&s==='{{seadragons}}')return photo(1,++f);
+     throw Error('Unexpected taxonomy figure marker');
+    }
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed Taxonomy table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed Taxonomy list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
+
+    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
+   }
    p++; let extra='';
-   if(n===1&&p===4)extra=vector(0,++f);
-   if(n===3&&p===4)extra=photo(0,++f);
-   if(n===4&&p===4)extra=vector(1,++f);
-   if(n===4&&p===6)extra=photo(1,++f);
    if(n===5&&p===6)extra=vector(2,++f);
    if(n===6&&p===3)extra=vector(3,++f);
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
   }).join('\n');
+  if(n<=4&&placed.size!==[1,0,1,2][i])throw Error('Missing taxonomy figure marker');
   return {id,num,title,content};
  });
  if(f!==6)throw Error('A Taxonomy figure placement was omitted');

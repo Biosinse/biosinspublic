@@ -42,3 +42,17 @@ test('official B reader has its own stable indexable route and reciprocal chapte
  assert.ok(hub.content.includes(study+'b1/'));assert.ok(prev.content.includes(study+'b1/'));
  assert.ok(cur.content.includes(study+'a8/'));assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
 });
+
+test('Taxonomy 9.1 to 9.4 preserve comparative evidence and the original visual ordering',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="taxonomy-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [ranks,species,types,key]=[1,2,3,4].map(part);
+ for(const s of [ranks,species,types,key]){
+  assert.match(s,/<strong>/);
+  assert.match(s,/<table>/);
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(ranks,/<ol type="a" class="u09a1-teaching-list">[\s\S]+data-taxonomy-figure="1"/);
+ assert.match(species,/href="\/exams\/csir-net\/life-sciences\/unit-09\/study\/a4\//);
+ assert.match(types,/P00084074[\s\S]+data-taxonomy-figure="2"/);
+ assert.match(key,/<ol class="u09a1-teaching-list">[\s\S]+data-taxonomy-figure="3"[\s\S]+data-taxonomy-figure="4"/);
+});
