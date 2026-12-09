@@ -1,0 +1,67 @@
+name: Verify Unit 09 Chapter 12 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter12-transfer']
+    paths: ['.github/workflows/unit09-chapter12-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter12-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter12-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter12
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/9/97/Eubacteria_%28263_09%29_Yoghurt_bacteria.jpg' -o "$dest/yogurt-reischig-documentary.jpg"
+          printf '%s  %s\n' '27b8c724c4abcd5f1768e3b21e972f7d1ba11646cf289538446aab87d6d64b75' "$dest/yogurt-reischig-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/e/e9/Nodulaci%C3%B3n_en_Soja.JPG' -o "$dest/soy-nodules-documentary.jpg"
+          printf '%s  %s\n' '2553d8be2c43fe7ab45f0bdd09a4a04dae2bf9a2abaa70616c862c762ed1f6f4' "$dest/soy-nodules-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter12')
+          for name,size in [('yogurt-reischig',(3749,2399)),('soy-nodules',(3072,2304))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode=='RGB' and not original.getexif().get_ifd(34853)
+                  for w in (640,1100):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter12/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter12-media.json
+          cat unit09-chapter12-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter12-media
+          path: unit09-chapter12-media.json
+          if-no-files-found: error
+
