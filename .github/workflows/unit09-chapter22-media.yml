@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 22 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter22-transfer']
+    paths: ['.github/workflows/unit09-chapter22-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter22-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter22-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter22
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/4/46/Ranunculus_root.jpg' -o "$dest/ranunculus-root-documentary.jpg"
+          printf '%s  %s\n' 'dbdffca300e44a3cffc122ef323ce9e18d84b5791253c17830a1bcb95396f985' "$dest/ranunculus-root-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/9/92/Woody_Dicot_Stem_Primary_Phloem_and_Xylem_in_One_Year_Tilia_%2835120342926%29.jpg' -o "$dest/tilia-stem-documentary.jpg"
+          printf '%s  %s\n' 'aea499526571b72392803156dec46286cc939a1ce097d8b320f300a63da26e02' "$dest/tilia-stem-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/f/f8/Angiosperm_Morphology_The_Mesophytic_Dicotyledonous_Leaf_of_Ligustrum_%2836198193464%29.jpg' -o "$dest/ligustrum-leaf-wide-documentary.jpg"
+          printf '%s  %s\n' 'be03d855eaff3be28e40ce552085a53c751387f61e2c6eb7be965d8460215985' "$dest/ligustrum-leaf-wide-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter22')
+          for name,size in [('ranunculus-root', (1319, 1178)), ('tilia-stem', (3264, 1840)), ('ligustrum-leaf-wide', (3264, 1840))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB') and not original.getexif().get_ifd(34853)
+                  for w in (640,1100):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter22/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter22-media.json
+          cat unit09-chapter22-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter22-media
+          path: unit09-chapter22-media.json
+          if-no-files-found: error
