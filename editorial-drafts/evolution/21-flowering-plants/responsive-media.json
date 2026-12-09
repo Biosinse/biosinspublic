@@ -1,0 +1,23 @@
+{
+  "lily-flower": {
+    "width": 1024,
+    "height": 677,
+    "small": "https://media.biosins.com/media/v1/afdf6b5337c8c02622e868b067671ebd2bd4b57776400207192219003f35f1f9/assets/study/unit09/chapter21/lily-flower-480.webp",
+    "large": "https://media.biosins.com/media/v1/21fe0ae17b161101d509d493104ed0a0751ecac4b1b7e3e1d0a3c493af940314/assets/study/unit09/chapter21/lily-flower-900.webp",
+    "original": "https://media.biosins.com/media/v1/bd2e5d218129751e8f40fd3d266a3c11614cd8b0072d336534f88bef70ee8792/assets/study/unit09/chapter21/lily-flower-documentary.jpg"
+  },
+  "lily-anther": {
+    "width": 1024,
+    "height": 768,
+    "small": "https://media.biosins.com/media/v1/8f0312b3d64f66257db8b6cd437d295a39ec2b9c6a5a1988c10c8216bd346f3e/assets/study/unit09/chapter21/lily-anther-480.webp",
+    "large": "https://media.biosins.com/media/v1/5ff4f9e2e354175c45642150e5e0df72d12d780cc8a42a19be60ad7b0598daec/assets/study/unit09/chapter21/lily-anther-900.webp",
+    "original": "https://media.biosins.com/media/v1/fd93a6c0ad79fe7f5603e5078ca402f1ceab0e4c0f81c2647bd68684d6503ea3/assets/study/unit09/chapter21/lily-anther-documentary.jpg"
+  },
+  "strawberry-achene": {
+    "width": 5354,
+    "height": 3570,
+    "small": "https://media.biosins.com/media/v1/1f606887eccf8a61ab56381e2e9471739b358df40d9e0b38afbd3dbbd8b5b9a0/assets/study/unit09/chapter21/strawberry-achene-480.webp",
+    "large": "https://media.biosins.com/media/v1/ad4013217a9234fd603c08f467fbb278ec02140d195f49992c98d2fb59ec77d4/assets/study/unit09/chapter21/strawberry-achene-900.webp",
+    "original": "https://media.biosins.com/media/v1/10bb8d64d934fb2f8d96f66b71a3ba4b0be988f12dd3b3f8ed593c6e8d5620a6/assets/study/unit09/chapter21/strawberry-achene-documentary.jpg"
+  }
+}

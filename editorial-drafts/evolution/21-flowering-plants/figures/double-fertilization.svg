@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="554" viewBox="0 0 990 554" role="img" aria-labelledby="title desc">
+<title id="title">Double fertilization in a flowering plant</title>
+<desc id="desc">A pollen tube delivers two sperm cells through the micropyle into an embryo sac. One sperm fuses with the egg to form a diploid zygote; the other fuses with the central cell, usually forming a triploid primary endosperm nucleus. A common pattern is shown, not to scale.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#70325f"/></marker>
+  <linearGradient id="ovule" x2="1" y2="1"><stop stop-color="#fee8ca" stop-opacity=".75"/><stop offset="1" stop-color="#eec693" stop-opacity=".75"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="988" height="552" rx="27" fill="#fcfaf4" stroke="#d2cdc0" stroke-width="2"/>
+<g font-family="system-ui, sans-serif" font-size="17" fill="#1e3731">
+  <g aria-hidden="true" opacity=".10" font-size="16"><text x="34" y="134" transform="rotate(-15 34 134)">BioSins.com</text><text x="195" y="116" transform="rotate(-15 195 116)">BioSins.com</text><text x="381" y="121" transform="rotate(-15 381 121)">BioSins.com</text><text x="567" y="120" transform="rotate(-15 567 120)">BioSins.com</text><text x="764" y="118" transform="rotate(-15 764 118)">BioSins.com</text><text x="74" y="244" transform="rotate(-15 74 244)">BioSins.com</text><text x="251" y="236" transform="rotate(-15 251 236)">BioSins.com</text><text x="427" y="228" transform="rotate(-15 427 228)">BioSins.com</text><text x="622" y="249" transform="rotate(-15 622 249)">BioSins.com</text><text x="808" y="248" transform="rotate(-15 808 248)">BioSins.com</text><text x="35" y="385" transform="rotate(-15 35 385)">BioSins.com</text><text x="215" y="370" transform="rotate(-15 215 370)">BioSins.com</text><text x="388" y="394" transform="rotate(-15 388 394)">BioSins.com</text><text x="585" y="380" transform="rotate(-15 585 380)">BioSins.com</text><text x="774" y="380" transform="rotate(-15 774 380)">BioSins.com</text><text x="61" y="503" transform="rotate(-15 61 503)">BioSins.com</text><text x="260" y="509" transform="rotate(-15 260 509)">BioSins.com</text><text x="444" y="515" transform="rotate(-15 444 515)">BioSins.com</text><text x="648" y="513" transform="rotate(-15 648 513)">BioSins.com</text><text x="830" y="514" transform="rotate(-15 830 514)">BioSins.com</text></g>
+  <text x="38" y="49" font-size="30" font-weight="700">Double fertilization in a flowering plant</text>
+  <text x="38" y="79" font-size="16">An enlarged ovule in section · schematic, not to scale</text>
+  <path d="M234 343 C153 289 180 179 262 134 C330 96 437 128 478 185 C538 269 479 369 390 401 C324 424 265 396 240 368 L207 361Z" fill="url(#ovule)" stroke="#a46a38" stroke-width="3"/>
+  <path d="M245 332 C193 286 211 202 276 165 C338 131 416 152 453 203 C496 264 451 339 393 365 C333 396 283 372 250 349" fill="#f4d3ac" fill-opacity=".65" stroke="#ba8b60" stroke-width="2"/>
+  <path d="M254 310 C220 263 252 209 297 189 C356 163 420 199 432 247 C445 301 399 348 349 351 C304 355 271 334 254 310Z" fill="#dbede3" fill-opacity=".93" stroke="#4a7868" stroke-width="3"/>
+  <path d="M266 291 C257 269 267 259 282 270 C294 279 294 294 284 303 C277 308 268 303 266 291Z" fill="#f5ddf0" stroke="#8f5791" stroke-width="2"/>
+  <path d="M261 305 C258 295 266 293 272 300 C280 309 278 320 268 320 C263 319 260 313 261 305ZM279 268 C277 254 285 247 294 255 C303 263 302 274 294 278 C288 282 282 277 279 268Z" fill="#ede0f3" opacity=".9"/>
+  <circle cx="281" cy="286" r="5" fill="#813f80"/>
+  <circle cx="346" cy="255" r="12" fill="#bddece" stroke="#426d60" stroke-width="2"/>
+  <circle cx="359" cy="269" r="12" fill="#bddece" stroke="#426d60" stroke-width="2"/>
+  <path d="M71 416 C112 416 133 378 194 363 C211 358 226 348 249 324 L254 329 C230 356 213 366 194 372 C140 387 119 426 70 425Z" fill="#d8a6cd" stroke="#916083" stroke-width="2"/>
+  <path d="M247 326 Q270 321 278 294M250 327 Q304 324 338 275" fill="none" stroke="#70325f" stroke-width="2.8" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+  <g fill="none" stroke="#546c61" stroke-width="1.5">
+   <path d="M121 152H205L261 138"/><path d="M164 216H198L273 202"/>
+   <path d="M155 320H190L219 345"/><path d="M159 466L137 427L110 418"/>
+   <path d="M287 442H307L282 304"/><path d="M423 447V417L362 272"/>
+  </g>
+  <g font-size="16"><text x="61" y="157">Ovule</text><text x="58" y="221">Embryo sac</text><text x="66" y="325">Micropyle</text><text x="59" y="471">Pollen tube</text><text x="247" y="448">Egg</text><text x="347" y="467">Polar nuclei in</text><text x="347" y="488">the central cell</text></g>
+  <g>
+    <rect x="535" y="133" width="412" height="119" rx="16" fill="#f5e9f2" fill-opacity=".83" stroke="#b183a6"/>
+    <text x="557" y="166" font-weight="700">Fusion with the egg</text>
+    <text x="557" y="197">Sperm (n) + egg (n) → zygote (2n)</text>
+    <text x="557" y="226">The zygote can develop into the embryo.</text>
+    <rect x="535" y="274" width="412" height="149" rx="16" fill="#e3efe8" fill-opacity=".86" stroke="#86ac98"/>
+    <text x="557" y="306" font-weight="700">Fusion in the central cell</text>
+    <text x="557" y="337">Sperm (n) + two maternal nuclei (n + n)</text>
+    <text x="557" y="366">→ primary endosperm nucleus (usually 3n)</text>
+    <text x="557" y="395">Endosperm supports embryo development.</text>
+  </g>
+  <text x="550" y="470" font-size="16">Dashed arrows: destinations of the two sperm cells.</text>
+  <text x="550" y="495" font-size="16">The polar nuclei may fuse before the sperm arrives.</text>
+</g>
+</svg>
