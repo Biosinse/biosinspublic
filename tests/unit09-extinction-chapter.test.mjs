@@ -34,3 +34,17 @@ test('Extinction uses one indexable Study route and reciprocal Speciation naviga
  assert.ok(prev.content.includes(study+'a5/')&&cur.content.includes(study+'a4/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
 });
+
+test('Extinction 5.1 to 5.3 render semantic textbook structures beside their own illustrations',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="extinction-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [sampling,early,permian]=[1,2,3].map(part);
+ for(const [i,s] of [sampling,early,permian].entries()){
+  assert.match(s,/<table>/);
+  assert.match(s,/<ol class="u09a1-teaching-list">/);
+  assert.match(s,new RegExp('data-extinction-figure="'+(i+1)+'"'));
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(sampling,/<strong>Signor–Lipps effect<\/strong>/);
+ assert.match(early,/<caption>Reference intervals for the five major extinction crises<\/caption>/);
+ assert.match(permian,/<strong>sill<\/strong>/);
+});

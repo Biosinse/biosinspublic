@@ -46,3 +46,19 @@ test('speciation sections 4.1 through 4.4 use native textbook structures',()=>{
  }
  for(const url of ['https://pubmed.ncbi.nlm.nih.gov/2046543/','https://pubmed.ncbi.nlm.nih.gov/17124320/','https://zenodo.org/records/1428440','https://www.nature.com/articles/336061a0','https://pnas.org/doi/full/10.1073/pnas.1730757100'])assert.ok(html.includes(url),url);
 });
+
+test('hybrid zones and polyploidy have semantic comparisons, steps and stable figure placement',()=>{
+ const doc=unit09SpeciationChapter(study);
+ const part=n=>doc.match(new RegExp('<section[^>]+id="speciation-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const contact=part(5), poly=part(6);
+ assert.match(contact,/<strong>Secondary contact<\/strong>/);
+ assert.match(contact,/<strong>Reinforcement<\/strong>/);
+ assert.equal((contact.match(/<table>/g)||[]).length,2);
+ assert.match(contact,/<\/table><\/div>\s*<figure[^>]*data-speciation-figure="4"/);
+ assert.match(contact,/aria-label="Compare crow plumage"[\s\S]+carrion-crow\.jpg[\s\S]+hooded-crow\.jpg/);
+ assert.match(contact,/<ol class="u09a1-teaching-list">/);
+ assert.match(poly,/<strong>Polyploidy<\/strong>/);
+ assert.equal((poly.match(/<ol class="u09a1-teaching-list">/g)||[]).length,2);
+ assert.match(poly,/<\/ol>\s*<figure[^>]*data-speciation-figure="7"/);
+ assert.doesNotMatch(contact+poly,/\{\{|\*\*/);
+});
