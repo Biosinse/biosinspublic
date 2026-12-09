@@ -29,3 +29,18 @@ test('the stable Unit 09 Study hub and Chapter 2 reach the indexable Chapter 3',
  assert.ok(page.content.includes(route+'a2/'));assert.equal(page.indexable,true);
  assert.notEqual(page.libraryHidden,true);assert.equal(p.filter(x=>x.path===route+'a3/').length,1);
 });
+
+test('reconstructed mechanisms sections 3.1 through 3.5 render native textbook structures and preserve references',()=>{
+ for(let n=1;n<=5;n++){
+   const section=html.match(new RegExp('<section [^>]*id="mechanisms-'+n+'"[\\s\\S]*?</section>'))?.[0];
+   assert.ok(section,'missing section '+n);
+   assert.match(section,/<strong>[^<]+<\/strong>/);
+   assert.match(section,/<(?:ol|ul)[^>]*class="u09a1-teaching-list"/);
+   assert.match(section,/<table>/);
+   assert.equal((section.match(/<figure /g)||[]).length,1);
+   assert.doesNotMatch(section,/\{\{(?:figure|counts)\}\}|\*\*/);
+ }
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/17779291/','https://pubmed.ncbi.nlm.nih.gov/28563214/','https://pubmed.ncbi.nlm.nih.gov/11976447/','https://academic.oup.com/evolut/article-abstract/10/4/367/6868606','https://pubmed.ncbi.nlm.nih.gov/18648389/'])assert.ok(html.includes(url),url);
+ assert.match(html,/<strong>Genetic drift<\/strong>/);
+ assert.match(html,/<ol type="a" class="u09a1-teaching-list">/);
+});
