@@ -23,6 +23,11 @@ Possible early compartments include coacervates, proteinoid microspheres, lipid 
 
 <a href="https://www.nature.com/articles/s41467-021-24111-x">Experimental microscopy: active coacervate growth</a>, Nature Communications (2021). Article licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Follow the source for the original microscopy panels and full author attribution.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/91bbe60a0565986243e623afe5f2992b14e2a5ab14c99f059c7b0c4b26a12e97/assets/study/unit09/chapter01/nakashima-coacervate-growth-fig3.jpg"><img src="https://media.biosins.com/media/v1/91bbe60a0565986243e623afe5f2992b14e2a5ab14c99f059c7b0c4b26a12e97/assets/study/unit09/chapter01/nakashima-coacervate-growth-fig3.jpg" width="797" height="301" loading="lazy" alt="Confocal microscopy and measured radius profiles comparing passive and active coacervate droplets; scale bars 10 micrometres." /></a>
+<figcaption>Nakashima and colleagues (2021), Active coacervate droplets are protocells that grow and resist Ostwald ripening, Nature Communications 12:3819, Figure 3. <a href="https://www.nature.com/articles/s41467-021-24111-x/figures/3">Original figure</a>; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unmodified. Laboratory model with enzyme-driven chemistry, not a demonstration of ancient living cells.</figcaption>
+</figure>
+
 #### a. Mechanism of coacervate formation
 
 **Liquid–liquid phase separation (LLPS)** is separation of a liquid mixture into two liquid phases. Complex coacervation can be driven by attraction between oppositely charged macromolecules.
