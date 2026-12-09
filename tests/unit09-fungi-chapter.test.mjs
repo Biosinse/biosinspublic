@@ -38,3 +38,9 @@ test('Fungal compartment and nucleus distinctions are represented independently'
  assert.match(page,/<th scope="row"><strong>Coenocytic<\/strong><\/th>/);
  assert.match(page,/<strong>dikaryon<\/strong> \(n \+ n\)[\s\S]*diploid nucleus \(2n\)/);
 });
+
+test('Fungal 16.3 to 16.6 distinguish motility, nutrient exchange, and spore position',()=>{
+ assert.match(page,/<th scope="row">Typical chytrid zoospore<\/th>/);
+ assert.match(page,/<ol[^>]*>[\s\S]*<strong>arbuscule<\/strong>[\s\S]*separate cytoplasms/);
+ assert.match(page,/<strong>ascus<\/strong>[\s\S]*<strong>basidium<\/strong>[\s\S]*<strong>Dikarya<\/strong>/);
+});
