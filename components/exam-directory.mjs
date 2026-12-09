@@ -1,3 +1,4 @@
+import {unit13VectorPgem} from './unit13-vector-pgem.mjs';
 import {unit13VectorPuc} from './unit13-vector-puc.mjs';
 import {unit13VectorPbr322} from './unit13-vector-pbr322.mjs';
 import {unit13VectorIncompatibility} from './unit13-vector-incompatibility.mjs';
@@ -261,7 +262,7 @@ for(const e of examDirectory){
   const pad=n=>String(n).padStart(2,'0');
   const back=(label,url)=>'<nav class="study-pager" aria-label="Study navigation">'+button(label,url,'outline')+'</nav>';
   const chapterLessons=new Map([[0,unit13RestrictionStudy],[1,unit13RestrictionClassification],[2,unit13RestrictionNomenclature],[3,unit13RecognitionPalindromes],[4,unit13StickyBluntEnds],[5,unit13IsoNeoIsocaudomers],[6,unit13StarActivity],[7,unit13MethylationSensitivity],[8,unit13DnaLigases],[9,unit13PolIKlenow],[10,unit13T4DnaPolymerase],[11,unit13ThermostablePolymerases],[12,unit13ReverseTranscriptase],[13,unit13TerminalTransferase],[14,unit13AlkalinePhosphatase],[15,unit13PolynucleotideKinase],[16,unit13ExoEndoNucleases],[17,unit13S1MungBean],[18,unit13DnaseRnase],[19,unit13TopoisomerasesTopo]]);
-  const vectorLessons=new Map([[0,unit13VectorFoundations],[1,unit13VectorCopyNumber],[2,unit13VectorMarkers],[3,unit13VectorMultipleSites],[4,unit13VectorIncompatibility],[5,unit13VectorPbr322],[6,unit13VectorPuc]]);
+  const vectorLessons=new Map([[0,unit13VectorFoundations],[1,unit13VectorCopyNumber],[2,unit13VectorMarkers],[3,unit13VectorMultipleSites],[4,unit13VectorIncompatibility],[5,unit13VectorPbr322],[6,unit13VectorPuc],[7,unit13VectorPgem]]);
   const chapterMap=(slug,j)=>slug!=='a'?undefined:j===0?chapterLessons:j===1?vectorLessons:undefined;
   const lessonCount=chapterLessons.size+vectorLessons.size;
   const notice='<div class="directory-notice"><strong>Textbook study pathway</strong><p>Choose a section, then a chapter and an individual concept. Published notes are labelled Available; planned lessons are not presented as completed.</p></div>';
