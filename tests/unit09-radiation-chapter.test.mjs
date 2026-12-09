@@ -30,3 +30,15 @@ test('Chapter 6 is indexable with reciprocal navigation to Extinction and Recove
  assert.ok(chapter.content.includes(study+'a5/'));assert.equal(chapter.indexable,true);
  assert.notEqual(chapter.libraryHidden,true);
 });
+
+test('Radiation 6.1 and 6.2 distinguish ecological mechanisms using semantic structures',()=>{
+ const doc=unit09RadiationChapter('/exams/csir-net/life-sciences/unit-09/study/');
+ const part=n=>doc.match(new RegExp('<section[^>]+id="radiation-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [evidence,opportunity]=[1,2].map(part);
+ assert.match(evidence,/<strong>Adaptive radiation<\/strong>/);
+ assert.match(evidence,/<ol class="u09a1-teaching-list">[\s\S]+data-radiation-figure="1"[\s\S]+<table>/);
+ assert.match(opportunity,/<ol type="a" class="u09a1-teaching-list">/);
+ assert.match(opportunity,/<strong>Ecological character displacement<\/strong>/);
+ assert.match(opportunity,/data-radiation-figure="2"[\s\S]+https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/16840700\//);
+ assert.doesNotMatch(evidence+opportunity,/\{\{|\*\*/);
+});

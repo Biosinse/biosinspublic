@@ -48,3 +48,13 @@ test('Extinction 5.1 to 5.3 render semantic textbook structures beside their own
  assert.match(early,/<caption>Reference intervals for the five major extinction crises<\/caption>/);
  assert.match(permian,/<strong>sill<\/strong>/);
 });
+
+test('Extinction 5.4 to 5.6 uses native steps and comparisons with stable evidence figures',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="extinction-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [camp,impact,recovery]=[4,5,6].map(part);
+ assert.match(camp,/<strong>Central Atlantic Magmatic Province \(CAMP\)<\/strong>/);
+ assert.match(camp,/<\/ol>\s*<figure[^>]*data-extinction-figure="4"/);
+ assert.match(impact,/<table>[\s\S]+data-extinction-figure="5"[\s\S]+data-extinction-figure="6"[\s\S]+<ol class="u09a1-teaching-list">/);
+ assert.match(recovery,/<table>[\s\S]+data-extinction-figure="7"[\s\S]+<ul class="u09a1-teaching-list">/);
+ assert.doesNotMatch(camp+impact+recovery,/\{\{|\*\*/);
+});
