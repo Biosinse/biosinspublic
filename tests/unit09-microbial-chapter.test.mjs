@@ -16,11 +16,12 @@ test('Microbial reader has six complete sections and five relevant illustrated f
  assert.doesNotMatch(html,/Internal source|\{\{|Working draft|—|--/);
 });
 test('Native nutrition table separates the three inputs and has real row and column headers',()=>{
- assert.match(html,/<caption>Energy, electron and carbon sources in three examples<\/caption>/);
- assert.equal([...html.matchAll(/<th scope="row">/g)].length,3);
- assert.equal([...html.matchAll(/<th scope="col">/g)].length,2);
- assert.match(html,/Water supplies electrons/);
- assert.match(html,/Oxidation of ammonia supplies energy and electrons/);
+ const nutrition=html.match(/<div class="u09-microbial-table">([\s\S]*?)<\/div>/)?.[1]||'';
+ assert.match(nutrition,/<caption>Energy, electron and carbon sources in three examples<\/caption>/);
+ assert.equal([...nutrition.matchAll(/<th scope="row">/g)].length,3);
+ assert.equal([...nutrition.matchAll(/<th scope="col">/g)].length,2);
+ assert.match(nutrition,/Water supplies electrons/);
+ assert.match(nutrition,/Oxidation of ammonia supplies energy and electrons/);
 });
 test('Original figures have accessible titles and 15 bottom-layer marks each',()=>{
  const assets=unit09MicrobialAssets();
@@ -38,4 +39,17 @@ test('Chapter C1 has one searchable route and links reciprocally with the hub an
  assert.equal(p.filter(x=>x.path===hub+'c1/').length,1);
  assert.ok(h.content.includes(hub+'c1/'));assert.ok(prior.content.includes(hub+'c1/'));assert.ok(cur.content.includes(hub+'b1/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Microbial 10.1 to 10.3 preserve the morphology evidence and use semantic comparisons',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="microbial-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [domains,form,nutrition]=[1,2,3].map(part);
+ for(const s of [domains,form,nutrition]){
+  assert.match(s,/<strong>/);
+  assert.match(s,/<table>/);
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(domains,/<\/table><\/div>\s*<figure[^>]+data-microbial-figure="1"/);
+ assert.match(form,/data-microbial-figure="2"[\s\S]+<strong>gas vesicles<\/strong>/);
+ assert.match(nutrition,/<caption>Energy, electron and carbon sources[\s\S]+<ol class="u09a1-teaching-list">/);
 });

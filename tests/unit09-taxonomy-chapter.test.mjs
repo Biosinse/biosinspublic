@@ -56,3 +56,14 @@ test('Taxonomy 9.1 to 9.4 preserve comparative evidence and the original visual 
  assert.match(types,/P00084074[\s\S]+data-taxonomy-figure="2"/);
  assert.match(key,/<ol class="u09a1-teaching-list">[\s\S]+data-taxonomy-figure="3"[\s\S]+data-taxonomy-figure="4"/);
 });
+
+test('Taxonomy 9.5 and 9.6 keep the audited numerical matrix, clustering steps and tree distinctions',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="taxonomy-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [numbers,trees]=[5,6].map(part);
+ assert.match(numbers,/<caption>Six presence or absence scores/);
+ assert.match(numbers,/<strong>Jaccard similarity<\/strong>/);
+ assert.match(numbers,/<ol class="u09a1-teaching-list">[\s\S]+23\/24[\s\S]+data-taxonomy-figure="5"/);
+ assert.match(trees,/<strong>outgroup<\/strong>/);
+ assert.match(trees,/<table>[\s\S]+data-taxonomy-figure="6"/);
+ assert.doesNotMatch(numbers+trees,/\{\{|\*\*/);
+});
