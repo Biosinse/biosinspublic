@@ -91,7 +91,7 @@ Ancient zircon minerals preserve information about the environments in which the
 </figure>
 
 <figure>
-<a href="https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg" width="886" height="1129" loading="lazy" alt="Backscattered electron micrographs of two actual detrital zircon grains from Jack Hills, one rounded and one retaining crystal facets, with original scale bars." /></a>
+<a href="https://media.biosins.com/media/v1/e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6/assets/study/unit09/chapter01/jack-hills-zircon-bse.jpg"><img src="https://media.biosins.com/media/v1/e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6/assets/study/unit09/chapter01/jack-hills-zircon-bse.jpg" width="886" height="1129" loading="lazy" alt="Backscattered electron micrographs of two actual detrital zircon grains from Jack Hills, one rounded and one retaining crystal facets, with original scale bars." /></a>
 <figcaption>Actual Jack Hills detrital zircons imaged by backscattered electrons. Aaron Cavosie and John Valley, NASA Astrobiology Institute 2014 Annual Science Report; panels extracted and rearranged by Gretarsson. <a href="https://commons.wikimedia.org/wiki/File:Jack_Hills_detrital_zircons_BSE_micrographs.jpg">Source and public-domain notice</a>. These images illustrate morphology, not a measurement of the age or oxygen isotope ratio of either pictured grain.</figcaption>
 </figure>
 
@@ -119,7 +119,7 @@ Today's ozone layer absorbs much harmful ultraviolet radiation. With very little
 </figure>
 
 <figure>
-<a href="https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/images/rgb/Q2-1rgb.jpg"><img src="https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/images/rgb/Q2-1rgb.jpg" width="1000" height="883" loading="lazy" alt="Official ozone diagram showing UV-C stopped, UV-B partly attenuated and UV-A reaching the modern surface." /></a>
+<a href="https://media.biosins.com/media/v1/6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02/assets/study/unit09/chapter01/noaa-ozone-uv-q2-1.jpg"><img src="https://media.biosins.com/media/v1/6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02/assets/study/unit09/chapter01/noaa-ozone-uv-q2-1.jpg" width="1969" height="1739" loading="lazy" alt="Official ozone diagram showing UV-C stopped, UV-B partly attenuated and UV-A reaching the modern surface." /></a>
 <figcaption>Modern atmospheric UV shielding, not a reconstruction of early Earth. Figure Q2-1, Salawitch et al., Twenty Questions and Answers About the Ozone Layer: 2018 Update, WMO, 2019. <a href="https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/figures.html">NOAA/WMO source; public domain</a>.</figcaption>
 </figure>
 
@@ -145,7 +145,7 @@ Forming organic molecules is only one requirement for the origin of life. The mo
 When water evaporates, dissolved substances may remain and become concentrated. Repeated wetting and drying could bring molecules together and favour some reactions that form larger molecules.
 
 <figure>
-<a href="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Firehole_Spring_landscape_20240905.jpg"><img src="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Firehole_Spring_landscape_20240905.jpg" width="1000" height="753" loading="lazy" alt="Real photograph of Firehole Spring, a geothermal pool in Yellowstone National Park." /></a>
+<a href="https://media.biosins.com/media/v1/8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e/assets/study/unit09/chapter01/usgs-firehole-spring.jpg"><img src="https://media.biosins.com/media/v1/8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e/assets/study/unit09/chapter01/usgs-firehole-spring.jpg" width="4080" height="3072" loading="lazy" alt="Real photograph of Firehole Spring, a geothermal pool in Yellowstone National Park." /></a>
 <figcaption>Firehole Spring, Yellowstone National Park. Photograph by Mike Poland, USGS, 5 September 2024. <a href="https://www.usgs.gov/media/images/firehole-spring-lower-geyser-basin-yellowstone-national-park">Source; public domain</a>. A modern environmental analogue, not evidence that this particular spring undergoes the proposed prebiotic wet–dry chemistry.</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ Published models: <a href="https://doi.org/10.1073/pnas.1710339114">Pearce et al
 **Adsorption** is the attachment of substances to a surface. Clay and other mineral surfaces could concentrate organic molecules, and certain minerals can catalyse reactions.
 
 <figure>
-<a href="https://upload.wikimedia.org/wikipedia/commons/6/69/Montmorillonite1.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Montmorillonite1.jpg" width="2080" height="1017" loading="lazy" alt="Photograph of a natural montmorillonite mineral specimen from Azerbaijan." /></a>
+<a href="https://media.biosins.com/media/v1/de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1/assets/study/unit09/chapter01/montmorillonite-ibrzulya.jpg"><img src="https://media.biosins.com/media/v1/de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1/assets/study/unit09/chapter01/montmorillonite-ibrzulya.jpg" width="2080" height="1017" loading="lazy" alt="Photograph of a natural montmorillonite mineral specimen from Azerbaijan." /></a>
 <figcaption>Montmorillonite specimen from the Dashsalakhli field, Azerbaijan. IbrZulya, 2017, unmodified photograph, <a href="https://commons.wikimedia.org/wiki/File:Montmorillonite1.jpg">Wikimedia Commons source</a>; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The photograph shows the bulk mineral, not molecular adsorption.</figcaption>
 </figure>
 
