@@ -1,0 +1,15 @@
+[data-unit09-fungi] .u09-fungi-table table {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+[data-unit09-fungi] .u09-fungi-table th,
+[data-unit09-fungi] .u09-fungi-table td {
+  overflow-wrap: anywhere;
+  vertical-align: top;
+  white-space: normal;
+}
+[data-unit09-fungi] .u09-fungi-table tbody th {
+  width: 34%;
+}
