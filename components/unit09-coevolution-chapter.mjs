@@ -32,17 +32,18 @@ const responsive={
  "yucca-moth-wiegersma-800.webp": "https://media.biosins.com/media/v1/4dbffc822e5d7b4057db136ac9ee78fad5326f1adb5af7942486f9862bd0b658/assets/study/unit09/chapter07/yucca-moth-wiegersma-800.webp"
 };
 function inline(s){
- const tokens=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*([^*\n]+)\*/g;
- let at=0,result='';
- for(const m of s.matchAll(tokens)){
-  result+=escape(s.slice(at,m.index));
+ const t=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
+ let out='',at=0;
+ for(const m of s.matchAll(t)){
+  out+=escape(s.slice(at,m.index));
   if(m[1]){
-   const u=new URL(m[1]);if(u.username||u.password)throw Error('Invalid reference URL');
-   result+='<a href="'+escape(u.href)+'">'+escape(m[2])+'</a>';
-  }else result+='<em>'+escape(m[3])+'</em>';
+   const u=new URL(m[1]);if(u.username||u.password)throw Error('Invalid coevolution source');
+   out+='<a href="'+escape(u.href)+'">'+escape(m[2])+'</a>';
+  }else if(m[3])out+='<strong>'+escape(m[3])+'</strong>';
+  else out+='<em>'+escape(m[4])+'</em>';
   at=m.index+m[0].length;
  }
- return result+escape(s.slice(at));
+ return out+escape(s.slice(at));
 }
 function figure(src,master,w,h,alt,cap,n,attrs=''){
  return '<figure class="u09a1-figure u09-origin-figure" data-coevolution-figure="'+n+'"><img src="'+escape(src)+'"'+attrs+' width="'+w+'" height="'+h+'" loading="lazy" decoding="async" alt="'+escape(alt)+'"><figcaption>'
@@ -58,16 +59,34 @@ function photo(i,n){
  const attr=small&&large?' srcset="'+escape(small)+' 800w, '+escape(large)+' 1440w" sizes="(max-width: 720px) 90vw, '+(i===2?'720px':'470px')+'"':'';
  return figure(small||master,master,w,h,alt,cap+(small?' Resized display; full-size source unchanged.':''),n,attr);
 }
-const place=new Map([[1,[2,0]],[3,[2,1]],[4,[2,2]],[5,[2,3]],[6,[2,4]]]);
+const place=new Map([[3,[2,1]],[4,[2,2]],[5,[2,3]],[6,[2,4]]]);
 export function unit09CoevolutionChapter(study,next){
  let figureNumber=0;
  const sections=Array.from({length:6},(_,i)=>{
   const n=i+1,id='coevolution-'+n;
   const [,number,title,body]=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim().match(/^# (7\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='7.'+n)throw Error('Invalid Chapter 7 sequence');
-  let p=0;
+  let p=0,placed=false;
   const html=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+   if(n===1){
+    if(s==='{{figure}}'){
+     if(placed)throw Error('Duplicate coevolution figure marker');
+     placed=true;
+     return draw(0,++figureNumber);
+    }
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed coevolution table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed coevolution list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
+    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
+   }
    const destination=place.get(n);
    p++;let extra='';
    if(n===2&&p===1)extra+='<div class="u09-coevolution-pair" role="group" aria-label="Compare crossbill and lodgepole cone">'+photo(0,++figureNumber)+photo(1,++figureNumber)+'</div>';
@@ -75,6 +94,7 @@ export function unit09CoevolutionChapter(study,next){
    if(n===3&&p===2)extra+=photo(2,++figureNumber);
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
   }).join('\n');
+  if(n===1&&!placed)throw Error('Missing introductory coevolution figure');
   return {id,number,title,html};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-coevolution="1">'

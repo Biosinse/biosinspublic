@@ -42,3 +42,18 @@ test('Radiation 6.1 and 6.2 distinguish ecological mechanisms using semantic str
  assert.match(opportunity,/data-radiation-figure="2"[\s\S]+https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/16840700\//);
  assert.doesNotMatch(evidence+opportunity,/\{\{|\*\*/);
 });
+
+test('Radiation 6.3 to 6.6 use textbook structures and preserve planned media placement',()=>{
+ const doc=unit09RadiationChapter('/exams/csir-net/life-sciences/unit-09/study/');
+ const part=n=>doc.match(new RegExp('<section[^>]+id="radiation-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [plants,lizards,anatomy,physiology]=[3,4,5,6].map(part);
+ for(const s of [plants,lizards,anatomy,physiology]){
+  assert.match(s,/<strong>/);
+  assert.match(s,/<table>/);
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(plants,/Compare silversword growth forms[\s\S]+data-radiation-figure="3"[\s\S]+data-radiation-figure="4"/);
+ assert.match(lizards,/<\/table><\/div>\s*<figure[^>]+data-radiation-figure="5"/);
+ assert.match(anatomy,/Compare streamlined animal bodies[\s\S]+data-radiation-figure="6"[\s\S]+data-radiation-figure="7"[\s\S]+data-radiation-figure="8"/);
+ assert.match(physiology,/<ol class="u09a1-teaching-list">[\s\S]+data-radiation-figure="9"/);
+});

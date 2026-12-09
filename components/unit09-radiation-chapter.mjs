@@ -63,22 +63,25 @@ function photo(i,n){
  const attr=small?' srcset="'+escape(small)+' 800w, '+escape(big||master)+' '+(big?1440:w)+'w" sizes="(max-width: 720px) 90vw, 470px"':'';
  return figure(small||master,master,w,h,alt,cap+(small?' Resized display; full-size source unchanged.':''),n,attr);
 }
-const placement=new Map([[4,[2,2]],[5,[3,3]],[6,[3,4]]]);
 export function unit09RadiationChapter(study,nextChapter){
  let nFig=0;
  const list=Array.from({length:6},(_,i)=>{
   const n=i+1,id='radiation-'+n;
   const raw=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim(),[,number,title,body]=raw.match(/^# (6\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='6.'+n)throw Error('Invalid chapter sequence');
-  let p=0,placed=false;
+  const markers=new Set();
   const html=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
-   if(n<=2){
-    if(s==='{{figure}}'){
-     if(placed)throw Error('Duplicate radiation figure marker');
-     placed=true;
-     return draw(n-1,++nFig);
-    }
+   if(['{{figure}}','{{silverswords}}','{{streamlined-pair}}'].includes(s)){
+    if(markers.has(s))throw Error('Duplicate radiation media marker');
+    markers.add(s);
+    if(s==='{{silverswords}}'&&n===3)
+     return '<div class="u09-radiation-pair" role="group" aria-label="Compare silversword growth forms">'+photo(0,++nFig)+photo(1,++nFig)+'</div>';
+    if(s==='{{streamlined-pair}}'&&n===5)
+     return '<div class="u09-radiation-pair" role="group" aria-label="Compare streamlined animal bodies">'+photo(2,++nFig)+photo(3,++nFig)+'</div>';
+    if(s==='{{figure}}'&&n!==3)return draw(n<=2?n-1:n-2,++nFig);
+    throw Error('Unexpected radiation media marker');
+   }
       if(s.startsWith('|')){
         const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
         if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed radiation table');
@@ -89,16 +92,9 @@ export function unit09RadiationChapter(study,nextChapter){
         const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed radiation list');
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
-    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
-   }
-   p++;let extra='';
-   if(n===3&&p===2)extra+='<div class="u09-radiation-pair" role="group" aria-label="Compare silversword growth forms">'+photo(0,++nFig)+photo(1,++nFig)+'</div>';
-   if(n===5&&p===3)extra+='<div class="u09-radiation-pair" role="group" aria-label="Compare streamlined animal bodies">'+photo(2,++nFig)+photo(3,++nFig)+'</div>';
-   const marker=placement.get(n);
-   if(marker?.[0]===p)extra+=draw(marker[1],++nFig);
-   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
+   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
-  if(n<=2&&!placed)throw Error('Missing radiation figure marker');
+  if(markers.size!==(n===5?2:1))throw Error('Missing radiation media marker');
   return {id,number,title,html};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-radiation="1">'
