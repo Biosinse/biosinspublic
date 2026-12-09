@@ -43,9 +43,21 @@ Fatty acids are **amphiphiles**, with a hydrophilic head that interacts with wat
 
 A bilayer can close to reduce exposure of hydrophobic tails along its edges.
 
-A fatty-acid vesicle can trap solutes while remaining permeable to some smaller substances. Its contents are not necessarily the same as those outside. New fatty acids can enter a membrane and enlarge it; with suitable physical conditions, one vesicle can give rise to smaller ones. A study by Martin Hanczyc, Shelly Fujikawa and Jack Szostak found that a clay mineral called montmorillonite accelerated vesicle formation in model fatty-acid systems. Some clay particles were enclosed by the new vesicles. In their work, RNA associated with clay could therefore enter some compartments at the time the compartments formed. This links two ideas, mineral surfaces and membrane assembly, without showing that the enclosed RNA copied itself.
+**Properties of fatty-acid vesicles**
 
-Membranes also create problems. A boundary that traps a large molecule must still permit small nutrients and waste to move across. Changes in acidity, dissolved salts and metal ions can destabilise some simple vesicles. Some ions that help RNA chemistry may be poorly tolerated by particular fatty-acid membranes. Laboratory models address parts of these problems using particular mixtures; a plausible early compartment must combine the required properties under compatible conditions.
+- **Selective permeability:** Some smaller substances cross the membrane while other solutes remain enclosed. Internal and external concentrations can differ.
+- **Growth:** Addition of fatty acids can enlarge the membrane.
+- **Division:** Under suitable physical conditions, larger vesicles can form smaller vesicles.
+
+**Experimental evidence:** Martin Hanczyc, Shelly Fujikawa and Jack Szostak found that montmorillonite clay accelerated vesicle formation. Newly formed vesicles enclosed some clay particles, allowing clay-associated RNA to enter the compartments. The experiments demonstrated membrane assembly and encapsulation, not RNA replication.
+
+**Limitations of fatty-acid membranes**
+
+- Nutrients and waste products must cross the boundary while larger molecules remain enclosed.
+- Changes in pH, salt concentration and metal ions can destabilise membranes.
+- Some ions that support RNA reactions may destabilise particular fatty-acid membranes.
+
+A viable protocell requires compatible conditions for membrane stability and internal reactions.
 
 <figure>
 <a href="figures/model-compartments.svg"><img src="figures/model-compartments.svg" width="1440" height="660" loading="lazy" alt="Comparison of a watery coacervate, a proteinoid microsphere and a fatty-acid vesicle with two rows of heads with tails meeting within the membrane." /></a>
