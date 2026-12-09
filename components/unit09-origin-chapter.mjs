@@ -15,7 +15,8 @@ const sources=[
 ];
 const originals=[
  'redi-controlled-comparison.svg','zircon-two-lines-of-evidence.svg','miller-circulation.svg',
- 'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg','chemical-evolution-overview.svg'
+ 'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg','chemical-evolution-overview.svg',
+ 'early-earth-water-sequence.svg','classical-atmosphere-gases.svg','early-earth-uv-shielding.svg','prebiotic-molecule-concentration.svg'
 ];
 const media=[
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
