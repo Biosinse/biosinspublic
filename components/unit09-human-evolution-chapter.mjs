@@ -25,7 +25,7 @@ const documentary=[
   'The labelled D4500 cranium and D2600 lower jaw, together called Skull 5 in the Dmanisi sample. [Kober, National Museum of Georgia display photograph](https://commons.wikimedia.org/wiki/File:Dmanisi_hominin_skull_D4500_and_mandible_D2600._National_Museum_of_Georgia.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).'],
 ];
 function italics(text){
- return escape(text).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');
+ return escape(text).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');
 }
 function inline(text){
  const pattern=/\[([^\]\n]+)\]\((https:\/\/[^)\s]+)\)/g;
@@ -60,19 +60,36 @@ export function unit09HumanEvolutionChapter(study,next){
   const n=i+1,id='human-evolution-'+n;
   const [,number,title,body]=readFileSync(new URL('0'+n+'.md',source),'utf8').trim().match(/^# (8\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='8.'+n)throw Error('Invalid Human Evolution section order');
-  let p=0;
+  let p=0,placed=false;
   const html=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+   if(n<=5){
+    if(s==='{{figure}}'){
+     if(placed)throw Error('Duplicate Human Evolution figure marker');
+     placed=true;
+     if(n===1)return draw(0,++fig);
+     if(n===2)return pair('Compare the Laetoli field photograph and measured elevation',photo(0,++fig,true),photo(1,++fig,true));
+     if(n===3)return pair('Compare two australopith museum casts',photo(2,++fig,true),photo(3,++fig,true))+draw(1,++fig);
+     if(n===4)return photo(4,++fig);
+     return draw(2,++fig);
+    }
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed Human Evolution table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed Human Evolution list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
+    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
+   }
    p++;
-   let extra='';
-   if(n===1&&p===1)extra=draw(0,++fig);
-   if(n===2&&p===2)extra=pair('Compare the Laetoli field photograph and measured elevation',photo(0,++fig,true),photo(1,++fig,true));
-   if(n===3&&p===5)extra=pair('Compare two australopith museum casts',photo(2,++fig,true),photo(3,++fig,true))+draw(1,++fig);
-   if(n===4&&p===4)extra=photo(4,++fig);
-   if(n===5&&p===5)extra=draw(2,++fig);
-   if(n===6&&p===2)extra=draw(3,++fig);
+   const extra=n===6&&p===2?draw(3,++fig):'';
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
   }).join('\n');
+  if(n<=5&&!placed)throw Error('Missing Human Evolution figure marker');
   return {id,number,title,html};
  });
  if(fig!==9)throw Error('A Human Evolution figure placement is missing');
