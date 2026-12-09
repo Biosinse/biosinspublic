@@ -54,7 +54,9 @@ Membranes also create problems. A boundary that traps a large molecule must stil
 
 ### Protocells and hereditary organisation
 
-A **protocell** is a proposed early cell-like system or an experimental model of one. The term does not establish that a particular laboratory particle is an ancestor of modern cells. | Compartment | Property | Limitation |
+A **protocell** is a proposed early cell-like system or an experimental model of one. The term does not establish that a particular laboratory particle is an ancestor of modern cells.
+
+| Compartment | Property | Limitation |
 |---|---|---|
 | Mineral pore | Restricts diffusion. | Does not itself produce mobile descendants. |
 | Coacervate | Concentrates molecules. | No enclosing lipid bilayer. |
