@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="565" viewBox="0 0 1120 565" role="img" aria-labelledby="title desc">
+<title id="title">Signal and movement in a cellular slime mold</title>
+<desc id="desc">A green arrow points outward from a signalling centre, representing the cyclic AMP signal relay. Three coral arrows point toward the centre, representing crawling amoebae. The diagram shows directions, not speed or distance.</desc>
+<defs><marker id="out" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5 0 7Z" fill="#267265"/></marker><marker id="in" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0L9 3.5 0 7Z" fill="#994638"/></marker></defs>
+<rect width="1120" height="565" rx="26" fill="#e8f5f0"/>
+<g font-family="system-ui,sans-serif" font-size="19" fill="#23695a" opacity=".10">
+<text x="37" y="117" transform="rotate(-27 37 117)">BioSins.com</text>
+<text x="283" y="113" transform="rotate(-22 283 113)">BioSins.com</text>
+<text x="534" y="123" transform="rotate(-17 534 123)">BioSins.com</text>
+<text x="770" y="116" transform="rotate(-12 770 116)">BioSins.com</text>
+<text x="975" y="115" transform="rotate(-27 975 115)">BioSins.com</text>
+<text x="83" y="231" transform="rotate(-22 83 231)">BioSins.com</text>
+<text x="282" y="238" transform="rotate(-17 282 238)">BioSins.com</text>
+<text x="494" y="229" transform="rotate(-12 494 229)">BioSins.com</text>
+<text x="729" y="234" transform="rotate(-27 729 234)">BioSins.com</text>
+<text x="940" y="226" transform="rotate(-22 940 226)">BioSins.com</text>
+<text x="36" y="465" transform="rotate(-17 36 465)">BioSins.com</text>
+<text x="287" y="468" transform="rotate(-12 287 468)">BioSins.com</text>
+<text x="528" y="478" transform="rotate(-27 528 478)">BioSins.com</text>
+<text x="753" y="463" transform="rotate(-22 753 463)">BioSins.com</text>
+<text x="972" y="463" transform="rotate(-17 972 463)">BioSins.com</text>
+</g><g font-family="system-ui,sans-serif" text-anchor="middle" fill="#1a4841">
+<text x="560" y="63" font-size="34" font-weight="700">The signal and the cells move in opposite directions</text>
+<text x="615" y="156" font-size="26" font-weight="700">Cyclic AMP signal is relayed outward</text>
+<path d="M231 186H981" fill="none" stroke="#267265" stroke-width="4.5" marker-end="url(#out)"/>
+<circle cx="158" cy="294" r="49" fill="#c5e6dc" stroke="#267265" stroke-width="3"/>
+<circle cx="158" cy="294" r="20" fill="#5d998d"/>
+<text x="158" y="380" font-size="22" font-weight="700">Signalling centre</text>
+<g fill="#f8dacd" stroke="#994638" stroke-width="2.5">
+<path d="M408 298q-11-10 18-15q19-25 40-15q32 5 30 20q18 11-5 24q-8 19-38 15q-44 5-45-29Z"/><circle cx="454" cy="298" r="7" fill="#994638" stroke="none"/>
+<path d="M638 298q-11-10 18-15q19-25 40-15q32 5 30 20q18 11-5 24q-8 19-38 15q-44 5-45-29Z"/><circle cx="684" cy="298" r="7" fill="#994638" stroke="none"/>
+<path d="M863 298q-11-10 18-15q19-25 40-15q32 5 30 20q18 11-5 24q-8 19-38 15q-44 5-45-29Z"/><circle cx="909" cy="298" r="7" fill="#994638" stroke="none"/>
+</g>
+<g fill="none" stroke="#994638" stroke-width="4" marker-end="url(#in)"><path d="M437 368H312"/><path d="M676 368H551"/><path d="M914 368H789"/></g>
+<text x="655" y="415" font-size="26" font-weight="700">Amoebae crawl toward the centre</text>
+<text x="560" y="520" font-size="23">The diagram shows directions only, not distance or speed.</text>
+</g></svg>
