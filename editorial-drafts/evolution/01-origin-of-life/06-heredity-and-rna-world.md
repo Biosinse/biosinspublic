@@ -40,6 +40,11 @@ RNA molecules with catalytic activity are called **ribozymes**.
 
 Complementary regions within one RNA chain can pair to form stems and loops. Additional interactions produce a tertiary structure. Certain folds can bind substrates and facilitate chemical reactions. Metal ions such as Mg²⁺ assist folding or catalysis in many ribozymes. Not all RNA molecules are catalytic, and not every ribozyme replicates RNA.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/7f3aff673cf35c3a904c3a7af4950287246f0e5b560c4de8404d67235ad6e722/assets/study/unit09/chapter01/hammerhead-5eaq.png"><img src="https://media.biosins.com/media/v1/7f3aff673cf35c3a904c3a7af4950287246f0e5b560c4de8404d67235ad6e722/assets/study/unit09/chapter01/hammerhead-5eaq.png" width="800" height="800" loading="lazy" alt="Experimentally determined hammerhead ribozyme structure with two RNA chains, represented as a molecular cartoon." /></a>
+<figcaption>Hammerhead ribozyme bound to a transition-state analogue, Mir and Golden (2016), <a href="https://doi.org/10.2210/pdb5EAQ/pdb">PDB 5EAQ</a>. X-ray diffraction, 3.20 Å. Deposited chain rendering from PDBe/EMBL-EBI; <a href="https://www.ebi.ac.uk/pdbe/about/public-data-access-statement">CC0 data policy</a>. Unmodified.</figcaption>
+</figure>
+
 <a href="https://www.rcsb.org/structure/5EAQ">Experimentally determined hammerhead ribozyme structure (PDB 5EAQ)</a>. RCSB PDB; transition-state analogue with Mn²⁺ ions. The linked structural model is based on crystallographic data, not a schematic of all ribozymes.
 
 #### b. Reactions catalysed by RNA
@@ -97,6 +102,11 @@ Bacterial RNase P is a ribonucleoprotein that processes the 5′ end of precurso
 
 Unlike a cis-acting self-splicing intron, bacterial RNase P RNA acts on a separate substrate. Its protein component normally supports efficient function in cells. Some organisms possess protein-only RNase P enzymes; not all RNase P variants are ribozymes.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/5e1667c41e852d7d01a5b8c3d0e5bbf05f6b61757bef9f925d6fdc85063ccee5/assets/study/unit09/chapter01/rnase-p-3q1q.png"><img src="https://media.biosins.com/media/v1/5e1667c41e852d7d01a5b8c3d0e5bbf05f6b61757bef9f925d6fdc85063ccee5/assets/study/unit09/chapter01/rnase-p-3q1q.png" width="800" height="800" loading="lazy" alt="Molecular cartoon of the bacterial RNase P holoenzyme complex with tRNA." /></a>
+<figcaption>Bacterial RNase P holoenzyme in complex with tRNA, Reiter and colleagues (2010), <a href="https://doi.org/10.2210/pdb3Q1Q/pdb">PDB 3Q1Q</a>. Deposited chain rendering from PDBe/EMBL-EBI; <a href="https://www.ebi.ac.uk/pdbe/about/public-data-access-statement">CC0 data policy</a>. Unmodified.</figcaption>
+</figure>
+
 <a href="https://www.rcsb.org/structure/3Q1Q">Experimentally determined bacterial RNase P holoenzyme–tRNA structure (PDB 3Q1Q)</a>, RCSB PDB.
 
 Thomas Cech and Sidney Altman shared the 1989 Nobel Prize in Chemistry for the discovery of catalytic properties of RNA.
@@ -115,6 +125,11 @@ The ribosome is an RNA–protein complex. Nissen and colleagues (2000) located t
 | Bacteria | 50S | 23S rRNA |
 | Archaea | 50S | 23S rRNA |
 | Eukaryotes | 60S | 28S rRNA or equivalent |
+
+<figure>
+<a href="https://media.biosins.com/media/v1/3bded9b318769e413e4583ee1267c78eff6ded575355beab21a7cc0ff4c2cb31/assets/study/unit09/chapter01/ribosomal-subunit-1ffk.png"><img src="https://media.biosins.com/media/v1/3bded9b318769e413e4583ee1267c78eff6ded575355beab21a7cc0ff4c2cb31/assets/study/unit09/chapter01/ribosomal-subunit-1ffk.png" width="800" height="800" loading="lazy" alt="Molecular cartoon of the archaeal large ribosomal subunit based on its experimentally determined atomic structure." /></a>
+<figcaption>Large ribosomal subunit of Haloarcula marismortui, Ban and colleagues (2000), <a href="https://doi.org/10.2210/pdb1FFK/pdb">PDB 1FFK</a>. X-ray diffraction, 2.4 Å. Deposited chain rendering from PDBe/EMBL-EBI; <a href="https://www.ebi.ac.uk/pdbe/about/public-data-access-statement">CC0 data policy</a>. Unmodified. This is the large subunit, not an entire translating ribosome.</figcaption>
+</figure>
 
 <a href="https://www.rcsb.org/structure/1FFK">Experimentally determined archaeal large ribosomal subunit (PDB 1FFK)</a>, RCSB PDB. This structure is not a complete translating ribosome.
 
