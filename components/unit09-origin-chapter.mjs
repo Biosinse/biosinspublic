@@ -20,7 +20,8 @@ const originals=[
  'miller-chromatography-comparison.svg','alanine-alpha-beta.svg',
  'monomers-to-polymers.svg', 'adenine-purine-structure.svg', 'base-nucleoside-nucleotide.svg', 'peptide-bond-condensation.svg', 'fox-proteinoid-sequence.svg', 'wet-dry-polymerisation.svg', 'mineral-assisted-oligomers.svg',
  'compartment-concentration.svg', 'coacervate-phase-separation.svg', 'fatty-acid-amphiphile.svg', 'amphiphile-assemblies.svg', 'vesicle-growth-division.svg', 'clay-rna-encapsulation.svg', 'protocell-functional-model.svg',
- 'rna-template-pairing.svg', 'group-i-ii-splicing.svg', 'rnase-p-processing.svg', 'ribosomal-peptide-transfer.svg', 'rna-template-copying-cycle.svg', 'rna-cross-replication.svg', 'rna-catalysed-selection.svg', 'rna-dna-sugar-comparison.svg'
+ 'rna-template-pairing.svg', 'group-i-ii-splicing.svg', 'rnase-p-processing.svg', 'ribosomal-peptide-transfer.svg', 'rna-template-copying-cycle.svg', 'rna-cross-replication.svg', 'rna-catalysed-selection.svg', 'rna-dna-sugar-comparison.svg',
+ "vent-serpentinisation.svg", "vent-proton-gradient.svg", "pond-wet-dry-cycle.svg", "pond-vesicle-rehydration.svg", "mineral-surface-reactions.svg", "ice-solute-channels.svg", "iron-sulfur-thioester.svg"
 ];
 const media=[
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
@@ -31,7 +32,13 @@ const media=[
  ['fa4e88a2166a5b2b0bf7fcd42ee9594b89797f995af26c5f4021af9f453590c6','a1/miller-urey.svg'],
  ['9d263d88fb326acbfa4a037e72980a3cf034ac543f121fb30a737bd9ba3119e3','a1/murchison.jpg']
 ].map(([hash,path])=>'https://media.biosins.com/media/v1/'+hash+'/assets/study/unit09/'+path);
-const assets=[...originals.map(name=>'figures/'+name),...media];
+// Exact licensed source images, unmodified. No wildcard host access.
+const sourcePhotos=[
+ "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ",
+ "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg",
+ "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg"
+];
+const assets=[...originals.map(name=>'figures/'+name),...media,...sourcePhotos];
 
 export const chapterTitle='1. Origin of Life and Early Evolution';
 export const chapterDescription='From early Earth and the first experiments to heredity and the evidence of ancient life.';
