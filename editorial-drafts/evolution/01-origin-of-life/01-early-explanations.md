@@ -1,79 +1,171 @@
 # Origin of life
 
-## 1.1 Historical theories and experiments
+## 1.1 Historical Theories and Experiments on the Origin of Life
 
-Living cells contain water, mineral ions and organic compounds that also occur in nonliving matter. Within cells, these substances form organised systems that use energy, maintain an internal environment and transmit hereditary information.
+Before the discovery of microorganisms and the development of modern biology, the appearance of living organisms in decaying matter was difficult to explain.
 
-- **Origin of life:** Emergence of living systems from nonliving matter.
-- **Biological evolution:** Heritable changes in populations over successive generations. Evolution requires a system in which variation can be inherited.
+Maggots appeared on decomposing meat, fungi grew on spoiled food, and microorganisms appeared in liquids left undisturbed. These observations led to the belief that living organisms could arise directly from nonliving matter. Controlled experiments gradually changed this understanding.
 
-### Earlier explanations
+### A. Early theories on the origin of life
 
-For centuries, people had no means of observing microscopic organisms or the earliest stages of insect development. When larvae appeared on decaying meat, it was easy to suppose that the meat itself had produced them. This belief was called **spontaneous generation**. Aristotle accepted spontaneous generation in some animals. Much later, Jan Baptista van Helmont claimed that wheat and a worn shirt could produce mice. The wheat and worn cloth could attract mice already living nearby. A report of mice appearing did not show that they had formed from nonliving matter.
+#### a. Theory of special creation
 
-| Historical explanation | Central idea | Scientific limitation |
-|---|---|---|
-| Special creation | Living forms were created by a supernatural agency, in forms that were considered essentially fixed. | This is a religious or philosophical explanation rather than a mechanism that can be tested experimentally. |
-| Catastrophism | Major geological disturbances account for the disappearance of former groups of organisms. Some historical versions invoked successive creations to account for their replacement. Georges Cuvier used fossil differences to argue that extinction had occurred. | Extinction is a genuine phenomenon, but catastrophe alone does not explain how the first life originated or how hereditary changes produce new lineages. |
-| Eternity of life | Life has always existed and has changed only in form. | It leaves the emergence of living systems unexplained and must account for the finite age of Earth. |
-| Vital force | Life depends on a special principle that distinguishes living matter from nonliving matter. | Invoking an undefined force does not provide a testable chemical mechanism. |
-| Panspermia (cosmozoic or spore hypothesis) | Life, or its propagules, arrived on Earth from elsewhere in space. | A transfer of organisms, even if possible, would not explain their original formation. |
+According to this theory, living organisms were created by a supernatural agency. Traditional versions considered species to be fixed and unchanging. It is a religious or philosophical explanation rather than an experimentally testable biological mechanism. It does not provide a testable mechanism for the origin of adaptations.
 
-**Panspermia** proposes the transfer of life rather than its initial formation. Delivery of organic molecules by meteorites is distinct from the transfer of living organisms. The presence of organic compounds in extraterrestrial material supports the possibility of delivery of chemical ingredients; it is not evidence that viable extraterrestrial organisms seeded Earth. Hermann Richter and Svante Arrhenius are associated with early versions of the hypothesis. Francis Crick and Leslie Orgel later discussed directed panspermia, in which an intelligent agent would deliberately transfer life. None of these proposals establishes that such a transfer occurred.
+#### b. Theory of spontaneous generation
 
-### Francesco Redi's experiment
+The theory of **spontaneous generation**, also known as *generatio spontanea*, proposed that living organisms could arise spontaneously from nonliving or decaying matter under ordinary environmental conditions.
 
-Francesco Redi tested whether maggots arise from decaying meat or from adult flies. In 1668 he compared containers of meat in which the access of flies was controlled. The familiar three-container representation illustrates the logic of his experiments.
+Aristotle was an early supporter of this theory. The appearance of organisms on decaying material was interpreted as evidence because their eggs, spores or microbial cells were often too small to notice.
 
-| Container | Can air enter? | Can adult flies touch the meat? | Observation |
-|---|---|---|---|
-| Uncovered | Yes | Yes | Flies lay eggs on the meat and larvae appear there. |
-| Covered with gauze | Yes | No | Larvae do not appear on the meat; eggs or larvae may be present on the gauze. |
-| Sealed | No free exchange | No | No fly larvae develop on the meat. |
+Jan Baptista van Helmont claimed that mice could arise from wheat grains kept with a soiled shirt. In reality, such materials could attract existing mice.
+
+#### c. Theory of panspermia
+
+The **panspermia hypothesis** proposes that life, or its reproductive propagules, may have reached Earth from elsewhere in space. Hermann Richter and Svante Arrhenius are associated with early versions; Arrhenius proposed that microscopic spores could travel under radiation pressure. Francis Crick and Leslie Orgel later discussed directed panspermia.
+
+| Type | Proposed mechanism |
+|---|---|
+| Radiopanspermia | Transport of microscopic propagules by radiation pressure. |
+| Lithopanspermia | Transport of microorganisms protected within rocks. |
+| Directed panspermia | Deliberate introduction of life by an extraterrestrial civilisation. |
+
+Organic molecules in meteorites support the possibility of transporting life's chemical ingredients through space. They do not demonstrate that extraterrestrial organisms introduced life to Earth. Panspermia addresses the possible transfer of life, not its original formation.
+
+#### d. Other historical explanations
+
+| Theory | Fundamental idea |
+|---|---|
+| Eternity of life | Life has always existed. |
+| Vitalism | Living organisms possess a special vital force distinct from ordinary physical and chemical processes. |
+| Catastrophism | Major geological catastrophes caused extinctions; some historical versions proposed successive creations. |
+
+Georges Cuvier used differences between fossils to argue that extinction had occurred. Catastrophism primarily concerns extinction and the history of life, not the mechanism by which the first organisms originated.
+
+Spontaneous generation became particularly important because it could be investigated experimentally.
+
+### B. Experimental investigation of spontaneous generation
+
+#### a. Francesco Redi's experiment (1668)
+
+Redi investigated whether maggots developed directly from decomposing meat or originated from adult flies. Maggots are the larval stage of flies and develop from eggs laid by adult females.
+
+Egg → larva (maggot) → pupa → adult fly.
+
+<a href="https://commons.wikimedia.org/wiki/File:Housefly_eggs,_larvae,_pupa_and_mature_fly.jpg">Photograph of housefly developmental stages</a> (Clemson University – USDA Cooperative Extension Slide Series, Bugwood.org; CC BY 3.0).
+
+Redi tested whether preventing adult flies from reaching meat would also prevent maggots from appearing. He compared containers holding meat under different conditions.
 
 <figure>
 <a href="figures/redi-controlled-comparison.svg"><img src="figures/redi-controlled-comparison.svg" width="1440" height="660" loading="lazy" alt="Three meat containers compared: open, gauze-covered and sealed. Flies reach the meat only in the open container. Eggs may remain on the gauze." /></a>
 <figcaption>An original reconstruction of the experimental comparison, not a historical photograph. The gauze is the crucial control: it admits air but keeps adult flies away from the meat.</figcaption>
 </figure>
 
-Interpretation: The gauze admitted air but prevented adult flies from reaching the meat. Larvae developed on exposed meat from eggs laid by flies. The meat provided food rather than producing larvae. Redi described several trials; the three containers here represent the key comparisons rather than a record of a single trial. His <a href="https://www.biodiversitylibrary.org/bibliography/8123">published experiments</a> describe the comparison in more detail.
+| Container | Entry of air | Access to meat by flies | Result |
+|---|---|---|---|
+| Open | Yes | Yes | Maggots appeared on meat. |
+| Gauze-covered | Yes | No | No maggots on meat; eggs or larvae could appear on gauze. |
+| Sealed | Restricted | No | No maggots appeared. |
 
-Redi's experiment dealt with insects. It did not settle the question of microorganisms, which cannot ordinarily be seen without a microscope.
+**Importance of the gauze-covered container:** Gauze allowed air to enter but prevented flies from touching the meat. The absence of maggots could not simply be attributed to the absence of air.
 
-### Needham and Spallanzani: experiments with broth
+Redi concluded that maggots originated from flies rather than from meat. The meat merely provided nutrition for the developing larvae. The three-container comparison represents the logic of several trials, described in his <a href="https://www.biodiversitylibrary.org/bibliography/8123">published experiments</a>.
 
-| Scientist | Procedure and observation | Interpretation |
-|---|---|---|
-| **John Needham** | Heated nutrient infusions and closed the containers. Microorganisms subsequently appeared. | Interpreted growth as spontaneous generation. Inadequate heating or contamination could also account for the result. |
-| **Lazzaro Spallanzani** | Heated broth for longer and sealed the vessels tightly. Protected broth remained clear, whereas exposed broth could become contaminated. | Supported the survival or introduction of microorganisms rather than spontaneous generation. |
+Redi's experiment dealt with visible organisms. The possibility that microscopic organisms could arise spontaneously remained unresolved.
 
-**Limitation:** Sealing the vessels restricted air exchange. Pasteur addressed the objection that air was necessary for spontaneous generation by allowing air to enter while preventing contamination.
+#### b. John Needham's experiment (1740s)
 
-### Louis Pasteur's swan-neck flask
+With the development of microscopy, scientists discovered microorganisms in water, food and other materials. A liquid that looks clear may contain microbial cells that can multiply when nutrients are available.
 
-Pasteur's flask had an open neck with a deep bend. This shape allowed the air inside the flask to communicate with the surrounding atmosphere. It also provided a place where airborne dust and microorganisms could settle before reaching the liquid.
+<figure>
+<a href="https://media.biosins.com/media/v1/6d775e65e262db9c7f3596fe1d5103ab26004e92f566a13e68883ccf7001db65/assets/study/unit09/chapter10/heterocyst-bcc-original.jpg"><img src="https://media.biosins.com/media/v1/6d775e65e262db9c7f3596fe1d5103ab26004e92f566a13e68883ccf7001db65/assets/study/unit09/chapter10/heterocyst-bcc-original.jpg" width="3264" height="1840" loading="lazy" alt="Micrograph of chains of cyanobacterial cells." /></a>
+<figcaption>A real micrograph of cyanobacterial filaments, illustrating how microscopic organisms can be seen with a microscope. This is not a sample from Needham's experiment. Berkshire Community College Bioscience Image Library, <a href="https://commons.wikimedia.org/wiki/File:Heterocyst_in_Anaboena_%2834993459942%29.jpg">source</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Original image, unmodified.</figcaption>
+</figure>
+
+Needham investigated whether microorganisms could arise spontaneously in nutrient-rich liquids.
+
+1. He prepared nutrient-rich broth.
+2. He heated the broth and closed the containers.
+3. After some time, microbial growth was observed.
+
+Needham interpreted microbial growth as evidence for spontaneous generation. However, heating may not have destroyed all microorganisms, and contamination could have occurred before or during sealing.
+
+#### c. Lazzaro Spallanzani's experiment (1760s)
+
+Spallanzani modified the broth experiment by applying prolonged heating and tightly sealing the containers. Protected broth remained clear, whereas broth exposed to contamination developed microbial growth.
+
+He concluded that microorganisms originated from pre-existing microorganisms rather than the broth itself. Supporters of spontaneous generation argued that heating and sealing had excluded or destroyed the supposed vital force associated with air.
+
+A new experiment was needed in which air could enter without allowing microbial contamination.
+
+### C. Louis Pasteur's swan-neck flask experiment (1860s)
+
+Pasteur overcame the major limitation of Spallanzani's work by using a specially curved glass neck that allowed air to enter while preventing airborne particles from easily reaching the nutrient broth.
 
 <figure>
 <a href="https://media.biosins.com/media/v1/9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d/assets/study/unit09/chapter01/pasteur-wellcome.jpg"><img src="https://media.biosins.com/media/v1/9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d/assets/study/unit09/chapter01/pasteur-wellcome.jpg" alt="Archival photograph of a round glass flask with a long bent open neck" width="4040" height="2904" loading="lazy"></a>
 <figcaption>Historical swan-neck flask from the Wellcome image collection. Notice the low bend between the opening and the broth chamber. Credit: Wellcome Library, London, M0012521. <a href="https://commons.wikimedia.org/wiki/File:Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg">Original image</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unmodified.</figcaption>
 </figure>
 
-1. A nutrient infusion was placed in the flask and heated to destroy microorganisms present in it.
-2. The infusion was allowed to cool with the bent neck left open. Air could enter, while dust carrying microorganisms accumulated in the bend.
-3. The liquid remained free of detectable microbial growth when it was protected from contamination.
-4. When the neck was broken, or when the flask was tilted so that the broth touched the trapped material and was returned to the bulb, microorganisms could reach the nutrients. Growth then became visible.
+#### Principle of the experiment
+
+Air contains suspended particles, including dust, microbial cells and spores. When these enter the curved neck of the flask, they can become trapped in its lower region instead of reaching the broth.
+
+This arrangement separates exposure to air from exposure to microorganisms.
+
+#### Experimental procedure
+
+1. Nutrient broth was placed in a swan-neck flask and heated.
+2. The broth was allowed to cool with the neck open.
+3. Air entered, but dust and microorganisms were retained mainly in the curved neck.
+4. Protected broth remained free from detectable microbial growth.
+5. When the neck was broken, or the flask was tilted so the broth contacted trapped particles, microbial growth could occur.
 
 <figure>
 <a href="https://media.biosins.com/media/v1/d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55/assets/study/unit09/a1/pasteur.jpg"><img src="https://media.biosins.com/media/v1/d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55/assets/study/unit09/a1/pasteur.jpg" alt="Comparison of broth protected by a bent neck with broth exposed after the neck is removed" width="938" height="703" loading="lazy"></a>
 <figcaption>Comparison of the intact and broken-neck conditions. Credit: Carmel830, <a href="https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg">source and licensing</a>. Public-domain dedication by the creator. Unmodified.</figcaption>
 </figure>
 
-Interpretation: Both conditions began with heated broth. Growth depended on **subsequent contamination, not the availability of air**. The intact open neck admitted air while retaining airborne particles.
+#### Interpretation
 
-Pasteur's work supported **biogenesis**, the principle that new organisms under ordinary present-day biological conditions come from existing organisms. It also provided a foundation for techniques used to prevent microbial contamination.
+| Condition | Air enters | Microorganisms reach broth | Growth |
+|---|---|---|---|
+| Intact neck | Yes | Prevented under the experimental conditions | Absent |
+| Broken neck | Yes | Possible | Present after contamination |
+| Tilted flask | Yes | Trapped particles contact broth | Present after contamination |
 
-### Biogenesis and abiogenesis
+Since air was available in the intact flask but microbial growth did not occur, growth depended on contamination rather than simply the presence of air. Pasteur's experiments provided strong evidence against spontaneous generation under ordinary environmental conditions.
 
-The broth in Pasteur's experiment was already a mixture of organic substances. It was observed under the conditions of nineteenth-century Earth, with an existing atmosphere and existing microbial populations. The experiment did not recreate the environments of the earliest Earth, and it did not follow the slow formation of chemical systems capable of heredity.
+### D. Biogenesis and abiogenesis
 
-Modern research uses the term **abiogenesis** for the natural emergence of life from nonliving chemical systems. This is not the same claim as the historical spontaneous-generation theory that fully formed organisms repeatedly appear in decaying matter. A chemical origin of life requires an explanation for the formation of organic building blocks, their concentration and assembly, the origin of compartments, energy-dependent reactions and hereditary replication.
+#### a. Biogenesis
+
+**Biogenesis** is the principle that living organisms arise from pre-existing living organisms under ordinary biological conditions. Examples include binary fission in bacteria, budding in yeast and cell division in multicellular organisms.
+
+#### b. Abiogenesis
+
+Modern **abiogenesis** refers to the natural emergence of the earliest living systems from nonliving chemical substances through chemical and physical processes.
+
+| Characteristic | Spontaneous generation | Modern abiogenesis |
+|---|---|---|
+| Proposed process | Direct formation of organisms from ordinary nonliving matter | Emergence of living systems through chemical evolution |
+| Environment | Ordinary environmental conditions | Prebiotic environments |
+| Proposed products | Maggots, microorganisms and other organisms | Primitive living systems |
+| Scientific status | Experimentally rejected | Active area of scientific research |
+
+Pasteur's experiment rejected spontaneous generation but did not disprove modern abiogenesis. His experiment was conducted under conditions different from those of primitive Earth.
+
+### E. Summary of historical experiments
+
+| Scientist | Experimental material | Major contribution |
+|---|---|---|
+| Aristotle | Natural observations | Supported spontaneous generation |
+| Van Helmont | Wheat and soiled cloth | Claimed spontaneous formation of mice |
+| Francesco Redi | Meat and flies | Demonstrated the biological origin of maggots |
+| John Needham | Heated nutrient broth | Supported spontaneous generation |
+| Lazzaro Spallanzani | Heated and sealed broth | Provided evidence against spontaneous generation |
+| Louis Pasteur | Swan-neck flask | Distinguished air exposure from microbial contamination |
+
+These experiments established that organisms appearing under ordinary conditions could be explained through reproduction and contamination. However, if living organisms arise from pre-existing organisms, how did the first living system originate?
+
+To investigate this question, we must examine the environmental conditions that existed before life appeared on Earth.
