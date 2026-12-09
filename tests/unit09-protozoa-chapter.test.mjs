@@ -40,3 +40,9 @@ test('Protozoa 14.1 to 14.4 compare vacuoles, nuclei, pseudopodia and Rhizaria',
  assert.match(section(3),/<ol type="a"/);
  assert.match(section(4),/<th scope="row">Radiolarians<\/th>/);
 });
+
+test('Protozoa 14.5 and 14.6 separate transfer, recycling and host association',()=>{
+ const section=n=>page.match(new RegExp('<section[^>]+id="protozoa-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(section(5),/<strong>microbial loop<\/strong>[\s\S]*<ol[^>]*>[\s\S]*respired/);
+ assert.match(section(6),/<ul[^>]*>[\s\S]*wood-feeding termites[\s\S]*<strong>Alveolata<\/strong>/);
+});
