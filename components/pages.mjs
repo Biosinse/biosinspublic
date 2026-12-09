@@ -1,3 +1,4 @@
+import {biosinemaPages} from './biosinema.mjs';
 import {discoveryStory} from './explore-stories.mjs';
 import {explorePublication,exploreArchive,exploreContribution,exploreEditorialPolicy} from './explore-publication.mjs';
 import {experienceSections,experiencePage} from './explore-experiences.mjs';
@@ -123,7 +124,8 @@ const publicationOptions={styles:['/css/explore-publication.css','/css/daily-why
 const dailyOptions={styles:['/css/daily-why.css'],scripts:['/js/daily-why.js']};
 add(dailyWhyPath,'The Daily Why','Illustrated explanations of everyday scientific questions.','explore',dailyWhyLanding(),'daily-why-page',dailyOptions);
 for(const q of dailyQuestions)add(questionPath(q),q.title,q.deck,'explore',dailyWhyArticle(q),'daily-why-page',dailyOptions);
-add('/explore/','Explore','Extraordinary discoveries, remarkable stories and original scientific ideas.','explore',exploreLanding(),'explore-publication-page',publicationOptions);
+add('/explore/','Explore','Extraordinary discoveries, remarkable stories and original scientific ideas.','explore',exploreLanding(),'explore-publication-page',{...publicationOptions,styles:[...publicationOptions.styles,'/css/biosinema.css']});
+pages.push(...biosinemaPages());
 for(const [key,title,description] of experienceSections)add('/explore/'+key+'/',title,description,'explore',experiencePage(key),'explore-publication-page',{...publicationOptions,indexable:true,scripts:['/js/explore-experiences.js']});
 add('/explore/contribute/','Contribute to Explore','Share an original idea or article with BioSins Editorial.','explore',exploreContribution(),'explore-publication-page',publicationOptions);
 add('/explore/contribute/idea/','Share an idea','Send an original scientific question or observation by email.','explore',exploreContribution('idea'),'explore-publication-page',{...publicationOptions,scripts:['/js/explore-contributor.js']});
