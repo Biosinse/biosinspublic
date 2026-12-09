@@ -54,6 +54,11 @@ with sync_playwright() as p:
             reader=page.locator('[data-unit09-cellular="1"]')
             expect(reader.locator('section')).to_have_count(6)
             expect(reader.locator('img')).to_have_count(8)
+            expect(reader.locator('table')).to_have_count(12)
+            expect(reader.locator('ol[type=a]')).to_have_count(5)
+            assert reader.locator('ol[type=a]').first.evaluate('e=>getComputedStyle(e).listStyleType') == 'lower-alpha'
+            assert reader.locator('strong').count() >= 25
+            assert '**' not in reader.inner_text()
             expect(reader.locator('nav[aria-label="Chapter contents"] a')).to_have_count(6)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             rgb=page.locator('body').evaluate(r"e=>getComputedStyle(e).backgroundColor.match(/\d+/g).slice(0,3).map(Number)")
