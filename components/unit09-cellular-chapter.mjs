@@ -26,7 +26,7 @@ const figures = new Map([
 ]);
 
 function inline(line){
-  const tokens=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*([^*\n]+)\*/g;
+  const tokens=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
   let out='', last=0;
   for (const m of line.matchAll(tokens)){
     out += escape(line.slice(last,m.index));
@@ -34,7 +34,8 @@ function inline(line){
       const url=new URL(m[1]);
       if(url.username||url.password) throw Error('Invalid source URL in cellular chapter');
       out += '<a href="'+escape(url.href)+'">'+escape(m[2])+'</a>';
-    } else out += '<em>'+escape(m[3])+'</em>';
+    } else if(m[3]) out += '<strong>'+escape(m[3])+'</strong>';
+    else out += '<em>'+escape(m[4])+'</em>';
     last=m.index+m[0].length;
   }
   return out+escape(line.slice(last));
@@ -59,6 +60,21 @@ function readContent(){
     let paragraphs=0;
     const html=body.trim().split(/\n\s*\n/).map(block=>{
       if (/^#{2,3} /.test(block)) return '<h3>'+inline(block.replace(/^#+ /,''))+'</h3>';
+      if(n<=2){
+        const marker=block.match(/^\{\{figure-(\d+)\}\}$/);
+        if(marker){const f=figures.get(n)[Number(marker[1])-1];if(!f)throw Error('Unknown cellular figure marker');return figure(f,++visual);}
+        if(block.startsWith('|')){
+          const [header,separator,...rows]=block.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+          if(!separator.every(x=>/^:?-+:?$/.test(x))||!rows.every(x=>x.length===header.length))throw Error('Malformed cellular table');
+          return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,i)=>i===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+        }
+        if(/^(?:- |\d+\. |[a-z]\. )/.test(block)){
+          const letters=/^[a-z]\. /.test(block), ordered=letters||/^\d+\. /.test(block), tag=ordered?'ol':'ul', marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+          const lines=block.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed cellular list');
+          return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+        }
+        return '<p>'+inline(block.replaceAll('\n',' '))+'</p>';
+      }
       const text='<p>'+inline(block.replaceAll('\n',' '))+'</p>';
       const imageIndex=afterParagraphs.get(n).indexOf(++paragraphs);
       return imageIndex<0?text:text+figure(figures.get(n)[imageIndex],++visual);
