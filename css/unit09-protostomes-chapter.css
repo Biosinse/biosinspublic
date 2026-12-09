@@ -1,0 +1,15 @@
+[data-unit09-protostomes] .u09-protostomes-table table {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+[data-unit09-protostomes] .u09-protostomes-table th,
+[data-unit09-protostomes] .u09-protostomes-table td {
+  overflow-wrap: anywhere;
+  vertical-align: top;
+  white-space: normal;
+}
+[data-unit09-protostomes] .u09-protostomes-table tbody th {
+  width: 25%;
+}
