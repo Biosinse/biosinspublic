@@ -59,22 +59,24 @@ function photo(i,n){
  const attr=small&&large?' srcset="'+escape(small)+' 800w, '+escape(large)+' 1440w" sizes="(max-width: 720px) 90vw, '+(i===2?'720px':'470px')+'"':'';
  return figure(small||master,master,w,h,alt,cap+(small?' Resized display; full-size source unchanged.':''),n,attr);
 }
-const place=new Map([[3,[2,1]],[4,[2,2]],[5,[2,3]],[6,[2,4]]]);
 export function unit09CoevolutionChapter(study,next){
  let figureNumber=0;
  const sections=Array.from({length:6},(_,i)=>{
   const n=i+1,id='coevolution-'+n;
   const [,number,title,body]=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim().match(/^# (7\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='7.'+n)throw Error('Invalid Chapter 7 sequence');
-  let p=0,placed=false;
+  const media=new Set();
   const html=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
-   if(n===1){
-    if(s==='{{figure}}'){
-     if(placed)throw Error('Duplicate coevolution figure marker');
-     placed=true;
-     return draw(0,++figureNumber);
-    }
+   if(['{{figure}}','{{crossbill-pair}}','{{yucca-photo}}'].includes(s)){
+    if(media.has(s))throw Error('Duplicate coevolution media marker');
+    media.add(s);
+    if(s==='{{crossbill-pair}}'&&n===2)
+     return '<div class="u09-coevolution-pair" role="group" aria-label="Compare crossbill and lodgepole cone">'+photo(0,++figureNumber)+photo(1,++figureNumber)+'</div>';
+    if(s==='{{yucca-photo}}'&&n===3)return photo(2,++figureNumber);
+    if(s==='{{figure}}'&&n!==2)return draw(n===1?0:n-2,++figureNumber);
+    throw Error('Unexpected coevolution media marker');
+   }
       if(s.startsWith('|')){
         const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
         if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed coevolution table');
@@ -85,16 +87,9 @@ export function unit09CoevolutionChapter(study,next){
         const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed coevolution list');
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
-    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
-   }
-   const destination=place.get(n);
-   p++;let extra='';
-   if(n===2&&p===1)extra+='<div class="u09-coevolution-pair" role="group" aria-label="Compare crossbill and lodgepole cone">'+photo(0,++figureNumber)+photo(1,++figureNumber)+'</div>';
-   if(destination?.[0]===p)extra+=draw(destination[1],++figureNumber);
-   if(n===3&&p===2)extra+=photo(2,++figureNumber);
-   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
+   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
-  if(n===1&&!placed)throw Error('Missing introductory coevolution figure');
+  if(media.size!==(n===3?2:1))throw Error('Missing coevolution media');
   return {id,number,title,html};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-coevolution="1">'

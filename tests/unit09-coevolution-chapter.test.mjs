@@ -36,3 +36,18 @@ test('Coevolution 7.1 distinguishes reciprocity and keeps the original figure be
  assert.match(part,/<ul class="u09a1-teaching-list">/);
  assert.doesNotMatch(part,/\{\{|\*\*/);
 });
+
+test('Coevolution 7.2 to 7.6 keep original media while distinguishing ecological mechanisms',()=>{
+ const part=n=>h.match(new RegExp('<section[^>]+id="coevolution-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [crossbill,yucca,mosaic,cycle,mimic]=[2,3,4,5,6].map(part);
+ for(const s of [crossbill,yucca,mosaic,cycle,mimic]){
+  assert.match(s,/<strong>/);
+  assert.match(s,/<table>/);
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(crossbill,/Compare crossbill and lodgepole cone[\s\S]+data-coevolution-figure="2"[\s\S]+data-coevolution-figure="3"/);
+ assert.match(yucca,/data-coevolution-figure="4"[\s\S]+data-coevolution-figure="5"/);
+ assert.match(mosaic,/<\/table><\/div>\s*<figure[^>]+data-coevolution-figure="6"/);
+ assert.match(cycle,/<\/ol>\s*<figure[^>]+data-coevolution-figure="7"/);
+ assert.match(mimic,/<\/table><\/div>\s*<figure[^>]+data-coevolution-figure="8"/);
+});
