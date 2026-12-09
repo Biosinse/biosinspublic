@@ -86,6 +86,6 @@ export function unit09CellularChapter(study,nextChapter){
     +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
     +content.map(({title,id,num})=>'<li><a href="#'+id+'"><span class="u09-origin-number">'+num+'</span> '+escape(title)+'</a></li>').join('')
     +'</ol></nav>'
-    +content.map(({title,id,num,html,aliases})=>'<section class="u09a1-section" id="'+id+'" aria-labelledby="'+id+'-title">'+aliases.map(n=>'<span class="u09-legacy-anchor" id="a2-'+n+'" aria-hidden="true"></span>').join('')+'<h2 id="'+id+'-title">'+num+' '+escape(title)+'</h2>'+html+(id==='cellular-4'?'<p><a class="text-link" href="'+biosinemaWithinUs+'">Watch on BioSinema: Within Us — The origin of mitochondria (3 min)</a></p>':'')+'</section>').join('')
+    +content.map(({title,id,num,html,aliases})=>'<section class="u09a1-section" id="'+id+'" aria-labelledby="'+id+'-title">'+aliases.map(n=>'<span class="u09-legacy-anchor" id="a2-'+n+'" aria-hidden="true"></span>').join('')+'<h2 id="'+id+'-title">'+num+' '+escape(title)+'</h2>'+html+(id==='cellular-4'?'<p><a class="text-link" href="'+biosinemaWithinUs+'">Watch on BioSinema: Within Us (The origin of mitochondria, 3 min)</a></p>':'')+'</section>').join('')
     +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a1/">Previous: Origin of Life</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(nextChapter?'<a href="'+escape(nextChapter)+'">Next: Mechanisms of Evolution</a>':'')+'</nav></article>';
 }
