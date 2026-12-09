@@ -12,7 +12,7 @@ test('audited chapter renders all eight text sections, an introduction, thirteen
  assert.equal((html.match(/<table>/g)||[]).length,19);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
- assert.match(html,/<h4>a\. Francesco Redi's experiment \(1668\)<\/h4>/);
+ assert.match(html,/<h4>a\. Francesco Redi&#39;s experiment \(1668\)<\/h4>/);
  assert.match(html,/<strong>abiogenesis<\/strong>/);
  assert.match(html,/<strong>ribozymes<\/strong>/);
  assert.match(html,/<strong>mutually dependent RNA enzymes<\/strong>/);
