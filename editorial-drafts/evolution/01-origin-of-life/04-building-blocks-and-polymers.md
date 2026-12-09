@@ -35,7 +35,7 @@ A **peptide bond** links the carboxyl group of one amino acid to the amino group
 - **Condensation:** Bond formation represented by the release of water.
 - **Hydrolysis:** Bond cleavage through reaction with water.
 
- The net reaction does not imply that free amino acids spontaneously polymerise when mixed in a dry container. Reaction rates, side products, available energy and the stability of each product still matter. Living cells solve these problems with activated starting materials and molecular machinery.
+The net reaction does not imply that free amino acids spontaneously polymerise when mixed in a dry container. Reaction rates, side products, available energy and the stability of each product still matter. Living cells solve these problems with activated starting materials and molecular machinery.
 
 Repeated wet and dry periods offer a possible route without cells. Drying can bring molecules together and reduce the amount of free water. Rewetting can redistribute reactants and products. In model experiments, Jay Forsythe and colleagues found that small molecules called hydroxy acids helped amino acids become part of chains during such cycles. The products included *depsipeptides*, which contain both ester bonds and peptide bonds. This is evidence for a route to some peptide linkages, not for the spontaneous formation of modern proteins.
 
