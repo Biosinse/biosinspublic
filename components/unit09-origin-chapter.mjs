@@ -15,12 +15,14 @@ const sources=[
 ];
 const originals=[
  'redi-controlled-comparison.svg','zircon-two-lines-of-evidence.svg','miller-circulation.svg',
- 'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg'
+ 'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg','chemical-evolution-overview.svg'
 ];
 const media=[
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
  ['d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55','a1/pasteur.jpg'],
- ['1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8','chapter01/strelley-pool.jpg']
+ ['1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8','chapter01/strelley-pool.jpg'],
+ ['081f249f762f6ee9d0d3b2f2ae764eb5d68d9a1da23420f76e9340b301541911','chapter14/paramecium-documentary.jpg'],
+ ['6d775e65e262db9c7f3596fe1d5103ab26004e92f566a13e68883ccf7001db65','chapter10/heterocyst-bcc-original.jpg']
 ].map(([hash,path])=>'https://media.biosins.com/media/v1/'+hash+'/assets/study/unit09/'+path);
 const assets=[...originals.map(name=>'figures/'+name),...media];
 
@@ -66,15 +68,11 @@ function table(block){
  return '<div class="u09a1-table"><table><thead><tr>'+head.map(c=>'<th scope="col">'+inline(c)+'</th>').join('')
   +'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((c,i)=>i===0?'<th scope="row">'+inline(c)+'</th>':'<td>'+inline(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 }
-function readSections(){
- let item=0;
- return sources.map(([path,aliases],index)=>{
-  const raw=readFileSync(new URL(path,directory),'utf8').trim().replace(/^# [^\n]+\n+/, '');
-  const [,number,title,body]=raw.match(/^## (1\.\d+) ([^\n]+)\s*\n([\s\S]*)$/)||[];
-  if(number!=='1.'+(index+1))throw Error('Chapter 1 sections are not in reading order');
-  const html=body.split(/\n\s*\n/).map(b=>{
-   if(b.startsWith('<figure>'))return figure(b,++item);
+function renderBlocks(body,numberFigure){
+ return body.trim().split(/\n\s*\n/).map(b=>{
+   if(b.startsWith('<figure>'))return figure(b,numberFigure());
    if(b.startsWith('### '))return '<h3>'+inline(b.slice(4))+'</h3>';
+   if(b.startsWith('#### '))return '<h4>'+inline(b.slice(5))+'</h4>';
    if(b.startsWith('|'))return table(b);
    if(/^(?:- |\d+\. |[a-z]\. )/.test(b)){
     const letters=/^[a-z]\. /.test(b),ordered=letters||/^\d+\./.test(b),tag=ordered?'ol':'ul';
@@ -84,16 +82,27 @@ function readSections(){
    }
    return '<p>'+inline(b.replaceAll('\n',' '))+'</p>';
   }).join('\n');
-  return {id:'origin-'+(index+1),number,title,html,aliases};
+}
+function readSections(numberFigure){
+ return sources.map(([path,aliases],index)=>{
+  const raw=readFileSync(new URL(path,directory),'utf8').trim().replace(/^# [^\n]+\n+/, '');
+  const [,number,title,body]=raw.match(/^## (1\.\d+) ([^\n]+)\s*\n([\s\S]*)$/)||[];
+  if(number!=='1.'+(index+1))throw Error('Chapter 1 sections are not in reading order');
+  return {id:'origin-'+(index+1),number,title,html:renderBlocks(body,numberFigure),aliases};
  });
 }
 
 export function unit09OriginChapter(){
- const sections=readSections();
+ let item=0;
+ const numberFigure=()=>++item;
+ const introduction=readFileSync(new URL('00-introduction.md',directory),'utf8').trim().replace(/^### Introduction\n+/, '');
+ const introHtml=renderBlocks(introduction,numberFigure);
+ const sections=readSections(numberFigure);
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-origin="1">'
  +'<nav aria-label="Chapter contents" class="u09-origin-contents"><h2>Chapter contents</h2><ol>'
  +sections.map(({id,number,title})=>'<li><a href="#'+id+'"><span class="u09-origin-number">'+number+'</span> '+escape(title)+'</a></li>').join('')
  +'</ol></nav>'
+ +'<div class="u09a1-section u09-introduction" id="origin-introduction" aria-labelledby="origin-introduction-title"><h2 id="origin-introduction-title">Introduction</h2>'+introHtml+'</div>'
  +sections.map(({id,number,title,html,aliases})=>'<section class="u09a1-section" id="'+id+'" aria-labelledby="'+id+'-title">'
  +aliases.map(n=>'<span class="u09-legacy-anchor" id="a1-'+n+'" aria-hidden="true"></span>').join('')
  +'<h2 id="'+id+'-title">'+number+' '+escape(title)+'</h2>'+html+'</section>').join('')
