@@ -26,14 +26,15 @@ const derivatives={
 };
 
 function inline(s){
- const t=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*([^*\n]+)\*/g;
+ const t=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
  let out='',at=0;
  for(const m of s.matchAll(t)){
   out+=escape(s.slice(at,m.index));
   if(m[1]){
    const u=new URL(m[1]);if(u.username||u.password)throw Error('Invalid speciation source');
    out+='<a href="'+escape(u.href)+'">'+escape(m[2])+'</a>';
-  }else out+='<em>'+escape(m[3])+'</em>';
+  }else if(m[3])out+='<strong>'+escape(m[3])+'</strong>';
+  else out+='<em>'+escape(m[4])+'</em>';
   at=m.index+m[0].length;
  }
  return out+escape(s.slice(at));
@@ -59,9 +60,28 @@ export function unit09SpeciationChapter(study,nextChapter){
   const raw=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim();
   const [,number,title,body]=raw.match(/^# (4\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='4.'+n)throw Error('Out-of-order speciation section');
-  let p=0;
+  let p=0,placed=false;
   const content=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+   if(n<=4){
+     if(s==='{{figure}}'){
+       if(n===1||placed)throw Error('Unexpected speciation figure marker');
+       placed=true;
+       const [asset,alt,caption]=originals[slot.get(n)];
+       return figure(prefix+asset,alt,caption,960,620,++image);
+     }
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed speciation table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed speciation list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
+     return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
+   }
    p++;
    let extra='';
    if(after.get(n)===p){
@@ -74,6 +94,7 @@ export function unit09SpeciationChapter(study,nextChapter){
    }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
   }).join('\n');
+  if(n>=2&&n<=4&&!placed)throw Error('Missing speciation figure');
   return {id,number,title,content};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-speciation="1">'

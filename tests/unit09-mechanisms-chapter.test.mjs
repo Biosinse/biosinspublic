@@ -30,8 +30,8 @@ test('the stable Unit 09 Study hub and Chapter 2 reach the indexable Chapter 3',
  assert.notEqual(page.libraryHidden,true);assert.equal(p.filter(x=>x.path===route+'a3/').length,1);
 });
 
-test('reconstructed mechanisms sections 3.1 through 3.5 render native textbook structures and preserve references',()=>{
- for(let n=1;n<=5;n++){
+test('reconstructed mechanisms sections 3.1 through 3.6 render native textbook structures and preserve references',()=>{
+ for(let n=1;n<=6;n++){
    const section=html.match(new RegExp('<section [^>]*id="mechanisms-'+n+'"[\\s\\S]*?</section>'))?.[0];
    assert.ok(section,'missing section '+n);
    assert.match(section,/<strong>[^<]+<\/strong>/);
@@ -43,4 +43,11 @@ test('reconstructed mechanisms sections 3.1 through 3.5 render native textbook s
  for(const url of ['https://pubmed.ncbi.nlm.nih.gov/17779291/','https://pubmed.ncbi.nlm.nih.gov/28563214/','https://pubmed.ncbi.nlm.nih.gov/11976447/','https://academic.oup.com/evolut/article-abstract/10/4/367/6868606','https://pubmed.ncbi.nlm.nih.gov/18648389/'])assert.ok(html.includes(url),url);
  assert.match(html,/<strong>Genetic drift<\/strong>/);
  assert.match(html,/<ol type="a" class="u09a1-teaching-list">/);
+});
+
+test('combined evolutionary processes preserve quantitative models and cited studies',()=>{
+ assert.match(html,/q ≈ √\(u\/s\)/);
+ assert.match(html,/2Nμ × 1\/\(2N\) = μ/);
+ for(const id of ['20929847','40720660','10666704'])assert.ok(html.includes('https://pubmed.ncbi.nlm.nih.gov/'+id+'/'));
+ assert.ok(html.includes('https://www.nature.com/articles/217624a0'));
 });

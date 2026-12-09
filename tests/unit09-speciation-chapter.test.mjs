@@ -33,3 +33,16 @@ test('Speciation is present in Study on its own indexable route and links to Cha
  assert.ok(prev.content.includes(study+'a4/'));assert.ok(cur.content.includes(study+'a3/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
 });
+
+test('speciation sections 4.1 through 4.4 use native textbook structures',()=>{
+ for(let n=1;n<=4;n++){
+  const s=html.match(new RegExp('<section [^>]*id="speciation-'+n+'"[\\s\\S]*?</section>'))?.[0];
+  assert.ok(s);
+  assert.match(s,/<strong>[^<]+<\/strong>/);
+  assert.match(s,/<(?:ol|ul)[^>]*class="u09a1-teaching-list"/);
+  assert.match(s,/<table>/);
+  assert.equal((s.match(/<figure /g)||[]).length,n===1?0:1);
+  assert.doesNotMatch(s,/\{\{figure\}\}|\*\*/);
+ }
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/2046543/','https://pubmed.ncbi.nlm.nih.gov/17124320/','https://zenodo.org/records/1428440','https://www.nature.com/articles/336061a0','https://pnas.org/doi/full/10.1073/pnas.1730757100'])assert.ok(html.includes(url),url);
+});
