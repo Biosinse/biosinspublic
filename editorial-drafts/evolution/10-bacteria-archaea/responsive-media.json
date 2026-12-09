@@ -1,0 +1,17 @@
+{
+  "halo": {
+    "small": "https://media.biosins.com/media/v1/d51376e5e9066fce2e45c56f2d118973f1394248a4b8ce597991e35a6c57512d/assets/study/unit09/chapter10/haloquadratum-plos-fig1-640.webp",
+    "large": "https://media.biosins.com/media/v1/2239e5990a9a4d9dd6ddd23dd23b8c4a3c9af97437c6e9c3c2de8164c4dac4b0/assets/study/unit09/chapter10/haloquadratum-plos-fig1-1100.webp",
+    "original": "https://media.biosins.com/media/v1/8cd6cb57fbe2cf70c3f08d36ca58651806e4379a1726d93dc9928dc40e37cc4c/assets/study/unit09/chapter10/haloquadratum-plos-fig1-full.png",
+    "publisherOriginal": "https://media.biosins.com/media/v1/876197424267c3758f637ca2ee8092d289e069c905b2d76e84edffd5f2ed72bb/assets/study/unit09/chapter10/haloquadratum-plos-fig1.tif",
+    "width": 2168,
+    "height": 2088
+  },
+  "heterocyst": {
+    "small": "https://media.biosins.com/media/v1/4a46417793692fdc3f83343a06b08cb1693de4787d147f20f37ed71d3f797fb0/assets/study/unit09/chapter10/heterocyst-bcc-original-640.webp",
+    "large": "https://media.biosins.com/media/v1/ed001723c5167b84db5fd450b000235cca2523dbbf9c7848737c995e80fdce22/assets/study/unit09/chapter10/heterocyst-bcc-original-1100.webp",
+    "original": "https://media.biosins.com/media/v1/6d775e65e262db9c7f3596fe1d5103ab26004e92f566a13e68883ccf7001db65/assets/study/unit09/chapter10/heterocyst-bcc-original.jpg",
+    "width": 3264,
+    "height": 1840
+  }
+}

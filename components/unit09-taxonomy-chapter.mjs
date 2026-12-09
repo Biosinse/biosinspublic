@@ -47,7 +47,7 @@ function characterTable(){
  '</tr></thead><tbody>'+matrix.map((r,i)=>'<tr><th scope="row">'+String.fromCharCode(65+i)+'</th>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+
  '</tbody></table><p class="u09-taxonomy-key">'+labels.map((x,i)=>(i+1)+': '+x.toLowerCase()).join('; ')+'.</p></div>';
 }
-export function unit09TaxonomyChapter(study){
+export function unit09TaxonomyChapter(study,next){
  let f=0;
  const sections=Array.from({length:6},(_,i)=>{
   const n=i+1,id='taxonomy-'+n;
@@ -73,6 +73,6 @@ export function unit09TaxonomyChapter(study){
  +'<nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
  +sections.map(s=>'<li><a href="#'+s.id+'"><span class="u09-origin-number">'+s.num+'</span> '+escape(s.title)+'</a></li>').join('')
  +'</ol></nav>'+sections.map(s=>'<section class="u09a1-section" id="'+s.id+'" aria-labelledby="'+s.id+'-title"><h2 id="'+s.id+'-title">'+s.num+' '+escape(s.title)+'</h2>'+s.content+'</section>').join('')
- +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a8/">Previous: Human Evolution</a><a href="'+escape(study)+'">All Unit 09 chapters</a></nav></article>';
+ +'<nav class="study-pager" aria-label="Chapter navigation"><a href="'+escape(study)+'a8/">Previous: Human Evolution</a><a href="'+escape(study)+'">All Unit 09 chapters</a>'+(next?'<a href="'+escape(next)+'">Next: Bacteria and Archaea</a>':'')+'</nav></article>';
 }
 export const unit09TaxonomyAssets=()=>diagrams.map(([name])=>({path:prefix.slice(1)+name,bytes:readFileSync(new URL('figures/'+name,source))}));
