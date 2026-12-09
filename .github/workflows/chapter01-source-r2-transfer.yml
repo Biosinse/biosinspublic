@@ -1,0 +1,53 @@
+name: Chapter 1 licensed original imagery R2 transfer
+on:
+  push:
+    branches: ['staging/unit09-chapter01-source-r2']
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Fetch original source images and verify R2 bytes
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          AWS_DEFAULT_REGION: auto
+        run: |
+          set -euo pipefail
+          test -n "$AWS_ACCESS_KEY_ID" && test -n "$AWS_SECRET_ACCESS_KEY" && test -n "$R2_ENDPOINT"
+          mkdir -p /tmp/chapter01
+          cd /tmp/chapter01
+          failures=0
+          while read -r name url; do
+            if ! curl --fail --silent --show-error --location --retry 2 --user-agent 'BioSins scientific educational image archive (biosins.com)' "$url" -o "$name"; then
+              echo "SOURCE_FAILED $name"; failures=$((failures+1)); continue
+            fi
+            if [ "$(file -b --mime-type "$name")" != image/jpeg ]; then
+              echo "TYPE_FAILED $name"; failures=$((failures+1)); continue
+            fi
+            file "$name"
+            hash="$(sha256sum "$name" | cut -d' ' -f1)"
+            key="media/v1/$hash/assets/study/unit09/chapter01/$name"
+            if aws s3 cp "$name" "s3://biosins-media/$key" --endpoint-url "$R2_ENDPOINT" --content-type image/jpeg --cache-control 'public,max-age=31536000,immutable' --only-show-errors && curl --fail --silent --show-error --retry 3 --retry-all-errors "https://media.biosins.com/$key" -o "$name.returned" && cmp "$name" "$name.returned"; then
+              echo "VERIFIED $name https://media.biosins.com/$key"
+            else
+              echo "UPLOAD_FAILED $name"; failures=$((failures+1))
+            fi
+          done <<'SOURCES'
+          nasa-ames-chemical-evolution.jpg https://upload.wikimedia.org/wikipedia/commons/d/df/NASA-Ames_Experiment.jpg
+          hud-nucleotide-formation-fig1.jpg https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-018-07389-2/MediaObjects/41467_2018_7389_Fig1_HTML.jpg
+          nakashima-coacervate-growth-fig3.jpg https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-021-24111-x/MediaObjects/41467_2021_24111_Fig3_HTML.jpg
+          hammerhead-5eaq.jpg https://cdn.rcsb.org/images/structures/ea/5eaq/5eaq_assembly-1.jpeg
+          rnase-p-3q1q.jpg https://cdn.rcsb.org/images/structures/q1/3q1q/3q1q_assembly-1.jpeg
+          ribosomal-subunit-1ffk.jpg https://cdn.rcsb.org/images/structures/ff/1ffk/1ffk_assembly-1.jpeg
+          east-pacific-rise-black-smoker.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ
+          lost-city-carbonate-tower.jpg https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg
+          grand-prismatic-spring.jpg https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg
+          hamelin-pool-stromatolites.jpg https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg
+          temagami-banded-iron.jpg https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg
+          SOURCES
+          test "$failures" -eq 0
