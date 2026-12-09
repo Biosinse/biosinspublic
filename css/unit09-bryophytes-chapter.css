@@ -1,0 +1,15 @@
+[data-unit09-bryophytes] .u09-bryophytes-table table {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+[data-unit09-bryophytes] .u09-bryophytes-table th,
+[data-unit09-bryophytes] .u09-bryophytes-table td {
+  overflow-wrap: anywhere;
+  vertical-align: top;
+  white-space: normal;
+}
+[data-unit09-bryophytes] .u09-bryophytes-table tbody th {
+  width: 34%;
+}
