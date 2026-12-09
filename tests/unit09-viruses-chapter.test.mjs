@@ -12,11 +12,12 @@ test('Viruses chapter has six sections, two concept diagrams, and one credited e
  assert.doesNotMatch(page,/Internal source|\{\{|Working draft|—|--/);
 });
 test('Conceptual comparison uses the seven groups and proper table semantics',()=>{
- assert.match(page,/<caption>Seven genome-to-message groups<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,7);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
- assert.match(page,/Single-stranded RNA with a DNA intermediate/);
- assert.match(page,/Double-stranded DNA with an RNA intermediate/);
+ const groups=page.match(/<div class="u09-viruses-table">([\s\S]*?)<\/div>/)?.[1]||'';
+ assert.match(groups,/<caption>Seven genome-to-message groups<\/caption>/);
+ assert.equal([...groups.matchAll(/<th scope="row">/g)].length,7);
+ assert.equal([...groups.matchAll(/<th scope="col">/g)].length,2);
+ assert.match(groups,/Single-stranded RNA with a DNA intermediate/);
+ assert.match(groups,/Double-stranded DNA with an RNA intermediate/);
 });
 test('Two original vector assets include descriptions and 15 marks each',()=>{
  const assets=unit09VirusesAssets();assert.equal(assets.length,2);
@@ -32,4 +33,13 @@ test('Study index and Bacteria and Archaea point to the unique, search-visible C
  assert.equal(p.filter(x=>x.path===hub+'c2/').length,1);
  assert.ok(h.content.includes(hub+'c2/'));assert.ok(prior.content.includes(hub+'c2/'));assert.ok(cur.content.includes(hub+'c1/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Viruses 11.1 and 11.2 retain native structural comparisons and contextual emphasis',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="viruses-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [structure,groups]=[1,2].map(part);
+ assert.match(structure,/<strong>virion<\/strong>/);
+ assert.match(structure,/<table>[\s\S]+data-viruses-figure="1"[\s\S]+<ol type="a"[\s\S]+data-viruses-figure="2"/);
+ assert.match(groups,/<strong>Baltimore classification<\/strong>[\s\S]+<caption>Seven genome-to-message groups/);
+ assert.doesNotMatch(structure+groups,/\{\{|\*\*/);
 });
