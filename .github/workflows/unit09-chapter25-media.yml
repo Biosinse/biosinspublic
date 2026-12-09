@@ -1,0 +1,70 @@
+name: Verify Unit 09 Chapter 25 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter25-transfer']
+    paths: ['.github/workflows/unit09-chapter25-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter25-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter25-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter25
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/7/70/Coscinasterias_muricata%2C_mouth_and_tube_feet.jpg' -o "$dest/tube-feet-documentary.jpg"
+          printf '%s  %s\n' '1d593edea5fe7d2650e14ef3b6fbfae28130979a360831b243850e15d7adacda' "$dest/tube-feet-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/7/72/Eichelwurm.jpg' -o "$dest/acorn-worm-documentary.jpg"
+          printf '%s  %s\n' 'e86de062151e8986dca1532a3c88db9d6a9eef7d78ce11c5111fde272cdab914' "$dest/acorn-worm-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/c/cc/Front_end_of_a_lancelet_showing_buccal_cirri_and_gills.jpg' -o "$dest/lancelet-head-documentary.jpg"
+          printf '%s  %s\n' '7518fa00c8a73867741da3a7d414eb5e697f9f779708951cd15695f5f64c4efa' "$dest/lancelet-head-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/1/1f/Tiktaalik_Field_Museum.jpg' -o "$dest/tiktaalik-display-documentary.jpg"
+          printf '%s  %s\n' 'a21e2b82569ba71bfa70ef711ce57b179fddc9438b50e5b6d0788716c1957978' "$dest/tiktaalik-display-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter25')
+          for name,ext,size in [('tube-feet', 'jpg', (3000, 1995)), ('acorn-worm', 'jpg', (2288, 1712)), ('lancelet-head', 'jpg', (953, 740)), ('tiktaalik-display', 'jpg', (4752, 3168))]:
+              with Image.open(base/f'{name}-documentary.{ext}') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB','RGBA') and not original.getexif().get_ifd(34853)
+                  for w in (480,900):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter25/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter25-media.json
+          cat unit09-chapter25-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter25-media
+          path: unit09-chapter25-media.json
+          if-no-files-found: error
