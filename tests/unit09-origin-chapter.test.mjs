@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 63 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 67 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,63);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,63);
+ assert.equal((html.match(/<img /g)||[]).length,67);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,67);
  assert.equal((html.match(/<table>/g)||[]).length,50);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
@@ -52,6 +52,7 @@ test('audited chapter renders all eight text sections, an introduction, 63 image
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
  for (const name of ['redi-realistic.png','needham-spallanzani-realistic.png','pasteur-realistic.png','early-earth-realistic.png','classical-atmosphere-realistic.png']) assert.ok(html.includes(name),name);
+ for (const url of ["https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg","https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/images/rgb/Q2-1rgb.jpg","https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Firehole_Spring_landscape_20240905.jpg","https://upload.wikimedia.org/wikipedia/commons/6/69/Montmorillonite1.jpg"]) assert.ok(html.includes(url),url);
  const owned=unit09ChapterAssets();assert.equal(owned.length,47);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
