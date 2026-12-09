@@ -9,7 +9,10 @@ test('audited chapter renders all eight text sections, ten images and all legacy
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
  assert.equal((html.match(/<img /g)||[]).length,10);
  assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,10);
- assert.equal((html.match(/<table>/g)||[]).length,8);
+ assert.equal((html.match(/<table>/g)||[]).length,14);
+ assert.match(html,/<strong>Heredity<\/strong>/);
+ assert.match(html,/<strong>biosignature<\/strong>/);
+ assert.match(html,/<strong>Serpentinisation<\/strong>/);
  assert.match(html,/<ol type="a" class="u09a1-teaching-list">/);
  assert.match(html,/<strong>Chemical evolution<\/strong>/);
  assert.match(html,/<strong>Coacervates<\/strong>/);
