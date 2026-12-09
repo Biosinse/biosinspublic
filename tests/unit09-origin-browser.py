@@ -61,8 +61,9 @@ with sync_playwright() as p:
             expect(reader.locator("section")).to_have_count(8)
             expect(reader.locator("#origin-introduction h2")).to_have_text("Introduction")
             expect(reader.locator("#origin-1 h4").first).to_have_text("a. Theory of special creation")
-            expect(reader.locator("figure")).to_have_count(13)
-            expect(reader.locator("table")).to_have_count(19)
+            expect(reader.locator("#origin-2 h2")).to_have_text("1.2 Primitive Earth and the Early Atmosphere")
+            expect(reader.locator("figure")).to_have_count(17)
+            expect(reader.locator("table")).to_have_count(21)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
             assert reader.locator("ol[type=a]").first.evaluate("e => getComputedStyle(e).listStyleType") == "lower-alpha"
