@@ -1,0 +1,23 @@
+{
+  "fern-coil": {
+    "width": 2299,
+    "height": 3103,
+    "small": "https://media.biosins.com/media/v1/5600183a65290c2bb7a5895c1087dcabcf90199d41040cbfea9a505b0ae88c2b/assets/study/unit09/chapter19/fern-coil-640.webp",
+    "large": "https://media.biosins.com/media/v1/fc66ebd1733c24d2808c67182e849512ed56c5fb19c90d344f479125ba53e411/assets/study/unit09/chapter19/fern-coil-1100.webp",
+    "original": "https://media.biosins.com/media/v1/709b9d652834c91337778a9be92d7e4a9628a648367dd1eb4c62634c5bfb14ef/assets/study/unit09/chapter19/fern-coil-documentary.jpg"
+  },
+  "fern-sori": {
+    "width": 1697,
+    "height": 2442,
+    "small": "https://media.biosins.com/media/v1/e5731dcc55649997fa7f47f38d765792ef63f2cb59b7c01dd57ea5fc7cca858a/assets/study/unit09/chapter19/fern-sori-640.webp",
+    "large": "https://media.biosins.com/media/v1/c9c6adc4d96e8991ae3834334ba253d0f35f2c774e10926f72f497f671c526ca/assets/study/unit09/chapter19/fern-sori-1100.webp",
+    "original": "https://media.biosins.com/media/v1/17182da6ad488535b5954170c03a7202bd70df5587f5a709af3bc3020c488c72/assets/study/unit09/chapter19/fern-sori-documentary.jpg"
+  },
+  "fern-gametophyte": {
+    "width": 1294,
+    "height": 1056,
+    "small": "https://media.biosins.com/media/v1/ebafe0f7fcefeee5d0eb3c9b756406704aacd58f7c07a146f97dd54e11e2f656/assets/study/unit09/chapter19/fern-gametophyte-640.webp",
+    "large": "https://media.biosins.com/media/v1/0993d50f9cffa200144714f2ffce0950bb5143f0e06bde78d7c090c81eadb291/assets/study/unit09/chapter19/fern-gametophyte-1100.webp",
+    "original": "https://media.biosins.com/media/v1/eeef0a1364ff1eb1001866c4a2b36a03953f81ef583ff7e6a049f2f44f7817ee/assets/study/unit09/chapter19/fern-gametophyte-documentary.jpg"
+  }
+}
