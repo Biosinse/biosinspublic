@@ -1,4 +1,5 @@
 import {unit13Sections} from '../data/csir-unit13-study-index.mjs';
+import {unit13RecognitionPalindromes} from './unit13-recognition-palindromes.mjs';
 import {unit13RestrictionNomenclature} from './unit13-restriction-nomenclature.mjs';
 import {unit13RestrictionStudy} from './unit13-restriction-study.mjs';
 import {tetrapodsAmniotesChapterTitle,tetrapodsAmniotesChapterDescription,unit09TetrapodsAmniotesChapter} from './unit09-tetrapods-amniotes-chapter.mjs';
@@ -235,7 +236,7 @@ for(const e of examDirectory){
   const study=ur+'study/';
   const pad=n=>String(n).padStart(2,'0');
   const back=(label,url)=>'<nav class="study-pager" aria-label="Study navigation">'+button(label,url,'outline')+'</nav>';
-  const chapterLessons=new Map([[0,unit13RestrictionStudy],[2,unit13RestrictionNomenclature]]);
+  const chapterLessons=new Map([[0,unit13RestrictionStudy],[2,unit13RestrictionNomenclature],[3,unit13RecognitionPalindromes]]);
   const lessonCount=chapterLessons.size;
   const notice='<div class="directory-notice"><strong>Textbook study pathway</strong><p>Choose a section, then a chapter and an individual concept. Published notes are labelled Available; planned lessons are not presented as completed.</p></div>';
   for(const section of unit13Sections){
