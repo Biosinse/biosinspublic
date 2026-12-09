@@ -21,11 +21,11 @@ jobs:
               req=urllib.request.Request(url,headers={'User-Agent':'BioSins scientific education (biosins.com)'})
               with urllib.request.urlopen(req, timeout=45) as f: return f.read()
           base='https://www.ebi.ac.uk/europepmc/webservices/rest/'
-          for pmc,num,stem in [('PMC6289966',1,'hud-nucleotide-formation-fig1'),('PMC8217494',3,'nakashima-coacervate-growth-fig3'),('PMC5963881',5,'wacey-dresser-pseudofossils-fig5')]:
+          for pmc,num,stem in [('PMC8217494',3,'nakashima-coacervate-growth-fig3'),('PMC5963881',5,'wacey-dresser-pseudofossils-fig5')]:
               try:
                   root=ET.fromstring(get(base+pmc+'/fullTextXML'))
-                  fig=next(f for f in root.iter('fig') if re.fullmatch(r'Fig(?:ure)?\.?\s*'+str(num)+r'\.?', (f.findtext('label') or '').strip(),re.I))
-                  graphic=fig.find('graphic')
+                  fig=next(f for f in root.iter('fig') if f.get('id','').lower() in ('f'+str(num),'fig'+str(num)) or re.fullmatch(r'Fig(?:ure)?\.?\s*'+str(num)+r'\.?', (f.findtext('label') or '').strip(),re.I))
+                  graphic=next(iter(fig.iter('graphic')))
                   href=graphic.attrib['{http://www.w3.org/1999/xlink}href']
                   print('FIGURE',pmc,num,href,' '.join(fig.find('caption').itertext())[:1400])
                   archive=zipfile.ZipFile(io.BytesIO(get(base+pmc+'/supplementaryFiles?includeInlineImage=true')))
@@ -35,7 +35,7 @@ jobs:
                   pathlib.Path(stem+ext).write_bytes(archive.read(p))
                   print('EXTRACTED',stem+ext,p)
               except Exception as e: print('FIGURE_FAILED',stem,str(e))
-          for pdb,stem in [('5eaq','hammerhead-5eaq'),('3q1q','rnase-p-3q1q'),('1ffk','ribosomal-subunit-1ffk')]:
+          for pdb,stem in []:
               try:
                   url='https://www.ebi.ac.uk/pdbe/static/entry/'+pdb+'_deposited_chain_front_image-800x800.png'
                   data=get(url)
@@ -67,4 +67,4 @@ jobs:
             cmp "$name" "$name.returned"
             echo "VERIFIED $name https://media.biosins.com/$key"
           done
-          test "${#files[@]}" -eq 6
+          test "${#files[@]}" -eq 2
