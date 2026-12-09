@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 26 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter26-transfer']
+    paths: ['.github/workflows/unit09-chapter26-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter26-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter26-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter26
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 65 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/3/38/Ichthyophis_davidi_kuveshi.jpg' -o "$dest/caecilian-karnataka-documentary.jpg"
+          printf '%s  %s\n' 'cd2af791b7efc3a42cd9ba197309dd5aa7c45d249ffc69c3de2876a38d99a86c' "$dest/caecilian-karnataka-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 65 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/d/db/Archaeopteryx_in_Berlin_Museum.jpg' -o "$dest/archaeopteryx-documentary.jpg"
+          printf '%s  %s\n' '3a30aac32efa2a2ff1fb0dae2849d6e6edb43ea8d2e20ba486d8a9d1a95263d8' "$dest/archaeopteryx-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 65 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/6/65/Echidna_short_beaked.jpg' -o "$dest/echidna-documentary.jpg"
+          printf '%s  %s\n' '333591df31421703f4db19e768f82cb7d1776e4dfc751b3e7f823b76e726f435' "$dest/echidna-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter26')
+          for name,ext,size in [('caecilian-karnataka', 'jpg', (4932, 3026)), ('archaeopteryx', 'jpg', (1024, 768)), ('echidna', 'jpg', (2133, 1600))]:
+              with Image.open(base/f'{name}-documentary.{ext}') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB','RGBA') and not original.getexif().get_ifd(34853)
+                  for w in (480,900):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter26/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter26-media.json
+          cat unit09-chapter26-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter26-media
+          path: unit09-chapter26-media.json
+          if-no-files-found: error
