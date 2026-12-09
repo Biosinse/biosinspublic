@@ -96,7 +96,7 @@ Spallanzani modified the broth experiment by applying prolonged heating and tigh
 
 <figure>
 <a href="https://media.biosins.com/media/v1/c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e/assets/study/unit09/chapter01/needham-spallanzani-realistic.png"><img src="https://media.biosins.com/media/v1/c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e/assets/study/unit09/chapter01/needham-spallanzani-realistic.png" width="1774" height="887" loading="lazy" alt="Conceptual comparison of briefly heated nutrient broth showing growth and prolonged heating with protected broth remaining clear." /></a>
-<figcaption>Needham and Spallanzani: contrasting experimental outcomes. Original BioSins generated illustration, not exact historical apparatus or a laboratory procedure. Needham closed the heated broth containers; Spallanzani used tightly sealed vessels. Do not heat a sealed flask.</figcaption>
+<figcaption>Needham and Spallanzani: contrasting experimental outcomes. Original BioSins generated illustration, not exact historical apparatus or a laboratory procedure. Needham closed the heated broth containers; Spallanzani used tightly sealed vessels. The pictured cork and flame are schematic, not an instruction to heat a corked flask or a literal reconstruction of the historical apparatus.</figcaption>
 </figure>
 
 He concluded that microorganisms originated from pre-existing microorganisms rather than the broth itself. Supporters of spontaneous generation argued that heating and sealing had excluded or destroyed the supposed vital force associated with air.
