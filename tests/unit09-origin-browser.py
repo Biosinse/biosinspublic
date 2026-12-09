@@ -73,7 +73,10 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-1 figure")).to_have_count(5)
             for name in ("redi-realistic.png","needham-spallanzani-realistic.png","pasteur-realistic.png"):
                 expect(reader.locator(f'#origin-1 img[src$="{name}"]')).to_have_count(1)
-            expect(reader.locator("figure")).to_have_count(62)
+            expect(reader.locator("#origin-2 figure")).to_have_count(6)
+            for name in ("early-earth-realistic.png","classical-atmosphere-realistic.png"):
+                expect(reader.locator(f'#origin-2 img[src$="{name}"]')).to_have_count(1)
+            expect(reader.locator("figure")).to_have_count(63)
             expect(reader.locator("table")).to_have_count(50)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3

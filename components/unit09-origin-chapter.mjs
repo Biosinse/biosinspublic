@@ -16,7 +16,7 @@ const sources=[
 const originals=[
  'zircon-two-lines-of-evidence.svg','miller-circulation.svg',
  'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg','chemical-evolution-overview.svg',
- 'early-earth-water-sequence.svg','classical-atmosphere-gases.svg','early-earth-uv-shielding.svg','prebiotic-molecule-concentration.svg',
+ 'early-earth-water-sequence.svg','early-earth-uv-shielding.svg','prebiotic-molecule-concentration.svg',
  'miller-chromatography-comparison.svg','alanine-alpha-beta.svg',
  'monomers-to-polymers.svg', 'adenine-purine-structure.svg', 'base-nucleoside-nucleotide.svg', 'peptide-bond-condensation.svg', 'fox-proteinoid-sequence.svg', 'wet-dry-polymerisation.svg', 'mineral-assisted-oligomers.svg',
  'compartment-concentration.svg', 'coacervate-phase-separation.svg', 'fatty-acid-amphiphile.svg', 'amphiphile-assemblies.svg', 'vesicle-growth-division.svg', 'clay-rna-encapsulation.svg', 'protocell-functional-model.svg',
@@ -25,6 +25,8 @@ const originals=[
  "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
+ ['46b92c8fdea19f65827828406577a517c55ef6e480a4200b3df19a77b7a56262','chapter01/early-earth-realistic.png'],
+ ['555579d73a2dc160022b34918000c7c004d728ca7b49eb04795159c1c8558d0d','chapter01/classical-atmosphere-realistic.png'],
  ['16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a','chapter01/redi-realistic.png'],
  ['c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e','chapter01/needham-spallanzani-realistic.png'],
  ['8b173a8de178ea78e598f6bcd295b2f0992f6318c9414a55c17bbe03c3eea49a','chapter01/pasteur-realistic.png'],
