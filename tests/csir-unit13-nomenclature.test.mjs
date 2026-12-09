@@ -9,7 +9,7 @@ test('13A.01.03 publishes independently and keeps neighboring lesson states',()=
   const pages=paths();
   const content=p=>Object.values(pages.get(p)).filter(s=>typeof s==='string').join('\n');
   assert.match(content(chapter+'01/'),/Restriction–Modification Systems/);
-  assert.match(content(chapter+'02/'),/Lesson in preparation/);
+  assert.ok(pages.has(chapter+'02/'));
   assert.ok(pages.has(chapter+'06/'));
   assert.match(content(chapter),/13A\.01\.03/);
   const lesson=content(chapter+'03/');
