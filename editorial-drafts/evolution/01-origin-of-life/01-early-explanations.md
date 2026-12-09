@@ -57,8 +57,8 @@ Egg → larva (maggot) → pupa → adult fly.
 Redi tested whether preventing adult flies from reaching meat would also prevent maggots from appearing. He compared containers holding meat under different conditions.
 
 <figure>
-<a href="figures/redi-controlled-comparison.svg"><img src="figures/redi-controlled-comparison.svg" width="1440" height="660" loading="lazy" alt="Three meat containers compared: open, gauze-covered and sealed. Flies reach the meat only in the open container. Eggs may remain on the gauze." /></a>
-<figcaption>An original reconstruction of the experimental comparison, not a historical photograph. The gauze is the crucial control: it admits air but keeps adult flies away from the meat.</figcaption>
+<a href="https://media.biosins.com/media/v1/16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a/assets/study/unit09/chapter01/redi-realistic.png"><img src="https://media.biosins.com/media/v1/16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a/assets/study/unit09/chapter01/redi-realistic.png" width="1774" height="887" loading="lazy" alt="Realistic reconstruction of open, gauze-covered and sealed meat jars; flies and maggots on meat only in the open jar." /></a>
+<figcaption>Redi’s experimental comparison. Gauze admits air but excludes adult flies from the meat; eggs or larvae may occur on the gauze. Original BioSins generated reconstruction, not a historical photograph.</figcaption>
 </figure>
 
 | Container | Entry of air | Access to meat by flies | Result |
@@ -94,6 +94,11 @@ Needham interpreted microbial growth as evidence for spontaneous generation. How
 
 Spallanzani modified the broth experiment by applying prolonged heating and tightly sealing the containers. Protected broth remained clear, whereas broth exposed to contamination developed microbial growth.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e/assets/study/unit09/chapter01/needham-spallanzani-realistic.png"><img src="https://media.biosins.com/media/v1/c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e/assets/study/unit09/chapter01/needham-spallanzani-realistic.png" width="1774" height="887" loading="lazy" alt="Conceptual comparison of briefly heated nutrient broth showing growth and prolonged heating with protected broth remaining clear." /></a>
+<figcaption>Needham and Spallanzani: contrasting experimental outcomes. Original BioSins generated illustration, not exact historical apparatus or a laboratory procedure. Needham closed the heated broth containers; Spallanzani used tightly sealed vessels. Do not heat a sealed flask.</figcaption>
+</figure>
+
 He concluded that microorganisms originated from pre-existing microorganisms rather than the broth itself. Supporters of spontaneous generation argued that heating and sealing had excluded or destroyed the supposed vital force associated with air.
 
 A new experiment was needed in which air could enter without allowing microbial contamination.
@@ -122,8 +127,8 @@ This arrangement separates exposure to air from exposure to microorganisms.
 5. When the neck was broken, or the flask was tilted so the broth contacted trapped particles, microbial growth could occur.
 
 <figure>
-<a href="https://media.biosins.com/media/v1/d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55/assets/study/unit09/a1/pasteur.jpg"><img src="https://media.biosins.com/media/v1/d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55/assets/study/unit09/a1/pasteur.jpg" alt="Comparison of broth protected by a bent neck with broth exposed after the neck is removed" width="938" height="703" loading="lazy"></a>
-<figcaption>Comparison of the intact and broken-neck conditions. Credit: Carmel830, <a href="https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg">source and licensing</a>. Public-domain dedication by the creator. Unmodified.</figcaption>
+<a href="https://media.biosins.com/media/v1/8b173a8de178ea78e598f6bcd295b2f0992f6318c9414a55c17bbe03c3eea49a/assets/study/unit09/chapter01/pasteur-realistic.png"><img src="https://media.biosins.com/media/v1/8b173a8de178ea78e598f6bcd295b2f0992f6318c9414a55c17bbe03c3eea49a/assets/study/unit09/chapter01/pasteur-realistic.png" width="1774" height="887" loading="lazy" alt="A clear broth flask with dust retained in the low bend of an open swan neck, compared with cloudy broth in a broken-neck flask." /></a>
+<figcaption>Pasteur’s intact and broken-neck conditions. Original BioSins generated reconstruction; the open curved neck permits air exchange while reducing contamination.</figcaption>
 </figure>
 
 #### Interpretation
