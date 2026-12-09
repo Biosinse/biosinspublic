@@ -14,7 +14,7 @@ const sources=[
  ['08-evidence-of-ancient-life.md',[10]]
 ];
 const originals=[
- 'redi-controlled-comparison.svg','zircon-two-lines-of-evidence.svg','miller-circulation.svg',
+ 'zircon-two-lines-of-evidence.svg','miller-circulation.svg',
  'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg','chemical-evolution-overview.svg',
  'early-earth-water-sequence.svg','classical-atmosphere-gases.svg','early-earth-uv-shielding.svg','prebiotic-molecule-concentration.svg',
  'miller-chromatography-comparison.svg','alanine-alpha-beta.svg',
@@ -25,6 +25,9 @@ const originals=[
  "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
+ ['16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a','chapter01/redi-realistic.png'],
+ ['c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e','chapter01/needham-spallanzani-realistic.png'],
+ ['8b173a8de178ea78e598f6bcd295b2f0992f6318c9414a55c17bbe03c3eea49a','chapter01/pasteur-realistic.png'],
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
  ['d13fdce5aae61d382d0d30967011420c52e75ea847b774e45dd0e5f0796c4e55','a1/pasteur.jpg'],
  ['1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8','chapter01/strelley-pool.jpg'],

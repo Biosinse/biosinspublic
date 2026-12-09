@@ -70,7 +70,10 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-7 figure")).to_have_count(11)
             expect(reader.locator("#origin-8 h2")).to_have_text("1.8 Evidence of Early Life")
             expect(reader.locator("#origin-8 figure")).to_have_count(9)
-            expect(reader.locator("figure")).to_have_count(61)
+            expect(reader.locator("#origin-1 figure")).to_have_count(5)
+            for name in ("redi-realistic.png","needham-spallanzani-realistic.png","pasteur-realistic.png"):
+                expect(reader.locator(f'#origin-1 img[src$="{name}"]')).to_have_count(1)
+            expect(reader.locator("figure")).to_have_count(62)
             expect(reader.locator("table")).to_have_count(50)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
@@ -88,7 +91,7 @@ with sync_playwright() as p:
                 image.evaluate("async i => {await i.decode(); if(!i.naturalWidth || !i.naturalHeight) throw Error('image did not decode');}")
                 assert image.evaluate("i => getComputedStyle(i).objectFit==='contain'")
                 assert image.evaluate("i => {const r=i.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1;}")
-            sample = reader.locator('.u09-origin-enlarge[href$="redi-controlled-comparison.svg"]')
+            sample = reader.locator('.u09-origin-enlarge[href$="zircon-two-lines-of-evidence.svg"]')
             src = sample.get_attribute("href")
             with page.expect_navigation() as nav:
                 sample.click()
