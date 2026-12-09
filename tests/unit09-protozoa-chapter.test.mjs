@@ -13,8 +13,9 @@ test('Protozoa reader covers six mapped sections with four accessible figures',(
 });
 test('Native protozoa table compares characteristic structural traits',()=>{
  assert.match(page,/<caption>Four ways protists move or bring food within reach<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,4);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+ const table=page.match(/<caption>Four ways protists[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,4);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,2);
 });
 test('The original microbial loop figure is accessible and watermarked on its bottom layer',()=>{
  const assets=unit09ProtozoaAssets();assert.equal(assets.length,1);
@@ -30,4 +31,12 @@ test('Study D2 is indexable and links reciprocally with Chapter 13',()=>{
  assert.equal(p.filter(x=>x.path===hub+'d2/').length,1);
  assert.ok(h.content.includes(hub+'d2/'));assert.ok(prior.content.includes(hub+'d2/'));assert.ok(cur.content.includes(hub+'d1/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Protozoa 14.1 to 14.4 compare vacuoles, nuclei, pseudopodia and Rhizaria',()=>{
+ const section=n=>page.match(new RegExp('<section[^>]+id="protozoa-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(section(1),/<th scope="row">Contractile vacuole<\/th>/);
+ assert.match(section(2),/<strong>macronucleus<\/strong>[\s\S]*<strong>micronucleus<\/strong>[\s\S]*<ol/);
+ assert.match(section(3),/<ol type="a"/);
+ assert.match(section(4),/<th scope="row">Radiolarians<\/th>/);
 });
