@@ -60,6 +60,11 @@ with sync_playwright() as p:
             assert contrast >= 4.5, (mode,contrast)
             expect(reader.locator("section")).to_have_count(8)
             expect(reader.locator("figure")).to_have_count(10)
+            expect(reader.locator("table")).to_have_count(14)
+            assert reader.locator("strong").count() >= 45
+            assert reader.locator("ol[type=a]").count() >= 3
+            assert reader.locator("ol[type=a]").first.evaluate("e => getComputedStyle(e).listStyleType") == "lower-alpha"
+            assert "**" not in reader.inner_text()
             expect(reader.locator("nav a")).to_have_count(8)
             reader.locator('nav a[href="#origin-6"]').click()
             expect(page).to_have_url(ORIGIN + ROOT + "a1/#origin-6")
