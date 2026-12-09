@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="title desc">
+<title id="title">Alternation of generations in a kelp</title>
+<desc id="desc">At left, a visible diploid sporophyte makes haploid spores by meiosis. At right, haploid spores grow into microscopic gametophytes, which produce gametes by mitosis. Fertilization yields a diploid zygote, which grows into the sporophyte. Drawn at different scales.</desc>
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#f4fcfa"/><stop offset="1" stop-color="#d6eee8"/></linearGradient><marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#215a56"/></marker></defs>
+<rect width="1000" height="610" rx="26" fill="url(#sea)"/>
+<path d="M495 108V132 M495 190V448 M495 498V535" stroke="#8bbab2" stroke-width="2" stroke-dasharray="7 7"/>
+<g font-family="system-ui,sans-serif" font-size="19" fill="#1e655e" opacity=".10">
+<text x="85" y="112" transform="rotate(-24 85 112)">BioSins.com</text>
+<text x="264" y="118" transform="rotate(-19 264 118)">BioSins.com</text>
+<text x="427" y="100" transform="rotate(-14 427 100)">BioSins.com</text>
+<text x="578" y="111" transform="rotate(-9 578 111)">BioSins.com</text>
+<text x="804" y="123" transform="rotate(-24 804 123)">BioSins.com</text>
+<text x="116" y="224" transform="rotate(-19 116 224)">BioSins.com</text>
+<text x="305" y="253" transform="rotate(-14 305 253)">BioSins.com</text>
+<text x="544" y="240" transform="rotate(-9 544 240)">BioSins.com</text>
+<text x="757" y="263" transform="rotate(-24 757 263)">BioSins.com</text>
+<text x="879" y="242" transform="rotate(-19 879 242)">BioSins.com</text>
+<text x="58" y="495" transform="rotate(-14 58 495)">BioSins.com</text>
+<text x="266" y="468" transform="rotate(-9 266 468)">BioSins.com</text>
+<text x="462" y="539" transform="rotate(-24 462 539)">BioSins.com</text>
+<text x="636" y="473" transform="rotate(-19 636 473)">BioSins.com</text>
+<text x="818" y="472" transform="rotate(-14 818 472)">BioSins.com</text>
+</g>
+<g text-anchor="middle" font-family="system-ui,sans-serif" fill="#133f3b">
+<text x="500" y="52" font-weight="700" font-size="32">Two generations in a kelp life cycle</text>
+<text x="230" y="97" font-weight="700" font-size="23">Diploid (2n)</text><text x="760" y="97" font-weight="700" font-size="23">Haploid (n)</text>
+<g fill="none" stroke="#215a56" stroke-width="3.5" marker-end="url(#arrow)">
+<path d="M312 180H648"/><path d="M770 210V293"/><path d="M770 375V454"/><path d="M646 494H337"/><path d="M229 454V329"/>
+</g>
+<text x="481" y="157" font-size="22">Meiosis in the sporophyte</text>
+<text x="858" y="258" font-size="21">Growth</text>
+<text x="870" y="419" font-size="20">Mitosis</text>
+<text x="484" y="470" font-size="22">Fertilization</text>
+<text x="165" y="401" font-size="20">Growth</text>
+<g stroke="#437a72" stroke-width="2" fill="#f9fffd">
+<rect x="127" y="143" width="176" height="175" rx="17"/>
+<rect x="656" y="145" width="227" height="65" rx="15"/>
+<rect x="647" y="294" width="246" height="81" rx="15"/>
+<rect x="651" y="457" width="239" height="73" rx="15"/>
+<rect x="132" y="459" width="199" height="70" rx="15"/>
+</g>
+<g fill="none" stroke="#85662f" stroke-width="4" stroke-linecap="round"><path d="M208 264Q236 235 227 189 M207 264l-10 8m11-8 8 7m11-49q-27-8-35-31m36 19q25-9 29-26m-32 52q20 2 36-17"/></g>
+<text x="215" y="296" font-size="21" font-weight="700">Sporophyte</text>
+<text x="770" y="184" font-size="23" font-weight="700">Spores</text>
+<text x="770" y="330" font-size="23" font-weight="700">Gametophytes</text><text x="770" y="353" font-size="15">Microscopic in kelp</text>
+<text x="770" y="501" font-size="23" font-weight="700">Gametes</text>
+<text x="232" y="502" font-size="23" font-weight="700">Zygote</text>
+<text x="500" y="581" font-size="19">Schematic. The two generations are not drawn to the same scale.</text>
+</g></svg>
