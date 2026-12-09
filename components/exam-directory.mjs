@@ -1,4 +1,5 @@
 import {unit13Sections} from '../data/csir-unit13-study-index.mjs';
+import {unit13RestrictionNomenclature} from './unit13-restriction-nomenclature.mjs';
 import {unit13RestrictionStudy} from './unit13-restriction-study.mjs';
 import {tetrapodsAmniotesChapterTitle,tetrapodsAmniotesChapterDescription,unit09TetrapodsAmniotesChapter} from './unit09-tetrapods-amniotes-chapter.mjs';
 import {earlyVertebratesChapterTitle,earlyVertebratesChapterDescription,unit09EarlyVertebratesChapter} from './unit09-early-vertebrates-chapter.mjs';
@@ -234,6 +235,8 @@ for(const e of examDirectory){
   const study=ur+'study/';
   const pad=n=>String(n).padStart(2,'0');
   const back=(label,url)=>'<nav class="study-pager" aria-label="Study navigation">'+button(label,url,'outline')+'</nav>';
+  const chapterLessons=new Map([[0,unit13RestrictionStudy],[2,unit13RestrictionNomenclature]]);
+  const lessonCount=chapterLessons.size;
   const notice='<div class="directory-notice"><strong>Textbook study pathway</strong><p>Choose a section, then a chapter and an individual concept. Published notes are labelled Available; planned lessons are not presented as completed.</p></div>';
   for(const section of unit13Sections){
    const sc='13'+section.slug.toUpperCase(),sr=study+section.slug+'/',sb=[...uc,['Study',study],[sc+' '+section.title,sr]];
@@ -243,21 +246,21 @@ for(const e of examDirectory){
     let chapterBody;
     if(ch.topics){
      for(const [k,topic] of ch.topics.entries()){
-      const tc=cc+'.'+pad(k+1),tr=cr+pad(k+1)+'/',ready=hasPublished&&k===0;
-      const content=ready?unit13RestrictionStudy():'<div class="directory-notice"><strong>Lesson in preparation</strong><p>This concept is part of the planned granular syllabus. Full textbook notes have not yet been published.</p></div>';
+      const tc=cc+'.'+pad(k+1),tr=cr+pad(k+1)+'/',ready=hasPublished&&chapterLessons.has(k);
+      const content=ready?chapterLessons.get(k)():'<div class="directory-notice"><strong>Lesson in preparation</strong><p>This concept is part of the planned granular syllabus. Full textbook notes have not yet been published.</p></div>';
       const next=k+1<ch.topics.length?button('Next concept: '+ch.topics[k+1],cr+pad(k+2)+'/','outline'):'';
       add(tr,tc+' — '+topic,ready?'Complete textbook lesson, diagrams and examination practice.':'Planned textbook lesson.',[...cb,[tc+' '+topic]],content+'<nav class="study-pager" aria-label="Concept navigation">'+(k>0?button('Previous concept',cr+pad(k)+'/','outline'):'')+button('Back to chapter',cr,'outline')+next+'</nav>',ready);
       if(ready)pages.at(-1).styles.push('/css/unit13-study.css');
      }
-     chapterBody='<h2 class="directory-heading">Individual concepts</h2>'+grid(ch.topics.map((topic,k)=>card(cr+pad(k+1)+'/',cc+'.'+pad(k+1)+' — '+topic,hasPublished&&k===0?'Available · Full textbook lesson':'Planned',hasPublished&&k===0?'16 sections · diagrams · solved numericals · Part B and Part C practice':'Detailed notes will appear here when published.','book')));
+     chapterBody='<h2 class="directory-heading">Individual concepts</h2>'+grid(ch.topics.map((topic,k)=>card(cr+pad(k+1)+'/',cc+'.'+pad(k+1)+' — '+topic,hasPublished&&chapterLessons.has(k)?'Available · Full textbook lesson':'Planned',hasPublished&&chapterLessons.has(k)?'Diagrams · solved problems · Part B and Part C practice':'Detailed notes will appear here when published.','book')));
     }else{
      chapterBody='<div class="directory-notice"><strong>Chapter in preparation</strong><p>'+ch.topicCount+' individual concepts are planned in the master syllabus for this chapter. The detailed concept pages and textbook lessons have not yet been published.</p></div>';
     }
     add(cr,cc+' — '+ch.title,ch.topicCount+' individual concepts in the expanded study index.',cb,chapterBody+back('Back to '+sc,sr),hasPublished);
    }
-   add(sr,sc+' — '+section.title,section.description,sb,'<h2 class="directory-heading">Chapters</h2>'+grid(section.chapters.map((ch,j)=>card(sr+pad(j+1)+'/',sc+'.'+pad(j+1)+' — '+ch.title,section.slug==='a'&&j===0?'1 of '+ch.topicCount+' lessons available':ch.topicCount+' concepts · Planned',section.slug==='a'&&j===0?'Browse all 20 individual concepts and open the published lesson.':'Open chapter overview.','book')))+back('Back to Unit 13 Study',study));
+   add(sr,sc+' — '+section.title,section.description,sb,'<h2 class="directory-heading">Chapters</h2>'+grid(section.chapters.map((ch,j)=>card(sr+pad(j+1)+'/',sc+'.'+pad(j+1)+' — '+ch.title,section.slug==='a'&&j===0?lessonCount+' of '+ch.topicCount+' lessons available':ch.topicCount+' concepts · Planned',section.slug==='a'&&j===0?'Browse all 20 individual concepts and open the published lessons.':'Open chapter overview.','book')))+back('Back to Unit 13 Study',study));
   }
-  existing=notice+'<h2 class="directory-heading">Sections</h2>'+grid(unit13Sections.map(section=>card(study+section.slug+'/','13'+section.slug.toUpperCase()+' — '+section.title,section.chapters.length+' chapters · '+(section.slug==='a'?'1 lesson available':'Planned'),section.description)));
+  existing=notice+'<h2 class="directory-heading">Sections</h2>'+grid(unit13Sections.map(section=>card(study+section.slug+'/','13'+section.slug.toUpperCase()+' — '+section.title,section.chapters.length+' chapters · '+(section.slug==='a'?lessonCount+' lessons available':'Planned'),section.description)));
  }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
