@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 13 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter13-transfer']
+    paths: ['.github/workflows/unit09-chapter13-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter13-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter13-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter13
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/d/dd/Volvox_aureus_-_160x_-_Crosssection_-_daughter_colonies_%2814811155248%29.jpg' -o "$dest/volvox-documentary.jpg"
+          printf '%s  %s\n' '5d944ef4d6c4a0a586be25c93843b8edcfa1275a69926a77f4eecf91435827db' "$dest/volvox-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://sanctuaries.noaa.gov/media/chumash/kelp-point-conception-marine-reserve-001_robert-schwemmer.jpg' -o "$dest/kelp-noaa-documentary.jpg"
+          printf '%s  %s\n' '57e790f9d1532be0be5237c2e30fd66d6fa98836f2ecb1fbf7642cdca66f4479' "$dest/kelp-noaa-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/1/18/Diatom_algae_%28Bacillariophyta%29.jpg' -o "$dest/diatoms-berezovska-documentary.jpg"
+          printf '%s  %s\n' 'd97abc744709ecd1996d0ff70621ebc2ca0caeffa526b3cc98e832aca1a47a06' "$dest/diatoms-berezovska-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter13')
+          for name,size in [('volvox', (2820, 2484)), ('kelp-noaa', (3008, 2000)), ('diatoms-berezovska', (1280, 960))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode=='RGB' and not original.getexif().get_ifd(34853)
+                  for w in (640,1100):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter13/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter13-media.json
+          cat unit09-chapter13-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter13-media
+          path: unit09-chapter13-media.json
+          if-no-files-found: error
