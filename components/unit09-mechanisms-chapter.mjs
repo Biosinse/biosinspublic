@@ -45,17 +45,15 @@ function counts(){
  return '<div class="u09a1-table"><table><caption>Two example samples of 100 diploid individuals</caption><thead><tr><th scope="col">Sample</th><th scope="col">AA</th><th scope="col">Aa</th><th scope="col">aa</th><th scope="col">A copies</th><th scope="col">A frequency</th></tr></thead><tbody>'
   +'<tr><th scope="row">First</th><td>50</td><td>20</td><td>30</td><td>120 / 200</td><td>0.60</td></tr><tr><th scope="row">Second</th><td>36</td><td>48</td><td>16</td><td>120 / 200</td><td>0.60</td></tr></tbody></table></div>';
 }
-const figureAfter=[4,4,2,2,4,4];
 export function unit09MechanismsChapter(study,nextChapter){
  const sections=visuals.map((_,i)=>{
   const n=i+1,id='mechanisms-'+n;
   const raw=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim();
   const [,number,title,body]=raw.match(/^# (3\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='3.'+n)throw Error('Incorrect Chapter 3 section order');
-  let paragraphs=0, placedFigure=false, placedCounts=false;
+  let placedFigure=false, placedCounts=false;
   const content=body.trim().split(/\n\s*\n/).map(s=>{
     if(/^#{2,3} /.test(s))return '<h3>'+readInline(s.replace(/^#+ /,''))+'</h3>';
-    if(n<=5){
       if(s==='{{figure}}'){if(placedFigure)throw Error('Repeated mechanisms figure');placedFigure=true;return fig(i);}
       if(s==='{{counts}}'){if(n!==1||placedCounts)throw Error('Invalid count-table placement');placedCounts=true;return counts();}
       if(s.startsWith('|')){
@@ -69,11 +67,8 @@ export function unit09MechanismsChapter(study,nextChapter){
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+readInline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
       return '<p>'+readInline(s.replaceAll('\n',' '))+'</p>';
-    }
-    paragraphs++;
-    return '<p>'+readInline(s.replaceAll('\n',' '))+'</p>'+(paragraphs===figureAfter[i]?fig(i):'');
   }).join('\n');
-  if(n<=5&&(!placedFigure||(n===1&&!placedCounts)))throw Error('Missing mechanisms illustration or example table');
+  if(!placedFigure||(n===1&&!placedCounts))throw Error('Missing mechanisms illustration or example table');
   return {n,id,title,number,content};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-mechanisms="1"><nav class="u09-origin-contents" aria-label="Chapter contents"><h2>Chapter contents</h2><ol>'
