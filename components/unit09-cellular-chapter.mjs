@@ -48,7 +48,6 @@ function figure([file,w,h,alt,caption],index){
   return '<figure class="u09a1-figure u09-origin-figure" data-cellular-figure="'+index+'"><img src="'+display+'"'+responsive+' width="'+w+'" height="'+h+'" alt="'+escape(alt)+'" loading="lazy" decoding="async">'
     +'<figcaption>'+inline(caption)+' <a class="u09-origin-enlarge" href="'+src+'" aria-label="Open full-size image '+index+'">Open full-size image</a></figcaption></figure>';
 }
-const afterParagraphs = new Map([[1,[3]],[2,[3,7]],[3,[4]],[4,[4,5]],[5,[5]],[6,[3]]]);
 const legacyAnchors = [[2],[3],[1,4,5,10],[6,9],[7,8],[]];
 function readContent(){
   let visual=0;
@@ -57,12 +56,11 @@ function readContent(){
     const md=readFileSync(new URL('0'+n+'.md',directory),'utf8').trim();
     const [,num,title,body]=md.match(/^# (2\.\d+) (.+)\n([\s\S]+)$/)||[];
     if(num!=='2.'+n) throw Error('Out-of-order cellular chapter section');
-    let paragraphs=0;
+    const placed=new Set();
     const html=body.trim().split(/\n\s*\n/).map(block=>{
       if (/^#{2,3} /.test(block)) return '<h3>'+inline(block.replace(/^#+ /,''))+'</h3>';
-      if(n<=2){
         const marker=block.match(/^\{\{figure-(\d+)\}\}$/);
-        if(marker){const f=figures.get(n)[Number(marker[1])-1];if(!f)throw Error('Unknown cellular figure marker');return figure(f,++visual);}
+        if(marker){const f=figures.get(n)[Number(marker[1])-1];if(!f||placed.has(marker[1]))throw Error('Unknown or repeated cellular figure marker');placed.add(marker[1]);return figure(f,++visual);}
         if(block.startsWith('|')){
           const [header,separator,...rows]=block.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
           if(!separator.every(x=>/^:?-+:?$/.test(x))||!rows.every(x=>x.length===header.length))throw Error('Malformed cellular table');
@@ -74,11 +72,9 @@ function readContent(){
           return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
         }
         return '<p>'+inline(block.replaceAll('\n',' '))+'</p>';
-      }
-      const text='<p>'+inline(block.replaceAll('\n',' '))+'</p>';
-      const imageIndex=afterParagraphs.get(n).indexOf(++paragraphs);
-      return imageIndex<0?text:text+figure(figures.get(n)[imageIndex],++visual);
+
     }).join('\n');
+    if(placed.size!==figures.get(n).length)throw Error('Missing cellular figure');
     return {id,title,num,html,aliases:legacyAnchors[index]};
   });
 }
