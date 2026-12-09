@@ -32,7 +32,31 @@ export const unit13Sections=[
       },
       {
         "title": "Cloning and Expression Vectors",
-        "topicCount": 22
+        "topicCount": 22,
+        "topics": [
+          "Essential features of cloning vectors",
+          "Origin of replication and copy number",
+          "Selectable and screenable markers",
+          "Multiple cloning sites",
+          "Plasmid incompatibility",
+          "pBR322 vector",
+          "pUC series vectors",
+          "pGEM vectors",
+          "Bacteriophage lambda vectors",
+          "M13 bacteriophage vectors",
+          "Cosmids",
+          "Phagemids",
+          "Fosmids",
+          "Bacterial artificial chromosomes (BACs)",
+          "Yeast artificial chromosomes (YACs)",
+          "P1-derived artificial chromosomes",
+          "Shuttle vectors",
+          "Expression vectors",
+          "Promoters, enhancers and terminators",
+          "Reporter vectors",
+          "Integrating and episomal vectors",
+          "Comparison of vector capacities and applications"
+        ]
       },
       {
         "title": "Molecular Cloning Strategies",
