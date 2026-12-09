@@ -1,0 +1,23 @@
+{
+  "moss-funaria": {
+    "width": 4193,
+    "height": 3744,
+    "small": "https://media.biosins.com/media/v1/c23c58a53f63cfa77a293b898afea60149a3286309d68eff6b06c8f53a347267/assets/study/unit09/chapter18/moss-funaria-640.webp",
+    "large": "https://media.biosins.com/media/v1/a572727b7218b1d1284fec2b14d289979ed4df32103655d708d5e2db6d39597e/assets/study/unit09/chapter18/moss-funaria-1100.webp",
+    "original": "https://media.biosins.com/media/v1/0462bc3ac38a5a799d03b0015d2d32ade4d99546932d9709f44ae6547d8f045a/assets/study/unit09/chapter18/moss-funaria-documentary.jpg"
+  },
+  "liverwort-cups": {
+    "width": 2919,
+    "height": 3197,
+    "small": "https://media.biosins.com/media/v1/ea5aba0fc2cd5c3dffa30fc494de6b336bdb70f05a50f5f24eff78fc448b20bb/assets/study/unit09/chapter18/liverwort-cups-640.webp",
+    "large": "https://media.biosins.com/media/v1/9458dbcd0ba3a31744b9379b693769fa1956e846761be006f6a1635b50559a45/assets/study/unit09/chapter18/liverwort-cups-1100.webp",
+    "original": "https://media.biosins.com/media/v1/af021c43e9837faaf9ddaa08d8a9577531817048494d7e80c4d60b864f204485/assets/study/unit09/chapter18/liverwort-cups-documentary.jpg"
+  },
+  "hornwort-section": {
+    "width": 1200,
+    "height": 886,
+    "small": "https://media.biosins.com/media/v1/ebcef471fb6454323a12e2e3ff6deb2bf32ffed91305263b5ae34cf8d3d18bd4/assets/study/unit09/chapter18/hornwort-section-640.webp",
+    "large": "https://media.biosins.com/media/v1/00c34766207c713429687c53e86c8e928775116fc3bcff9a5a8a70f9d0dae084/assets/study/unit09/chapter18/hornwort-section-1100.webp",
+    "original": "https://media.biosins.com/media/v1/ba98d53af91d3ad2eda512b4c5c5b680f8eb06f7d39e823b0e97535be077acac/assets/study/unit09/chapter18/hornwort-section-documentary.jpg"
+  }
+}

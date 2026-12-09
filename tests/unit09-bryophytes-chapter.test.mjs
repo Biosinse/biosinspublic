@@ -1,0 +1,34 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
+import {unit09BryophytesChapter,unit09BryophytesAssets} from '../components/unit09-bryophytes-chapter.mjs';
+const hub='/exams/csir-net/life-sciences/unit-09/study/';
+const page=unit09BryophytesChapter(hub);
+test('Bryophyte reader covers six mapped sections with four accessible figures',()=>{
+ assert.deepEqual([...page.matchAll(/id="bryophytes-(\d+)"/g)].map(m=>+m[1]),[1,2,3,4,5,6]);
+ for(const p of [/<figure /g,/<img /g,/aria-label="Open full-size image \d+"/g])assert.equal([...page.matchAll(p)].length,4);
+ assert.equal([...page.matchAll(/srcset=/g)].length,3);
+ for(const value of ['Rosser1954','Sam Droege','Jon Houseman','CC BY-SA 4.0','CC BY 2.0','protonema','gametophyte','antheridia','archegonia'])assert.ok(page.toLowerCase().includes(value.toLowerCase()),value);
+ assert.doesNotMatch(page,/Internal source|\{\{|Working draft|—|--/);
+});
+test('Native bryophyte table compares lineage-specific features',()=>{
+ assert.match(page,/<caption>Comparing mosses, liverworts and hornworts<\/caption>/);
+ assert.equal([...page.matchAll(/<th scope="row">/g)].length,3);
+ assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+});
+test('The original diagram has descriptions and a faint background watermark layer',()=>{
+ const assets=unit09BryophytesAssets();assert.equal(assets.length,1);
+ for(const {path,bytes} of assets){
+  const svg=bytes.toString('utf8');
+  const marks=svg.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]+?)<\/g>/);
+  assert.equal([...marks[1].matchAll(/>BioSins\.com<\/text>/g)].length,15);
+  assert.match(svg,/<title[^>]*>[^<]+<\/title>\s*<desc[^>]*>[^<]+<\/desc>/);
+  assert.ok(page.includes('/'+path));
+ }
+});
+test('Study F1 is indexable and links reciprocally with Chapter 17',()=>{
+ const p=makePages(),h=p.find(x=>x.path===hub),prior=p.find(x=>x.path===hub+'e2/'),cur=p.find(x=>x.path===hub+'f1/');
+ assert.equal(p.filter(x=>x.path===hub+'f1/').length,1);
+ assert.ok(h.content.includes(hub+'f1/'));assert.ok(prior.content.includes(hub+'f1/'));assert.ok(cur.content.includes(hub+'e2/'));
+ assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
