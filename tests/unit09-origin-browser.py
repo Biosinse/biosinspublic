@@ -63,8 +63,9 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-1 h4").first).to_have_text("a. Theory of special creation")
             expect(reader.locator("#origin-2 h2")).to_have_text("1.2 Primitive Earth and the Early Atmosphere")
             expect(reader.locator("#origin-3 h2")).to_have_text("1.3 Chemical Evolution and the Miller–Urey Experiment")
-            expect(reader.locator("figure")).to_have_count(20)
-            expect(reader.locator("table")).to_have_count(27)
+            expect(reader.locator("#origin-4 h2")).to_have_text("1.4 Formation of Biological Building Blocks and Polymers")
+            expect(reader.locator("figure")).to_have_count(28)
+            expect(reader.locator("table")).to_have_count(31)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
             assert reader.locator("ol[type=a]").first.evaluate("e => getComputedStyle(e).listStyleType") == "lower-alpha"
