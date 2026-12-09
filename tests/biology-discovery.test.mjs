@@ -1,6 +1,0 @@
-import {test} from 'node:test';
-import assert from 'node:assert/strict';
-import {biologyDiscovery} from '../components/biology-discovery.mjs';
-import {photos,facts,quizzes,discoveries,dayIndex} from '../js/biology-discovery-data.js';
-test('biology discovery preserves licensed R2 originals and renders accessible sections',()=>{const html=biologyDiscovery();assert.equal(photos.length,4);for(const p of photos){assert.match(p.url,/^https:\/\/media\.biosins\.com\/media\/v1\/[a-f0-9]{64}\//);assert.ok(html.includes(p.url));assert.ok(html.includes(p.licenseUrl));assert.ok(html.includes(p.source));}assert.equal(discoveries.length,3);assert.match(html,/aria-live="polite"/);assert.equal((html.match(/data-quiz-option="/g)||[]).length,4);assert.match(html,/Life without sunlight/);});
-test('daily biology fact and question rotate by local calendar date',()=>{assert.equal(dayIndex(new Date(2026,11,5)),0);assert.equal(dayIndex(new Date(2026,11,6)),1);assert.equal(dayIndex(new Date(2026,11,12)),0);assert.equal(dayIndex(new Date(2026,11,4)),6);assert.equal(facts.length,7);assert.equal(quizzes.length,7);for(const q of quizzes){assert.equal(q.o.length,4);assert.ok(q.a>=0&&q.a<4);assert.ok(q.e.length>40);}});

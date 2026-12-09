@@ -1,3 +1,0 @@
-# SSC original artwork
-
-All ten owner-approved transparent PNGs are hosted on Cloudflare R2 at their content-addressed public URLs. The byte hashes, sizes and intrinsic dimensions are recorded in data/ssc-card-artwork.mjs. Transfer and public byte verification: [run 47688949686](https://github.com/Biosinse/biosinspublic/actions/runs/47688949686). Local duplicates were removed only after that successful verification. Original versions remain recoverable from Git commit 84b0de04a8dfd11e515e465d46fb7b1cede8e60b. Use scripts/r2-migrate.py for new uploads and verify public delivery before changing references.
