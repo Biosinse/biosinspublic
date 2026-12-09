@@ -1,0 +1,70 @@
+name: Verify Unit 09 Chapter 24 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter24-transfer']
+    paths: ['.github/workflows/unit09-chapter24-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter24-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter24-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter24
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nereis_pelagica.jpg' -o "$dest/marine-annelid-documentary.jpg"
+          printf '%s  %s\n' '6c63e606f01edb2a059490ce577a27e1a8a27bbaa39341ca2f4d921d83988632' "$dest/marine-annelid-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/f/f1/Chiton_%283266056734%29.jpg' -o "$dest/chiton-documentary.jpg"
+          printf '%s  %s\n' 'ac16f1bcd1aa50fbc94b589ea6a5dc961d28a5e1052d68b1c1e7ab198c36469c' "$dest/chiton-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Lithobius_forficatus.jpg' -o "$dest/centipede-documentary.jpg"
+          printf '%s  %s\n' 'b32bda9a2028ae9ffb678c4bddf6f194430acc303f3736ed512da47d9ee18f1c' "$dest/centipede-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/9/92/DSC_0108_c.jpg' -o "$dest/velvet-worm-single-documentary.jpg"
+          printf '%s  %s\n' 'c8783111bfaf81044747bc69eae8e9fc1375e57ebae39cef4ee5ca5457ae37e9' "$dest/velvet-worm-single-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter24')
+          for name,ext,size in [('marine-annelid', 'jpg', (900, 583)), ('chiton', 'jpg', (4304, 2852)), ('centipede', 'jpg', (2560, 1704)), ('velvet-worm-single', 'jpg', (2304, 3028))]:
+              with Image.open(base/f'{name}-documentary.{ext}') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB','RGBA') and not original.getexif().get_ifd(34853)
+                  for w in (480,850):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter24/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter24-media.json
+          cat unit09-chapter24-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter24-media
+          path: unit09-chapter24-media.json
+          if-no-files-found: error
