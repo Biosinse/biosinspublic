@@ -24,7 +24,7 @@ Hydrothermal vents are openings through which heated, chemically modified seawat
 #### a. Black smokers
 
 <figure>
-<a href="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ"><img src="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ" width="1000" height="706" loading="lazy" alt="A dense plume emerging from a black smoker chimney at the East Pacific Rise." /></a>
+<a href="https://media.biosins.com/media/v1/f8de93e4e3602a5991a8a397d5a93d86207b920de5456c34b5caaa01789e5ec7/assets/study/unit09/chapter01/east-pacific-rise-black-smoker.jpg"><img src="https://media.biosins.com/media/v1/f8de93e4e3602a5991a8a397d5a93d86207b920de5456c34b5caaa01789e5ec7/assets/study/unit09/chapter01/east-pacific-rise-black-smoker.jpg" width="1336" height="943" loading="lazy" alt="A dense plume emerging from a black smoker chimney at the East Pacific Rise." /></a>
 <figcaption>East Pacific Rise black smoker, fluid measured at 329 °C. Pat Shanks, USGS, Alvin expedition (1991); <a href="https://www.usgs.gov/media/images/9n-black-smoker-pict0039jpg">source and public-domain status</a>. Unmodified source rendition.</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ Hot, commonly acidic fluids contain dissolved metals and sulfide. Mixing with co
 #### b. Alkaline hydrothermal vents
 
 <figure>
-<a href="https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg" width="5968" height="3352" loading="lazy" alt="A carbonate tower at the Lost City hydrothermal field photographed by ROV Jason." /></a>
+<a href="https://media.biosins.com/media/v1/f12bb9d8a0ad708972fc495f3dc758d8fe05793046cf9f8a0b215a9fa39da4db/assets/study/unit09/chapter01/lost-city-carbonate-tower.jpg"><img src="https://media.biosins.com/media/v1/f12bb9d8a0ad708972fc495f3dc758d8fe05793046cf9f8a0b215a9fa39da4db/assets/study/unit09/chapter01/lost-city-carbonate-tower.jpg" width="5968" height="3352" loading="lazy" alt="A carbonate tower at the Lost City hydrothermal field photographed by ROV Jason." /></a>
 <figcaption>Lost City carbonate tower (2018). Susan Lang, U. of SC. / NSF / ROV Jason / 2018 © Woods Hole Oceanographic Institution; <a href="https://commons.wikimedia.org/wiki/File:Sulis_20180919080019.jpg">source</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Unmodified.</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ Modern vent organisms demonstrate habitability, not the birthplace of life.
 Darwin's 1871 warm little pond suggestion anticipated the possibility of chemistry occurring in a small water body. Modern models emphasise volcanic pools, geothermal springs and periodically drying freshwater environments.
 
 <figure>
-<a href="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg"><img src="https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg" width="1000" height="750" loading="lazy" alt="Grand Prismatic Spring in Yellowstone National Park with a blue central pool and coloured margins." /></a>
+<a href="https://media.biosins.com/media/v1/9581bd97c2abb9fdc3184ae670c1a012a5acb56823d1c7645075033426c829e4/assets/study/unit09/chapter01/grand-prismatic-spring.jpg"><img src="https://media.biosins.com/media/v1/9581bd97c2abb9fdc3184ae670c1a012a5acb56823d1c7645075033426c829e4/assets/study/unit09/chapter01/grand-prismatic-spring.jpg" width="2272" height="1704" loading="lazy" alt="Grand Prismatic Spring in Yellowstone National Park with a blue central pool and coloured margins." /></a>
 <figcaption>Grand Prismatic Spring, Yellowstone National Park. USGS, July 2002; <a href="https://www.usgs.gov/media/images/grand-prismatic-spring">source and public-domain status</a>. Modern geothermal analogue; not a reconstruction of early Earth.</figcaption>
 </figure>
 

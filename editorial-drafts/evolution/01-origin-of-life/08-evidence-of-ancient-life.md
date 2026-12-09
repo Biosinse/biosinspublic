@@ -19,7 +19,7 @@ Independent evidence from structure, chemistry, age and geological context stren
 **Stromatolites** are laminated sedimentary structures formed by successive accumulation at a surface. Many are produced through microbial activity; some similar structures arise abiotically.
 
 <figure>
-<a href="https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg" width="604" height="453" loading="lazy" alt="Modern stromatolites beneath shallow clear seawater in Hamelin Pool." /></a>
+<a href="https://media.biosins.com/media/v1/9e42da9f4c7874ef17f4dcdcfcbf91248460b31635079fa093853023ae59a68a/assets/study/unit09/chapter01/hamelin-pool-stromatolites.jpg"><img src="https://media.biosins.com/media/v1/9e42da9f4c7874ef17f4dcdcfcbf91248460b31635079fa093853023ae59a68a/assets/study/unit09/chapter01/hamelin-pool-stromatolites.jpg" width="604" height="453" loading="lazy" alt="Modern stromatolites beneath shallow clear seawater in Hamelin Pool." /></a>
 <figcaption>Hamelin Pool, Western Australia, 28 December 2007. Allison Coleman, <a href="https://commons.wikimedia.org/wiki/File:Hamelin_Pool_Stromatolites.jpg">original photograph</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; unmodified.</figcaption>
 </figure>
 
@@ -82,7 +82,12 @@ Silica can precipitate around or within microbial material. Cellular outlines an
 
 Schopf (1993) described filamentous structures from approximately 3.465 Ga Apex Chert as microbial fossils. Brasier and colleagues (2002) challenged their biogenicity and geological interpretation; later work identified hydrothermal mineral artefacts. The competing original microscopy can be inspected in the [Schopf study](https://pubmed.ncbi.nlm.nih.gov/11539831/) and [Brasier study](https://doi.org/10.1038/416076A). Exact panel reuse permission has not been established.
 
-A useful comparison is Wacey et al. (2018), who examined Dresser Formation microstructures that resembled fossils but were interpreted as altered vesicular volcanic glass. Their [Figure 5, photomicrographs and Raman maps](https://pmc.ncbi.nlm.nih.gov/articles/PMC5963881/figure/f5/) and [Figure 6, optical and electron microscopy](https://pmc.ncbi.nlm.nih.gov/articles/PMC5963881/figure/f6/) are published under CC BY 4.0 (David Wacey et al.; Mary Ann Liebert, Inc.). These source-linked panels illustrate why the association of carbon with a cell-like shape is not sufficient to prove biogenicity. Other figures in that article contain third-party panels; they are not reproduced here.
+A useful comparison is Wacey et al. (2018), who examined Dresser Formation microstructures that resembled fossils but were interpreted as altered vesicular volcanic glass. Their [Figure 5, photomicrographs and Raman maps](https://pmc.ncbi.nlm.nih.gov/articles/PMC5963881/figure/f5/) and [Figure 6, optical and electron microscopy](https://pmc.ncbi.nlm.nih.gov/articles/PMC5963881/figure/f6/) are published under CC BY 4.0 (David Wacey et al.; Mary Ann Liebert, Inc.). These panels illustrate why the association of carbon with a cell-like shape is not sufficient to prove biogenicity. Other figures in that article contain third-party panels; they are not reproduced here.
+
+<figure>
+<a href="https://media.biosins.com/media/v1/f52429573e2a97cda06720b6dc2f2d7f679d00ed565a3727b6979209b8923522/assets/study/unit09/chapter01/wacey-dresser-pseudofossils-fig5.jpg"><img src="https://media.biosins.com/media/v1/f52429573e2a97cda06720b6dc2f2d7f679d00ed565a3727b6979209b8923522/assets/study/unit09/chapter01/wacey-dresser-pseudofossils-fig5.jpg" width="741" height="517" loading="lazy" alt="Optical micrographs, Raman phase maps and spectra of carbon, pyrite and quartz associated with Dresser Formation volcanic vesicles." /></a>
+<figcaption>David Wacey and colleagues (2018), Volcanogenic Pseudo-Fossils from the ~3.48 Ga Dresser Formation, Astrobiology, Figure 5. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5963881/figure/f5/">Original figure</a>; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unmodified. These structures were interpreted as altered volcanic glass, not established microbial fossils.</figcaption>
+</figure>
 
 #### c. Strelley Pool microfossils
 
@@ -181,7 +186,7 @@ Simplified net oxygenic reaction: CO₂ + H₂O → (CH₂O) + O₂, driven by l
 #### a. Banded iron formations
 
 <figure>
-<a href="https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg" width="4288" height="2848" loading="lazy" alt="Alternating whitish quartz-rich and dark magnetite-rich bands in exposed Temagami iron formation." /></a>
+<a href="https://media.biosins.com/media/v1/8b30cd9738f7620396133da8a4160dd9427affec24c0f43fc8d63878d066e233/assets/study/unit09/chapter01/temagami-banded-iron.jpg"><img src="https://media.biosins.com/media/v1/8b30cd9738f7620396133da8a4160dd9427affec24c0f43fc8d63878d066e233/assets/study/unit09/chapter01/temagami-banded-iron.jpg" width="4288" height="2848" loading="lazy" alt="Alternating whitish quartz-rich and dark magnetite-rich bands in exposed Temagami iron formation." /></a>
 <figcaption>Temagami Iron-Formation, Canada, approximately 2.736 Ga. James St. John, <a href="https://commons.wikimedia.org/wiki/File:Banded_iron_formation_(Temagami_Iron-Formation,_Neoarchean,_~2.736_Ga;_Temagami_North_roadcut,_Temagami,_Ontario,_Canada)_99_(47746714582).jpg">original photograph</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; unmodified.</figcaption>
 </figure>
 

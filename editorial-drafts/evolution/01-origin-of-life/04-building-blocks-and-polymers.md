@@ -75,6 +75,11 @@ In 2009, Powner, Gerland and Sutherland demonstrated a pathway to activated pyri
 
 An **activated nucleotide** has a chemical feature that facilitates further reactions. This work supported one route to RNA building blocks; it did not establish the formation of a complete self-replicating RNA molecule. Related studies have explored linked routes to precursors of nucleotides, amino acids and lipids, without establishing a complete historical route to the first cell.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/10e3a89d05b584428ef885e8385d3d799f1c78133b9a852d5652c43f1c92e779/assets/study/unit09/chapter01/hud-nucleotide-formation-fig1.jpg"><img src="https://media.biosins.com/media/v1/10e3a89d05b584428ef885e8385d3d799f1c78133b9a852d5652c43f1c92e779/assets/study/unit09/chapter01/hud-nucleotide-formation-fig1.jpg" width="758" height="548" loading="lazy" alt="RNA nucleotide structures and a proposed reversible pathway from prebiotic subunits to nucleotides and proto-RNA polymers." /></a>
+<figcaption>Hud, N. V. (2018), Nature Communications 9:5171, Figure 1. <a href="https://doi.org/10.1038/s41467-018-07389-2">Original published figure</a>; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unmodified. Panel b illustrates a hypothesis, not an observed historical reaction sequence.</figcaption>
+</figure>
+
 ### D. Formation of polymers from monomers
 
 Polymerisation requires sufficient reactant concentration, appropriate molecular orientation and suitable chemical conditions. Competing reactions can interrupt chain growth.
