@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 21 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter21-transfer']
+    paths: ['.github/workflows/unit09-chapter21-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter21-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter21-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter21
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/0/0f/Macro_of_Lily_Stamens%2C_Anthems%2C_and_Pistil.jpg' -o "$dest/lily-flower-documentary.jpg"
+          printf '%s  %s\n' 'bd2e5d218129751e8f40fd3d266a3c11614cd8b0072d336534f88bef70ee8792' "$dest/lily-flower-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/a/aa/LilliumAnthercs40x1.jpg' -o "$dest/lily-anther-documentary.jpg"
+          printf '%s  %s\n' 'fd93a6c0ad79fe7f5603e5078ca402f1ceab0e4c0f81c2647bd68684d6503ea3' "$dest/lily-anther-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/b/b0/Strawberry_surface_close_up_macro.jpg' -o "$dest/strawberry-achene-documentary.jpg"
+          printf '%s  %s\n' '10bb8d64d934fb2f8d96f66b71a3ba4b0be988f12dd3b3f8ed593c6e8d5620a6' "$dest/strawberry-achene-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter21')
+          for name,size in [('lily-flower', (1024, 677)), ('lily-anther', (1024, 768)), ('strawberry-achene', (5354, 3570))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB') and not original.getexif().get_ifd(34853)
+                  for w in (480,900):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter21/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter21-media.json
+          cat unit09-chapter21-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter21-media
+          path: unit09-chapter21-media.json
+          if-no-files-found: error
