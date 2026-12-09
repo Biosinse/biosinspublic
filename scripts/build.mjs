@@ -1,3 +1,4 @@
+import {unit09FungiAssets} from '../components/unit09-fungi-chapter.mjs';
 import {unit09MoldsAssets} from '../components/unit09-molds-chapter.mjs';
 import {unit09ProtozoaAssets} from '../components/unit09-protozoa-chapter.mjs';
 import {unit09AlgaeAssets} from '../components/unit09-algae-chapter.mjs';
@@ -32,7 +33,7 @@ const out=path.join(root,'dist');
 const origin=new URL(process.env.BIOSINS_SITE_ORIGIN || 'https://biosins.goofyseal67.chatgpt.site').origin;
 await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
 for(const directory of ['css','js','assets']) await cp(path.join(root,directory),path.join(out,directory),{recursive:true});
-for(const asset of [...paperAssets(),...unit09ChapterAssets(),...unit09CellularAssets(),...unit09MechanismsAssets(),...unit09SpeciationAssets(),...unit09ExtinctionAssets(),...unit09RadiationAssets(),...unit09CoevolutionAssets(),...unit09HumanEvolutionAssets(),...unit09TaxonomyAssets(),...unit09MicrobialAssets(),...unit09VirusesAssets(),...unit09MicrobialRolesAssets(),...unit09AlgaeAssets(),...unit09ProtozoaAssets(),...unit09MoldsAssets()]){const target=path.join(out,asset.path);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,asset.bytes);}
+for(const asset of [...paperAssets(),...unit09ChapterAssets(),...unit09CellularAssets(),...unit09MechanismsAssets(),...unit09SpeciationAssets(),...unit09ExtinctionAssets(),...unit09RadiationAssets(),...unit09CoevolutionAssets(),...unit09HumanEvolutionAssets(),...unit09TaxonomyAssets(),...unit09MicrobialAssets(),...unit09VirusesAssets(),...unit09MicrobialRolesAssets(),...unit09AlgaeAssets(),...unit09ProtozoaAssets(),...unit09MoldsAssets(),...unit09FungiAssets()]){const target=path.join(out,asset.path);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,asset.bytes);}
 const pages=makePages();
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin}));}
 // Publish the self-contained mock application at its existing English Practice route.
