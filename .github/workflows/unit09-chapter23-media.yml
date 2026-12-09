@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 23 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter23-transfer']
+    paths: ['.github/workflows/unit09-chapter23-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter23-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter23-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter23
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/4/46/Aplysina_fistularis_270856690.jpg' -o "$dest/tube-sponge-documentary.jpg"
+          printf '%s  %s\n' '100fd9ad3ebe31aaec8d9a19b94eb5df6e61268bf882ddb58b64fe1df7139837' "$dest/tube-sponge-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/6/62/Mnemiopsis_leidyi.jpg' -o "$dest/comb-jelly-documentary.jpg"
+          printf '%s  %s\n' '7fda88a1a666c0fa3f3c268101fc68af23384bfc4749a728e9f19eeff811f107' "$dest/comb-jelly-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/3/38/Trichoplax_adhaerens_photograph.png' -o "$dest/placozoan-documentary.png"
+          printf '%s  %s\n' '66fbc18aedd656d3f0b592ac0309a95cf1d5e619f73e5f240bdacd2e7dd5d9f8' "$dest/placozoan-documentary.png" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter23')
+          for name,ext,size in [('tube-sponge', 'jpg', (2048, 1536)), ('comb-jelly', 'jpg', (990, 768)), ('placozoan', 'png', (1307, 1118))]:
+              with Image.open(base/f'{name}-documentary.{ext}') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB','RGBA') and not original.getexif().get_ifd(34853)
+                  for w in (480,900):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter23/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter23-media.json
+          cat unit09-chapter23-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter23-media
+          path: unit09-chapter23-media.json
+          if-no-files-found: error
