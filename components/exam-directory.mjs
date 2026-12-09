@@ -1,3 +1,4 @@
+import {unit13Sections} from '../data/csir-unit13-study-index.mjs';
 import {unit13RestrictionStudy} from './unit13-restriction-study.mjs';
 import {tetrapodsAmniotesChapterTitle,tetrapodsAmniotesChapterDescription,unit09TetrapodsAmniotesChapter} from './unit09-tetrapods-amniotes-chapter.mjs';
 import {earlyVertebratesChapterTitle,earlyVertebratesChapterDescription,unit09EarlyVertebratesChapter} from './unit09-early-vertebrates-chapter.mjs';
@@ -229,10 +230,38 @@ for(const e of examDirectory){
   add(g4,tetrapodsAmniotesChapterTitle,tetrapodsAmniotesChapterDescription,[...uc,['Study',study],['Chapter 26']],unit09TetrapodsAmniotesChapter(study),true).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css','/css/unit09-origin-chapter.css','/css/unit09-tetrapods-amniotes-chapter.css');
   existing=unit09StudyIntroduction()+grid([card(a1,chapterTitle,'Study','Historical experiments, early Earth, cellular origins and evidence of ancient life.','book'),card(a2,cellularChapterTitle,'Study',cellularChapterDescription,'book'),card(a3,mechanismsChapterTitle,'Study',mechanismsChapterDescription,'book'),card(a4,speciationChapterTitle,'Study',speciationChapterDescription,'book'),card(a5,extinctionChapterTitle,'Study',extinctionChapterDescription,'book'),card(a6,radiationChapterTitle,'Study',radiationChapterDescription,'book'),card(a7,coevolutionChapterTitle,'Study',coevolutionChapterDescription,'book'),card(a8,humanEvolutionChapterTitle,'Study',humanEvolutionChapterDescription,'book'),card(b1,taxonomyChapterTitle,'Study',taxonomyChapterDescription,'book'),card(c1,microbialChapterTitle,'Study',microbialChapterDescription,'book'),card(c2,virusesChapterTitle,'Study',virusesChapterDescription,'book'),card(c3,microbialRolesChapterTitle,'Study',microbialRolesChapterDescription,'book'),card(d1,algaeChapterTitle,'Study',algaeChapterDescription,'book'),card(d2,protozoaChapterTitle,'Study',protozoaChapterDescription,'book'),card(d3,moldsChapterTitle,'Study',moldsChapterDescription,'book'),card(e1,fungiChapterTitle,'Study',fungiChapterDescription,'book'),card(e2,fungalRolesChapterTitle,'Study',fungalRolesChapterDescription,'book'),card(f1,bryophytesChapterTitle,'Study',bryophytesChapterDescription,'book'),card(f2,fernsChapterTitle,'Study',fernsChapterDescription,'book'),card(f3,gymnospermsChapterTitle,'Study',gymnospermsChapterDescription,'book'),card(f4,floweringPlantsChapterTitle,'Study',floweringPlantsChapterDescription,'book'),card(f5,plantAnatomyChapterTitle,'Study',plantAnatomyChapterDescription,'book'),card(g1,earlyAnimalLineagesChapterTitle,'Study',earlyAnimalLineagesChapterDescription,'book'),card(g2,protostomesChapterTitle,'Study',protostomesChapterDescription,'book'),card(g3,earlyVertebratesChapterTitle,'Study',earlyVertebratesChapterDescription,'book'),card(g4,tetrapodsAmniotesChapterTitle,'Study',tetrapodsAmniotesChapterDescription,'book')]);
  }
- if(lsArchive(e,p)&&i===12)existing=unit13RestrictionStudy();
+ if(lsArchive(e,p)&&i===12){
+  const study=ur+'study/';
+  const pad=n=>String(n).padStart(2,'0');
+  const back=(label,url)=>'<nav class="study-pager" aria-label="Study navigation">'+button(label,url,'outline')+'</nav>';
+  const notice='<div class="directory-notice"><strong>Textbook study pathway</strong><p>Choose a section, then a chapter and an individual concept. Published notes are labelled Available; planned lessons are not presented as completed.</p></div>';
+  for(const section of unit13Sections){
+   const sc='13'+section.slug.toUpperCase(),sr=study+section.slug+'/',sb=[...uc,['Study',study],[sc+' '+section.title,sr]];
+   for(const [j,ch] of section.chapters.entries()){
+    const cc=sc+'.'+pad(j+1),cr=sr+pad(j+1)+'/',cb=[...sb,[cc+' '+ch.title,cr]];
+    const hasPublished=section.slug==='a'&&j===0;
+    let chapterBody;
+    if(ch.topics){
+     for(const [k,topic] of ch.topics.entries()){
+      const tc=cc+'.'+pad(k+1),tr=cr+pad(k+1)+'/',ready=hasPublished&&k===0;
+      const content=ready?unit13RestrictionStudy():'<div class="directory-notice"><strong>Lesson in preparation</strong><p>This concept is part of the planned granular syllabus. Full textbook notes have not yet been published.</p></div>';
+      const next=k+1<ch.topics.length?button('Next concept: '+ch.topics[k+1],cr+pad(k+2)+'/','outline'):'';
+      add(tr,tc+' — '+topic,ready?'Complete textbook lesson, diagrams and examination practice.':'Planned textbook lesson.',[...cb,[tc+' '+topic]],content+'<nav class="study-pager" aria-label="Concept navigation">'+(k>0?button('Previous concept',cr+pad(k)+'/','outline'):'')+button('Back to chapter',cr,'outline')+next+'</nav>',ready);
+      if(ready)pages.at(-1).styles.push('/css/unit13-study.css');
+     }
+     chapterBody='<h2 class="directory-heading">Individual concepts</h2>'+grid(ch.topics.map((topic,k)=>card(cr+pad(k+1)+'/',cc+'.'+pad(k+1)+' — '+topic,hasPublished&&k===0?'Available · Full textbook lesson':'Planned',hasPublished&&k===0?'16 sections · diagrams · solved numericals · Part B and Part C practice':'Detailed notes will appear here when published.','book')));
+    }else{
+     chapterBody='<div class="directory-notice"><strong>Chapter in preparation</strong><p>'+ch.topicCount+' individual concepts are planned in the master syllabus for this chapter. The detailed concept pages and textbook lessons have not yet been published.</p></div>';
+    }
+    add(cr,cc+' — '+ch.title,ch.topicCount+' individual concepts in the expanded study index.',cb,chapterBody+back('Back to '+sc,sr),hasPublished);
+   }
+   add(sr,sc+' — '+section.title,section.description,sb,'<h2 class="directory-heading">Chapters</h2>'+grid(section.chapters.map((ch,j)=>card(sr+pad(j+1)+'/',sc+'.'+pad(j+1)+' — '+ch.title,section.slug==='a'&&j===0?'1 of '+ch.topicCount+' lessons available':ch.topicCount+' concepts · Planned',section.slug==='a'&&j===0?'Browse all 20 individual concepts and open the published lesson.':'Open chapter overview.','book')))+back('Back to Unit 13 Study',study));
+  }
+  existing=notice+'<h2 class="directory-heading">Sections</h2>'+grid(unit13Sections.map(section=>card(study+section.slug+'/','13'+section.slug.toUpperCase()+' — '+section.title,section.chapters.length+' chapters · '+(section.slug==='a'?'1 lesson available':'Planned'),section.description)));
+ }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
- if(lsArchive(e,p)&&i===12)pages.at(-1).styles.push('/css/unit13-study.css');
+
  if(lsArchive(e,p)){const target=pages.find(page=>page.path===tableUnitUrl(i));pages.push({...target,path:ur+'quick-revision/',indexable:false});}else add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
  add(ua,u+' · Previous Year Papers','Browse unit-tagged questions by year.',[...uc,['Previous Year Papers']],yearNote(e,true)+(lsArchive(e,p)?lsYearGrid(ua):yearGrid(ua))+'<p>'+button('Full examination papers',archive,'outline')+'</p>');
