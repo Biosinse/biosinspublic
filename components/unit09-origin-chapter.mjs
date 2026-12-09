@@ -21,7 +21,8 @@ const originals=[
  'monomers-to-polymers.svg', 'adenine-purine-structure.svg', 'base-nucleoside-nucleotide.svg', 'peptide-bond-condensation.svg', 'fox-proteinoid-sequence.svg', 'wet-dry-polymerisation.svg', 'mineral-assisted-oligomers.svg',
  'compartment-concentration.svg', 'coacervate-phase-separation.svg', 'fatty-acid-amphiphile.svg', 'amphiphile-assemblies.svg', 'vesicle-growth-division.svg', 'clay-rna-encapsulation.svg', 'protocell-functional-model.svg',
  'rna-template-pairing.svg', 'group-i-ii-splicing.svg', 'rnase-p-processing.svg', 'ribosomal-peptide-transfer.svg', 'rna-template-copying-cycle.svg', 'rna-cross-replication.svg', 'rna-catalysed-selection.svg', 'rna-dna-sugar-comparison.svg',
- "vent-serpentinisation.svg", "vent-proton-gradient.svg", "pond-wet-dry-cycle.svg", "pond-vesicle-rehydration.svg", "mineral-surface-reactions.svg", "ice-solute-channels.svg", "iron-sulfur-thioester.svg"
+ "vent-serpentinisation.svg", "vent-proton-gradient.svg", "pond-wet-dry-cycle.svg", "pond-vesicle-rehydration.svg", "mineral-surface-reactions.svg", "ice-solute-channels.svg", "iron-sulfur-thioester.svg",
+ "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
@@ -36,7 +37,9 @@ const media=[
 const sourcePhotos=[
  "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ",
  "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg",
- "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg"
+ "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg",
+ "https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg",
+ "https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg"
 ];
 const assets=[...originals.map(name=>'figures/'+name),...media,...sourcePhotos];
 
