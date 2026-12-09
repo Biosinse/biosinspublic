@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="574" viewBox="0 0 1070 574" role="img" aria-labelledby="title desc">
+<title id="title">Membranes around an embryo in a bird egg</title>
+<desc id="desc">A simplified bird egg section labels the shell and chorion externally, the amnion around the embryo, the yolk sac around the yolk, and an expanding allantois adjoining the chorion. This is one amniote arrangement, not a universal picture of all amniotes.</desc>
+<defs><linearGradient id="shell" x2="0" y2="1"><stop stop-color="#faf1d7" stop-opacity=".8"/><stop offset="1" stop-color="#ead8b0" stop-opacity=".8"/></linearGradient></defs>
+<rect x="1" y="1" width="1068" height="572" rx="25" fill="#fcfaf4" stroke="#d8d1bb" stroke-width="2"/>
+<g font-family="system-ui, sans-serif" fill="#203832" font-size="18">
+ <g aria-hidden="true" opacity=".10" font-size="16"><text x="35" y="134" transform="rotate(-15 35 134)">BioSins.com</text><text x="245" y="135" transform="rotate(-15 245 135)">BioSins.com</text><text x="423" y="123" transform="rotate(-15 423 123)">BioSins.com</text><text x="631" y="133" transform="rotate(-15 631 133)">BioSins.com</text><text x="838" y="132" transform="rotate(-15 838 132)">BioSins.com</text><text x="58" y="237" transform="rotate(-15 58 237)">BioSins.com</text><text x="240" y="229" transform="rotate(-15 240 229)">BioSins.com</text><text x="414" y="236" transform="rotate(-15 414 236)">BioSins.com</text><text x="617" y="233" transform="rotate(-15 617 233)">BioSins.com</text><text x="824" y="235" transform="rotate(-15 824 235)">BioSins.com</text><text x="58" y="353" transform="rotate(-15 58 353)">BioSins.com</text><text x="244" y="354" transform="rotate(-15 244 354)">BioSins.com</text><text x="428" y="348" transform="rotate(-15 428 348)">BioSins.com</text><text x="619" y="357" transform="rotate(-15 619 357)">BioSins.com</text><text x="838" y="355" transform="rotate(-15 838 355)">BioSins.com</text><text x="39" y="453" transform="rotate(-15 39 453)">BioSins.com</text><text x="235" y="448" transform="rotate(-15 235 448)">BioSins.com</text><text x="438" y="456" transform="rotate(-15 438 456)">BioSins.com</text><text x="647" y="453" transform="rotate(-15 647 453)">BioSins.com</text><text x="847" y="452" transform="rotate(-15 847 452)">BioSins.com</text></g>
+ <text x="37" y="55" font-size="30" font-weight="700">Membranes around an embryo in a bird egg</text>
+ <text x="37" y="88" font-size="16">Simplified section · a bird example, not a universal arrangement</text>
+ <path d="M178 294 C192 173 341 137 506 148 C691 159 851 206 865 285 C878 389 748 459 530 465 C334 471 163 425 178 294Z" fill="url(#shell)" stroke="#826a4b" stroke-width="4"/>
+ <path d="M201 297 C212 193 353 160 508 171 C688 181 823 224 838 291 C850 371 735 436 526 443 C343 450 188 414 201 297Z" fill="#fcfaf4" fill-opacity=".81" stroke="#646b91" stroke-width="3"/>
+ <path d="M570 295 Q606 215 752 228 C791 241 817 262 828 292 Q835 339 788 372 Q723 391 690 357 Q652 324 595 324 L552 333 L548 321Z" fill="#e5a9a6" fill-opacity=".76" stroke="#a35457" stroke-width="3"/>
+ <path d="M291 354 C296 296 373 280 476 305 C552 325 579 367 545 405 C506 445 364 443 311 404 Q286 386 291 354Z" fill="#efca73" fill-opacity=".88" stroke="#9a7028" stroke-width="3"/>
+ <path d="M376 252 Q402 206 460 216 Q524 225 547 272 Q568 323 517 340 Q438 355 393 314 Q367 283 376 252Z" fill="#c5e2e4" fill-opacity=".88" stroke="#407883" stroke-width="3"/>
+ <path d="M450 233 Q481 230 485 253 Q501 260 497 280 Q485 292 497 302 Q513 308 510 320 Q495 328 473 319 Q442 308 439 288 Q420 280 425 260 Q428 241 450 233Z" fill="#b47758" stroke="#754938" stroke-width="2.6"/>
+ <path d="M475 286 Q486 288 485 301 M451 248h2" fill="none" stroke="#714838" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M507 311 Q532 330 552 321M499 320 Q499 342 476 351" fill="none" stroke="#8c664e" stroke-width="2"/>
+ <path d="M133 159H268L300 169 M147 204H247L278 205 M117 349H228L292 353 M935 194H880L789 240 M940 312H724L545 293 M932 396H870L505 307" fill="none" stroke="#51695f" stroke-width="1.7"/>
+ <text x="39" y="165">Shell</text><text x="38" y="210" fill="#505f88">Chorion</text><text x="37" y="356" fill="#805410">Yolk sac</text>
+ <text x="950" y="201" fill="#9a4047">Allantois</text><text x="950" y="319" fill="#276974">Amnion</text><text x="950" y="402" fill="#7d4832">Embryo</text>
+ <text x="38" y="533" font-size="16">The amnion surrounds the embryo, not the whole egg. The shell is not an embryonic membrane.</text>
+</g></svg>
