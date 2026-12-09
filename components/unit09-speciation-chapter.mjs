@@ -51,7 +51,6 @@ function photo(p,index){
  const srcset=' srcset="'+escape(small)+' 800w, '+escape(large)+' 1440w" sizes="(max-width: 720px) 90vw, 470px"';
  return figure(master,alt,caption+' Reduced-size display; full-size source is unmodified.',w,h,index,srcset,small);
 }
-const after=new Map([[2,2],[3,2],[4,4],[5,2],[6,3]]);
 const slot=new Map([[2,0],[3,1],[4,2],[5,3],[6,4]]);
 export function unit09SpeciationChapter(study,nextChapter){
  let image=0;
@@ -60,16 +59,20 @@ export function unit09SpeciationChapter(study,nextChapter){
   const raw=readFileSync(new URL('0'+n+'.md',dir),'utf8').trim();
   const [,number,title,body]=raw.match(/^# (4\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='4.'+n)throw Error('Out-of-order speciation section');
-  let p=0,placed=false;
+  let placed=false,paired=false;
   const content=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
-   if(n<=4){
-     if(s==='{{figure}}'){
-       if(n===1||placed)throw Error('Unexpected speciation figure marker');
-       placed=true;
-       const [asset,alt,caption]=originals[slot.get(n)];
-       return figure(prefix+asset,alt,caption,960,620,++image);
-     }
+   if(s==='{{figure}}'){
+    if(n===1||placed)throw Error('Unexpected speciation figure marker');
+    placed=true;
+    const [asset,alt,caption]=originals[slot.get(n)];
+    return figure(prefix+asset,alt,caption,960,620,++image);
+   }
+   if(s==='{{crow-pair}}'){
+    if(n!==5||paired)throw Error('Unexpected crow pair marker');
+    paired=true;
+    return '<div class="u09-speciation-pair" role="group" aria-label="Compare crow plumage">'+photos.map(item=>photo(item,++image)).join('')+'</div>';
+   }
       if(s.startsWith('|')){
         const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
         if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed speciation table');
@@ -80,21 +83,9 @@ export function unit09SpeciationChapter(study,nextChapter){
         const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed speciation list');
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
-     return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
-   }
-   p++;
-   let extra='';
-   if(after.get(n)===p){
-     const [asset,alt,caption]=originals[slot.get(n)];
-     extra=figure(prefix+asset,alt,caption,960,620,++image);
-   }
-   if(n===5&&p===3){
-     extra+='<div class="u09-speciation-pair" role="group" aria-label="Compare crow plumage">'
-      +photos.map(item=>photo(item,++image)).join('')+'</div>';
-   }
-   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
+   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
-  if(n>=2&&n<=4&&!placed)throw Error('Missing speciation figure');
+  if(n>=2&&!placed||n===5&&!paired)throw Error('Missing speciation media');
   return {id,number,title,content};
  });
  return '<article class="u09a1-reader u09-textbook u09-origin" data-unit09-speciation="1">'
