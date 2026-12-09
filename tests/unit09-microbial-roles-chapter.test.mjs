@@ -41,3 +41,15 @@ test('Microbial roles 12.1 distinguishes food transformations and preserves the 
  assert.match(first,/<ul class="u09a1-teaching-list">/);
  assert.doesNotMatch(first,/\{\{|\*\*/);
 });
+
+test('Microbial roles 12.2 to 12.6 retain original resources and clarify differences between outcomes',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="roles-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const [medicine,soil,waste,health,prevention]=[2,3,4,5,6].map(part);
+ assert.match(medicine,/<caption>Three ways microbial activity[\s\S]+<ol class="u09a1-teaching-list">/);
+ for(const s of [soil,waste,health,prevention]) assert.match(s,/<table>/);
+ assert.match(soil,/<strong>Mycorrhiza<\/strong>[\s\S]+<figure/);
+ assert.match(waste,/<strong>Bioremediation<\/strong>[\s\S]+<figure/);
+ assert.match(health,/<strong>Colonisation<\/strong>[\s\S]+<figure/);
+ assert.match(prevention,/<strong>Antimicrobial resistance<\/strong>/);
+ assert.doesNotMatch(medicine+soil+waste+health+prevention,/\{\{|\*\*/);
+});
