@@ -39,8 +39,8 @@ test('both study chapters are indexed and link to each other on their stable rou
 test('reconstructed sections render semantic emphasis, classification and ordered mechanisms',()=>{
  assert.match(html,/<strong>Autotroph<\/strong>/);
  assert.match(html,/<strong>Photosynthesis<\/strong>/);
- assert.equal((html.match(/<table>/g)||[]).length,5);
- assert.equal((html.match(/<ol type="a" class="u09a1-teaching-list">/g)||[]).length,2);
- assert.equal((html.match(/<ol class="u09a1-teaching-list">/g)||[]).length,2);
+ assert.equal((html.match(/<table>/g)||[]).length,12);
+ assert.equal((html.match(/<ol type="a" class="u09a1-teaching-list">/g)||[]).length,5);
+ assert.equal((html.match(/<ol class="u09a1-teaching-list">/g)||[]).length,5);
  assert.doesNotMatch(html,/\{\{figure-|\*\*/);
 });
