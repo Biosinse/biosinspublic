@@ -69,7 +69,7 @@ with sync_playwright() as p:
             expect(reader.locator("#origin-7 h2")).to_have_text("1.7 Possible Environments for the Origin of Life")
             expect(reader.locator("#origin-7 figure")).to_have_count(11)
             expect(reader.locator("#origin-8 h2")).to_have_text("1.8 Evidence of Early Life")
-            expect(reader.locator("#origin-8 figure")).to_have_count(9)
+            expect(reader.locator("#origin-8 figure")).to_have_count(10)
             expect(reader.locator("#origin-1 figure")).to_have_count(5)
             for name in ("redi-realistic.png","needham-spallanzani-realistic.png","pasteur-realistic.png"):
                 expect(reader.locator(f'#origin-1 img[src$="{name}"]')).to_have_count(1)
@@ -80,7 +80,9 @@ with sync_playwright() as p:
                 expect(reader.locator(f'#origin-2 img[src="{url}"]')).to_have_count(1)
             for section, name in [[3,"nasa-ames-chemical-evolution.jpg"],[4,"hud-nucleotide-formation-fig1.jpg"],[6,"hammerhead-5eaq.png"],[6,"rnase-p-3q1q.png"],[6,"ribosomal-subunit-1ffk.png"],[7,"east-pacific-rise-black-smoker.jpg"],[7,"lost-city-carbonate-tower.jpg"],[7,"grand-prismatic-spring.jpg"],[8,"hamelin-pool-stromatolites.jpg"],[8,"temagami-banded-iron.jpg"]]:
                 expect(reader.locator(f'#origin-{section} img[src$="{name}"]')).to_have_count(1)
-            expect(reader.locator("figure")).to_have_count(72)
+            for section, name in [[5,"nakashima-coacervate-growth-fig3.jpg"],[8,"wacey-dresser-pseudofossils-fig5.jpg"]]:
+                expect(reader.locator(f'#origin-{section} img[src$="{name}"]')).to_have_count(1)
+            expect(reader.locator("figure")).to_have_count(74)
             expect(reader.locator("table")).to_have_count(50)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
