@@ -59,8 +59,10 @@ with sync_playwright() as p:
             }""")
             assert contrast >= 4.5, (mode,contrast)
             expect(reader.locator("section")).to_have_count(8)
-            expect(reader.locator("figure")).to_have_count(10)
-            expect(reader.locator("table")).to_have_count(14)
+            expect(reader.locator("#origin-introduction h2")).to_have_text("Introduction")
+            expect(reader.locator("#origin-1 h4").first).to_have_text("a. Theory of special creation")
+            expect(reader.locator("figure")).to_have_count(13)
+            expect(reader.locator("table")).to_have_count(19)
             assert reader.locator("strong").count() >= 45
             assert reader.locator("ol[type=a]").count() >= 3
             assert reader.locator("ol[type=a]").first.evaluate("e => getComputedStyle(e).listStyleType") == "lower-alpha"
@@ -77,7 +79,7 @@ with sync_playwright() as p:
                 image.evaluate("async i => {await i.decode(); if(!i.naturalWidth || !i.naturalHeight) throw Error('image did not decode');}")
                 assert image.evaluate("i => getComputedStyle(i).objectFit==='contain'")
                 assert image.evaluate("i => {const r=i.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1;}")
-            sample = reader.locator(".u09-origin-enlarge").first
+            sample = reader.locator('.u09-origin-enlarge[href$="redi-controlled-comparison.svg"]')
             src = sample.get_attribute("href")
             with page.expect_navigation() as nav:
                 sample.click()
