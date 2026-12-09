@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 20 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 28 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,20);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,20);
- assert.equal((html.match(/<table>/g)||[]).length,27);
+ assert.equal((html.match(/<img /g)||[]).length,28);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,28);
+ assert.equal((html.match(/<table>/g)||[]).length,31);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
  assert.match(html,/<h4>a\. Francesco Redi&#39;s experiment \(1668\)<\/h4>/);
@@ -28,9 +28,13 @@ test('audited chapter renders all eight text sections, an introduction, 20 image
  assert.match(html,/<h2 id="origin-3-title">1\.3 Chemical Evolution and the Miller–Urey Experiment<\/h2>/);
  assert.match(html,/<strong>Answer: H₂O\.<\/strong>/);
  assert.doesNotMatch(html,/Distance travelled by solute = 3 cm/);
+ assert.match(html,/<h2 id="origin-4-title">1\.4 Formation of Biological Building Blocks and Polymers<\/h2>/);
+ assert.match(html,/<strong>proteinoids<\/strong>/);
+ assert.match(html,/<strong>depsipeptides<\/strong>/);
+ assert.match(html,/original practice questions, not previous-year questions/);
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
- const owned=unit09ChapterAssets();assert.equal(owned.length,14);
+ const owned=unit09ChapterAssets();assert.equal(owned.length,21);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
   const group=s.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]*?)<\/g>/);

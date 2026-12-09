@@ -17,7 +17,8 @@ const originals=[
  'redi-controlled-comparison.svg','zircon-two-lines-of-evidence.svg','miller-circulation.svg',
  'from-building-block-to-chain.svg','model-compartments.svg','rna-information-and-shape.svg','contrasting-origin-settings.svg','chemical-evolution-overview.svg',
  'early-earth-water-sequence.svg','classical-atmosphere-gases.svg','early-earth-uv-shielding.svg','prebiotic-molecule-concentration.svg',
- 'miller-chromatography-comparison.svg','alanine-alpha-beta.svg'
+ 'miller-chromatography-comparison.svg','alanine-alpha-beta.svg',
+ 'monomers-to-polymers.svg', 'adenine-purine-structure.svg', 'base-nucleoside-nucleotide.svg', 'peptide-bond-condensation.svg', 'fox-proteinoid-sequence.svg', 'wet-dry-polymerisation.svg', 'mineral-assisted-oligomers.svg'
 ];
 const media=[
  ['9346714984dc5143557ee80f7595756d991425e0e0eb0ab4c4dfa51cdc1f067d','chapter01/pasteur-wellcome.jpg'],
@@ -25,7 +26,8 @@ const media=[
  ['1de7c354ade2ff862aa8b63b5432abdf59bbf066342504d5d6ae4080099b7de8','chapter01/strelley-pool.jpg'],
  ['081f249f762f6ee9d0d3b2f2ae764eb5d68d9a1da23420f76e9340b301541911','chapter14/paramecium-documentary.jpg'],
  ['6d775e65e262db9c7f3596fe1d5103ab26004e92f566a13e68883ccf7001db65','chapter10/heterocyst-bcc-original.jpg'],
- ['fa4e88a2166a5b2b0bf7fcd42ee9594b89797f995af26c5f4021af9f453590c6','a1/miller-urey.svg']
+ ['fa4e88a2166a5b2b0bf7fcd42ee9594b89797f995af26c5f4021af9f453590c6','a1/miller-urey.svg'],
+ ['9d263d88fb326acbfa4a037e72980a3cf034ac543f121fb30a737bd9ba3119e3','a1/murchison.jpg']
 ].map(([hash,path])=>'https://media.biosins.com/media/v1/'+hash+'/assets/study/unit09/'+path);
 const assets=[...originals.map(name=>'figures/'+name),...media];
 
