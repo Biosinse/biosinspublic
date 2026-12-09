@@ -42,7 +42,7 @@ The first requirement, abiotic synthesis of organic building blocks, was tested 
 
 Stanley Miller, working under Harold Urey at the University of Chicago, investigated whether organic compounds could form from simple substances under simulated prebiotic conditions. Miller reported his findings as the sole author of a paper published in Science on 15 May 1953.
 
-<a href="https://commons.wikimedia.org/wiki/File:Miller-Urey_Experiment.jpg">Photograph of a Miller–Urey type apparatus</a>. NASA, public domain. <a href="https://commons.wikimedia.org/wiki/File:NASA-Ames_Experiment.jpg">Photograph of a later chemical evolution experiment at NASA Ames</a>. NASA Ames, photo ARC-1964-AC-33753-7, public domain. Neither is presented as a photograph of the exact 1953 experimental run.
+<a href="https://commons.wikimedia.org/wiki/File:Miller-Urey_Experiment.jpg">NASA illustration of a Miller–Urey type apparatus</a>. NASA, public domain. <a href="https://commons.wikimedia.org/wiki/File:NASA-Ames_Experiment.jpg">Photograph of a later chemical evolution experiment at NASA Ames</a>. NASA Ames, photo ARC-1964-AC-33753-7, public domain. Neither depicts the exact 1953 experimental run.
 
 #### a. Objective
 
@@ -90,6 +90,11 @@ Free molecular oxygen was not included in the classical mixture.
 6. Water recirculated through the system, allowing further reactions.
 
 The experiment continued for approximately one week. Its closed arrangement helped limit contamination. The gas mixture was selected before the experiment, rather than discovered as its result.
+
+<figure>
+<a href="https://media.biosins.com/media/v1/75bbb9a34dfe42e718b605048936f49ecbadd108738fb04e34c3a40a32ceb1e2/assets/study/unit09/chapter01/nasa-ames-chemical-evolution.jpg"><img src="https://media.biosins.com/media/v1/75bbb9a34dfe42e718b605048936f49ecbadd108738fb04e34c3a40a32ceb1e2/assets/study/unit09/chapter01/nasa-ames-chemical-evolution.jpg" width="1974" height="1972" loading="lazy" alt="Archival NASA photograph of a researcher operating glass chemical evolution apparatus at Ames Research Center." /></a>
+<figcaption>Later laboratory research on chemical evolution at NASA Ames, not Miller's original 1953 apparatus. NASA, photograph ARC-1964-AC-33753-7; <a href="https://commons.wikimedia.org/wiki/File:NASA-Ames_Experiment.jpg">original photograph and public-domain notice</a>. Unmodified.</figcaption>
+</figure>
 
 ### D. Observations and identification of products
 
