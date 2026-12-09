@@ -2,7 +2,7 @@
 
 ## 1.1 Historical theories and experiments
 
-**Living cells** contain molecules that are also found outside living organisms. Water, mineral ions, carbon compounds and many other substances can exist without life. Inside a cell, however, these substances are organised into a system that can maintain its internal environment, use energy and pass hereditary information to its descendants. The origin of life concerns the events through which such a system first emerged.
+Living cells contain water, mineral ions and organic compounds that also occur in nonliving matter. Within cells, these substances form organised systems that use energy, maintain an internal environment and transmit hereditary information.
 
 - **Origin of life:** Emergence of living systems from nonliving matter.
 - **Biological evolution:** Heritable changes in populations over successive generations. Evolution requires a system in which variation can be inherited.
