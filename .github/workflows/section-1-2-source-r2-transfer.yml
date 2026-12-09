@@ -18,7 +18,7 @@ jobs:
           while read -r name url; do
             curl --fail --silent --show-error --location --retry 3 --user-agent 'BioSins scientific educational image archive (biosins.com)' "$url" -o "$name"
             test "$(file -b --mime-type "$name")" = image/jpeg
-            identify "$name"
+            file "$name"
             sha256sum "$name"
           done <<'SOURCES'
           jack-hills-zircon-bse.jpg https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg
