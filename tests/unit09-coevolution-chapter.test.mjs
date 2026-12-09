@@ -28,3 +28,11 @@ test('Chapter 7 is indexable and links to Chapter 6 through stable Study routes'
  assert.ok(hub.content.includes(study+'a7/'));assert.ok(prev.content.includes(study+'a7/'));
  assert.ok(cur.content.includes(study+'a6/'));assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
 });
+
+test('Coevolution 7.1 distinguishes reciprocity and keeps the original figure beside the mechanism',()=>{
+ const part=h.match(/<section[^>]+id="coevolution-1"[\s\S]*?<\/section>/)?.[0]||'';
+ assert.match(part,/<strong>Coevolution<\/strong>/);
+ assert.match(part,/<table>[\s\S]+<ol class="u09a1-teaching-list">[\s\S]+<\/ol>\s*<figure[^>]+data-coevolution-figure="1"/);
+ assert.match(part,/<ul class="u09a1-teaching-list">/);
+ assert.doesNotMatch(part,/\{\{|\*\*/);
+});
