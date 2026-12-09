@@ -25,6 +25,10 @@ const originals=[
  "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
+ ['e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6','chapter01/jack-hills-zircon-bse.jpg'],
+ ['6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02','chapter01/noaa-ozone-uv-q2-1.jpg'],
+ ['8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e','chapter01/usgs-firehole-spring.jpg'],
+ ['de82a4628398de38cad503c3544b89021822ad42ab4e57ec0d816e63da87b4d1','chapter01/montmorillonite-ibrzulya.jpg'],
  ['46b92c8fdea19f65827828406577a517c55ef6e480a4200b3df19a77b7a56262','chapter01/early-earth-realistic.png'],
  ['555579d73a2dc160022b34918000c7c004d728ca7b49eb04795159c1c8558d0d','chapter01/classical-atmosphere-realistic.png'],
  ['16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a','chapter01/redi-realistic.png'],
@@ -40,10 +44,6 @@ const media=[
 ].map(([hash,path])=>'https://media.biosins.com/media/v1/'+hash+'/assets/study/unit09/'+path);
 // Exact licensed source images, unmodified. No wildcard host access.
 const sourcePhotos=[
- "https://upload.wikimedia.org/wikipedia/commons/0/0a/Jack_Hills_detrital_zircons_BSE_micrographs.jpg",
- "https://www.csl.noaa.gov/assessments/ozone/2018/twentyquestions/images/rgb/Q2-1rgb.jpg",
- "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Firehole_Spring_landscape_20240905.jpg",
- "https://upload.wikimedia.org/wikipedia/commons/6/69/Montmorillonite1.jpg",
  "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ",
  "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg",
  "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg",
