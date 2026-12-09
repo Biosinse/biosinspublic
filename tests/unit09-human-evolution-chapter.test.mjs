@@ -31,3 +31,17 @@ test('current stable Unit 09 route is available in navigation and search without
  assert.ok(hub.content.includes(study+'a8/')); assert.ok(prev.content.includes(study+'a8/'));
  assert.ok(cur.content.includes(study+'a7/')); assert.equal(cur.indexable,true); assert.notEqual(cur.libraryHidden,true);
 });
+
+test('Human Evolution 8.1 to 8.5 distinguish evidence, limits and dates with native textbook structures',()=>{
+ const part=n=>h.match(new RegExp('<section[^>]+id="human-evolution-'+n+'"[\\s\\S]*?</section>'))?.[0]||'';
+ const sections=[1,2,3,4,5].map(part);
+ for(const s of sections){
+  assert.match(s,/<strong>/);
+  assert.match(s,/<table>/);
+  assert.doesNotMatch(s,/\{\{|\*\*/);
+ }
+ assert.match(sections[1],/Compare the Laetoli field photograph and measured elevation[\s\S]+data-human-evolution-figure="2"[\s\S]+data-human-evolution-figure="3"/);
+ assert.match(sections[2],/Compare two australopith museum casts[\s\S]+data-human-evolution-figure="4"[\s\S]+data-human-evolution-figure="5"[\s\S]+data-human-evolution-figure="6"/);
+ assert.match(sections[3],/<ol class="u09a1-teaching-list">[\s\S]+data-human-evolution-figure="7"/);
+ assert.match(sections[4],/<strong>Introgression<\/strong>[\s\S]+data-human-evolution-figure="8"/);
+});
