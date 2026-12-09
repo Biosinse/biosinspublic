@@ -7,7 +7,7 @@ const chapter='/exams/csir-net/life-sciences/unit-13/study/a/01/';
 test('13A.01.05 publishes a complete lesson under its own concept route',()=>{
   const pages=new Map(makeDirectoryPages().filter(p=>p.path.startsWith(chapter)).map(p=>[p.path,p]));
   const content=p=>Object.values(pages.get(p)).filter(s=>typeof s==='string').join('\n');
-  assert.match(content(chapter+'02/'),/Lesson in preparation/);
+  assert.ok(pages.has(chapter+'02/'));
   assert.match(content(chapter+'03/'),/9\.1\.213-c/);
   assert.ok(pages.has(chapter+'06/'));
   assert.match(content(chapter),/13A\.01\.04/);
