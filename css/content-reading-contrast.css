@@ -1,11 +1,11 @@
 /* Educational content only. Never set global theme tokens, body colors,
    navigation, category cards, controls or SVG/image colors here. */
 :root{
-  --reading-text:#171717;
+  --reading-text:#000000;
   --reading-link:#164a36;
 }
 html[data-reading-dark=true]{
-  --reading-text:#f5f5f5;
+  --reading-text:#ffffff;
   --reading-link:#d4ebc7;
 }
 
@@ -40,11 +40,11 @@ html[data-reading-dark=true]{
 /* Some existing scientific figures deliberately retain a light canvas
    in dark mode. Their captions must contrast with that actual canvas. */
 html[data-reading-dark=true] #main :is(.ge-art figure,.hy-figure-media,.paper-question-art){
-  --reading-text:#171717;
+  --reading-text:#000000;
   --reading-link:#164a36;
 }
 #main .ecology-a1 [data-ink=inverse]{
-  --reading-text:#f5f5f5;
+  --reading-text:#ffffff;
   --reading-link:#d4ebc7;
 }
 @media print{
@@ -62,4 +62,11 @@ html[data-reading-dark=true] #main :is(.ge-art figure,.hy-figure-media,.paper-qu
 #main .hy-table-wrap .hy-table thead th,
 #main .hy-table-wrap .hy-table thead th :is(strong,b,em,span){
   color:#fff!important;
+}
+
+/* Emphasis is authored in the lesson, never assigned by a word list.
+   Strengthen only existing semantic emphasis inside actual reading content. */
+#main :is(.u09a1-reader,.u13-lesson,.note-content,.content-prose:not(.info-content),.up-note-article,.ge-lesson,.bio-story-prose,.dw-prose,.one-liner-topic,.hy-table-wrap,.hy-reference,.hy-pyq article,.hy-science-figure,.revision-reading-content,.paper-question,.paper-stem,.paper-native-options,.paper-solution,.paper-exam-main,.csir-pace-session,.csir-pace-results,.biology-practice [data-session],.biology-practice [data-results],.kp-studio [data-kp-session],.kp-studio [data-kp-results],.practice-question,.ecology-a1 .a1-theory,.ecology-a1 .a1-references)
+  :is(strong,b):not(:is(nav *,button *,a.button *,a[data-card-treatment] *,svg *,[data-correct=true] *,[data-incorrect=true] *)){
+  font-weight:700!important;
 }
