@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 14 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter14-transfer']
+    paths: ['.github/workflows/unit09-chapter14-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter14-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter14-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter14
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/0/08/Amoeba_proteus_with_many_pseudopodia.jpg' -o "$dest/amoeba-proteus-documentary.jpg"
+          printf '%s  %s\n' 'a2b42d0b66d640a20198d7d45dd483abffff5e73ad40710d6892934590ce218a' "$dest/amoeba-proteus-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/8/86/Param%C3%A9cium_caud%C3%A1tum.jpg' -o "$dest/paramecium-documentary.jpg"
+          printf '%s  %s\n' '081f249f762f6ee9d0d3b2f2ae764eb5d68d9a1da23420f76e9340b301541911' "$dest/paramecium-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/7/7d/Foram-elphidium_hg.jpg' -o "$dest/elphidium-documentary.jpg"
+          printf '%s  %s\n' '59fd3a29cf8b10f851d688ff5201fd6f64436a9569a984093363e19e63b1d13f' "$dest/elphidium-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter14')
+          for name,size in [('amoeba-proteus', (3052, 2343)), ('paramecium', (3264, 2448)), ('elphidium', (2844, 2786))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB') and not original.getexif().get_ifd(34853)
+                  for w in (640,1100):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter14/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter14-media.json
+          cat unit09-chapter14-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter14-media
+          path: unit09-chapter14-media.json
+          if-no-files-found: error
