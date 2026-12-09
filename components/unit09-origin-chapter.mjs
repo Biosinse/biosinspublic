@@ -25,6 +25,16 @@ const originals=[
  "stromatolite-growth.svg", "microfossil-silicification.svg", "carbon-isotope-fractionation.svg", "early-life-evidence-timeline.svg", "iron-formation-oxidation.svg", "luca-two-domain-tree.svg"
 ];
 const media=[
+ ['75bbb9a34dfe42e718b605048936f49ecbadd108738fb04e34c3a40a32ceb1e2','chapter01/nasa-ames-chemical-evolution.jpg'],
+ ['10e3a89d05b584428ef885e8385d3d799f1c78133b9a852d5652c43f1c92e779','chapter01/hud-nucleotide-formation-fig1.jpg'],
+ ['7f3aff673cf35c3a904c3a7af4950287246f0e5b560c4de8404d67235ad6e722','chapter01/hammerhead-5eaq.png'],
+ ['5e1667c41e852d7d01a5b8c3d0e5bbf05f6b61757bef9f925d6fdc85063ccee5','chapter01/rnase-p-3q1q.png'],
+ ['3bded9b318769e413e4583ee1267c78eff6ded575355beab21a7cc0ff4c2cb31','chapter01/ribosomal-subunit-1ffk.png'],
+ ['f8de93e4e3602a5991a8a397d5a93d86207b920de5456c34b5caaa01789e5ec7','chapter01/east-pacific-rise-black-smoker.jpg'],
+ ['f12bb9d8a0ad708972fc495f3dc758d8fe05793046cf9f8a0b215a9fa39da4db','chapter01/lost-city-carbonate-tower.jpg'],
+ ['9581bd97c2abb9fdc3184ae670c1a012a5acb56823d1c7645075033426c829e4','chapter01/grand-prismatic-spring.jpg'],
+ ['9e42da9f4c7874ef17f4dcdcfcbf91248460b31635079fa093853023ae59a68a','chapter01/hamelin-pool-stromatolites.jpg'],
+ ['8b30cd9738f7620396133da8a4160dd9427affec24c0f43fc8d63878d066e233','chapter01/temagami-banded-iron.jpg'],
  ['e01c8eaf10d615e771f6d944b7c2c45f66ac81020ca3f52a0d26670f7f42aff6','chapter01/jack-hills-zircon-bse.jpg'],
  ['6968792e2e012e03eb55dab815763e86acc6f1f973d6197db4a9b97b35d9ac02','chapter01/noaa-ozone-uv-q2-1.jpg'],
  ['8e97df4a9ad5c13fb8cddedc3a8692352d7a4dc894b0d353ca738d367484f42e','chapter01/usgs-firehole-spring.jpg'],
@@ -42,15 +52,8 @@ const media=[
  ['fa4e88a2166a5b2b0bf7fcd42ee9594b89797f995af26c5f4021af9f453590c6','a1/miller-urey.svg'],
  ['9d263d88fb326acbfa4a037e72980a3cf034ac543f121fb30a737bd9ba3119e3','a1/murchison.jpg']
 ].map(([hash,path])=>'https://media.biosins.com/media/v1/'+hash+'/assets/study/unit09/'+path);
-// Exact licensed source images, unmodified. No wildcard host access.
-const sourcePhotos=[
- "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/9N%20black%20smoker%20PICT0039.JPG?itok=jjmE9hUQ",
- "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sulis_20180919080019.jpg",
- "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/P7120006e.jpg",
- "https://upload.wikimedia.org/wikipedia/commons/9/90/Hamelin_Pool_Stromatolites.jpg",
- "https://upload.wikimedia.org/wikipedia/commons/b/b3/Banded_iron_formation_%28Temagami_Iron-Formation%2C_Neoarchean%2C_~2.736_Ga%3B_Temagami_North_roadcut%2C_Temagami%2C_Ontario%2C_Canada%29_99_%2847746714582%29.jpg"
-];
-const assets=[...originals.map(name=>'figures/'+name),...media,...sourcePhotos];
+// Chapter images are served from the exact hash-addressed media allowlist.
+const assets=[...originals.map(name=>'figures/'+name),...media];
 
 export const chapterTitle='1. Origin of Life and Early Evolution';
 export const chapterDescription='From early Earth and the first experiments to heredity and the evidence of ancient life.';
