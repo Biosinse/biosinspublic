@@ -1,0 +1,44 @@
+name: Transfer exact Section 1.1 PNGs to R2
+on:
+  push:
+    branches: [media/unit09-section-1-1-transfer]
+    paths:
+      - 'assets/study/unit09/chapter01/*.png'
+      - '.github/workflows/r2-unit09-section-1-1.yml'
+permissions:
+  contents: read
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-section-1-1-transfer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'boto3>=1.36,<2' pillow
+      - name: Verify originals and upload exact bytes
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: https://media.biosins.com
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          echo '16bd0b738b0726052c9205520dbffb4937b957017c3f4693962ebbcc87d79f5a  assets/study/unit09/chapter01/redi-realistic.png' | sha256sum --check
+          echo 'c51324f591fdc1ac95705819bc1d2e875b4e6e9abc742d6a3de6fce9f01c137e  assets/study/unit09/chapter01/needham-spallanzani-realistic.png' | sha256sum --check
+          echo '8b173a8de178ea78e598f6bcd295b2f0992f6318c9414a55c17bbe03c3eea49a  assets/study/unit09/chapter01/pasteur-realistic.png' | sha256sum --check
+          python - <<'PY'
+          from PIL import Image
+          for name in ["assets/study/unit09/chapter01/redi-realistic.png","assets/study/unit09/chapter01/needham-spallanzani-realistic.png","assets/study/unit09/chapter01/pasteur-realistic.png"]:
+              with Image.open(name) as im:
+                  assert im.format == 'PNG' and im.size == (1774,887) and im.mode == 'RGBA', name
+                  im.verify()
+          PY
+          python scripts/r2-migrate.py --path assets/study/unit09/chapter01/redi-realistic.png --path assets/study/unit09/chapter01/needham-spallanzani-realistic.png --path assets/study/unit09/chapter01/pasteur-realistic.png --workers 3 --manifest r2-unit09-1-1.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2-unit09-1-1-verified
+          path: r2-unit09-1-1.json
