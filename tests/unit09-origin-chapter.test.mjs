@@ -3,13 +3,17 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, ten images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, thirteen images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,10);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,10);
- assert.equal((html.match(/<table>/g)||[]).length,14);
+ assert.equal((html.match(/<img /g)||[]).length,13);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,13);
+ assert.equal((html.match(/<table>/g)||[]).length,19);
+ assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
+ assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
+ assert.match(html,/<h4>a\. Francesco Redi's experiment \(1668\)<\/h4>/);
+ assert.match(html,/<strong>abiogenesis<\/strong>/);
  assert.match(html,/<strong>ribozymes<\/strong>/);
  assert.match(html,/<strong>mutually dependent RNA enzymes<\/strong>/);
  assert.doesNotMatch(html,/<strong>Heredity<\/strong>/);
@@ -21,7 +25,7 @@ test('audited chapter renders all eight text sections, ten images and all legacy
  assert.match(html,/<sub>f<\/sub>/);
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
- const owned=unit09ChapterAssets();assert.equal(owned.length,7);
+ const owned=unit09ChapterAssets();assert.equal(owned.length,8);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
   const group=s.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]*?)<\/g>/);
