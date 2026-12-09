@@ -26,7 +26,7 @@ The **Strelley Pool Formation** of Western Australia contains structures approxi
 | **Microfossils** | Repeated microscopic shapes, boundaries and sizes consistent with cells in their sedimentary context. | Minerals can form similar shapes. Carbon introduced by later fluids may be younger than the surrounding rock. |
 | **Carbon-isotope fractionation** | Some biological reactions preferentially incorporate the lighter carbon isotope, ¹²C, relative to ¹³C. | Abiotic reactions and later geological processes can also alter isotope ratios. |
 
-Reliable interpretation combines structure, chemical composition, geological context and age. Dating the enclosing rock alone does not establish the age of a microscopic feature.
+Reliable interpretation combines **structure, chemical composition, geological context and age**. Dating the enclosing rock alone does not establish the age of a microscopic feature.
 
 ### Selected geological evidence
 
@@ -51,7 +51,7 @@ The order in which these metabolic strategies appeared has not been established.
 
 Shared features of the genetic code and protein-synthesis machinery support the common ancestry of living cellular organisms.
 
-**LUCA** is the most recent ancestral lineage shared by all extant cellular lineages. It was not necessarily the first organism or first replicating system. Earlier lineages may have existed without leaving living descendants.
+**LUCA** is the most recent ancestral lineage shared by all extant cellular lineages. It was **not necessarily the first organism or first replicating system**. Earlier lineages may have existed without leaving living descendants.
 
 ### Sources for the rock evidence
 
