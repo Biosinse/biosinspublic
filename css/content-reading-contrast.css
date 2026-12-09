@@ -1,0 +1,65 @@
+/* Educational content only. Never set global theme tokens, body colors,
+   navigation, category cards, controls or SVG/image colors here. */
+:root{
+  --reading-text:#171717;
+  --reading-link:#164a36;
+}
+html[data-reading-dark=true]{
+  --reading-text:#f5f5f5;
+  --reading-link:#d4ebc7;
+}
+
+/* These selectors identify actual lesson, revision and question bodies,
+   not their catalogue pages or shared site chrome. */
+#main :is(.u09a1-reader,.u13-lesson,.note-content,.content-prose:not(.info-content),.up-note-article,.ge-lesson,.bio-story-prose,.dw-prose,.one-liner-topic,.hy-table-wrap,.hy-reference,.hy-pyq article,.hy-science-figure,.revision-reading-content,.paper-question,.paper-stem,.paper-native-options,.paper-solution,.paper-exam-main,.csir-pace-session,.csir-pace-results,.biology-practice [data-session],.biology-practice [data-results],.kp-studio [data-kp-session],.kp-studio [data-kp-results],.practice-question,.ecology-a1 .a1-theory,.ecology-a1 .a1-references){
+  /* Local reading tokens only; leave the original interface tokens intact. */
+  --content-text:var(--reading-text);
+}
+
+/* Override faint prose colors without changing layout, font sizing, media
+   or the visual states of buttons, selected answers and navigation. */
+#main :is(.u09a1-reader,.u13-lesson,.note-content,.content-prose:not(.info-content),.up-note-article,.ge-lesson,.bio-story-prose,.dw-prose,.one-liner-topic,.hy-table-wrap,.hy-reference,.hy-pyq article,.hy-science-figure,.revision-reading-content,.paper-question,.paper-stem,.paper-native-options,.paper-solution,.paper-exam-main,.csir-pace-session,.csir-pace-results,.biology-practice [data-session],.biology-practice [data-results],.kp-studio [data-kp-session],.kp-studio [data-kp-results],.practice-question,.ecology-a1 .a1-theory,.ecology-a1 .a1-references)
+  :is(h1,h2,h3,h4,h5,p,li,dt,dd,th,td,caption,figcaption,small,strong,b,em,blockquote,summary,.hy-cell-text,.hy-cell-label,.kg-english,.u13-equation,.formula,.one-liner-context):not(:is(nav *,button *,a.button *,a[data-card-treatment] *,svg *,[data-ink=inverse] *,[data-correct=true] *,[data-incorrect=true] *)){
+  color:var(--reading-text)!important;
+  opacity:1;
+}
+#main :is(.u09a1-reader,.u13-lesson,.note-content,.content-prose:not(.info-content),.up-note-article,.ge-lesson,.bio-story-prose,.dw-prose,.one-liner-topic,.hy-table-wrap,.hy-reference,.hy-pyq article,.hy-science-figure,.revision-reading-content,.paper-question,.paper-stem,.paper-solution,.ecology-a1 .a1-references)
+  :is(p,li,td,figcaption,small,dd) a:not(:is(.button,[data-card-treatment],nav *)){
+  color:var(--reading-link)!important;
+  text-decoration:underline;
+  text-underline-offset:.14em;
+}
+
+/* Direct-text question stems and table rows have no paragraph wrapper. */
+#main :is(.paper-stem,.paper-native-options,.paper-solution,.csir-pace-options,.practice-options,[data-kp-question],[data-kp-options],[data-kp-passage-body],.hy-reference,.hy-table caption){
+  color:var(--reading-text);
+}
+#main :is(.csir-pace-options,.practice-options,[data-kp-options],.paper-native-options) :is(label,span):not(:is([data-correct=true] *,[data-incorrect=true] *,button *)){
+  color:inherit;
+}
+/* Some existing scientific figures deliberately retain a light canvas
+   in dark mode. Their captions must contrast with that actual canvas. */
+html[data-reading-dark=true] #main :is(.ge-art figure,.hy-figure-media,.paper-question-art){
+  --reading-text:#171717;
+  --reading-link:#164a36;
+}
+#main .ecology-a1 [data-ink=inverse]{
+  --reading-text:#f5f5f5;
+  --reading-link:#d4ebc7;
+}
+@media print{
+  :root,html[data-reading-dark=true]{--reading-text:#111;--reading-link:#153d29}
+}
+
+/* Reading panels must be fully opaque from their first rendered frame.
+   Keep the entrance animation on navigation and outline cards unchanged. */
+#main .hy-library-page :is(.hy-table-panel,.hy-science-figure),
+.hy-library-page #main :is(.hy-table-panel,.hy-science-figure){
+  animation:none!important;
+  opacity:1!important;
+}
+/* Table headers retain white type on their existing dark-green surface. */
+#main .hy-table-wrap .hy-table thead th,
+#main .hy-table-wrap .hy-table thead th :is(strong,b,em,span){
+  color:#fff!important;
+}

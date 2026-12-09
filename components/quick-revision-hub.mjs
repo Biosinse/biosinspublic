@@ -83,13 +83,13 @@ export function applyQuickRevisionHubs(pages){
    if(c[0]==='vocabulary'&&vocabulary.length){
     material=grid(vocabulary.map(p=>card(p.path,p.title,p.description,'book')));
    } else if(path===csirRoot&&c[0]==='mechanisms'){
-    material=studyEntries(csirMechanisms);
+    material='<div class="revision-reading-content">'+studyEntries(csirMechanisms)+'</div>';
    } else if(path===csirRoot&&c[0]==='formulae'){
-    material=studyEntries(csirFormulae);
+    material='<div class="revision-reading-content">'+studyEntries(csirFormulae)+'</div>';
    } else if(c[0]==='flashcards'&&(path===csirRoot||general)){
-    material=flashcards(general?generalRecall:[...biologyRecall,...csirRecall],general?'Starter recall cards':'Unit-spanning recall cards');
+    material='<div class="revision-reading-content">'+flashcards(general?generalRecall:[...biologyRecall,...csirRecall],general?'Starter recall cards':'Unit-spanning recall cards')+'</div>';
    } else if(general&&c[0]==='formulae'){
-    material='<section class="directory-notice"><h2>Arithmetic starter formulae</h2><p>Percentage = part ÷ whole × 100</p><p>Simple interest = P × R × T ÷ 100</p><p>Speed = distance ÷ time</p><p>Average = sum of observations ÷ number of observations</p></section>';
+    material='<section class="directory-notice revision-reading-content"><h2>Arithmetic starter formulae</h2><p>Percentage = part ÷ whole × 100</p><p>Simple interest = P × R × T ÷ 100</p><p>Speed = distance ÷ time</p><p>Average = sum of observations ÷ number of observations</p></section>';
    }
    add(url,c[1],c[2],[...base,['Quick Revision',path],[c[1]]],material?(material+'<p class="directory-notice">Initial collection; more topics will be added. <a href="'+escape(path)+'">All revision methods</a></p>'):preparationBanner(path,'All revision methods'));
   }
