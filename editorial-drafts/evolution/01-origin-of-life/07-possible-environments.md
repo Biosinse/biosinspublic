@@ -8,7 +8,7 @@ Prebiotic reactions required sources of organic compounds, energy and conditions
 
 1. Seawater circulates through fractures and reacts with rock.
 2. Alkaline fluids rich in hydrogen emerge from the seafloor.
-3. Mixing with seawater causes mineral precipitation and the formation of porous carbonate chimneys.
+3. Mixing with seawater causes mineral precipitation and the formation of **porous carbonate chimneys**.
 4. Mineral pores can retain dissolved compounds while fluids continue to circulate.
 5. Differences in pH and chemical composition across mineral surfaces establish **chemical gradients** that can supply energy when coupled to suitable reactions.
 
@@ -26,10 +26,10 @@ Vent models must explain the retention of organic compounds and the emergence of
 
 a. **Wet–dry cycles:** Evaporation concentrates dissolved reactants, and rewetting redistributes reactants and products.
 b. **Mineral adsorption:** Clay and other surfaces can retain molecules and favour particular molecular encounters (Section 1.4). Strong binding may prevent their subsequent release.
-c. **Solar radiation:** Sunlight supplies energy for some reactions, but ultraviolet radiation can also destroy organic compounds.
-d. **Environmental variation:** Changes in temperature, acidity and salt concentration may influence molecular stability and reaction products.
+c. Solar radiation: Sunlight supplies energy for some reactions, but ultraviolet radiation can also destroy organic compounds.
+d. Environmental variation: Changes in temperature, acidity and salt concentration may influence molecular stability and reaction products.
 
-Mineral-first hypotheses propose that minerals helped organise early chemical reactions. Their role as the first hereditary information system has not been established.
+**Mineral-first hypotheses** propose that minerals helped organise early chemical reactions. Their role as the first hereditary information system has not been established.
 
 The Dresser Formation contains deposits interpreted as ancient hot-spring environments. Possible microbial traces indicate where early organisms may have lived, but do not demonstrate that life originated in hot springs.
 
