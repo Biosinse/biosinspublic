@@ -1,0 +1,68 @@
+name: Verify Unit 09 Chapter 20 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter20-transfer']
+    paths: ['.github/workflows/unit09-chapter20-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter20-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter20-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter20
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Pine_cones%2C_male_and_female.jpg' -o "$dest/pine-cones-documentary.jpg"
+          printf '%s  %s\n' '52eb052450dea98f6d14cc7d11a6910cce7cb43eb0de224b5c0cf8814aaf5a85' "$dest/pine-cones-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/0/08/Seeds_of_Ginkgo_biloba.jpg' -o "$dest/ginkgo-seeds-documentary.jpg"
+          printf '%s  %s\n' '27c8e03d61fbe5dd03f6adbf624979e77d634f0fd1a98066f3c2a8f111af0dfe' "$dest/ginkgo-seeds-documentary.jpg" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/5/5b/Cycas_media_megasporophylls.jpg' -o "$dest/cycas-seeds-documentary.jpg"
+          printf '%s  %s\n' 'c9413575b3497b4fa4a6bdc38c52b0ac6c399b381381ee0a268d7c168b48e684' "$dest/cycas-seeds-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter20')
+          for name,size in [('pine-cones', (1900, 1020)), ('ginkgo-seeds', (2334, 1163)), ('cycas-seeds', (1600, 1200))]:
+              with Image.open(base/f'{name}-documentary.jpg') as original:
+                  original.load()
+                  assert original.size==size and original.mode in ('L','RGB') and not original.getexif().get_ifd(34853)
+                  for w in (640,1100):
+                      out=base/f'{name}-{w}.webp'
+                      image=original.resize((w,round(w*size[1]/size[0])),Image.Resampling.LANCZOS)
+                      image.save(out,'WEBP',quality=90,method=6)
+                      with Image.open(out) as derivative:
+                          assert derivative.size==image.size and derivative.format=='WEBP'
+                          derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter20/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter20-media.json
+          cat unit09-chapter20-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter20-media
+          path: unit09-chapter20-media.json
+          if-no-files-found: error
