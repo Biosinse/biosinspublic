@@ -1,0 +1,75 @@
+name: Verify Unit 09 Chapter 10 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter10-transfer']
+    paths: ['.github/workflows/unit09-chapter10-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter10-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter10-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter10
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0018653.g001&size=original' -o "$dest/haloquadratum-plos-fig1.tif"
+          printf '%s  %s\n' '876197424267c3758f637ca2ee8092d289e069c905b2d76e84edffd5f2ed72bb' "$dest/haloquadratum-plos-fig1.tif" | sha256sum --check --strict
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Heterocyst_in_Anaboena_%2834993459942%29.jpg' -o "$dest/heterocyst-bcc-original.jpg"
+          printf '%s  %s\n' '6d775e65e262db9c7f3596fe1d5103ab26004e92f566a13e68883ccf7001db65' "$dest/heterocyst-bcc-original.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter10')
+          for name,ext,size,mode in [
+              ('haloquadratum-plos-fig1','tif',(2168,2088),'L'),
+              ('heterocyst-bcc-original','jpg',(3264,1840),'RGB')
+          ]:
+              with Image.open(base/f'{name}.{ext}') as image:
+                  image.load()
+                  assert image.size==size and image.mode==mode
+                  if ext=='tif':
+                      full=base/f'{name}-full.png'
+                      image.save(full,optimize=True)
+                      with Image.open(full) as new:
+                          assert new.size==image.size and new.mode==image.mode and new.tobytes()==image.tobytes()
+                  for w in (640,1100):
+                      small=image.convert('RGB').resize((w,round(size[1]*w/size[0])),Image.Resampling.LANCZOS)
+                      derivative=base/f'{name}-{w}.webp'
+                      small.save(derivative,'WEBP',quality=90,method=6)
+                      with Image.open(derivative) as verify:
+                          assert verify.size==small.size and verify.format=='WEBP'
+                          verify.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter10/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter10-media.json
+          cat unit09-chapter10-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter10-media
+          path: unit09-chapter10-media.json
+          if-no-files-found: error
+
