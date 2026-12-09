@@ -13,8 +13,9 @@ test('Fungi reader covers six mapped sections with five accessible figures',()=>
 });
 test('Native fungi table compares characteristic structural traits',()=>{
  assert.match(page,/<caption>Major fungal lineages and the features associated with them<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,5);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+ const table=page.match(/<caption>[^<]+<\/caption>[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,5);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,2);
 });
 test('Both original diagrams have descriptions and a faint background watermark layer',()=>{
  const assets=unit09FungiAssets();assert.equal(assets.length,2);
@@ -31,4 +32,9 @@ test('Study E1 is indexable and links reciprocally with Chapter 15',()=>{
  assert.equal(p.filter(x=>x.path===hub+'e1/').length,1);
  assert.ok(h.content.includes(hub+'e1/'));assert.ok(prior.content.includes(hub+'e1/'));assert.ok(cur.content.includes(hub+'d3/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Fungal compartment and nucleus distinctions are represented independently',()=>{
+ assert.match(page,/<th scope="row"><strong>Coenocytic<\/strong><\/th>/);
+ assert.match(page,/<strong>dikaryon<\/strong> \(n \+ n\)[\s\S]*diploid nucleus \(2n\)/);
 });

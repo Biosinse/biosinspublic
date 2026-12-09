@@ -39,3 +39,8 @@ test('Molds 15.1 to 15.3 distinguish lineages and modes of development',()=>{
  assert.match(section(2),/<ol[^>]*>[\s\S]*without cytokinesis[\s\S]*<strong>sclerotium<\/strong>/);
  assert.match(section(3),/<strong>aggregation<\/strong>[\s\S]*<ol[^>]*>[\s\S]*cells themselves move inward/);
 });
+
+test('Water mold stages and feeding evidence use distinct semantic blocks',()=>{
+ assert.match(page,/<strong>Zoospore<\/strong>[\s\S]*<strong>Oospore<\/strong>/);
+ assert.match(page,/<ol type="a"[^>]*>[\s\S]*absor[bp][\s\S]*decomposers/);
+});
