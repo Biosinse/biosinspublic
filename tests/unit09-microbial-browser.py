@@ -58,7 +58,7 @@ with sync_playwright() as p:
             expect(theme_button).to_have_attribute('aria-pressed','true')
             reader=page.locator('[data-unit09-microbial="1"]')
             expect(reader.locator('section')).to_have_count(6)
-            expect(reader.locator('img')).to_have_count(4)
+            expect(reader.locator('img')).to_have_count(5)
             expect(reader.locator('nav[aria-label="Chapter contents"] a')).to_have_count(6)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             rgb=page.locator('body').evaluate(r"e=>getComputedStyle(e).backgroundColor.match(/\d+/g).slice(0,3).map(Number)")
