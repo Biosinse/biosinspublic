@@ -1,0 +1,16 @@
+{
+  "soy": {
+    "small": "https://media.biosins.com/media/v1/283130e6bdb6bfbd480088ff81a8e8d917074a8b6571cdd0d0c664cf55b518c1/assets/study/unit09/chapter12/soy-nodules-640.webp",
+    "large": "https://media.biosins.com/media/v1/585391aec33f4611b295e537e36ee8ce993cd6c827428ace9f8e2617c40b06f2/assets/study/unit09/chapter12/soy-nodules-1100.webp",
+    "original": "https://media.biosins.com/media/v1/2553d8be2c43fe7ab45f0bdd09a4a04dae2bf9a2abaa70616c862c762ed1f6f4/assets/study/unit09/chapter12/soy-nodules-documentary.jpg",
+    "width": 3072,
+    "height": 2304
+  },
+  "yogurt": {
+    "small": "https://media.biosins.com/media/v1/8b83703d52eded0e8103a92ae6e31f1b4dcc38dc0392b45510cc96adcc900270/assets/study/unit09/chapter12/yogurt-reischig-640.webp",
+    "large": "https://media.biosins.com/media/v1/f09967014c70a3acf291c03d6a6cb538e2f02e156c63552a953fbce926c6160e/assets/study/unit09/chapter12/yogurt-reischig-1100.webp",
+    "original": "https://media.biosins.com/media/v1/27b8c724c4abcd5f1768e3b21e972f7d1ba11646cf289538446aab87d6d64b75/assets/study/unit09/chapter12/yogurt-reischig-documentary.jpg",
+    "width": 3749,
+    "height": 2399
+  }
+}
