@@ -87,12 +87,21 @@ with sync_playwright() as p:
                     link.click(no_wait_after=True)
                 response=nav.value
                 assert response.ok and response.headers['content-type'].startswith('image/')
-                data=response.body()
-                if urlsplit(src).netloc=='media.biosins.com':
-                    assert hashlib.sha256(data).hexdigest()==urlsplit(src).path.split('/')[3],src
-                else:
-                    assert b'<svg' in data[:500],src
                 assert page.url.endswith(src)
+                if urlsplit(src).netloc=='media.biosins.com':
+                    # Firefox can evict large image-navigation bodies from its
+                    # debugger buffer. Verify the actual image tab decoded it,
+                    # then hash a separate anonymous GET of that same URL.
+                    page.wait_for_function("document.images[0]?.complete && document.images[0]?.naturalWidth>0",
+                                           timeout=45000)
+                    original=page.request.get(src,timeout=45000)
+                    try:
+                        assert original.ok and original.headers['content-type'].startswith('image/')
+                        assert hashlib.sha256(original.body()).hexdigest()==urlsplit(src).path.split('/')[3],src
+                    finally:
+                        original.dispose()
+                else:
+                    assert b'<svg' in response.body()[:500],src
                 page.goto(ORIGIN+ROOT+'f4/',wait_until='domcontentloaded')
             reader.locator('nav[aria-label="Chapter navigation"] a[href$="f3/"]').click()
             expect(page.locator('[data-unit09-gymnosperms="1"]')).to_be_visible()
