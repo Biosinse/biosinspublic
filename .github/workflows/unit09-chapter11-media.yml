@@ -1,0 +1,64 @@
+name: Verify Unit 09 Chapter 11 licensed media
+on:
+  push:
+    branches: ['media/unit09-chapter11-transfer']
+    paths: ['.github/workflows/unit09-chapter11-media.yml']
+permissions:
+  contents: read
+concurrency:
+  group: unit09-chapter11-media
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/media/unit09-chapter11-transfer'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage exact licensed original media
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/study/unit09/chapter11
+          mkdir -p "$dest"
+          curl -fLsS --retry 2 --max-time 55 --proto '=https' --proto-redir '=https' 'https://upload.wikimedia.org/wikipedia/commons/e/eb/Bacteriophage.jpg' -o "$dest/bacteriophage-t4-documentary.jpg"
+          printf '%s  %s\n' '2c4744ba76ffafc9d7988c381405d27ee03fbbaee16b8027085adf58475277a3' "$dest/bacteriophage-t4-documentary.jpg" | sha256sum --check --strict
+          python -m pip install 'boto3>=1.36,<2' 'Pillow==11.3.0'
+          python - <<'IMAGE'
+          from pathlib import Path
+          from PIL import Image
+          base=Path('assets/study/unit09/chapter11')
+          with Image.open(base/'bacteriophage-t4-documentary.jpg') as original:
+              original.load()
+              assert original.size==(900,672) and original.mode=='RGB'
+              for w in (480,800):
+                  out=base/f'bacteriophage-t4-{w}.webp'
+                  image=original.resize((w,round(w*672/900)),Image.Resampling.LANCZOS)
+                  image.save(out,'WEBP',quality=92,method=6)
+                  with Image.open(out) as derivative:
+                      assert derivative.size==image.size and derivative.format=='WEBP'
+                      derivative.verify()
+          IMAGE
+      - name: Transfer and verify anonymous retrieval
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_PUBLIC_ORIGIN: ${{ vars.R2_PUBLIC_ORIGIN || 'https://media.biosins.com' }}
+          AWS_EC2_METADATA_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          paths=()
+          for file in assets/study/unit09/chapter11/*; do paths+=(--path "$file"); done
+          python scripts/r2-migrate.py "${paths[@]}" --workers 3 --manifest unit09-chapter11-media.json
+          cat unit09-chapter11-media.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit09-chapter11-media
+          path: unit09-chapter11-media.json
+          if-no-files-found: error
+
