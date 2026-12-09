@@ -20,14 +20,15 @@ const visuals=[
  [photo,'A Florida panther resting among plants and leaves.','Florida panther. This documentary photograph illustrates the population discussed, not a particular animal’s ancestry. <a href="https://www.fws.gov/media/fl-panther">Larry Richardson / U.S. Fish and Wildlife Service</a>, public domain. Reduced-size display; full-size source is unmodified.'],
 ];
 function readInline(s){
- const tokens=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*([^*\n]+)\*/g;
+ const tokens=/<a href="(https:\/\/[^"\s]+)">([^<>]+)<\/a>|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
  let at=0,out='';
  for(const m of s.matchAll(tokens)){
    out+=escape(s.slice(at,m.index));
    if(m[1]){
      const url=new URL(m[1]); if(url.username||url.password)throw Error('Rejected reference URL');
      out+='<a href="'+escape(url.href)+'">'+escape(m[2])+'</a>';
-   }else out+='<em>'+escape(m[3])+'</em>';
+   }else if(m[3])out+='<strong>'+escape(m[3])+'</strong>';
+   else out+='<em>'+escape(m[4])+'</em>';
    at=m.index+m[0].length;
  }
  return out+escape(s.slice(at));
@@ -54,8 +55,23 @@ export function unit09MechanismsChapter(study,nextChapter){
   let paragraphs=0;
   const content=body.trim().split(/\n\s*\n/).map(s=>{
     if(/^#{2,3} /.test(s))return '<h3>'+readInline(s.replace(/^#+ /,''))+'</h3>';
+    if(n===1){
+      if(s==='{{counts}}')return counts();
+      if(s==='{{figure-1}}')return fig(i);
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator.every(x=>/^:?-+:?$/.test(x))||!rows.every(x=>x.length===header.length))throw Error('Malformed mechanisms table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+readInline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+readInline(x)+'</th>':'<td>'+readInline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed mechanisms list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+readInline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
+      return '<p>'+readInline(s.replaceAll('\n',' '))+'</p>';
+    }
     paragraphs++;
-    return '<p>'+readInline(s.replaceAll('\n',' '))+'</p>'+(n===1&&paragraphs===3?counts():'')+(paragraphs===figureAfter[i]?fig(i):'');
+    return '<p>'+readInline(s.replaceAll('\n',' '))+'</p>'+(paragraphs===figureAfter[i]?fig(i):'');
   }).join('\n');
   return {n,id,title,number,content};
  });
