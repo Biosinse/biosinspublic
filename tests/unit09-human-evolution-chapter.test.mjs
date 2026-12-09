@@ -45,3 +45,11 @@ test('Human Evolution 8.1 to 8.5 distinguish evidence, limits and dates with nat
  assert.match(sections[3],/<ol class="u09a1-teaching-list">[\s\S]+data-human-evolution-figure="7"/);
  assert.match(sections[4],/<strong>Introgression<\/strong>[\s\S]+data-human-evolution-figure="8"/);
 });
+
+test('Human Evolution 8.6 distinguishes two dating methods before the original comparison figure',()=>{
+ const end=h.match(/<section[^>]+id="human-evolution-6"[\s\S]*?<\/section>/)?.[0]||'';
+ assert.match(end,/<strong>Thermoluminescence dating<\/strong>/);
+ assert.match(end,/<table>[\s\S]+a minimum age[\s\S]+data-human-evolution-figure="9"/);
+ assert.match(end,/strict zero-mixing model/);
+ assert.doesNotMatch(end,/\{\{|\*\*/);
+});

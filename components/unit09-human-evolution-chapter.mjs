@@ -60,10 +60,9 @@ export function unit09HumanEvolutionChapter(study,next){
   const n=i+1,id='human-evolution-'+n;
   const [,number,title,body]=readFileSync(new URL('0'+n+'.md',source),'utf8').trim().match(/^# (8\.\d+) (.+)\n([\s\S]+)$/)||[];
   if(number!=='8.'+n)throw Error('Invalid Human Evolution section order');
-  let p=0,placed=false;
+  let placed=false;
   const html=body.trim().split(/\n\s*\n/).map(s=>{
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
-   if(n<=5){
     if(s==='{{figure}}'){
      if(placed)throw Error('Duplicate Human Evolution figure marker');
      placed=true;
@@ -71,7 +70,8 @@ export function unit09HumanEvolutionChapter(study,next){
      if(n===2)return pair('Compare the Laetoli field photograph and measured elevation',photo(0,++fig,true),photo(1,++fig,true));
      if(n===3)return pair('Compare two australopith museum casts',photo(2,++fig,true),photo(3,++fig,true))+draw(1,++fig);
      if(n===4)return photo(4,++fig);
-     return draw(2,++fig);
+     if(n===5)return draw(2,++fig);
+     return draw(3,++fig);
     }
       if(s.startsWith('|')){
         const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
@@ -83,13 +83,9 @@ export function unit09HumanEvolutionChapter(study,next){
         const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed Human Evolution list');
         return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
       }
-    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
-   }
-   p++;
-   const extra=n===6&&p===2?draw(3,++fig):'';
-   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>'+extra;
+   return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
-  if(n<=5&&!placed)throw Error('Missing Human Evolution figure marker');
+  if(!placed)throw Error('Missing Human Evolution figure marker');
   return {id,number,title,html};
  });
  if(fig!==9)throw Error('A Human Evolution figure placement is missing');
