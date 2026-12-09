@@ -76,11 +76,11 @@ function readSections(){
    if(b.startsWith('<figure>'))return figure(b,++item);
    if(b.startsWith('### '))return '<h3>'+inline(b.slice(4))+'</h3>';
    if(b.startsWith('|'))return table(b);
-   if(/^(?:- |\d+\. )/.test(b)){
-    const ordered=/^\d+\./.test(b),tag=ordered?'ol':'ul';
-    const markers=ordered?/^\d+\. /:/^- /, lines=b.split('\n');
+   if(/^(?:- |\d+\. |[a-z]\. )/.test(b)){
+    const letters=/^[a-z]\. /.test(b),ordered=letters||/^\d+\./.test(b),tag=ordered?'ol':'ul';
+    const markers=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /, lines=b.split('\n');
     if(!lines.every(l=>markers.test(l)))throw Error('Malformed Chapter 1 list');
-    return '<'+tag+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(markers,''))+'</li>').join('')+'</'+tag+'>';
+    return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(markers,''))+'</li>').join('')+'</'+tag+'>';
    }
    return '<p>'+inline(b.replaceAll('\n',' '))+'</p>';
   }).join('\n');
