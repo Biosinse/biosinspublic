@@ -1,5 +1,6 @@
 import {unit13Sections} from '../data/csir-unit13-study-index.mjs';
 import {unit13RecognitionPalindromes} from './unit13-recognition-palindromes.mjs';
+import {unit13IsoNeoIsocaudomers} from './unit13-iso-neo-isocaudomers.mjs';
 import {unit13StickyBluntEnds} from './unit13-sticky-blunt-ends.mjs';
 import {unit13RestrictionNomenclature} from './unit13-restriction-nomenclature.mjs';
 import {unit13RestrictionStudy} from './unit13-restriction-study.mjs';
@@ -237,7 +238,7 @@ for(const e of examDirectory){
   const study=ur+'study/';
   const pad=n=>String(n).padStart(2,'0');
   const back=(label,url)=>'<nav class="study-pager" aria-label="Study navigation">'+button(label,url,'outline')+'</nav>';
-  const chapterLessons=new Map([[0,unit13RestrictionStudy],[2,unit13RestrictionNomenclature],[3,unit13RecognitionPalindromes],[4,unit13StickyBluntEnds]]);
+  const chapterLessons=new Map([[0,unit13RestrictionStudy],[2,unit13RestrictionNomenclature],[3,unit13RecognitionPalindromes],[4,unit13StickyBluntEnds],[5,unit13IsoNeoIsocaudomers]]);
   const lessonCount=chapterLessons.size;
   const notice='<div class="directory-notice"><strong>Textbook study pathway</strong><p>Choose a section, then a chapter and an individual concept. Published notes are labelled Available; planned lessons are not presented as completed.</p></div>';
   for(const section of unit13Sections){
