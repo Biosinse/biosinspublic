@@ -1,3 +1,4 @@
+import {unit13ReverseTranscriptase} from './unit13-reverse-transcriptase.mjs';
 import {unit13Sections} from '../data/csir-unit13-study-index.mjs';
 import {unit13RecognitionPalindromes} from './unit13-recognition-palindromes.mjs';
 import {unit13ThermostablePolymerases} from './unit13-thermostable-polymerases.mjs';
@@ -245,7 +246,7 @@ for(const e of examDirectory){
   const study=ur+'study/';
   const pad=n=>String(n).padStart(2,'0');
   const back=(label,url)=>'<nav class="study-pager" aria-label="Study navigation">'+button(label,url,'outline')+'</nav>';
-  const chapterLessons=new Map([[0,unit13RestrictionStudy],[1,unit13RestrictionClassification],[2,unit13RestrictionNomenclature],[3,unit13RecognitionPalindromes],[4,unit13StickyBluntEnds],[5,unit13IsoNeoIsocaudomers],[6,unit13StarActivity],[7,unit13MethylationSensitivity],[8,unit13DnaLigases],[9,unit13PolIKlenow],[10,unit13T4DnaPolymerase],[11,unit13ThermostablePolymerases]]);
+  const chapterLessons=new Map([[0,unit13RestrictionStudy],[1,unit13RestrictionClassification],[2,unit13RestrictionNomenclature],[3,unit13RecognitionPalindromes],[4,unit13StickyBluntEnds],[5,unit13IsoNeoIsocaudomers],[6,unit13StarActivity],[7,unit13MethylationSensitivity],[8,unit13DnaLigases],[9,unit13PolIKlenow],[10,unit13T4DnaPolymerase],[11,unit13ThermostablePolymerases],[12,unit13ReverseTranscriptase]]);
   const lessonCount=chapterLessons.size;
   const notice='<div class="directory-notice"><strong>Textbook study pathway</strong><p>Choose a section, then a chapter and an individual concept. Published notes are labelled Available; planned lessons are not presented as completed.</p></div>';
   for(const section of unit13Sections){
