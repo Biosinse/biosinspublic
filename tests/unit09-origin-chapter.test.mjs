@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import {chapterTitle,unit09OriginChapter,unit09ChapterAssets} from '../components/unit09-origin-chapter.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('audited chapter renders all eight text sections, an introduction, 62 images and all legacy anchors',()=>{
+test('audited chapter renders all eight text sections, an introduction, 63 images and all legacy anchors',()=>{
  const html=unit09OriginChapter();
  assert.deepEqual([...html.matchAll(/<section class="u09a1-section" id="origin-(\d+)"/g)].map(m=>Number(m[1])),[1,2,3,4,5,6,7,8]);
  assert.deepEqual([...html.matchAll(/id="a1-(\d+)"/g)].map(m=>Number(m[1])).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
- assert.equal((html.match(/<img /g)||[]).length,62);
- assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,62);
+ assert.equal((html.match(/<img /g)||[]).length,63);
+ assert.equal((html.match(/class="u09-origin-enlarge"/g)||[]).length,63);
  assert.equal((html.match(/<table>/g)||[]).length,50);
  assert.match(html,/<h2 id="origin-introduction-title">Introduction<\/h2>/);
  assert.ok(html.indexOf('id="origin-introduction"')<html.indexOf('id="origin-1"'));
@@ -51,8 +51,8 @@ test('audited chapter renders all eight text sections, an introduction, 62 image
  assert.match(html,/not establish autonomous replication/);
  assert.doesNotMatch(html,/editorial-drafts|coverage-register|&lt;(?:img|figure|sub)|id="a2-/);
  for(const m of html.matchAll(/<img ([^>]+)>/g))assert.match(m[1],/width="\d+" height="\d+" loading="lazy" decoding="async" alt="[^"]+"/);
- for (const name of ['redi-realistic.png','needham-spallanzani-realistic.png','pasteur-realistic.png']) assert.ok(html.includes(name),name);
- const owned=unit09ChapterAssets();assert.equal(owned.length,48);
+ for (const name of ['redi-realistic.png','needham-spallanzani-realistic.png','pasteur-realistic.png','early-earth-realistic.png','classical-atmosphere-realistic.png']) assert.ok(html.includes(name),name);
+ const owned=unit09ChapterAssets();assert.equal(owned.length,47);
  for(const a of owned){
   const s=a.bytes.toString('utf-8');
   const group=s.match(/<g [^>]*opacity="\.10"[^>]*>([\s\S]*?)<\/g>/);

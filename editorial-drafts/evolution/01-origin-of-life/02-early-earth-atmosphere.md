@@ -4,6 +4,11 @@ The conditions necessary for life did not always exist on Earth. When the planet
 
 <a href="https://www.usgs.gov/media/images/kilauea-volcano-lava-entering-ocean">Photograph: lava entering the ocean during the 2018 Kīlauea eruption</a>. U.S. Geological Survey, public domain. Modern volcanic activity illustrates geological processes; this is not a photograph of primitive Earth.
 
+<figure>
+<a href="https://media.biosins.com/media/v1/46b92c8fdea19f65827828406577a517c55ef6e480a4200b3df19a77b7a56262/assets/study/unit09/chapter01/early-earth-realistic.png"><img src="https://media.biosins.com/media/v1/46b92c8fdea19f65827828406577a517c55ef6e480a4200b3df19a77b7a56262/assets/study/unit09/chapter01/early-earth-realistic.png" width="1536" height="1024" loading="lazy" alt="Conceptual artwork combining molten rock, cooling crust, volcanoes and early surface water on a young Earth." /></a>
+<figcaption>Original BioSins generated conceptual montage of processes during early Earth history. The juxtaposed conditions are illustrative, not an observed simultaneous planetary state or a reconstruction of exact geography.</figcaption>
+</figure>
+
 ### A. Formation of Earth
 
 Earth formed approximately 4.54 billion years ago through the gradual accumulation of dust, rocks and other materials surrounding the young Sun. This process is called **accretion**.
@@ -42,8 +47,8 @@ Atmospheric composition influences which organic molecules can form naturally. T
 The classical Oparin–Haldane account proposed reducing conditions, commonly represented by methane (CH₄), ammonia (NH₃), hydrogen (H₂) and water vapour (H₂O). Such conditions can favour the formation of certain reduced organic compounds. These four substances were used in the classical Miller–Urey experiment.
 
 <figure>
-<a href="figures/classical-atmosphere-gases.svg"><img src="figures/classical-atmosphere-gases.svg" width="1000" height="520" loading="lazy" alt="Four molecules in the classical experimental mixture: methane, ammonia, hydrogen and water, with labelled atoms and bonds." /></a>
-<figcaption>Simplified molecular structures, not scale drawings. The gases illustrate an experimental model rather than a confirmed global atmosphere.</figcaption>
+<a href="https://media.biosins.com/media/v1/555579d73a2dc160022b34918000c7c004d728ca7b49eb04795159c1c8558d0d/assets/study/unit09/chapter01/classical-atmosphere-realistic.png"><img src="https://media.biosins.com/media/v1/555579d73a2dc160022b34918000c7c004d728ca7b49eb04795159c1c8558d0d/assets/study/unit09/chapter01/classical-atmosphere-realistic.png" width="1774" height="887" loading="lazy" alt="Ball-and-stick models of methane, ammonia, molecular hydrogen and water vapour in the classical reducing atmosphere hypothesis." /></a>
+<figcaption>Original BioSins generated illustration of the classical experimental gas mixture, not a confirmed reconstruction of the global primitive atmosphere. Molecular models are schematic and not to scale.</figcaption>
 </figure>
 
 #### b. Modern atmospheric models
