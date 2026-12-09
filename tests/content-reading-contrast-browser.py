@@ -72,11 +72,33 @@ with sync_playwright() as p:
             page.locator(f'.theme-floater [data-theme-choice="{mode}"]').click()
             for item in routes:
                 page.goto(ORIGIN+item['path'],wait_until='domcontentloaded')
-                assert page.locator('link[href="/css/content-reading-contrast.css"]').count()==1
+                assert page.locator('link[href="/css/content-reading-contrast.css?v=2"]').count()==1
                 el=sample(page,item['selector'])
                 result=el.evaluate(MEASURE)
                 assert result['ratio']>=4.5 and result['opacity']>=.99,(item,mode,width,result)
                 print(item['name'],mode,width,result)
+                if item['name'] in ('Origin of Life','Cellular Evolution'):
+                    # Check actual running text, not only one representative paragraph.
+                    expected = 'rgb(0, 0, 0)' if mode == 'light' else 'rgb(255, 255, 255)'
+                    prose=page.locator('.u09a1-reader section :is(p,li):not(figure *,nav *,button *)').filter(visible=True)
+                    styles=prose.evaluate_all("""els=>els.map(e=>{const s=getComputedStyle(e);return [e.textContent.trim().slice(0,75),s.color,Number(s.fontWeight)]})""")
+                    assert len(styles)>40,(item,'Missing prose')
+                    assert all(x[1]==expected for x in styles),(item,mode,width,[x for x in styles if x[1]!=expected][:10])
+                    emphasis=page.locator('.u09a1-reader section :is(p,li,td,th) strong:not(figure *,nav *)').filter(visible=True)
+                    weights=emphasis.evaluate_all("""els=>els.map(e=>[e.textContent.trim(),Number(getComputedStyle(e).fontWeight),Number(getComputedStyle(e.parentElement).fontWeight)])""")
+                    assert len(weights)>15,(item,'Missing semantic emphasis')
+                    assert all(x[1]>=700 for x in weights),(item,mode,width,[x for x in weights if x[1]<700])
+                    terms=[x[0] for x in weights]
+                    wanted=(
+                        ['spontaneous generation','liquid–liquid phase separation','activated pyrimidine ribonucleotides','mutually dependent RNA enzymes']
+                        if item['name']=='Origin of Life' else
+                        ['last eukaryotic common ancestor (LECA)','manganese-calcium oxygen-evolving complex','endosymbiotic gene transfer','single-cell bottleneck']
+                    )
+                    assert all(any(t.casefold() in actual.casefold() for actual in terms) for t in wanted),(item,wanted,terms)
+                    avoid=(['amino acid','peptide bond','Heredity'] if item['name']=='Origin of Life' else ['Nucleus:','Cytoskeleton:','Mitochondria:','ATP synthase','Photosynthesis','Plastids','Multicellularity'])
+                    assert not any(t in terms for t in avoid),(item,'Unnecessary emphasis',set(avoid).intersection(terms))
+                    assert any(x[2]<x[1] for x in weights),(item,'No visible weight distinction')
+                    print('Editorial typography',item['name'],mode,width,len(styles),'prose elements;',len(weights),'semantic emphasis elements')
             # Compare settled styles, not unrelated hover/entry animations.
             # Educational samples above intentionally run with normal motion.
             page.emulate_media(reduced_motion='reduce')
@@ -85,7 +107,7 @@ with sync_playwright() as p:
                 snapshot="""()=>Array.from(document.querySelectorAll('body,#main h1,#main h2,#main h3,#main p,#main a,.site-header a,.site-footer p')).slice(0,120).map(e=>{const c=getComputedStyle(e);return [e.tagName,e.className,e.textContent.trim().slice(0,60),c.color,c.opacity,c.backgroundColor,c.fontWeight]})"""
                 page.evaluate('()=>document.fonts.ready')
                 before=page.evaluate(snapshot)
-                page.locator('link[href="/css/content-reading-contrast.css"]').evaluate('e=>e.disabled=true')
+                page.locator('link[href="/css/content-reading-contrast.css?v=2"]').evaluate('e=>e.disabled=true')
                 after=page.evaluate(snapshot)
                 assert before==after,(route,mode,width,'Non-content style changed',[(a,b) for a,b in zip(before,after) if a!=b][:10])
             context.close()

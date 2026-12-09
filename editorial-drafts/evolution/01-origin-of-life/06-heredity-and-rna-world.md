@@ -1,6 +1,6 @@
 ## 1.6 Heredity and the RNA world hypothesis
 
-**Heredity** requires the storage and transmission of biological information. Modern cells store most hereditary information in DNA, while proteins catalyse many of the reactions involved in DNA replication. The origin of these interdependent functions is a central problem in the origin of life.
+Heredity requires the storage and transmission of biological information. Modern cells store most hereditary information in DNA, while proteins catalyse many of the reactions involved in DNA replication. The origin of these interdependent functions is a central problem in the origin of life.
 
 ### Information storage and catalysis by RNA
 
@@ -20,7 +20,7 @@ Base pairing alone does not produce a complete copy. Catalytic activity also doe
 
 | Experiment | Observation | Significance |
 |---|---|---|
-| **Kruger, Cech and colleagues (1982)** | An intron within a ribosomal RNA precursor of *Tetrahymena* was removed and the neighbouring RNA segments joined without a protein enzyme under the experimental conditions. | RNA can catalyse its own splicing. The reaction does not duplicate the RNA sequence. |
+| **Kruger, Cech and colleagues (1982)** | An intron within a ribosomal RNA precursor of *Tetrahymena* was removed and the neighbouring RNA segments joined without a protein enzyme under the experimental conditions. | RNA can catalyse **its own splicing**. The reaction does not duplicate the RNA sequence. |
 | **Guerrier-Takada and colleagues (1983)** | The RNA component of bacterial RNase P cleaved a transfer RNA precursor under suitable laboratory conditions. | RNA can catalyse a reaction on a separate substrate. The associated protein normally assists RNase P function in cells. |
 | **Nissen and colleagues (2000)** | Structural studies located ribosomal RNA in direct contact with substrate analogues at the peptide-bond-forming site of the large ribosomal subunit. | Supports the catalytic role of RNA in protein synthesis. The modern ribosome also contains proteins. |
 
@@ -32,7 +32,7 @@ The hypothesis proposes an early stage in which RNA carried hereditary informati
 
 **RNA replication experiments**
 
-In 2009, Tracey Lincoln and Gerald Joyce demonstrated mutually dependent RNA enzymes that could assemble each other from supplied RNA fragments. The coupled system sustained replication without protein enzymes under defined laboratory conditions.
+In 2009, Tracey Lincoln and Gerald Joyce demonstrated **mutually dependent RNA enzymes** that could assemble each other from supplied RNA fragments. The coupled system sustained replication without protein enzymes under defined laboratory conditions.
 
 The experiment established an RNA-based replication cycle using prepared substrates. It did not demonstrate spontaneous formation of the first ribozymes or direct copying of a complete RNA sequence from individual nucleotides.
 
@@ -42,7 +42,7 @@ The experiment established an RNA-based replication cycle using prepared substra
 2. Joining of nucleotides into informative sequences.
 3. Protection of RNA against degradation.
 4. Copying and separation of complementary strands.
-5. Sufficient copying accuracy for useful sequences to persist, while allowing heritable variation.
+5. **Sufficient copying accuracy** for useful sequences to persist, while allowing heritable variation.
 6. Compatibility of RNA reactions with the surrounding compartment.
 
 ### Transition to DNA and proteins

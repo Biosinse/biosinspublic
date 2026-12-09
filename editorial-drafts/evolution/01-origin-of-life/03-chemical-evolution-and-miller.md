@@ -34,11 +34,11 @@ Harold Urey was interested in a strongly reducing model for the early atmosphere
 <figcaption>The gas mixture circulated through the discharge. Cooling moved some of the products into the liquid, where they could accumulate. The schematic follows the material rather than copying the shape of the original glassware.</figcaption>
 </figure>
 
-The atmosphere was an input to the test, not an outcome. The system did not contain the air we breathe, and it was not a model of every possible early atmosphere. The closed system and boiling during the experiment helped address the possibility that organisms had supplied the products. When comparing variants today, otherwise comparable setups without an energy input, tests of the starting mixture and checks for contamination each address a different alternative explanation. It would be incorrect to present all of these modern comparison controls as separately reported in the original short paper.
+The atmosphere was an **input to the test, not an outcome**. The system did not contain the air we breathe, and it was not a model of every possible early atmosphere. The closed system and boiling during the experiment helped address the possibility that organisms had supplied the products. When comparing variants today, otherwise comparable setups without an energy input, tests of the starting mixture and checks for contamination each address a different alternative explanation. It would be incorrect to present all of these modern comparison controls as separately reported in the original short paper.
 
 ### Identification of reaction products
 
-The water changed colour, but colour alone did not identify any molecule. Miller used paper chromatography, a method that separates dissolved compounds because they travel different distances on paper as a solvent moves through it. He compared the colours, shapes and positions of spots from the sample with those from known amino acids. He also checked whether mixing a candidate with the known compound gave a matching spot and tested the assignments in more than one solvent system.
+The water changed colour, but colour alone did not identify any molecule. Miller used **paper chromatography**, a method that separates dissolved compounds because they travel different distances on paper as a solvent moves through it. He compared the colours, shapes and positions of spots from the sample with those from known amino acids. He also checked whether mixing a candidate with the known compound gave a matching spot and tested the assignments in more than one solvent system.
 
 The **retention factor (R<sub>f</sub>)** is a dimensionless ratio used in chromatography.
 

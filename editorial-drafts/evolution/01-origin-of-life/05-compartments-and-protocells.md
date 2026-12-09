@@ -4,7 +4,7 @@
 
 ### Coacervates: droplets without a lipid membrane
 
-**Coacervates** are concentrated aqueous droplets formed by liquid–liquid phase separation.
+**Coacervates** are concentrated aqueous droplets formed by **liquid–liquid phase separation**.
 
 a. A mixture separates into a molecule-rich phase and a dilute aqueous phase.
 b. Attraction between oppositely charged molecules can drive droplet formation.
@@ -46,10 +46,10 @@ A bilayer can close to reduce exposure of hydrophobic tails along its edges.
 **Properties of fatty-acid vesicles**
 
 - **Selective permeability:** Some smaller substances cross the membrane while other solutes remain enclosed. Internal and external concentrations can differ.
-- **Growth:** Addition of fatty acids can enlarge the membrane.
-- **Division:** Under suitable physical conditions, larger vesicles can form smaller vesicles.
+- Growth: Addition of fatty acids can enlarge the membrane.
+- Division: Under suitable physical conditions, larger vesicles can form smaller vesicles.
 
-**Experimental evidence:** Martin Hanczyc, Shelly Fujikawa and Jack Szostak found that montmorillonite clay accelerated vesicle formation. Newly formed vesicles enclosed some clay particles, allowing clay-associated RNA to enter the compartments. The experiments demonstrated membrane assembly and encapsulation, not RNA replication.
+**Experimental evidence:** Martin Hanczyc, Shelly Fujikawa and Jack Szostak found that montmorillonite clay accelerated vesicle formation. Newly formed vesicles enclosed some clay particles, allowing clay-associated RNA to enter the compartments. The experiments demonstrated **membrane assembly and encapsulation, not RNA replication**.
 
 **Limitations of fatty-acid membranes**
 

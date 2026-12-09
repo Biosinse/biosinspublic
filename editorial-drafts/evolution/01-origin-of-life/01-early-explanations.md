@@ -36,7 +36,7 @@ Francesco Redi tested whether maggots arise from decaying meat or from adult fli
 <figcaption>An original reconstruction of the experimental comparison, not a historical photograph. The gauze is the crucial control: it admits air but keeps adult flies away from the meat.</figcaption>
 </figure>
 
-**Interpretation:** The gauze admitted air but prevented adult flies from reaching the meat. Larvae developed on exposed meat from eggs laid by flies. The meat provided food rather than producing larvae. Redi described several trials; the three containers here represent the key comparisons rather than a record of a single trial. His <a href="https://www.biodiversitylibrary.org/bibliography/8123">published experiments</a> describe the comparison in more detail.
+Interpretation: The gauze admitted air but prevented adult flies from reaching the meat. Larvae developed on exposed meat from eggs laid by flies. The meat provided food rather than producing larvae. Redi described several trials; the three containers here represent the key comparisons rather than a record of a single trial. His <a href="https://www.biodiversitylibrary.org/bibliography/8123">published experiments</a> describe the comparison in more detail.
 
 Redi's experiment dealt with insects. It did not settle the question of microorganisms, which cannot ordinarily be seen without a microscope.
 
@@ -68,7 +68,7 @@ Pasteur's flask had an open neck with a deep bend. This shape allowed the air in
 <figcaption>Comparison of the intact and broken-neck conditions. Credit: Carmel830, <a href="https://commons.wikimedia.org/wiki/File:Experiment_Pasteur_English.jpg">source and licensing</a>. Public-domain dedication by the creator. Unmodified.</figcaption>
 </figure>
 
-**Interpretation:** Both conditions began with heated broth. Growth depended on subsequent contamination, not the availability of air. The intact open neck admitted air while retaining airborne particles.
+Interpretation: Both conditions began with heated broth. Growth depended on **subsequent contamination, not the availability of air**. The intact open neck admitted air while retaining airborne particles.
 
 Pasteur's work supported **biogenesis**, the principle that new organisms under ordinary present-day biological conditions come from existing organisms. It also provided a foundation for techniques used to prevent microbial contamination.
 
