@@ -13,8 +13,9 @@ test('Molds reader covers six mapped sections with four accessible figures',()=>
 });
 test('Native molds table compares characteristic structural traits',()=>{
  assert.match(page,/<caption>Feeding structures in three mold-like protist groups<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,3);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+ const table=page.match(/<caption>Feeding structures[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,3);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,2);
 });
 test('The original opposite-direction figure is accessible and watermarked on its bottom layer',()=>{
  const assets=unit09MoldsAssets();assert.equal(assets.length,1);
@@ -30,4 +31,11 @@ test('Study D3 is indexable and links reciprocally with Chapter 14',()=>{
  assert.equal(p.filter(x=>x.path===hub+'d3/').length,1);
  assert.ok(h.content.includes(hub+'d3/'));assert.ok(prior.content.includes(hub+'d3/'));assert.ok(cur.content.includes(hub+'d2/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Molds 15.1 to 15.3 distinguish lineages and modes of development',()=>{
+ const section=n=>page.match(new RegExp('<section[^>]+id="molds-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(section(1),/<th scope="row">Water molds or <strong>oomycetes<\/strong><\/th>/);
+ assert.match(section(2),/<ol[^>]*>[\s\S]*without cytokinesis[\s\S]*<strong>sclerotium<\/strong>/);
+ assert.match(section(3),/<strong>aggregation<\/strong>[\s\S]*<ol[^>]*>[\s\S]*cells themselves move inward/);
 });
