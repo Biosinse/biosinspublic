@@ -12,10 +12,11 @@ test('Microbial roles reader covers six mapped sections, with four accessible en
  assert.doesNotMatch(page,/Internal source|\{\{|Working draft|—|--/);
 });
 test('Native table has three examples that distinguish transformation, enzyme and compound',()=>{
- assert.match(page,/<caption>Three ways microbial activity creates a useful product<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,3);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
- for(const value of ['Fermented food','Enzyme','Microbial compound'])assert.ok(page.includes(value),value);
+ const modes=page.match(/<table><caption>Three ways microbial activity creates a useful product<\/caption>[\s\S]*?<\/table>/)?.[0]||'';
+ assert.match(modes,/<caption>Three ways microbial activity creates a useful product<\/caption>/);
+ assert.equal([...modes.matchAll(/<th scope="row">/g)].length,3);
+ assert.equal([...modes.matchAll(/<th scope="col">/g)].length,2);
+ for(const value of ['Fermented food','Enzyme','Microbial compound'])assert.ok(modes.includes(value),value);
 });
 test('Each original comparative diagram is accessible and has 15 faint watermarks',()=>{
  const assets=unit09MicrobialRolesAssets();assert.equal(assets.length,2);
@@ -31,4 +32,12 @@ test('Study C3 is indexable and linked reciprocally with Viruses and the Biosphe
  assert.equal(p.filter(x=>x.path===hub+'c3/').length,1);
  assert.ok(h.content.includes(hub+'c3/'));assert.ok(prior.content.includes(hub+'c3/'));assert.ok(cur.content.includes(hub+'c2/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Microbial roles 12.1 distinguishes food transformations and preserves the credited original figure',()=>{
+ const first=page.match(/<section[^>]+id="roles-1"[\s\S]*?<\/section>/)?.[0]||'';
+ assert.match(first,/<strong>Food fermentation<\/strong>/);
+ assert.match(first,/<table>[\s\S]+Codex standard[\s\S]+<\/table><\/div>\s*<figure/);
+ assert.match(first,/<ul class="u09a1-teaching-list">/);
+ assert.doesNotMatch(first,/\{\{|\*\*/);
 });
