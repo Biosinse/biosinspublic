@@ -1,0 +1,42 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
+import {unit09TetrapodsAmniotesChapter,unit09TetrapodsAmniotesAssets} from '../components/unit09-tetrapods-amniotes-chapter.mjs';
+const hub='/exams/csir-net/life-sciences/unit-09/study/';
+const html=unit09TetrapodsAmniotesChapter(hub);
+test('tetrapods and amniotes reader covers six sections in sequence',()=>{
+ assert.deepEqual([...html.matchAll(/id="tetrapods-amniotes-(\d+)"/g)].map(m=>+m[1]),[1,2,3,4,5,6]);
+ for (const word of ['Acanthostega','amniotes','the amnion','crocodilians','Archaeopteryx','monotremes']) assert.ok(html.includes(word),word);
+ assert.doesNotMatch(html,/\{\{|Working draft|—|--/);
+});
+test('tetrapods and amniotes reader provides five enlargeable, sourced figures',()=>{
+ assert.equal((html.match(/Open full-size image</g)||[]).length,5);
+ assert.equal((html.match(/480w, /g)||[]).length,3);
+ for(const credit of ['Uajith','Mike Dickison','benjamint444','CC BY-SA 3.0','CC0']) assert.ok(html.includes(credit),credit);
+ const figures=unit09TetrapodsAmniotesAssets();
+ assert.equal(figures.length,2);
+ for(const f of figures){
+  assert.equal((f.bytes.toString().match(/BioSins\.com/g)||[]).length,20);
+  assert.match(f.bytes.toString(),/opacity="\.10"/);
+ }
+});
+test('mammal comparison uses a native accessible table',()=>{
+ assert.match(html,/<caption>Comparing the three living mammal branches<\/caption>/);
+ for(const name of ['Monotremes','Marsupials','Placental mammals']) assert.ok(html.includes('<th scope="row">'+name+'</th>'));
+});
+test('tetrapods and amniotes route and study navigation are reciprocal',()=>{
+ const p=makePages(),index=p.find(x=>x.path===hub),prior=p.find(x=>x.path===hub+'g3/'),ch=p.find(x=>x.path===hub+'g4/');
+ assert.equal(p.filter(x=>x.path===hub+'g4/').length,1);
+ assert.ok(index.content.includes(hub+'g4/'));
+ assert.ok(prior.content.includes(hub+'g4/'));
+ assert.ok(ch.content.includes(hub+'g3/'));
+});
+
+test('the Unit 09 Study index links all 26 chapter routes, with no terminal placeholder',()=>{
+ const p=makePages(),index=p.find(x=>x.path===hub);
+ const routes=[...index.content.matchAll(/href="([^"]+\/study\/[a-g]\d+\/)"/g)].map(m=>m[1]);
+ assert.equal(new Set(routes).size,26);
+ const chapter=p.find(x=>x.path===hub+'g4/');
+ assert.ok(chapter.content.includes('All Unit 09 chapters'));
+ assert.doesNotMatch(chapter.content,/href="[^"]+\/study\/g5\//);
+});
