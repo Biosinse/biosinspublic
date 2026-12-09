@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630" role="img" aria-labelledby="title desc">
+<title id="title">One route through the microbial loop</title>
+<desc id="desc">Dissolved organic matter supplies carbon to bacteria. Small protists graze on bacteria; larger grazers can eat the smaller protists. Some carbon leaves the food chain as carbon dioxide through respiration, and nutrients can be recycled. The diagram does not measure any flux.</desc>
+<defs><marker id="a" markerWidth="12" markerHeight="9" refX="10" refY="4.5" orient="auto"><path d="M0 0L12 4.5 0 9Z" fill="#1e635d"/></marker><linearGradient id="b" x2="0" y2="1"><stop stop-color="#f0fbf8"/><stop offset="1" stop-color="#d3eae5"/></linearGradient></defs>
+<rect width="1120" height="630" rx="27" fill="url(#b)"/>
+<g fill="#185e58" opacity=".10" font-family="system-ui,sans-serif" font-size="20">
+<text x="35" y="115" transform="rotate(-25 35 115)">BioSins.com</text>
+<text x="215" y="102" transform="rotate(-19 215 102)">BioSins.com</text>
+<text x="385" y="123" transform="rotate(-13 385 123)">BioSins.com</text>
+<text x="576" y="110" transform="rotate(-25 576 110)">BioSins.com</text>
+<text x="916" y="122" transform="rotate(-19 916 122)">BioSins.com</text>
+<text x="56" y="210" transform="rotate(-13 56 210)">BioSins.com</text>
+<text x="456" y="204" transform="rotate(-25 456 204)">BioSins.com</text>
+<text x="697" y="206" transform="rotate(-19 697 206)">BioSins.com</text>
+<text x="953" y="208" transform="rotate(-13 953 208)">BioSins.com</text>
+<text x="50" y="344" transform="rotate(-25 50 344)">BioSins.com</text>
+<text x="282" y="342" transform="rotate(-19 282 342)">BioSins.com</text>
+<text x="489" y="345" transform="rotate(-13 489 345)">BioSins.com</text>
+<text x="741" y="344" transform="rotate(-25 741 344)">BioSins.com</text>
+<text x="919" y="404" transform="rotate(-19 919 404)">BioSins.com</text>
+<text x="90" y="554" transform="rotate(-13 90 554)">BioSins.com</text>
+</g><g font-family="system-ui,sans-serif" text-anchor="middle" fill="#174844">
+<text x="560" y="60" font-size="37" font-weight="700">One route through the microbial loop</text>
+<text x="560" y="160" font-size="23">Small consumers help move dissolved carbon into the food web.</text>
+<g fill="none" stroke="#1e635d" stroke-width="3.2" marker-end="url(#a)">
+<path d="M251 262H319"/><path d="M515 262H588"/><path d="M789 262H858"/>
+<path d="M419 306v55h142v33"/><path d="M693 306v55H565v33"/>
+</g>
+
+<rect x="45" y="220" width="206" height="85" rx="16" fill="#fbfffe" stroke="#4d837b" stroke-width="2"/>
+<text x="148.0" y="252" font-size="23" font-weight="700">Dissolved</text>
+<text x="148.0" y="279" font-size="23" font-weight="700">organic matter</text>
+<rect x="322" y="220" width="192" height="85" rx="16" fill="#fbfffe" stroke="#4d837b" stroke-width="2"/>
+<text x="418.0" y="270" font-size="23" font-weight="700">Bacteria</text>
+<rect x="592" y="220" width="197" height="85" rx="16" fill="#fbfffe" stroke="#4d837b" stroke-width="2"/>
+<text x="690.5" y="252" font-size="23" font-weight="700">Small grazing</text>
+<text x="690.5" y="279" font-size="23" font-weight="700">protists</text>
+<rect x="860" y="220" width="209" height="85" rx="16" fill="#fbfffe" stroke="#4d837b" stroke-width="2"/>
+<text x="964.5" y="270" font-size="23" font-weight="700">Larger grazers</text>
+
+<rect x="278" y="398" width="566" height="120" rx="18" fill="#f4fbfb" stroke="#4d837b" stroke-width="2"/>
+<text x="561" y="441" font-size="23" font-weight="700">Some material is recycled</text>
+<text x="561" y="473" font-size="22">Respiration releases carbon dioxide.</text>
+<text x="561" y="501" font-size="22">Nutrients can return to the water.</text>
+<text x="560" y="586" font-size="20">Arrows show possible transfers, not quantities or fixed proportions.</text>
+</g></svg>

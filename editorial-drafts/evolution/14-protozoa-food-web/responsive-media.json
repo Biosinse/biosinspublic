@@ -1,0 +1,23 @@
+{
+  "amoeba-proteus": {
+    "width": 3052,
+    "height": 2343,
+    "small": "https://media.biosins.com/media/v1/f3dbadb2aabaf2e516fd8e0092a40a28bba50e9be584c65cfa33b6be9b3e5094/assets/study/unit09/chapter14/amoeba-proteus-640.webp",
+    "large": "https://media.biosins.com/media/v1/bcd848587c4f560ca1ad4630eeeb4b0dfb84126cd78743d1f45415d66c4ccf08/assets/study/unit09/chapter14/amoeba-proteus-1100.webp",
+    "original": "https://media.biosins.com/media/v1/a2b42d0b66d640a20198d7d45dd483abffff5e73ad40710d6892934590ce218a/assets/study/unit09/chapter14/amoeba-proteus-documentary.jpg"
+  },
+  "paramecium": {
+    "width": 3264,
+    "height": 2448,
+    "small": "https://media.biosins.com/media/v1/d30edbd4ba96b5f72713936c106580cdbd9037e9db0d781d0efd73d89b8bd035/assets/study/unit09/chapter14/paramecium-640.webp",
+    "large": "https://media.biosins.com/media/v1/8fd339e3356aee9a3ad13046aa2509699ce664680cad9d88fa9ba4eea1a1856d/assets/study/unit09/chapter14/paramecium-1100.webp",
+    "original": "https://media.biosins.com/media/v1/081f249f762f6ee9d0d3b2f2ae764eb5d68d9a1da23420f76e9340b301541911/assets/study/unit09/chapter14/paramecium-documentary.jpg"
+  },
+  "elphidium": {
+    "width": 2844,
+    "height": 2786,
+    "small": "https://media.biosins.com/media/v1/1563e2c1b09dc8935c90012dd72d681a020230021446c778f2c4ffc08d608620/assets/study/unit09/chapter14/elphidium-640.webp",
+    "large": "https://media.biosins.com/media/v1/2bae676e6f69c82567075c69c193ad5d9d2c290dd77257a2475eb1edcd221679/assets/study/unit09/chapter14/elphidium-1100.webp",
+    "original": "https://media.biosins.com/media/v1/59fd3a29cf8b10f851d688ff5201fd6f64436a9569a984093363e19e63b1d13f/assets/study/unit09/chapter14/elphidium-documentary.jpg"
+  }
+}
