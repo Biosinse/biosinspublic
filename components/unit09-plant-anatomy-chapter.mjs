@@ -15,7 +15,7 @@ const photos={
  'photo-stem':['tilia-stem','A stained young linden stem section showing radially arranged vascular tissue between the outer surface and the pith.','A section through part of a young linden stem. The dense vascular tissue lies inside the outer protective region, toward the pith. [Berkshire Community College Bioscience Image Library](https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Primary_Phloem_and_Xylem_in_One_Year_Tilia_%2835120342926%29.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The enlargement is unchanged.'],
  'photo-leaf':['ligustrum-leaf-wide','A stained leaf section with compact cells above loosely packed cells and a central midrib.','In this privet leaf section, compare the compact upper palisade tissue with the spaces in the lower spongy region. The midrib is the thickened portion near the centre. [Berkshire Community College Bioscience Image Library](https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_The_Mesophytic_Dicotyledonous_Leaf_of_Ligustrum_%2836198193464%29.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The enlargement is unchanged.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -60,6 +60,16 @@ export function unit09PlantAnatomyChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed plant anatomy table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed plant anatomy list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};

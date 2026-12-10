@@ -31,3 +31,11 @@ test('plant anatomy route and study navigation are reciprocal',()=>{
  assert.ok(prior.content.includes(hub+'f5/'));
  assert.ok(ch.content.includes(hub+'f4/'));
 });
+
+test('Plant organ identification uses native comparisons and stepwise evidence',()=>{
+ const part=html.match(/<section[^>]+id="plant-anatomy-1"[\s\S]+?<\/section>/)[0];
+ assert.equal([...part.matchAll(/<table>/g)].length,2);
+ assert.match(part,/<ol class="u09a1-teaching-list">/);
+ assert.match(part,/<strong>axillary bud<\/strong>/);
+ assert.match(part,/<td>Stem tuber<\/td><td>Storage root<\/td>/);
+});
