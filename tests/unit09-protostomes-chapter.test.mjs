@@ -41,3 +41,12 @@ test('Protostome sections 24.1 to 24.4 distinguish phylogeny, spiralian feeding 
  assert.match(part(4),/<strong>Torsion<\/strong>[\s\S]+data-protostomes-figure="3"/);
  for(const url of ['https://pubmed.ncbi.nlm.nih.gov/9168109/','https://pubmed.ncbi.nlm.nih.gov/30639106/','https://pubmed.ncbi.nlm.nih.gov/21368831/','https://pmc.ncbi.nlm.nih.gov/articles/PMC6952402/'])assert.ok(html.includes(url));
 });
+
+test('Sections 24.5 and 24.6 distinguish ecdysozoan molting and arthropod tagmata',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="protostomes-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(part(5),/<strong>ecdysis<\/strong>[\s\S]+data-protostomes-figure="4"/);
+ assert.match(part(5),/<ol class="u09a1-teaching-list">/);
+ assert.match(part(6),/<strong>Tagmosis<\/strong>[\s\S]+data-protostomes-figure="5"[\s\S]+data-protostomes-figure="6"[\s\S]+<strong>Pancrustacea<\/strong>/);
+ assert.match(part(6),/<ol type="a"/);
+ assert.ok(part(6).includes('https://pubmed.ncbi.nlm.nih.gov/20147900/'));
+});
