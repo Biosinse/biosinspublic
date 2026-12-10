@@ -45,3 +45,13 @@ test('Bryophyte sections 18.1 to 18.5 use structured comparisons, developmental 
  assert.match(part(5),/35 units per year/);
  for(const url of ['https://doi.org/10.1038/s41559-022-01885-x','https://doi.org/10.1038/s41477-020-0618-2'])assert.ok(page.includes(url));
 });
+
+test('Section 18.6 distinguishes gemma, meiotic spore, egg and zygote by origin and ploidy',()=>{
+ const part=page.match(/<section[^>]+id="bryophytes-6"[\s\S]+?<\/section>/)[0];
+ assert.match(part,/<caption>Comparing mosses/);
+ assert.match(part,/<th scope="row">Gemma<\/th>/);
+ assert.match(part,/<th scope="row">Meiotic spore<\/th>/);
+ assert.match(part,/<strong>vegetative propagule<\/strong>/);
+ assert.match(part,/<ol type="a"/);
+ assert.match(part,/24 chromosomes/);
+});
