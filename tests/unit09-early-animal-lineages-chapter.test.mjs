@@ -31,3 +31,14 @@ test('early animal lineages route and study navigation are reciprocal',()=>{
  assert.ok(prior.content.includes(hub+'g1/'));
  assert.ok(ch.content.includes(hub+'f5/'));
 });
+
+test('Animal body plans 23.1 through 23.5 use structured comparisons and original figures',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="early-animal-lineages-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2,3,4,5]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(1),/<strong>choanoflagellates<\/strong>/);
+ assert.match(part(2),/<strong>Cephalization<\/strong>/);
+ assert.match(part(3),/<strong>coelom<\/strong>[\s\S]+data-early-animal-lineages-figure="1"/);
+ assert.match(part(4),/data-early-animal-lineages-figure="2"[\s\S]+data-early-animal-lineages-figure="3"/);
+ assert.match(part(5),/data-early-animal-lineages-figure="4"[\s\S]+<caption>Recognizing four early animal lineages/);
+ for(const url of ['https://pmc.ncbi.nlm.nih.gov/articles/PMC2562698/','https://pubmed.ncbi.nlm.nih.gov/26333190/','https://doi.org/10.3389/fevo.2022.1016357','https://pmc.ncbi.nlm.nih.gov/articles/PMC4605497/'])assert.ok(html.includes(url));
+});
