@@ -104,6 +104,8 @@ with sync_playwright() as p:
             # Compare settled styles, not unrelated hover/entry animations.
             # Educational samples above intentionally run with normal motion.
             page.emulate_media(reduced_motion='reduce')
+            # Do not leave the pointer over whatever appears beneath the former theme button.
+            page.mouse.move(1,1)
             for route in ('/','/exams/','/academics/','/explore/','/privacy/'):
                 page.goto(ORIGIN+route,wait_until='domcontentloaded')
                 snapshot="""()=>Array.from(document.querySelectorAll('body,#main h1,#main h2,#main h3,#main p,#main a,.site-header a,.site-footer p')).slice(0,120).map(e=>{const c=getComputedStyle(e);return [e.tagName,e.className,e.textContent.trim().slice(0,60),c.color,c.opacity,c.backgroundColor,c.fontWeight]})"""
