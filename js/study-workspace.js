@@ -8,7 +8,7 @@ let state=clean(read());
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));return true;}catch{return false;}};
 const path=location.pathname,main=document.querySelector('main'),title=(document.querySelector('h1')?.textContent||document.title).trim();
 const node=(tag,txt)=>{const el=document.createElement(tag);if(txt)el.textContent=txt;return el;};
-const isLesson=!path.includes('/quick-revision/one-liners/')&&valid(path)&&!!main?.querySelector('.note-content,.ge-lesson,.hy-table-panel,.paper-reader,.up-note-article,.gate-xl[data-gate-xl="section"],.ecology-note')&&!main.querySelector('.preparation-banner');
+const isLesson=!path.includes('/quick-revision/one-liners/')&&valid(path)&&!!main?.querySelector('.note-content,.ge-lesson,.hy-table-panel,.paper-reader,.up-note-article,.gate-xl[data-gate-xl="section"],.ecology-note,.u09-textbook,.u13-lesson,.bio-story-prose,.dw-prose')&&!main.querySelector('.preparation-banner');
 function updateList(key){const item={path,title,scroll:scrollY};state[key]=[item,...state[key].filter(x=>x.path!==path)].slice(0,key==='recent'?12:250);return save();}
 if(isLesson){
  const previous=state.recent.find(x=>x.path===path);
@@ -23,11 +23,11 @@ if(isLesson){
  settings.onclick=()=>{const controls=document.querySelector('.reading-preferences');if(controls){controls.open=true;controls.scrollIntoView({block:'center'});controls.querySelector('summary')?.focus();}};
  const prefs=node('details');prefs.className='workspace-prefs';prefs.append(node('summary','Reading preferences'));const controls=document.querySelector('.reading-preferences .reading-controls');if(controls){const copy=controls.cloneNode(true);const originals=[...controls.querySelectorAll('input,select')];[...copy.querySelectorAll('input,select')].forEach((c,i)=>{c.value=originals[i].value;c.checked=originals[i].checked;});prefs.append(copy);}settings.onclick=()=>{prefs.open=!prefs.open;settings.setAttribute('aria-expanded',String(prefs.open));};const report=node('a','Report an error');report.href='https://github.com/Biosinse/biosinspublic/issues/new?title='+encodeURIComponent('Content correction: '+path);
  actions.append(bookmark,difficult,settings,print,report);bar.append(actions,prefs,progress);
- if(previous?.scroll>200){const resume=node('button','Return to last reading position');resume.type='button';resume.onclick=()=>{window.scrollTo({top:previous.scroll,behavior:'instant'});resume.remove();};actions.append(resume);}
+ if(previous?.scroll>200){const resume=node('button','Return to last reading position');resume.type='button';resume.onclick=()=>{resume.remove();window.scrollTo({top:previous.scroll,behavior:'instant'});};actions.append(resume);}
  const heading=main.querySelector('.page-intro,.note-header');if(heading)heading.after(bar);else main.prepend(bar);
- reflect();if(!previous)updateList('recent');let timer;
- function track(){clearTimeout(timer);timer=setTimeout(()=>updateList('recent'),300);}
- addEventListener('scroll',track,{passive:true});addEventListener('pagehide',()=>updateList('recent'));
+ reflect();if(!previous)updateList('recent');let timer, moved=false;
+ function track(){moved=true;clearTimeout(timer);timer=setTimeout(()=>updateList('recent'),300);}
+ addEventListener('scroll',track,{passive:true});addEventListener('pagehide',()=>{clearTimeout(timer);if(moved)updateList('recent');});
 }
 if(/^\/exams\//.test(path)&&main?.querySelector('.directory-actions,.gate-xl[data-gate-xl="subject"]')&&!main.querySelector('.preparation-banner')){const b=node('button');b.type='button';b.className='workspace-favourite';function reflect(){const on=state.favourites.some(r=>r.path===path);b.textContent=on?'★ Favourite exam':'☆ Add to favourite exams';b.setAttribute('aria-pressed',String(on));}b.onclick=()=>{if(state.favourites.some(r=>r.path===path)){state.favourites=state.favourites.filter(r=>r.path!==path);save();}else updateList('favourites');reflect();};reflect();main.querySelector('.page-intro')?.after(b);}
 function savedDrafts(){const rows=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k?.endsWith(':draft')&&!k?.includes(':draft:'))continue;let url=k.match(/(\/exams\/[a-z0-9/_-]+\/)(?::|$)/i)?.[1];if(!valid(url))continue;const data=JSON.parse(localStorage.getItem(k)||'null');if(!Array.isArray(data?.ids)||!data.ids.length)continue;rows.push({path:url,title:'Resume practice · '+data.ids.length+' questions'});}}catch{}return rows.filter((r,i)=>rows.findIndex(x=>x.path===r.path)===i);}
@@ -44,7 +44,8 @@ for(const dash of document.querySelectorAll('[data-workspace-dashboard]')){
 if(main){
  const grids=[...main.querySelectorAll('.directory-grid')].filter(g=>g.querySelectorAll(':scope > a.directory-card').length>=7);
  if(grids.length){const control=node('div');control.className='directory-view-control';control.setAttribute('aria-label','Directory view');let view='cards';try{view=localStorage.getItem('biosins.directory-view')==='list'?'list':'cards';}catch{}const buttons=['cards','list'].map(v=>{const b=node('button',v==='cards'?'Card view':'List view');b.type='button';b.onclick=()=>{view=v;try{localStorage.setItem('biosins.directory-view',v);}catch{}apply();};control.append(b);return b;});function apply(){for(const g of grids)g.dataset.view=view;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(view===['cards','list'][i])));}grids[0].before(control);apply();}
- for(const figure of main.querySelectorAll('.hy-science-figure,.ka-numbered-figure,.paper-question-art,.note-content figure,.ge-lesson figure')){
+ for(const figure of main.querySelectorAll('.hy-science-figure,.ka-numbered-figure,.paper-question-art,.note-content figure,.ge-lesson figure,.u13-lesson figure')){
+ if(figure.querySelector('a.u09-origin-enlarge,a[href][download],button.diagram-zoom-button'))continue;
  const img=figure.querySelector('img');if(!img||!img.getAttribute('src'))continue;
  const button=node('button','View full-screen diagram');button.type='button';button.className='diagram-zoom-button';
  button.onclick=()=>{const dialog=node('dialog');dialog.className='diagram-dialog';dialog.setAttribute('aria-label','Scientific diagram viewer');const close=node('button','Close diagram'),zoom=node('button','Zoom in');close.type=zoom.type='button';const full=node('img');full.src=img.currentSrc||img.src;full.alt=img.alt||'Study illustration';close.onclick=()=>dialog.close();zoom.onclick=()=>{const on=dialog.dataset.zoom!=='true';dialog.dataset.zoom=String(on);zoom.textContent=on?'Zoom out':'Zoom in';};dialog.append(close,zoom,full);document.body.append(dialog);dialog.addEventListener('close',()=>{dialog.remove();button.focus();},{once:true});dialog.showModal();close.focus();};figure.after(button);
