@@ -43,3 +43,12 @@ test('Gymnosperm sections 20.1 to 20.3 preserve visual sequence and teach seed h
  assert.match(part(3),/data-gymnosperms-figure="3"[\s\S]+2n = 24/);
  assert.ok(part(2).includes('https://doi.org/10.1038/s41477-022-01129-7'));
 });
+
+test('Gymnosperm sections 20.4 to 20.6 distinguish sperm delivery, conducting tissues and reproductive origins',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="gymnosperms-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [4,5,6]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(4),/<strong>Zooidogamy<\/strong>[\s\S]+data-gymnosperms-figure="4"/);
+ assert.match(part(5),/<th scope="col">Vessel elements<\/th>/);
+ assert.match(part(6),/<strong>Double fertilization<\/strong>/);
+ for(const [n,url] of [[4,'https://pmc.ncbi.nlm.nih.gov/articles/PMC12849711/'],[6,'https://pmc.ncbi.nlm.nih.gov/articles/PMC161055/']])assert.ok(part(n).includes(url));
+});
