@@ -61,4 +61,23 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(QuietServer,directory=dist)) as
         article_progress=page.get_by_role('progressbar',name='Article reading progress',exact=True)
         expect(article_progress).to_have_count(1)
         expect(article_progress).to_have_css('position','fixed')
+        context=browser.new_context(viewport={'width':390,'height':780},reduced_motion='reduce')
+        context.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin) else r.abort())
+        first,second=context.new_page(),context.new_page()
+        academic='/academics/undergraduate/cell-biology/cell-membrane/'
+        assert first.goto(origin+reader).ok
+        assert second.goto(origin+academic).ok
+        expect(second.locator('[data-complete]')).to_have_count(1)
+        expect(second.get_by_role('button',name='Mark lesson complete')).to_have_count(0)
+        first.get_by_role('button',name='Mark lesson complete').click()
+        expect(first.get_by_role('button',name='Lesson completed ✓')).to_have_attribute('aria-pressed','true')
+        first.goto(origin+'/saved/')
+        expect(first.locator('[data-workspace-completed] a[href="'+reader+'"]')).to_have_count(1)
+        second.get_by_role('button',name='Save lesson').click()
+        first.reload()
+        expect(first.locator('[data-workspace-completed] a[href="'+reader+'"]')).to_have_count(1)
+        expect(first.locator('[data-workspace-saved] a[href="'+academic+'"]')).to_have_count(1)
+        first.goto(origin+reader)
+        first.get_by_role('button',name='Lesson completed ✓').click()
+        expect(first.get_by_role('button',name='Mark lesson complete')).to_have_attribute('aria-pressed','false')
         browser.close()
