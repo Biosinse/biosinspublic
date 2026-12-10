@@ -70,3 +70,51 @@ export const classFigures={
  rect(279,159,162,60,'#f5e5d6','#bc7929')+label(360,183,'McrC',21)+label(360,204,'Nuclease',16)+cut(398,114)+label(360,263,'GTP-dependent system; variable cleavage position',19),
  'McrB recognizes suitable modified DNA and has GTPase activity; McrC contributes nuclease activity. Component positions are schematic.')
 };
+
+const seq=(word,x,y,step=47,colors={})=>Array.from(word,(b,i)=>rect(x+i*step-19,y-27,38,38,colors[i]||'#fff','#95b2c0',6)+label(x+i*step,y,b,24)).join('');
+const downArrow=(x,y1,y2)=>line(x,y1,x,y2,'#536d7b',3)+'<path d="M'+(x-7)+' '+(y2-10)+'L'+x+' '+y2+'L'+(x+7)+' '+(y2-10)+'" fill="none" stroke="#536d7b" stroke-width="3"/>';
+export const namingFigures={
+ record:fig('name-record','Independent fields of an enzyme record',348,
+ label(360,35,'One identifier, independent biochemical properties',25)+
+ panel(230,57,260,86,'EcoRI',['Stable enzyme name'])+
+ line(360,143,360,166,'#536d7b',3)+line(125,166,595,166,'#536d7b',3)+
+ [125,360,595].map(x=>downArrow(x,166,190)).join('')+
+ panel(24,192,202,105,'Source',['E. coli RY13','Historical designation'])+
+ panel(259,192,202,105,'Recognition',['GAATTC','Sequence specificity'])+
+ panel(494,192,202,105,'Cleavage',['G/AATTC','Type II; 5′ AATT'])+
+ label(360,323,'Roman I identifies a named enzyme, not Type I.',19),
+ 'The name, biological source, recognition sequence, cleavage position and biochemical class are distinct database fields.'),
+ nick:fig('name-nick','Single-strand nick versus two-strand cleavage',320,
+ label(360,34,'Nicking and double-strand cleavage',25)+
+ label(42,101,'Top nick',22,'#163849','start')+dna(218,74,430)+rect(405,67,16,15,'#f2f7f8','#f2f7f8',0)+line(413,61,413,87,'#b34438',4)+label(434,125,'Bottom strand continuous',17)+
+ label(42,191,'Bottom nick',22,'#163849','start')+dna(218,164,430)+rect(405,181,16,15,'#f2f7f8','#f2f7f8',0)+line(413,175,413,201,'#b34438',4)+label(434,215,'Top strand continuous',17)+
+ label(42,281,'Two cuts',22,'#163849','start')+dna(218,254,430)+rect(405,247,16,15,'#f2f7f8','#f2f7f8',0)+rect(465,271,16,15,'#f2f7f8','#f2f7f8',0)+line(413,241,413,267,'#b34438',4)+line(473,265,473,291,'#b34438',4),
+ 'Red marks identify individual strand breaks. Top and bottom refer to the displayed reference orientation; the illustration is not a particular nickase recognition sequence.')
+};
+export const recognitionFigures={
+ symmetry:fig('motif-symmetry','Reverse-complement symmetry of exact DNA motifs',384,
+ label(360,34,'Both strands must be read 5′ to 3′',25)+
+ label(35,76,'EcoRI: palindrome',22,'#163849','start')+label(185,124,'5′',20)+seq('GAATTC',242,124)+label(533,124,'3′',20)+label(185,168,'3′',20)+seq('CTTAAG',242,168)+label(533,168,'5′',20)+
+ arrow(242,86,477,'#176d57')+line(477,190,242,190,'#176d57',3)+'<path d="M252 183L242 190L252 197" fill="none" stroke="#176d57" stroke-width="3"/>'+label(360,215,'Both orientations: GAATTC',19,'#176d57')+
+ label(35,254,'EcoP15I: asymmetric',22,'#163849','start')+label(185,291,'5′',20)+seq('CAGCAG',242,291)+label(533,291,'3′',20)+label(185,335,'3′',20)+seq('GTCGTC',242,335)+label(533,335,'5′',20)+label(360,363,'Reverse complement: CTGCTG',19),
+ 'An exact DNA palindrome is identical to its reverse complement. An asymmetric sequence and its reverse complement can describe the same physical duplex site.'),
+ degeneracy:fig('motif-degeneracy','A self-complementary degenerate motif with odd length',310,
+ label(360,35,'CCWGG: symmetry of a set of sequences',25)+seq('CCWGG',266,89,47,{2:'#f8e6c6'})+label(360,122,'W = A or T',20)+
+ line(360,132,360,146,'#536d7b',3)+line(185,146,535,146,'#536d7b',3)+downArrow(185,146,173)+downArrow(535,146,173)+
+ seq('CCAGG',91,211,47,{2:'#f8e6c6'})+seq('CCTGG',441,211,47,{2:'#f8e6c6'})+
+ arrow(299,246,421,'#176d57')+label(360,280,'Reverse complements; neither individual word is a palindrome',18),
+ 'The ambiguity code W represents alternative bases. Complementation swaps A and T, so the accepted set is self-complementary even though neither five-base sequence is an exact palindrome.'),
+ bipartite:fig('motif-bipartite','Specified bases and spacer in a bipartite recognition motif',270,
+ label(360,35,'EcoKI: bipartite recognition architecture',25)+
+ rect(50,90,132,60,'#cce9df','#29876e')+label(116,126,'AAC',26)+rect(182,90,278,60,'#e1ebf0','#95b2c0')+label(321,126,'N₆',28)+rect(460,90,210,60,'#cce9df','#29876e')+label(565,126,'GTGC',26)+
+ label(116,179,'3 specified',18)+label(321,179,'6 unspecified',18)+label(565,179,'4 specified',18)+
+ label(360,226,'13 positions; 7 specified bases',23,'#176d57'),
+ 'The motif AAC(N₆)GTGC spans 13 bases, but only seven are specified in the sequence notation. The spacer does not specify a cleavage position.'),
+ windows:fig('motif-windows','Counting motif windows in linear and circular DNA',328,
+ label(360,34,'Recognition-site counting depends on topology',25)+
+ label(40,78,'Linear: L − k + 1 starts',22,'#163849','start')+
+ Array.from({length:10},(_,i)=>rect(47+i*62,95,58,33,'#fff','#95b2c0',4)+label(76+i*62,118,String(i+1),17)).join('')+
+ rect(47,136,182,14,'#cce9df','#29876e',4)+rect(109,158,182,14,'#e1ebf0','#95b2c0',4)+rect(481,180,182,14,'#cce9df','#29876e',4)+label(360,219,'L = 10, k = 3: 8 possible starts',20)+
+ label(40,263,'Circular: L starts',22,'#163849','start')+label(360,295,'Windows can cross the chosen coordinate origin.',19),
+ 'Windows are possible starting positions, not observed matches. For a circular sequence of length L and motif length k ≤ L, each base may start a window.')
+};
