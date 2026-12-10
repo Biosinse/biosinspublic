@@ -39,3 +39,15 @@ test('Plant organ identification uses native comparisons and stepwise evidence',
  assert.match(part,/<strong>axillary bud<\/strong>/);
  assert.match(part,/<td>Stem tuber<\/td><td>Storage root<\/td>/);
 });
+
+test('Plant anatomy sections 22.2 to 22.6 teach developmental origin, transport, growth and convergence',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="plant-anatomy-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [2,3,4,5,6]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol class="u09a1-teaching-list">/);}
+ assert.match(part(2),/<strong>adventitious root<\/strong>[\s\S]+data-plant-anatomy-figure="1"/);
+ assert.match(part(3),/<ol type="a" class="u09a1-teaching-list">[\s\S]+<strong>Casparian strip<\/strong>[\s\S]+data-plant-anatomy-figure="2"[\s\S]+data-plant-anatomy-figure="3"/);
+ assert.match(part(4),/<th scope="row">Vascular cambium<\/th><td>Secondary xylem<\/td><td>Secondary phloem<\/td>/);
+ assert.match(part(4),/data-plant-anatomy-figure="4"/);
+ assert.match(part(5),/data-plant-anatomy-figure="5"[\s\S]+<strong>Kranz anatomy<\/strong>/);
+ assert.match(part(6),/<caption>Recognizing modified plant organs[\s\S]+<strong>Convergent evolution<\/strong>/);
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/22665765/','https://www.nature.com/articles/s41586-018-0837-0','https://pmc.ncbi.nlm.nih.gov/articles/PMC6679360/'])assert.ok(html.includes(url));
+});
