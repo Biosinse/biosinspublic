@@ -1,0 +1,46 @@
+.reading-back-top {
+  position: fixed;
+  right: max(14px, env(safe-area-inset-right));
+  bottom: calc(82px + env(safe-area-inset-bottom));
+  z-index: 54;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 2px 10px #0002;
+  font: inherit;
+  font-size: 1.45rem;
+  cursor: pointer;
+}
+.reading-back-top:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.reading-back-top[hidden], .reading-fixed-progress[hidden] { display: none !important; }
+.reading-fixed-progress {
+  position: fixed;
+  top: 0;
+  inset-inline: 0;
+  z-index: 56;
+  display: block;
+  appearance: none;
+  border: 0;
+  width: 100%;
+  height: 4px;
+  margin: 0;
+  color: #416742;
+  background: transparent;
+  pointer-events: none;
+}
+.reading-fixed-progress::-webkit-progress-bar { background: transparent; }
+.reading-fixed-progress::-webkit-progress-value { background: currentColor; }
+.reading-fixed-progress::-moz-progress-bar { background: currentColor; }
+html[data-reading-dark=true] .reading-fixed-progress { color: #b3df95; }
+body:has(dialog[open]) .reading-back-top { visibility: hidden; }
+@media (max-width: 680px) {
+  .reading-back-top { right: max(10px, env(safe-area-inset-right)); bottom: calc(130px + env(safe-area-inset-bottom)); }
+  body:has(.ka-language-control) .reading-back-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
+}
+@media print { .reading-back-top, .reading-fixed-progress { display: none !important; } }

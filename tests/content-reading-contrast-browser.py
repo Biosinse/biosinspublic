@@ -90,11 +90,13 @@ with sync_playwright() as p:
                     assert all(x[1]>=700 for x in weights),(item,mode,width,[x for x in weights if x[1]<700])
                     terms=[x[0] for x in weights]
                     wanted=(
-                        ['spontaneous generation','liquid–liquid phase separation','activated pyrimidine ribonucleotides','mutually dependent RNA enzymes']
+                        ['spontaneous generation','liquid–liquid phase separation','activated nucleotide','mutually dependent RNA enzymes']
                         if item['name']=='Origin of Life' else
                         ['last eukaryotic common ancestor (LECA)','manganese-calcium oxygen-evolving complex','endosymbiotic gene transfer','single-cell bottleneck']
                     )
                     assert all(any(t.casefold() in actual.casefold() for actual in terms) for t in wanted),(item,wanted,terms)
+                    if item['name']=='Origin of Life':
+                        assert 'activated pyrimidine ribonucleotides' in page.locator('#main .u09a1-reader').inner_text().casefold()
                     avoid=(['amino acid','peptide bond','Heredity'] if item['name']=='Origin of Life' else ['Nucleus:','Cytoskeleton:','Mitochondria:','ATP synthase','Photosynthesis','Plastids','Multicellularity'])
                     assert not any(t in terms for t in avoid),(item,'Unnecessary emphasis',set(avoid).intersection(terms))
                     assert any(x[2]<x[1] for x in weights),(item,'No visible weight distinction')
@@ -102,6 +104,8 @@ with sync_playwright() as p:
             # Compare settled styles, not unrelated hover/entry animations.
             # Educational samples above intentionally run with normal motion.
             page.emulate_media(reduced_motion='reduce')
+            # Do not leave the pointer over whatever appears beneath the former theme button.
+            page.mouse.move(1,1)
             for route in ('/','/exams/','/academics/','/explore/','/privacy/'):
                 page.goto(ORIGIN+route,wait_until='domcontentloaded')
                 snapshot="""()=>Array.from(document.querySelectorAll('body,#main h1,#main h2,#main h3,#main p,#main a,.site-header a,.site-footer p')).slice(0,120).map(e=>{const c=getComputedStyle(e);return [e.tagName,e.className,e.textContent.trim().slice(0,60),c.color,c.opacity,c.backgroundColor,c.fontWeight]})"""

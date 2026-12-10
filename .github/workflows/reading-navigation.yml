@@ -1,0 +1,28 @@
+name: Reading navigation browser QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'components/ui.mjs'
+      - 'css/reading-navigation.css'
+      - 'js/reading-navigation.js'
+      - 'js/study-workspace.js'
+      - 'tests/reading-navigation-browser.py'
+      - '.github/workflows/reading-navigation.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'playwright==1.57.0' && python -m playwright install --with-deps chromium
+      - run: python tests/reading-navigation-browser.py
