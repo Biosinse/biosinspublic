@@ -13,8 +13,9 @@ test('Fern reader covers six mapped sections with four accessible figures',()=>{
 });
 test('Native fern table compares spore types and fates',()=>{
  assert.match(page,/<caption>One spore type or two: comparing homospory and heterospory<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,2);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,3);
+ const table=page.match(/<caption>One spore type or two:[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,2);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,3);
 });
 test('The original diagram has descriptions and a faint background watermark layer',()=>{
  const assets=unit09FernsAssets();assert.equal(assets.length,1);
@@ -31,4 +32,14 @@ test('Study F2 is indexable and links reciprocally with Chapter 18',()=>{
  assert.equal(p.filter(x=>x.path===hub+'f2/').length,1);
  assert.ok(h.content.includes(hub+'f2/'));assert.ok(prior.content.includes(hub+'f2/'));assert.ok(cur.content.includes(hub+'f1/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Fern sections 19.1 to 19.4 have textbook comparisons, mechanisms and original visual sequence',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="ferns-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2,3,4]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol class="u09a1-teaching-list">/);}
+ assert.match(part(1),/<strong>Vascular differentiation<\/strong>/);
+ assert.match(part(2),/<strong>circinate vernation<\/strong>[\s\S]+data-ferns-figure="1"[\s\S]+data-ferns-figure="2"/);
+ assert.match(part(3),/<strong>annulus<\/strong>[\s\S]+Cavitation[\s\S]+data-ferns-figure="3"/);
+ assert.match(part(4),/<strong>prothallus<\/strong>[\s\S]+data-ferns-figure="4"[\s\S]+48 chromosomes/);
+ assert.ok(part(3).includes('https://pubmed.ncbi.nlm.nih.gov/22422975/'));
 });
