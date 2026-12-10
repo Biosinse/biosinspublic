@@ -15,7 +15,7 @@ const photos={
  'photo-placozoan':['placozoan','A microscope image of one flat, irregular placozoan with a granular surface.','A specimen of *Trichoplax adhaerens*, about half a millimetre across according to the original figure. The outline and surface can be seen, but this view does not identify all its cell types. [Bernd Schierwater, Eitel and colleagues, Figure 1](https://doi.org/10.1371/journal.pone.0057131), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Display copies are resized; the enlargement is unchanged.'],
  'photo-comb-jelly':['comb-jelly','Transparent comb jelly with bright rows of comb plates on a blue background.','The visible bright lines include rows of locomotory comb plates in *Mnemiopsis leidyi*. The image does not distinguish reflected light from light produced by the animal. [Parveson, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mnemiopsis_leidyi.jpg), released into the public domain by the photographer. The enlargement is unchanged.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -60,6 +60,16 @@ export function unit09EarlyAnimalLineagesChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed animal lineage table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed animal lineage list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};
