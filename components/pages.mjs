@@ -1,3 +1,4 @@
+import {evolutionEmbed,evolutionStyles,evolutionScript} from './biosinema-evolution.mjs';
 import {biosinemaPages} from './biosinema.mjs';
 import {discoveryStory} from './explore-stories.mjs';
 import {explorePublication,exploreArchive,exploreContribution,exploreEditorialPolicy} from './explore-publication.mjs';
@@ -148,6 +149,10 @@ add('/account/login/','Sign in — privacy first','Read our privacy commitment b
 add('/privacy/','Privacy commitment','Free education, optional accounts and zero personal identity requirements.','',privacyPage(),'privacy-page',{styles:['/css/privacy-commitment.css']});
 for(const [slug,p] of Object.entries(info))add('/'+slug+'/',slug[0].toUpperCase()+slug.slice(1),p.lede,'',`<div class="container narrow">${pageIntro({eyebrow:p.eyebrow,title:p.title,description:p.lede,crumbs:[[slug[0].toUpperCase()+slug.slice(1)]]})}<article class="content-prose info-content">${p.body}</article></div>`);
 add('/404/','Page not found','This page could not be found.','',`<div class="container narrow">${pageIntro({eyebrow:'404 / A small detour',title:'Let’s find your<br><em>way back.</em>',description:'This page is not in the BioSins collection. Search for a topic or return to the homepage.',crumbs:[['Page not found']]})}${button('Search the collection','/search/','outline')}${button('Return home','/')}</div>`);
+const evoIntro=pages.find(p=>p.path==='/exams/csir-net/life-sciences/unit-09/study/a1/');
+if(!evoIntro||!evoIntro.content.includes('id="origin-introduction-title">Introduction</h2>'))throw Error('Evolution introduction destination missing');
+evoIntro.content=evoIntro.content.replace('id="origin-introduction-title">Introduction</h2>','id="origin-introduction-title">Introduction</h2>'+evolutionEmbed());
+evoIntro.styles=[...(evoIntro.styles||[]),evolutionStyles];evoIntro.scripts=[...(evoIntro.scripts||[]),evolutionScript];
 applyQuickRevisionHubs(pages);
 addExamGuides(pages);
 const unlisted=new Set(['/search/','/saved/','/404/',
