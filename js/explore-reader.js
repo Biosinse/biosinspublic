@@ -19,7 +19,7 @@ if(root){
  });
  print.addEventListener('click',()=>window.print());
  const previous=list(read(),'recent').find(r=>r.path===path);
- if(Number.isFinite(previous?.scroll)&&previous.scroll>200){resume.hidden=false;resume.addEventListener('click',()=>{window.scrollTo({top:Math.min(previous.scroll,document.documentElement.scrollHeight-innerHeight),behavior:'instant'});resume.hidden=true;});}
+ if(Number.isFinite(previous?.scroll)&&previous.scroll>200){resume.hidden=false;resume.addEventListener('click',()=>{resume.hidden=true;window.scrollTo({top:Math.min(previous.scroll,document.documentElement.scrollHeight-innerHeight),behavior:'instant'});});}
  const links=[...root.querySelectorAll('.bio-reader-contents a')].map(a=>[a,document.getElementById(a.hash.slice(1))]).filter(([,target])=>target);
  let timer=0, moved=false;
  const record=()=>{if(moved)update('recent',rows=>[{path,title,scroll:scrollY},...rows.filter(r=>r.path!==path)].slice(0,12));};
