@@ -10,7 +10,9 @@ if (main) {
   button.hidden = true;
   document.body.append(button);
 
-  // The workspace already owns progress on legacy readers. Reuse that element.
+  // The editorial reader keeps its own article-relative measurement.
+  main.querySelector('[data-story-progress]')?.classList.add('reading-fixed-progress');
+  // The study workspace owns progress on lesson and revision readers.
   let progress = main.querySelector('.workspace-reader progress');
   if (!progress && main.querySelector('.u09-textbook,.u13-lesson,.ka-editorial,.explore-article,.bio-article')) {
     progress = document.createElement('progress');
