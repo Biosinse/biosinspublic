@@ -31,3 +31,13 @@ test('protostome route and study navigation are reciprocal',()=>{
  assert.ok(prior.content.includes(hub+'g2/'));
  assert.ok(ch.content.includes(hub+'g1/'));
 });
+
+test('Protostome sections 24.1 to 24.4 distinguish phylogeny, spiralian feeding and body plans',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="protostomes-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2,3,4]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(1),/data-protostomes-figure="1"[\s\S]+<strong>Ecdysozoa<\/strong>[\s\S]+<caption>Comparing representative protostomes/);
+ assert.match(part(2),/<strong>Protonephridia<\/strong>/);
+ assert.match(part(3),/<strong>Metamerism<\/strong>[\s\S]+data-protostomes-figure="2"/);
+ assert.match(part(4),/<strong>Torsion<\/strong>[\s\S]+data-protostomes-figure="3"/);
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/9168109/','https://pubmed.ncbi.nlm.nih.gov/30639106/','https://pubmed.ncbi.nlm.nih.gov/21368831/','https://pmc.ncbi.nlm.nih.gov/articles/PMC6952402/'])assert.ok(html.includes(url));
+});
