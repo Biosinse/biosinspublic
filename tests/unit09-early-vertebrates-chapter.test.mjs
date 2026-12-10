@@ -31,3 +31,12 @@ test('early vertebrates route and study navigation are reciprocal',()=>{
  assert.ok(prior.content.includes(hub+'g3/'));
  assert.ok(ch.content.includes(hub+'g2/'));
 });
+
+test('Sections 25.1 to 25.3 distinguish development, echinoderm hydraulics and hemichordate anatomy',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="early-vertebrates-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2,3]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(1),/<strong>Ambulacraria<\/strong>/);
+ assert.match(part(2),/data-early-vertebrates-figure="1"[\s\S]+<strong>water vascular system<\/strong>/);
+ assert.match(part(3),/data-early-vertebrates-figure="2"[\s\S]+<strong>stomochord<\/strong>/);
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/33741592/','https://pubmed.ncbi.nlm.nih.gov/41528874/'])assert.ok(html.includes(url));
+});
