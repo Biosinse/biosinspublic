@@ -44,3 +44,10 @@ body:has(dialog[open]) .reading-back-top { visibility: hidden; }
   body:has(.ka-language-control) .reading-back-top { bottom: calc(148px + env(safe-area-inset-bottom)); }
 }
 @media print { .reading-back-top, .reading-fixed-progress { display: none !important; } }
+
+/* Keep the editorial reader's percentage text while moving its progress bar above the page. */
+.bio-reading-meter .reading-fixed-progress { height: 4px; accent-color: currentColor; }
+html[data-reading-focus=true] main :is(.reading-outline,.bio-reader-contents) { display: none; }
+html[data-reading-focus=true] main .reading-outline-layout { display: block; max-width: min(100%, 78ch); }
+html[data-reading-size=large] main :is(.u09-textbook,.u13-lesson,.dw-prose) :is(p,li):not(nav *) { font-size: 1.15rem; line-height: 1.8; }
+html[data-reading-size=larger] main :is(.u09-textbook,.u13-lesson,.dw-prose) :is(p,li):not(nav *) { font-size: 1.35rem; line-height: 1.8; }
