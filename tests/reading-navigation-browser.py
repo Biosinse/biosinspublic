@@ -29,6 +29,16 @@ with ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietServer, directory=DIST))
             top = page.get_by_role('button',name='Back to top',exact=True)
             expect(bar).to_have_count(1)
             expect(top).to_be_hidden()
+            contents = page.get_by_role('navigation', name='Chapter contents')
+            expect(contents).to_have_count(1)
+            expect(contents).to_have_css('position', 'sticky' if width >= 1200 else 'static')
+            contents.locator('a[href="#human-evolution-3"]').click()
+            expect(page).to_have_url(origin+reader+'#human-evolution-3')
+            expect(page.locator('#human-evolution-3 h2')).to_be_in_viewport()
+            if width >= 1200:
+                assert contents.bounding_box()['y'] < 30
+                assert contents.bounding_box()['x'] < page.locator('#human-evolution-3').bounding_box()['x']
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
             page.evaluate('window.scrollTo(0, document.documentElement.scrollHeight)')
             expect(top).to_be_visible()
             expect(bar).to_have_js_property('value',100)

@@ -1,0 +1,29 @@
+.reading-outline:not(.u09-origin-contents) { padding: 1rem; border: 1px solid var(--line); border-radius: .8rem; }
+.reading-outline h2 { margin: 0 0 .5rem; font-size: 1.05rem; line-height: 1.4; }
+.reading-outline ol { margin: 0; padding-inline-start: 1.3rem; }
+.reading-outline a { display: block; padding-block: .3rem; overflow-wrap: anywhere; }
+@media (min-width: 1200px) {
+  .reading-outline-layout {
+    display: grid;
+    grid-template-columns: minmax(185px, 23%) minmax(0, 1fr);
+    column-gap: clamp(22px, 3vw, 44px);
+  }
+  .reading-outline-layout > :not(.reading-outline) { grid-column: 2; min-width: 0; }
+  .reading-outline-layout > .reading-outline {
+    grid-column: 1;
+    grid-row: 1 / span var(--outline-rows, 30);
+    position: sticky;
+    top: 1rem;
+    align-self: start;
+    margin: 0;
+    max-height: calc(100dvh - 2rem);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .reading-outline-layout > .reading-outline ol { display: block; }
+  .u09a1-reader.reading-outline-layout,.u13-lesson.reading-outline-layout { max-width: 1240px; }
+}
+@media print {
+  .reading-outline-layout { display: block; }
+  .reading-outline { display: none; }
+}
