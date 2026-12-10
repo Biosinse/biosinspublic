@@ -64,7 +64,7 @@ with ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietServer, directory=DIST))
         top.click()
         expect(top).to_be_hidden()
         samples = [
-            ('/exams/csir-net/life-sciences/unit-13/study/a/01/02/', 'In this lesson', True),
+            ('/exams/csir-net/life-sciences/unit-13/study/a/01/02/', 'On this page', True),
             ('/academics/undergraduate/cell-biology/cell-membrane/', 'On this page', False),
             ('/exams/general/state/karnataka/fda-sda/paper-2/kannada/alphabet/', 'Chapter contents', False),
         ]

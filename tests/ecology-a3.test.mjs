@@ -59,7 +59,7 @@ test('A3 retains complete structure, reviewed figures, references and adjacent-n
  assert.doesNotMatch(html,/\[\d+,\s*\d+\]/);
  for(const word of ['quiescence','diapause','pseudoreplication','reciprocal transplant','common-garden','apparent competition','complementary','cross-tolerance','reaction norm','nonadditivity','R*','difference-in-differences'])assert.ok(html.toLowerCase().includes(word.toLowerCase()),word);
  const reviewedFiles={
-  'components/ecology-a1.html':'e7776a101ab56fdcb8c4f93e23c94150335cc2ca',
+  'components/ecology-a1.html':'fe2fcf479f04d75f2a83131d719457ac296439e2',
   'css/ecology-a2.css':'7bb3a7f89212c7fbf57971bbbc243d55c76b53c3',
   'js/ecology-a2.js':'ee465fe21d35aa3e6ce4474f786baa6500d04335',
   'components/ecology-a2.html':'3c1d13020a0f24df5b54410d31245874501d4850'

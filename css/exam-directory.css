@@ -119,3 +119,4 @@
 @media(max-width:650px){.hy-science-figure{grid-template-columns:1fr;padding:14px;gap:12px}.hy-outline li{align-items:flex-start;flex-direction:column;gap:3px}.hy-detailed .hy-table{font-size:14px;min-width:700px}.hy-detailed .hy-table tbody td,.hy-detailed .hy-table tbody th{padding:12px}}
 @media print{.hy-science-figure{box-shadow:none;break-inside:avoid}.hy-detailed .hy-table{min-width:0;font-size:10pt}.hy-takeaway,.hy-pyq article{break-inside:avoid}}
 }
+

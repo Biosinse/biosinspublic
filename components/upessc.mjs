@@ -1,3 +1,4 @@
+import {studyIndex} from './study-index.mjs';
 import {scientificIcon,scientificSymbol} from './scientific-icons.mjs';
 import {pageIntro,escape,preparationBanner} from './ui.mjs';
 import {apRoot,zoologyRoot,upesscRoot,apSubjects,zoologySyllabusUnits,zoologyUnits,unitUrl,sectionUrl,noteUrl,notesCount} from '../data/upessc.mjs';
@@ -18,7 +19,7 @@ export function zoologyUpesscLanding(){
 const have=new Map(zoologyUnits.map(u=>[u.number,u]));
 return `<div class="container up-portal">${contextIntro('UPESSC / Zoology · Code 72','Explore the<br><em>Zoology syllabus.</em>','Ten syllabus units. BioSins has structured Unit 02 Cell Biology (35 standalone Word notes) and Unit 06 Animal Physiology (76 approved note slots).', [...baseCrumbs,['Zoology',zoologyRoot],['UPESSC']])}
 <div class="up-stats"><div><strong>10</strong><span>Syllabus units</span></div><div><strong>2</strong><span>Organised directories</span></div><div><strong>111</strong><span>Dedicated note slots</span></div></div>
-<div class="up-unit-grid">${zoologySyllabusUnits.map(item=>{const u=have.get(item.number);const href=item.number==='02'?'/exams/upessc/zoology/cell-membrane/':u?unitUrl(u):upesscRoot+'unit-'+item.number+'/';const label=item.number==='02'?'Existing Cell Biology content · preserve current pages':u?u.sections.length+' sections · '+notesCount(u)+' notes':item.number==='03'?'Notes in preparation':'Unit outline pending';return `<a href="${href}" class="up-unit-card ${u?'up-unit-ready':'up-unit-planned'}">${scientificIcon(scientificSymbol(item.title))}<span class="up-mini">UNIT ${item.number}</span><h2>${escape(u?.title||item.title)}</h2><p>${label}</p></a>`}).join('')}</div>
+${studyIndex(zoologySyllabusUnits.map(item=>{const u=have.get(item.number);const href=item.number==='02'?'/exams/upessc/zoology/cell-membrane/':u?unitUrl(u):upesscRoot+'unit-'+item.number+'/';const label=item.number==='02'?'Existing Cell Biology content · preserve current pages':u?u.sections.length+' sections · '+notesCount(u)+' notes':item.number==='03'?'Notes in preparation':'Unit outline pending';return `<a href="${href}" class="up-unit-card ${u?'up-unit-ready':'up-unit-planned'}">${scientificIcon(scientificSymbol(item.title))}<span class="up-mini">UNIT ${item.number}</span><h2>${escape(u?.title||item.title)}</h2><p>${label}</p></a>`}), 'Zoology units')}
 </div>`;
 }
 export function unorganisedUnitLanding(item){

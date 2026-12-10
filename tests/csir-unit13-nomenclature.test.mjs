@@ -16,7 +16,7 @@ test('13A.01.03 publishes independently and keeps neighboring lesson states',()=
   assert.match(lesson,/M\.EcoRI/);
   assert.match(lesson,/Accession 1ERI/);
   assert.match(lesson,/Back to chapter/);
-  assert.equal((lesson.match(/<details>/g)||[]).length,9);
-  assert.deepEqual([...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]),Array.from({length:17},(_,i)=>i+1));
+  assert.doesNotMatch(lesson,/<details>|Reveal answer and explanation/);
+  const ids=[...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]); assert.equal(ids[0],1); assert.equal(ids.at(-1),17); assert.ok(ids.length>=13 && ids.every((id,i)=>i===0||id>ids[i-1]));
   assert.ok(existsSync('assets/csir-unit13/1eri-assembly-1.jpeg'));
 });

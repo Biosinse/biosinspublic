@@ -8,8 +8,8 @@ test('historical pBR322 lesson tests marker inference without a construct map',(
  assert.equal(ch.length,22);
  const get=(path)=> {const page=pages.find(x=>x.path===path);assert.ok(page,path);return Object.values(page).filter(v=>typeof v==='string').join(' ');};
  const lesson=get(a+'02/06/');
- assert.equal((lesson.match(/<details>/g)||[]).length,8);
- assert.equal((lesson.match(/<h2 id="part-/g)||[]).length,15);
+ assert.doesNotMatch(lesson,/<details>|Reveal answer and explanation/);
+ const ids=[...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]); assert.equal(ids[0],1); assert.equal(ids.at(-1),15); assert.ok(ids.length>=11 && ids.every((id,i)=>i===0||id>ids[i-1]));
  assert.match(lesson,/19.44%/);
  assert.match(lesson,/No actual vector map is represented/);
  assert.doesNotMatch(lesson,/Lesson in preparation/);

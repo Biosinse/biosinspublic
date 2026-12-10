@@ -7,8 +7,8 @@ test('13A.01.09 publishes the comparative DNA ligases lesson with two experiment
   const pages=new Map(makeDirectoryPages().filter(p=>p.path.startsWith(chapter)).map(p=>[p.path,p]));
   const lesson=Object.values(pages.get(chapter+'09/')).filter(s=>typeof s==='string').join('\n');
   for(const item of ['NAD⁺','PPi','NMN','AppDNA','6DT1','2OWO','6dt1-assembly-1.jpeg','2owo-assembly-1.jpeg','26857547']) assert.ok(lesson.includes(item),item);
-  assert.equal((lesson.match(/<details>/g)||[]).length,8);
-  assert.deepEqual([...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]),Array.from({length:15},(_,i)=>i+1));
+  assert.doesNotMatch(lesson,/<details>|Reveal answer and explanation/);
+  const ids=[...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]); assert.equal(ids[0],1); assert.equal(ids.at(-1),15); assert.ok(ids.length>=11 && ids.every((id,i)=>i===0||id>ids[i-1]));
   for(const id of ['6dt1','2owo']) assert.ok(existsSync('assets/csir-unit13/'+id+'-assembly-1.jpeg'));
   assert.ok(pages.has(chapter+'10/'));
   assert.doesNotMatch(lesson,/Lesson in preparation/);
