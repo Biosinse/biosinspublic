@@ -51,3 +51,8 @@ html[data-reading-focus=true] main :is(.reading-outline,.bio-reader-contents) { 
 html[data-reading-focus=true] main .reading-outline-layout { display: block; max-width: min(100%, 78ch); }
 html[data-reading-size=large] main :is(.u09-textbook,.u13-lesson,.dw-prose) :is(p,li):not(nav *) { font-size: 1.15rem; line-height: 1.8; }
 html[data-reading-size=larger] main :is(.u09-textbook,.u13-lesson,.dw-prose) :is(p,li):not(nav *) { font-size: 1.35rem; line-height: 1.8; }
+
+.related-study { margin-block: 2rem 3rem; }
+.related-study ul { display: flex; flex-wrap: wrap; gap: .65rem 1.35rem; list-style: none; border-block-start: 1px solid var(--line); padding: 1rem 0 0; }
+.related-study a { color: var(--ink); text-underline-offset: .2em; }
+@media print { .related-study { display: none; } }
