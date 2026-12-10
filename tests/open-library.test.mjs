@@ -9,3 +9,12 @@ test('editorial record preserves real release destinations without homepage feed
 test('library supports common exam abbreviations and Kannada script aliases',()=>{const rows=[{title:'Previous-year papers',detail:'CSIR archive'},{title:'ವರ್ಣಮಾಲೆ',detail:'ಕನ್ನಡ'}];assert.equal(searchRows(rows,'pyq').length,1);assert.equal(searchRows(rows,'Kannada alphabet').length,1);});
 
 test('search suggestions deduplicate URLs and respect a short limit',()=>{const rows=[{url:'/exams/a/',title:'Cell membrane'},{url:'/exams/a/',title:'Cell membrane'},{url:'/exams/b/',title:'Cell biology'}];assert.equal(suggestPages(rows,'c').length,0);assert.equal(suggestPages(rows,'cell').length,2);assert.equal(suggestPages(rows,'cell',1).length,1);});
+
+test('a complete chapter beats an outline and repeated year variants for the exact topic',()=>{
+ const pages=makePages(),{index}=buildLibraryData(pages,[],{leaves:[]},[],[]);
+ const human=searchRows(index,'Human evolution');
+ assert.equal(human[0].url,'/exams/csir-net/life-sciences/unit-09/study/a8/');
+ assert.ok(human.some(r=>r.url==='/exams/cuet/ug-anthropology/unit-01/'));
+ assert.equal(searchRows(index,'SSC CGL')[0].url,'/exams/general/central/ssc/cgl/');
+ assert.equal(searchRows(index,'GATE XL Biochemistry')[0].url,'/exams/gate-xl/biochemistry/');
+});
