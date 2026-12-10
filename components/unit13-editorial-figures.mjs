@@ -110,11 +110,14 @@ export const recognitionFigures={
  label(116,179,'3 specified',18)+label(321,179,'6 unspecified',18)+label(565,179,'4 specified',18)+
  label(360,226,'13 positions; 7 specified bases',23,'#176d57'),
  'The motif AAC(N₆)GTGC spans 13 bases, but only seven are specified in the sequence notation. The spacer does not specify a cleavage position.'),
- windows:fig('motif-windows','Counting motif windows in linear and circular DNA',328,
+ windows:fig('motif-windows','Counting motif windows in linear and circular DNA',425,
  label(360,34,'Recognition-site counting depends on topology',25)+
  label(40,78,'Linear: L − k + 1 starts',22,'#163849','start')+
  Array.from({length:10},(_,i)=>rect(47+i*62,95,58,33,'#fff','#95b2c0',4)+label(76+i*62,118,String(i+1),17)).join('')+
  rect(47,136,182,14,'#cce9df','#29876e',4)+rect(109,158,182,14,'#e1ebf0','#95b2c0',4)+rect(481,180,182,14,'#cce9df','#29876e',4)+label(360,219,'L = 10, k = 3: 8 possible starts',20)+
- label(40,263,'Circular: L starts',22,'#163849','start')+label(360,295,'Windows can cross the chosen coordinate origin.',19),
+ label(40,264,'Circular: L starts',22,'#163849','start')+
+ circle(184,338,62,'#fff','#95b2c0')+
+ Array.from({length:10},(_,i)=>{const a=(i*36-90)*Math.PI/180,x=184+62*Math.cos(a),y=338+62*Math.sin(a);return circle(x,y,13,[0,8,9].includes(i)?'#cce9df':'#fff',[0,8,9].includes(i)?'#29876e':'#95b2c0')+label(x,y+5,String(i+1),13);}).join('')+
+ label(184,344,'L = 10',18)+label(433,310,'Example: positions 9, 10, 1',20)+label(433,343,'Window crosses the origin',19)+label(433,379,'10 possible starting positions',19,'#176d57'),
  'Windows are possible starting positions, not observed matches. For a circular sequence of length L and motif length k ≤ L, each base may start a window.')
 };
