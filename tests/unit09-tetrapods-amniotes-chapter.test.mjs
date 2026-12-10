@@ -40,3 +40,12 @@ test('the Unit 09 Study index links all 26 chapter routes, with no terminal plac
  assert.ok(chapter.content.includes('All Unit 09 chapters'));
  assert.doesNotMatch(chapter.content,/href="[^"]+\/study\/g5\//);
 });
+
+test('Sections 26.1 and 26.2 distinguish crown and stem tetrapods and amphibian development',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="tetrapods-amniotes-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(1),/<th scope="row">Crown Tetrapoda<\/th>/);
+ assert.match(part(1),/<strong>Mosaic evolution<\/strong>/);
+ assert.match(part(2),/data-tetrapods-amniotes-figure="1"[\s\S]+<strong>Paedomorphosis<\/strong>/);
+ for(const url of ['https://pmc.ncbi.nlm.nih.gov/articles/PMC6485594/','https://pmc.ncbi.nlm.nih.gov/articles/PMC7823230/'])assert.ok(html.includes(url));
+});
