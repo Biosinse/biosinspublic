@@ -90,11 +90,13 @@ with sync_playwright() as p:
                     assert all(x[1]>=700 for x in weights),(item,mode,width,[x for x in weights if x[1]<700])
                     terms=[x[0] for x in weights]
                     wanted=(
-                        ['spontaneous generation','liquid–liquid phase separation','activated pyrimidine ribonucleotides','mutually dependent RNA enzymes']
+                        ['spontaneous generation','liquid–liquid phase separation','activated nucleotide','mutually dependent RNA enzymes']
                         if item['name']=='Origin of Life' else
                         ['last eukaryotic common ancestor (LECA)','manganese-calcium oxygen-evolving complex','endosymbiotic gene transfer','single-cell bottleneck']
                     )
                     assert all(any(t.casefold() in actual.casefold() for actual in terms) for t in wanted),(item,wanted,terms)
+                    if item['name']=='Origin of Life':
+                        assert 'activated pyrimidine ribonucleotides' in page.locator('#main .u09a1-reader').inner_text().casefold()
                     avoid=(['amino acid','peptide bond','Heredity'] if item['name']=='Origin of Life' else ['Nucleus:','Cytoskeleton:','Mitochondria:','ATP synthase','Photosynthesis','Plastids','Multicellularity'])
                     assert not any(t in terms for t in avoid),(item,'Unnecessary emphasis',set(avoid).intersection(terms))
                     assert any(x[2]<x[1] for x in weights),(item,'No visible weight distinction')
