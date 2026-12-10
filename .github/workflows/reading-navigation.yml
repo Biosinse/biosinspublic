@@ -5,6 +5,8 @@ on:
     paths:
       - 'components/ui.mjs'
       - 'css/reading-navigation.css'
+      - 'css/reading-outline.css'
+      - 'js/reading-outline.js'
       - 'js/reading-navigation.js'
       - 'js/study-workspace.js'
       - 'tests/reading-navigation-browser.py'
