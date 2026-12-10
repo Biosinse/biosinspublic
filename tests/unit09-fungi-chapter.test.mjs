@@ -43,3 +43,13 @@ test('Fungal form and nuclear organization render textbook comparisons and repro
  assert.match(part(2),/n \+ n/);
  assert.match(part(2),/one diploid nucleus contains 16 chromosomes/);
 });
+
+test('Fungal diversity 16.3 to 16.6 uses comparisons, developmental sequences and evidence',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="fungi-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [3,4,5,6]){assert.match(part(n),/<table>/);assert.match(part(n),/<ol class="u09a1-teaching-list">/);assert.match(part(n),/<strong>[^<]+<\/strong>/);}
+ assert.match(part(4),/data-fungi-figure="2"[\s\S]+data-fungi-figure="3"/);
+ assert.match(part(5),/data-fungi-figure="4"[\s\S]+data-fungi-figure="5"/);
+ assert.match(part(5),/eight haploid nuclei/);
+ assert.match(part(6),/<caption>Major fungal lineages/);
+ for(const url of ['https://doi.org/10.3852/16-042','https://pubmed.ncbi.nlm.nih.gov/21836016/','https://pmc.ncbi.nlm.nih.gov/articles/PMC8347878/'])assert.ok(page.includes(url));
+});

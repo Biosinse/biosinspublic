@@ -13,8 +13,9 @@ test('Fungal roles reader covers six mapped sections with four accessible figure
 });
 test('Native fungi table compares characteristic structural traits',()=>{
  assert.match(page,/<caption>Comparing four ecological relationships involving fungi<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,4);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+ const table=page.match(/<caption>Comparing four ecological relationships[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,4);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,2);
 });
 test('The original diagram has descriptions and a faint background watermark layer',()=>{
  const assets=unit09FungalRolesAssets();assert.equal(assets.length,1);
@@ -31,4 +32,14 @@ test('Study E2 is indexable and links reciprocally with Chapter 16',()=>{
  assert.equal(p.filter(x=>x.path===hub+'e2/').length,1);
  assert.ok(h.content.includes(hub+'e2/'));assert.ok(prior.content.includes(hub+'e2/'));assert.ok(cur.content.includes(hub+'e1/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Wood decay uses native comparison tables, ordered carbon fate and unchanged photos',()=>{
+ const part=page.match(/<section[^>]+id="fungal-roles-1"[\s\S]+?<\/section>/)[0];
+ assert.equal([...part.matchAll(/<table>/g)].length,2);
+ assert.match(part,/<th scope="row">Lignin<\/th>/);
+ assert.match(part,/data-fungal-roles-figure="1"[\s\S]+data-fungal-roles-figure="2"[\s\S]+<ol class="u09a1-teaching-list">/);
+ assert.match(part,/<strong>Decomposition<\/strong>/);
+ assert.match(part,/18 units are respired/);
+ assert.match(part,/https:\/\/pmc.ncbi.nlm.nih.gov\/articles\/PMC4103376\//);
 });
