@@ -13,8 +13,9 @@ test('Gymnosperm reader covers six mapped sections with four accessible figures'
 });
 test('Native gymnosperm table compares living lineages',()=>{
  assert.match(page,/<caption>Four living gymnosperm lineages<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,4);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+ const table=page.match(/<caption>Four living gymnosperm lineages[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,4);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,2);
 });
 test('The original diagram has descriptions and a faint background watermark layer',()=>{
  const assets=unit09GymnospermsAssets();assert.equal(assets.length,1);
@@ -31,4 +32,14 @@ test('Study F3 is indexable and links reciprocally with Chapter 19',()=>{
  assert.equal(p.filter(x=>x.path===hub+'f3/').length,1);
  assert.ok(h.content.includes(hub+'f3/'));assert.ok(prior.content.includes(hub+'f3/'));assert.ok(cur.content.includes(hub+'f2/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Gymnosperm sections 20.1 to 20.3 preserve visual sequence and teach seed habit and tissue ploidy',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="gymnosperms-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2,3]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(1),/<th scope="row">Integuments<\/th>/);
+ assert.match(part(2),/data-gymnosperms-figure="1"[\s\S]+<caption>Four living gymnosperm lineages/);
+ assert.match(part(3),/data-gymnosperms-figure="2"[\s\S]+<th scope="row">Nutritive tissue<\/th><td>Female gametophyte<\/td><td>n<\/td>/);
+ assert.match(part(3),/data-gymnosperms-figure="3"[\s\S]+2n = 24/);
+ assert.ok(part(2).includes('https://doi.org/10.1038/s41477-022-01129-7'));
 });

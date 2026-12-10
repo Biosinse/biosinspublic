@@ -43,3 +43,14 @@ test('Fern sections 19.1 to 19.4 have textbook comparisons, mechanisms and origi
  assert.match(part(4),/<strong>prothallus<\/strong>[\s\S]+data-ferns-figure="4"[\s\S]+48 chromosomes/);
  assert.ok(part(3).includes('https://pubmed.ncbi.nlm.nih.gov/22422975/'));
 });
+
+test('Fern sections 19.5 and 19.6 distinguish spore types and phylogenetic lineages',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="ferns-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(part(5),/<caption>One spore type or two:/);
+ assert.match(part(5),/<strong>heterospory<\/strong>/);
+ assert.match(part(5),/<ol class="u09a1-teaching-list">/);
+ assert.match(part(6),/<th scope="row">Lycophytes<\/th>/);
+ assert.match(part(6),/<ol type="a"/);
+ assert.match(part(6),/<strong>paraphyletic<\/strong>/);
+ for(const [n,url] of [[5,'https://doi.org/10.1111/j.1095-8339.2008.00806.x'],[6,'https://doi.org/10.1111/jse.12229']])assert.ok(part(n).includes(url));
+});
