@@ -13,8 +13,9 @@ test('Bryophyte reader covers six mapped sections with four accessible figures',
 });
 test('Native bryophyte table compares lineage-specific features',()=>{
  assert.match(page,/<caption>Comparing mosses, liverworts and hornworts<\/caption>/);
- assert.equal([...page.matchAll(/<th scope="row">/g)].length,3);
- assert.equal([...page.matchAll(/<th scope="col">/g)].length,2);
+ const table=page.match(/<caption>Comparing mosses[\s\S]*?<\/table>/)[0];
+ assert.equal([...table.matchAll(/<th scope="row">/g)].length,3);
+ assert.equal([...table.matchAll(/<th scope="col">/g)].length,2);
 });
 test('The original diagram has descriptions and a faint background watermark layer',()=>{
  const assets=unit09BryophytesAssets();assert.equal(assets.length,1);
@@ -31,4 +32,16 @@ test('Study F1 is indexable and links reciprocally with Chapter 17',()=>{
  assert.equal(p.filter(x=>x.path===hub+'f1/').length,1);
  assert.ok(h.content.includes(hub+'f1/'));assert.ok(prior.content.includes(hub+'f1/'));assert.ok(cur.content.includes(hub+'e2/'));
  assert.equal(cur.indexable,true);assert.notEqual(cur.libraryHidden,true);
+});
+
+test('Bryophyte sections 18.1 to 18.5 use structured comparisons, developmental steps and preserved artwork',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="bryophytes-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [1,2,3,4,5]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol class="u09a1-teaching-list">/);}
+ assert.match(part(1),/<strong>embryophytes<\/strong>/);
+ assert.match(part(2),/data-bryophytes-figure="1"[\s\S]+n = 8/);
+ assert.match(part(3),/<strong>protonema<\/strong>[\s\S]+data-bryophytes-figure="2"/);
+ assert.match(part(4),/data-bryophytes-figure="3"[\s\S]+<strong>basal meristem<\/strong>[\s\S]+data-bryophytes-figure="4"/);
+ assert.match(part(5),/<strong>poikilohydric<\/strong>/);
+ assert.match(part(5),/35 units per year/);
+ for(const url of ['https://doi.org/10.1038/s41559-022-01885-x','https://doi.org/10.1038/s41477-020-0618-2'])assert.ok(page.includes(url));
 });

@@ -14,7 +14,7 @@ const photos={
  'photo-liverwort':['liverwort-cups','Flattened green Marchantia thalli bear numerous round cup-like structures.','Gemma cups on the flat gametophyte of *Marchantia polymorpha*. The cup holds vegetative propagules; the cup is not itself a gemma. [Rosser1954, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marchantia_polymorpha_thallus_and_gemmae_cups%2C_Stewarton%2C_Ayrshire.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Display copies resized under the same licence; the enlargement is unchanged.'],
  'photo-hornwort':['hornwort-section','A stained section shows narrow columns of tissue in an Anthoceros sporophyte.','A section of an *Anthoceros* sporophyte, with the original scale of 0.1 mm. The image does not show the overall shape of the horn or locate the basal growth region. [Jon Houseman, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anthoceros_sporophyte.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Display copies resized under the same licence; the enlargement is unchanged.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -58,6 +58,16 @@ export function unit09BryophytesChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed bryophyte table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed bryophyte list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};
