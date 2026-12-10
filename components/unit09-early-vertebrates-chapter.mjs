@@ -16,7 +16,7 @@ const photos={
  'photo-lancelet':['lancelet-head','A lancelet head photomicrograph with lettered structures, including the oral cirri and the front of the notochord.','In this existing photo extract, A marks the buccal cirri, E the notochord extending in front of the nerve cord, F the nerve cord, and I a pharyngeal bar. [Jon Houseman; extract by Chiswick Chap, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Front_end_of_a_lancelet_showing_buccal_cirri_and_gills.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Display copies are resized; the enlargement preserves the published extract.'],
  'photo-tiktaalik':['tiktaalik-display','Tiktaalik museum display viewed from above, with a broad flattened skull visible at the left.','The Field Museum display shows the broad skull. The fin joints discussed in the text are documented in the cited anatomical study; not all of them are visible in this view. [Matt Mechtley, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiktaalik_Field_Museum.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Display copies are resized under the same licence; the enlargement is unchanged.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -60,6 +60,16 @@ export function unit09EarlyVertebratesChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed early vertebrate table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed early vertebrate list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};
