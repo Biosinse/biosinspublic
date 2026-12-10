@@ -11,7 +11,7 @@ test('flowering plants reader presents six sequential sections',()=>{
  assert.deepEqual([...html.matchAll(/id="flowering-plants-(\d+)"/g)].map(m=>+m[1]),[1,2,3,4,5,6]);
  assert.match(html,/zygote/);
  assert.match(html,/primary endosperm nucleus/);
- assert.match(html,/parthenocarpy/);
+ assert.match(html,/\bparthenocarpy\b/i);
  assert.match(html,/apomixis/);
  assert.match(html,/Amborella/);
 });
