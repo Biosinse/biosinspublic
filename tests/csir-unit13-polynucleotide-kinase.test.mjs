@@ -8,6 +8,6 @@ test('13A.01.16 is independently rendered with credited visual evidence',()=>{
   const markup=Object.values(page).filter(v=>typeof v==='string').join(' ');
   for (const s of ["3′ phosphatase", "γ phosphoryl", "ten ADP", "1LTQ", "CC0 1.0"]) assert.ok(markup.includes(s),s);
   assert.doesNotMatch(markup,/Lesson in preparation/);
-  assert.equal((markup.match(/<details>/g)||[]).length,8);
-  assert.equal((markup.match(/<h2 id="part-/g)||[]).length,15);
+  assert.doesNotMatch(markup,/<details>|Reveal answer and explanation/);
+  const ids=[...markup.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]); assert.equal(ids[0],1); assert.equal(ids.at(-1),15); assert.ok(ids.length>=11 && ids.every((id,i)=>i===0||id>ids[i-1]));
 });

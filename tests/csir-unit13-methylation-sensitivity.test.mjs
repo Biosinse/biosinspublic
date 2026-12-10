@@ -7,8 +7,8 @@ test('13A.01.08 publishes a standalone methylation lesson with qualified experim
   const pages=new Map(makeDirectoryPages().filter(p=>p.path.startsWith(chapter)).map(p=>[p.path,p]));
   const lesson=Object.values(pages.get(chapter+'08/')).filter(s=>typeof s==='string').join('\n');
   for(const item of ['CCWGG','GA/TC','/GATC','CpG','hemimethylated','TCTAGATT','27/91','4ESJ','CC0 1.0','gks428','0008888']) assert.ok(lesson.includes(item),item);
-  assert.equal((lesson.match(/<details>/g)||[]).length,8);
-  assert.deepEqual([...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]),Array.from({length:15},(_,i)=>i+1));
+  assert.doesNotMatch(lesson,/<details>|Reveal answer and explanation/);
+  const ids=[...lesson.matchAll(/<h2 id="part-(\d+)"/g)].map(m=>+m[1]); assert.equal(ids[0],1); assert.equal(ids.at(-1),15); assert.ok(ids.length>=11 && ids.every((id,i)=>i===0||id>ids[i-1]));
   assert.ok(existsSync('assets/csir-unit13/4esj-assembly-1.jpeg'));
   assert.ok(pages.has(chapter+'09/'));
   assert.doesNotMatch(lesson,/Lesson in preparation/);

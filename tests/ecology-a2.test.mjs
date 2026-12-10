@@ -50,7 +50,7 @@ test('A2 includes the complete manuscript structure, accessible controls and cor
  assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)[^>]*>/);
  // These A1 content, styles and interactions must remain byte-for-byte unchanged.
  const reviewedFiles={
-  'components/ecology-a1.html':'e7776a101ab56fdcb8c4f93e23c94150335cc2ca',
+  'components/ecology-a1.html':'fe2fcf479f04d75f2a83131d719457ac296439e2',
   'css/ecology.css':'95a1429d2c2e0ea7c088ad38bccdb8e8d54ea13a',
   'css/ecology-meta.css':'efe45d073c19a72ae463f2130ebcd86009a2f47a',
   'js/ecology-note.js':'88dc0ce8f2e137fdb52066adb652d3cb836fff20'

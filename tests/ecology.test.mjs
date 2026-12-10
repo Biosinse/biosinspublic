@@ -34,7 +34,7 @@ test('A1 retains complete theory and local figures without unsafe Meta runtime o
  assert.equal((html.match(/<footer class="site-footer"/g)||[]).length,1);
  assert.equal((html.match(/<main\b/g)||[]).length,1);
  assert.equal((html.match(/data-a1-figure=/g)||[]).length,6);
- assert.equal((html.match(/data-a1-answer=/g)||[]).length,3);
+ assert.doesNotMatch(html,/data-a1-answer=|class="a1-question-lab"/);
  assert.match(html,new RegExp('href="'+ecologyA2.url+'"'));
  assert.doesNotMatch(html,/single genetic unit|3-SECOND IDENTIFICATION|Most studies are snapshots|React Artifact|fonts\.googleapis|data:image\/| style=| onclick=/i);
  assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)[^>]*>/);
