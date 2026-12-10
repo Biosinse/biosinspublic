@@ -14,6 +14,7 @@ if(isLesson){
  const previous=state.recent.find(x=>x.path===path);
  const bar=node('section');bar.className='workspace-reader';bar.setAttribute('aria-label','Study tools');
  const progress=node('progress');progress.max=100;progress.value=0;progress.setAttribute('aria-label','Reading progress');
+ Object.assign(progress.style,{position:'fixed',top:'0',left:'0',width:'100%',height:'4px',margin:'0',zIndex:'1000',borderRadius:'0',pointerEvents:'none'});
  const actions=node('div');actions.className='workspace-actions';
  const bookmark=node('button'),difficult=node('button'),top=node('button','Back to top'),print=node('button','Print lesson'),settings=node('button','Reading settings');
  for(const b of [bookmark,difficult,top,print,settings])b.type='button';
@@ -27,7 +28,7 @@ if(isLesson){
  const heading=main.querySelector('.page-intro,.note-header');if(heading)heading.after(bar);else main.prepend(bar);
  reflect();if(!previous)updateList('recent');let timer;
  function track(){progress.value=Math.min(100,Math.round(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));clearTimeout(timer);timer=setTimeout(()=>updateList('recent'),300);}
- addEventListener('scroll',track,{passive:true});addEventListener('pagehide',()=>updateList('recent'));progress.value=0;
+ addEventListener('scroll',track,{passive:true});addEventListener('pagehide',()=>updateList('recent'));addEventListener('resize',()=>{progress.value=Math.min(100,Math.round(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));});progress.value=Math.min(100,Math.round(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));
 }
 if(/^\/exams\//.test(path)&&main?.querySelector('.directory-actions,.gate-xl[data-gate-xl="subject"]')&&!main.querySelector('.preparation-banner')){const b=node('button');b.type='button';b.className='workspace-favourite';function reflect(){const on=state.favourites.some(r=>r.path===path);b.textContent=on?'★ Favourite exam':'☆ Add to favourite exams';b.setAttribute('aria-pressed',String(on));}b.onclick=()=>{if(state.favourites.some(r=>r.path===path)){state.favourites=state.favourites.filter(r=>r.path!==path);save();}else updateList('favourites');reflect();};reflect();main.querySelector('.page-intro')?.after(b);}
 function savedDrafts(){const rows=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k?.endsWith(':draft')&&!k?.includes(':draft:'))continue;let url=k.match(/(\/exams\/[a-z0-9/_-]+\/)(?::|$)/i)?.[1];if(!valid(url))continue;const data=JSON.parse(localStorage.getItem(k)||'null');if(!Array.isArray(data?.ids)||!data.ids.length)continue;rows.push({path:url,title:'Resume practice · '+data.ids.length+' questions'});}}catch{}return rows.filter((r,i)=>rows.findIndex(x=>x.path===r.path)===i);}
@@ -49,4 +50,14 @@ if(main){
  const button=node('button','View full-screen diagram');button.type='button';button.className='diagram-zoom-button';
  button.onclick=()=>{const dialog=node('dialog');dialog.className='diagram-dialog';dialog.setAttribute('aria-label','Scientific diagram viewer');const close=node('button','Close diagram'),zoom=node('button','Zoom in');close.type=zoom.type='button';const full=node('img');full.src=img.currentSrc||img.src;full.alt=img.alt||'Study illustration';close.onclick=()=>dialog.close();zoom.onclick=()=>{const on=dialog.dataset.zoom!=='true';dialog.dataset.zoom=String(on);zoom.textContent=on?'Zoom out':'Zoom in';};dialog.append(close,zoom,full);document.body.append(dialog);dialog.addEventListener('close',()=>{dialog.remove();button.focus();},{once:true});dialog.showModal();close.focus();};figure.after(button);
  }
+}
+
+/* Shared long-page navigation, independent of lesson classification. */
+if(main){
+ const jump=node('button','↑');jump.type='button';jump.className='site-back-to-top';jump.setAttribute('aria-label','Back to top');jump.title='Back to top';
+ Object.assign(jump.style,{position:'fixed',right:'max(16px, env(safe-area-inset-right))',bottom:'calc(88px + env(safe-area-inset-bottom, 0px))',zIndex:'90',width:'44px',height:'44px',borderRadius:'50%',border:'1px solid currentColor',background:'Canvas',color:'CanvasText',fontSize:'24px',cursor:'pointer',boxShadow:'0 2px 8px #0002'});
+ jump.hidden=true;document.body.append(jump);
+ const refresh=()=>{jump.hidden=scrollY<Math.max(400,innerHeight*.65)||document.documentElement.scrollHeight-innerHeight<400;};
+ jump.addEventListener('click',()=>{window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.dataset.readingMotion==='true'?'instant':'smooth'});});
+ addEventListener('scroll',refresh,{passive:true});addEventListener('resize',refresh);refresh();
 }
