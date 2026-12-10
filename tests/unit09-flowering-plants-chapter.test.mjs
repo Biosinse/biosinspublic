@@ -43,3 +43,15 @@ test('flowering plants route and chapter navigation are reciprocal',()=>{
  assert.ok(prior.content.includes(route));
  assert.ok(chapter.content.includes(hub+'f3/'));
 });
+
+test('Flowering plant sections 21.1 and 21.2 use comparisons, ordered classifications and original figures',()=>{
+ const html=unit09FloweringPlantsChapter(hub);
+ const part=n=>html.match(new RegExp('<section[^>]+id="flowering-plants-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.equal([...part(1).matchAll(/<table>/g)].length,2);
+ assert.match(part(1),/<ol type="a"/);
+ assert.match(part(1),/<em>Amborella trichopoda<\/em>/);
+ assert.equal([...part(2).matchAll(/<table>/g)].length,3);
+ assert.match(part(2),/<strong>perianth<\/strong>[\s\S]+data-flowering-plants-figure="1"[\s\S]+<strong>Monoecy<\/strong>/);
+ assert.match(part(2),/<ol class="u09a1-teaching-list">/);
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/24357323/','https://doi.org/10.1111/boj.12385'])assert.ok(part(1).includes(url));
+});
