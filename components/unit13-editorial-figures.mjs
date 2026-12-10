@@ -9,6 +9,7 @@ const cut=(x,y)=>line(x-7,y-10,x+7,y+34,'#b34438',5);
 const arrow=(x1,y,x2,color='#536d7b')=>line(x1,y,x2,y,color,3)+'<path d="M'+(x2-10)+' '+(y-7)+'L'+x2+' '+y+'L'+(x2-10)+' '+(y+7)+'" fill="none" stroke="'+color+'" stroke-width="3"/>';
 const mark=(x,y)=>circle(x,y,9,'#21866b','#176d57');
 const panel=(x,y,w,h,title,lines)=>rect(x,y,w,h,'#fff')+label(x+w/2,y+32,title,23)+lines.map((v,i)=>label(x+w/2,y+64+i*27,v,18)).join('');
+const cleavageRow=(y,name,top,bottom,a,b,result)=>label(42,y+12,name,22,'#163849','start')+label(202,y,'5′',21)+label(202,y+33,'3′',21)+label(550,y,'3′',21)+label(550,y+33,'5′',21)+Array.from(top,(base,i)=>label(250+i*50,y,27)+label(250+i*50,y+33,bottom[i],27)).join('')+line(225+a*50,y-23,225+a*50,y+6,'#b34438',4)+line(225+b*50,y+12,225+b*50,y+39,'#b34438',4)+label(360,y+62,result,18,'#176d57');
 const fig=(id,title,h,body,caption)=>'<figure class="u13-diagram" data-u13-rebuild-figure="'+id+'"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 '+h+'" role="img" aria-label="'+esc(title)+'"><rect width="720" height="'+h+'" rx="16" fill="#f2f7f8"/>'+body+label(698,h-12,'BioSins.com',13,'#708893','end')+'</svg><figcaption>'+esc(caption)+' — Original BioSins schematic.</figcaption></figure>';
 export const rmFigures={
  baseFlip:fig('rm-base-flip','Conceptual methyltransferase base flipping',340,
@@ -17,7 +18,7 @@ export const rmFigures={
  label(180,186,'Target base in DNA',20)+arrow(310,126,395)+
  dna(415,115,250)+rect(485,53,120,100,'#d2e9e1','#369178',24)+label(545,81,'MTase',18)+line(545,115,545,97,'#c67d29',3)+circle(545,99,12,'#f4b563','#bc7929')+label(575,103,'CH₃',17,'#a36018')+
  label(540,186,'Target rotated into pocket',20)+
- rect(80,226,560,65,'#fff')+label(360,266,'SAM → methylated base + SAH (net transfer)',22),
+ rect(80,226,560,65,'#fff')+label(360,266,'DNA base + SAM → methylated base + SAH',22),
  'Conceptual methyltransferase base-flipping model; the target nucleotide remains part of the DNA chain. SAM donates a methyl group to the base.'),
  hostHistory:fig('rm-host-history','Host-controlled phage infectivity',382,
  label(360,33,'Host-controlled modification',26)+
@@ -54,10 +55,10 @@ export const classFigures={
  'Conceptual Type I restriction model. DNA movement and cleavage are represented schematically; this is not a structural or kinetic measurement.'),
  typeII:fig('re-type-ii-ends','Three representative Type II cleavage geometries',364,
  label(360,32,'Strand-specific cleavage in Type II enzymes',25)+
- label(40,81,'EcoRI',22,'#163849','start')+label(360,75,'5′  G | A A T T C  3′',27)+label(360,105,'3′  C T T A A | G  5′',27)+label(360,132,'4-base 5′ overhang',18,'#176d57')+
- label(40,182,'EcoRV',22,'#163849','start')+label(360,176,'5′  G A T | A T C  3′',27)+label(360,206,'3′  C T A | T A G  5′',27)+label(360,233,'Blunt ends',18,'#176d57')+
- label(40,283,'PstI',22,'#163849','start')+label(360,277,'5′  C T G C A | G  3′',27)+label(360,307,'3′  G | A C G T C  5′',27)+label(360,334,'4-base 3′ overhang',18,'#176d57'),
- 'Vertical bars indicate breaks in the displayed strands. The order of the aligned cuts, not the recognition sequence symmetry, determines the end geometry.'),
+ cleavageRow(76,'EcoRI','GAATTC','CTTAAG',1,5,'4-base 5′ overhang')+
+ cleavageRow(177,'EcoRV','GATATC','CTATAG',3,3,'Blunt ends')+
+ cleavageRow(278,'PstI','CTGCAG','GACGTC',5,1,'4-base 3′ overhang'),
+ 'Red marks indicate breaks in the displayed strands. The order of the aligned cuts, not the recognition sequence symmetry, determines the end geometry.'),
  typeIII:fig('re-type-iii','Type III recognition-site orientation',362,
  label(360,34,'Type III: orientation-dependent communication',25)+
  label(360,76,'Inverted sites (representative head-to-head arrangement)',19)+dna(65,104,590)+rect(130,89,102,55,'#cce9df','#29876e')+rect(488,89,102,55,'#cce9df','#29876e')+arrow(145,116,215,'#176d57')+line(575,116,505,116,'#176d57',3)+'<path d="M515 109L505 116L515 123" fill="none" stroke="#176d57" stroke-width="3"/>'+cut(460,104)+label(360,171,'ATP-dependent activation and site communication',19)+
