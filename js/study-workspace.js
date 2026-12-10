@@ -15,19 +15,19 @@ if(isLesson){
  const bar=node('section');bar.className='workspace-reader';bar.setAttribute('aria-label','Study tools');
  const progress=node('progress');progress.max=100;progress.value=0;progress.setAttribute('aria-label','Reading progress');
  const actions=node('div');actions.className='workspace-actions';
- const bookmark=node('button'),difficult=node('button'),top=node('button','Back to top'),print=node('button','Print lesson'),settings=node('button','Reading settings');
- for(const b of [bookmark,difficult,top,print,settings])b.type='button';
+ const bookmark=node('button'),difficult=node('button'),print=node('button','Print lesson'),settings=node('button','Reading settings');
+ for(const b of [bookmark,difficult,print,settings])b.type='button';
  function reflect(){for(const [key,b,label] of [['saved',bookmark,'Save lesson'],['difficult',difficult,'Mark difficult']]){const on=state[key].some(x=>x.path===path);b.textContent=on?(key==='saved'?'Saved ✓':'Difficult ✓'):label;b.setAttribute('aria-pressed',String(on));}}
  for(const [key,b] of [['saved',bookmark],['difficult',difficult]])b.addEventListener('click',()=>{if(state[key].some(x=>x.path===path)){state[key]=state[key].filter(x=>x.path!==path);save();}else if(!updateList(key))alert('This browser could not save your progress.');reflect();});
- top.onclick=()=>window.scrollTo({top:0,behavior:document.documentElement.dataset.readingMotion==='true'?'instant':'smooth'});print.onclick=()=>window.print();
+ print.onclick=()=>window.print();
  settings.onclick=()=>{const controls=document.querySelector('.reading-preferences');if(controls){controls.open=true;controls.scrollIntoView({block:'center'});controls.querySelector('summary')?.focus();}};
  const prefs=node('details');prefs.className='workspace-prefs';prefs.append(node('summary','Reading preferences'));const controls=document.querySelector('.reading-preferences .reading-controls');if(controls){const copy=controls.cloneNode(true);const originals=[...controls.querySelectorAll('input,select')];[...copy.querySelectorAll('input,select')].forEach((c,i)=>{c.value=originals[i].value;c.checked=originals[i].checked;});prefs.append(copy);}settings.onclick=()=>{prefs.open=!prefs.open;settings.setAttribute('aria-expanded',String(prefs.open));};const report=node('a','Report an error');report.href='https://github.com/Biosinse/biosinspublic/issues/new?title='+encodeURIComponent('Content correction: '+path);
- actions.append(bookmark,difficult,settings,top,print,report);bar.append(actions,prefs,progress);
+ actions.append(bookmark,difficult,settings,print,report);bar.append(actions,prefs,progress);
  if(previous?.scroll>200){const resume=node('button','Return to last reading position');resume.type='button';resume.onclick=()=>{window.scrollTo({top:previous.scroll,behavior:'instant'});resume.remove();};actions.append(resume);}
  const heading=main.querySelector('.page-intro,.note-header');if(heading)heading.after(bar);else main.prepend(bar);
  reflect();if(!previous)updateList('recent');let timer;
- function track(){progress.value=Math.min(100,Math.round(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));clearTimeout(timer);timer=setTimeout(()=>updateList('recent'),300);}
- addEventListener('scroll',track,{passive:true});addEventListener('pagehide',()=>updateList('recent'));progress.value=0;
+ function track(){clearTimeout(timer);timer=setTimeout(()=>updateList('recent'),300);}
+ addEventListener('scroll',track,{passive:true});addEventListener('pagehide',()=>updateList('recent'));
 }
 if(/^\/exams\//.test(path)&&main?.querySelector('.directory-actions,.gate-xl[data-gate-xl="subject"]')&&!main.querySelector('.preparation-banner')){const b=node('button');b.type='button';b.className='workspace-favourite';function reflect(){const on=state.favourites.some(r=>r.path===path);b.textContent=on?'★ Favourite exam':'☆ Add to favourite exams';b.setAttribute('aria-pressed',String(on));}b.onclick=()=>{if(state.favourites.some(r=>r.path===path)){state.favourites=state.favourites.filter(r=>r.path!==path);save();}else updateList('favourites');reflect();};reflect();main.querySelector('.page-intro')?.after(b);}
 function savedDrafts(){const rows=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k?.endsWith(':draft')&&!k?.includes(':draft:'))continue;let url=k.match(/(\/exams\/[a-z0-9/_-]+\/)(?::|$)/i)?.[1];if(!valid(url))continue;const data=JSON.parse(localStorage.getItem(k)||'null');if(!Array.isArray(data?.ids)||!data.ids.length)continue;rows.push({path:url,title:'Resume practice · '+data.ids.length+' questions'});}}catch{}return rows.filter((r,i)=>rows.findIndex(x=>x.path===r.path)===i);}
