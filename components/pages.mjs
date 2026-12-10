@@ -1,3 +1,4 @@
+import {addRelatedStudyLinks} from './related-study.mjs';
 import {biosinemaPages} from './biosinema.mjs';
 import {discoveryStory} from './explore-stories.mjs';
 import {explorePublication,exploreArchive,exploreContribution,exploreEditorialPolicy} from './explore-publication.mjs';
@@ -158,5 +159,5 @@ const unlisted=new Set(['/search/','/saved/','/404/',
 // Preserve old routes for bookmarks and future restoration, but do not advertise inactive examinations.
 const inactiveExams=new Set(examDirectory.filter(e=>!activeBiologyExamSlugs.has(e.slug)).map(e=>e.slug));
 const archived=path=>{const s=path.split('/');return s[1]==='exams'&&(inactiveExams.has(s[2])||s[2]==='assistant-professor'||s[2]==='ugc-net-paper-1'||(s[2]==='cuet'&&(s[3]==='pg'||s[3]?.startsWith('pg-')))||path.startsWith('/exams/category/applied/')||path.startsWith('/exams/general/central/government-organisations/'));};
-return pages.map(page=>({...page,indexable:archived(page.path)?false:page.indexable??!unlisted.has(page.path),...(archived(page.path)?{libraryHidden:true}:{} )}));
+return addRelatedStudyLinks(pages.map(page=>({...page,indexable:archived(page.path)?false:page.indexable??!unlisted.has(page.path),...(archived(page.path)?{libraryHidden:true}:{} )})));
 }
