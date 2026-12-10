@@ -40,3 +40,12 @@ test('Sections 25.1 to 25.3 distinguish development, echinoderm hydraulics and h
  assert.match(part(3),/data-early-vertebrates-figure="2"[\s\S]+<strong>stomochord<\/strong>/);
  for(const url of ['https://pubmed.ncbi.nlm.nih.gov/33741592/','https://pubmed.ncbi.nlm.nih.gov/41528874/'])assert.ok(html.includes(url));
 });
+
+test('Sections 25.4 to 25.6 preserve chordate figures and distinguish vertebrate relationships and fin evolution',()=>{
+ const part=n=>html.match(new RegExp('<section[^>]+id="early-vertebrates-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [4,5,6]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol(?: type="a")? class="u09a1-teaching-list">/);}
+ assert.match(part(4),/data-early-vertebrates-figure="3"[\s\S]+<strong>Olfactores<\/strong>[\s\S]+data-early-vertebrates-figure="4"/);
+ assert.match(part(5),/<strong>Cyclostomata<\/strong>[\s\S]+data-early-vertebrates-figure="5"[\s\S]+<caption>Comparing living chordate groups/);
+ assert.match(part(6),/data-early-vertebrates-figure="6"[\s\S]+<strong>fin-to-limb transition<\/strong>/);
+ for(const url of ['https://doi.org/10.1038/nature04336','https://pmc.ncbi.nlm.nih.gov/articles/PMC2984222/','https://doi.org/10.1038/nature04637','https://pubmed.ncbi.nlm.nih.gov/33461212/'])assert.ok(html.includes(url));
+});
