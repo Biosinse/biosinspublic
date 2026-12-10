@@ -43,3 +43,17 @@ test('Wood decay uses native comparison tables, ordered carbon fate and unchange
  assert.match(part,/18 units are respired/);
  assert.match(part,/https:\/\/pmc.ncbi.nlm.nih.gov\/articles\/PMC4103376\//);
 });
+
+test('Fungal roles 17.2 to 17.6 distinguish structures, pathways, disease and biological evidence',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="fungal-roles-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [2,3,4,5,6]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<(?:ol|ul)[^>]*class="u09a1-teaching-list">/);}
+ assert.match(part(2),/<strong>Hartig net<\/strong>[\s\S]+data-fungal-roles-figure="3"/);
+ assert.match(part(2),/<ol type="a"/);
+ assert.match(part(3),/two ethanol molecules and two carbon dioxide molecules/);
+ assert.match(part(3),/<strong>β-lactam antibiotic<\/strong>/);
+ assert.match(part(4),/<strong>Biotrophs<\/strong>[\s\S]+data-fungal-roles-figure="4"/);
+ assert.match(part(5),/<th scope="row">Cell-wall β-1,3-glucan synthesis<\/th>/);
+ assert.match(part(6),/<caption>Comparing four ecological relationships/);
+ assert.match(part(6),/<strong>Convergence<\/strong>/);
+ for(const url of ['https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf','https://www.who.int/publications/i/item/9789240060241'])assert.ok(page.includes(url));
+});
