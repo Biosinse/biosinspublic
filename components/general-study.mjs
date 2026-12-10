@@ -1,3 +1,4 @@
+import {studyIndex} from './study-index.mjs';
 import {escape as e,pageIntro,preparationBanner,icon} from './ui.mjs';
 import {contactEmail,emailLink} from './contact.mjs';
 import {generalStudyArtwork} from '../data/general-study-artwork.mjs';
@@ -80,7 +81,7 @@ export function makeGeneralStudyPages(){
  add(generalStudyRoot,'General Studies','Shared subject libraries for competitive exams. Choose a subject to study in depth.',[base[0],['General Studies']],illustratedStudyCards());
  for(const [id,title,desc,mark,sections] of generalStudySubjects){
   const root=generalStudyRoot+id+'/',crumbs=[...base,[title,root]];
-  const links=id==='languages'?illustratedStudyGrid(sections.map(([name,topics,href])=>illustratedStudyCard('general-kannada',name,topics.replaceAll(';',' ·'),href,'languages'))):grid(sections.map(([name,topics,href])=>card(name,topics.replaceAll(';',' ·'),href||root+slug(name)+'/',mark)));
+  const links=id==='languages'?illustratedStudyGrid(sections.map(([name,topics,href])=>illustratedStudyCard('general-kannada',name,topics.replaceAll(';',' ·'),href,'languages'))):studyIndex(sections.map(([name,topics,href])=>card(name,topics.replaceAll(';',' ·'),href||root+slug(name)+'/',mark)));
   const request=id==='languages'?'<section class="directory-notice"><h2>Want to study another language?</h2><p>Tell us which language and examination you are preparing for.</p><p><a class="button button-outline" href="'+emailLink('BioSins language request','Language: \nExam: \nTopics needed: \n')+'">Request a language</a></p><a href="mailto:'+contactEmail+'">'+contactEmail+'</a></section>':'';
   add(root,title,desc,[...base,[title]],links+request);
   for(const [name,topics,href] of sections){if(href)continue;add(root+slug(name)+'/',name,'Study roadmap',[...crumbs,[name]],'<h2>Topics</h2><ol>'+topics.split(';').map(t=>'<li>'+e(t.trim())+'</li>').join('')+'</ol>'+preparationBanner(root,'All '+title+' topics'));}

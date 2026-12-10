@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makePages} from '../components/pages.mjs';
+import {studyIndex} from '../components/study-index.mjs';
+import {notePage} from '../components/note.mjs';
+import {zoologyUpesscLanding} from '../components/upessc.mjs';
+const pages=makePages();
+test('Chapter and section indexes are native lists on exam, general studies, Kannada and academic routes',()=>{for(const route of ['/exams/csir-net/life-sciences/study/','/exams/csir-net/life-sciences/unit-09/study/','/exams/csir-net/life-sciences/unit-13/study/','/exams/general/study/general-awareness/','/subjects/general-kannada/','/academics/undergraduate/cell-biology/membranes/']){const p=pages.find(p=>p.path===route);assert.ok(p,route);assert.match(p.content,/<ol class="study-index"/,route);}assert.match(zoologyUpesscLanding(),/<ol class="study-index"/);assert.doesNotMatch(zoologyUpesscLanding(),/up-unit-grid/);});
+test('Assessment widgets stay outside the academic reference note',()=>{assert.doesNotMatch(notePage(),/id="recall"|class="recall-list"/);assert.match(notePage(),/id="evidence"/);assert.match(notePage(),/id="sources"/);});
+test('List links retain destinations and suppress card class',()=>{const h=studyIndex(['<a class="directory-card other" href="/study/"><svg></svg><h3>Chapter</h3></a>']);assert.match(h,/<a class="study-index-link" href="\/study\/"/);assert.doesNotMatch(h,/directory-card|<svg/);});

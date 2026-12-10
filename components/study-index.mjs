@@ -1,9 +1,9 @@
 // Shared chapter indexes use native lists rather than a card/list toggle.
 export function studyIndex(items,label='Study contents'){
- return '<ol class="study-index" aria-label="'+label+'">'+items.map(item=>'<li>'+item.replace('class="directory-card"','class="study-index-link"').replace(/<svg\b[\s\S]*?<\/svg>/g,'')+'</li>').join('')+'</ol>';
+ return '<ol class="study-index" aria-label="'+label+'">'+items.map(item=>'<li>'+item.replace(/class="(?:directory-card|up-unit-card|ecology-section-card|article-card)[^"]*"/,'class="study-index-link"').replace(/<svg\b[\s\S]*?<\/svg>/g,'')+'</li>').join('')+'</ol>';
 }
 const plain=html=>html.replace(/<[^>]+>/g,'').replace(/^\s*\d+(?:\.\d+)*[.\s]+/,'').trim();
-const assessment=heading=>/^(?:part\s*[bc]\b|examination practice\b|(?:original\s+)?(?:practice|review|self-assessment|test yourself|quiz|check your understanding)\b|(?:conceptual|analytical|multiple.choice)\s+(?:practice|questions|mcqs)\b|answer key\b|answers and explanations\b)/i.test(heading);
+const assessment=heading=>/^(?:part\s*[bc]\b|examination practice\b|(?:original\s+)?(?:practice(?: questions| exercises| quiz)?|self-assessment|test yourself|quiz|check your understanding)\b|(?:conceptual|analytical|multiple.choice)\s+(?:practice|questions|mcqs)\b|answer key\b|answers and explanations\b|(?:exam(?:ination)?|common examination) traps\b)/i.test(heading);
 // Existing question material remains in the source for separate question-bank review,
 // but is not delivered in the study reader.
 export function textbookOnly(html){
