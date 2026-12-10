@@ -37,3 +37,16 @@ jobs:
       - run: python tests/unit09-tetrapods-amniotes-browser.py
         env:
           BIOSINS_BROWSER_ENGINE: "${{ matrix.engine }}"
+
+  unit09-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run build
+        env:
+          BIOSINS_SITE_ORIGIN: https://www.biosins.com
+      - run: node --test tests/unit09*.test.mjs
