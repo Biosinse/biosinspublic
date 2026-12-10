@@ -41,3 +41,12 @@ test('Molds 15.1 to 15.3 use native textbook comparisons, stages and original fi
  assert.match(part(3),/<strong>chemotaxis<\/strong>/);
  for(const url of ['https://doi.org/10.1111/jeu.12691','https://doi.org/10.1038/253540a0'])assert.ok(page.includes(url));
 });
+
+test('Molds 15.4 to 15.6 distinguish reproductive stages, trophic roles and cellular organization',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="molds-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(part(4),/<strong>coenocytic<\/strong>[\s\S]+data-molds-figure="4"[\s\S]+<table>[\s\S]+<ol class="u09a1-teaching-list">/);
+ assert.match(part(4),/https:\/\/pmc.ncbi.nlm.nih.gov\/articles\/PMC3571302\//);
+ assert.match(part(5),/<table>[\s\S]+<ol class="u09a1-teaching-list">/);
+ assert.match(part(6),/<caption>Feeding structures[\s\S]+<table>[\s\S]+<ol type="a"/);
+ assert.match(part(6),/<strong>Multinucleate<\/strong>/);
+});
