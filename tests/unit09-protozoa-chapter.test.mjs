@@ -40,3 +40,12 @@ test('Protozoa 14.1 to 14.4 compare vacuoles, nuclei, pseudopodia and Rhizaria',
  assert.match(section(3),/<ol type="a"/);
  assert.match(section(4),/<th scope="row">Radiolarians<\/th>/);
 });
+
+test('Protozoa 14.5 and 14.6 compare trophic roles and sequence microbial carbon transfer',()=>{
+ const part=n=>page.match(new RegExp('<section[^>]+id="protozoa-'+n+'"[\\s\\S]+?</section>'))[0];
+ assert.match(part(5),/<strong>microbial loop<\/strong>/);
+ assert.match(part(5),/<ol class="u09a1-teaching-list">[\s\S]+data-protozoa-figure="4"/);
+ assert.match(part(5),/40 × 0.25 = 10 units/);
+ assert.match(part(6),/<table>[\s\S]+<ol class="u09a1-teaching-list">[\s\S]+<caption>Four ways protists/);
+ for(const url of ['https://doi.org/10.3354/meps010257','https://doi.org/10.1038/s41396-020-0698-z'])assert.ok(page.includes(url));
+});
