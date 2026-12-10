@@ -42,3 +42,12 @@ test('Animal body plans 23.1 through 23.5 use structured comparisons and origina
  assert.match(part(5),/data-early-animal-lineages-figure="4"[\s\S]+<caption>Recognizing four early animal lineages/);
  for(const url of ['https://pmc.ncbi.nlm.nih.gov/articles/PMC2562698/','https://pubmed.ncbi.nlm.nih.gov/26333190/','https://doi.org/10.3389/fevo.2022.1016357','https://pmc.ncbi.nlm.nih.gov/articles/PMC4605497/'])assert.ok(html.includes(url));
 });
+
+test('Section 23.6 compares animal-root hypotheses without treating living lineages as ancestors',()=>{
+ const part=html.match(/<section[^>]+id="early-animal-lineages-6"[\s\S]+?<\/section>/)[0];
+ assert.match(part,/<th scope="row">Porifera-sister<\/th>/);
+ assert.match(part,/<th scope="row">Ctenophora-sister<\/th>/);
+ assert.match(part,/<strong>sister group<\/strong>[\s\S]+data-early-animal-lineages-figure="5"/);
+ assert.match(part,/<ol type="a"/);
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/28318975/','https://www.nature.com/articles/s41586-023-05936-6'])assert.ok(part.includes(url));
+});
