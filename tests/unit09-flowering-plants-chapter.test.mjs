@@ -55,3 +55,16 @@ test('Flowering plant sections 21.1 and 21.2 use comparisons, ordered classifica
  assert.match(part(2),/<ol class="u09a1-teaching-list">/);
  for(const url of ['https://pubmed.ncbi.nlm.nih.gov/24357323/','https://doi.org/10.1111/boj.12385'])assert.ok(part(1).includes(url));
 });
+
+test('Flowering plants 21.3 to 21.6 distinguish double fertilization, gametophytes, fruits and pollen transfer',()=>{
+ const html=unit09FloweringPlantsChapter(hub);
+ const part=n=>html.match(new RegExp('<section[^>]+id="flowering-plants-'+n+'"[\\s\\S]+?</section>'))[0];
+ for(const n of [3,4,5,6]){assert.match(part(n),/<table>/);assert.match(part(n),/<strong>[^<]+<\/strong>/);assert.match(part(n),/<ol class="u09a1-teaching-list">/);}
+ assert.match(part(3),/<strong>Double fertilization<\/strong>[\s\S]+data-flowering-plants-figure="2"[\s\S]+30 chromosomes/);
+ assert.match(part(4),/data-flowering-plants-figure="3"[\s\S]+seven cells and eight nuclei/);
+ assert.match(part(5),/<caption>How familiar fruits develop[\s\S]+data-flowering-plants-figure="4"/);
+ assert.match(part(5),/<strong>Parthenocarpy<\/strong>/);
+ assert.match(part(6),/<ol type="a"/);
+ assert.match(part(6),/<strong>Self-incompatibility<\/strong>/);
+ for(const url of ['https://pubmed.ncbi.nlm.nih.gov/21396821/','https://pmc.ncbi.nlm.nih.gov/articles/PMC3723606/','https://pmc.ncbi.nlm.nih.gov/articles/PMC4233789/'])assert.ok(html.includes(url));
+});
