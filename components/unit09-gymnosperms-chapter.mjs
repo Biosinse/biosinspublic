@@ -14,7 +14,7 @@ const photos={
  'photo-pine':['pine-cones','A pine twig with short orange pollen cones and a green ovulate cone.','Pollen cones and an ovulate cone on a twig of *Pinus contorta*. The picture compares the visible cones; individual ovules are not resolved. [Menchi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pine_cones%2C_male_and_female.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Display copies are resized under the same licence; the enlargement is unchanged.'],
  'photo-cycas':['cycas-seeds','Several green seeds are borne near the edges of pale leaflike structures on a Cycas plant.','Nearly mature seeds on the megasporophylls of *Cycas media*. These visible structures are neither flower petals nor a fruit. [Tanetahi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cycas_media_megasporophylls.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Display copies are resized under the same licence; the enlargement is unchanged.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -59,6 +59,16 @@ export function unit09GymnospermsChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed gymnosperm table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed gymnosperm list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};
