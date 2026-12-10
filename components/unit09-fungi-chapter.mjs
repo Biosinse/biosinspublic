@@ -15,7 +15,7 @@ const photos={
  'photo-arbuscule':['arbuscules','A flax root micrograph shows stained fungal structures within cortical cells.','Flax root cortical cells containing stained arbuscular mycorrhizal structures. The membrane interface and nutrient movement are not measured by this image. [Msturmel, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arbuscular_mycorrhiza_microscope.jpg), public domain.'],
  'photo-gills':['mushroom-gills','A close photograph of the thin, closely spaced gills of a mushroom.','The gills increase the area available for spore-bearing tissue. Individual basidia are not visible at this scale. [Dave Croker, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mushroom_close-up.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Display copies are resized under the same licence; the enlargement is unchanged.'],
 };
-function italics(t){return escape(t).replace(/\*([^*\n]+)\*/g,'<em>$1</em>');}
+function italics(t){return escape(t).replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g,(_,strong,em)=>strong?'<strong>'+strong+'</strong>':'<em>'+em+'</em>');}
 function inline(t){
  const pattern=/\[([^\]\n]+)\]\(((?:https:\/\/|\/exams\/)[^)\s]+)\)/g;
  let start=0,html='';
@@ -61,6 +61,16 @@ export function unit09FungiChapter(study,next){
    const marker=s.match(/^\{\{([a-z-]+)\}\}$/);
    if(marker) return illustration(marker[1],++f);
    if(/^#{2,3} /.test(s))return '<h3>'+inline(s.replace(/^#+ /,''))+'</h3>';
+      if(s.startsWith('|')){
+        const [header,separator,...rows]=s.split('\n').map(l=>l.trim().slice(1,-1).split('|').map(x=>x.trim()));
+        if(!separator||separator.length!==header.length||!separator.every(x=>/^:?-+:?$/.test(x))||!rows.length||!rows.every(x=>x.length===header.length))throw Error('Malformed fungi table');
+        return '<div class="u09a1-table"><table><thead><tr>'+header.map(x=>'<th scope="col">'+inline(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((x,j)=>j===0?'<th scope="row">'+inline(x)+'</th>':'<td>'+inline(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+      if(/^(?:- |\d+\. |[a-z]\. )/.test(s)){
+        const letters=/^[a-z]\. /.test(s),ordered=letters||/^\d+\. /.test(s),tag=ordered?'ol':'ul',marker=letters?/^[a-z]\. /:ordered?/^\d+\. /:/^- /;
+        const lines=s.split('\n');if(!lines.every(l=>marker.test(l)))throw Error('Malformed fungi list');
+        return '<'+tag+(letters?' type="a"':'')+' class="u09a1-teaching-list">'+lines.map(l=>'<li>'+inline(l.replace(marker,''))+'</li>').join('')+'</'+tag+'>';
+      }
    return '<p>'+inline(s.replaceAll('\n',' '))+'</p>';
   }).join('\n');
   return {id,num,title,content};
