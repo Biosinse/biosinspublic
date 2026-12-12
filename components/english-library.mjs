@@ -1,0 +1,25 @@
+import {escape as e,pageIntro} from './ui.mjs';
+import {studyIndex} from './study-index.mjs';
+import {englishChapters,englishQuestions,englishPointers,englishWords} from '../data/english-library.mjs';
+export const englishRoot='/exams/general/study/english/';
+export const mbookPath=englishRoot+'mbook/';
+const base=[['General Competitive Exams','/exams/general/'],['General Studies','/exams/general/study/'],['English',englishRoot]];
+const link=(title,desc,href)=>'<a class="study-index-link" href="'+e(href)+'"><h3>'+e(title)+'</h3><p>'+e(desc)+'</p></a>';
+const section=(title,body)=>'<section class="content-prose"><h2>'+e(title)+'</h2>'+body+'</section>';
+const page=(path,title,description,crumbs,body,extra={})=>({path,title,description,pillar:'exams',bodyClass:'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css','/css/english-library.css'],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'General Studies / English',title:e(title),description:e(description),crumbs})+body+'</div>',indexable:true,...extra});
+export function makeEnglishLibraryPages(){
+ const pages=[];
+ const studyLinks=englishChapters.map(c=>link(c.title,c.desc,englishRoot+c.slug+'/'));
+ pages.push(page(englishRoot,'English','Study grammar, vocabulary, reading and writing, and practise what you learn.',base.slice(0,-1).concat([['English']]),section('Study',studyIndex(studyLinks,'English study chapters'))+section('Quick Revision',studyIndex([link('Pointers','Review core rules and concepts.',englishRoot+'quick-revision/')],'Quick Revision'))+section('Word Banks',studyIndex([link('English word bank','Meanings, synonyms, antonyms and examples.',englishRoot+'word-bank/')],'Word Banks'))+section('Practice',studyIndex([link('Topic-wise practice','Original practice questions with explanations.',englishRoot+'practice/'),link('Mbook','The existing vocabulary mock tests, question bank and test history.',mbookPath)],'English practice'))));
+ for(const c of englishChapters){
+  const entries=c.chapters.map(([title,body,example])=>'<section class="english-topic"><h2>'+e(title)+'</h2><p>'+e(body)+'</p><p><strong>Example:</strong> '+e(example)+'</p></section>').join('');
+  pages.push(page(englishRoot+c.slug+'/',c.title,c.desc,[...base,[c.title]],'<article class="content-prose">'+entries+'</article>'));
+ }
+ pages.push(page(englishRoot+'quick-revision/','English Quick Revision','Review essential rules with examples.',[...base,['Quick Revision']],'<article class="content-prose"><h2>Pointers</h2><ul>'+englishPointers.map(([t,p])=>'<li><strong>'+e(t)+':</strong> '+e(p)+'</li>').join('')+'</ul></article>'));
+ pages.push(page(englishRoot+'word-bank/','English Word Bank','Learn words in context.',[...base,['Word Bank']],'<article class="content-prose">'+englishWords.map(([word,pos,meaning,syn,ant,example])=>'<section class="english-topic"><h2>'+e(word)+' <small>('+e(pos)+')</small></h2><p>'+e(meaning)+'</p><p><strong>Synonyms:</strong> '+e(syn)+'<br><strong>Antonyms:</strong> '+e(ant)+'</p><p><strong>Example:</strong> '+e(example)+'</p></section>').join('')+'</article>'));
+ const groups=[...new Set(englishQuestions.map(q=>q[0]))];
+ const practice=groups.map(group=>section(group,englishQuestions.filter(q=>q[0]===group).map(([topic,stem,options,correct,why],i)=>'<article class="english-question"><p><strong>'+e(stem)+'</strong></p><ol type="A">'+options.map(option=>'<li>'+e(option)+'</li>').join('')+'</ol><details><summary>Show answer and explanation</summary><p><strong>'+e(options[correct])+'</strong></p><p>'+e(why)+'</p></details></article>').join(''))).join('');
+ pages.push(page(englishRoot+'practice/','English Practice','Original topic-wise questions. Reveal each answer when ready.',[...base,['Practice']],practice));
+ pages.push(page(mbookPath,'Mbook','Vocabulary mock tests, question bank and test history.',[...base,['Mbook']],'<p><a href="/exams/english-practice/">Open vocabulary practice</a></p>'));
+ return pages;
+}
