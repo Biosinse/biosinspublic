@@ -18,12 +18,18 @@ const fig=(q,lazy=true)=>'<div class="paper-question-art"><img src="'+safe(q.ima
 // Escape all transcribed text. Figures are separate assets, not question screenshots.
 const nativeFigure=q=>q.image?'<figure class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="'+safe(q.figureAlt)+'" loading="lazy" decoding="async"></figure>':'';
 const isTable=block=>block.split('\n').length>1&&block.split('\n').every(line=>line.trim().startsWith('|')&&line.trim().endsWith('|'));
+const underlinedStem=(text,phrase)=>{
+ const at=typeof phrase==='string'&&phrase?text.indexOf(phrase):-1;
+ if(at<0)return safe(text);
+ const end=at+phrase.length;
+ return safe(text.slice(0,at))+'<u>'+safe(text.slice(at,end))+'</u>'+safe(text.slice(end));
+};
 function nativeStem(q){
  const blocks=q.stem.split(/\n\s*\n/),embedded=blocks.includes('[[figure]]'),structured=embedded||blocks.some(isTable);
- if(!structured)return '<p class="paper-stem">'+safe(q.stem)+'</p>'+nativeFigure(q);
+ if(!structured)return '<p class="paper-stem">'+underlinedStem(q.stem,q.stemUnderline)+'</p>'+nativeFigure(q);
  const body=blocks.map(block=>{
   if(block==='[[figure]]')return nativeFigure(q);
-  if(!isTable(block))return '<p>'+safe(block)+'</p>';
+  if(!isTable(block))return '<p>'+underlinedStem(block,q.stemUnderline)+'</p>';
   const rows=block.split('\n').map(line=>line.trim().slice(1,-1).split('|').map(x=>x.trim()));
   return '<div class="paper-table-scroll" tabindex="0"><table class="paper-data-table"><thead><tr>'+rows[0].map(x=>'<th scope="col">'+safe(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(1).map(row=>'<tr>'+row.map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
  }).join('');
