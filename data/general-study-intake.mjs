@@ -20,7 +20,7 @@ export const generalStudyIntake = {
       "HTTPS uses TLS to protect HTTP communication in transit.",
       "SMTP sends or relays email; IMAP provides access to stored mail.",
       "A primary key uniquely identifies a row in a relational table.",
-      "A foreign key references a key in a related table.",
+      "A foreign key links a row to a uniquely identified row in the same table or another table.",
       "Phishing uses deceptive messages or websites to induce unsafe actions.",
       "Multifactor authentication uses evidence from more than one authentication factor."
     ],
@@ -34,7 +34,7 @@ export const generalStudyIntake = {
       "The Quit India Movement was launched in 1942."
     ],
     "Indian Polity": [
-      "The Constitution of India was adopted on 26 November 1949 and came into force on 26 January 1950.",
+      "India adopted its Constitution on 26 November 1949. A few provisions took effect that day; most took effect on 26 January 1950.",
       "Part III of the Constitution contains Fundamental Rights.",
       "Part IV contains the Directive Principles of State Policy.",
       "Article 32 provides a constitutional remedy for enforcing Fundamental Rights through the Supreme Court.",
@@ -88,7 +88,7 @@ export const generalStudyIntake = {
   },
   "formulae": {
     "Arithmetic": [
-      "Percentage = (part ÷ whole) × 100.",
+      "Percentage = (part ÷ whole) × 100, as long as the whole is not zero.",
       "Successive percentage changes a% and b% give a net change of (a + b + ab/100)%; use negative values for decreases.",
       "Profit percentage = (profit ÷ cost price) × 100.",
       "Discount percentage = (discount ÷ marked price) × 100.",
@@ -155,7 +155,7 @@ export const generalStudyIntake = {
       "Under the weather: feeling unwell.",
       "On the same page: sharing an understanding.",
       "Once in a blue moon: very rarely.",
-      "Hit the nail on the head: identify something exactly."
+      "Hit the nail on the head: say exactly what is right about a situation."
     ],
     "General Hindi": [
       "संज्ञा: किसी व्यक्ति, वस्तु, स्थान, भाव या प्राणी का नाम बताने वाला शब्द।",
