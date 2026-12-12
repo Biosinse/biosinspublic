@@ -74,3 +74,13 @@ test('2019 FDA Courts GK booklet A preserves 100 questions and both printed lang
  assert.ok(pages.some(page=>page.content.includes('Psychrometer')&&page.content.includes('paper-data-table')));
  assert.ok(pages.some(page=>page.content.includes('currently unscored')));
 });
+test('2019 SDA Courts Kannada booklet A has 100 original questions and its reading passage',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-sda-courts-2019-06-16-kannada-a');
+ assert.ok(p);assert.equal(p.questions.length,100);assert.equal(p.duration,90);assert.equal(p.answerKey,null);
+ assert.equal(p.date,'16 June 2019');assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&q.optionText.length===4));
+ assert.deepEqual(p.questions.filter(q=>q.stemUnderline).map(q=>q.n),[38,39,40,41]);
+ assert.deepEqual(p.questions.filter(q=>q.sourcePages.length===2).map(q=>q.n),[91,92,93,94]);
+ assert.deepEqual(p.questions[99].sourcePages,[25]);
+ assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>ಚತುಷ್ಪದಿ</u>')));
+});
