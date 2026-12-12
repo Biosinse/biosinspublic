@@ -22,6 +22,11 @@ export function underlinedParts(text, cue) {
  if(emitted<text.length)parts.push([text.slice(emitted),false]);
  return parts;
 }
+export function questionTextCredit(paper,number){
+ const a=paper.sourceAttribution;
+ if(!a||!Number.isInteger(number)||!Number.isInteger(a.from)||!Number.isInteger(a.to)||number<a.from||number>a.to||![a.url,a.licenceUrl].every(url=>typeof url==='string'&&url.startsWith('https://')))return null;
+ return a;
+}
 function appendUnderlinedText(element,text,cue){
  for(const [value,underline] of underlinedParts(text,cue)){
   if(!underline){element.append(value);continue;}
