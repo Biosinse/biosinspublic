@@ -95,3 +95,13 @@ test('2019 SDA Courts English booklet A has 100 questions and both original pass
  assert.deepEqual(p.questions[99].sourcePages,[44]);
  assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>piece of his mind</u>')));
 });
+test('2018 FDA Kannada booklet A has 100 original questions, separate from English',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-2018-02-25-kannada-a');
+ assert.ok(p);assert.equal(p.questions.length,100);assert.equal(p.duration,90);assert.equal(p.answerKey,null);
+ assert.equal(p.date,'25 February 2018');assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&q.optionText.length===4));
+ assert.deepEqual(p.questions.filter(q=>q.stemUnderline).map(q=>q.n),[23,24,25,26,27,33,34,35,36,37,87,88,89,90]);
+ assert.ok(p.questions[85].optionText.every(t=>t.split('\n').length===4));
+ assert.deepEqual(p.questions[99].sourcePages,[23]);
+ assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>ಮರಳಿ ಮಣ್ಣಿಗೆ</u>')));
+});
