@@ -1,0 +1,2227 @@
+{
+  "id": "kpsc-fda-2021-02-28-gk-a",
+  "exam": "KPSC",
+  "subject": "FDA · General Knowledge (Paper III)",
+  "year": 2021,
+  "session": "February 2021",
+  "date": "28 February 2021",
+  "shift": "Version A · Subject 385",
+  "duration": 90,
+  "maxMarks": 100,
+  "source": "Owner-supplied Version A question booklets, English and Kannada, matched by question number and option order. Original wording, including historic terminology, has been retained. No answer key is imported.",
+  "sourcePermission": "User supplied the question booklets and requested digitisation for BioSins; separate publication license not independently established.",
+  "keySource": "https://kpsc.kar.nic.in/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General Knowledge",
+      "count": 100,
+      "limit": 100,
+      "positive": 1,
+      "negative": 0
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "a-q1",
+      "part": "1",
+      "stem": "Arrange the following Indian States who have signed subsidiary alliance in chronological order :\nA. Marathas\nB. Hyderabad\nC. Awadh\nD. Mysore\n\nಸಹಾಯಕ ಸೈನ್ಯ ಪದ್ಧತಿಯನ್ನು ಒಪ್ಪಿಕೊಂಡ ದೇಶೀಯ ರಾಜ್ಯಗಳನ್ನು ಕಾಲಾನುಕ್ರಮದಲ್ಲಿ ತಿಳಿಸಿ.\nA. ಮರಾಠರು\nB. ಹೈದರಾಬಾದ್\nC. ಔದ್ (ಅವಧ್)\nD. ಮೈಸೂರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "D C A B",
+        "B D C A",
+        "B D A C",
+        "A B C D"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 2,
+      "id": "a-q2",
+      "part": "1",
+      "stem": "Which among the following is incorrect about Chandragupta I ?\n\nಒಂದನೇ ಚಂದ್ರಗುಪ್ತನಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "He married a Lichchhavi princess from Nepal.\nಒಂದನೇ ಚಂದ್ರಗುಪ್ತನು ನೇಪಾಳಕ್ಕೆ ಸೇರಿದ ಲಿಚ್ಛವಿ ರಾಜಕುಮಾರಿಯನ್ನು ಮದುವೆಯಾದನು.",
+        "The Guptas were possibly vaisyas and hence marrying in Kshatriya family gave them prestige.\nಗುಪ್ತರು ವೈಶ್ಯರಾಗಿದ್ದಿರಬಹುದಾದ್ದರಿಂದ ಕ್ಷತ್ರಿಯ ಕುಟುಂಬದೊಂದಿಗೆ ವಿವಾಹ ಬಾಂಧವ್ಯ ಅವರಿಗೆ ಪ್ರತಿಷ್ಠೆಯನ್ನು ನೀಡಿತು.",
+        "He started Gupta era in 319-320 CE.\nಇವನು ಕ್ರಿ.ಶ. 319-320 ರಲ್ಲಿ ಗುಪ್ತಶಕೆಯನ್ನು ಆರಂಭಿಸಿದನು.",
+        "He had the title ‘Vikramaditya’.\nಇವನು ‘ವಿಕ್ರಮಾದಿತ್ಯ’ ಎಂಬ ಬಿರುದು ಪಡೆದಿದ್ದನು."
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "id": "a-q3",
+      "part": "1",
+      "stem": "The method of Impeachment of the President of India is adopted from\n\nಕೆಳಗಿನ ಯಾವ ದೇಶದ ಸಂವಿಧಾನದಿಂದ ಭಾರತದ ರಾಷ್ಟ್ರಪತಿಯನ್ನು ಪದಚ್ಯುತಿ ಗೊಳಿಸುವ ವಿಧಾನವನ್ನು ಅಳವಡಿಸಿ ಕೊಳ್ಳಲಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "France\nಫ್ರಾನ್ಸ್",
+        "Britain\nಬ್ರಿಟನ್",
+        "USA (United States of America)\nಯು.ಎಸ್.ಎ. (ಯುನೈಟೆಡ್ ಸ್ಟೇಟ್ಸ್ ಆಫ್ ಅಮೇರಿಕಾ)",
+        "Canada\nಕೆನಡಾ"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "id": "a-q4",
+      "part": "1",
+      "stem": "Who among the following is not a member of the Council of Ministers or a member of Parliament, but has right to speak in house of parliament or any Parliamentary Committee ?\n\nಕೆಳಗಿನವರಲ್ಲಿ ಯಾರು ಮಂತ್ರಿಮಂಡಲದ ಅಥವಾ ಸಂಸತ್ತಿನ ಸದಸ್ಯರಾಗಿರದಿದ್ದರೂ, ಸಂಸತ್ತಿನಲ್ಲಿ ಅಥವಾ ಸಂಸದೀಯ ಸಮಿತಿಗಳಲ್ಲಿ ಮಾತನಾಡುವ ಹಕ್ಕು ಇದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Governor of RBI\nಆರ್.ಬಿ.ಐ. ನ ಗವರ್ನರ್",
+        "Chairman of the UPSC\nಯು.ಪಿ.ಎಸ್.ಸಿ. ಯ ಅಧ್ಯಕ್ಷರು",
+        "Attorney General of India\nಭಾರತದ ಅಟಾರ್ನಿ ಜನರಲ್",
+        "Chief Justice of India\nಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಾಧೀಶರು"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "id": "a-q5",
+      "part": "1",
+      "stem": "Nicotine present in tobacco is a/an _____.\n\nತಂಬಾಕಿನಲ್ಲಿರುವ ನಿಕೋಟಿನ್ ಒಂದು _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Alkaloid\nಆಲ್ಕಲಾಯ್ಡ್",
+        "Terpene\nಟೆರ್ಪೀನ್",
+        "Steroid\nಸ್ಟಿರಾಯ್ಡ್",
+        "Protein\nಪ್ರೋಟೀನ್"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 6,
+      "id": "a-q6",
+      "part": "1",
+      "stem": "‘Political Equality’ means.\n\n‘ರಾಜಕೀಯ ಸಮಾನತೆ’ ಎಂದರೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Every citizen should be given political education.\nಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನಿಗೆ ರಾಜಕೀಯ ಶಿಕ್ಷಣ ಕೊಡುವುದು.",
+        "Every citizen should be given a chance to work in the government turn by turn.\nಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನಿಗೆ ಸರದಿಯಲ್ಲಿ ಸರ್ಕಾರದಲ್ಲಿ ಕೆಲಸ ಮಾಡಲು ಅವಕಾಶ ಕಲ್ಪಿಸುವುದು.",
+        "Every citizen should be a member of any political party.\nಪ್ರತಿಯೊಬ್ಬನೂ ಯಾವುದಾದರೂ ರಾಜಕೀಯ ಪಕ್ಷದಲ್ಲಿ ಸದಸ್ಯತ್ವ ಹೊಂದುವುದು.",
+        "Every citizen should be given right to vote and contest elections.\nಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನಿಗೂ ಮತದಾನದ ಮತ್ತು ಚುನಾವಣೆಗೆ ಸ್ಪರ್ಧಿಸುವ ಹಕ್ಕುಗಳನ್ನು ಕೊಡುವುದು."
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 7,
+      "id": "a-q7",
+      "part": "1",
+      "stem": "The idea of a Constituent Assembly was first conceived by\n\nಸಂವಿಧಾನ ರಚನಾ ಸಮಿತಿಯ ಬೇಡಿಕೆಯನ್ನು ಮೊಟ್ಟಮೊದಲು ವ್ಯಕ್ತಪಡಿಸಿದವರು _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "J.L. Nehru in 1938\n1938 ರಲ್ಲಿ ಜವಾಹರಲಾಲ್ ನೆಹರು",
+        "M.N. Roy in 1934\n1934 ರಲ್ಲಿ ಎಂ.ಎನ್. ರಾಯ್",
+        "Congress Party in 1936\n1936 ರಲ್ಲಿ ಕಾಂಗ್ರೆಸ್ ಪಕ್ಷ",
+        "Mahatma Gandhi in 1922\n1922 ರಲ್ಲಿ ಮಹಾತ್ಮ ಗಾಂಧೀಜಿ"
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 8,
+      "id": "a-q8",
+      "part": "1",
+      "stem": "Who is the Chairman of the National Development Council ?\n\nರಾಷ್ಟ್ರೀಯ ಅಭಿವೃದ್ಧಿ ಮಂಡಳಿಯ ಚೇರ್ಮನ್ (ಅಧ್ಯಕ್ಷರು) ಯಾರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Governor\nರಾಜ್ಯಪಾಲರು",
+        "President\nರಾಷ್ಟ್ರಪತಿ",
+        "Vice-President\nಉಪರಾಷ್ಟ್ರಪತಿ",
+        "Prime Minister\nಪ್ರಧಾನಮಂತ್ರಿ"
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 9,
+      "id": "a-q9",
+      "part": "1",
+      "stem": "Ambassadors are appointed by the\n\nರಾಯಭಾರಿಗಳು _____ ರವರಿಂದ ನೇಮಿಸಲ್ಪಡುತ್ತಾರೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "External affairs Minister\nವಿದೇಶಾಂಗ ಮಂತ್ರಿ",
+        "The President of India\nಭಾರತದ ರಾಷ್ಟ್ರಪತಿ",
+        "The Prime Minister\nಪ್ರಧಾನಮಂತ್ರಿ",
+        "Cabinet\nಕ್ಯಾಬಿನೆಟ್"
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 10,
+      "id": "a-q10",
+      "part": "1",
+      "stem": "In Parliamentary system, there are _____ Executives.\n\nಸಂಸದೀಯ ಕಾರ್ಯಾಂಗ ಪದ್ಧತಿಯಲ್ಲಿ _____ ಕಾರ್ಯಾಂಗಗಳು ಇರುತ್ತವೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Nominal\nನಾಮಮಾತ್ರ",
+        "Nominal and Real\nನಾಮಮಾತ್ರ ಹಾಗು ನೈಜಕಾರ್ಯಾಂಗ",
+        "Single\nಏಕವ್ಯಕ್ತಿ",
+        "Plural\nಬಹುವ್ಯಕ್ತಿ"
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 11,
+      "id": "a-q11",
+      "part": "1",
+      "stem": "Who supervises all the Subordinate Courts in a State ?\n\nರಾಜ್ಯದಲ್ಲಿ ಅಧೀನ ನ್ಯಾಯಾಲಯಗಳ ಮೇಲ್ವಿಚಾರಣೆಯನ್ನು ಯಾರು ಮಾಡುತ್ತಾರೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Law Minister\nಕಾನೂನು ಮಂತ್ರಿ",
+        "Supreme Court\nಸುಪ್ರೀಂ ಕೋರ್ಟ್",
+        "High Court\nಹೈಕೋರ್ಟ್",
+        "Governor\nರಾಜ್ಯಪಾಲ"
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 12,
+      "id": "a-q12",
+      "part": "1",
+      "stem": "How much time the Constituent Assembly took to prepare the Constitution of India ?\n\nಭಾರತದ ಸಂವಿಧಾನ ರಚನೆಗೆ, ಸಂವಿಧಾನ ರಚನಾ ಸಮಿತಿ ತೆಗೆದುಕೊಂಡ ಕಾಲಾವಧಿ ಎಷ್ಟು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "3 years 11 months 18 days\n3 ವರ್ಷಗಳು, 11 ತಿಂಗಳು, 18 ದಿನಗಳು",
+        "2 years 11 months 18 days\n2 ವರ್ಷಗಳು, 11 ತಿಂಗಳು, 18 ದಿನಗಳು",
+        "4 years 11 months 12 days\n4 ವರ್ಷಗಳು, 11 ತಿಂಗಳು, 12 ದಿನಗಳು",
+        "2 years 10 months 12 days\n2 ವರ್ಷಗಳು, 10 ತಿಂಗಳು, 12 ದಿನಗಳು"
+      ],
+      "sourcePages": [
+        6,
+        5
+      ]
+    },
+    {
+      "n": 13,
+      "id": "a-q13",
+      "part": "1",
+      "stem": "The Narmada river flows to the west, while most other large peninsular rivers flow to the east. Why ?\nA. It flows through a linear rift valley.\nB. It flows between Satpuras and Ajanta.\nC. The land slopes to the south\nSelect the correct answer using the codes given below :\n\nನರ್ಮದಾ ನದಿ ಪಶ್ಚಿಮಕ್ಕೆ ಹರಿಯುತ್ತದೆ, ಆದರೆ ಹೆಚ್ಚಿನ ದೊಡ್ಡ ಪೆನಿನ್ಸುಲಾರ್ ನದಿಗಳು ಪೂರ್ವದ ಕಡೆ ಹರಿಯುತ್ತವೆ. ಏಕೆ ?\nA. ಇದು ನೀಳವಾದ ಸೀಳು ಕಣಿವೆಯ ಮೂಲಕ ಹರಿಯುತ್ತದೆ.\nB. ಇದು ಸಾತ್ಪುರ ಮತ್ತು ಅಜಂತಾ ನಡುವೆ ಹರಿಯುತ್ತದೆ.\nC. ದಕ್ಷಿಣದ ಕಡೆ ಭೂಮಿಯ ಇಳಿಜಾರಿನಿಂದಾಗಿ\nಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳನ್ನು ಬಳಸಿ ಸರಿ ಉತ್ತರವನ್ನು ಆರಿಸಿ :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A only\nA ಮಾತ್ರ",
+        "B and C\nB ಮತ್ತು C",
+        "A and C\nA ಮತ್ತು C",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 14,
+      "id": "a-q14",
+      "part": "1",
+      "stem": "Which one of the following pairs is correctly matched ?\n\nಈ ಕೆಳಗಿನ ಜೋಡಿಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾಗಿ ಹೊಂದುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Yanam : Puducherry\nಯಾನಮ್ : ಪಾಂಡಿಚೇರಿ",
+        "Amaravati : Telangana\nಅಮರಾವತಿ : ತೆಲಂಗಾಣ",
+        "Bikaner : Gujarat\nಬಿಕಾನೇರ್ : ಗುಜರಾತ್",
+        "Darjeeling : Uttarakhand\nಡಾರ್ಜಿಲಿಂಗ್ : ಉತ್ತರಾಖಂಡ್"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 15,
+      "id": "a-q15",
+      "part": "1",
+      "stem": "The seasonal reversal of winds is the typical characteristic of _____.\n\nಋತುಕಾಲಿಕ ಹಿಮ್ಮುಖವು ಈ ಗಾಳಿಯ ಲಕ್ಷಣವಾಗಿದೆ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Equatorial climate\nಸಮಭಾಜಕವೃತ್ತ ವಾಯುಗುಣ",
+        "Mediterranean climate\nಮೆಡಿಟರೇನಿಯನ್ ವಾಯುಗುಣ",
+        "Monsoon climate\nಮಾನ್ಸೂನ್ ವಾಯುಗುಣ",
+        "All of these\nಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 16,
+      "id": "a-q16",
+      "part": "1",
+      "stem": "Which was the work written by Hasan Nizami _____ ?\n\nಹಸನ್ ನಿಜಾಮಿ ಬರೆದ ಕೃತಿಯ ಹೆಸರು _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Tajul-Ma’asir\nತಾಜುಲ್ ಮಾಸಿರ್.",
+        "Tarikh-I-Bayhaqi\nತಾರೀಖ್ - ಇ - ಬೈಹಾಕಿ",
+        "Tarikh-I-Masudi\nತಾರೀಖ್ - ಇ - ಮಸೂದಿ",
+        "Tarikh-I-Firoz Shahi\nತಾರೀಖ್ - ಇ - ಫಿರೋಜ್ ಶಾಹಿ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 17,
+      "id": "a-q17",
+      "part": "1",
+      "stem": "Which of the following are famous for traditional sarees/fabrics ?\nA. Raipur\nB. Molkalmur\nC. Kancheepuram\nD. Amaravati\nSelect the correct answer using the options given below :\n\nಇವುಗಳಲ್ಲಿ ಯಾವುದು ಸಾಂಪ್ರದಾಯಿಕ ಸೀರೆ/ಬಟ್ಟೆಗಳನ್ನು ಉತ್ಪಾದಿಸಲು ಪ್ರಸಿದ್ಧವಾಗಿವೆ ?\nA. ರಾಯಪುರ್\nB. ಮೊಳಕಾಲ್ಮೂರು\nC. ಕಂಚಿಪುರಂ\nD. ಅಮರಾವತಿ\nಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಆಯ್ಕೆಗಳಿಂದ ಸರಿ ಉತ್ತರ ಆರಿಸಿ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A and B only\nA ಮತ್ತು B ಮಾತ್ರ",
+        "B and C only\nB ಮತ್ತು C ಮಾತ್ರ",
+        "A, B and C\nA, B ಮತ್ತು C",
+        "A, C and D\nA, C ಮತ್ತು D"
+      ],
+      "sourcePages": [
+        8,
+        7
+      ]
+    },
+    {
+      "n": 18,
+      "id": "a-q18",
+      "part": "1",
+      "stem": "Variations in the length of daytime and night time from season to season are due to _____.\n\nಋತುವಿನಿಂದ ಋತುವಿಗೆ ಹಗಲು ಮತ್ತು ರಾತ್ರಿಯ ಅವಧಿಯಲ್ಲಿನ ವ್ಯತ್ಯಾಸಗಳಿಗೆ ಕಾರಣ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "the earth’s rotation on its axis.\nಭೂಮಿಯ ಅಕ್ಷಭ್ರಮಣ",
+        "the earth’s revolution round the sun in an elliptical manner.\nಅಂಡಾಕಾರದ ಪಥದಲ್ಲಿ ಭೂಮಿ ಸೂರ್ಯನ ಸುತ್ತ ಸುತ್ತುತ್ತದೆ",
+        "latitudinal position of the place.\nಒಂದು ಸ್ಥಳದ ಅಕ್ಷಾಂಶಿಕ ಸ್ಥಾನ",
+        "revolution of the earth on a tilted axis.\nಭೂ ಅಕ್ಷದ ಓಲುವಿಕೆಯ ಪರಿಭ್ರಮಣೆ (revolution)"
+      ],
+      "sourcePages": [
+        8,
+        7
+      ]
+    },
+    {
+      "n": 19,
+      "id": "a-q19",
+      "part": "1",
+      "stem": "Which one of the following pairs of continents is separated from each other by the ‘Panama Canal’ ?\n\nಪನಾಮಾ ಕಾಲುವೆಯಿಂದ ಈ ಕೆಳಗಿನ ಯಾವ ಎರಡು ಖಂಡಗಳು ಬೇರ್ಪಡುತ್ತವೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Asia and Australia\nಏಷ್ಯಾ ಮತ್ತು ಆಸ್ಟ್ರೇಲಿಯ",
+        "Europe and Africa\nಯುರೋಪ್ ಮತ್ತು ಆಫ್ರಿಕ",
+        "Asia and Europe\nಏಷ್ಯಾ ಮತ್ತು ಯುರೋಪ್",
+        "North America and South America\nಉತ್ತರ ಅಮೇರಿಕ ಮತ್ತು ದಕ್ಷಿಣ ಅಮೇರಿಕ"
+      ],
+      "sourcePages": [
+        8,
+        7
+      ]
+    },
+    {
+      "n": 20,
+      "id": "a-q20",
+      "part": "1",
+      "stem": "Which of the following statement is not correct with regard to the continental shelf ?\n\nಖಂಡಾವರಣ ಪ್ರದೇಶಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ಸರಿಯಾಗಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Shelves are absent close to plate boundaries\nಆವರಣವು ಭೂ ಫಲಕಗಳ ಗಡಿಗಳಿಗೆ ಹತ್ತಿರದಲ್ಲಿ ಇರುವುದಿಲ್ಲ.",
+        "They are highly sedimented\nಅವು ಅಧಿಕವಾದ ಕಣಗಳಿಂದ ಕೂಡಿದೆ.",
+        "They have abrupt falls towards the continental slopes\nಅವು ಭೂಖಂಡಗಳ ಇಳಿಜಾರಿನ ಕಡೆಗೆ ಬಾಗಿವೆ.",
+        "They are rich fishing areas\nಅವು ಹೆಚ್ಚು ಮೀನುಗಾರಿಕಾ ಪ್ರದೇಶವಾಗಿದೆ."
+      ],
+      "sourcePages": [
+        8,
+        7
+      ]
+    },
+    {
+      "n": 21,
+      "id": "a-q21",
+      "part": "1",
+      "stem": "Turkey is located between\n\nಟರ್ಕಿಯು _____ ಗಳ ನಡುವೆ ಸ್ಥಿತವಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Black Sea and Caspian Sea.\nಕಪ್ಪು ಸಮುದ್ರ ಮತ್ತು ಕ್ಯಾಸ್ಪಿಯನ್ ಸಮುದ್ರ",
+        "Black Sea and Mediterranean Sea.\nಕಪ್ಪು ಸಮುದ್ರ ಮತ್ತು ಮೆಡಿಟರೇನಿಯನ್ ಸಮುದ್ರ",
+        "Gulf of Suez and Mediterranean Sea.\nಸುಯೇಜ್ ಕೊಲ್ಲಿ ಮತ್ತು ಮೆಡಿಟರೇನಿಯನ್ ಸಮುದ್ರ",
+        "Gulf of Aqaba and Dead Sea.\nಅಕ್ವಬ ಕೊಲ್ಲಿ ಮತ್ತು ಮೃತ ಸಮುದ್ರ"
+      ],
+      "sourcePages": [
+        8,
+        7
+      ]
+    },
+    {
+      "n": 22,
+      "id": "a-q22",
+      "part": "1",
+      "stem": "Consider following statements :\nStatement I : All the energy received by the earth is from the sun through electromagnetic radiation.\nStatement II : The earth also radiates back all the received energy through various ways to maintain the heat budget of the planet.\nChoose the correct answer using the options given below :\n\nಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ.\nಹೇಳಿಕೆ I. ಸೂರ್ಯನ ವಿದ್ಯುತ್ ಅಯಸ್ಕಾಂತ ವಿಕಿರಣದಿಂದ ಭೂಮಿ ಎಲ್ಲಾ ಶಕ್ತಿಯನ್ನು ಪಡೆಯುತ್ತದೆ.\nಹೇಳಿಕೆ II. ಭೂ ಗ್ರಹದ ತಾಪ ಆಯವ್ಯಯವನ್ನು ಸರಿದೂಗಿಸಲು ಭೂಮಿ ಸೂರ್ಯನಿಂದ ಪಡೆದ ಎಲ್ಲಾ ಶಕ್ತಿಯನ್ನು ಭೂ ವಿಕಿರಣದ ಮೂಲಕ ಬಿಟ್ಟುಕೊಡುತ್ತದೆ.\nಕೊಟ್ಟಿರುವ ಆಯ್ಕೆಗಳಿಂದ ಸರಿಯುತ್ತರವನ್ನು ಆರಿಸಿ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Both the statements are individually true and statement II is the correct explanation of statement I.\nಎರಡೂ ಹೇಳಿಕೆಗಳು ವೈಯಕ್ತಿಕವಾಗಿ ಸರಿಯಾಗಿವೆ ಮತ್ತು IIನೇ ಹೇಳಿಕೆಯು Iನೇ ಹೇಳಿಕೆಗೆ ಸರಿಯಾದ ವಿವರಣೆಯಾಗಿದೆ.",
+        "Both the statements are individually true but statement II is not the correct explanation of statement I.\nಎರಡೂ ಹೇಳಿಕೆಗಳು ವೈಯಕ್ತಿಕವಾಗಿ ಸರಿಯಾಗಿವೆ ಮತ್ತು IIನೇ ಹೇಳಿಕೆಯು Iನೇ ಹೇಳಿಕೆಗೆ ಸರಿಯಾದ ವಿವರಣೆಯಾಗಿಲ್ಲ.",
+        "Statement I is true but statement II is false.\nIನೇ ಹೇಳಿಕೆ ಸರಿ ಆದರೆ IIನೇ ಹೇಳಿಕೆ ತಪ್ಪು.",
+        "Statement I is false but statement II is true.\nIನೇ ಹೇಳಿಕೆ ತಪ್ಪು ಆದರೆ IIನೇ ಹೇಳಿಕೆ ಸರಿ."
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 23,
+      "id": "a-q23",
+      "part": "1",
+      "stem": "Which one among the following plains is associated with Limestone topography ?\n\nಈ ಕೆಳಗಿನ ಬಯಲುಗಳಲ್ಲಿ ಯಾವುದು ಸುಣ್ಣದಕಲ್ಲಿನ ಭೂಸ್ವರೂಪದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bajada plain\nಬಜಡಾ ಮೈದಾನ",
+        "Alluvial plain\nಮೆಕ್ಕಲು ಮೈದಾನ",
+        "Karst plain\nಕಾರ್ಸ್ಟ್ ಮೈದಾನ",
+        "Foothills plain\nಪಾದಬೆಟ್ಟ ಮೈದಾನ"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 24,
+      "id": "a-q24",
+      "part": "1",
+      "stem": "Match the following :\n\n|National Parks and Wildlife Sanctuaries|States|\n|A. Kanha|i. Assam|\n|B. Kaziranga|ii. Uttar Pradesh|\n|C. Nagarahole|iii. Madhya Pradesh|\n|D. Chandra Prabha|iv. Karnataka|\n\nSelect the correct answer using the codes given below :\nCodes : A, B, C, D\n\nಹೊಂದಿಸಿ ಬರೆಯಿರಿ :\n\n|ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ ಹಾಗೂ ವನ್ಯ ಜೀವಿ ಧಾಮ|ರಾಜ್ಯಗಳು|\n|A. ಕಾನ್ಹ|i. ಅಸ್ಸಾಂ|\n|B. ಕಾಜಿರಂಗ|ii. ಉತ್ತರ ಪ್ರದೇಶ|\n|C. ನಾಗರಹೊಳೆ|iii. ಮಧ್ಯ ಪ್ರದೇಶ|\n|D. ಚಂದ್ರಪ್ರಭ|iv. ಕರ್ನಾಟಕ|\n\nಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಸರಿಯುತ್ತರ ಆರಿಸಿ.\nಸಂಕೇತಗಳು : A, B, C, D",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "i ii iii iv",
+        "iii iv ii i",
+        "iii i iv ii",
+        "ii iii iv i"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 25,
+      "id": "a-q25",
+      "part": "1",
+      "stem": "Regur soil is most suitable for cultivation of _____.\n\nರೆಗೂರ್ ಮಣ್ಣು ಯಾವ ಬೆಳೆಯ ಕೃಷಿಗೆ ಸೂಕ್ತವಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Groundnut\nಕಡಲೇಕಾಯಿ",
+        "Cotton\nಹತ್ತಿ",
+        "Tobacco\nತಂಬಾಕು",
+        "Sugarcane\nಕಬ್ಬು"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 26,
+      "id": "a-q26",
+      "part": "1",
+      "stem": "Which of the following ‘Tiger Reserve’ and State is correctly matched ?\n\nಈ ಕೆಳಗಿನ ‘ಹುಲಿ ಸಂರಕ್ಷಣಾವಲಯ’ ಮತ್ತು ರಾಜ್ಯಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ranthambore – Haryana\nರಣಥಂಬೋರ್ – ಹರಿಯಾಣ",
+        "Periyar – Tamilnadu\nಪೆರಿಯಾರ್ – ತಮಿಳುನಾಡು",
+        "Jim-Corbett – Uttarakhand\nಜಿಮ್ ಕಾರ್ಬೆಟ್ – ಉತ್ತರಾಖಂಡ",
+        "Bhadra – Andhra Pradesh\nಭದ್ರಾ – ಆಂಧ್ರ ಪ್ರದೇಶ"
+      ],
+      "sourcePages": [
+        10,
+        9
+      ]
+    },
+    {
+      "n": 27,
+      "id": "a-q27",
+      "part": "1",
+      "stem": "The mean distance between the earth and sun is called\n\nಭೂಮಿ ಮತ್ತು ಸೂರ್ಯನ ನಡುವಿನ ಸರಾಸರಿ ಅಂತರವನ್ನು _____ ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Parsec\nಪಾರ್ಸೆಕ್",
+        "Astronomical Unit\nಆಸ್ಟ್ರೋನೋಮಿಕಲ್ ಯುನಿಟ್",
+        "Light year\nಬೆಳಕಿನ ವರ್ಷ",
+        "Angstrom\nಆಂಗ್‌ಸ್ಟ್ರಾಮ್"
+      ],
+      "sourcePages": [
+        10,
+        9
+      ]
+    },
+    {
+      "n": 28,
+      "id": "a-q28",
+      "part": "1",
+      "stem": "‘Project Elephant’ was started in the year\n\n‘ಪ್ರೊಜೆಕ್ಟ್ ಎಲಿಫೆಂಟ್’ ಯಾವ ವರ್ಷದಲ್ಲಿ ಜಾರಿಗೆ ಬಂದಿತು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1991-92",
+        "1993-94",
+        "1994-95",
+        "1995-96"
+      ],
+      "sourcePages": [
+        10,
+        9
+      ]
+    },
+    {
+      "n": 29,
+      "id": "a-q29",
+      "part": "1",
+      "stem": "On a rainy day, small oil films on a water shows brilliant colour. This is due to _____.\n\nಮಳೆಯ ದಿನದಂದು, ನೀರಿನ ಮೇಲಿರುವ ಎಣ್ಣೆಯ ಫಿಲ್ಮ್‌ಗಳು (ಬಿಂದುಗಳಲ್ಲಿ) ಅದ್ಭುತ ಬಣ್ಣ ತೋರಿಸಲು ಕಾರಣ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dispersion\nಪ್ರಸರಣ",
+        "Interference\nಹಸ್ತಕ್ಷೇಪ",
+        "Diffraction\nವಿವರ್ತನೆ",
+        "Polarization\nಧ್ರುವೀಕರಣ"
+      ],
+      "sourcePages": [
+        10,
+        9
+      ]
+    },
+    {
+      "n": 30,
+      "id": "a-q30",
+      "part": "1",
+      "stem": "In order to double the period of a simple Pendulum, the length of the thread should be _____.\n\nಸರಳ ಲೋಲಕದ ಅವಧಿಯನ್ನು ದ್ವಿಗುಣಗೊಳಿಸುವ ಸಲುವಾಗಿ ದಾರದ ಉದ್ದವು ಹೀಗೆ ಇರಬೇಕು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "halved\nಅರ್ಧ",
+        "doubled\nದ್ವಿಗುಣ",
+        "quadrupled\nನಾಲ್ಕು ಪಟ್ಟು",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        10,
+        9
+      ]
+    },
+    {
+      "n": 31,
+      "id": "a-q31",
+      "part": "1",
+      "stem": "What is the principle of optical fibre communication ?\n\nಆಪ್ಟಿಕಲ್ ಫೈಬರ್ (ದ್ಯುತಿ ತಂತಿ) ಸಂವಹನದ ತತ್ತ್ವವೇನು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Frequency Modulation\nಆವರ್ತನ ಮಾಡ್ಯುಲೇಶನ್",
+        "Population Inversion\nಜನಸಂಖ್ಯೆಯ ವಿಲೋಮ",
+        "Total Internal Reflection\nಒಟ್ಟು ಆಂತರಿಕ ಪ್ರತಿಫಲನ",
+        "Doppler effect\nಡಾಪ್ಲರ್ ಪರಿಣಾಮ"
+      ],
+      "sourcePages": [
+        10,
+        9
+      ]
+    },
+    {
+      "n": 32,
+      "id": "a-q32",
+      "part": "1",
+      "stem": "Which of the following is the most elastic material ?\n\nಈ ಕೆಳಗಿನ ಯಾವುದು ಅತಿಯಾದ ಸ್ಥಿತಿಸ್ಥಾಪಕ ವಸ್ತುವಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rubber\nರಬ್ಬರ್",
+        "Glass\nಗ್ಲಾಸ್",
+        "Steel\nಸ್ಟೀಲ್",
+        "Clay\nಕ್ಲೇ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 33,
+      "id": "a-q33",
+      "part": "1",
+      "stem": "Which law explains the periodic motion of planets ?\n\nಗ್ರಹಗಳ ಚಲನೆಯ ಅವಧಿಯನ್ನು ಯಾವ ನಿಯಮವು ತಿಳಿಸುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kepler’s 2nd law\nಕೆಪ್ಲರ್‌ನ ಎರಡನೇ ನಿಯಮ",
+        "Kepler’s 3rd law\nಕೆಪ್ಲರ್‌ನ ಮೂರನೇ ನಿಯಮ",
+        "Kepler’s 1st law\nಕೆಪ್ಲರ್‌ನ ಒಂದನೇ ನಿಯಮ",
+        "Newton’s 3rd law\nನ್ಯೂಟನ್‌ನ ಮೂರನೇ ನಿಯಮ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 34,
+      "id": "a-q34",
+      "part": "1",
+      "stem": "During Cyclones the roofs are blown off due to _____.\n\nಚಂಡಮಾರುತದಲ್ಲಿ ಛಾವಣಿಗಳು ಹಾರಿ ಹೋಗುವುದಕ್ಕೆ ಕಾರಣ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "high velocity over the roof and low pressure on the roof\nಮೇಲ್ಛಾವಣಿಯ ಮೇಲಿನ ಹೆಚ್ಚಿನ ಗಾಳಿಯ ವೇಗ ಮತ್ತು ಮೇಲ್ಛಾವಣಿಯ ಮೇಲೆ ಕಡಿಮೆ ಒತ್ತಡದಿಂದ",
+        "low velocity over the roof and low pressure on the roof\nಮೇಲ್ಛಾವಣಿಯ ಮೇಲಿನ ಕಡಿಮೆ ವೇಗ ಮತ್ತು ಮೇಲ್ಛಾವಣಿಯ ಮೇಲೆ ಕಡಿಮೆ ಒತ್ತಡದಿಂದ",
+        "low velocity over the roof and high pressure on the roof\nಮೇಲ್ಛಾವಣಿಯ ಮೇಲಿನ ಕಡಿಮೆ ವೇಗ ಮತ್ತು ಮೇಲ್ಛಾವಣಿಯ ಮೇಲೆ ಹೆಚ್ಚಿನ ಒತ್ತಡದಿಂದ",
+        "high velocity over the roof and high pressure on the roof\nಮೇಲ್ಛಾವಣಿಯ ಮೇಲೆ ಹೆಚ್ಚಿನ ಗಾಳಿಯ ವೇಗ ಮತ್ತು ಮೇಲ್ಛಾವಣಿಯ ಮೇಲೆ ಬಹಳ ಒತ್ತಡ ಇರುವುದರಿಂದ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 35,
+      "id": "a-q35",
+      "part": "1",
+      "stem": "The Electrical conductivity in metals is due to\n\nಲೋಹಗಳಲ್ಲಿ ವಿದ್ಯುತ್ ಪ್ರವಾಹವು ಈ ಕೆಳಕಂಡ ಕಾರಣಗಳಿಂದ ಉಂಟಾಗುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Free electrons in metals\nಲೋಹಗಳಲ್ಲಿನ ಮುಕ್ತ ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳು",
+        "Nucleons in nucleus\nನ್ಯೂಕ್ಲಿಯಸ್‌ಗಳಲ್ಲಿನ ನ್ಯೂಕ್ಲಿಯಾನ್‌ಗಳಿಂದ",
+        "Molecular vibrations\nಅಣುಗಳ ಕಂಪನದಿಂದ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 36,
+      "id": "a-q36",
+      "part": "1",
+      "stem": "Milk is\n\nಹಾಲು ಒಂದು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "a sol\nಸಾಲ್",
+        "an emulsion\nಎಮಲ್ಷನ್",
+        "a gel\nಜೆಲ್",
+        "a solid sol\nಘನ ಸಾಲ್"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 37,
+      "id": "a-q37",
+      "part": "1",
+      "stem": "Which of the following processes is used in the manufacture of tyres ?\n\nಟೈರ್‌ಗಳನ್ನು ಸಿದ್ಧಗೊಳಿಸಲು ಈ ಕೆಳಕಂಡ ಯಾವ ವಿಧಾನವನ್ನು ಅನುಸರಿಸಲಾಗುವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Electrophoresis\nಎಲೆಕ್ಟ್ರೋಫೋರೇಸಿಸ್",
+        "Leaching\nಲೀಚಿಂಗ್",
+        "Dialysis\nಡಯಾಲಿಸಿಸ್",
+        "Vulcanisation\nವಲ್ಕನೈಸೇಷನ್"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 38,
+      "id": "a-q38",
+      "part": "1",
+      "stem": "Elphinstone was the Governor of _____.\n\nಎಲ್ಫಿನ್‌ಸ್ಟೋನ್ _____ ಪ್ರಾಂತ್ಯದ ರಾಜ್ಯಪಾಲರಾಗಿದ್ದರು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bombay\nಬಾಂಬೆ",
+        "Madras\nಮದ್ರಾಸ್",
+        "Pondicherry\nಪಾಂಡಿಚೇರಿ",
+        "Bengal\nಬಂಗಾಳ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 39,
+      "id": "a-q39",
+      "part": "1",
+      "stem": "Which of the following is the most commonly used chemical for ripening of mangoes in India ?\n\nಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವ ರಾಸಾಯನಿಕವನ್ನು ಹೆಚ್ಚಾಗಿ ಭಾರತದಲ್ಲಿ ಮಾವಿನ ಹಣ್ಣುಗಳನ್ನು ಮಾಗಿಸಲು ಬಳಸುತ್ತಾರೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Potassium Iodide\nಪೊಟ್ಯಾಸಿಯಂ ಆಯೋಡೈಡ್",
+        "Silver Iodide\nಸಿಲ್ವರ್ ಆಯೋಡೈಡ್",
+        "Calcium Carbide\nಕ್ಯಾಲ್ಸಿಯಂ ಕಾರ್ಬೈಡ್",
+        "Ammonium Nitrate\nಅಮೋನಿಯಂ ನೈಟ್ರೇಟ್"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 40,
+      "id": "a-q40",
+      "part": "1",
+      "stem": "Which of the following fertilizer contains highest percentage of nitrogen ?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಗೊಬ್ಬರವು ಅತಿ ಹೆಚ್ಚಿನ ಶೇಕಡವಾರು ಸಾರಜನಕವನ್ನು ಹೊಂದಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ammonium nitrate\nಅಮೋನಿಯಂ ನೈಟ್ರೇಟ್",
+        "Urea\nಯೂರಿಯಾ",
+        "Calcium nitrate\nಕ್ಯಾಲ್ಸಿಯಂ ನೈಟ್ರೇಟ್",
+        "Ammonium sulphate\nಅಮೋನಿಯಂ ಸಲ್ಫೇಟ್"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 41,
+      "id": "a-q41",
+      "part": "1",
+      "stem": "The protein present in cartilage is\n\nಯಾವ ಪ್ರೋಟೀನ್ ಕಾರ್ಟಿಲೇಜ್‌ನಲ್ಲಿ ಇರುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Haemoglobin\nಹಿಮೋಗ್ಲೋಬಿನ್",
+        "Myosin\nಮಯೋಸಿನ್",
+        "Collagen\nಕೊಲಾಜೆನ್",
+        "Keratin\nಕೆರಟಿನ್"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 42,
+      "id": "a-q42",
+      "part": "1",
+      "stem": "Aflatoxins are produced by\n\nಈ ಕೆಳಗಿನ ಯಾವುದರಲ್ಲಿ ಅಫ್ಲಾಟೋಕ್ಸಿನ್ ಉತ್ಪತ್ತಿ ಆಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Virus\nವೈರಸ್",
+        "Bacterium\nಬ್ಯಾಕ್ಟೀರಿಯಂ",
+        "Fungi\nಶಿಲೀಂಧ್ರಗಳು",
+        "Nematodes\nದುಂಡು ಜಂತುಹುಳುಗಳು"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 43,
+      "id": "a-q43",
+      "part": "1",
+      "stem": "Which of the following is a Bryophyte ?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಹಾವಸೆ (Bryophyte) ಆಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Club moss\nಕ್ಲಬ್ ಮಾಸ್",
+        "Reindeer moss\nರೇನ್‌ಡೀರ್ ಮಾಸ್",
+        "Irish moss\nಐರಿಶ್ ಮಾಸ್",
+        "Bog moss\nಬೋಗ್ ಮಾಸ್"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 44,
+      "id": "a-q44",
+      "part": "1",
+      "stem": "Gymnosperms lack fruit because they lack\n\nಅನಾವೃತ ಬೀಜ ಸಸ್ಯಗಳಲ್ಲಿ ಹಣ್ಣುಗಳು ಇರುವುದಿಲ್ಲ. ಏಕೆಂದರೆ ಅವು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಒಂದನ್ನು ಹೊಂದಿರುವುದಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ovule\nಅಂಡಕೋಶ",
+        "Ovary\nಅಂಡಾಶಯ",
+        "Embryo\nಭ್ರೂಣ",
+        "Seed\nಬೀಜ"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 45,
+      "id": "a-q45",
+      "part": "1",
+      "stem": "Which of the following is known as “Pond Silk” ?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದನ್ನು “ಹೊಂಡ ರೇಷ್ಮೆ” (Pond Silk) ಎಂದು ಕರೆಯುವರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ulothrix\nಉಲೋತ್ರಿಕ್ಸ್",
+        "Spirogyra\nಸ್ಪೈರೋಗ್ಯೈರಾ",
+        "Nostoc\nನೋಸ್ಟಾಕ್",
+        "Anabaena\nಅನಾಬಿನಾ"
+      ],
+      "sourcePages": [
+        12,
+        11
+      ]
+    },
+    {
+      "n": 46,
+      "id": "a-q46",
+      "part": "1",
+      "stem": "To obtain virus free plants, which of the following technique is preferred ?\n\nವೈರಸ್‌ಮುಕ್ತ ಸಸ್ಯಗಳನ್ನು ಪಡೆಯಲು, ಈ ಕೆಳಗಿನ ಯಾವ ತಂತ್ರಕ್ಕೆ ಪ್ರಾಶಸ್ತ್ಯ ಕೊಡಬೇಕಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Micro propagation\nಮೈಕ್ರೋ ಪ್ರಾಪಗೇಶನ್",
+        "Shoot tip culture\nಕಾಂಡದ ತುದಿಯ ಕಲ್ಚರ್",
+        "Root tip culture\nಬೇರಿನ ತುದಿಯ ಕಲ್ಚರ್",
+        "Grafting\nಗ್ರಾಫ್ಟಿಂಗ್"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 47,
+      "id": "a-q47",
+      "part": "1",
+      "stem": "Which of the following sugar is found in nucleic acid ?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಸಕ್ಕರೆಯು ನ್ಯೂಕ್ಲಿಕ್ ಆಮ್ಲದಲ್ಲಿ ಸಿಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dextrose\nಡೆಕ್ಸ್‌ಟ್ರೋಸ್",
+        "Glucose\nಗ್ಲೂಕೋಸ್",
+        "Deoxyribose\nಡಿಆಕ್ಸಿರೈಬೋಸ್",
+        "Levulose\nಲೆವ್ಯುಲೋಸ್"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 48,
+      "id": "a-q48",
+      "part": "1",
+      "stem": "‘The Deccan Sabha’ was organized by _____.\n\n‘ದಿ ಡೆಕ್ಕನ್ ಸಭಾ’ ದ ಆಯೋಜಕರು ಯಾರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bal Gangadhar Tilak\nಬಾಲಗಂಗಾಧರ ತಿಲಕ್",
+        "P. Ramaswamy\nಪಿ. ರಾಮಸ್ವಾಮಿ",
+        "Gopal Krishna Gokhale\nಗೋಪಾಲಕೃಷ್ಣ ಗೋಖಲೆ",
+        "Pattabhi Sitaramayya\nಪಟ್ಟಾಭಿ ಸೀತಾರಾಮಯ್ಯ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 49,
+      "id": "a-q49",
+      "part": "1",
+      "stem": "Barakah nuclear power plant is located in _____.\n\nಬರಾಖಾ ಅಣು ವಿದ್ಯುತ್ ಸ್ಥಾವರ _____ ನಲ್ಲಿ ಇದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Japan\nಜಪಾನ್",
+        "United Arab Emirates\nಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್",
+        "Iraq\nಇರಾಕ್",
+        "Iran\nಇರಾನ್"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 50,
+      "id": "a-q50",
+      "part": "1",
+      "stem": "Iodine deficiency in human leads to\n\nಮಾನವನಲ್ಲಿ ಅಯೋಡಿನ್ ಕೊರತೆಯು ಯಾವ ಕಾಯಿಲೆಯನ್ನು ಉಂಟು ಮಾಡುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Asthma\nಅಸ್ತಮ",
+        "Kidney stone\nಮೂತ್ರಪಿಂಡದ ಕಲ್ಲು",
+        "Cirrhosis\nಸಿರೋಸಿಸ್",
+        "Goitre\nಗೊಯ್ಟರ್"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 51,
+      "id": "a-q51",
+      "part": "1",
+      "stem": "Animal cells are interconnected with\n\nಎರಡು ಜೀವಕೋಶಗಳ ಮಧ್ಯ ಸಂಪರ್ಕ ಕಲ್ಪಿಸುವ ಭಾಗ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Plasma membrane\nಪ್ಲಾಸ್ಮಾ ಪದರ",
+        "Cell wall\nಕೋಶ ಗೋಡೆ",
+        "Desmosomes\nಡೆಸ್ಮೋಸೋಮ್ಸ್",
+        "Plasmodesmata\nಪ್ಲಾಸ್ಮೋಡೆಸ್ಮಾಟ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 52,
+      "id": "a-q52",
+      "part": "1",
+      "stem": "Curdling of milk in the stomach is due to the action of\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಹಾಲನ್ನು ಮೊಸರಾಗಿ ಹೊಟ್ಟೆಯಲ್ಲಿ ಪರಿವರ್ತನೆ ಮಾಡುವುದು ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Pepsin\nಪೆಪ್ಸಿನ್",
+        "Rennin\nರೆನಿನ್",
+        "HCl\nಎಚ್‌ಸಿಎಲ್ (HCl)",
+        "All of these\nಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 53,
+      "id": "a-q53",
+      "part": "1",
+      "stem": "In humans, Alzheimer’s disease is linked with deficiency of\n\nಮನುಷ್ಯರಲ್ಲಿ ಉಂಟಾಗುವ ‘ಅಲ್ಜೀಮರ್’ ಕಾಯಿಲೆಯು ಯಾವುದರ ಕೊರತೆಯಿಂದ ಉಂಟಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Acetylcholine\nಅಸಿಟೈಲ್‌ಕೋಲೈನ್",
+        "Dopamine\nಡೋಪಮೈನ್",
+        "Glutamic acid\nಗ್ಲುಟಾಮಿಕ್ ಆಸಿಡ್",
+        "Gamma Amino Butyric acid\nಗಮ್ಮ ಅಮ್ಯುನೋ ಬ್ಯುಟರಿಕ್ ಆಸಿಡ್"
+      ],
+      "sourcePages": [
+        14,
+        13
+      ]
+    },
+    {
+      "n": 54,
+      "id": "a-q54",
+      "part": "1",
+      "stem": "Penicillin prevents bacterial growth by\n\nಪೆನಿಸಿಲಿನ್, ಬ್ಯಾಕ್ಟೀರಿಯಾದ ಬೆಳವಣಿಗೆಯನ್ನು ಈ ಕೆಳಗಿನಂತೆ ತಡೆಯುತ್ತದೆ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Inhibiting protein synthesis\nಪ್ರೋಟೀನ್ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಪ್ರತಿಬಂಧಿಸುತ್ತದೆ.",
+        "Inhibiting cell wall synthesis\nಸೆಲ್ ವಾಲ್ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಪ್ರತಿಬಂಧಿಸುತ್ತದೆ.",
+        "Attacking cell membrane\nಜೀವಕೋಶ ಪೊರೆಯನ್ನು ಆಕ್ರಮಿಸುವುದು (Attacking).",
+        "Damaging DNA\nಡಿಎನ್‌ಎ ಗೆ ಹಾನಿ ಮಾಡುವ ಮೂಲಕ"
+      ],
+      "sourcePages": [
+        14,
+        13
+      ]
+    },
+    {
+      "n": 55,
+      "id": "a-q55",
+      "part": "1",
+      "stem": "Which of the following protein was sequenced by Frederick Sanger ?\n\nಫ್ರೆಡರಿಕ್ ಸ್ಯಾಂಗರ್ ಅನುಕ್ರಮಗೊಳಿಸಿದ ಪ್ರೋಟೀನ್ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Myosin\nಮಯೋಸಿನ್",
+        "Myoglobulin\nಮಯೋಗ್ಲೋಬುಲಿನ್",
+        "Haemoglobulin\nಹಿಮೋಗ್ಲೋಬುಲಿನ್",
+        "Insulin\nಇನ್ಸುಲಿನ್"
+      ],
+      "sourcePages": [
+        14,
+        13
+      ]
+    },
+    {
+      "n": 56,
+      "id": "a-q56",
+      "part": "1",
+      "stem": "During an overnight fast, the major source of blood glucose is\n\nರಾತ್ರಿಯ ಉಪವಾಸದ ಸಮಯದಲ್ಲಿ, _____ ರಕ್ತದಲ್ಲಿನ ಗ್ಲೂಕೋಸ್‌ನ ಪ್ರಮುಖ ಮೂಲವಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dietary glucose from the intestine\nಕರುಳಿನಿಂದ ಆಹಾರದ ಗ್ಲೂಕೋಸ್",
+        "Hepatic glycogenolysis\nಹೆಪಾಟಿಕ್ ಗ್ಲೈಕೋಜೆನೋಲಿಸಿಸ್",
+        "Gluconeogenesis\nಗ್ಲುಕೋನಿಯೋಜೆನೆಸಿಸ್",
+        "Muscle glycogenolysis\nಸ್ನಾಯು ಗ್ಲೈಕೋಜೆನೋಲಿಸಿಸ್"
+      ],
+      "sourcePages": [
+        14,
+        13
+      ]
+    },
+    {
+      "n": 57,
+      "id": "a-q57",
+      "part": "1",
+      "stem": "All anti-inflammatory agents relieve pain and fever by reducing the production of\n\n_____ ಉತ್ಪಾದನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರ ಮೂಲಕ ಎಲ್ಲಾ ಪ್ರತಿ-ಇನ್‌ಫ್ಲಮೇಟರಿ ಏಜೆಂಟ್‌ಗಳು ನೋವು ಮತ್ತು ಜ್ವರವನ್ನು ನಿವಾರಿಸುತ್ತವೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Prostaglandins\nಪ್ರೋಸ್ಟಾಗ್ಲಾಂಡಿನ್ಸ್",
+        "Leukotrienes\nಲ್ಯುಕೋಟ್ರಿಯನ್ಸ್",
+        "Thromboxanes\nಥ್ರೊಂಬೋಕ್ಸೇನ್ಸ್",
+        "Proteoglycans\nಪ್ರೋಟಿಯೋಗ್ಲೈಕಾನ್ಸ್"
+      ],
+      "sourcePages": [
+        14,
+        13
+      ]
+    },
+    {
+      "n": 58,
+      "id": "a-q58",
+      "part": "1",
+      "stem": "The polarity of water molecule is due to\n\nನೀರಿನ ಅಣುವಿನ ಧ್ರುವೀಯತೆಗೆ ಕಾರಣ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Difference in electro negativity of oxygen and hydrogen atoms in water\nನೀರಿನಲ್ಲಿ ಆಮ್ಲಜನಕ ಮತ್ತು ಹೈಡ್ರೋಜನ್ ಪರಮಾಣುಗಳ ಎಲೆಕ್ಟ್ರೋನೆಗಟಿವಿಟಿಯಲ್ಲಿ ವ್ಯತ್ಯಾಸ.",
+        "The readily ionising behaviour of water\nನೀರಿನ ಸುಲಭವಾಗಿ ಆಯಾನೀಕರಿಸುವ ವರ್ತನೆ.",
+        "The positive charge of water molecule\nನೀರಿನ ಅಣುವಿನ ಧನಾತ್ಮಕ ಆವೇಶ.",
+        "The negative charge of water molecule\nನೀರಿನ ಅಣುವಿನ ಋಣಾತ್ಮಕ ಆವೇಶ."
+      ],
+      "sourcePages": [
+        14,
+        13
+      ]
+    },
+    {
+      "n": 59,
+      "id": "a-q59",
+      "part": "1",
+      "stem": "Melting temperature of DNA is the temperature at which\n\nಡಿಎನ್‌ಎ ದ ಕರಗುವ ತಾಪಮಾನದಲ್ಲಿ _____ ಆಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Solid DNA becomes liquid\nಘನ ಡಿಎನ್‌ಎ ದ್ರವವಾಗುತ್ತದೆ",
+        "Liquid DNA evaporates\nದ್ರವ ಡಿಎನ್‌ಎ ಆವಿಯಾಗುತ್ತದೆ",
+        "DNA changes from double helix into supercoiled DNA\nಡಿಎನ್‌ಎ ಡಬಲ್ ಹೆಲಿಕ್ಸ್‌ನಿಂದ ಸೂಪರ್ ಕಾಯಲ್ಡ್ ಡಿಎನ್‌ಎ ಆಗಿ ಬದಲಾಗುತ್ತದೆ",
+        "Native double helical DNA is denatured\nಸ್ಥಳೀಯ ಡಬಲ್ ಹೆಲಿಕಲ್ ಡಿಎನ್‌ಎ ಡಿನ್ಯಾಚುರ್ ಆಗುತ್ತದೆ"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 60,
+      "id": "a-q60",
+      "part": "1",
+      "stem": "Which component is used to adulterate turmeric powder ?\n\nಅರಿಶಿನ ಪುಡಿಯನ್ನು ಕಲಬೆರಕೆ ಮಾಡಲು ಯಾವ ಘಟಕವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Lead chromate\nಸೀಸದ ಕ್ರೋಮೇಟ್",
+        "Calcium phosphate\nಕ್ಯಾಲ್ಸಿಯಂ ಫಾಸ್ಫೇಟ್",
+        "Potassium dichromate\nಪೊಟ್ಯಾಸಿಯಂ ಡೈಕ್ರೋಮೇಟ್",
+        "Lead phosphate\nಸೀಸದ ಫಾಸ್ಫೇಟ್"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 61,
+      "id": "a-q61",
+      "part": "1",
+      "stem": "Synthesis of DNA is also known as\n\nಡಿಎನ್‌ಎ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಹೀಗೂ ಕರೆಯುತ್ತಾರೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Duplication\nನಕಲು",
+        "Replication\nಪುನರಾವರ್ತನೆ",
+        "Transcription\nಪ್ರತಿಲೇಖನ",
+        "Translation\nಅನುವಾದ"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 62,
+      "id": "a-q62",
+      "part": "1",
+      "stem": "Sustainable Action for Transforming Human capital (SATH) program was launched by\n\nಮಾನವ ಬಂಡವಾಳವನ್ನು ಪರಿವರ್ತಿಸುವ ಸುಸ್ಥಿರ ಕ್ರಿಯೆ (SATH) ಕಾರ್ಯಕ್ರಮವನ್ನು ಜಾರಿಗೊಳಿಸಿದ್ದು _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "NITI Aayog\nಎನ್‌ಐಟಿಐ (NITI) ಆಯೋಗ್",
+        "Ministry of Human Resource Development\nಮಾನವ ಸಂಪನ್ಮೂಲ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ",
+        "World Bank and Ministry of Human Resource Development\nವಿಶ್ವ ಬ್ಯಾಂಕ್ ಮತ್ತು ಮಾನವ ಸಂಪನ್ಮೂಲ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 63,
+      "id": "a-q63",
+      "part": "1",
+      "stem": "The term “Maximum Allowable Post-manufacturing Expenses” (MAPE), frequently seen in the news, is used in which context ?\n\nಆಗಾಗ್ಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬರುವ “ಗರಿಷ್ಠ ಅನುಮತಿಸಬಹುದಾದ ಪೂರ್ವ ಉತ್ಪಾದನಾ ವೆಚ್ಚಗಳು” (MAPE) ಎಂಬ ಪದವನ್ನು ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Agro-process Industries\nಕೃಷಿ ಪ್ರಕ್ರಿಯೆ ಕೈಗಾರಿಕೆಗಳು",
+        "Pharmaceutical Policy\nಔಷಧೀಯ ನೀತಿ",
+        "Automobile Industries\nಆಟೋಮೊಬೈಲ್ ಕೈಗಾರಿಕೆಗಳು",
+        "Data Centres\nದತ್ತಾಂಶ ಕೇಂದ್ರಗಳು"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 64,
+      "id": "a-q64",
+      "part": "1",
+      "stem": "Which hormone is detected in urine for pregnancy test ?\n\nಗರ್ಭಧಾರಣೆಯ ಪರೀಕ್ಷೆಗಾಗಿ ಮೂತ್ರದಲ್ಲಿ ಯಾವ ಹಾರ್ಮೋನ್‌ ಅನ್ನು ಪತ್ತೆ ಮಾಡಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Insulin\nಇನ್ಸುಲಿನ್",
+        "Testosterone\nಟೆಸ್ಟೋಸ್ಟೆರಾನ್",
+        "Human chorionic gonadotropin\nಮಾನವ ಕೋರಿಯಾನಿಕ್ ಗೊನಡೋಟ್ರೋಪಿನ್",
+        "Oxytocin\nಆಕ್ಸಿಟೋಸಿನ್"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 65,
+      "id": "a-q65",
+      "part": "1",
+      "stem": "The sector which attracts the highest FDI equity inflows in India is\n\nಭಾರತದಲ್ಲಿ ಅತಿಹೆಚ್ಚು ಎಫ್‌ಡಿಐ ಇಕ್ವಿಟಿ ಒಳಹರಿವನ್ನು ಆಕರ್ಷಿಸುವ ಕ್ಷೇತ್ರ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Telecommunications\nದೂರಸಂಪರ್ಕ",
+        "Hotel and Tourism\nಹೋಟೆಲ್ ಮತ್ತು ಪ್ರವಾಸೋದ್ಯಮ",
+        "Drugs and Pharmaceuticals\nಡ್ರಗ್ಸ್ ಮತ್ತು ಫಾರ್ಮಾಸ್ಯುಟಿಕಲ್ಸ್",
+        "Services\nಸೇವೆಗಳು"
+      ],
+      "sourcePages": [
+        16,
+        15
+      ]
+    },
+    {
+      "n": 66,
+      "id": "a-q66",
+      "part": "1",
+      "stem": "The Financial Stability Report is released by the Reserve Bank of India\n\nಹಣಕಾಸು ಸ್ಥಿರತೆ ವರದಿಯನ್ನು ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ _____ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Once in a year\nವರ್ಷಕ್ಕೊಮ್ಮೆ",
+        "Twice in a year\nವರ್ಷದಲ್ಲಿ ಎರಡು ಬಾರಿ",
+        "Once in every month\nಪ್ರತಿ ತಿಂಗಳಿಗೊಮ್ಮೆ",
+        "Once in a quarter\nಪ್ರತಿ ಮೂರು ತಿಂಗಳಿಗೊಮ್ಮೆ"
+      ],
+      "sourcePages": [
+        16,
+        15
+      ]
+    },
+    {
+      "n": 67,
+      "id": "a-q67",
+      "part": "1",
+      "stem": "The Global Risks Report 2021 was released by\n\nಜಾಗತಿಕ ಅಪಾಯಗಳ ವರದಿ 2021 ಅನ್ನು ಬಿಡುಗಡೆಗೊಳಿಸಿದವರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "World Bank\nವಿಶ್ವ ಬ್ಯಾಂಕ್",
+        "International Monetary Fund\nಅಂತರರಾಷ್ಟ್ರೀಯ ಹಣಕಾಸು ನಿಧಿ",
+        "World Trade Organisation\nವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆ",
+        "World Economic Forum\nವಿಶ್ವ ಆರ್ಥಿಕ ವೇದಿಕೆ"
+      ],
+      "sourcePages": [
+        16,
+        15
+      ]
+    },
+    {
+      "n": 68,
+      "id": "a-q68",
+      "part": "1",
+      "stem": "Project Kirana aims to\n\nಪ್ರಾಜೆಕ್ಟ್ ಕಿರಣಾ (Project Kirana) ದ ಗುರಿ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Enable retail sellers\nಚಿಲ್ಲರೆ ಮಾರಾಟಗಾರರನ್ನು ಬೆಂಬಲಿಸುವುದು.",
+        "Enable women entrepreneurs\nಮಹಿಳಾ ಉದ್ಯಮಿಗಳನ್ನು ಬೆಂಬಲಿಸುವುದು.",
+        "Enable farmers\nರೈತರನ್ನು ಬೆಂಬಲಿಸುವುದು.",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        16,
+        15
+      ]
+    },
+    {
+      "n": 69,
+      "id": "a-q69",
+      "part": "1",
+      "stem": "“Pradhan Mantri Vaya Vandana Yojana” (PMVVY) for senior citizens is offered by _____.\n\nಹಿರಿಯ ನಾಗರಿಕರಿಗಾಗಿ “ಪ್ರಧಾನ ಮಂತ್ರಿ ವಯ ವಂದನ ಯೋಜನೆ” (PMVVY) ಯನ್ನು _____ ರಿಂದ ನೀಡಲ್ಪಟ್ಟಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "General Insurance Company\nಸಾಮಾನ್ಯ ವಿಮಾ ಕಂಪನಿ",
+        "United India Insurance Company\nಯುನೈಟೆಡ್ ಇಂಡಿಯಾ ವಿಮಾ ಕಂಪನಿ",
+        "Bajaj Allianz Life Insurance Company\nಬಜಾಜ್ ಅಲಿಯಾನ್ಸ್ ಜೀವ ವಿಮಾ ಕಂಪನಿ",
+        "Life Insurance Corporation of India\nಭಾರತದ ಜೀವ ವಿಮಾ ನಿಗಮ"
+      ],
+      "sourcePages": [
+        16,
+        15
+      ]
+    },
+    {
+      "n": 70,
+      "id": "a-q70",
+      "part": "1",
+      "stem": "United Nations Investment Promotion Award, 2020 was given to\n\nವಿಶ್ವಸಂಸ್ಥೆಯ ಹೂಡಿಕೆ ಪ್ರಚಾರ (UNIPA) ಪ್ರಶಸ್ತಿ, 2020 ನ್ನು ಯಾರಿಗೆ ನೀಡಲಾಯಿತು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Invest India\nಇನ್ವೆಸ್ಟ್ ಇಂಡಿಯಾ",
+        "Make in India\nಮೇಕ್ ಇನ್ ಇಂಡಿಯಾ",
+        "India Trade Promotion Organisation\nಭಾರತ ವ್ಯಾಪಾರ ಪ್ರಚಾರ ಸಂಸ್ಥೆ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        16,
+        15
+      ]
+    },
+    {
+      "n": 71,
+      "id": "a-q71",
+      "part": "1",
+      "stem": "Which one of the following elements occurs most abundantly in our universe ?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವ ಮೂಲ ಧಾತು ನಮ್ಮ ಬ್ರಹ್ಮಾಂಡದಲ್ಲಿ ಅತ್ಯಂತ ಹೇರಳವಾಗಿ ದೊರೆಯುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Hydrogen\nಹೈಡ್ರೋಜನ್",
+        "Nitrogen\nಸಾರಜನಕ",
+        "Helium\nಹೀಲಿಯಂ",
+        "Oxygen\nಆಮ್ಲಜನಕ"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 72,
+      "id": "a-q72",
+      "part": "1",
+      "stem": "The Banking Regulation Amendment Bill, 2020 passed by the Parliament is not applicable to\n\nಬ್ಯಾಂಕಿಂಗ್ ನಿಯಂತ್ರಣ ತಿದ್ದುಪಡಿ ಮಸೂದೆ, 2020 ಇದಕ್ಕೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Primary Agricultural Credit Societies.\nಪ್ರಾಥಮಿಕ ಕೃಷಿ ಸಾಲ ಸಂಘಗಳು",
+        "Co-operative Society whose primary object and principal business is providing of long-term finance for agricultural development.\nಕೃಷಿ ಅಭಿವೃದ್ಧಿಗಾಗಿ ದೀರ್ಘಕಾಲೀನ ಹಣಕಾಸು ನೆರವನ್ನು ಒದಗಿಸುವುದೇ ತಮ್ಮ ಪ್ರಾಥಮಿಕ ಉದ್ದೇಶ ಮತ್ತು ಪ್ರಧಾನ ವ್ಯವಹಾರವಾಗಿ ಮಾಡಿಕೊಂಡಿರುವ ಸಹಕಾರಿ ಸಂಘಗಳು.",
+        "Both (1) and (2)\n(1) ಮತ್ತು (2) ಎರಡೂ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 73,
+      "id": "a-q73",
+      "part": "1",
+      "stem": "“Utkarsh 2022”, seen in news recently refers to\n\nಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿ ಕಂಡುಬಂದ “ಉತ್ಕರ್ಷ್ 2022” ಯಾವುದನ್ನು ಉಲ್ಲೇಖಿಸುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A roadmap to double farmers’ income by 2022\n2022ರ ವೇಳೆಗೆ ರೈತರ ಆದಾಯವನ್ನು ದ್ವಿಗುಣಗೊಳಿಸುವ ಮಾರ್ಗಸೂಚಿ",
+        "A medium-term strategy framework of RBI for evolving macro-economic environment in the country\nದೇಶದಲ್ಲಿ ಸ್ಥೂಲ-ಆರ್ಥಿಕ ವಾತಾವರಣವನ್ನು ವಿಕಸಿಸಲು ಆರ್‌ಬಿಐ ನ ಮಧ್ಯಮ-ಅವಧಿಯ ಕಾರ್ಯತಂತ್ರದ ಚೌಕಟ್ಟು",
+        "A Railways project to develop rakes as part of upgradation of its mail/express trains\nರೈಲ್ವೆ ತನ್ನ ಮೇಲ್/ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲುಗಳ ನವೀಕರಣದ ಭಾಗವಾಗಿ ರೇಕ್‌ಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುವ ಯೋಜನೆ",
+        "NITI Aayog’s strategy to build a New India by 2022\n2022ರ ವೇಳೆಗೆ ಹೊಸ ಭಾರತವನ್ನು ನಿರ್ಮಿಸಲು ಎನ್‌ಐಟಿಐ ಆಯೋಗ (NITI Aayog) ದ ಕಾರ್ಯತಂತ್ರ"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 74,
+      "id": "a-q74",
+      "part": "1",
+      "stem": "Which state has recently launched a digital literacy programme titled “I am also Digital” ?\n\nಯಾವ ರಾಜ್ಯವು “ನಾನೂ ಕೂಡ ಡಿಜಿಟಲ್” ಎಂಬ ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತಾ ಕಾರ್ಯಕ್ರಮವನ್ನು ಇತ್ತೀಚೆಗೆ ಜಾರಿಗೊಳಿಸಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Odisha\nಒಡಿಶಾ",
+        "Kerala\nಕೇರಳ",
+        "Karnataka\nಕರ್ನಾಟಕ",
+        "Tamil Nadu\nತಮಿಳುನಾಡು"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 75,
+      "id": "a-q75",
+      "part": "1",
+      "stem": "Match List-I with List-II and select the correct answers using the codes given below the lists.\n\n|List-I|List-II|\n|A. Shifting cultivation|i. Pygmies|\n|B. Pastoralism|ii. Eskimos|\n|C. Hunters and food gatherers|iii. Kirghiz|\n|D. Hunters|iv. Rengmas|\n\nCodes : A, B, C, D\n\nಪಟ್ಟಿ-I ನ್ನು ಪಟ್ಟಿ-II ರೊಂದಿಗೆ ಹೊಂದಿಸಿ ಮತ್ತು ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಸರಿಯುತ್ತರ ಆಯ್ಕೆ ಮಾಡಿ.\n\n|ಪಟ್ಟಿ-I|ಪಟ್ಟಿ-II|\n|A. ವರ್ಗಾವಣೆ ಬೇಸಾಯ|i. ಪಿಗ್ಮಿಗಳು|\n|B. ಪಶುಸಾಕಾಣಿಕೆ|ii. ಎಸ್ಕಿಮೋ|\n|C. ಬೇಟೆಗಾರರು ಮತ್ತು ಆಹಾರ ಸಂಗ್ರಹಕರು|iii. ಕಿರ್ಗಿಜ್‌ರು|\n|D. ಬೇಟೆಗಾರರು|iv. ರೆಂಗ್ಮಾಸ್|\n\nಸಂಕೇತಗಳು : A, B, C, D",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "i ii iii iv",
+        "i iii ii iv",
+        "iv i iii ii",
+        "iv iii i ii"
+      ],
+      "sourcePages": [
+        18,
+        17
+      ]
+    },
+    {
+      "n": 76,
+      "id": "a-q76",
+      "part": "1",
+      "stem": "With reference to Attorney General of India, which of the following statements are correct ?\nA. Argues issue related to Indian Government only in Supreme Court\nB. Argues issue related to Indian Government both in Supreme Court and High Court\nC. He/she can attend any Court in India\nD. He/she can be a legal advisor for full time\n\nಭಾರತದ ಅಟಾರ್ನಿ ಜನರಲ್‌ಗೆ ಸಂಬಂಧಿಸಿದಂತೆ, ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಸರಿಯಾದ ಹೇಳಿಕೆ ಯಾವುದು ?\nA. ಭಾರತ ಸರ್ಕಾರಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ನಲ್ಲಿ ಮಾತ್ರ ವಾದಿಸುವುದು.\nB. ಭಾರತ ಸರ್ಕಾರಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಸುಪ್ರೀಂಕೋರ್ಟ್ ಮತ್ತು ಹೈಕೋರ್ಟ್ ಎರಡರಲ್ಲಿಯೂ ವಾದಿಸುವುದು.\nC. ಇವರು ಭಾರತದಾದ್ಯಂತ ಯಾವುದೇ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಹಾಜರಾಗಬಹುದು.\nD. ಇವರು ಪೂರ್ಣಕಾಲಿಕ ಕಾನೂನು ಸಲಹೆಗಾರರಾಗಿರುತ್ತಾರೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A, B, C & D\nA, B, C ಮತ್ತು D",
+        "B, C & D\nB, C ಮತ್ತು D",
+        "A & B only\nA ಮತ್ತು B ಮಾತ್ರ",
+        "A, B & C only\nA, B ಮತ್ತು C ಮಾತ್ರ"
+      ],
+      "sourcePages": [
+        18,
+        17
+      ]
+    },
+    {
+      "n": 77,
+      "id": "a-q77",
+      "part": "1",
+      "stem": "The major atmospheric by product of photosynthesis is\n\nದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯ ಉಪ ಉತ್ಪನ್ನಗಳಲ್ಲಿ ಪ್ರಮುಖವಾದ ವಾತಾವರಣದ ಉಪ ಉತ್ಪನ್ನ _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Nitrogen\nಸಾರಜನಕ",
+        "Water\nನೀರು",
+        "Carbon dioxide\nಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್",
+        "Oxygen\nಆಮ್ಲಜನಕ"
+      ],
+      "sourcePages": [
+        18,
+        17
+      ]
+    },
+    {
+      "n": 78,
+      "id": "a-q78",
+      "part": "1",
+      "stem": "Aspartane which is more sweeter than sucrose is\n\nಆಸ್ಪರ್ಟೇನ್ ಸಕ್ಕರೆಗಿಂತ ಸಿಹಿಯಾದುದು. ಇದು _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "a disaccharide\nಡೈಸ್ಯಾಕರೈಡ್",
+        "a monosaccharide\nಮೊನೋಸ್ಯಾಕರೈಡ್",
+        "a amino acid\nಅಮೈನೋ ಆಮ್ಲ",
+        "a dipeptide\nಡೈಪೆಪ್ಟೈಡ್"
+      ],
+      "sourcePages": [
+        18,
+        17
+      ]
+    },
+    {
+      "n": 79,
+      "id": "a-q79",
+      "part": "1",
+      "stem": "Polypeptides are linear polymers made up of\n\nಪಾಲಿಪೆಪ್ಟೈಡ್‌ಗಳು _____ ನಿಂದ ಮಾಡಲ್ಪಟ್ಟ ರೇಖೀಯ ಪಾಲಿಮರ್‌ಗಳಾಗಿವೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Fatty acids\nಕೊಬ್ಬಿನಾಮ್ಲಗಳು",
+        "Sugars\nಸಕ್ಕರೆಗಳು",
+        "Amino acids\nಅಮೈನೋ ಆಮ್ಲಗಳು",
+        "Nucleotides\nನ್ಯೂಕ್ಲಿಯೋಟೈಡ್‌ಗಳು"
+      ],
+      "sourcePages": [
+        18,
+        17
+      ]
+    },
+    {
+      "n": 80,
+      "id": "a-q80",
+      "part": "1",
+      "stem": "Which of the following is the longest express way in India ?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಭಾರತದ ಅತಿ ಉದ್ದದ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ದಾರಿ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Yamuna Express way\nಯಮುನಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ದಾರಿ",
+        "Agra-Lucknow Express way\nಆಗ್ರಾ – ಲಖ್ನೋ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ದಾರಿ",
+        "Himalayan Express way\nಹಿಮಾಲಯನ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ದಾರಿ",
+        "Delhi – Meerut Express way\nದೆಹಲಿ – ಮೀರತ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ದಾರಿ"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 81,
+      "id": "a-q81",
+      "part": "1",
+      "stem": "_____ hormone regulates water level in the human body.\n\nಮಾನವ ಶರೀರದಲ್ಲಿ ನೀರಿನ ಮಟ್ಟವನ್ನು _____ ಹಾರ್ಮೋನ್ ನಿಯಂತ್ರಿಸುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "ACTH\nಎಸಿಟಿಎಚ್ (ACTH)",
+        "ADH\nಎಡಿಎಚ್ (ADH)",
+        "FSH\nಎಫ್‌ಎಸ್‌ಎಚ್ (FSH)",
+        "Epinephrine\nಎಪಿನೆಫ್ರಿನ್ (Epinephrine)"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 82,
+      "id": "a-q82",
+      "part": "1",
+      "stem": "The “CHAMPIONS” portal was launched by the Prime Minister for resolving the grievances of _____.\n\n_____ ನ ಕುಂದುಕೊರತೆಗಳನ್ನು ಬಗೆಹರಿಸಲು ಪ್ರಧಾನ ಮಂತ್ರಿಗಳು “ಚಾಂಪಿಯನ್ಸ್” ಪೋರ್ಟಲ್‌ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿದರು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Health Care Sector\nಆರೋಗ್ಯ ಪಾಲನಾ ವಲಯ",
+        "Agriculture Sector\nಕೃಷಿ ವಲಯ",
+        "Micro Small and Medium (MSME) Sector\nಸೂಕ್ಷ್ಮ ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ವಲಯ (MSME)",
+        "Education Sector\nಶಿಕ್ಷಣ ವಲಯ"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 83,
+      "id": "a-q83",
+      "part": "1",
+      "stem": "‘Atal tunnel’ is a highway tunnel, which is built under the _____.\n\n‘ಅಟಲ್ ಸುರಂಗ’ವು ಒಂದು ಹೆದ್ದಾರಿ ಮಾರ್ಗವಾಗಿದ್ದು, ಇದನ್ನು _____ ರಡಿ ನಿರ್ಮಿಸಲಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Khardung La pass\nಖಾರ್ದುಂಗ್ ಲಾ ಪಾಸ್",
+        "Rohtang La pass\nರೋಹ್ಟಾಂಗ್ ಲಾ ಪಾಸ್",
+        "Zoji La pass\nಜೋಜಿ ಲಾ ಪಾಸ್",
+        "Nathu La pass\nನಾಥು ಲಾ ಪಾಸ್"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 84,
+      "id": "a-q84",
+      "part": "1",
+      "stem": "Which Indian journalist has been chosen as the recipient of 2019-20 PEN Gauri Lankesh Award ?\n\nಯಾವ ಪತ್ರಕರ್ತರಿಗೆ 2019-20 ರ ಪೆನ್ ಗೌರಿ ಲಂಕೇಶ್ ಪ್ರಶಸ್ತಿಯನ್ನು ನೀಡಲಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ravish Kumar\nರವೀಶ್ ಕುಮಾರ್",
+        "Yusuf Jameel\nಯೂಸುಫ್ ಜಮೀಲ್",
+        "N. Ram\nಎನ್. ರಾಮ್",
+        "Prannoy Roy\nಪ್ರಣಯ್ ರಾಯ್"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 85,
+      "id": "a-q85",
+      "part": "1",
+      "stem": "Polishing of rice and repeated washing of rice removes the vitamin\n\nಅಕ್ಕಿಗೆ ಹೊಳಪು ಕೊಡುವುದರಿಂದ ಅಥವಾ ಅಕ್ಕಿಯನ್ನು ಪದೇ ಪದೇ ತೊಳೆಯುವುದರಿಂದ _____ ವಿಟಮಿನ್ ಅನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Thiamine\nಥೈಯಾಮಿನ್",
+        "Riboflavin\nರೈಬೋಫ್ಲೇವಿನ್",
+        "Niacin\nನಿಯಾಸಿನ್",
+        "Biotin\nಬಯೋಟಿನ್"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 86,
+      "id": "a-q86",
+      "part": "1",
+      "stem": "Rancidity of oils and fats is caused by _____.\n\nತೈಲಗಳು ಮತ್ತು ಕೊಬ್ಬಿನ ತೀವ್ರತೆಯು _____ ರಿಂದ ಉಂಟಾಗುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Hydrolysis of triglycerides\nಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳ ಜಲವಿಚ್ಛೇದನೆ",
+        "Oxidation of unsaturated glycerides\nಅಪರ್ಯಾಪ್ತ ಗ್ಲಿಸರೈಡ್‌ಗಳ ಆಕ್ಸಿಡೀಕರಣ",
+        "Both (1) and (2)\n(1) ಮತ್ತು (2) ಎರಡೂ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 87,
+      "id": "a-q87",
+      "part": "1",
+      "stem": "Buddhism gave more importance to _____ life.\n\nಬೌದ್ಧ ಧರ್ಮವು _____ ಜೀವನಕ್ಕೆ ಹೆಚ್ಚು ಮಹತ್ವವನ್ನು ನೀಡಿತ್ತು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Urban\nನಗರ",
+        "Rural\nಗ್ರಾಮೀಣ",
+        "Cosmopolitan\nಸಮದರ್ಶಿ",
+        "Forest\nಅರಣ್ಯ"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 88,
+      "id": "a-q88",
+      "part": "1",
+      "stem": "Which one of the following items did not constitute the Roman export to India ?\n\nಭಾರತಕ್ಕೆ ರೋಮನ್‌ನಿಂದ ರಫ್ತಾಗುತ್ತಿದ್ದ ವಸ್ತುಗಳ ಪಟ್ಟಿಯಲ್ಲಿ ಕೆಳಗಿನ ಯಾವುದು ಒಳಗೊಂಡಿರಲಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Wine-Amphorae\nದ್ರಾಕ್ಷಾರಸ ಜಾಡಿ",
+        "Dry-fruits\nಒಣ ಹಣ್ಣುಗಳು",
+        "Arretine ware\nಅರೆಟೈನ್ ಮಡಕೆಗಳು",
+        "Gold and Silver coins\nಚಿನ್ನ ಮತ್ತು ಬೆಳ್ಳಿಯ ನಾಣ್ಯಗಳು"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 89,
+      "id": "a-q89",
+      "part": "1",
+      "stem": "_____ was appointed as judge by Mohammad Bin Tughlaq.\n\nಮಹಮ್ಮದ್ ಬಿನ್ ತುಘಲಕ್ _____ ನನ್ನು ನ್ಯಾಯಾಧೀಶನನ್ನಾಗಿ ನೇಮಿಸಿದ್ದನು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Marco Polo\nಮಾರ್ಕೋ ಪೋಲೋ",
+        "Ibn Battuta\nಇಬ್ನ್ ಬತೂತಾ",
+        "Al Istakhri\nಅಲ್ ಇಸ್ತಾಖ್ರಿ",
+        "Al Masudi\nಅಲ್ ಮಸೂದಿ"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 90,
+      "id": "a-q90",
+      "part": "1",
+      "stem": "Jaroka-i-Darshan was the brain child of\n\nಜರೋಕ – ಇ – ದರ್ಶನ್ ಯಾರ ಚಿಂತನೆಯ ಕೂಸಾಗಿತ್ತು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Babur\nಬಾಬರ್",
+        "Jahangir\nಜಹಾಂಗೀರ್",
+        "Akbar\nಅಕ್ಬರ್",
+        "Aurangazeb\nಔರಂಗಜೇಬ್"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 91,
+      "id": "a-q91",
+      "part": "1",
+      "stem": "After Kabir’s death, his tomb was built in\n\nಕಬೀರನ ಮರಣದ ತರುವಾಯ ಆತನ ಗೋರಿಯನ್ನು ಎಲ್ಲಿ ಕಟ್ಟಲಾಯಿತು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Varanasi\nವಾರಣಾಸಿ",
+        "Gorakhpur\nಗೋರಖ್‌ಪುರ",
+        "Maghar\nಮಘರ್",
+        "Basti\nಬಸ್ತಿ"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 92,
+      "id": "a-q92",
+      "part": "1",
+      "stem": "An example of amino acid containing benzene ring is _____.\n\nಬೆಂಜೀನ್ ರಿಂಗ್ ಹೊಂದಿರುವ ಅಮೈನೋ ಆಮ್ಲಕ್ಕೆ _____ ಉದಾಹರಣೆಯಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Tyrosine\nಟೈರೋಸಿನ್",
+        "Alanine\nಅಲನೈನ್",
+        "Lysine\nಲೈಸಿನ್",
+        "Serine\nಸರೈನ್"
+      ],
+      "sourcePages": [
+        20,
+        19
+      ]
+    },
+    {
+      "n": 93,
+      "id": "a-q93",
+      "part": "1",
+      "stem": "Where did Britishers open their first factory in Eastern India ?\n\nಪೂರ್ವ ಭಾರತದಲ್ಲಿ ಬ್ರಿಟಿಷರು ಮೊದಲ ಫ್ಯಾಕ್ಟರಿಯನ್ನು ತೆರೆದಿದ್ದು ಯಾವ ಸ್ಥಳದಲ್ಲಿ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bengal\nಬಂಗಾಳ",
+        "Bihar\nಬಿಹಾರ",
+        "Orissa\nಒರಿಸ್ಸಾ",
+        "Assam\nಅಸ್ಸಾಂ"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 94,
+      "id": "a-q94",
+      "part": "1",
+      "stem": "Who declared his motto as “No religion, no caste and no God for mankind” ?\n\n“ಧರ್ಮ ಇಲ್ಲ, ಜಾತಿ ಇಲ್ಲ ಮತ್ತು ಮಾನವ ಕುಲಕ್ಕೆ ದೇವರಿಲ್ಲ” ಎಂಬ ತಮ್ಮ ಉದ್ದೇಶವನ್ನು ಯಾರು ಘೋಷಿಸಿದರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Shri Narayana Guru\nಶ್ರೀ ನಾರಾಯಣ ಗುರು",
+        "Ramaswamy Naiker\nರಾಮಸ್ವಾಮಿ ನಾಯ್ಕರ್",
+        "Jyotiba Phule\nಜ್ಯೋತಿಬಾ ಫುಲೆ",
+        "Shadaran Ayyappan\nಶದರನ್ ಅಯ್ಯಪ್ಪನ್"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 95,
+      "id": "a-q95",
+      "part": "1",
+      "stem": "The famous work ‘Vijayanagara: The Origin of the City and the Empire’ was written by\n\n‘ವಿಜಯನಗರ : ದಿ ಒರಿಜಿನ್ ಆಫ್ ದಿ ಸಿಟಿ ಅಂಡ್ ದಿ ಎಂಪೈರ್’ ಪ್ರಖ್ಯಾತ ಕೃತಿಯ ಲೇಖಕರು _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Venkataramanayya N.\nವೆಂಕಟರಮಣಯ್ಯ, ಎನ್.",
+        "Aiyangar S.K.\nಅಯ್ಯಂಗಾರ್ ಎಸ್.ಕೆ.",
+        "Venkataratnam A.V.\nವೆಂಕಟರತ್ನಂ ಎ.ವಿ.",
+        "Burton Stain\nಬರ್ಟನ್ ಸ್ಟೈನ್"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 96,
+      "id": "a-q96",
+      "part": "1",
+      "stem": "Who was the British Governor General during fourth Anglo-Mysore War ?\n\nನಾಲ್ಕನೆಯ ಆಂಗ್ಲೋ – ಮೈಸೂರು ಯುದ್ಧ ನಡೆದಾಗ ಯಾರು ಬ್ರಿಟೀಷ್ ಗವರ್ನರ್ ಜನರಲ್ ಆಗಿದ್ದರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Lord Warren Hastings\nಲಾರ್ಡ್ ವಾರನ್ ಹೇಸ್ಟಿಂಗ್ಸ್",
+        "Lord Cornwallis\nಲಾರ್ಡ್ ಕಾರ್ನ್‌ವಾಲೀಸ್",
+        "Lord Wellesley\nಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ",
+        "Lord Dalhousie\nಲಾರ್ಡ್ ಡಾಲ್‌ಹೌಸಿ"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 97,
+      "id": "a-q97",
+      "part": "1",
+      "stem": "Chemical name of Dettol is _____.\n\nಡೆಟಾಲ್ ನ ರಾಸಾಯನಿಕ ಹೆಸರು _____",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dilute solution of phenol\nಫಿನಾಲ್ ನ ದುರ್ಬಲ ದ್ರಾವಣ",
+        "Sulphanilamide\nಸಲ್ಫಾನಿಲಾಮೈಡ್",
+        "Ortho-hydroxy benzoic acid\nಆರ್ಥೋ – ಹೈಡ್ರಾಕ್ಸಿ ಬೆನ್ಝೋಯಿಕ್ ಆಮ್ಲ",
+        "Chloroxylenol\nಕ್ಲೋರೋಕ್ಸಿಲಿನಾಲ್"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 98,
+      "id": "a-q98",
+      "part": "1",
+      "stem": "Match List-I with List-II and select the correct answer using the codes given below :\n\n|List-I|List-II|\n|A. Praja Pratinidhi Sabha|i. Sir M. Vishweshwaraya|\n|B. Mysore Civil Service exam|ii. K. Seshadri Iyer|\n|C. Cement and Paper Factory in Bhadravati|iii. Rangacharlu|\n|D. Govt. Soap Factory in Bengaluru|iv. Mirza Ismail|\n\nCodes : A, B, C, D\n\nಪಟ್ಟಿ-I ನ್ನು ಪಟ್ಟಿ-II ರೊಂದಿಗೆ ಹೊಂದಿಸಿ, ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಸರಿಯುತ್ತರ ಆರಿಸಿ :\n\n|ಪಟ್ಟಿ-I|ಪಟ್ಟಿ-II|\n|A. ಪ್ರಜಾಪ್ರತಿನಿಧಿ ಸಭೆ|i. ಸರ್. ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ|\n|B. ಮೈಸೂರು ಸಿವಿಲ್ ಸರ್ವೀಸ್ ಪರೀಕ್ಷೆ|ii. ಕೆ. ಶೇಷಾದ್ರಿ ಅಯ್ಯರ್|\n|C. ಭದ್ರಾವತಿಯಲ್ಲಿ ಸಿಮೆಂಟ್ ಮತ್ತು ಕಾಗದ ಕಾರ್ಖಾನೆ|iii. ರಂಗಾಚಾರ್ಲು|\n|D. ಬೆಂಗಳೂರಿನ ಸರ್ಕಾರಿ ಸಾಬೂನು ಕಾರ್ಖಾನೆ ಸ್ಥಾಪನೆ|iv. ಮಿರ್ಜಾ ಇಸ್ಮಾಯಿಲ್|\n\nಸಂಕೇತಗಳು : A, B, C, D",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "iii ii i iv",
+        "iii ii iv i",
+        "iv i iii ii",
+        "iv i ii iii"
+      ],
+      "sourcePages": [
+        24,
+        23
+      ]
+    },
+    {
+      "n": 99,
+      "id": "a-q99",
+      "part": "1",
+      "stem": "Match the List-I and List-II and select the correct answer by using the codes given below :\n\n|Ocean|Deepest trench|\n|A. North Pacific Ocean|i. Tonga|\n|B. Atlantic Ocean|ii. Java trench|\n|C. Indian Ocean|iii. Mariana trench|\n|D. South Pacific|iv. Puerto Rico trench|\n\nCodes : A, B, C, D\n\nಪಟ್ಟಿ-I ನ್ನು ಪಟ್ಟಿ-II ರೊಂದಿಗೆ ಹೊಂದಿಸಿ, ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಸರಿಯುತ್ತರ ಆರಿಸಿ :\n\n|ಸಾಗರ|ಆಳವಾದ ಕಂದರ|\n|A. ಉತ್ತರ ಪೆಸಿಫಿಕ್ ಸಾಗರ|i. ಟೊಂಗ|\n|B. ಅಟ್ಲಾಂಟಿಕ್ ಸಾಗರ|ii. ಜಾವಾ ಕಂದರ|\n|C. ಹಿಂದೂ ಮಹಾಸಾಗರ|iii. ಮೆರಿಯಾನ ಕಂದರ|\n|D. ದಕ್ಷಿಣ ಪೆಸಿಫಿಕ್|iv. ಪ್ಯುಯೆರ್ಟೋ ರಿಕೊ ಕಂದರ|\n\nಸಂಕೇತಗಳು : A, B, C, D",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "i ii iii iv",
+        "ii i iv iii",
+        "iii iv ii i",
+        "iv iii i ii"
+      ],
+      "sourcePages": [
+        24,
+        23
+      ]
+    },
+    {
+      "n": 100,
+      "id": "a-q100",
+      "part": "1",
+      "stem": "Who among the following was called ‘The Queen of Pepper’ by the Portuguese ?\n\nಪೋರ್ಚುಗೀಸರು ‘ಕಾಳುಮೆಣಸಿನ ರಾಣಿ’ ಎಂದು ಈ ಕೆಳಗಿನ ಯಾವ ರಾಣಿಯನ್ನು ಕರೆಯುತ್ತಿದ್ದರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rani Abbakka\nರಾಣಿ ಅಬ್ಬಕ್ಕ",
+        "Rani Channabhyradevi\nರಾಣಿ ಚೆನ್ನಭೈರದೇವಿ",
+        "Rani Rudramadevi\nರಾಣಿ ರುದ್ರಮಾದೇವಿ",
+        "Rani Channamma\nರಾಣಿ ಚೆನ್ನಮ್ಮ"
+      ],
+      "sourcePages": [
+        24,
+        23
+      ]
+    }
+  ]
+}

@@ -17,3 +17,14 @@ test('2023 C3 Communication paper preserves booklet structure and remains unscor
  const pages=[reader,mock];assert.ok(pages.some(page=>page.content.includes('<u>cut-throat</u>')));
  assert.ok(pages.some(page=>page.content.includes('currently unscored')));
 });
+test('2021 FDA GK version A exposes one bilingual unscored paper',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-2021-02-28-gk-a');
+ assert.ok(p);assert.equal(p.duration,90);assert.equal(p.questions.length,100);
+ assert.equal(p.answerKey,null);assert.equal(p.parts[0].negative,0);
+ assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&/[A-Za-z]/.test(q.stem)));
+ assert.ok(p.questions.every(q=>q.optionText.length===4&&q.sourcePages.length===2));
+ const [reader,mock]=makePaperPages(p,'/test/',[]);
+ assert.ok([reader,mock].some(page=>page.content.includes('National Parks and Wildlife Sanctuaries')&&page.content.includes('paper-data-table')));
+ assert.ok([reader,mock].some(page=>page.content.includes('currently unscored')));
+});
