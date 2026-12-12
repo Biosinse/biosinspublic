@@ -1,3 +1,4 @@
+import {generalStudyIntake} from '../data/general-study-intake.mjs';
 import {studyIndex} from './study-index.mjs';
 import {escape as e,pageIntro,preparationBanner,icon} from './ui.mjs';
 import {contactEmail,emailLink} from './contact.mjs';
@@ -78,7 +79,14 @@ const illustratedStudyCards=()=>illustratedStudyGrid(generalStudySubjects.map(([
 export function makeGeneralStudyPages(){
  const pages=[],base=[['General Competitive Exams','/exams/general/'],['General Studies',generalStudyRoot]];
  const add=(path,title,desc,crumbs,body)=>pages.push({path,title,description:desc,pillar:'exams',bodyClass:(path===generalStudyRoot||path===generalStudyRoot+'languages/')?'general-exams-page recruitment-hub-page general-study-hub-page':'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css',...((path===generalStudyRoot||path===generalStudyRoot+'languages/')?['/css/general-study-list.css']:[])],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General Studies',title:e(title),description:e(desc),crumbs})+body+'</div>',indexable:false});
- add(generalStudyRoot,'General Studies','Shared subject libraries for competitive exams. Choose a subject to study in depth.',[base[0],['General Studies']],illustratedStudyCards());
+ const intakeLabels={'pointers':'Pointers','formulae':'Formulae','word-bank':'Word Banks'};
+ const intakeRoot=generalStudyRoot+'collections/';
+ const intakeLinks=Object.entries(generalStudyIntake).map(([key,groups])=>{const count=Object.values(groups).flat().length;return '<a class="study-index-link" href="'+intakeRoot+key+'/"><h3>'+e(intakeLabels[key])+'</h3><p>'+count+' entries</p></a>';});
+ add(generalStudyRoot,'General Studies','Browse the general study collection or explore subjects.',[base[0],['General Studies']],'<section class="content-prose"><h2>General Study Collection</h2>'+studyIndex(intakeLinks,'General Study Collection')+'</section>'+illustratedStudyCards());
+ for(const [key,groups] of Object.entries(generalStudyIntake)){
+   const body=Object.entries(groups).map(([group,items])=>'<section class="content-prose"><h2>'+e(group)+'</h2><ol>'+items.map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>').join('');
+   add(intakeRoot+key+'/',intakeLabels[key],'Browse '+intakeLabels[key].toLowerCase()+' across the General Study collection.',[...base,[intakeLabels[key]]],body);
+ }
  for(const [id,title,desc,mark,sections] of generalStudySubjects){
   const root=generalStudyRoot+id+'/',crumbs=[...base,[title,root]];
   const links=id==='languages'?illustratedStudyGrid(sections.map(([name,topics,href])=>illustratedStudyCard('general-kannada',name,topics.replaceAll(';',' ·'),href,'languages'))):studyIndex(sections.map(([name,topics,href])=>card(name,topics.replaceAll(';',' ·'),href||root+slug(name)+'/',mark)));
