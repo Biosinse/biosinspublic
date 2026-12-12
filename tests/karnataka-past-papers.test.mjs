@@ -117,3 +117,15 @@ test('2018 FDA English preserves paired underlines and both reading passages',as
  assert.equal(underlinedParts(q.stem,q.stemUnderline).map(([s])=>s).join(''),q.stem);
  assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>suitable</u>')&&page.content.includes('<u>arrange</u>')));
 });
+test('2011 FDA GK-I specimen A preserves all bilingual questions and archive metadata',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-2011-gk-specimen-a');
+ assert.ok(p);assert.match(p.subject,/Specimen/);assert.equal(p.date,'2011');
+ assert.equal(p.duration,120);assert.equal(p.maxMarks,150);assert.equal(p.parts[0].positive,1.5);assert.equal(p.parts[0].negative,0);assert.equal(p.answerKey,null);
+ assert.equal(p.questions.length,100);assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&q.optionText.length===4));
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('|')).map(q=>q.n),[1,43]);
+ assert.deepEqual(p.questions[99].sourcePages,[29,28]);
+ const pages=makePaperPages(p,'/test/',[]);
+ assert.ok(pages.some(page=>page.content.includes('Scheduled Areas')&&page.content.includes('paper-data-table')));
+ assert.ok(pages.some(page=>page.content.includes('currently unscored')));
+});

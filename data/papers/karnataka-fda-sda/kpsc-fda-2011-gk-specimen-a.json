@@ -1,0 +1,2227 @@
+{
+  "id": "kpsc-fda-2011-gk-specimen-a",
+  "exam": "KPSC",
+  "subject": "FDA · General Knowledge (Specimen)",
+  "year": 2011,
+  "session": "2011 archive",
+  "date": "2011",
+  "shift": "Specimen · Version A · GK-I",
+  "duration": 120,
+  "maxMarks": 150,
+  "source": "Owner-supplied bilingual KPSC GK-I/2011 Version A booklet. The cover is marked SPECIMEN; no administered examination date is claimed. The original Kannada and English wording and question order are retained. Time-sensitive items reflect the historical booklet, not current facts. No answer key is imported",
+  "sourcePermission": "User supplied the question booklets and requested digitisation for BioSins; separate publication license not independently established.",
+  "keySource": "https://kpsc.kar.nic.in/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General Knowledge",
+      "count": 100,
+      "limit": 100,
+      "positive": 1.5,
+      "negative": 0
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "a-q1",
+      "part": "1",
+      "stem": "Match List – I and II and choose the correct matching from the code given below:\n\n|List – I: Constitution|List – II: Provision|\n|(A) Directive Principles of State Policy|(1) Scheduled Areas|\n|(B) Fundamental Rights|(2) Uniform Civil Code|\n|(C) Fundamental Duties|(3) Abolition of Untouchability|\n|(D) Fifth Schedule|(4) Respect for National Flag|\n\nCodes: A, B, C, D\n\nಪಟ್ಟಿ-I ಮತ್ತು ಪಟ್ಟಿ-II ಸರಿಹೊಂದಿಸಿ ಹಾಗೂ ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಸರಿ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.\n\n|ಪಟ್ಟಿ-I (ಸಂವಿಧಾನ)|ಪಟ್ಟಿ-II (ಅವಕಾಶ)|\n|A. ರಾಜ್ಯ ನೀತಿಯ ನಿರ್ದೇಶಕ ತತ್ವಗಳು|(1) ಅನುಸೂಚಿತ ಪ್ರದೇಶಗಳು|\n|B. ಮೂಲಭೂತ ಹಕ್ಕುಗಳು|(2) ಏಕರೂಪದ ಸಿವಿಲ್ ಸಂಹಿತೆ|\n|C. ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳು|(3) ಅಸ್ಪೃಶ್ಯತೆಯ ನಿರ್ಮೂಲನ|\n|D. ಐದನೇ ಅನುಸೂಚಿ|(4) ರಾಷ್ಟ್ರಧ್ವಜಕ್ಕೆ ಗೌರವ|\n\nಸಂಕೇತಗಳು: A, B, C, D",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1 4 3 2",
+        "2 3 4 1",
+        "4 2 3 1",
+        "2 4 3 1"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 2,
+      "id": "a-q2",
+      "part": "1",
+      "stem": "The following is not a Constitutional authority in India:\n\nಈ ಕೆಳಗಿನ ಯಾವುದು ಭಾರತದ ಸಾಂವಿಧಾನಿಕ ಪ್ರಾಧಿಕಾರವಲ್ಲ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Comptroller and Auditor General of India\nಭಾರತದ ನಿಯಂತ್ರಕರು ಮತ್ತು ಮಹಾಲೇಖಾಪಾಲರು",
+        "National Commission for Scheduled Castes\nಪರಿಶಿಷ್ಟ ಜಾತಿಗಳವರ ರಾಷ್ಟ್ರೀಯ ಆಯೋಗ",
+        "Union Public Service Commission\nಕೇಂದ್ರ ಲೋಕ ಸೇವಾ ಆಯೋಗ",
+        "Planning Commission\nಯೋಜನಾ ಆಯೋಗ"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "id": "a-q3",
+      "part": "1",
+      "stem": "The northernmost Harappan site discovered so far is\n\nಇದುವರೆಗೆ ಕಂಡು ಹಿಡಿಯಲಾಗಿರುವ ಅತ್ಯಂತ ಉತ್ತರ ಭಾಗದಲ್ಲಿರುವ ಹರಪ್ಪಾ ನಿವೇಶನ ಯಾವುದು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Mandu in Jammu and Kashmir\nಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರದಲ್ಲಿರುವ ಮಾಂಡು",
+        "Ropar in Punjab\nಪಂಜಾಬ್‌ನಲ್ಲಿರುವ ರೋಪಾರ್",
+        "Harappa in Pakistan\nಪಾಕಿಸ್ತಾನದಲ್ಲಿರುವ ಹರಪ್ಪಾ",
+        "Alamgirpur in U.P.\nಉತ್ತರ ಪ್ರದೇಶದಲ್ಲಿರುವ ಅಲಂಗೀರ್‌ಪುರ"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "id": "a-q4",
+      "part": "1",
+      "stem": "Which of the following works defines an identity of Karnataka?\n\nಈ ಕೆಳಕಂಡ ಯಾವ ಕೃತಿಯು ಕರ್ನಾಟಕದ ಅನನ್ಯತೆಯನ್ನು ನಿರೂಪಿಸಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kavirajamarga\nಕವಿರಾಜಮಾರ್ಗ",
+        "Manasollasa\nಮಾನಸೋಲ್ಲಾಸ",
+        "Kalakeyavadha\nಕಾಲಕೇಯ ವಧ",
+        "Ramadhanyacharithe\nರಾಮಧಾನ್ಯ ಚರಿತೆ"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "id": "a-q5",
+      "part": "1",
+      "stem": "Asokan inscriptions are found in the following scripts:\n1. Brahmi\n2. Kharoshthi\n3. Aramaic\n4. Greek\nFind out the right combination of answers.\n\nಅಶೋಕನ ಶಾಸನಗಳು ಕೆಳಕಂಡ ಲಿಪಿಯಲ್ಲಿವೆ.\n1. ಬ್ರಾಹ್ಮಿ\n2. ಖರೋಷ್ಠಿ\n3. ಅರಾಮಿಕ್\n4. ಗ್ರೀಕ್\nಇದರಲ್ಲಿ ಸರಿಯಾದ ಉತ್ತರಗಳ ಜೋಡಣೆಯನ್ನು ಗುರುತಿಸಿ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1 and 2\n1 ಮತ್ತು 2",
+        "1, 2 and 3\n1, 2 ಮತ್ತು 3",
+        "1, 2, 3 and 4\n1, 2, 3 ಮತ್ತು 4",
+        "1 and 3\n1 ಮತ್ತು 3"
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 6,
+      "id": "a-q6",
+      "part": "1",
+      "stem": "Assertion (A): In the Indian Parliament a money bill cannot be introduced in the Rajya Sabha.\nReason (R): Whether a bill is a money bill or not is to be decided by the Speaker of the Lok Sabha.\n\nಪ್ರತಿಪಾದನೆ A: ಭಾರತದ ಸಂಸತ್ತಿನಲ್ಲಿ ಹಣದ ವಿಧೇಯಕವನ್ನು ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಮಂಡಿಸುವಂತಿಲ್ಲ.\nಕಾರಣ R: ಒಂದು ವಿಧೇಯಕವು ಹಣದ ವಿಧೇಯಕವೇ ಅಲ್ಲವೇ ಎಂಬುದನ್ನು ಲೋಕಸಭೆಯ ಸ್ಪೀಕರ್‌ರವರು ನಿರ್ಧರಿಸಬೇಕು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Both (A) and (R) are right and (R) is the reason for (A).\nA ಮತ್ತು R ಎರಡೂ ಸರಿ ಮತ್ತು A ಗೆ R ಸರಿಯಾದ ಕಾರಣ.",
+        "Both (A) and (R) are right but (R) is not the reason for (A).\nA ಮತ್ತು R ಎರಡೂ ಸರಿ. ಆದರೆ A ಗೆ R ಸರಿಯಾದ ಕಾರಣವಲ್ಲ.",
+        "(A) is right but (R) is wrong.\nA ಸರಿಯಿದೆ. R ತಪ್ಪು.",
+        "(A) is wrong but (R) is right.\nA ತಪ್ಪಾಗಿದೆ. R ಸರಿ."
+      ],
+      "sourcePages": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 7,
+      "id": "a-q7",
+      "part": "1",
+      "stem": "Badami, the second capital of the early Chalukyas was formerly known as\n\nಪ್ರಾಚೀನ ಚಾಲುಕ್ಯರ ಎರಡನೇ ರಾಜಧಾನಿಯಾಗಿದ್ದ ಬಾದಾಮಿಗೆ ಮೊದಲು ಈ ಹೆಸರಿತ್ತು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Vatapi\nವಾತಾಪಿ",
+        "Aihole\nಐಹೊಳೆ",
+        "Belur\nಬೇಲೂರು",
+        "Halebid\nಹಳೇಬೀಡು"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 8,
+      "id": "a-q8",
+      "part": "1",
+      "stem": "The famous Iron Pillar near Qutab-Minar belongs to\n\nಕುತುಬ್ ಮಿನಾರ್ ಬಳಿ ಇರುವ ಪ್ರಸಿದ್ಧವಾದ ಉಕ್ಕಿನ ಸ್ತಂಭ ಯಾರಿಗೆ ಸೇರಿದ್ದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Mauryas\nಮೌರ್ಯರು",
+        "Guptas\nಗುಪ್ತರು",
+        "Vardhanas\nವರ್ಧನರು",
+        "Kushanas\nಕುಶಾನರು"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 9,
+      "id": "a-q9",
+      "part": "1",
+      "stem": "Who was defeated and killed in the Fourth Mysore war at Srirangapattanam ?\n\nಶ್ರೀರಂಗಪಟ್ಟಣದಲ್ಲಿ ನಡೆದ ನಾಲ್ಕನೇ ಮೈಸೂರು ಯುದ್ಧದಲ್ಲಿ ಸೋತು ಹತರಾದವರು ಯಾರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Tippu Sultan\nಟಿಪ್ಪು ಸುಲ್ತಾನ್",
+        "Hyder Ali\nಹೈದರಾಲಿ",
+        "Nizam-ud-daula\nನಿಜಾಮ್ ಉದ್‌ದೌಲ",
+        "Syyad Brothers\nಸೈಯ್ಯದ್ ಸೋದರರು"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 10,
+      "id": "a-q10",
+      "part": "1",
+      "stem": "Indian Institute of Science in 1911 was started at\n\n1911 ರಲ್ಲಿ ಭಾರತೀಯ ವಿಜ್ಞಾನ ಸಂಸ್ಥೆಯನ್ನು ------ ರಲ್ಲಿ ಆರಂಭಿಸಲಾಯಿತು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Mangalore\nಮಂಗಳೂರು",
+        "Mysore\nಮೈಸೂರು",
+        "Bangalore\nಬೆಂಗಳೂರು",
+        "Mumbai\nಮುಂಬಯಿ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 11,
+      "id": "a-q11",
+      "part": "1",
+      "stem": "70 feet high idol of Gomateshwara is in\n\n70 ಅಡಿ ಎತ್ತರದ ಗೊಮ್ಮಟೇಶ್ವರ ಮೂರ್ತಿ ಎಲ್ಲಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dharmasthala\nಧರ್ಮಸ್ಥಳ",
+        "Sravanabelgola\nಶ್ರವಣಬೆಳಗೊಳ",
+        "Karkala\nಕಾರ್ಕಳ",
+        "Moodbidri\nಮೂಡುಬಿದಿರೆ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 12,
+      "id": "a-q12",
+      "part": "1",
+      "stem": "The leader who represented Indian labour at the Second Round Table Conference was\n\nಎರಡನೇ ದುಂಡು ಮೇಜಿನ ಪರಿಷತ್ತಿನಲ್ಲಿ ಭಾರತದ ಕಾರ್ಮಿಕರನ್ನು ಪ್ರತಿನಿಧಿಸಿದ ನಾಯಕ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Neelam Sanjiva Reddy\nನೀಲಂ ಸಂಜೀವ ರೆಡ್ಡಿ",
+        "V V Giri\nವಿ. ವಿ. ಗಿರಿ",
+        "Jawaharlal Nehru\nಜವಹರಲಾಲ್ ನೆಹರೂ",
+        "Zakir Hussain\nಜಕೀರ್ ಹುಸೇನ್"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 13,
+      "id": "a-q13",
+      "part": "1",
+      "stem": "‘Kavirajamarga’ is ascribed to the times of\n\n‘ಕವಿರಾಜಮಾರ್ಗ’ ಯಾರ ಕಾಲಕ್ಕೆ ಸೇರಿದ್ದೆಂದು ಹೇಳಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Krishna I\nಒಂದನೇ ಕೃಷ್ಣ",
+        "Govinda II\nಎರಡನೇ ಗೋವಿಂದ",
+        "Amoghavarsha I\nಒಂದನೇ ಅಮೋಘ ವರ್ಷ",
+        "Dhruva\nಧ್ರುವ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 14,
+      "id": "a-q14",
+      "part": "1",
+      "stem": "Advaita Philosophy was propounded by\n\nಅದ್ವೈತ ತತ್ವ ಸಿದ್ಧಾಂತವನ್ನು ಪ್ರತಿಪಾದಿಸಿದವರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ramanujacharya\nರಾಮಾನುಜಾಚಾರ್ಯ",
+        "Madhvacharya\nಮಧ್ವಾಚಾರ್ಯ",
+        "Shankaracharya\nಶಂಕರಾಚಾರ್ಯ",
+        "Yamunacharya\nಯಮುನಾಚಾರ್ಯ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 15,
+      "id": "a-q15",
+      "part": "1",
+      "stem": "Justice Miller Committee was to report on\n\nಜಸ್ಟೀಸ್ ಮಿಲ್ಲರ್ ಸಮಿತಿಯು ಯಾವುದರ ಬಗ್ಗೆ ವರದಿ ಸಲ್ಲಿಸಬೇಕಾಗಿತ್ತು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Constitutional Reforms.\nಸಂವಿಧಾನಾತ್ಮಕ ಸುಧಾರಣೆಗಳು",
+        "Ganapathi Disturbances.\nಗಣಪತಿ ಹಬ್ಬದ ಗಲಭೆಗಳು",
+        "Reservation for Backward Classes.\nಹಿಂದುಳಿದ ವರ್ಗದವರಿಗೆ ಮೀಸಲಾತಿ",
+        "Vidhurashwatha Tragedy.\nವಿಧುರಾಶ್ವತ್ಥ ದುರಂತ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 16,
+      "id": "a-q16",
+      "part": "1",
+      "stem": "Which of the following is the National emblem of India ?\n\nಈ ಕೆಳಗಿನ ಯಾವುದು ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಲಾಂಛನವಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sanchi Lion Capital\nಸಾಂಚಿಯ ಸಿಂಹದ ಶಿರೋಭಾಗ",
+        "Rupar Lion Capital\nರೂಪಾರ್‌ನ ಸಿಂಹದ ಶಿರೋಭಾಗ",
+        "Sarnath Lion Capital\nಸಾರನಾಥ್ ಸಿಂಹದ ಶಿರೋಭಾಗ",
+        "Allahabad Pillar Capital\nಅಲಹಾಬಾದ್ ಕಂಬದ ಶಿರೋಭಾಗ"
+      ],
+      "sourcePages": [
+        7,
+        6
+      ]
+    },
+    {
+      "n": 17,
+      "id": "a-q17",
+      "part": "1",
+      "stem": "Consider the following statements :\n(A) In 2001 India had a Population growth rate of 1.95% per annum.\n(B) Then China had 1.8% and\n(C) World’s average growth rate was 1.8% per annum.\nWhich of the following is correct ?\n\nಈ ಕೆಳಗಿನ ವಿವರಣೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.\n(A) 2001 ರಲ್ಲಿ ಭಾರತದ ಜನಸಂಖ್ಯೆಯ ಬೆಳವಣಿಗೆ ದರವು ಪ್ರತಿವರ್ಷಕ್ಕೆ 1.95% ರಷ್ಟಿತ್ತು.\n(B) ಆಗ ಚೀನಾದ ದರವು 1.8% ಇತ್ತು, ಮತ್ತು\n(C) ಜಗತ್ತಿನ ಸರಾಸರಿ ಬೆಳವಣಿಗೆ ದರವು ಪ್ರತಿವರ್ಷಕ್ಕೆ 1.8% ರಷ್ಟಿತ್ತು.\nಇವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾಗಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Only A.\nA ಮಾತ್ರ",
+        "Only B.\nB ಮಾತ್ರ",
+        "A and B only.\nA ಮತ್ತು B ಮಾತ್ರ",
+        "A, B and C.\nA, B ಮತ್ತು C"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 18,
+      "id": "a-q18",
+      "part": "1",
+      "stem": "Pair of dominant items exported from Paradeep port is\n\nಪ್ಯಾರಾದೀಪ್ ಬಂದರಿನಿಂದ ರಫ್ತಾಗುವ ಪ್ರಧಾನ ಪದಾರ್ಥಗಳ ಜೋಡಿ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Steel products and Cotton textiles\nಉಕ್ಕಿನ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ಜವಳಿ (ಹತ್ತಿ)",
+        "Iron Ore and Manganese\nಕಬ್ಬಿಣದ ಅದಿರು ಮತ್ತು ಮ್ಯಾಂಗನೀಸ್",
+        "Sugar, Jems & Jewellery\nಸಕ್ಕರೆ, ರತ್ನಗಳು ಹಾಗೂ ಆಭರಣಗಳು",
+        "Rice and Spices\nಅಕ್ಕಿ ಮತ್ತು ಸಾಂಬಾರ ಪದಾರ್ಥಗಳು."
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 19,
+      "id": "a-q19",
+      "part": "1",
+      "stem": "Pair of towns which lie between rivers Aganashini and Sharavathi is\n\nಅಘನಾಶಿನಿ ಮತ್ತು ಶರಾವತಿ ನದಿಗಳ ಮಧ್ಯೆ ಇರುವ ಪಟ್ಟಣಗಳ ಜೋಡಿ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Karwar and Gokarna\nಕಾರವಾರ ಮತ್ತು ಗೋಕರ್ಣ",
+        "Kumta and Honnavara\nಕುಮಟಾ ಮತ್ತು ಹೊನ್ನಾವರ",
+        "Honnavara and Bhatkal\nಹೊನ್ನಾವರ ಮತ್ತು ಭಟ್ಕಳ",
+        "Bhatkal and Malpe.\nಭಟ್ಕಳ ಮತ್ತು ಮಲ್ಪೆ"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 20,
+      "id": "a-q20",
+      "part": "1",
+      "stem": "Karnataka was formed in 1956 on the basis of the report of\n\nಈ ಕೆಳಕಂಡವರ ವರದಿಯನ್ನು ಆಧರಿಸಿ 1956 ರಲ್ಲಿ ಕರ್ನಾಟಕದ ರಚನೆಯಾಯಿತು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "JVP Committee\nಜೆವಿಪಿ ಸಮಿತಿ",
+        "Wanchoo Committee\nವಾಂಚೂ ಸಮಿತಿ",
+        "Fazal Ali Commission\nಫಜಲ್ ಅಲಿ ಆಯೋಗ",
+        "S.K. Dhar Committee\nಎಸ್. ಕೆ. ಧರ್ ಸಮಿತಿ"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 21,
+      "id": "a-q21",
+      "part": "1",
+      "stem": "The longest day in Southern Hemisphere is\n\nದಕ್ಷಿಣ ಗೋಳಾರ್ಧದಲ್ಲಿ ಅತ್ಯಂತ ದೀರ್ಘವಾದ ಹಗಲು ಇರುವ ದಿನ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "June 21\nಜೂನ್ 21",
+        "March 21\nಮಾರ್ಚ್ 21",
+        "September 23\nಸೆಪ್ಟೆಂಬರ್ 23",
+        "December 22\nಡಿಸೆಂಬರ್ 22"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 22,
+      "id": "a-q22",
+      "part": "1",
+      "stem": "Which of the following States has international boundary with Myanmar and Bangladesh ?\n\nಮ್ಯಾನ್ಮಾರ್ ಮತ್ತು ಬಾಂಗ್ಲಾದೇಶದೊಂದಿಗೆ ಅಂತರರಾಷ್ಟ್ರೀಯ ಗಡಿರೇಖೆಯನ್ನು ಹೊಂದಿರುವ ರಾಜ್ಯ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Tripura\nತ್ರಿಪುರ",
+        "Mizoram\nಮಿಜೋರಾಂ",
+        "Manipur\nಮಣಿಪುರ",
+        "Orissa\nಒರಿಸ್ಸಾ"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 23,
+      "id": "a-q23",
+      "part": "1",
+      "stem": "Silver is most abundantly found in the State of\n\nಬೆಳ್ಳಿಯು ಸಮೃದ್ಧವಾಗಿ ಸಿಗುವಂಥ ರಾಜ್ಯ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rajasthan\nರಾಜಸ್ಥಾನ",
+        "Gujarat\nಗುಜರಾತ್",
+        "Karnataka\nಕರ್ನಾಟಕ",
+        "Madhya Pradesh\nಮಧ್ಯ ಪ್ರದೇಶ"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 24,
+      "id": "a-q24",
+      "part": "1",
+      "stem": "Fossils of animals, plants and other micro-organisms are found in\n\nಪ್ರಾಣಿಗಳು, ಸಸ್ಯಗಳು ಮತ್ತು ಇನ್ನಿತರ ಸೂಕ್ಷ್ಮ ಜೀವಿಗಳ ಪಳೆಯುಳಿಕೆಗಳು ಯಾವ ಶಿಲೆಗಳಲ್ಲಿ ಕಂಡು ಬರುತ್ತವೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Plutonic rocks\nಪ್ಲುಟಾನಿಕ್ ಶಿಲೆಗಳು",
+        "Sedimentary rocks\nಜಲಜ ಶಿಲೆಗಳು",
+        "Metamorphic rocks\nರೂಪಾಂತರಿತ ಶಿಲೆಗಳು",
+        "Igneous rocks\nಅಗ್ನಿ ಶಿಲೆಗಳು"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 25,
+      "id": "a-q25",
+      "part": "1",
+      "stem": "Correct sequence of districts which have large areas of laterite soils in Karnataka is\n\nಕರ್ನಾಟಕದಲ್ಲಿ ಲ್ಯಾಟರೈಟ್ ಮಣ್ಣಿನ ಬೃಹತ್ ಪ್ರದೇಶ ಹೊಂದಿರುವಂಥ ಜಿಲ್ಲೆಗಳ ಸರಿಯಾದ ಅನುಕ್ರಮಣಿಕೆ ಕೆಳಕಂಡಂತೆ ಇದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bijapur — Bagalkot - Bidar\nಬಿಜಾಪುರ - ಬಾಗಲಕೋಟೆ - ಬೀದರ್",
+        "Gulbarga — Yadgir — Raichur\nಗುಲ್ಬರ್ಗ - ಯಾದಗಿರಿ - ರಾಯಚೂರು",
+        "Shimoga — Chitradurga — Koppala\nಶಿವಮೊಗ್ಗ - ಚಿತ್ರದುರ್ಗ - ಕೊಪ್ಪಳ",
+        "Kodagu — Dakshina Kannada — Udupi\nಕೊಡಗು - ದಕ್ಷಿಣ ಕನ್ನಡ - ಉಡುಪಿ"
+      ],
+      "sourcePages": [
+        9,
+        8
+      ]
+    },
+    {
+      "n": 26,
+      "id": "a-q26",
+      "part": "1",
+      "stem": "The most important factor in thunder storm development is\n\nಗುಡುಗು ಬಿರುಗಾಳಿ ರೂಪುಗೊಳ್ಳುವಲ್ಲಿ ಬಹು ಮುಖ್ಯವಾದ ಅಂಶ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Atmospheric stability\nವಾತಾವರಣದ ಸ್ಥಿರತೆ",
+        "Temperature inversion\nಉಷ್ಣಾಂಶದ ಪ್ರತಿಲೋಮನ",
+        "Abundance of moisture in lower layers\nಕೆಳಗಿನ ಸ್ತರಗಳಲ್ಲಿ ಸಮೃದ್ಧವಾದ ತೇವಾಂಶ",
+        "Atmospheric instability\nವಾತಾವರಣದ ಅಸ್ಥಿರತೆ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 27,
+      "id": "a-q27",
+      "part": "1",
+      "stem": "The velocity of the wind is measured by\n\nಗಾಳಿಯ ವೆಲಾಸಿಟಿಯನ್ನು ಯಾವುದರಿಂದ ಅಳೆಯುತ್ತಾರೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Thermometer\nಥರ್ಮಾಮೀಟರ್",
+        "Anemometer\nಅನಿಮಾ ಮೀಟರ್",
+        "Barometer\nಬಾರೋಮೀಟರ್",
+        "Hygrometer\nಹೈಗ್ರೋ ಮೀಟರ್"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 28,
+      "id": "a-q28",
+      "part": "1",
+      "stem": "Which State is the leading producer of Maize ?\n\nಮೆಕ್ಕೆ ಜೋಳವನ್ನು ಅತಿ ಹೆಚ್ಚು ಉತ್ಪಾದಿಸುವ ರಾಜ್ಯ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Punjab\nಪಂಜಾಬ್",
+        "Uttar Pradesh\nಉತ್ತರ ಪ್ರದೇಶ",
+        "Kerala\nಕೇರಳ",
+        "Rajasthan\nರಾಜಸ್ಥಾನ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 29,
+      "id": "a-q29",
+      "part": "1",
+      "stem": "Konkan Railway connects these two places :\n\nಕೊಂಕಣ ರೈಲ್ವೆಯು ಈ ಕೆಳಕಂಡ ಎರಡು ಸ್ಥಳಗಳಿಗೆ ಸಂಪರ್ಕ ಕಲ್ಪಿಸುತ್ತದೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Mangalore and Panaji\nಮಂಗಳೂರು ಮತ್ತು ಪಣಜಿ",
+        "Panaji and Mumbai\nಪಣಜಿ ಮತ್ತು ಮುಂಬೈ",
+        "Mumbai and Mangalore\nಮುಂಬೈ ಮತ್ತು ಮಂಗಳೂರು",
+        "Pune and Mangalore\nಪುಣೆ ಮತ್ತು ಮಂಗಳೂರು"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 30,
+      "id": "a-q30",
+      "part": "1",
+      "stem": "Kangra valley is situated in\n\nಕಾಂಗ್ರಾ ಕಣಿವೆ ಎಲ್ಲಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Haryana\nಹರಿಯಾಣ",
+        "Himachal Pradesh\nಹಿಮಾಚಲ ಪ್ರದೇಶ",
+        "Punjab\nಪಂಜಾಬ್",
+        "Jammu and Kashmir\nಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರ"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 31,
+      "id": "a-q31",
+      "part": "1",
+      "stem": "Assertion A: Cricket is popular in Australia, South Africa, Indian Sub-continent and West Indies.\nReason R : The game spread to these countries with British colonial settlement.\nChoose your answer from any one of the following :\n\nಪ್ರತಿಪಾದನೆ A : ಆಸ್ಟ್ರೇಲಿಯಾ, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ, ಭಾರತ ಉಪಖಂಡ ಮತ್ತು ವೆಸ್ಟ್ ಇಂಡೀಸ್‌ಗಳಲ್ಲಿ ಕ್ರಿಕೆಟ್ ಬಹಳ ಜನಪ್ರಿಯವಾಗಿದೆ.\nಕಾರಣ R : ಬ್ರಿಟಿಷ್ ವಸಾಹತು ನೆಲೆಸುವಿಕೆಯ ಮೂಲಕ ಈ ದೇಶಗಳಿಗೆ ಕ್ರಿಕೆಟ್ ಹಬ್ಬಿತು.\nಈ ಕೆಳಕಂಡವುಗಳಿಂದ ಸರಿಯಾದ ಉತ್ತರ ಆಯ್ಕೆ ಮಾಡಿ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A and R are right and R is the reason for A.\nA ಮತ್ತು R ಸರಿವೆ ಹಾಗೂ A ಗೆ R ಸರಿಯಾದ ಕಾರಣ.",
+        "A and R are both right but R is not the reason for A.\nA ಮತ್ತು R ಎರಡೂ ಸರಿವೆ ಆದರೆ A ಗೆ R ಸರಿಯಾದ ಕಾರಣವಲ್ಲ.",
+        "A is right but R is wrong.\nA ಸರಿ ಇದೆ. R ತಪ್ಪು.",
+        "A is wrong but R is right.\nA ತಪ್ಪಾಗಿದೆ. R ಸರಿ."
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 32,
+      "id": "a-q32",
+      "part": "1",
+      "stem": "The Security Council Resolution 1973 approved a ‘No-Fly Zone’ over Libya in March 2011, authorizing ‘All Necessary Measures’ to protect civilians by a vote of 10 in favour, none against, and 5 abstentions. The 5 abstentions were from\n\n1973 ರ ಭದ್ರತಾ ಮಂಡಳಿಯ ನಿರ್ಣಯವು ನಾಗರಿಕರನ್ನು ರಕ್ಷಿಸುವುದಕ್ಕಾಗಿ “ಎಲ್ಲ ಅಗತ್ಯ ಕ್ರಮಗಳನ್ನು ಕೈಗೊಳ್ಳುವ” ಅಧಿಕಾರವನ್ನು ನೀಡಿ 2011 ರ ಮಾರ್ಚ್‌ನಲ್ಲಿ ಲಿಬಿಯಾದ ಮೇಲೆ ‘No-fly zone’ ಎಂಬ ನಿರ್ಣಯವನ್ನು ಅನುಮೋದಿಸಿತು. ಈ ನಿರ್ಣಯದ ಪರವಾಗಿ 10 ಮತಗಳು ಬಂದವು, ಇದನ್ನು ವಿರೋಧಿಸಿ ಯಾವ ಮತವೂ ಇರಲಿಲ್ಲ ಮತ್ತು 5 ವರ್ಜನೆಯಾಗಿದ್ದವು. (Abstentions) ವರ್ಜನೆಗಳು ಬಂದಿದ್ದು ಕೆಳಕಂಡ ದೇಶಗಳಿಂದ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Columbia, Portugal, India, Germany, South Africa\nಕೊಲಂಬಿಯಾ, ಪೋರ್ಚುಗಾಲ್, ಭಾರತ, ಜರ್ಮನಿ, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
+        "China, Russia, India, France, Columbia\nಚೀನಾ, ರಷಿಯಾ, ಭಾರತ, ಫ್ರಾನ್ಸ್, ಕೊಲಂಬಿಯಾ",
+        "South Africa, Portugal, France, Germany, Brazil\nದಕ್ಷಿಣ ಆಫ್ರಿಕಾ, ಪೋರ್ಚುಗಾಲ್, ಫ್ರಾನ್ಸ್, ಜರ್ಮನಿ, ಬ್ರೆಜಿಲ್",
+        "Brazil, China, Germany, India, Russian Federation\nಬ್ರೆಜಿಲ್, ಜರ್ಮನಿ, ಚೀನಾ, ಭಾರತ, ರಷಿಯನ್ ಫೆಡರೇಶನ್"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 33,
+      "id": "a-q33",
+      "part": "1",
+      "stem": "Karnataka’s share in the total geographical area of India is\n\nಭಾರತದ ಒಟ್ಟು ಭೌಗೋಳಿಕ ವಿಸ್ತೀರ್ಣದಲ್ಲಿ ಕರ್ನಾಟಕದ ಪಾಲು ಎಷ್ಟಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "5.85 percent\nಶೇಕಡಾ 5.85",
+        "6.35 percent\nಶೇಕಡಾ 6.35",
+        "8.36 percent\nಶೇಕಡಾ 8.36",
+        "3.53 percent\nಶೇಕಡಾ 3.53"
+      ],
+      "sourcePages": [
+        11,
+        10
+      ]
+    },
+    {
+      "n": 34,
+      "id": "a-q34",
+      "part": "1",
+      "stem": "Prime Minister Manmohan Singh is an elected Rajya Sabha Member from which State ?\n\nಪ್ರಧಾನ ಮಂತ್ರಿ ಮನಮೋಹನ್ ಸಿಂಗ್ ಅವರು ಚುನಾಯಿತ ರಾಜ್ಯ ಸಭಾ ಸದಸ್ಯರಾಗಿದ್ದು, ಅವರು ಯಾವ ರಾಜ್ಯದಿಂದ ಚುನಾಯಿತರಾಗಿದ್ದಾರೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Punjab\nಪಂಜಾಬ್",
+        "Uttar Pradesh\nಉತ್ತರ ಪ್ರದೇಶ",
+        "Assam\nಅಸ್ಸಾಂ",
+        "Himachal Pradesh\nಹಿಮಾಚಲ ಪ್ರದೇಶ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 35,
+      "id": "a-q35",
+      "part": "1",
+      "stem": "What is the official language of Manipur called ?\n\nಮಣಿಪುರದ ಅಧಿಕೃತ ಭಾಷೆ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Manipuri\nಮಣಿಪುರಿ",
+        "English\nಇಂಗ್ಲಿಷ್",
+        "Meiteilon\nಮೈತಿಲಾನ್",
+        "Hindi\nಹಿಂದಿ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 36,
+      "id": "a-q36",
+      "part": "1",
+      "stem": "The National Rural Employment Guarantee Act (NREGA) was first passed by the following Coalition Government.\n\nರಾಷ್ಟ್ರೀಯ ಗ್ರಾಮೀಣ ಉದ್ಯೋಗ ಖಾತರಿ ಅಧಿನಿಯಮ (NREGA) ವನ್ನು ಮೊತ್ತ ಮೊದಲಿಗೆ ಜಾರಿಗೆ ತಂದ ಸಮ್ಮಿಶ್ರ ಸರ್ಕಾರ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The National Front, 1989-1990.\nದಿ ನ್ಯಾಷನಲ್ ಫ್ರಂಟ್ – 1989-1990",
+        "National Democratic Alliance, 1999-2004.\nರಾಷ್ಟ್ರೀಯ ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಮೈತ್ರಿಕೂಟ (NDA), 1999-2004",
+        "United Progressive Alliance I, 2004-2009.\nಯುನೈಟೆಡ್ ಪ್ರೋಗ್ರೆಸಿವ್ ಮೈತ್ರಿಕೂಟ (UPA)-I 2004-2009",
+        "United Progressive Alliance II, 2009-\nಯುನೈಟೆಡ್ ಪ್ರೋಗ್ರೆಸಿವ್ ಮೈತ್ರಿಕೂಟ (UPA)-II 2009-"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 37,
+      "id": "a-q37",
+      "part": "1",
+      "stem": "Saina Nehwal made history on June 21, 2009 by becoming the first Indian woman to win which major badminton tournament ?\n\nಪ್ರಮುಖವಾದ ಬ್ಯಾಡ್ಮಿಂಟನ್ ಪಂದ್ಯಾವಳಿಯಲ್ಲಿ ಗೆಲ್ಲುವ ಮೂಲಕ ಸೈನಾ ನೆಹ್ವಾಲ್ ಅವರು ಇಂತಹ ಗೆಲುವಿನ ಮೊತ್ತ ಮೊದಲ ಭಾರತೀಯ ಮಹಿಳೆಯಾಗಿ 2009ರ ಜೂನ್ 21 ರಂದು ಇತಿಹಾಸ ನಿರ್ಮಿಸಿದರು. ಆ ಪಂದ್ಯಾವಳಿ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "China Masters Super Series\nಚೈನಾ ಮಾಸ್ಟರ್ಸ್ ಸೂಪರ್ ಸೀರೀಸ್",
+        "All England Super Series\nಆಲ್ ಇಂಗ್ಲೆಂಡ್ ಸೂಪರ್ ಸೀರೀಸ್",
+        "Singapore Super Series\nಸಿಂಗಾಪುರ್ ಸೂಪರ್ ಸೀರೀಸ್",
+        "Indonesian Open Super Series\nಇಂಡೋನೇಸಿಯನ್ ಓಪನ್ ಸೂಪರ್ ಸೀರೀಸ್"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 38,
+      "id": "a-q38",
+      "part": "1",
+      "stem": "Which of the following is not correctly matched ?\nTemple · Town\n\nಇವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪು ಹೊಂದಾಣಿಕೆ ಎಂಬುದನ್ನು ಗುರುತಿಸಿ.\nದೇವಾಲಯ · ಪಟ್ಟಣ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Meenakshi · Madurai\nಮೀನಾಕ್ಷಿ · ಮದುರೈ",
+        "Vishwanath · Kashi\nವಿಶ್ವನಾಥ · ಕಾಶಿ",
+        "Jagannath · Puri\nಜಗನ್ನಾಥ · ಪುರಿ",
+        "Vithoba · Pune\nವಿಠೋಬಾ · ಪುಣೆ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 39,
+      "id": "a-q39",
+      "part": "1",
+      "stem": "In the following country/countries of South Asia, we have had popularly elected women as heads of government :\n(a) India\n(b) Sri Lanka\n(c) Bangladesh\n(d) Pakistan\nChoose your correct answer from the code given below :\n\nದಕ್ಷಿಣ ಏಷಿಯಾದ ಈ ಕೆಳಕಂಡ ದೇಶ/ದೇಶಗಳಲ್ಲಿ ಜನಪ್ರಿಯರಾಗಿ ಚುನಾಯಿತರಾದ ಮಹಿಳೆಯರು ಸರ್ಕಾರದ ನೇತೃತ್ವ ವಹಿಸಿದ್ದರು.\na. ಭಾರತ\nb. ಶ್ರೀಲಂಕಾ\nc. ಬಾಂಗ್ಲಾದೇಶ\nd. ಪಾಕಿಸ್ತಾನ\nಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಸರಿ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "a, b, c and d are correct.\na, b, c ಮತ್ತು d ಸರಿಯಾಗಿವೆ.",
+        "a, b and c are correct.\na, b ಮತ್ತು c ಸರಿಯಾಗಿವೆ.",
+        "a and b are correct.\na ಮತ್ತು b ಸರಿಯಾಗಿವೆ.",
+        "a only is correct.\na ಮಾತ್ರ ಸರಿ ಇದೆ."
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 40,
+      "id": "a-q40",
+      "part": "1",
+      "stem": "Identify the incorrect combination.\nRiver · Country\n\nಇವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪು ಹೊಂದಾಣಿಕೆ ಎಂಬುದನ್ನು ಗುರುತಿಸಿ.\nನದಿ · ದೇಶ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Yangtze · China\nಯಾಂಗ್‌ತ್ಸೆ · ಚೀನಾ",
+        "Volga · Russia\nವೋಲ್ಗಾ · ರಷ್ಯಾ",
+        "Danube · Switzerland\nಡ್ಯಾನ್ಯೂಬ್ · ಸ್ವಿಟ್ಜರ್‌ಲ್ಯಾಂಡ್",
+        "Euphrates · Turkey\nಯುಫ್ರೇಟಿಸ್ · ಟರ್ಕಿ"
+      ],
+      "sourcePages": [
+        13,
+        12
+      ]
+    },
+    {
+      "n": 41,
+      "id": "a-q41",
+      "part": "1",
+      "stem": "Which one of the following Commission/Committee probed into relative condition of development of Muslims in India ?\n\nಭಾರತದಲ್ಲಿ ಮುಸ್ಲಿಮರ ಅಭಿವೃದ್ಧಿಯ ಸಾಪೇಕ್ಷ ಸ್ಥಿತಿ ಕುರಿತಂತೆ ತನಿಖೆ ನಡೆಸಿದ ಆಯೋಗ/ಸಮಿತಿ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Justice Ranganath Misra\nಜಸ್ಟಿಸ್ ರಂಗನಾಥ ಮಿಶ್ರ",
+        "Justice Rajinder Sachar\nಜಸ್ಟಿಸ್ ರಾಜೇಂದ್ರ ಸಾಚಾರ್",
+        "Justice Chinnappa Reddy\nಜಸ್ಟಿಸ್ ಚಿನ್ನಪ್ಪ ರೆಡ್ಡಿ",
+        "Justice Somsekhar\nಜಸ್ಟಿಸ್ ಸೋಮ ಶೇಖರ್"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 42,
+      "id": "a-q42",
+      "part": "1",
+      "stem": "According to 2011 Tiger census, the State with highest tiger population is\n\n2011ರ ಹುಲಿಗಳ ಸಂಖ್ಯಾಗಣತಿಯ ಪ್ರಕಾರ ಹುಲಿಗಳ ಸಂಖ್ಯೆ ಅತ್ಯಂತ ಹೆಚ್ಚಾಗಿರುವ ರಾಜ್ಯ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Gujarat\nಗುಜರಾತ್",
+        "West Bengal\nಪಶ್ಚಿಮ ಬಂಗಾಳ",
+        "Karnataka\nಕರ್ನಾಟಕ",
+        "Madhya Pradesh\nಮಧ್ಯ ಪ್ರದೇಶ"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 43,
+      "id": "a-q43",
+      "part": "1",
+      "stem": "Match 1 and 2 and identify the correct answer from the code given below :\n\n|List 1: Authors|List 2: Books|\n|A. Salman Rushdie|1. The God of Small Things|\n|B. Vikram Seth|2. The White Tiger|\n|C. Aravind Adiga|3. A Suitable Boy|\n|D. Arundhati Roy|4. Satanic Verses|\n\nA · B · C · D\n\n1 ಮತ್ತು 2 ಸರಿ ಹೊಂದಿಸಿ ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಸರಿ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.\n\n|ಪಟ್ಟಿ-1: ಲೇಖಕರು|ಪಟ್ಟಿ-2: ಕೃತಿಗಳು|\n|A. ಸಲ್ಮಾನ್ ರಶ್ದಿ|1. The God of Small Things|\n|B. ವಿಕ್ರಮ್ ಸೇಠ್|2. The White Tiger|\n|C. ಅರವಿಂದ ಅಡಿಗ|3. A Suitable Boy|\n|D. ಅರುಂಧತಿ ರಾಯ್|4. Satanic Verses|\n\nA · B · C · D",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "4 · 3 · 2 · 1",
+        "2 · 3 · 1 · 4",
+        "3 · 4 · 2 · 1",
+        "1 · 2 · 3 · 4"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 44,
+      "id": "a-q44",
+      "part": "1",
+      "stem": "The player who beat Federer to occupy the world no. 2 position is\n\nವಿಶ್ವದ ನಂ. 2 ರ ಸ್ಥಾನವನ್ನು ಗಳಿಸುವುದಕ್ಕಾಗಿ ಫೆಡರರ್‌ನನ್ನು ಸೋಲಿಸಿದ ಆಟಗಾರ ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Robin Soderling\nರಾಬಿನ್ ಸೋಡರ್ಲಿಂಗ್",
+        "Rolland Garros\nರೋಲ್ಯಾಂಡ್ ಗ್ಯಾರೋಸ್",
+        "Nevok Djokovric\nನೆವೋಕ್ ಜೊಕೋವಿಕ್",
+        "David Fesser\nಡೇವಿಡ್ ಫೆಸರ್"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 45,
+      "id": "a-q45",
+      "part": "1",
+      "stem": "In the world cup cricket 2011, number of times Yuvraj Singh declared Man of the Match is\n\n2011ರ ವಿಶ್ವ ಕಪ್ ಕ್ರಿಕೆಟ್‌ನಲ್ಲಿ ಯುವರಾಜ್ ಸಿಂಗ್ ಅವರು ಎಷ್ಟು ಸಲ ಪಂದ್ಯದ ಶ್ರೇಷ್ಠನಾಗಿ ಘೋಷಿಸಲ್ಪಟ್ಟರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 46,
+      "id": "a-q46",
+      "part": "1",
+      "stem": "Pakistan’s only Christian Cabinet Minister killed recently is\n\nಇತ್ತೀಚೆಗೆ ಕೊಲೆಯಾದ ಪಾಕಿಸ್ತಾನದ ಏಕೈಕ ಕ್ರಿಶ್ಚಿಯನ್ ಸಂಪುಟ ಸಚಿವರ ಹೆಸರೇನು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Shahbaz Bhatti\nಶಹಬಾಜ್ ಭಟ್ಟಿ",
+        "Taseer Bhatti\nತಾಸೀರ್ ಭಟ್ಟಿ",
+        "Asia Bibi\nಆಸಿಯಾ ಬೀಬಿ",
+        "Zafar Masih\nಜಫಾರ್ ಮಾಸೀಹ್"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 47,
+      "id": "a-q47",
+      "part": "1",
+      "stem": "According to National Investigation Agency’s latest report, Pakistan’s terror outfit Lashkar-e-Toiba (LeT) is recruiting youths from\n\nರಾಷ್ಟ್ರೀಯ ತನಿಖಾ ಏಜೆನ್ಸಿಯ ಇತ್ತೀಚಿನ ವರದಿಯ ಪ್ರಕಾರ ಪಾಕಿಸ್ತಾನದ ಉಗ್ರಗಾಮಿ ಸಂಘಟನೆ ಲಷ್ಕರ್-ಇ-ತೊಯ್ಬಾ (LeT) ಯಾವ ಪ್ರದೇಶದ ಯುವಕರನ್ನು ಸೇರ್ಪಡೆ ಮಾಡಿಕೊಳ್ಳುತ್ತಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "West Bengal\nಪಶ್ಚಿಮ ಬಂಗಾಳ",
+        "Andhra Pradesh\nಆಂಧ್ರ ಪ್ರದೇಶ",
+        "Uttar Pradesh\nಉತ್ತರ ಪ್ರದೇಶ",
+        "Kerala\nಕೇರಳ"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 48,
+      "id": "a-q48",
+      "part": "1",
+      "stem": "The least corrupt nation in the world\n\nಅತ್ಯಂತ ಕಡಿಮೆ ಭ್ರಷ್ಟಾಚಾರ ಇರುವಂಥ ದೇಶ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Finland\nಫಿನ್‌ಲ್ಯಾಂಡ್",
+        "New Zealand\nನ್ಯೂಜಿಲೆಂಡ್",
+        "Singapore\nಸಿಂಗಾಪುರ್",
+        "Denmark\nಡೆನ್ಮಾರ್ಕ್"
+      ],
+      "sourcePages": [
+        15,
+        14
+      ]
+    },
+    {
+      "n": 49,
+      "id": "a-q49",
+      "part": "1",
+      "stem": "World water day is celebrated on\n\nವಿಶ್ವ ನೀರಿನ ದಿನ ಎಂದು ಆಚರಿಸಲಾಗುವ ದಿನಾಂಕ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "23rd March\nಮಾರ್ಚ್ 23",
+        "26th March\nಮಾರ್ಚ್ 26",
+        "22nd March\nಮಾರ್ಚ್ 22",
+        "19th March\nಮಾರ್ಚ್ 19"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 50,
+      "id": "a-q50",
+      "part": "1",
+      "stem": "Popular Hollywood actress who died recently of cancer\n\nಇತ್ತೀಚೆಗೆ ಕ್ಯಾನ್ಸರ್‌ನಿಂದ ನಿಧನರಾದ ಹಾಲಿವುಡ್‌ನ ಜನಪ್ರಿಯ ತಾರಾಮಣಿ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sophia Loren\nಸೋಫಿಯಾ ಲಾರೆನ್",
+        "Marlin Monroe\nಮರ್ಲಿನ್ ಮನ್ರೋ",
+        "Elizabeth Taylor\nಎಲಿಜಬೆತ್ ಟೇಲರ್",
+        "Mary Douglas\nಮೇರಿ ಡಗ್ಲಾಸ್"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 51,
+      "id": "a-q51",
+      "part": "1",
+      "stem": "The Chief Editor of Wiki Leaks is\n\nವಿಕಿ ಲೀಕ್ಸ್‌ನ ಪ್ರಧಾನ ಸಂಪಾದಕರ ಹೆಸರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Julian Assange\nಜೂಲಿಯನ್ ಅಸಾಂಜೆ",
+        "Bob Hanks\nಬಾಬ್ ಹ್ಯಾಂಕ್ಸ್",
+        "Christopher Lee\nಕ್ರಿಸ್ಟೋಫರ್ ಲೀ",
+        "Dave Barber\nಡೇವ್ ಬಾರ್ಬರ್"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 52,
+      "id": "a-q52",
+      "part": "1",
+      "stem": "A devastating Tsunami hit Japan on\n\nವಿನಾಶಕಾರಿ ಸುನಾಮಿಯು ಜಪಾನಿನ ಮೇಲೆ ಅಪ್ಪಳಿಸಿದ ದಿನಾಂಕ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "March, 9\nಮಾರ್ಚ್ 9",
+        "March, 11\nಮಾರ್ಚ್ 11",
+        "March, 13\nಮಾರ್ಚ್ 13",
+        "March, 15\nಮಾರ್ಚ್ 15"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 53,
+      "id": "a-q53",
+      "part": "1",
+      "stem": "The Cabinet Secretary of Union Government is\n\nಕೇಂದ್ರ ಸರ್ಕಾರದ ಸಂಪುಟ ಕಾರ್ಯದರ್ಶಿ ಯಾರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Chandrashekar\nಚಂದ್ರ ಶೇಖರ",
+        "Shyamlal Yadav\nಶ್ಯಾಮಲಾಲ್ ಯಾದವ್",
+        "Ananth\nಅನಂತ್",
+        "Sanjiv Bajaj\nಸಂಜೀವ್ ಬಜಾಜ್"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 54,
+      "id": "a-q54",
+      "part": "1",
+      "stem": "The Central Vigilance Commissioner whose appointment has become controversial.\n\nಈ ಕೆಳಕಂಡ ಕೇಂದ್ರೀಯ ಜಾಗೃತ ಆಯುಕ್ತರ ನೇಮಕಾತಿಯು ವಿವಾದವನ್ನೆಬ್ಬಿಸಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "P.J. Thomas\nಪಿ.ಜೆ. ಥಾಮಸ್",
+        "P.K. Kalmadia\nಪಿ.ಕೆ. ಕಲ್ಮಾಡಿಯಾ",
+        "K.R. Mathew\nಕೆ.ಆರ್. ಮ್ಯಾಥ್ಯೂ",
+        "P.D. Dinakaran\nಪಿ.ಡಿ. ದಿನಕರನ್"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 55,
+      "id": "a-q55",
+      "part": "1",
+      "stem": "The Libyan President who is recently in news\n\nಇತ್ತೀಚೆಗೆ ಸುದ್ದಿಯಲ್ಲಿರುವ ಲಿಬಿಯಾದ ಅಧ್ಯಕ್ಷರ ಹೆಸರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Hosni Mubarak\nಹೊಸ್ನಿ ಮುಬಾರಕ್",
+        "Muammar Qaddafi\nಮುಅಮ್ಮರ್ ಗಡ್ಡಾಫಿ",
+        "Abdullah Saleh\nಅಬ್ದುಲ್ಲಾ ಸಾಲೇಹ್",
+        "Hussain Ali\nಹುಸೇನ್ ಅಲಿ"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 56,
+      "id": "a-q56",
+      "part": "1",
+      "stem": "Aruna Shanbaug case was related to\n\nಅರುಣಾ ಶಾನುಭಾಗ ಪ್ರಕರಣ ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dowry-death\nವರದಕ್ಷಿಣೆ ಸಾವು",
+        "Euthanasia\nಸುಖಮರಣ (Euthanasia)",
+        "Deportation\nಗಡೀಪಾರು ಮಾಡುವಿಕೆ",
+        "Defamation\nಮಾನನಷ್ಟ ಪ್ರಕರಣ"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 57,
+      "id": "a-q57",
+      "part": "1",
+      "stem": "The Karnataka Government recently banned in Malnad area plantation of\n\nಕರ್ನಾಟಕ ಸರ್ಕಾರವು ಮಲೆನಾಡು ಪ್ರದೇಶದಲ್ಲಿ ಕೆಳಕಂಡ ಬೆಳೆ ನೆಡುವಿಕೆಯನ್ನು ಇತ್ತೀಚೆಗೆ ನಿಷೇಧಿಸಿದೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Teak\nತೇಗ",
+        "Tamarind\nಹುಣಸೆ",
+        "Eucalyptus\nನೀಲಗಿರಿ",
+        "Shikakai\nಸೀಗೆಕಾಯಿ"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 58,
+      "id": "a-q58",
+      "part": "1",
+      "stem": "2G scam refers to\n\n2G ಹಗರಣ ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Cricket\nಕ್ರಿಕೆಟ್",
+        "Real estate\nರಿಯಲ್ ಎಸ್ಟೇಟ್",
+        "Tele-communications\nದೂರ ಸಂಪರ್ಕ",
+        "Money-laundering\nಅಕ್ರಮ ಹಣದ ವರ್ಗಾವಣೆ (money laundering)"
+      ],
+      "sourcePages": [
+        17,
+        16
+      ]
+    },
+    {
+      "n": 59,
+      "id": "a-q59",
+      "part": "1",
+      "stem": "The first Indian fighter aircraft is called :\n\nಭಾರತದ ಮೊದಲ ಯುದ್ಧ ವಿಮಾನ (Fighter aircraft)ದ ಹೆಸರು :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Vijyanta\nವಿಜಯಂತ",
+        "Lejas\nಲೀಜಾಸ್",
+        "Arjun\nಅರ್ಜುನ್",
+        "Tejas\nತೇಜಸ್"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 60,
+      "id": "a-q60",
+      "part": "1",
+      "stem": "The Foreign Secretary of India is\n\nಭಾರತದ ವಿದೇಶಾಂಗ ಕಾರ್ಯದರ್ಶಿಯ ಹೆಸರು :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "M.K. Narayanan\nಎಂ.ಕೆ. ನಾರಾಯಣನ್",
+        "Narayan Rao\nನಾರಾಯಣ ರಾವ್",
+        "Nirupama Rao\nನಿರುಪಮಾ ರಾವ್",
+        "G.K Pillai\nಜಿ. ಕೆ. ಪಿಳ್ಳೈ"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 61,
+      "id": "a-q61",
+      "part": "1",
+      "stem": "BrahMos which is a supersonic cruise missile, is the outcome of a joint collaborative effort between\n\nಬ್ರಹ್ಮೋಸ್ ಎಂಬ ಧ್ವನ್ಯತೀತ ಕಾವಲು ಕ್ಷಿಪಣಿಯು (Cruise missile) ಈ ಕೆಳಕಂಡ ಎರಡು ದೇಶಗಳ ನಡುವಿನ ಜಂಟಿ ಸಹಯೋಗದ ಪ್ರಯತ್ನದ ಫಲವಾಗಿ ರೂಪುಗೊಂಡಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "India and Russia\nಭಾರತ ಮತ್ತು ರಷ್ಯಾ",
+        "India and United States\nಭಾರತ ಮತ್ತು ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನ",
+        "India and France\nಭಾರತ ಮತ್ತು ಫ್ರಾನ್ಸ್",
+        "India and Romania\nಭಾರತ ಮತ್ತು ರುಮೇನಿಯಾ"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 62,
+      "id": "a-q62",
+      "part": "1",
+      "stem": "The headquarters of the Arab League is based in\n\nಅರಬ್ ಒಕ್ಕೂಟದ ಪ್ರಧಾನ ಕಛೇರಿ ಇರುವ ಸ್ಥಳ :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Cairo\nಕೈರೋ",
+        "Istanbul\nಇಸ್ತಾನ್‌ಬುಲ್",
+        "Tripoli\nಟ್ರಿಪೋಲಿ",
+        "Beirut\nಬೈರೂಟ್"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 63,
+      "id": "a-q63",
+      "part": "1",
+      "stem": "A film star recently elected to Rajya Sabha from Karnataka is\n\nಕರ್ನಾಟಕದಿಂದ ರಾಜ್ಯಸಭೆಗೆ ಇತ್ತೀಚೆಗೆ ಆಯ್ಕೆಯಾದ ಸಿನಿಮಾ ತಾರೆ :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rekha\nರೇಖಾ",
+        "Hemamalini\nಹೇಮಾಮಾಲಿನಿ",
+        "Parvathi Melton\nಪಾರ್ವತಿ ಮೆಲ್ಟನ್",
+        "Ramya\nರಮ್ಯಾ"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 64,
+      "id": "a-q64",
+      "part": "1",
+      "stem": "Why is pure (24 Carat) gold not suitable for making jewellery ?\n\nಪರಿಶುದ್ಧವಾದ ಚಿನ್ನವು (24 ಕ್ಯಾರೆಟ್) ಆಭರಣಗಳ ತಯಾರಿಕೆಗೆ ಯಾಕೆ ಸೂಕ್ತವಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Pure gold does not sparkle very much.\nಪರಿಶುದ್ಧವಾದ ಚಿನ್ನವು ಬಹಳವಾಗಿ ಹೊಳೆಯುವುದಿಲ್ಲ.",
+        "Pure gold is too soft to be used in jewellery.\nಪರಿಶುದ್ಧವಾದ ಚಿನ್ನವು ಆಭರಣಗಳ ತಯಾರಿಕೆಗೆ ತೀರಾ ಮೆದುವಾಗಿರುವುದರಿಂದ.",
+        "It is extremely difficult to retain its purity.\nಅದರ ಪರಿಶುದ್ಧತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಅತ್ಯಂತ ಕಷ್ಟಕರ.",
+        "Pure gold is extremely rare to obtain.\nಬಹಳ ವಿರಳವಾಗಿ ಪರಿಶುದ್ಧ ಚಿನ್ನ ಲಭ್ಯವಾಗುತ್ತದೆ."
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 65,
+      "id": "a-q65",
+      "part": "1",
+      "stem": "The majority of the people of Bahrain are\n\nಬಹ್ರೇನಿನಲ್ಲಿರುವ ಬಹುಸಂಖ್ಯಾತ ಜನರು ಕೆಳಕಂಡ ಪಂಗಡದವರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Shias\nಶಿಯಾಗಳು",
+        "Ahmediyas\nಅಹ್ಮದೀಯರು",
+        "Sunnis\nಸುನ್ನಿಗಳು",
+        "Parsis\nಪಾರ್ಸಿಗಳು"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 66,
+      "id": "a-q66",
+      "part": "1",
+      "stem": "The President of Afghanistan is\n\nಅಫ್ಘಾನಿಸ್ತಾನದ ಅಧ್ಯಕ್ಷರ ಹೆಸರು :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Mohammed Usman Karzai\nಮೊಹಮದ್ ಉಸ್ಮಾನ್ ಕರ್ಜಾಯಿ",
+        "Hamid Karzai\nಹಮೀದ್ ಕರ್ಜಾಯಿ",
+        "Hamid Kafiullah\nಹಮೀದ್ ಕಫಿಉಲ್ಲಾ",
+        "Mohammed Bhatt\nಮೊಹಮದ್ ಭಟ್"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 67,
+      "id": "a-q67",
+      "part": "1",
+      "stem": "The nuclear reactor that was severely damaged during the March 2011 earthquake and Tsunami in Japan is\n\nಜಪಾನಿನಲ್ಲಿ ಇತ್ತೀಚೆಗೆ ಸಂಭವಿಸಿದ ಭೂಕಂಪ ಹಾಗೂ ಸುನಾಮಿಯಿಂದ ತೀವ್ರವಾಗಿ ಹಾನಿಗೀಡಾದ ನ್ಯೂಕ್ಲಿಯರ್ ರಿಯಾಕ್ಟರ್",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The Kashiwazaki Kariwa nuclear plant.\nಕಶಿವಾಝಾಕಿ ಕರಿವಾ ನ್ಯೂಕ್ಲಿಯರ್ ಸ್ಥಾವರ",
+        "The Fukushima Daiichi nuclear plant.\nಫುಕುಶಿಮಾ ಡಯಿಚಿ ನ್ಯೂಕ್ಲಿಯರ್ ಸ್ಥಾವರ",
+        "The Higashi-Dori nuclear plant.\nಹಿಗಾಶಿ ಡೋರಿ ನ್ಯೂಕ್ಲಿಯರ್ ಸ್ಥಾವರ",
+        "The Hamaoka nuclear plant.\nಹಾಮವೋಕಾ ನ್ಯೂಕ್ಲಿಯರ್ ಸ್ಥಾವರ"
+      ],
+      "sourcePages": [
+        19,
+        18
+      ]
+    },
+    {
+      "n": 68,
+      "id": "a-q68",
+      "part": "1",
+      "stem": "“God’s own country” is a phrase often used with reference to which State in India ?\n\n“God’s own country” ಎಂಬ ನುಡಿಗಟ್ಟನ್ನು ಭಾರತದ ಯಾವ ರಾಜ್ಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಆಗಾಗ್ಗೆ ಬಳಸಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Goa\nಗೋವಾ",
+        "Himachal Pradesh\nಹಿಮಾಚಲ ಪ್ರದೇಶ",
+        "Karnataka\nಕರ್ನಾಟಕ",
+        "Kerala\nಕೇರಳ"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 69,
+      "id": "a-q69",
+      "part": "1",
+      "stem": "The intensity of earthquakes is measured by\n\nಭೂಕಂಪನದ ತೀವ್ರತೆಯನ್ನು ಯಾವುದರಿಂದ ಅಳೆಯುತ್ತಾರೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A seismograph\nಸೀಸ್ಮೋಗ್ರಾಫ್",
+        "Seismogram\nಸೀಸ್ಮೋಗ್ರಾಮ್",
+        "Barometer\nಬಾರೋಮೀಟರ್",
+        "Hydrometer\nಹೈಡ್ರೋಮೀಟರ್"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 70,
+      "id": "a-q70",
+      "part": "1",
+      "stem": "A satellite is in orbit around the earth in a circular orbit. If it is taken to an orbit of lower radius by remote control:\n\nಭೂಮಿಯ ಸುತ್ತ ವೃತ್ತಾಕಾರದ ಕಕ್ಷೆಯಲ್ಲಿ ಒಂದು ಉಪಗ್ರಹವು ಕಕ್ಷೆಯಲ್ಲಿದೆ. ರಿಮೋಟ್ ಕಂಟ್ರೋಲ್‌ನಿಂದ ಅದನ್ನು ಕಡಿಮೆ ತ್ರಿಜ್ಯದ ಕಕ್ಷೆಗೆ ತೆಗೆದುಕೊಂಡು ಬಂದಾಗ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The gravitational force on the satellite and its speed increase.\nಉಪಗ್ರಹದ ಮೇಲಿನ ಗುರುತ್ವಾಕರ್ಷಣಬಲ ಹಾಗೂ ಅದರ ವೇಗ ಹೆಚ್ಚಾಗುತ್ತದೆ.",
+        "The gravitational force on the satellite increases but its speed decreases.\nಉಪಗ್ರಹದ ಮೇಲಿನ ಗುರುತ್ವಾಕರ್ಷಣಬಲ ಹೆಚ್ಚಾಗುತ್ತದೆ ಆದರೆ ಅದರ ವೇಗ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+        "The gravitational force on the satellite decreases but its speed increases.\nಉಪಗ್ರಹದ ಮೇಲಿನ ಗುರುತ್ವಾಕರ್ಷಣಬಲ ಕಡಿಮೆಯಾಗುತ್ತದೆ ಆದರೆ ಅದರ ವೇಗ ಹೆಚ್ಚಾಗುತ್ತದೆ.",
+        "The gravitational force on the satellite and its speed decrease.\nಉಪಗ್ರಹದ ಮೇಲಿನ ಗುರುತ್ವಾಕರ್ಷಣಬಲ ಹಾಗೂ ಅದರ ವೇಗ ಕಡಿಮೆಯಾಗುತ್ತವೆ."
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 71,
+      "id": "a-q71",
+      "part": "1",
+      "stem": "The Committee headed by the former Supreme Court Justice B.N. Srikrishna was constituted to come out with various recommendations/options pertaining to\n\nಈ ಕೆಳಕಂಡ ವಿಷಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿವಿಧ ಶಿಫಾರಸುಗಳನ್ನು/ಆಯ್ಕೆಗಳನ್ನು ರೂಪಿಸುವುದಕ್ಕಾಗಿ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ ಮಾಜಿ ನ್ಯಾಯಮೂರ್ತಿ ಬಿ.ಎಸ್. ಶ್ರೀಕೃಷ್ಣ ಅವರ ನೇತೃತ್ವದ ಸಮಿತಿಯನ್ನು ರಚಿಸಲಾಗಿತ್ತು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The Bodoland issue\nಬೋಡೋಲ್ಯಾಂಡ್ ವಿವಾದ",
+        "The Mizo issue\nಮಿಜೋ ವಿವಾದ",
+        "The Gorkhaland issue\nಗೂರ್ಖಾಲ್ಯಾಂಡ್ ವಿವಾದ",
+        "The Telengana issue\nತೆಲಂಗಾಣ ವಿವಾದ"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 72,
+      "id": "a-q72",
+      "part": "1",
+      "stem": "A jet engine works on the principle of\n\nಜೆಟ್ ಇಂಜಿನ್, ಯಾವ ತತ್ವದ ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Einstein’s relation E = mc²\nಐನ್‌ಸ್ಟೀನನ ಸಂಬಂಧ E = mc²",
+        "Conservation of mass\nದ್ರವ್ಯರಾಶಿಯ ಸಂರಕ್ಷಣೆ",
+        "Conservation of energy\nಶಕ್ತಿಯ ಸಂರಕ್ಷಣೆ",
+        "Conservation of linear momentum.\nರೇಖೀಯ ಸಂವೇಗದ ಸಂರಕ್ಷಣೆ"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 73,
+      "id": "a-q73",
+      "part": "1",
+      "stem": "The bristles of a paint brush stay apart under water, but cling together when taken out. This is because of\n\nಬಣ್ಣಹಚ್ಚುವ ಬ್ರಷ್‌ನ ಬಿರುಗೂದಲುಗಳು ನೀರಿನಲ್ಲಿಟ್ಟಾಗ ಬಿಡಿಬಿಡಿಯಾಗಿರುತ್ತವೆ ಆದರೆ ನೀರಿನಿಂದ ಹೊರತೆಗೆದಾಗ ಒಂದಕ್ಕೊಂದು ಅಂಟಿಕೊಳ್ಳುತ್ತವೆ. ಇದಕ್ಕೆ ಕಾರಣ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "viscosity of water\nನೀರಿನ ಸ್ನಿಗ್ಧತೆ",
+        "the sticky nature of the paint.\nಬಣ್ಣದ ಅಂಟುವಿಕೆ ಸ್ವಭಾವ",
+        "adhesive forces between the bristles.\nಬಿರುಗೂದಲುಗಳ ನಡುವಿನ ಅಂಟುಬಲಗಳು",
+        "surface tension.\nಮೇಲ್ಮೈ ಕರ್ಷಣ"
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 74,
+      "id": "a-q74",
+      "part": "1",
+      "stem": "Which of the following is an example of Doppler effect ?\n\nಈ ಕೆಳಗಿನ ಯಾವುದು ಡೊಪ್ಲರ್ ಪರಿಣಾಮಕ್ಕೆ ಉದಾಹರಣೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sudden increase in the pitch when a sound source is moving away from the listener.\nಶಬ್ದದ ಆಕರವೊಂದು ಕೇಳುಗನಿಂದ ದೂರವಾಗುತ್ತ ಹೋದಂತೆ ಪಿಚ್‌ನಲ್ಲಿ ಹಠಾತ್ ಅಧಿಕ್ಯತೆ.",
+        "Sudden increase in pitch when the listener is moving away from the sound source.\nಶಬ್ದದ ಆಕರದಿಂದ ಕೇಳುಗನು ದೂರವಾಗುತ್ತ ಹೋದಂತೆ ಪಿಚ್‌ನಲ್ಲಿ ಹಠಾತ್ ಅಧಿಕ್ಯತೆ.",
+        "Sudden drop in pitch as a moving sound source passes the listener.\nಚಲಿಸುತ್ತಿರುವ ಶಬ್ದದ ಆಕರವು ಕೇಳುಗನ ಮುಂದೆ ಹಾದು ಹೋದಾಗ ಪಿಚ್‌ನಲ್ಲಿ ಹಠಾತ್ ಕುಸಿತ.",
+        "Continuous drop in pitch as the sound source approaches a listener.\nಶಬ್ದದ ಆಕರವು ಕೇಳುಗನಿಗೆ ಸಮೀಪವಾಗುತ್ತಿದ್ದಂತೆ ಪಿಚ್‌ನಲ್ಲಿ ಸತತ ಕುಸಿತ."
+      ],
+      "sourcePages": [
+        21,
+        20
+      ]
+    },
+    {
+      "n": 75,
+      "id": "a-q75",
+      "part": "1",
+      "stem": "How does blotting paper absorb ink ?\n\nಬ್ಲಾಟಿಂಗ್ ಕಾಗದವು ಶಾಯಿಯನ್ನು ಹೇಗೆ ಹೀರಿಕೊಳ್ಳುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Through absorption.\nಅಧಿಶೋಷಣೆಯ ಮೂಲಕ",
+        "By capillary action.\nಕೇಶಿಕ ಕ್ರಿಯೆಯ ಮೂಲಕ",
+        "Chemical reaction of paper and ink.\nಕಾಗದ ಮತ್ತು ಶಾಯಿಯ ರಾಸಾಯನಿಕ ಪ್ರತಿಕ್ರಿಯೆಯಿಂದ.",
+        "By ionization.\nಅಯಾನೀಕರಣದ ಮೂಲಕ"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 76,
+      "id": "a-q76",
+      "part": "1",
+      "stem": "Soap bubble appears coloured. It is due to\n\nಸೋಪಿನ ಗುಳ್ಳೆಯು ಬಣ್ಣಬಣ್ಣವಾಗಿ ಕಾಣಿಸುತ್ತದೆ. ಇದಕ್ಕೆ ಕಾರಣ :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Scattering\nಚದುರಿಕೆ",
+        "Interference\nವ್ಯತಿಕರಣ",
+        "Reflection\nಪ್ರತಿಫಲನ",
+        "Refraction\nವಕ್ರೀಭವನ"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 77,
+      "id": "a-q77",
+      "part": "1",
+      "stem": "Curding of milk is an example of\n\nಹಾಲು ಮೊಸಲಾಗುವುದು ಯಾವುದಕ್ಕೆ ಉದಾಹರಣೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Inversion\nಪ್ರತಿಲೋಮನ",
+        "Hydrolysis\nಹೈಡ್ರಾಲಿಸಿಸ್",
+        "Denaturation\nವಿಕೃತಗೊಳ್ಳುವಿಕೆ",
+        "Coagulation\nಗರಣೆಕಟ್ಟುವಿಕೆ"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 78,
+      "id": "a-q78",
+      "part": "1",
+      "stem": "The sky appears blue because\n\nಆಕಾಶವು ನೀಲಿಯಾಗಿ ಕಾಣುವುದಕ್ಕೆ ಕಾರಣ :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Blue light is scattered most by the atmosphere.\nವಾತಾವರಣವು ನೀಲಿಯ ಬೆಳಕನ್ನು ಹೆಚ್ಚಾಗಿ ಚದುರಿಸುತ್ತದೆ.",
+        "The velocity of blue light being greater than that of other colours, it reaches the observer first.\nನೀಲಿ ಬೆಳಕಿನ ವೆಲಾಸಿಟಿಯು ಇತರ ಬಣ್ಣಗಳ ವೆಲಾಸಿಟಿಗಿಂತ ಅಧಿಕವಾಗಿರುವುದರಿಂದ ಅದು ನೋಡುಗರಿಗೆ ಎಲ್ಲಕ್ಕಿಂತ ಮೊದಲು ತಲುಪುತ್ತದೆ.",
+        "The intensity of blue light from the sun is more.\nಸೂರ್ಯನಿಂದ ಬರುವ ನೀಲಿ ಬೆಳಕಿನ ತೀವ್ರತೆಯು ಅಧಿಕವಾಗಿರುತ್ತದೆ.",
+        "Light of blue colour is absorbed the least in the atmosphere.\nವಾತಾವರಣದಲ್ಲಿ ನೀಲಿ ಬಣ್ಣದ ಬೆಳಕು ಅತ್ಯಂತ ಕಡಿಮೆ ಹೀರಲ್ಪಡುತ್ತದೆ."
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 79,
+      "id": "a-q79",
+      "part": "1",
+      "stem": "In GI pipes corrosion of iron is prevented by a coating with\n\nಜಿಐ ಕೊಳವೆಗಳಲ್ಲಿ ಕಬ್ಬಿಣದ ಸಂಕ್ಷಾರಣವನ್ನು ಈ ಕೆಳಕಂಡ ಲೇಪನದ ಮೂಲಕ ತಡೆಗಟ್ಟಲಾಗುವುದು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Aluminium\nಅಲ್ಯೂಮಿನಿಯಂ",
+        "Tin\nಟಿನ್",
+        "Zinc\nಜಿಂಕ್",
+        "Magnesium\nಮೆಗ್ನೀಶಿಯಂ"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 80,
+      "id": "a-q80",
+      "part": "1",
+      "stem": "Due to pollution a sample of river water was found to be acidic. Its pH would be\n\nಮಾಲಿನ್ಯದಿಂದಾಗಿ ನದೀನೀರಿನ ಒಂದು ಸ್ಯಾಂಪಲ್ಲು ಆಮ್ಲೀಯವಾಗಿರುವುದು ಕಂಡು ಬಂದಿತು. ಅದರ pH ಮೌಲ್ಯ ಎಷ್ಟಿರಬಹುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "5.3",
+        "7.4",
+        "10.5",
+        "14.0"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 81,
+      "id": "a-q81",
+      "part": "1",
+      "stem": "A refrigerator is working under the principle of\n\nರೆಫ್ರಿಜರೇಟರ್ ಯಾವ ತತ್ವದ ಮೇಲೆ ಕೆಲಸಮಾಡುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "First law of thermodynamics.\nಉಷ್ಣಬಲಕ್ರಿಯಾಶಾಸ್ತ್ರದ 1ನೇ ನಿಯಮದಂತೆ",
+        "Second law of thermodynamics.\nಉಷ್ಣಬಲಕ್ರಿಯಾಶಾಸ್ತ್ರದ 2ನೇ ನಿಯಮದಂತೆ",
+        "Joules law.\nಜೌಲ್ಸ್‌ನ ನಿಯಮದಂತೆ",
+        "Coulomb’s law.\nಕೂಲಂಬ್‌ನ ನಿಯಮದಂತೆ"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 82,
+      "id": "a-q82",
+      "part": "1",
+      "stem": "In TV Communication _____ is preferred.\n\nTV ಸಂವಹನದಲ್ಲಿ ----- ಇದ್ದರೆ ಒಳ್ಳೆಯದು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Amplitude Modulation\nಆಂಪ್ಲಿಟ್ಯೂಡ್ ಮಾಡ್ಯುಲೇಶನ್",
+        "Frequency Modulation\nಫ್ರೀಕ್ವೆನ್ಸಿ ಮಾಡ್ಯುಲೇಶನ್",
+        "Phase Modulation\nಫೇಸ್ ಮಾಡ್ಯುಲೇಶನ್",
+        "Wavelength Modulation\nತರಂಗಾಂತರ (ವೇವ್‌ಲೆಂಗ್ತ್) ಮಾಡ್ಯುಲೇಶನ್"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 83,
+      "id": "a-q83",
+      "part": "1",
+      "stem": "The metal present in chlorophyll is\n\nಕ್ಲೋರೋಫಿಲ್‌ನಲ್ಲಿರುವ ಲೋಹ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Iron\nಕಬ್ಬಿಣ",
+        "Copper\nತಾಮ್ರ",
+        "Magnesium\nಮೆಗ್ನೀಶಿಯಂ",
+        "Zinc\nಜಿಂಕ್"
+      ],
+      "sourcePages": [
+        23,
+        22
+      ]
+    },
+    {
+      "n": 84,
+      "id": "a-q84",
+      "part": "1",
+      "stem": "The brilliant mathematician S Ramanujam referred to a number as “it is very interesting number. This number is the smallest number expressible as the sum of two cubes in two different ways.” What is this famous number ?\n\nಅಪ್ರತಿಮ ಪ್ರತಿಭಾಶಾಲಿ ಗಣಿತಜ್ಞ ಎಸ್. ರಾಮಾನುಜಂ ಅವರು ಸಂಖ್ಯೆಯೊಂದನ್ನು ಕುರಿತು, “ಇದು ಬಹಳ ಕುತೂಹಲಕಾರಿ ಸಂಖ್ಯೆ. ಇದು ಅತ್ಯಂತ ಚಿಕ್ಕ ಸಂಖ್ಯೆಯಾಗಿದ್ದು ಇದನ್ನು ಎರಡು ಘನಗಳ ಮೊತ್ತವೆಂದು ಎರಡು ವಿಭಿನ್ನ ರೀತಿಗಳಲ್ಲಿ ವ್ಯಕ್ತಪಡಿಸಬಹುದಾಗಿದೆ”, ಎಂದು ಹೇಳಿದ್ದಾರೆ. ಈ ಪ್ರಸಿದ್ಧ ಸಂಖ್ಯೆ ಯಾವುದು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1000",
+        "1729",
+        "1800",
+        "1829"
+      ],
+      "sourcePages": [
+        25,
+        24
+      ]
+    },
+    {
+      "n": 85,
+      "id": "a-q85",
+      "part": "1",
+      "stem": "The hot (Spicy) nature of chillies used in Indian cooking is due to the presence of Capsaicin (Capsaicinoids). Where exactly are Capsaicinoids found inside chillies ?\n\nಭಾರತೀಯ ಅಡುಗೆಗಳಲ್ಲಿ ಬಳಸಲಾಗುವ ಮೆಣಸಿನಕಾಯಿಯ ಖಾರಕ್ಕೆ ಅವುಗಳಲ್ಲಿ ಕ್ಯಾಪ್ಸೈಸಿನ್ (Capsaicinoids) ಎಂಬ ವಸ್ತು ಇರುವುದು ಕಾರಣ. ಈ ಕ್ಯಾಪ್ಸೈಸಿನೋಯಿಡ್‌ಗಳು ಮೆಣಸಿನಕಾಯಿಯ ಯಾವ ನಿರ್ದಿಷ್ಟ ಭಾಗದಲ್ಲಿರುತ್ತವೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "In the seeds\nಬೀಜಗಳಲ್ಲಿ",
+        "In the stem\nಕಾಂಡದಲ್ಲಿ",
+        "Outer membrane\nಹೊರಗಿನ ಪೊರೆಯಲ್ಲಿ",
+        "Inner membrane\nಒಳಗಿನ ಪೊರೆಯಲ್ಲಿ"
+      ],
+      "sourcePages": [
+        25,
+        24
+      ]
+    },
+    {
+      "n": 86,
+      "id": "a-q86",
+      "part": "1",
+      "stem": "The website www.twitter.com, is nowadays used by people of various backgrounds to post views and comments. Who created twitter ?\n\nwww.twitter.com ವೆಬ್ ಸೈಟನ್ನು ಇತ್ತೀಚಿನ ದಿನಗಳಲ್ಲಿ ವಿವಿಧ ಹಿನ್ನೆಲೆಯ ಜನರು ತಮ್ಮ ದೃಷ್ಟಿಕೋನ ಹಾಗೂ ಅಭಿಪ್ರಾಯಗಳನ್ನು ಕಳುಹಿಸುವುದಕ್ಕಾಗಿ ಬಳಸುತ್ತಿದ್ದಾರೆ. ಟ್ವಿಟರ್‌ನ್ನು ಸೃಷ್ಟಿಸಿದವರು ಯಾರು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Mark Zuckelberg\nಮಾರ್ಕ್ ಜುಕೇಲ್ಬರ್ಗ್",
+        "Sabeer Bhatia\nಸಬೀರ್ ಭಾಟಿಯಾ",
+        "Jack Dorsey\nಜಾಕ್ ಡೋರ್ಸಿ",
+        "Jimmy Wales\nಜಿಮ್ಮಿ ವೇಲ್ಸ್"
+      ],
+      "sourcePages": [
+        25,
+        24
+      ]
+    },
+    {
+      "n": 87,
+      "id": "a-q87",
+      "part": "1",
+      "stem": "The term algorithm refers to well-defined list of instructions, used in mathematics and computer science. What is the origin of this name algorithm ?\n\n‘ಆಲ್ಗೋರಿದಂ’ ಎಂಬ ಪದವು ಗಣಿತ ಮತ್ತು ಗಣಕ ವಿಜ್ಞಾನದಲ್ಲಿ ಬಳಕೆಯಾಗುವಂಥ ಕೆಲವು ಸ್ಪಷ್ಟವಾಗಿ ನಿರ್ವಚಿಸಲಾದ ಸೂಚನೆಗಳ ಪಟ್ಟಿಗೆ ಸಂಬಂಧಿಸಿದೆ. ‘algorithm’ ಎಂಬ ಪದ ಯಾವ ಮೂಲದಿಂದ ಬಂದಿದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Indian\nಭಾರತೀಯ",
+        "Persian\nಪರ್ಷಿಯನ್",
+        "American\nಅಮೇರಿಕನ್",
+        "Chinese\nಚೀನೀ"
+      ],
+      "sourcePages": [
+        25,
+        24
+      ]
+    },
+    {
+      "n": 88,
+      "id": "a-q88",
+      "part": "1",
+      "stem": "Why is water not used to fill vehicle tyres instead of air ?\n\nವಾಹನಗಳ ಟೈರಿನಲ್ಲಿ ತುಂಬಲು ಗಾಳಿಗೆ ಬದಲಾಗಿ ನೀರನ್ನು ಏಕೆ ಬಳಸುವುದಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Water is far less compressible than air.\nಗಾಳಿಯಂತೆ ನೀರನ್ನು ಚೆನ್ನಾಗಿ ಸಂಕೋಚನಕ್ಕೆ ಒಳಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+        "Water can freeze in winter and cause balancing problems.\nಚಳಿಗಾಲದಲ್ಲಿ ನೀರು ಮಂಜುಗಡ್ಡೆಯಾಗಬಹುದು. ಇದರಿಂದ ಸಮತೋಲನದ ಸಮಸ್ಯೆಗಳು ಬರಬಹುದು.",
+        "Water is more expensive than air.\nಗಾಳಿಗಿಂತ ನೀರು ದುಬಾರಿ.",
+        "The water may react with the tyres.\nನೀರು ಟೈರಿನೊಂದಿಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಬಹುದು."
+      ],
+      "sourcePages": [
+        25,
+        24
+      ]
+    },
+    {
+      "n": 89,
+      "id": "a-q89",
+      "part": "1",
+      "stem": "Usually after heavy rains, a peculiar pleasant smell is experienced. Why is this ?\n\nಚೆನ್ನಾಗಿ ಮಳೆಯಾದ ನಂತರ ವಿಶಿಷ್ಟವಾದ ಆಹ್ಲಾದಕರ ವಾಸನೆಯ ಅನುಭವವಾಗುತ್ತದೆ. ಈ ವಾಸನೆಗೆ ಕಾರಣವೇನು ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Due to certain chemicals dissolved in the rain water.\nಮಳೆನೀರಿನಲ್ಲಿ ಕರಗಿರುವ ಕೆಲವು ರಾಸಾಯನಿಕಗಳು.",
+        "Due to the action of certain bacteria growing in the damp soil.\nಒದ್ದೆಯಾದ ಮಣ್ಣಿನಲ್ಲಿ ಬೆಳೆಯುವಂಥ ಕೆಲವು ರೀತಿಯ ಬ್ಯಾಕ್ಟೀರಿಯಾಗಳ ಕ್ರಿಯೆ.",
+        "Due to the dampness of plant (tree) leaves caused by the rain.\nಮಳೆಬಿದ್ದಾಗ ಗಿಡ(ಮರ)ದ ಎಲೆಗಳು ಒದ್ದೆಯಾಗುವ ಕಾರಣದಿಂದ.",
+        "Due to the chemicals associated with the wet breeze.\nತೇವಭರಿತ ತಂಗಾಳಿಯೊಂದಿಗೆ ಸೇರಿಕೊಂಡಿರುವಂಥ ರಾಸಾಯನಿಕಗಳು ಕಾರಣ."
+      ],
+      "sourcePages": [
+        25,
+        24
+      ]
+    },
+    {
+      "n": 90,
+      "id": "a-q90",
+      "part": "1",
+      "stem": "In case of conflict between Union law & State law in respect of an item enumerated in both the State & Union list\n\nರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ಸೂಚಿಗಳೆರಡರಲ್ಲಿಯೂ ನಿರೂಪಿಸಲಾಗಿರುವ ಒಂದು ಬಾಬ್ತಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಕೇಂದ್ರ ಕಾನೂನು ಹಾಗೂ ರಾಜ್ಯದ ಕಾನೂನುಗಳ ನಡುವೆ ಘರ್ಷಣೆ ಉಂಟಾದಾಗ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Union law will prevail.\nಕೇಂದ್ರದ ಕಾನೂನೇ ಮೇಲುಗೈಯಾಗುತ್ತದೆ.",
+        "State law will prevail with the territorial limit of that State.\nಸಂಬಂಧಪಟ್ಟ ರಾಜ್ಯದ ಪ್ರಾದೇಶಿಕ ಪರಿಮಿತಿಯೊಂದಿಗೆ ರಾಜ್ಯದ ಕಾನೂನು ಮೇಲುಗೈಯಾಗುತ್ತದೆ.",
+        "Union law will give way to State law.\nರಾಜ್ಯದ ಕಾನೂನಿಗೆ ಕೇಂದ್ರದ ಕಾನೂನು ಎಡೆಮಾಡಿಕೊಡುತ್ತದೆ.",
+        "Both Union as well as State law shall have the same effect.\nಕೇಂದ್ರದ ಕಾನೂನು ಮತ್ತು ರಾಜ್ಯದ ಕಾನೂನುಗಳೆರಡೂ ಒಂದೇ ರೀತಿಯ ಪರಿಣಾಮ ಹೊಂದಿರತಕ್ಕದ್ದು."
+      ],
+      "sourcePages": [
+        27,
+        26
+      ]
+    },
+    {
+      "n": 91,
+      "id": "a-q91",
+      "part": "1",
+      "stem": "As per the Constitution of India, if a person is chosen as a Member of Parliament and also in House of a Legislature of a State, he/she\n\nಭಾರತೀಯ ಸಂವಿಧಾನದ ಪ್ರಕಾರ ವ್ಯಕ್ತಿಯೊಬ್ಬರು ಸಂಸತ್ತಿನ ಸದಸ್ಯರಾಗಿ ಆಯ್ಕೆಯಾದರೆ ಮತ್ತು ರಾಜ್ಯವೊಂದರ ವಿಧಾನಮಂಡಲದ ಸದನದಲ್ಲಿಯೂ ಇದ್ದರೆ, ಅಂಥವರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "has to vacate the seat in which he was elected earlier\nತಾವು ಮೊದಲು ಯಾವುದಕ್ಕೆ ಚುನಾಯಿತರಾಗಿದ್ದರೋ ಆ ಸ್ಥಾನವನ್ನು ತೆರವು ಮಾಡಬೇಕಾಗುತ್ತದೆ.",
+        "has to vacate the seat in State Legislature as Parliament is important than State\nರಾಜ್ಯಕ್ಕಿಂತ ಸಂಸತ್ತು ಮುಖ್ಯವಾದದ್ದಾಗಿರುವುದರಿಂದ ಅವರು ರಾಜ್ಯ ವಿಧಾನ ಮಂಡಲದಲ್ಲಿರುವ ಸ್ಥಾನವನ್ನು ತೆರವು ಮಾಡಬೇಕಾಗುತ್ತದೆ.",
+        "has to vacate one seat at his option either of Parliament or State Legislature\nಅವರು ಸಂಸತ್ತು ಅಥವಾ ರಾಜ್ಯವಿಧಾನ ಮಂಡಲದ ಸ್ಥಾನಗಳಲ್ಲಿ ತಮ್ಮ ಆಯ್ಕೆಯಂತೆ ಯಾವುದಾದರೊಂದು ಸ್ಥಾನವನ್ನು ತೆರವು ಮಾಡಬೇಕಾಗುತ್ತದೆ.",
+        "if he does not vacate one of the two seats in the period specified by rules made by President, his seat in Parliament shall become vacant\nರಾಷ್ಟ್ರಪತಿಯವರು ಮಾಡಿರುವಂಥ ನಿಯಮಗಳ ಮೂಲಕ ನಿರ್ದಿಷ್ಟಪಡಿಸಲಾದಂಥ ಅವಧಿಯೊಳಗೆ ಅವರು ಎರಡರಲ್ಲೊಂದು ಸ್ಥಾನವನ್ನು ತೆರವುಗೊಳಿಸದಿದ್ದರೆ, ಸಂಸತ್ತಿನಲ್ಲಿರುವ ಅವರ ಸ್ಥಾನವು ಖಾಲಿ ಎಂದಾಗತಕ್ಕದ್ದು."
+      ],
+      "sourcePages": [
+        27,
+        26
+      ]
+    },
+    {
+      "n": 92,
+      "id": "a-q92",
+      "part": "1",
+      "stem": "Which of the following is concerned with Accounts of Union and also known as guardian of ‘Public Purse’ of the Union of India ?\n\nಈ ಕೆಳಗಿನ ಯಾರು ಕೇಂದ್ರದ ಲೆಕ್ಕಪತ್ರಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ್ದಾರೆ ಮತ್ತು ಅವರನ್ನು ಭಾರತ ಸರ್ಕಾರದ “ಸಾರ್ವಜನಿಕ ಹಣದ” ಪಾಲಕರೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Comptroller and Auditor General of India.\nಭಾರತದ ನಿಯಂತ್ರಕರು ಮತ್ತು ಮಹಾ ಲೆಕ್ಕಪಾಲರು",
+        "Finance Minister\nಹಣಕಾಸು ಸಚಿವರು",
+        "Planning Commission\nಯೋಜನಾ ಆಯೋಗ",
+        "Finance Commission\nಹಣಕಾಸು ಆಯೋಗ"
+      ],
+      "sourcePages": [
+        27,
+        26
+      ]
+    },
+    {
+      "n": 93,
+      "id": "a-q93",
+      "part": "1",
+      "stem": "Judges of the High Court are appointed by President in consultation with :\n\nಉಚ್ಚನ್ಯಾಯಾಲಯದ ನ್ಯಾಯಾಧೀಶರುಗಳನ್ನು ರಾಷ್ಟ್ರಪತಿಯವರು ಈ ಕೆಳಕಂಡವರೊಂದಿಗೆ ಸಮಾಲೋಚಿಸಿ ನೇಮಕ ಮಾಡುತ್ತಾರೆ :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "a collegium consisting of Chief Justice of India and two senior most judges of the Supreme Court.\nಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿಗಳು ಹಾಗೂ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ ಇಬ್ಬರು ಅತ್ಯಂತ ಹಿರಿಯ ನ್ಯಾಯಾಧೀಶರುಗಳನ್ನೊಳಗೊಂಡ ಒಂದು ಮಂಡಳಿ (collegium)",
+        "a collegium consisting of Chief Justice of India and four senior most judges of the Supreme Court.\nಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿಗಳು ಹಾಗೂ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ ನಾಲ್ವರು ಅತ್ಯಂತ ಹಿರಿಯ ನ್ಯಾಯಾಧೀಶರುಗಳನ್ನೊಳಗೊಂಡ ಒಂದು ಮಂಡಳಿ",
+        "Chief Justice of India and Governor of the concerned State.\nಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿಗಳು ಮತ್ತು ಸಂಬಂಧಪಟ್ಟ ರಾಜ್ಯದ ರಾಜ್ಯಪಾಲರು.",
+        "Chief Justice of India and Chief Justice of the concerned High Court\nಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿಗಳು ಮತ್ತು ಸಂಬಂಧಪಟ್ಟ ಉಚ್ಚ ನ್ಯಾಯಾಲಯದ ಮುಖ್ಯ ನ್ಯಾಯಮೂರ್ತಿಗಳು."
+      ],
+      "sourcePages": [
+        27,
+        26
+      ]
+    },
+    {
+      "n": 94,
+      "id": "a-q94",
+      "part": "1",
+      "stem": "Which one of the following Articles in the Constitution of India reflects the power of Parliament to make laws for giving effect to international treaties, agreements and conventions without limit of its subject matter ?\n\nಭಾರತೀಯ ಸಂವಿಧಾನದಲ್ಲಿರುವ ಕೆಳಕಂಡ ಯಾವ ಅನುಚ್ಛೇದವು ಸಂಬಂಧಪಟ್ಟ ವಿಷಯ ವಸ್ತುವಿನ ಮಿತಿಗೊಳಪಡದೆ ಅಂತರರಾಷ್ಟ್ರೀಯ ಕರಾರುಗಳು, ಒಪ್ಪಂದಗಳು ಮತ್ತು ಒಡಂಬಡಿಕೆಗಳನ್ನು ಆಚರಣೆಗೆ ತರುವುದಕ್ಕಾಗಿ ಕಾನೂನುಗಳನ್ನು ಮಾಡಲು ಸಂಸತ್ತಿಗೆ ಅಧಿಕಾರವಿರುವುದನ್ನು ಪ್ರತಿಬಿಂಬಿಸುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Art 372(2)\nಅನುಚ್ಛೇದ 372 (2)",
+        "Art 51(C)\nಅನುಚ್ಛೇದ 51 (C)",
+        "Art 372(1)\nಅನುಚ್ಛೇದ 372 (1)",
+        "Art 253\nಅನುಚ್ಛೇದ 253"
+      ],
+      "sourcePages": [
+        27,
+        26
+      ]
+    },
+    {
+      "n": 95,
+      "id": "a-q95",
+      "part": "1",
+      "stem": "Which one of the following is not included in Union List ?\n\nಈ ಕೆಳಗಿನ ಯಾವುದು ಕೇಂದ್ರ ಸೂಚಿಯ ವ್ಯಾಪ್ತಿಯೊಳಗೆ ಸೇರಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Postal service\nಅಂಚೆ ಸೇವೆ",
+        "Defence\nರಕ್ಷಣೆ",
+        "Audit and Accounts\nಲೆಕ್ಕ ಪರಿಶೋಧನೆ ಮತ್ತು ಲೆಕ್ಕಪತ್ರಗಳು",
+        "Public Health\nಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ"
+      ],
+      "sourcePages": [
+        29,
+        28
+      ]
+    },
+    {
+      "n": 96,
+      "id": "a-q96",
+      "part": "1",
+      "stem": "Maximum period of proclamation of emergency unless revoked is\n\nರದ್ದು ಪಡಿಸದ ಹೊರತು, ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಉದ್ಘೋಷಣೆಯ ಗರಿಷ್ಠ ಅವಧಿ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "2 ½ years in all.\nಒಟ್ಟು 2 ½ ವರ್ಷಗಳು",
+        "6 months from passing of the resolution of proclamation of emergency.\nತುರ್ತು ಪರಿಸ್ಥಿತಿ ಉದ್ಘೋಷಣೆಯ ನಿರ್ಣಯವನ್ನು ಹೊರಡಿಸಿದ ದಿನದಿಂದ ಆರು ತಿಂಗಳು.",
+        "1 year.\n1 ವರ್ಷ",
+        "Infinite till revoked by President or Parliament.\nರಾಷ್ಟ್ರಪತಿಯವರು ಅಥವಾ ಸಂಸತ್ತು ರದ್ದು ಪಡಿಸುವ ವರೆಗೆ ಎಷ್ಟುಕಾಲದವರೆಗೂ ಇರಬಹುದು."
+      ],
+      "sourcePages": [
+        29,
+        28
+      ]
+    },
+    {
+      "n": 97,
+      "id": "a-q97",
+      "part": "1",
+      "stem": "In which one of the following cases it is not mandatory for the President or any other authority to consult the Union Public Service Commission ?\n\nಈ ಕೆಳಕಂಡ ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ ರಾಷ್ಟ್ರಪತಿಯವರಾಗಲಿ ಅಥವಾ ಇತರ ಯಾವುದೇ ಪ್ರಾಧಿಕಾರವಾಗಲಿ ಕೇಂದ್ರ ಲೋಕಸೇವಾ ಆಯೋಗದೊಂದಿಗೆ ಸಮಾಲೋಚಿಸುವುದು ಕಡ್ಡಾಯವಾಗಿರುವುದಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "In matters covered by Article 335 of the Constitution.\nಸಂವಿಧಾನದ 335ನೇ ಅನುಚ್ಛೇದದ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಬರುವಂತಹ ವಿಷಯಗಳ ಸಂದರ್ಭ.",
+        "Principles to be followed in making appointments.\nನೇಮಕಾತಿಗಳನ್ನು ಮಾಡುವಾಗ ಅನುಸರಿಸಬೇಕಾದ ತತ್ವಗಳ ಸಂದರ್ಭ.",
+        "Award of pension in respect of injuries sustained by a civil servant while in service.\nಸೇವೆಯಲ್ಲಿದ್ದಾಗ ಸಿವಿಲ್ ನೌಕರರೊಬ್ಬರಿಗೆ ಆದಂಥ ಹಾನಿಗಳಿಗೆ (Injuries) ಸಂಬಂಧಿಸಿದಂತೆ ಪಿಂಚಣಿಯನ್ನು ನೀಡುವ ಸಂದರ್ಭ.",
+        "Memorials and petitions pertaining to disciplinary matters.\nಶಿಸ್ತಿನ ವಿಷಯಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂಥ ಮನವಿಗಳ ಮತ್ತು ಅರ್ಜಿಗಳ ಸಂದರ್ಭ"
+      ],
+      "sourcePages": [
+        29,
+        28
+      ]
+    },
+    {
+      "n": 98,
+      "id": "a-q98",
+      "part": "1",
+      "stem": "The ‘Basic Structure Doctrine’ of the Indian Constitution was first formulated in\n\nಭಾರತೀಯ ಸಂವಿಧಾನದ ‘Basic Structure Doctrine’ ಅನ್ನು ಮೊತ್ತ ಮೊದಲಿಗೆ ನಿರೂಪಿಸಲಾದ ಸಂದರ್ಭ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kesavananda Bharati V. State of Kerala\nಕೇಶವಾನಂದ ಭಾರತಿ V ಕೇರಳ ರಾಜ್ಯ",
+        "A.K.Gopalan V. State of Madras\nಎ. ಕೆ. ಗೋಪಾಲನ್ V ಮದ್ರಾಸ್ ರಾಜ್ಯ",
+        "Shankari Prasad V. Union of India\nಶಂಕರಿ ಪ್ರಸಾದ್ V ಭಾರತ ಸರ್ಕಾರ",
+        "Golaknath V. State of Punjab\nಗೋಲಕನಾಥ್ V ಪಂಜಾಬ್ ರಾಜ್ಯ"
+      ],
+      "sourcePages": [
+        29,
+        28
+      ]
+    },
+    {
+      "n": 99,
+      "id": "a-q99",
+      "part": "1",
+      "stem": "Which of the right below is not a fundamental right under the Indian Constitution ?\n\nಭಾರತೀಯ ಸಂವಿಧಾನದ ಪ್ರಕಾರ ಈ ಕೆಳಗಿನ ಯಾವ ಹಕ್ಕು ಮೂಲಭೂತ ಹಕ್ಕಾಗಿರುವುದಿಲ್ಲ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Right to Equality\nಸಮಾನತೆಯ ಹಕ್ಕು",
+        "Right to Freedom of Speech\nವಾಕ್ ಸ್ವಾತಂತ್ರ್ಯದ ಹಕ್ಕು",
+        "Right to change Religion\nಧರ್ಮವನ್ನು ಬದಲಾಯಿಸಿಕೊಳ್ಳುವ ಹಕ್ಕು",
+        "Right to Work\nಕೆಲಸ ಮಾಡುವ ಹಕ್ಕು"
+      ],
+      "sourcePages": [
+        29,
+        28
+      ]
+    },
+    {
+      "n": 100,
+      "id": "a-q100",
+      "part": "1",
+      "stem": "Which of the following articles of the Constitution prohibits employment of children below 14 years of age in factories, mines or other hazardous employment ?\n\nಸಂವಿಧಾನದ ಈ ಕೆಳಗಿನ ಯಾವ ಅನುಚ್ಛೇದವು 14 ವರ್ಷಕ್ಕಿಂತ ಕೆಳವಯಸ್ಸಿನ ಮಕ್ಕಳನ್ನು ಕಾರ್ಖಾನೆ, ಗಣಿ ಅಥವಾ ಇತರ ಅಪಾಯಕಾರಿ ಉದ್ಯೋಗಗಳಲ್ಲಿ ನೇಮಕ ಮಾಡಿಕೊಳ್ಳುವುದನ್ನು ನಿಷೇಧಿಸುತ್ತದೆ ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Article 24\nಅನುಚ್ಛೇದ 24",
+        "Article 21 A\nಅನುಚ್ಛೇದ 21A",
+        "Article 45\nಅನುಚ್ಛೇದ 45",
+        "Article 23\nಅನುಚ್ಛೇದ 23"
+      ],
+      "sourcePages": [
+        29,
+        28
+      ]
+    }
+  ]
+}
