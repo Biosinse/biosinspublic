@@ -1,0 +1,2175 @@
+{
+  "id": "kpsc-fda-2018-02-25-english-a",
+  "exam": "KPSC",
+  "subject": "FDA · General English (Paper II)",
+  "year": 2018,
+  "session": "February 2018",
+  "date": "25 February 2018",
+  "shift": "Version A · Subject 283",
+  "duration": 90,
+  "maxMarks": 100,
+  "source": "Owner-supplied General English question booklet, Version A. Candidates could choose General Kannada (282) or General English (283) for Paper II. Original answer options, directions, underlining and passages are retained. The medical reading passage reflects the original exam text and is not current medical guidance. No answer key is imported.",
+  "sourcePermission": "User supplied the question booklet and requested digitisation for BioSins; separate publication licence not independently established.",
+  "keySource": "https://kpsc.kar.nic.in/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General English",
+      "count": 100,
+      "limit": 100,
+      "positive": 1,
+      "negative": 0
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "a-q1",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nI learnt through the grapevine that the company will declare bonus shares to the investors by the end of the year.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "I learnt through authentic sources that the company will declare bonus shares to the investors by the end of the year.",
+        "I learnt through the official press release that the company will declare bonus shares to the investors by the end of the year.",
+        "I learnt through the insider confiding in me that the company will declare bonus shares to the investors by the end of the year.",
+        "I learnt through gossip spread through an informal communication that the company will declare bonus shares to the investors by the end of the year."
+      ],
+      "sourcePages": [
+        25
+      ],
+      "stemUnderline": "through the grapevine"
+    },
+    {
+      "n": 2,
+      "id": "a-q2",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nThe way she smiles at me all the time really rubs me the wrong way.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The way she smiles at me all the time makes me feel attracted towards her.",
+        "The way she smiles at me all the time really makes me feel that she is not interested in me.",
+        "The way she smiles at me all the time really irritates me.",
+        "The way she smiles at me all the time really makes me feel that she is smug."
+      ],
+      "sourcePages": [
+        25
+      ],
+      "stemUnderline": "rubs me the wrong way"
+    },
+    {
+      "n": 3,
+      "id": "a-q3",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nShe won’t admit it, but Anamika has a chip on her shoulder when discussions about her career take place.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "She won’t admit it, but Anamika gets angry and upset when discussions about her career take place.",
+        "She won’t admit it, but Anamika gets overexcited with joy when discussions about her career take place.",
+        "She won’t admit it, but Anamika becomes very serious when discussions about her career take place.",
+        "She won’t admit it, but Anamika becomes nervous when discussions about her career take place."
+      ],
+      "sourcePages": [
+        26
+      ],
+      "stemUnderline": "a chip on her shoulder"
+    },
+    {
+      "n": 4,
+      "id": "a-q4",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nIf you see this man next time, take to the woods.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "If you see this man next time, take him to the forest for sightseeing.",
+        "If you see this man next time, flee from the scene.",
+        "If you see this man next time, discuss with him about the beauty of nature.",
+        "If you see this man next time, deal with him in a strong manner."
+      ],
+      "sourcePages": [
+        26
+      ],
+      "stemUnderline": "take to the woods"
+    },
+    {
+      "n": 5,
+      "id": "a-q5",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nI want Chris to help me with this project, but he says he has bigger fish to fry right now.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "I want Chris to help me with this project, but he says he has to go for dinner.",
+        "I want Chris to help me with this project, but he says he is tired and can’t work now.",
+        "I want Chris to help me with this project, but he says he has more important matters to deal with right now.",
+        "I want Chris to help me with this project, but he says he is interested only in working on big projects."
+      ],
+      "sourcePages": [
+        26
+      ],
+      "stemUnderline": "bigger fish to fry"
+    },
+    {
+      "n": 6,
+      "id": "a-q6",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nI know the tabloids play fast and loose with the truth.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "I know the tabloids act recklessly and irresponsibly with respect to the truth.",
+        "I know the tabloids are quick to grab the truth.",
+        "I know the tabloids always falsify the truth.",
+        "I know the tabloids print the truth with sufficient data."
+      ],
+      "sourcePages": [
+        26
+      ],
+      "stemUnderline": "play fast and loose"
+    },
+    {
+      "n": 7,
+      "id": "a-q7",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nThe caretaker had taken a French leave.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The caretaker was absent from duty without permission.",
+        "The caretaker had gone for a long leave.",
+        "The caretaker took a leave on the pretext of illness.",
+        "The caretaker took a leave on account of festival."
+      ],
+      "sourcePages": [
+        27
+      ],
+      "stemUnderline": "French leave"
+    },
+    {
+      "n": 8,
+      "id": "a-q8",
+      "part": "1",
+      "stem": "Directions: For Questions no. 1 to 8, an idiom or phrase has been used in the sentence. You have to choose the sentence which explains the correct meaning of that and shade/darken the correct answer in your answer sheet.\n\nShe loves to keep her kitchen spick and span.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "She loves to keep her kitchen locked when not in use.",
+        "She loves to keep her kitchen inaccessible for guests.",
+        "She loves to keep her kitchen full of food.",
+        "She loves to keep her kitchen completely neat and clean."
+      ],
+      "sourcePages": [
+        27
+      ],
+      "stemUnderline": "spick and span"
+    },
+    {
+      "n": 9,
+      "id": "a-q9",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nPersona non grata",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A person employed for a job without any formal salary",
+        "A person who is not wanted or not welcome",
+        "A person who is eager in expressing gratitude",
+        "A person who is most desired"
+      ],
+      "sourcePages": [
+        27
+      ]
+    },
+    {
+      "n": 10,
+      "id": "a-q10",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nPaparazzi",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Senior citizens of the country",
+        "Freelance photographers who pursue celebrities to take their candid photographs",
+        "A festival celebrated with traditional fervor and gaiety",
+        "A showy or exciting display of fireworks"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 11,
+      "id": "a-q11",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nPrimus inter pares",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "First among equals",
+        "Equals and unequals",
+        "International treaty",
+        "Prime law"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 12,
+      "id": "a-q12",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nVis-à-vis",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "In relation to",
+        "Full of visuals",
+        "Choreography",
+        "Spirit of the time"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 13,
+      "id": "a-q13",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nSine qua non",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Signature on the will",
+        "A prerequisite",
+        "Public Announcement",
+        "Without any date fixed"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 14,
+      "id": "a-q14",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nPrima facie",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Face of the organization",
+        "As it seems at first sight",
+        "Prime idea",
+        "Face the challenge"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 15,
+      "id": "a-q15",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nModus operandi",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Way of doing something",
+        "Arrangement that allows conflicting parties to exist",
+        "Acknowledgement of one’s fault",
+        "Wrong way of doing something"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 16,
+      "id": "a-q16",
+      "part": "1",
+      "stem": "Directions: For Questions no. 9 to 16, a word/phrase is given followed by four options. You have to select the option which explains the meaning of the word/phrase and mark the correct answer in your answer sheet.\n\nAd lib",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Knowledge attained by studying in the library",
+        "With little preparation or no forethought",
+        "Acquire oneself before others can do",
+        "From the beginning"
+      ],
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "n": 17,
+      "id": "a-q17",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Narcissism",
+        "Narcissim",
+        "Narsissim",
+        "Narssisim"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 18,
+      "id": "a-q18",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Demagoge",
+        "Demagoggue",
+        "Demagogue",
+        "Demaggogue"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 19,
+      "id": "a-q19",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Carousal",
+        "Carousel",
+        "Carrousal",
+        "Carrousel"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 20,
+      "id": "a-q20",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Panecea",
+        "Panacae",
+        "Panasea",
+        "Panacea"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 21,
+      "id": "a-q21",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Exhilaration",
+        "Exhillaration",
+        "Exhiliration",
+        "Exhilliration"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 22,
+      "id": "a-q22",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Tripidation",
+        "Trepidation",
+        "Treppidation",
+        "Trepedation"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 23,
+      "id": "a-q23",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Laurete",
+        "Lauretae",
+        "Lauraete",
+        "Laureate"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 24,
+      "id": "a-q24",
+      "part": "1",
+      "stem": "Directions: For Questions no. 17 to 24, four words have been given and one of those words is correctly spelt. You have to identify the word with the correct spelling and mark the correct answer in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Lacunae",
+        "Lacunea",
+        "Lacune",
+        "Laqunae"
+      ],
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "n": 25,
+      "id": "a-q25",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nSomeone who attacks cherished ideas or traditional institutions.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Pessimist",
+        "Iconoclast",
+        "Mercenary",
+        "Aristocrat"
+      ],
+      "sourcePages": [
+        30
+      ]
+    },
+    {
+      "n": 26,
+      "id": "a-q26",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nMarked by excessive enthusiasm for and intense devotion to a cause or an idea.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Fanatic",
+        "Fantastic",
+        "Blasphemous",
+        "Theist"
+      ],
+      "sourcePages": [
+        30
+      ]
+    },
+    {
+      "n": 27,
+      "id": "a-q27",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nA line of descent traced continuously from an ancestor.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Geology",
+        "Genealogy",
+        "Pedagogy",
+        "Ornithology"
+      ],
+      "sourcePages": [
+        30
+      ]
+    },
+    {
+      "n": 28,
+      "id": "a-q28",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nThe branch of science concerned with the origin, structure and composition of rocks.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Seismology",
+        "Petrology",
+        "Speleology",
+        "Alchemy"
+      ],
+      "sourcePages": [
+        30
+      ]
+    },
+    {
+      "n": 29,
+      "id": "a-q29",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nA state or country run by the worst, least-qualified or most unscrupulous citizens.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kakistocracy",
+        "Ochlocracy",
+        "Bureaucracy",
+        "Aristocracy"
+      ],
+      "sourcePages": [
+        31
+      ]
+    },
+    {
+      "n": 30,
+      "id": "a-q30",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nAn emotional disorder caused by an obsessive desire to lose weight.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Anorexia",
+        "Gynophobia",
+        "Agoraphobia",
+        "Cellophobia"
+      ],
+      "sourcePages": [
+        31
+      ]
+    },
+    {
+      "n": 31,
+      "id": "a-q31",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nDone of one’s own free will.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Unanimous",
+        "Unambiguous",
+        "Voluntary",
+        "Judicious"
+      ],
+      "sourcePages": [
+        31
+      ]
+    },
+    {
+      "n": 32,
+      "id": "a-q32",
+      "part": "1",
+      "stem": "Directions: Questions no. 25 to 32 have an expression which can be replaced by a single word. Choose the most appropriate one word from among the alternatives and shade/blacken the corresponding circle in your answer sheet.\n\nA hackneyed and oft-repeated literary phrase or saying.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Cant",
+        "Caucus",
+        "Cliche",
+        "Bathos"
+      ],
+      "sourcePages": [
+        31
+      ]
+    },
+    {
+      "n": 33,
+      "id": "a-q33",
+      "part": "1",
+      "stem": "Directions: For Questions no. 33 to 36, you have to choose the word from the options given below which has the same meaning and can be used in the same context as the underlined word in both the sentences and mark the correct answer in your answer sheet.\n\nA. He is not suitable for the task assigned.\nB. He can arrange the parts of the machine as per requirement.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "harbor",
+        "fit",
+        "deploy",
+        "harness"
+      ],
+      "sourcePages": [
+        31
+      ],
+      "stemUnderline": [
+        "suitable",
+        "arrange"
+      ]
+    },
+    {
+      "n": 34,
+      "id": "a-q34",
+      "part": "1",
+      "stem": "Directions: For Questions no. 33 to 36, you have to choose the word from the options given below which has the same meaning and can be used in the same context as the underlined word in both the sentences and mark the correct answer in your answer sheet.\n\nA. The proposal of production of electricity through nuclear fuel is top priority for the Government.\nB. About thirty years constitute a stage in a family descent.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "heredity",
+        "cultivation",
+        "generation",
+        "genealogy"
+      ],
+      "sourcePages": [
+        32
+      ],
+      "stemUnderline": [
+        "production",
+        "stage in a family descent"
+      ]
+    },
+    {
+      "n": 35,
+      "id": "a-q35",
+      "part": "1",
+      "stem": "Directions: For Questions no. 33 to 36, you have to choose the word from the options given below which has the same meaning and can be used in the same context as the underlined word in both the sentences and mark the correct answer in your answer sheet.\n\nA. He is still underage; therefore he cannot yet be entrusted with such a great responsibility.\nB. It is no use wasting time on such petty issues which hardly have any importance in this big project.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "minor",
+        "tiny",
+        "pendant",
+        "prune"
+      ],
+      "sourcePages": [
+        32
+      ],
+      "stemUnderline": [
+        "underage",
+        "petty"
+      ]
+    },
+    {
+      "n": 36,
+      "id": "a-q36",
+      "part": "1",
+      "stem": "Directions: For Questions no. 33 to 36, you have to choose the word from the options given below which has the same meaning and can be used in the same context as the underlined word in both the sentences and mark the correct answer in your answer sheet.\n\nA. Gandhiji’s concept of truth and non-violence doesn’t mean only speaking the truth and not killing anyone, rather it has a wider meaning.\nB. Devaluation of the currency of the country discourages bringing commodities from foreign countries.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "export",
+        "import",
+        "connotation",
+        "boost"
+      ],
+      "sourcePages": [
+        32
+      ],
+      "stemUnderline": [
+        "meaning",
+        "bringing commodities from foreign countries"
+      ]
+    },
+    {
+      "n": 37,
+      "id": "a-q37",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nHe is a corpulent gentleman.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "fat",
+        "weak",
+        "active",
+        "lazy"
+      ],
+      "sourcePages": [
+        32
+      ],
+      "stemUnderline": "corpulent"
+    },
+    {
+      "n": 38,
+      "id": "a-q38",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nI argued this point with him but he was obdurate.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "uninterested",
+        "gentle",
+        "stubborn",
+        "passionate"
+      ],
+      "sourcePages": [
+        32
+      ],
+      "stemUnderline": "obdurate"
+    },
+    {
+      "n": 39,
+      "id": "a-q39",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nIt is a perilous voyage across the Atlantic in a small boat.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "joyful",
+        "long",
+        "tortuous",
+        "dangerous"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "perilous"
+    },
+    {
+      "n": 40,
+      "id": "a-q40",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nHe is a man with nimble fingers on the keyboard.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "weak",
+        "quick",
+        "slow",
+        "heavy"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "nimble"
+    },
+    {
+      "n": 41,
+      "id": "a-q41",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nWhat a person he is; what a niggardly tip he has given to the waiter.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "generous",
+        "petty",
+        "mammoth",
+        "gigantic"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "niggardly"
+    },
+    {
+      "n": 42,
+      "id": "a-q42",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nThe agreement presented by the defense is bizarre.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "weird",
+        "temporary",
+        "logical",
+        "untenable"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "bizarre"
+    },
+    {
+      "n": 43,
+      "id": "a-q43",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 37 to 43, choose the word or phrase which is a synonym or nearest in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nThe regular exercise, especially cardio, will keep you supple.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "present",
+        "muscular",
+        "flexible",
+        "warm"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "supple"
+    },
+    {
+      "n": 44,
+      "id": "a-q44",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nShe was the most honest and virtuous woman that he had ever met.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "vicious",
+        "weak",
+        "dishonest",
+        "upright"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "virtuous"
+    },
+    {
+      "n": 45,
+      "id": "a-q45",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nHe stays in a humble cottage.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "dormant",
+        "despotic",
+        "proud",
+        "pompous"
+      ],
+      "sourcePages": [
+        33
+      ],
+      "stemUnderline": "humble"
+    },
+    {
+      "n": 46,
+      "id": "a-q46",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nThe editor ameliorated the manuscript with his changes.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "cut short",
+        "expedited",
+        "flattened",
+        "worsened"
+      ],
+      "sourcePages": [
+        34
+      ],
+      "stemUnderline": "ameliorated"
+    },
+    {
+      "n": 47,
+      "id": "a-q47",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nWhy you are so tardy in making doctors’ appointments ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "sluggish",
+        "dilatory",
+        "prompt",
+        "careless"
+      ],
+      "sourcePages": [
+        34
+      ],
+      "stemUnderline": "tardy"
+    },
+    {
+      "n": 48,
+      "id": "a-q48",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nHe is temperate in his habits.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "self-restrained",
+        "dispassionate",
+        "impractical",
+        "unrestrained"
+      ],
+      "sourcePages": [
+        34
+      ],
+      "stemUnderline": "temperate"
+    },
+    {
+      "n": 49,
+      "id": "a-q49",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nThe new insurance policy is written without any mysterious terms and conditions.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "clear",
+        "occult",
+        "cabalistic",
+        "superfluous"
+      ],
+      "sourcePages": [
+        34
+      ],
+      "stemUnderline": "mysterious"
+    },
+    {
+      "n": 50,
+      "id": "a-q50",
+      "part": "1",
+      "stem": "Directions: To answer Questions no. 44 to 50, choose the word or phrase which is an antonym or the most opposite in meaning to the word or phrase underlined and shade/blacken the corresponding circle in your answer sheet.\n\nThat was a virulent insect bite.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "harmless",
+        "vicious",
+        "spiteful",
+        "malignant"
+      ],
+      "sourcePages": [
+        34
+      ],
+      "stemUnderline": "virulent"
+    },
+    {
+      "n": 51,
+      "id": "a-q51",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\nHe gave the teacher an ________plausible excuse for not finishing the work on time.\n(Having a quality that provokes disbelief)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "in",
+        "im",
+        "un",
+        "non"
+      ],
+      "sourcePages": [
+        34
+      ]
+    },
+    {
+      "n": 52,
+      "id": "a-q52",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\nHis contribution is _________measurable for the project.\n(Incapable of being measured especially by virtue of great size or limitlessness)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "in",
+        "im",
+        "ir",
+        "il"
+      ],
+      "sourcePages": [
+        35
+      ]
+    },
+    {
+      "n": 53,
+      "id": "a-q53",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\nWe met last time at the ________ennial convention organized by the committee.\n(Occurring every second year)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "uni",
+        "bi",
+        "double",
+        "duo"
+      ],
+      "sourcePages": [
+        35
+      ]
+    },
+    {
+      "n": 54,
+      "id": "a-q54",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\n_____________natal checkups are very important during the time of pregnancy.\n(Occurring or existing before birth)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Neo",
+        "Ante",
+        "Fore",
+        "First"
+      ],
+      "sourcePages": [
+        35
+      ]
+    },
+    {
+      "n": 55,
+      "id": "a-q55",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\nOur country is the best example of _______culturalism.\n(The doctrine that several different cultures can coexist peacefully and equitably)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "mani",
+        "pre",
+        "multi",
+        "most"
+      ],
+      "sourcePages": [
+        35
+      ]
+    },
+    {
+      "n": 56,
+      "id": "a-q56",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\nDebate is still going on as to whether there is an _______terrestrial life or not.\n(Originating or located or occurring outside the Earth or its atmosphere)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "other",
+        "extra",
+        "pre",
+        "trans"
+      ],
+      "sourcePages": [
+        35
+      ]
+    },
+    {
+      "n": 57,
+      "id": "a-q57",
+      "part": "1",
+      "stem": "Directions: Questions no. 51 to 57 are designed to test your ability to use the right prefix. Add a prefix so that the word conveys the meaning given in the brackets. Choose the most appropriate answer from the alternatives given below to complete the word by adding a prefix and shade/blacken the corresponding answer in your answer sheet.\n\nShe has written the best _________graphy on Mr. Oberoi.\n(A detailed description of a person’s life)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "geo",
+        "bio",
+        "auto",
+        "anthro"
+      ],
+      "sourcePages": [
+        35
+      ]
+    },
+    {
+      "n": 58,
+      "id": "a-q58",
+      "part": "1",
+      "stem": "Directions: In Questions no. 58 to 63, there are sentences which are divided and numbered into three parts, and one of the parts may contain an error. Identify the error by (1), (2) or (3) given under the parts of the sentence. If there are no errors, mark (4) No error. Shade/blacken the corresponding circle in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Our is the only team",
+        "in the world that can",
+        "boast of invincibility.",
+        "No error"
+      ],
+      "sourcePages": [
+        36
+      ]
+    },
+    {
+      "n": 59,
+      "id": "a-q59",
+      "part": "1",
+      "stem": "Directions: In Questions no. 58 to 63, there are sentences which are divided and numbered into three parts, and one of the parts may contain an error. Identify the error by (1), (2) or (3) given under the parts of the sentence. If there are no errors, mark (4) No error. Shade/blacken the corresponding circle in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "You started from Bengaluru",
+        "and I from Chennai,",
+        "and we reached at Delhi at the same time.",
+        "No error"
+      ],
+      "sourcePages": [
+        36
+      ]
+    },
+    {
+      "n": 60,
+      "id": "a-q60",
+      "part": "1",
+      "stem": "Directions: In Questions no. 58 to 63, there are sentences which are divided and numbered into three parts, and one of the parts may contain an error. Identify the error by (1), (2) or (3) given under the parts of the sentence. If there are no errors, mark (4) No error. Shade/blacken the corresponding circle in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The number of students",
+        "who take the examination",
+        "increase every year.",
+        "No error"
+      ],
+      "sourcePages": [
+        36
+      ]
+    },
+    {
+      "n": 61,
+      "id": "a-q61",
+      "part": "1",
+      "stem": "Directions: In Questions no. 58 to 63, there are sentences which are divided and numbered into three parts, and one of the parts may contain an error. Identify the error by (1), (2) or (3) given under the parts of the sentence. If there are no errors, mark (4) No error. Shade/blacken the corresponding circle in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Considering about his abilities",
+        "he should have done better",
+        "in the examination.",
+        "No error"
+      ],
+      "sourcePages": [
+        36
+      ]
+    },
+    {
+      "n": 62,
+      "id": "a-q62",
+      "part": "1",
+      "stem": "Directions: In Questions no. 58 to 63, there are sentences which are divided and numbered into three parts, and one of the parts may contain an error. Identify the error by (1), (2) or (3) given under the parts of the sentence. If there are no errors, mark (4) No error. Shade/blacken the corresponding circle in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "He asked me",
+        "what languages",
+        "did I know.",
+        "No error"
+      ],
+      "sourcePages": [
+        36
+      ]
+    },
+    {
+      "n": 63,
+      "id": "a-q63",
+      "part": "1",
+      "stem": "Directions: In Questions no. 58 to 63, there are sentences which are divided and numbered into three parts, and one of the parts may contain an error. Identify the error by (1), (2) or (3) given under the parts of the sentence. If there are no errors, mark (4) No error. Shade/blacken the corresponding circle in your answer sheet.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Her younger brother is planning",
+        "to go abroad",
+        "as soon as he retire.",
+        "No error"
+      ],
+      "sourcePages": [
+        36
+      ]
+    },
+    {
+      "n": 64,
+      "id": "a-q64",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nI have been working hard _________ last one year.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "for",
+        "in",
+        "from",
+        "since"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 65,
+      "id": "a-q65",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nHe succeeded in getting possession ______ his land after a long court case.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "of",
+        "to",
+        "for",
+        "with"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 66,
+      "id": "a-q66",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nThe entire city was kept _________ night curfew for several days because of the riot situation.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "on",
+        "at",
+        "under",
+        "over"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 67,
+      "id": "a-q67",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nTrue happiness consists ___________ giving pleasure to others and wishing their happiness.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "for",
+        "by",
+        "of",
+        "in"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 68,
+      "id": "a-q68",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nPsychiatrists still hanker _________ classifications of mental diseases.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "for",
+        "after",
+        "about",
+        "towards"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 69,
+      "id": "a-q69",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nThe teacher warned him ________ repeating that mistake in future assignments.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "for",
+        "of",
+        "in",
+        "against"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 70,
+      "id": "a-q70",
+      "part": "1",
+      "stem": "Directions: Questions no. 64 to 70 deal with your ability to use appropriate prepositions. Fill in the blanks with the appropriate preposition and mark the correct answer from the options given below in your answer sheet.\n\nThe modern clubs which we see are simply more refined substitutes ________ old fashioned taverns.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "of",
+        "to",
+        "with",
+        "for"
+      ],
+      "sourcePages": [
+        37
+      ]
+    },
+    {
+      "n": 71,
+      "id": "a-q71",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nRiddhi’s mother _____________ to her demand and let her stay out with her friends for the New Year party.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "gave out",
+        "gave in",
+        "gave away",
+        "gave with"
+      ],
+      "sourcePages": [
+        38
+      ]
+    },
+    {
+      "n": 72,
+      "id": "a-q72",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nWhen everyone else was getting fired, Paul managed to ___________ to his job.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "hang on",
+        "hang out",
+        "hang up",
+        "hang apart"
+      ],
+      "sourcePages": [
+        38
+      ]
+    },
+    {
+      "n": 73,
+      "id": "a-q73",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nThe firefighters managed to __________ the fire before it spread to other houses.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "put out",
+        "put up",
+        "put on",
+        "put with"
+      ],
+      "sourcePages": [
+        38
+      ]
+    },
+    {
+      "n": 74,
+      "id": "a-q74",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nShe knew she was in trouble, so she __________ a story about going to the movie with her friends.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "made up",
+        "made out",
+        "made on",
+        "made upon"
+      ],
+      "sourcePages": [
+        38
+      ]
+    },
+    {
+      "n": 75,
+      "id": "a-q75",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nThe public listening to the speech was ________________ by the leader’s rhetoric on nationalism.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "carried off",
+        "carried away",
+        "carried on",
+        "carried through"
+      ],
+      "sourcePages": [
+        39
+      ]
+    },
+    {
+      "n": 76,
+      "id": "a-q76",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nAlthough he is very ill, the doctor says that the patient will __________ .",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "pull through",
+        "pull together",
+        "pull up",
+        "pull off"
+      ],
+      "sourcePages": [
+        39
+      ]
+    },
+    {
+      "n": 77,
+      "id": "a-q77",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nThe situation ___________ a prompt action.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "called for",
+        "called out",
+        "called on",
+        "called up"
+      ],
+      "sourcePages": [
+        39
+      ]
+    },
+    {
+      "n": 78,
+      "id": "a-q78",
+      "part": "1",
+      "stem": "Directions: In Questions no. 71 to 78, a sentence is given with a blank. You have to select the correct form of the phrasal verb for the blank given in the sentence and mark the correct answer in your answer sheet.\n\nI know that in times of need, I can always _______________ you.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "count at",
+        "count on",
+        "count to",
+        "count of"
+      ],
+      "sourcePages": [
+        39
+      ]
+    },
+    {
+      "n": 79,
+      "id": "a-q79",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nBetween the devil and the ____________ .\n(It refers to a dilemma where choice has to be made between two undesirable situations)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "deep river",
+        "advocate",
+        "deep blue sea",
+        "palm tree"
+      ],
+      "sourcePages": [
+        39
+      ]
+    },
+    {
+      "n": 80,
+      "id": "a-q80",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nBy the skin of one’s ___________ .\n(Refers to a narrow escape from a disaster)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "mouth",
+        "teeth",
+        "feet",
+        "neck"
+      ],
+      "sourcePages": [
+        39
+      ]
+    },
+    {
+      "n": 81,
+      "id": "a-q81",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nToo many cooks ________________ .\n(When too many people are involved in a task or activity, the final result will not be good)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "bring the warmth",
+        "spoil the broth",
+        "make too much noise",
+        "make the heart grow fonder"
+      ],
+      "sourcePages": [
+        40
+      ]
+    },
+    {
+      "n": 82,
+      "id": "a-q82",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nIt takes two to ________ .\n(One person alone is not responsible, both are involved)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "dance",
+        "choreo",
+        "tango",
+        "choir"
+      ],
+      "sourcePages": [
+        40
+      ]
+    },
+    {
+      "n": 83,
+      "id": "a-q83",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nThere is no such thing as a free ________ .\n(Nothing can be acquired without effort, payment or obligation)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "lunch",
+        "wine",
+        "dinner",
+        "party"
+      ],
+      "sourcePages": [
+        40
+      ]
+    },
+    {
+      "n": 84,
+      "id": "a-q84",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nHit the nail on the _________ .\n(To get something exactly right)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "coin",
+        "dartboard",
+        "head",
+        "box"
+      ],
+      "sourcePages": [
+        40
+      ]
+    },
+    {
+      "n": 85,
+      "id": "a-q85",
+      "part": "1",
+      "stem": "Directions: In Questions no. 79 to 85, a proverb is given in each question with a blank. You have to complete the proverb by selecting the correct answer from the options given below each question and fill in the blanks with the appropriate word so that the proverb conveys the meaning given in the brackets.\n\nOnce bitten, twice _________ .\n(One becomes more cautious if they have been hurt before)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "careful",
+        "active",
+        "shy",
+        "brave"
+      ],
+      "sourcePages": [
+        40
+      ]
+    },
+    {
+      "n": 86,
+      "id": "a-q86",
+      "part": "1",
+      "stem": "Directions: Questions 86 to 90 consist of an incomplete sentence, followed by four words or phrases out of which one completes the sentence in the best and most appropriate way. You have to choose the correct option and shade the correct bubble in your answer sheet.\n\nAlthough the lab assistant openly apologized for allowing the samples to spoil, her ___________ did not appease the research head, and she was thrown out.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "insincerity",
+        "falsehoods",
+        "inexperience",
+        "frankness"
+      ],
+      "sourcePages": [
+        40
+      ]
+    },
+    {
+      "n": 87,
+      "id": "a-q87",
+      "part": "1",
+      "stem": "Directions: Questions 86 to 90 consist of an incomplete sentence, followed by four words or phrases out of which one completes the sentence in the best and most appropriate way. You have to choose the correct option and shade the correct bubble in your answer sheet.\n\nAfter staying up all night she felt extremely _________________, however she still ran a 5-kilometer cross-country race with her friends the next morning.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "apprehensive",
+        "sluggish",
+        "vigorous",
+        "controversial"
+      ],
+      "sourcePages": [
+        41
+      ]
+    },
+    {
+      "n": 88,
+      "id": "a-q88",
+      "part": "1",
+      "stem": "Directions: Questions 86 to 90 consist of an incomplete sentence, followed by four words or phrases out of which one completes the sentence in the best and most appropriate way. You have to choose the correct option and shade the correct bubble in your answer sheet.\n\nDespite the efforts made by the Government to increase the usage of public transportation, many people of the city continued to drive their own vehicles, complaining that the bus schedules were too _________ .",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "congested",
+        "rigid",
+        "erratic",
+        "busy"
+      ],
+      "sourcePages": [
+        41
+      ]
+    },
+    {
+      "n": 89,
+      "id": "a-q89",
+      "part": "1",
+      "stem": "Directions: Questions 86 to 90 consist of an incomplete sentence, followed by four words or phrases out of which one completes the sentence in the best and most appropriate way. You have to choose the correct option and shade the correct bubble in your answer sheet.\n\nShe was appalled at the new Mayor’s policy, feeling he had _____________ the promises made during his campaign.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "challenged",
+        "obstructed",
+        "hindered",
+        "abjured"
+      ],
+      "sourcePages": [
+        41
+      ]
+    },
+    {
+      "n": 90,
+      "id": "a-q90",
+      "part": "1",
+      "stem": "Directions: Questions 86 to 90 consist of an incomplete sentence, followed by four words or phrases out of which one completes the sentence in the best and most appropriate way. You have to choose the correct option and shade the correct bubble in your answer sheet.\n\nSound educational system for India would be one in which liberal and technical educations are ___________ combined.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "juridically",
+        "judiciously",
+        "justly",
+        "legally"
+      ],
+      "sourcePages": [
+        41
+      ]
+    },
+    {
+      "n": 91,
+      "id": "a-q91",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 91 to 95). Your answers to these items should be based on the passage only.\n\nPassage 1\n\nThe average word is composed of three parts : sound, denotation, and connotation. It begins as a combination of tones and noises, uttered by the lips, tongue, and throat, for which the written word is a notation. But unlike a musical tone or noise, it has a meaning attached to it. The basic part of this meaning is its denotation, i.e., the dictionary meaning(s) of the word. Beyond its denotations, a word also may have connotations. The connotations are what it suggests beyond what it expresses, or the overtones of meaning. These connotations are acquired by a word through various ways : by its past history and associations, by the way and the circumstances in which it has been used. For example, the word ‘home’ could denote only a place where one lives but by connotation, it suggests security, love, comfort and family. Not only do writers make use of the connotations of a word, they also indulge in neologism (in Greek, neos means new and logos means word) which consists of the coining of new words. Such new words enter the language all the time; writers generally coin these words for a particular purpose. Writers also use archaisms (Greek archaios or ancient). These are words that were once current but are now out of vogue or even obsolete. Till recent times, archaisms were acceptable in the verse form but today, they are avoided unless used for the specific purpose of parody or historical reconstruction. The use of ‘thee’ and ‘thou’ are considered to be archaisms. Again, the use of words that are particular to a certain dialect or are a part of provincial speech, i.e., provincialism, sometimes enter into writing. Such words are generally unintelligible to people living outside the areas within which they are in currency and so are best avoided. Americans use ‘vamoose’ (to run off) or skedaddle (run away) which one does not hear in common parlance.\n\nAccording to the passage, by which manner are connotations acquired by a word ?\nA. By its past history\nB. By its associations\nC. By the way and circumstances in which it has been used\nWhich of the statements given above is/are correct ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A only",
+        "C only",
+        "A, B and C",
+        "None of the above"
+      ],
+      "sourcePages": [
+        41,
+        42
+      ]
+    },
+    {
+      "n": 92,
+      "id": "a-q92",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 91 to 95). Your answers to these items should be based on the passage only.\n\nPassage 1\n\nThe average word is composed of three parts : sound, denotation, and connotation. It begins as a combination of tones and noises, uttered by the lips, tongue, and throat, for which the written word is a notation. But unlike a musical tone or noise, it has a meaning attached to it. The basic part of this meaning is its denotation, i.e., the dictionary meaning(s) of the word. Beyond its denotations, a word also may have connotations. The connotations are what it suggests beyond what it expresses, or the overtones of meaning. These connotations are acquired by a word through various ways : by its past history and associations, by the way and the circumstances in which it has been used. For example, the word ‘home’ could denote only a place where one lives but by connotation, it suggests security, love, comfort and family. Not only do writers make use of the connotations of a word, they also indulge in neologism (in Greek, neos means new and logos means word) which consists of the coining of new words. Such new words enter the language all the time; writers generally coin these words for a particular purpose. Writers also use archaisms (Greek archaios or ancient). These are words that were once current but are now out of vogue or even obsolete. Till recent times, archaisms were acceptable in the verse form but today, they are avoided unless used for the specific purpose of parody or historical reconstruction. The use of ‘thee’ and ‘thou’ are considered to be archaisms. Again, the use of words that are particular to a certain dialect or are a part of provincial speech, i.e., provincialism, sometimes enter into writing. Such words are generally unintelligible to people living outside the areas within which they are in currency and so are best avoided. Americans use ‘vamoose’ (to run off) or skedaddle (run away) which one does not hear in common parlance.\n\nWhat is the word synonymous in meaning to vogue ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Trendy",
+        "Superseded",
+        "Obsolete",
+        "Antiquated"
+      ],
+      "sourcePages": [
+        41,
+        42
+      ]
+    },
+    {
+      "n": 93,
+      "id": "a-q93",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 91 to 95). Your answers to these items should be based on the passage only.\n\nPassage 1\n\nThe average word is composed of three parts : sound, denotation, and connotation. It begins as a combination of tones and noises, uttered by the lips, tongue, and throat, for which the written word is a notation. But unlike a musical tone or noise, it has a meaning attached to it. The basic part of this meaning is its denotation, i.e., the dictionary meaning(s) of the word. Beyond its denotations, a word also may have connotations. The connotations are what it suggests beyond what it expresses, or the overtones of meaning. These connotations are acquired by a word through various ways : by its past history and associations, by the way and the circumstances in which it has been used. For example, the word ‘home’ could denote only a place where one lives but by connotation, it suggests security, love, comfort and family. Not only do writers make use of the connotations of a word, they also indulge in neologism (in Greek, neos means new and logos means word) which consists of the coining of new words. Such new words enter the language all the time; writers generally coin these words for a particular purpose. Writers also use archaisms (Greek archaios or ancient). These are words that were once current but are now out of vogue or even obsolete. Till recent times, archaisms were acceptable in the verse form but today, they are avoided unless used for the specific purpose of parody or historical reconstruction. The use of ‘thee’ and ‘thou’ are considered to be archaisms. Again, the use of words that are particular to a certain dialect or are a part of provincial speech, i.e., provincialism, sometimes enter into writing. Such words are generally unintelligible to people living outside the areas within which they are in currency and so are best avoided. Americans use ‘vamoose’ (to run off) or skedaddle (run away) which one does not hear in common parlance.\n\nWhat is Provincialism ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Words that are now out of vogue",
+        "Words particular to a certain dialect",
+        "Overtones of meaning in a word",
+        "Dictionary meaning of a word"
+      ],
+      "sourcePages": [
+        41,
+        42
+      ]
+    },
+    {
+      "n": 94,
+      "id": "a-q94",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 91 to 95). Your answers to these items should be based on the passage only.\n\nPassage 1\n\nThe average word is composed of three parts : sound, denotation, and connotation. It begins as a combination of tones and noises, uttered by the lips, tongue, and throat, for which the written word is a notation. But unlike a musical tone or noise, it has a meaning attached to it. The basic part of this meaning is its denotation, i.e., the dictionary meaning(s) of the word. Beyond its denotations, a word also may have connotations. The connotations are what it suggests beyond what it expresses, or the overtones of meaning. These connotations are acquired by a word through various ways : by its past history and associations, by the way and the circumstances in which it has been used. For example, the word ‘home’ could denote only a place where one lives but by connotation, it suggests security, love, comfort and family. Not only do writers make use of the connotations of a word, they also indulge in neologism (in Greek, neos means new and logos means word) which consists of the coining of new words. Such new words enter the language all the time; writers generally coin these words for a particular purpose. Writers also use archaisms (Greek archaios or ancient). These are words that were once current but are now out of vogue or even obsolete. Till recent times, archaisms were acceptable in the verse form but today, they are avoided unless used for the specific purpose of parody or historical reconstruction. The use of ‘thee’ and ‘thou’ are considered to be archaisms. Again, the use of words that are particular to a certain dialect or are a part of provincial speech, i.e., provincialism, sometimes enter into writing. Such words are generally unintelligible to people living outside the areas within which they are in currency and so are best avoided. Americans use ‘vamoose’ (to run off) or skedaddle (run away) which one does not hear in common parlance.\n\nIdentify the meaning of the term neologism.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Words that suggest beyond what they express",
+        "Coining of new words",
+        "Words limited to a province",
+        "Outdated words"
+      ],
+      "sourcePages": [
+        41,
+        42
+      ]
+    },
+    {
+      "n": 95,
+      "id": "a-q95",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 91 to 95). Your answers to these items should be based on the passage only.\n\nPassage 1\n\nThe average word is composed of three parts : sound, denotation, and connotation. It begins as a combination of tones and noises, uttered by the lips, tongue, and throat, for which the written word is a notation. But unlike a musical tone or noise, it has a meaning attached to it. The basic part of this meaning is its denotation, i.e., the dictionary meaning(s) of the word. Beyond its denotations, a word also may have connotations. The connotations are what it suggests beyond what it expresses, or the overtones of meaning. These connotations are acquired by a word through various ways : by its past history and associations, by the way and the circumstances in which it has been used. For example, the word ‘home’ could denote only a place where one lives but by connotation, it suggests security, love, comfort and family. Not only do writers make use of the connotations of a word, they also indulge in neologism (in Greek, neos means new and logos means word) which consists of the coining of new words. Such new words enter the language all the time; writers generally coin these words for a particular purpose. Writers also use archaisms (Greek archaios or ancient). These are words that were once current but are now out of vogue or even obsolete. Till recent times, archaisms were acceptable in the verse form but today, they are avoided unless used for the specific purpose of parody or historical reconstruction. The use of ‘thee’ and ‘thou’ are considered to be archaisms. Again, the use of words that are particular to a certain dialect or are a part of provincial speech, i.e., provincialism, sometimes enter into writing. Such words are generally unintelligible to people living outside the areas within which they are in currency and so are best avoided. Americans use ‘vamoose’ (to run off) or skedaddle (run away) which one does not hear in common parlance.\n\nAccording to the passage, which of the following is not correct ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The word ‘home’ denotes only a place where one lives, but has other connotations.",
+        "Generally archaisms are avoided unless used for the specific purpose of parody or historical reconstruction.",
+        "The use of the word ‘vamoose’ by Americans is an example of provincialism.",
+        "Writers frequently use connotations and abstain from neologism."
+      ],
+      "sourcePages": [
+        41,
+        42
+      ]
+    },
+    {
+      "n": 96,
+      "id": "a-q96",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 96 to 100). Your answers to these items should be based on the passage only.\n\nPassage 2\n\nArteries of the heart blocked by plaque can reduce the flow of blood to the heart possibly resulting in heart attack or death. Plaque is actually fat and cholesterol that accumulates on the inside of the arteries. The arteries of the heart are small and can be blocked by such accumulations. There is a medical procedure that creates more space in the blocked artery by inserting and inflating a tiny balloon into the blood vessel. It is called coronary balloon angioplasty. Angioplasty means ‘‘blood vessel repair.’’ When the balloon is inflated, it compresses the plaque against the wall of the artery, creating more space and improving the flow of blood.\n\nMany doctors choose this technique, because it is less invasive than bypass surgery. Yes, both involve entering the body cavity, but in bypass surgery, the chest must be opened, the ribs must be cut, and the section of the diseased artery must be removed and replaced. To replace it, the patient’s body is opened, once again, to acquire a healthy section of artery. Usually, this blood vessel is removed from an artery located in the calf of the leg. This means the patient now has two painful incisions that must heal at the same time. There is far more risk in such bypass surgery than in angioplasty, which involves threading a thin tube, called a catheter, into the circulatory system and working it to the damaged artery.\n\nAngioplasty may take between 30 minutes to 3 hours to complete. It begins with a distinctive dye that is injected into the bloodstream. A thin catheter is then inserted into the femoral artery of the leg, near the groin. The doctor monitors the path of the dye using X-rays. He moves the tube through the heart and into the plaque-filled artery. He inflates the balloon, creating more space, deflates the balloon, and removes the tube. It is important to note that the plaque has not been removed; it has just compressed against the sides of the artery. Sometimes, a stent may be implanted, a tiny tube of stainless steel that is expandable when necessary. Its function is to keep the artery open.\n\nThere is good news and there is bad news. The good news is that the statistics compiled are superb. Ninety percent of all angioplasty procedures are successful. The risk of dying during an operation of this type is less than 2%. The risk of heart attack is also small : 3 – 5%. Yet heart surgeons do not take any risk lightly; therefore, a team of surgeons stands ready to perform bypass surgery if needed. The length of hospitalization is only three days. The bad news is twofold. First, this procedure treats the condition but does not eradicate the cause. In 20% of the cases, there is a recurrence of plaque. Second, angioplasty is not recommended for all patients. The surgeons must consider the patient’s age, physical history, how severe the blockage is, and, finally, the degree of damage to the artery before they make their determination.\n\nAccording to the passage, angioplasty is defined as",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A tiny balloon.",
+        "A plaque-laden artery.",
+        "Blood vessel repair.",
+        "Bypass surgery."
+      ],
+      "sourcePages": [
+        43,
+        44
+      ]
+    },
+    {
+      "n": 97,
+      "id": "a-q97",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 96 to 100). Your answers to these items should be based on the passage only.\n\nPassage 2\n\nArteries of the heart blocked by plaque can reduce the flow of blood to the heart possibly resulting in heart attack or death. Plaque is actually fat and cholesterol that accumulates on the inside of the arteries. The arteries of the heart are small and can be blocked by such accumulations. There is a medical procedure that creates more space in the blocked artery by inserting and inflating a tiny balloon into the blood vessel. It is called coronary balloon angioplasty. Angioplasty means ‘‘blood vessel repair.’’ When the balloon is inflated, it compresses the plaque against the wall of the artery, creating more space and improving the flow of blood.\n\nMany doctors choose this technique, because it is less invasive than bypass surgery. Yes, both involve entering the body cavity, but in bypass surgery, the chest must be opened, the ribs must be cut, and the section of the diseased artery must be removed and replaced. To replace it, the patient’s body is opened, once again, to acquire a healthy section of artery. Usually, this blood vessel is removed from an artery located in the calf of the leg. This means the patient now has two painful incisions that must heal at the same time. There is far more risk in such bypass surgery than in angioplasty, which involves threading a thin tube, called a catheter, into the circulatory system and working it to the damaged artery.\n\nAngioplasty may take between 30 minutes to 3 hours to complete. It begins with a distinctive dye that is injected into the bloodstream. A thin catheter is then inserted into the femoral artery of the leg, near the groin. The doctor monitors the path of the dye using X-rays. He moves the tube through the heart and into the plaque-filled artery. He inflates the balloon, creating more space, deflates the balloon, and removes the tube. It is important to note that the plaque has not been removed; it has just compressed against the sides of the artery. Sometimes, a stent may be implanted, a tiny tube of stainless steel that is expandable when necessary. Its function is to keep the artery open.\n\nThere is good news and there is bad news. The good news is that the statistics compiled are superb. Ninety percent of all angioplasty procedures are successful. The risk of dying during an operation of this type is less than 2%. The risk of heart attack is also small : 3 – 5%. Yet heart surgeons do not take any risk lightly; therefore, a team of surgeons stands ready to perform bypass surgery if needed. The length of hospitalization is only three days. The bad news is twofold. First, this procedure treats the condition but does not eradicate the cause. In 20% of the cases, there is a recurrence of plaque. Second, angioplasty is not recommended for all patients. The surgeons must consider the patient’s age, physical history, how severe the blockage is, and, finally, the degree of damage to the artery before they make their determination.\n\nIt can be inferred from the passage that invasive most closely means",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Entering the body.",
+        "Causing infection.",
+        "Resulting in hospitalization.",
+        "Requiring a specialist’s opinion."
+      ],
+      "sourcePages": [
+        43,
+        44
+      ]
+    },
+    {
+      "n": 98,
+      "id": "a-q98",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 96 to 100). Your answers to these items should be based on the passage only.\n\nPassage 2\n\nArteries of the heart blocked by plaque can reduce the flow of blood to the heart possibly resulting in heart attack or death. Plaque is actually fat and cholesterol that accumulates on the inside of the arteries. The arteries of the heart are small and can be blocked by such accumulations. There is a medical procedure that creates more space in the blocked artery by inserting and inflating a tiny balloon into the blood vessel. It is called coronary balloon angioplasty. Angioplasty means ‘‘blood vessel repair.’’ When the balloon is inflated, it compresses the plaque against the wall of the artery, creating more space and improving the flow of blood.\n\nMany doctors choose this technique, because it is less invasive than bypass surgery. Yes, both involve entering the body cavity, but in bypass surgery, the chest must be opened, the ribs must be cut, and the section of the diseased artery must be removed and replaced. To replace it, the patient’s body is opened, once again, to acquire a healthy section of artery. Usually, this blood vessel is removed from an artery located in the calf of the leg. This means the patient now has two painful incisions that must heal at the same time. There is far more risk in such bypass surgery than in angioplasty, which involves threading a thin tube, called a catheter, into the circulatory system and working it to the damaged artery.\n\nAngioplasty may take between 30 minutes to 3 hours to complete. It begins with a distinctive dye that is injected into the bloodstream. A thin catheter is then inserted into the femoral artery of the leg, near the groin. The doctor monitors the path of the dye using X-rays. He moves the tube through the heart and into the plaque-filled artery. He inflates the balloon, creating more space, deflates the balloon, and removes the tube. It is important to note that the plaque has not been removed; it has just compressed against the sides of the artery. Sometimes, a stent may be implanted, a tiny tube of stainless steel that is expandable when necessary. Its function is to keep the artery open.\n\nThere is good news and there is bad news. The good news is that the statistics compiled are superb. Ninety percent of all angioplasty procedures are successful. The risk of dying during an operation of this type is less than 2%. The risk of heart attack is also small : 3 – 5%. Yet heart surgeons do not take any risk lightly; therefore, a team of surgeons stands ready to perform bypass surgery if needed. The length of hospitalization is only three days. The bad news is twofold. First, this procedure treats the condition but does not eradicate the cause. In 20% of the cases, there is a recurrence of plaque. Second, angioplasty is not recommended for all patients. The surgeons must consider the patient’s age, physical history, how severe the blockage is, and, finally, the degree of damage to the artery before they make their determination.\n\nThe angioplasty procedure begins with",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A thin catheter being inserted into the femoral artery.",
+        "A balloon being inflated in the heart.",
+        "A special dye being injected into the bloodstream.",
+        "A healthy artery being removed from the calf."
+      ],
+      "sourcePages": [
+        43,
+        44
+      ]
+    },
+    {
+      "n": 99,
+      "id": "a-q99",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 96 to 100). Your answers to these items should be based on the passage only.\n\nPassage 2\n\nArteries of the heart blocked by plaque can reduce the flow of blood to the heart possibly resulting in heart attack or death. Plaque is actually fat and cholesterol that accumulates on the inside of the arteries. The arteries of the heart are small and can be blocked by such accumulations. There is a medical procedure that creates more space in the blocked artery by inserting and inflating a tiny balloon into the blood vessel. It is called coronary balloon angioplasty. Angioplasty means ‘‘blood vessel repair.’’ When the balloon is inflated, it compresses the plaque against the wall of the artery, creating more space and improving the flow of blood.\n\nMany doctors choose this technique, because it is less invasive than bypass surgery. Yes, both involve entering the body cavity, but in bypass surgery, the chest must be opened, the ribs must be cut, and the section of the diseased artery must be removed and replaced. To replace it, the patient’s body is opened, once again, to acquire a healthy section of artery. Usually, this blood vessel is removed from an artery located in the calf of the leg. This means the patient now has two painful incisions that must heal at the same time. There is far more risk in such bypass surgery than in angioplasty, which involves threading a thin tube, called a catheter, into the circulatory system and working it to the damaged artery.\n\nAngioplasty may take between 30 minutes to 3 hours to complete. It begins with a distinctive dye that is injected into the bloodstream. A thin catheter is then inserted into the femoral artery of the leg, near the groin. The doctor monitors the path of the dye using X-rays. He moves the tube through the heart and into the plaque-filled artery. He inflates the balloon, creating more space, deflates the balloon, and removes the tube. It is important to note that the plaque has not been removed; it has just compressed against the sides of the artery. Sometimes, a stent may be implanted, a tiny tube of stainless steel that is expandable when necessary. Its function is to keep the artery open.\n\nThere is good news and there is bad news. The good news is that the statistics compiled are superb. Ninety percent of all angioplasty procedures are successful. The risk of dying during an operation of this type is less than 2%. The risk of heart attack is also small : 3 – 5%. Yet heart surgeons do not take any risk lightly; therefore, a team of surgeons stands ready to perform bypass surgery if needed. The length of hospitalization is only three days. The bad news is twofold. First, this procedure treats the condition but does not eradicate the cause. In 20% of the cases, there is a recurrence of plaque. Second, angioplasty is not recommended for all patients. The surgeons must consider the patient’s age, physical history, how severe the blockage is, and, finally, the degree of damage to the artery before they make their determination.\n\nIt can be inferred from the passage that",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ninety percent of all angioplasty procedures are successful.",
+        "Patients have trouble accepting the idea that a tiny balloon will cure the problem.",
+        "3 – 5% of the patients refuse to undergo this procedure.",
+        "Angioplasty is recommended for all the patients."
+      ],
+      "sourcePages": [
+        43,
+        44
+      ]
+    },
+    {
+      "n": 100,
+      "id": "a-q100",
+      "part": "1",
+      "stem": "Directions: Read the following passage and answer the items that follow (Questions no. 96 to 100). Your answers to these items should be based on the passage only.\n\nPassage 2\n\nArteries of the heart blocked by plaque can reduce the flow of blood to the heart possibly resulting in heart attack or death. Plaque is actually fat and cholesterol that accumulates on the inside of the arteries. The arteries of the heart are small and can be blocked by such accumulations. There is a medical procedure that creates more space in the blocked artery by inserting and inflating a tiny balloon into the blood vessel. It is called coronary balloon angioplasty. Angioplasty means ‘‘blood vessel repair.’’ When the balloon is inflated, it compresses the plaque against the wall of the artery, creating more space and improving the flow of blood.\n\nMany doctors choose this technique, because it is less invasive than bypass surgery. Yes, both involve entering the body cavity, but in bypass surgery, the chest must be opened, the ribs must be cut, and the section of the diseased artery must be removed and replaced. To replace it, the patient’s body is opened, once again, to acquire a healthy section of artery. Usually, this blood vessel is removed from an artery located in the calf of the leg. This means the patient now has two painful incisions that must heal at the same time. There is far more risk in such bypass surgery than in angioplasty, which involves threading a thin tube, called a catheter, into the circulatory system and working it to the damaged artery.\n\nAngioplasty may take between 30 minutes to 3 hours to complete. It begins with a distinctive dye that is injected into the bloodstream. A thin catheter is then inserted into the femoral artery of the leg, near the groin. The doctor monitors the path of the dye using X-rays. He moves the tube through the heart and into the plaque-filled artery. He inflates the balloon, creating more space, deflates the balloon, and removes the tube. It is important to note that the plaque has not been removed; it has just compressed against the sides of the artery. Sometimes, a stent may be implanted, a tiny tube of stainless steel that is expandable when necessary. Its function is to keep the artery open.\n\nThere is good news and there is bad news. The good news is that the statistics compiled are superb. Ninety percent of all angioplasty procedures are successful. The risk of dying during an operation of this type is less than 2%. The risk of heart attack is also small : 3 – 5%. Yet heart surgeons do not take any risk lightly; therefore, a team of surgeons stands ready to perform bypass surgery if needed. The length of hospitalization is only three days. The bad news is twofold. First, this procedure treats the condition but does not eradicate the cause. In 20% of the cases, there is a recurrence of plaque. Second, angioplasty is not recommended for all patients. The surgeons must consider the patient’s age, physical history, how severe the blockage is, and, finally, the degree of damage to the artery before they make their determination.\n\nWhich one of the following statements is true ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The plaque that has caused the problem is not removed during angioplasty.",
+        "The risk of dying during an angioplasty procedure is 3 – 5%.",
+        "The coronary balloon angioplasty is a separate procedure from inflating a balloon into a blocked artery.",
+        "All of the above statements are true."
+      ],
+      "sourcePages": [
+        43,
+        44
+      ]
+    }
+  ]
+}

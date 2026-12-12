@@ -5,12 +5,28 @@ export function nativeFigure(item){
  const img=document.createElement('img');img.src=item.image;img.width=item.width;img.height=item.height;img.alt=item.figureAlt;img.loading='lazy';img.decoding='async';figure.append(img);return figure;
 }
 const isTable=block=>block.split('\n').length>1&&block.split('\n').every(line=>line.trim().startsWith('|')&&line.trim().endsWith('|'));
-function appendUnderlinedText(element,text,phrase){
- const at=typeof phrase==='string'&&phrase?text.indexOf(phrase):-1;
- if(at<0){element.textContent=text;return;}
- const end=at+phrase.length;
- const underline=document.createElement('u');underline.textContent=text.slice(at,end);
- element.append(text.slice(0,at),underline,text.slice(end));
+// Multiple printed cues are ordered within the question, after any section directions.
+export function underlinedParts(text, cue) {
+ const phrases=Array.isArray(cue)?cue:[cue];
+ const parts=[];
+ let emitted=0, search=Array.isArray(cue)?Math.max(0,text.lastIndexOf('\n\n')+2):0;
+ if(Array.isArray(cue)&&!text.includes('\n\n'))search=0;
+ for(const phrase of phrases){
+  if(typeof phrase!=='string'||!phrase)continue;
+  const at=text.indexOf(phrase,search);
+  if(at<0)continue;
+  if(at>emitted)parts.push([text.slice(emitted,at),false]);
+  parts.push([phrase,true]);
+  emitted=search=at+phrase.length;
+ }
+ if(emitted<text.length)parts.push([text.slice(emitted),false]);
+ return parts;
+}
+function appendUnderlinedText(element,text,cue){
+ for(const [value,underline] of underlinedParts(text,cue)){
+  if(!underline){element.append(value);continue;}
+  const u=document.createElement('u');u.textContent=value;element.append(u);
+ }
 }
 export function appendStem(root,item){
  const blocks=item.stem.split(/\n\s*\n/),embedded=blocks.includes('[[figure]]'),structured=embedded||blocks.some(isTable);

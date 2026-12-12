@@ -105,3 +105,15 @@ test('2018 FDA Kannada booklet A has 100 original questions, separate from Engli
  assert.deepEqual(p.questions[99].sourcePages,[23]);
  assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>ಮರಳಿ ಮಣ್ಣಿಗೆ</u>')));
 });
+test('2018 FDA English preserves paired underlines and both reading passages',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const {underlinedParts}=await import('../js/paper-question-dom.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-2018-02-25-english-a');
+ assert.ok(p);assert.equal(p.questions.length,100);assert.equal(p.duration,90);assert.equal(p.answerKey,null);
+ assert.equal(p.date,'25 February 2018');assert.deepEqual(p.questions.filter(q=>Array.isArray(q.stemUnderline)).map(q=>q.n),[33,34,35,36]);
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('\n\nPassage 1\n\n')).map(q=>q.n),[91,92,93,94,95]);
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('\n\nPassage 2\n\n')).map(q=>q.n),[96,97,98,99,100]);
+ const q=p.questions[35];assert.deepEqual(underlinedParts(q.stem,q.stemUnderline).filter(([,u])=>u).map(([s])=>s),['meaning','bringing commodities from foreign countries']);
+ assert.equal(underlinedParts(q.stem,q.stemUnderline).map(([s])=>s).join(''),q.stem);
+ assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>suitable</u>')&&page.content.includes('<u>arrange</u>')));
+});
