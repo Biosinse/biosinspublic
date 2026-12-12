@@ -4,11 +4,13 @@ import {makePages} from '../components/pages.mjs';
 import {shell} from '../components/ui.mjs';
 import {readFileSync} from 'node:fs';
 const pages=makePages();
-test('English Practice belongs to the General Study English subject, not the homepage',()=>{
+test('English Practice and Mbook belong to the General Study English subject, not the homepage',()=>{
  const html=pages.find(p=>p.path==='/').content;
  assert.doesNotMatch(html,/home-practice-card|href="\/exams\/english-practice\/"|home-shared-subjects/);
  const subject=pages.find(p=>p.path==='/exams/general/study/english/').content;
- assert.equal((subject.match(/href="\/exams\/english-practice\/"/g)||[]).length,1);
+ const english='/exams/general/study/english/';
+ for(const slug of ['practice/','mbook/'])assert.equal(subject.split('href="'+english+slug+'"').length-1,1);
+ assert.ok(!html.includes('href="'+english+'mbook/"'));
  assert.doesNotMatch(html,/class="hub-beyond-grid"/);
 });
 test('Universal header stays focused on shared tools while mobile Study remains contextual',()=>{
