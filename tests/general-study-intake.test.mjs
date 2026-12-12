@@ -10,7 +10,7 @@ test('General Study intake contains nonempty categorized original entries',()=>{
     assert.ok(entries.every(entry=>typeof entry==='string'&&entry.trim().length>0));
     assert.equal(new Set(entries.map(entry=>entry.trim().toLowerCase())).size,entries.length);
   }
-  assert.deepEqual(counts,{pointers:69,formulae:22,'word-bank':40});
+  assert.deepEqual(counts,{pointers:125,formulae:22,'word-bank':40});
 });
 test('Intake pages are linked from General Studies and do not replace subject routes',()=>{
   const pages=makeGeneralStudyPages();
@@ -25,4 +25,17 @@ test('Intake pages are linked from General Studies and do not replace subject ro
     assert.ok(page.content.includes('<ol>'));
   }
   assert.ok(pages.some(page=>page.path===generalStudyRoot+'computer-knowledge/'));
+});
+
+test('Computer Knowledge intake adds 56 original pointers without duplicating the starter section',()=>{
+  const pointers=generalStudyIntake.pointers;
+  const keys=['Documents and File Formats','Hardware and Memory','System Software and Storage']
+    .map(name=>'Computer Knowledge: '+name);
+  assert.deepEqual(keys.map(key=>pointers[key].length),[24,18,14]);
+  assert.equal(pointers['Computer Knowledge'].length,22);
+  assert.match(pointers[keys[0]][0],/\.dotx.*template/);
+  assert.ok(pointers[keys[1]].some(entry=>entry.includes('refresh')));
+  assert.ok(pointers[keys[2]].some(entry=>entry.includes('4 GiB')));
+  const landing=makeGeneralStudyPages().find(page=>page.path===generalStudyRoot);
+  assert.ok(landing.content.includes('125 entries'));
 });
