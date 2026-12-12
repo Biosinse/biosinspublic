@@ -129,3 +129,18 @@ test('2011 FDA GK-I specimen A preserves all bilingual questions and archive met
  assert.ok(pages.some(page=>page.content.includes('Scheduled Areas')&&page.content.includes('paper-data-table')));
  assert.ok(pages.some(page=>page.content.includes('currently unscored')));
 });
+test('2011 FDA English E-I D preserves 100 questions, the reading passage and licence credit',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const {underlinedParts}=await import('../js/paper-question-dom.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-2011-english-d');
+ assert.ok(p);assert.equal(p.duration,120);assert.equal(p.date,'2011');assert.equal(p.maxMarks,150);assert.equal(p.answerKey,null);
+ assert.equal(p.questions.length,100);assert.ok(p.questions.every(q=>q.optionText.length===4));
+ assert.deepEqual(p.questions.filter(q=>q.sourcePages.length===2).map(q=>q.n),[21,22,23,24,25]);
+ assert.deepEqual(p.questions.filter(q=>Array.isArray(q.stemUnderline)).map(q=>q.n),[85,86,87,88,89,90]);
+ assert.deepEqual(p.questions.filter(q=>typeof q.stemUnderline==='string').map(q=>q.n),[91,92,93,94,95]);
+ assert.deepEqual(p.questions.slice(95).map(q=>q.sourcePages),[[17],[17],[17],[17],[17]]);
+ const q=p.questions[84];assert.deepEqual(underlinedParts(q.stem,q.stemUnderline).filter(([,u])=>u).map(([s])=>s),q.optionText);
+ const pages=makePaperPages(p,'/test/',[]);
+ assert.ok(pages.every(page=>page.content.includes('oldid=421207907')&&page.content.includes('CC BY-SA 4.0')));
+ assert.ok(pages.some(page=>page.content.includes('<u>forbearance</u>')));
+});
