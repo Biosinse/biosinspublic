@@ -13,7 +13,11 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19
   ],
   "booklet": "B3",
   "paperCode": "202308GK3",
@@ -1258,6 +1262,405 @@
       "sourcePages": [
         14,
         15
+      ]
+    },
+    {
+      "n": 41,
+      "id": "b3-q41",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "42nd Amendment Act, 1976 of Indian Constitution is popularly known as ______",
+      "optionText": [
+        "Mini Constitution",
+        "Mega Constitution",
+        "Special Constitution",
+        "Additional Constitution"
+      ],
+      "kannada": {
+        "stem": "ಭಾರತೀಯ ಸಂವಿಧಾನದ 42ನೇ ತಿದ್ದುಪಡಿ ಕಾಯಿದೆ, 1976 ಅನ್ನು ಜನಪ್ರಿಯವಾಗಿ ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ ?",
+        "optionText": [
+          "ಮಿನಿ ಸಂವಿಧಾನ",
+          "ಮೆಗಾ ಸಂವಿಧಾನ",
+          "ವಿಶೇಷ ಸಂವಿಧಾನ",
+          "ಹೆಚ್ಚುವರಿ ಸಂವಿಧಾನ"
+        ]
+      },
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 42,
+      "id": "b3-q42",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In Karnataka Legislative Assembly among 224 constituencies, how many constituencies are reserved for scheduled castes ?",
+      "optionText": [
+        "15",
+        "25",
+        "30",
+        "36"
+      ],
+      "kannada": {
+        "stem": "ಕರ್ನಾಟಕ ವಿಧಾನ ಸಭೆಯಲ್ಲಿ 224 ಕ್ಷೇತ್ರಗಳ ಪೈಕಿ ಪರಿಶಿಷ್ಟ ಜಾತಿಗಳಿಗೆ ಎಷ್ಟು ಕ್ಷೇತ್ರಗಳನ್ನು ಮೀಸಲಿರಿಸಲಾಗಿದೆ ?",
+        "optionText": [
+          "15",
+          "25",
+          "30",
+          "36"
+        ]
+      },
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 43,
+      "id": "b3-q43",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Name the scheme of Government of Karnataka under which women heads of households will be given a monthly allowance of ₹ 2,000.",
+      "optionText": [
+        "Karnataka Shakti Scheme (Yojana)",
+        "Karnataka Gruha Jyothi Scheme",
+        "Karnataka Gruha Lakshmi Scheme",
+        "Karnataka Santhwana Scheme"
+      ],
+      "kannada": {
+        "stem": "ಕುಟುಂಬದ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥರಿಗೆ ಮಾಸಿಕ ರೂ. 2,000 ಭತ್ಯೆ ದೊರೆಯುವ ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಯನ್ನು ಹೆಸರಿಸಿ.",
+        "optionText": [
+          "ಕರ್ನಾಟಕ ಶಕ್ತಿ ಸ್ಕೀಮ್ (ಯೋಜನೆ)",
+          "ಕರ್ನಾಟಕ ಗೃಹ ಜ್ಯೋತಿ ಸ್ಕೀಮ್",
+          "ಕರ್ನಾಟಕ ಗೃಹ ಲಕ್ಷ್ಮಿ ಸ್ಕೀಮ್",
+          "ಕರ್ನಾಟಕ ಸಾಂತ್ವನ ಸ್ಕೀಮ್"
+        ]
+      },
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 44,
+      "id": "b3-q44",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The four different positions of the dice are given below. Which number is on the face opposite to 6 ?",
+      "optionText": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "kannada": {
+        "stem": "ಒಂದು ದಾಳದ ನಾಲ್ಕು ವಿವಿಧ ಸ್ಥಾನಗಳನ್ನು ಈ ಕೆಳಗೆ ನೀಡಲಾಗಿದೆ. ಯಾವ ಸಂಖ್ಯೆಯು ‘6’ ರ ವಿರುದ್ಧ ದಿಕ್ಕಿನಲ್ಲಿರುತ್ತದೆ ?",
+        "optionText": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ]
+      },
+      "sourcePages": [
+        16,
+        17
+      ],
+      "figureRequired": true,
+      "figureDraft": {
+        "type": "dice",
+        "positions": [
+          {
+            "top": 6,
+            "left": 3,
+            "right": 2
+          },
+          {
+            "top": 6,
+            "left": 2,
+            "right": 4
+          },
+          {
+            "top": 5,
+            "left": 6,
+            "right": 4
+          },
+          {
+            "top": 1,
+            "left": 4,
+            "right": 2
+          }
+        ],
+        "status": "original-figure-render-pending"
+      }
+    },
+    {
+      "n": 45,
+      "id": "b3-q45",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which is the first Kannada movie to receive the National Film award for Best Feature film in Kannada in 1954 ?",
+      "optionText": [
+        "Mahakavi Kalidasa",
+        "School Master",
+        "Kittur Channamma",
+        "Bedara Kannappa"
+      ],
+      "kannada": {
+        "stem": "1954 ರಲ್ಲಿ ಕನ್ನಡದಲ್ಲಿ ಅತ್ಯುತ್ತಮ ಚಲನಚಿತ್ರಕ್ಕಾಗಿ ರಾಷ್ಟ್ರೀಯ ಚಲನಚಿತ್ರ ಪ್ರಶಸ್ತಿಯನ್ನು ಪಡೆದ ಮೊದಲ ಕನ್ನಡ ಚಲನಚಿತ್ರ ಯಾವುದು ?",
+        "optionText": [
+          "ಮಹಾಕವಿ ಕಾಳಿದಾಸ",
+          "ಸ್ಕೂಲ್ ಮಾಸ್ಟರ್",
+          "ಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ",
+          "ಬೇಡರ ಕಣ್ಣಪ್ಪ"
+        ]
+      },
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 46,
+      "id": "b3-q46",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is wrongly matched ?",
+      "optionText": [
+        "Largest Gurudwara in India – Golden Temple, Amritsar",
+        "Largest Museum in India – Salarzung Museum, Hyderabad",
+        "Largest Planetarium in India – Birla Planetarium",
+        "Largest Dome in India – Gol Gumbaz, Vijayapur"
+      ],
+      "kannada": {
+        "stem": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ ?",
+        "optionText": [
+          "ಭಾರತದ ಅತಿದೊಡ್ಡ ಗುರುದ್ವಾರ – ಗೋಲ್ಡನ್ ಟೆಂಪಲ್, ಅಮೃತಸರ್",
+          "ಭಾರತದ ಅತಿದೊಡ್ಡ ಸಂಗ್ರಹಾಲಯ – ಸಾಲಾರ್‌ಜಂಗ್ ಮ್ಯೂಸಿಯಂ, ಹೈದರಾಬಾದ್",
+          "ಭಾರತದ ಅತಿದೊಡ್ಡ ಪ್ಲಾನೆಟೋರಿಯಂ – ಬಿರ್ಲಾ ಪ್ಲಾನೆಟೋರಿಯಂ",
+          "ಭಾರತದ ಅತಿದೊಡ್ಡ ಗುಮ್ಮಟ – ಗೋಲ್ ಗುಂಬಜ್, ವಿಜಯಪುರ"
+        ]
+      },
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 47,
+      "id": "b3-q47",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Arrange the following mountains based on their heights in descending order and select the right answer :\nBiligiri Rangana Betta, Bababudangiri, Shivaganga, Kudremukh, Kodachadri, Chamundi Betta.",
+      "optionText": [
+        "Kodachadri, Shivaganga, Bababudangiri, Biligiri Rangana Betta, Kudremukh, Chamundi Betta.",
+        "Kudremukh, Kodachadri, Bababudangiri, Biligiri Rangana Betta, Shivaganga, Chamundi Betta.",
+        "Bababudangiri, Biligiri Rangana Betta, Shivaganga, Kudremukh, Kodachadri, Chamundi Betta.",
+        "Bababudangiri, Kudremukh, Biligiri Rangana Betta, Shivaganga, Kodachadri, Chamundi Betta."
+      ],
+      "kannada": {
+        "stem": "ಕೆಳಗಿನ ಪರ್ವತಗಳನ್ನು ಅವುಗಳ ಎತ್ತರದ ಅನುಸಾರ ಅವರೋಹಣ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ ಮತ್ತು ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.\nಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಶಿವಗಂಗಾ, ಕುದುರೆಮುಖ, ಕೊಡಚಾದ್ರಿ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+        "optionText": [
+          "ಕೊಡಚಾದ್ರಿ, ಶಿವಗಂಗಾ, ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಕುದುರೆಮುಖ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+          "ಕುದುರೆಮುಖ, ಕೊಡಚಾದ್ರಿ, ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಶಿವಗಂಗಾ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+          "ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಶಿವಗಂಗಾ, ಕುದುರೆಮುಖ, ಕೊಡಚಾದ್ರಿ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+          "ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಕುದುರೆಮುಖ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಶಿವಗಂಗಾ, ಕೊಡಚಾದ್ರಿ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ"
+        ]
+      },
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 48,
+      "id": "b3-q48",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "What is the full form of USB ?",
+      "optionText": [
+        "Universal Serial Bus",
+        "Urgent Sent Bit",
+        "Ultimate Service Bit",
+        "Universal Sent Bit"
+      ],
+      "kannada": {
+        "stem": "USB ಯ ವಿಸ್ತೃತ ರೂಪವನ್ನು ಬರೆಯಿರಿ.",
+        "optionText": [
+          "ಯುನಿವರ್ಸಲ್ ಸೀರಿಯಲ್ ಬಸ್",
+          "ಅರ್ಜೆಂಟ್ ಸೆಂಟ್ ಬಿಟ್",
+          "ಅಲ್ಟಿಮೇಟ್ ಸರ್ವೀಸ್ ಬಿಟ್",
+          "ಯುನಿವರ್ಸಲ್ ಸೆಂಟ್ ಬಿಟ್"
+        ]
+      },
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 49,
+      "id": "b3-q49",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Arrange the following Ghats connecting between the place and select the right one :\n\n| a. Hulikal Ghat | 1. Connects Chikkamangaluru and Mangalore |\n| b. Charmudi Ghat | 2. Connects Shirur and Bindur |\n| c. Agumbe Ghat | 3. Connects Shivamoga and Udupi |\n| d. Kollur Ghat | 4. Connects Shivamoga and Kundapur |",
+      "optionText": [
+        "a-1, b-3, c-4, d-2",
+        "a-4, b-1, c-3, d-2",
+        "a-4, b-3, c-2, d-1",
+        "a-3, b-4, c-1, d-2"
+      ],
+      "kannada": {
+        "stem": "ಸ್ಥಳಗಳ ನಡುವೆ ಸಂಪರ್ಕಿಸುವ ಘಾಟ್‌ಗಳನ್ನು ಜೋಡಿಸಿ ಮತ್ತು ಸರಿಯಾದುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.\n\n| a. ಹುಳಿಕಲ್ ಘಾಟ್ | 1. ಚಿಕ್ಕಮಗಳೂರು ಮತ್ತು ಮಂಗಳೂರು ಜೋಡಿಸುತ್ತದೆ |\n| b. ಚಾರ್ಮುಡಿ ಘಾಟ್ | 2. ಶಿರೂರ್ ಮತ್ತು ಬೈಂದೂರ್ ಜೋಡಿಸುತ್ತದೆ |\n| c. ಆಗುಂಬೆ ಘಾಟ್ | 3. ಶಿವಮೊಗ್ಗ ಮತ್ತು ಉಡುಪಿ ಜೋಡಿಸುತ್ತದೆ |\n| d. ಕೊಲ್ಲೂರು ಘಾಟ್ | 4. ಶಿವಮೊಗ್ಗ ಮತ್ತು ಕುಂದಾಪುರ ಜೋಡಿಸುತ್ತದೆ |",
+        "optionText": [
+          "a-1, b-3, c-4, d-2",
+          "a-4, b-1, c-3, d-2",
+          "a-4, b-3, c-2, d-1",
+          "a-3, b-4, c-1, d-2"
+        ]
+      },
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 50,
+      "id": "b3-q50",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is not correct in connection with the Maidan Region ?",
+      "optionText": [
+        "The Maidan Region lies to the east of Malnad.",
+        "The Maidan Region largely drained by Krishna and Cauvery rivers.",
+        "The Maidan Region faces severe droughts.",
+        "The Maidan Region is formed due to deposition."
+      ],
+      "kannada": {
+        "stem": "ಮೈದಾನ ಪ್ರದೇಶಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಲ್ಲ ?",
+        "optionText": [
+          "ಮೈದಾನ ಪ್ರದೇಶವು ಮಲೆನಾಡಿನ ಪೂರ್ವಕ್ಕೆ ಇದೆ.",
+          "ಮೈದಾನ ಪ್ರದೇಶವು ಹೆಚ್ಚಾಗಿ ಕೃಷ್ಣ ಮತ್ತು ಕಾವೇರಿ ನದಿಗಳಿಂದ ಬರಿದಾಗಿದೆ.",
+          "ಮೈದಾನ ಪ್ರದೇಶವು ತೀವ್ರ ಬರ ಎದುರಿಸುತ್ತದೆ.",
+          "ಮೈದಾನ ಪ್ರದೇಶವು ನಿಕ್ಷೇಪದಿಂದಾಗಿ ರೂಪುಗೊಂಡಿದೆ."
+        ]
+      },
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 51,
+      "id": "b3-q51",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Foot and Mouth disease in animals is caused by",
+      "optionText": [
+        "fungus",
+        "protozoan",
+        "virus",
+        "bacterium"
+      ],
+      "kannada": {
+        "stem": "ಪ್ರಾಣಿಗಳಲ್ಲಿರುವ ಕಾಲು – ಬಾಯಿ ರೋಗವು ಯಾವುದರಿಂದ ಉಂಟಾಗುತ್ತದೆ ?",
+        "optionText": [
+          "ಫಂಗಸ್",
+          "ಪ್ರೋಟೋಜೋವಾ",
+          "ವೈರಸ್",
+          "ಬ್ಯಾಕ್ಟೀರಿಯಂ"
+        ]
+      },
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 52,
+      "id": "b3-q52",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which Indian missile is capable of carrying nuclear weapons ?",
+      "optionText": [
+        "Nag",
+        "Prithvi",
+        "None of these",
+        "Trishul"
+      ],
+      "kannada": {
+        "stem": "ಈ ಕೆಳಗಿನ ಯಾವ ಭಾರತೀಯ ಕ್ಷಿಪಣಿಯು ಅಣ್ವಸ್ತ್ರಗಳನ್ನು ಕೊಂಡೊಯ್ಯುವ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೊಂದಿದೆ ?",
+        "optionText": [
+          "ನಾಗ್",
+          "ಪೃಥ್ವಿ",
+          "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ",
+          "ತ್ರಿಶೂಲ್"
+        ]
+      },
+      "sourcePages": [
+        18,
+        19
       ]
     }
   ]
