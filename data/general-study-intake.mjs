@@ -192,7 +192,7 @@ export const generalStudyIntake = {
       "A rhombus has area d₁d₂/2, where d₁ and d₂ are the full lengths of its diagonals. For diagonals of 10 cm and 16 cm, the area is 80 cm².",
       "A trapezium with parallel sides a and b and perpendicular height h has area (a + b)h/2. Parallel sides of 9 cm and 13 cm with height 4 cm give 44 cm².",
       "If a central angle θ is measured in degrees, its arc length is (θ/360) × 2πr and its sector area is (θ/360) × πr². With θ = 90° and r = 8 cm, these are 4π cm and 16π cm², respectively.",
-      "A perpendicular drawn from the centre of a circle to a chord bisects the chord. If the radius is 13 cm and the perpendicular distance to the chord is 5 cm, half the chord is √(169 − 25) = 12 cm, so the chord is 24 cm long.",
+      "To find a chord’s length, draw a line from the circle’s centre that meets the chord at a right angle. It divides the chord into two equal lengths. If the radius is 13 cm and the perpendicular distance to the chord is 5 cm, half the chord is √(169 − 25) = 12 cm, so the chord is 24 cm long.",
       "An angle formed at the centre by two radii is twice an angle at the circumference that intercepts the same arc. An arc of 124° makes an inscribed angle of 62°. A diameter, which spans an arc of 180°, subtends a right angle.",
       "In a cyclic quadrilateral, all four vertices lie on one circle and opposite angles add to 180°. If one angle is 113°, its opposite angle is 67°. Adjacent angles need not be supplementary.",
       "A tangent is perpendicular to the radius drawn to its point of contact. Two tangent segments drawn from the same external point have equal lengths, so if one measures 7 cm, the other also measures 7 cm.",
