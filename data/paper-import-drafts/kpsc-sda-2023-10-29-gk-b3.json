@@ -21,11 +21,19 @@
     20,
     21,
     22,
-    23
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
   ],
   "booklet": "B3",
   "paperCode": "202308GK3",
-  "status": "partial-transcription-not-for-publication",
+  "status": "complete-transcription-awaiting-figure-and-reader-integration",
   "answerKey": null,
   "questions": [
     {
@@ -2099,6 +2107,1060 @@
       "sourcePages": [
         22,
         23
+      ]
+    },
+    {
+      "n": 67,
+      "id": "b3-q67",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In a certain code language ‘3a, 2b, 7c’ means ‘Truth is Eternal’, ‘7c, 9a, 8b, 3a’ means ‘Enmity is not Eternal’ and ‘9a, 4d, 2b, 8b’ means ‘Truth does not Perish’. Which of the following means ‘Enmity’ in that language ?",
+      "optionText": [
+        "7c",
+        "8b",
+        "9a",
+        "3a"
+      ],
+      "kannada": {
+        "stem": "ಯಾವುದೋ ಒಂದು ಸಂಕೇತ ಭಾಷೆಯಲ್ಲಿ ‘3a, 2b, 7c’ ಎಂದರೆ ‘Truth is Eternal’ ಎಂದಾಗುತ್ತದೆ. ‘7c, 9a, 8b, 3a’ ಎಂದರೆ ‘Enmity is not Eternal’ ಮತ್ತು ‘9a, 4d, 2b, 8b’ ಎಂದರೆ ‘Truth does not Perish’ ಎಂದಾದರೆ, ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಆ ಭಾಷೆಯಲ್ಲಿ ‘Enmity’ ಅನ್ನು ಸೂಚಿಸುತ್ತದೆ ?",
+        "optionText": [
+          "7c",
+          "8b",
+          "9a",
+          "3a"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 68,
+      "id": "b3-q68",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In the following question find out the missing term from the given alternatives.\nT/J : 2 :: X/H : ?",
+      "optionText": [
+        "3",
+        "23/7",
+        "4",
+        "2"
+      ],
+      "kannada": {
+        "stem": "ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಬಿಟ್ಟುಹೋಗಿರುವ ಸಂಖ್ಯೆಯನ್ನು ಕೆಳಗೆ ನೀಡಲಾದ ಆಯ್ಕೆಗಳಿಂದ ಹುಡುಕಿ ಬರೆಯಿರಿ.\nT/J : 2 :: X/H : ?",
+        "optionText": [
+          "3",
+          "23/7",
+          "4",
+          "2"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 69,
+      "id": "b3-q69",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Pointing to a man, a woman said, “He is the only son-in-law of my mother’s father”. How is the woman related to that man ?",
+      "optionText": [
+        "Daughter",
+        "Sister",
+        "Wife",
+        "Aunt"
+      ],
+      "kannada": {
+        "stem": "ಒಬ್ಬ ಪುರುಷನನ್ನು ತೋರಿಸಿ ಮಹಿಳೆಯೊಬ್ಬರು “ಇವನು ನನ್ನ ತಾಯಿಯ ತಂದೆಯ ಒಬ್ಬನೇ ಅಳಿಯ” ಎಂದರು. ಆ ಮಹಿಳೆಯು ಪುರುಷನಿಗೆ ಹೇಗೆ ಸಂಬಂಧಿತಳು ?",
+        "optionText": [
+          "ಮಗಳು",
+          "ಸಹೋದರಿ",
+          "ಹೆಂಡತಿ",
+          "ಚಿಕ್ಕಮ್ಮ / ದೊಡ್ಡಮ್ಮ"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 70,
+      "id": "b3-q70",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The waste product from coal fired thermal power plants used in bricks, pavement blocks and cement is called",
+      "optionText": [
+        "Flue gas",
+        "Feldspar",
+        "Bagasse",
+        "Fly ash"
+      ],
+      "kannada": {
+        "stem": "ಇಟ್ಟಿಗೆ, ಪಾದಾಚಾರಿ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸಿಮೆಂಟ್‌ಗಳಲ್ಲಿ ಬಳಸಲಾಗುವ ಕಲ್ಲಿದ್ದಲಿನ ಉಷ್ಣ ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳ ತ್ಯಾಜ್ಯ ಉತ್ಪನ್ನವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ ?",
+        "optionText": [
+          "ಫ್ಲೂ ಗ್ಯಾಸ್",
+          "ಫೆಲ್ಡ್‌ಸ್ಪಾರ್",
+          "ಬಗಾಸೆ",
+          "ಹಾರುಬೂದಿ"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 71,
+      "id": "b3-q71",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The island country expected to be submerged first due to rising sea levels is",
+      "optionText": [
+        "Kiribati",
+        "Trinidad and Tobago",
+        "Seychelles",
+        "Maldives"
+      ],
+      "kannada": {
+        "stem": "ಏರುತ್ತಿರುವ ಸಮುದ್ರ ಮಟ್ಟದಿಂದಾಗಿ ಮೊದಲು ಮುಳುಗುವ ನಿರೀಕ್ಷೆಯಿರುವ ದ್ವೀಪ ದೇಶವು",
+        "optionText": [
+          "ಕಿರಿಬಾಟಿ",
+          "ಟ್ರಿನಿಡಾಡ್ ಮತ್ತು ಟೊಬ್ಯಾಗೋ",
+          "ಸೇಶೆಲ್ಸ್",
+          "ಮಾಲ್ಡೀವ್ಸ್"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 72,
+      "id": "b3-q72",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Global dimming refer to",
+      "optionText": [
+        "decreased ozone levels in lower atmosphere",
+        "reduction in suspended particulate matter in atmosphere",
+        "reduction of solar irradiance",
+        "increased carbon-di-oxide in upper atmosphere"
+      ],
+      "kannada": {
+        "stem": "ಜಾಗತಿಕ ಮಬ್ಬಾಗಿಸುವಿಕೆ ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ ?",
+        "optionText": [
+          "ಕೆಳಗಿನ ವಾತಾವರಣದ ಕಮ್ಮಿಯಾದ ಓಝೋನ್ ಮಟ್ಟ",
+          "ವಾತಾವರಣದಲ್ಲಿ ಅಮಾನತುಗೊಂಡಿರುವ ಕಣಗಳ ಕಡಿತ",
+          "ಸೌರ ವಿಕಿರಣದ ಕಡಿತ",
+          "ಮೇಲಿನ ವಾತಾವರಣದಲ್ಲಿ ಹೆಚ್ಚಿದ ಇಂಗಾಲ ಡೈಆಕ್ಸೈಡ್"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 73,
+      "id": "b3-q73",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Osteoarthritic crippling disorder endemic to Malenadu region, identified around 1975 is called ______.",
+      "optionText": [
+        "Handigodu Syndrome",
+        "Swine flu",
+        "Filariasis",
+        "Kyasanur Forest Disease"
+      ],
+      "kannada": {
+        "stem": "ಮಲೆನಾಡು ಪ್ರದೇಶದ ಸ್ಥಳೀಯ ಅಸ್ಥಿ ಸಂಧಿವಾತದ ಕ್ರಿಪ್ಲಿಂಗ್ ಡಿಸಾರ್ಡರ್ ಅನ್ನು 1975 ರಲ್ಲಿ ಗುರುತಿಸಲಾಗಿದ್ದು, ______ ಎಂದು ಕರೆಯಲಾಗಿದೆ.",
+        "optionText": [
+          "ಹಂದಿಗೂಡು ಸಿಂಡ್ರೋಮ್",
+          "ಸ್ವೈನ್ ಫ್ಲೂ",
+          "ಫಿಲೇರಿಯಾಸಿಸ್",
+          "ಕ್ಯಾಸನೂರು ಕಾಡು ರೋಗ"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 74,
+      "id": "b3-q74",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In which of the following year Co-operative Societies Act was passed ?",
+      "optionText": [
+        "1947",
+        "1951",
+        "1950",
+        "1912"
+      ],
+      "kannada": {
+        "stem": "ಕೆಳಗಿನ ಯಾವ ವರ್ಷದಲ್ಲಿ ಸಹಕಾರ ಸಂಘಗಳ ಕಾಯಿದೆಯನ್ನು ಅಂಗೀಕರಿಸಲಾಗಿದೆ ?",
+        "optionText": [
+          "1947",
+          "1951",
+          "1950",
+          "1912"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 75,
+      "id": "b3-q75",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If “TEACHER” is coded as ‘VGCEJGT’, what will be the code for ‘CHILDREN’ ?",
+      "optionText": [
+        "EJKNFHTP",
+        "EJKNFGTO",
+        "EJKNEGTP",
+        "EJKNFTGP"
+      ],
+      "kannada": {
+        "stem": "ಒಂದು ವೇಳೆ “TEACHER” ಅನ್ನು ‘VGCEJGT’ ಎಂದು ಸಂಕೇತಾಕ್ಷರದಲ್ಲಿ ಬರೆದರೆ ‘CHILDREN’ ಅನ್ನು ಸಂಕೇತಾಕ್ಷರದಲ್ಲಿ ಹೇಗೆ ಬರೆಯಲಾಗುತ್ತದೆ ?",
+        "optionText": [
+          "EJKNFHTP",
+          "EJKNFGTO",
+          "EJKNEGTP",
+          "EJKNFTGP"
+        ]
+      },
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 76,
+      "id": "b3-q76",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Reverse osmosis is a method employed to remove minerals from",
+      "optionText": [
+        "Contaminated agricultural produce",
+        "Potable water and treated waste water",
+        "Industrial flue gas",
+        "Polluted air"
+      ],
+      "kannada": {
+        "stem": "ರಿವರ್ಸ್ ಓಸ್ಮೋಸಿಸ್, ಯಾವುದರಿಂದ ಖನಿಜಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ಬಳಸುವ ಒಂದು ವಿಧಾನವಾಗಿದೆ ?",
+        "optionText": [
+          "ಕಲುಷಿತ ಕೃಷಿ ಉತ್ಪನ್ನ",
+          "ಕುಡಿಯುವ ನೀರು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ತ್ಯಾಜ್ಯ ನೀರು",
+          "ಕೈಗಾರಿಕಾ ಫ್ಲೂ ಗ್ಯಾಸ್",
+          "ಕಲುಷಿತ ಗಾಳಿ"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 77,
+      "id": "b3-q77",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The amount of oxygen required by aerobic micro-organisms in order to decompose organic matter in water bodies is referred to as",
+      "optionText": [
+        "COD",
+        "VOC",
+        "DO",
+        "BOD"
+      ],
+      "kannada": {
+        "stem": "ಜಲಮೂಲಗಳಲ್ಲಿ, ಸಾವಯವ ಪದಾರ್ಥಗಳನ್ನು ಕೊಳೆಯಲು ಏರೋಬಿಕ್ ಸೂಕ್ಷ್ಮ ಜೀವಿಗಳಿಗೆ ಅಗತ್ಯವಿರುವ ಆಮ್ಲಜನಕದ ಪ್ರಮಾಣವನ್ನು ಹೀಗೆ ಉಲ್ಲೇಖಿಸಲಾಗುತ್ತದೆ ?",
+        "optionText": [
+          "COD",
+          "VOC",
+          "DO",
+          "BOD"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 78,
+      "id": "b3-q78",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Indar walked 25 m towards south. Then turning to his right, he walks 30 m. Then turning to his left, he walks 20 m. Again, he turns to his left and walks 30 m. How far is he from his initial position ?",
+      "optionText": [
+        "30 m",
+        "45 m",
+        "80 m",
+        "20 m"
+      ],
+      "kannada": {
+        "stem": "ಇಂದರ್ ದಕ್ಷಿಣದ ಕಡೆಗೆ 25 ಮೀ. ನಡೆದ ನಂತರ, ಅವನ ಬಲಕ್ಕೆ ತಿರುಗಿ 30 ಮೀ. ನಡೆಯುತ್ತಾನೆ. ನಂತರ ಅವನ ಎಡಕ್ಕೆ ತಿರುಗಿ 20 ಮೀ. ನಡೆಯುತ್ತಾನೆ. ಪುನಃ ಅವನು ತನ್ನ ಎಡಕ್ಕೆ ತಿರುಗುತ್ತಾನೆ ಮತ್ತು 30 ಮೀ. ನಡೆಯುತ್ತಾನೆ. ಈಗ ಅವನು ತನ್ನ ಪ್ರಾರಂಭದ ಸ್ಥಾನದಿಂದ ಎಷ್ಟು ದೂರದಲ್ಲಿದ್ದಾನೆ ?",
+        "optionText": [
+          "30 ಮೀ.",
+          "45 ಮೀ.",
+          "80 ಮೀ.",
+          "20 ಮೀ."
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 79,
+      "id": "b3-q79",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "An ecosystem is characterized by",
+      "optionText": [
+        "a presence of animals that live and reproduce in that region",
+        "an interaction between abiotic and biotic components associated with cycling of matter and unidirectional flow of energy",
+        "an interaction among abiotic components including cycling of energy",
+        "a mere presence of plants that are adopted to that region"
+      ],
+      "kannada": {
+        "stem": "ಪರಿಸರ ವ್ಯವಸ್ಥೆಯು ವಿಶಿಷ್ಟವಾಗಿದೆ",
+        "optionText": [
+          "ಆ ಪ್ರದೇಶದಲ್ಲಿ ವಾಸಿಸುವ ಮತ್ತು ಸಂತಾನೋತ್ಪತ್ತಿ ಮಾಡುವ ಪ್ರಾಣಿಗಳ ಉಪಸ್ಥಿತಿ",
+          "ವಸ್ತುವಿನ ಸೈಕ್ಲಿಂಗ್ ಮತ್ತು ಶಕ್ತಿಯ ಏಕಮುಖಿ ಹರಿವಿಗೆ ಸಂಬಂಧಿಸಿದ ಅಜೈವಿಕ ಮತ್ತು ಜೈವಿಕ ಘಟಕಗಳ ನಡುವಿನ ಪರಸ್ಪರ ಕ್ರಿಯೆ",
+          "ಶಕ್ತಿಯ ಸೈಕ್ಲಿಂಗ್ ಸೇರಿದಂತೆ ಅಜೈವಿಕ ಘಟಕಗಳ ನಡುವಿನ ಪರಸ್ಪರ ಕ್ರಿಯೆ",
+          "ಆ ಪ್ರದೇಶಕ್ಕೆ ಅಳವಡಿಸಿಕೊಂಡ ಸಸ್ಯಗಳ ಕೇವಲ ಉಪಸ್ಥಿತಿ"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 80,
+      "id": "b3-q80",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "A significant environmental issue associated with using incompletely treated sewage for agriculture is",
+      "optionText": [
+        "lack of nutrients",
+        "accumulation of heavy metals in soils",
+        "reduction of water availability in urban areas",
+        "pumping of treated sewage"
+      ],
+      "kannada": {
+        "stem": "ಕೃಷಿಗಾಗಿ ಅಪೂರ್ಣ ಸಂಸ್ಕರಿಸಿದ ಒಳಚರಂಡಿಯನ್ನು ಬಳಸುವುದರೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದ ಮಹತ್ವದ ಪರಿಸರ ಸಮಸ್ಯೆ",
+        "optionText": [
+          "ಪೋಷಕಾಂಶಗಳ ಕೊರತೆ",
+          "ಮಣ್ಣಿನಲ್ಲಿ ಭಾರೀ ಲೋಹಗಳ ಶೇಖರಣೆ",
+          "ನಗರ ಪ್ರದೇಶದಲ್ಲಿ ನೀರಿನ ಲಭ್ಯತೆಯ ಕಡಿತ",
+          "ಸಂಸ್ಕರಿಸಿದ ಒಳಚರಂಡಿಯನ್ನು ಪಂಪ್ ಮಾಡುವುದು"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 81,
+      "id": "b3-q81",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "When molten magma reaches the Earth’s surface releasing lava, gases and ash, it is called",
+      "optionText": [
+        "a volcano",
+        "El-nino southern oscillation",
+        "land slide",
+        "an earthquake"
+      ],
+      "kannada": {
+        "stem": "ಕರಗಿದ ಶಿಲಾಪಾಕವು ಭೂಮಿಯ ಮೇಲ್ಮೈಯನ್ನು ತಲುಪಿದಾಗ ಲಾವಾ, ಅನಿಲಗಳು ಮತ್ತು ಬೂದಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",
+        "optionText": [
+          "ಜ್ವಾಲಾಮುಖಿ",
+          "ಎಲ್-ನಿನೋ ದಕ್ಷಿಣ ಆಸಿಲೇಷನ್",
+          "ಭೂ ಸ್ಖಲನ",
+          "ಭೂಕಂಪನ"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 82,
+      "id": "b3-q82",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The single flow model, the ‘Y’ shaped model and the universal model are utilized to depict ______ in an ecosystem.",
+      "optionText": [
+        "transfer of biomass",
+        "exchange of matter",
+        "cycling of energy",
+        "energy transfer through successive trophic levels"
+      ],
+      "kannada": {
+        "stem": "ಏಕ ಹರಿವಿನ ಮಾದರಿ, ‘Y’ ಆಕಾರದ ಮಾದರಿ ಮತ್ತು ಸಾರ್ವತ್ರಿಕ ಮಾದರಿಗಳನ್ನು ಪರಿಸರ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ______ ಚಿತ್ರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+        "optionText": [
+          "ಜೀವರಾಶಿಯ ವರ್ಗಾವಣೆ",
+          "ವಸ್ತುವಿನ ವಿನಿಮಯ",
+          "ಶಕ್ತಿಯ ಸೈಕ್ಲಿಂಗ್",
+          "ಸತತ ಟ್ರೋಫಿಕ್ ಮಟ್ಟಗಳ ಮೂಲಕ ಶಕ್ತಿಯ ವರ್ಗಾವಣೆ"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 83,
+      "id": "b3-q83",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The unit of measurement of ambient noise is",
+      "optionText": [
+        "Lumen",
+        "Decibel",
+        "Millibar",
+        "REM"
+      ],
+      "kannada": {
+        "stem": "ಸುತ್ತುವರಿದ ಶಬ್ದದ ಮಾಪನದ ಘಟಕವಾಗಿದೆ",
+        "optionText": [
+          "ಲ್ಯೂಮೆನ್",
+          "ಡೆಸಿಬೆಲ್",
+          "ಮಿಲಿಬಾರ್",
+          "ಆರ್‌ಇಎಮ್"
+        ]
+      },
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 84,
+      "id": "b3-q84",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The total number of Sustainable Development Goals are",
+      "optionText": [
+        "21",
+        "17",
+        "178",
+        "169"
+      ],
+      "kannada": {
+        "stem": "ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ ಗುರಿಗಳ ಒಟ್ಟು ಸಂಖ್ಯೆ",
+        "optionText": [
+          "21",
+          "17",
+          "178",
+          "169"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 85,
+      "id": "b3-q85",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Pampa in his ‘Pampa Bharata’ compares his master Arikesari-II to which of the following Mahabharata character ?",
+      "optionText": [
+        "Bhima",
+        "Arjuna",
+        "Sahadeva",
+        "Dharmaraja"
+      ],
+      "kannada": {
+        "stem": "ಪಂಪ ತನ್ನ ‘ಪಂಪ ಭಾರತ’ದಲ್ಲಿ ತನ್ನ ಗುರು ಅರಿಕೇಸರಿ-II ರನ್ನು ಮಹಾಭಾರತದ ಯಾವ ಪಾತ್ರಕ್ಕೆ ಹೋಲಿಸುತ್ತಾನೆ ?",
+        "optionText": [
+          "ಭೀಮ",
+          "ಅರ್ಜುನ",
+          "ಸಹದೇವ",
+          "ಧರ್ಮರಾಜ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 86,
+      "id": "b3-q86",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "During whose reign Farnao Nunij, a Portuguese traveller visited Vijayanagara ?",
+      "optionText": [
+        "Devaraya-I",
+        "Saluva Narasimha",
+        "Ramaraya",
+        "Achyuta Devaraya"
+      ],
+      "kannada": {
+        "stem": "ಯಾರ ಆಳ್ವಿಕೆಯಲ್ಲಿ, ಫರ್ನೋ ನೂನಿಜ್ ಒಬ್ಬ ಪೋರ್ಚುಗೀಸ್ ಪ್ರವಾಸಿ ವಿಜಯನಗರಕ್ಕೆ ಭೇಟಿ ನೀಡಿದ್ದರು ?",
+        "optionText": [
+          "ದೇವರಾಯ-I",
+          "ಸಾಳುವ ನರಸಿಂಹ",
+          "ರಾಮರಾಯ",
+          "ಅಚ್ಯುತ ದೇವರಾಯ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 87,
+      "id": "b3-q87",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following places is NOT associated with the second Anglo-Mysore War ?",
+      "optionText": [
+        "Pollilore",
+        "Snolingur",
+        "Wandiwash",
+        "Porto Novo"
+      ],
+      "kannada": {
+        "stem": "ಈ ಕೆಳಗಿನ ಯಾವ ಸ್ಥಳಗಳು ಎರಡನೇ ಆಂಗ್ಲೋ ಮೈಸೂರು ಯುದ್ಧದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ ?",
+        "optionText": [
+          "ಪೊಲ್ಲಿಲೋರ್",
+          "ಸ್ನೋಲಿಂಗೂರ್",
+          "ವ್ಯಾಂಡಿವಾಶ್",
+          "ಪೋರ್ಟೋ ನೊವೋ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 88,
+      "id": "b3-q88",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If 23rd February of 2008 was Saturday, what will be the day on 3rd November of the same year ?",
+      "optionText": [
+        "Tuesday",
+        "Wednesday",
+        "Monday",
+        "Sunday"
+      ],
+      "kannada": {
+        "stem": "ಒಂದು ವೇಳೆ 23 ನೇ ಫೆಬ್ರುವರಿ, 2008 ರಂದು ಶನಿವಾರವಾಗಿದ್ದರೆ, ಅದೇ ವರ್ಷದ 3 ನೇ ನವೆಂಬರ್ ಯಾವ ದಿನವಾಗಿರುತ್ತದೆ ?",
+        "optionText": [
+          "ಮಂಗಳವಾರ",
+          "ಬುಧವಾರ",
+          "ಸೋಮವಾರ",
+          "ಭಾನುವಾರ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 89,
+      "id": "b3-q89",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Archaeopteryx is related to",
+      "optionText": [
+        "Mammals",
+        "Pisces",
+        "Reptiles",
+        "Aves and reptiles"
+      ],
+      "kannada": {
+        "stem": "ಆರ್ಕಿಯೋಪಟೆರಿಕ್ಸ್ (Archaeopteryx) ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ?",
+        "optionText": [
+          "ಸಸ್ತನಿಗಳು",
+          "ಪೈಸಸ್ (Pisces)",
+          "ರೆಪ್ಟೈಲ್ಸ್ (ಸರೀಸೃಪಗಳು)",
+          "ಏವ್ಸ್ ಮತ್ತು ರೆಪ್ಟೈಲ್ಸ್"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 90,
+      "id": "b3-q90",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The book ‘Yashodara Charithe’ was written by",
+      "optionText": [
+        "Keshiraja",
+        "Raghavanka",
+        "Janna",
+        "Ranna"
+      ],
+      "kannada": {
+        "stem": "‘ಯಶೋಧರ ಚರಿತೆ’ ಎಂಬ ಪುಸ್ತಕವನ್ನು ಬರೆದವರು",
+        "optionText": [
+          "ಕೇಶಿರಾಜ",
+          "ರಾಘವಾಂಕ",
+          "ಜನ್ನ",
+          "ರನ್ನ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 91,
+      "id": "b3-q91",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "A food chain indicates",
+      "optionText": [
+        "a linear energy transfer process associated with biomass transfer",
+        "the biomass transfer from a consumer to the producer",
+        "only a production of energy",
+        "a circular arrangement of energy transfer"
+      ],
+      "kannada": {
+        "stem": "ಆಹಾರ ಸರಪಳಿಯು ಸೂಚಿಸುತ್ತದೆ",
+        "optionText": [
+          "ಬಯೋಮಾಸ್ ವರ್ಗಾವಣೆಯೊಂದಿಗೆ ಸಂಯೋಜಿತವಾಗಿರುವ ರೇಖಾತ್ಮಕ ಶಕ್ತಿ ವರ್ಗಾವಣೆ ಪ್ರಕ್ರಿಯೆ",
+          "ಬಯೋಮಾಸ್ ಗ್ರಾಹಕರಿಂದ ಉತ್ಪಾದಕರಿಗೆ ವರ್ಗಾವಣೆ",
+          "ಶಕ್ತಿಯ ಉತ್ಪಾದನೆ ಮಾತ್ರ",
+          "ಶಕ್ತಿ ವರ್ಗಾವಣೆಯ ವೃತ್ತಾಕಾರದ ವ್ಯವಸ್ಥೆ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 92,
+      "id": "b3-q92",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The totality of genes, species and ecosystems of a region is collectively called",
+      "optionText": [
+        "a green space",
+        "biodiversity",
+        "biosphere",
+        "a habitat"
+      ],
+      "kannada": {
+        "stem": "ಒಂದು ಪ್ರದೇಶದ ವಂಶವಾಹಿಗಳು, ಜಾತಿಗಳು ಮತ್ತು ಪರಿಸರ ವ್ಯವಸ್ಥೆಗಳ ಸಂಪೂರ್ಣತೆಯನ್ನು ಒಟ್ಟಾರೆಯಾಗಿ ಕರೆಯಲಾಗುತ್ತದೆ ?",
+        "optionText": [
+          "ಒಂದು ಹಸಿರು ಸ್ಥಳ",
+          "ಜೈವಿಕ ವೈವಿಧ್ಯತೆ",
+          "ಬಯೋಸ್ಫಿಯರ್",
+          "ಒಂದು ಆವಾಸ ಸ್ಥಾನ"
+        ]
+      },
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 93,
+      "id": "b3-q93",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Who was called as Yalahanka Nadaprabhu ?",
+      "optionText": [
+        "Kempananje Gowda",
+        "Ranabhyregowda",
+        "Kempe Gowda II",
+        "Kempe Gowda I"
+      ],
+      "kannada": {
+        "stem": "“ಯಲಹಂಕ ನಾಡಪ್ರಭು” ಎಂದು ಯಾರನ್ನು ಕರೆಯುತ್ತಾರೆ ?",
+        "optionText": [
+          "ಕೆಂಪನಂಜೇ ಗೌಡ",
+          "ರಣಭೈರೇಗೌಡ",
+          "ಕೆಂಪೇ ಗೌಡ II",
+          "ಕೆಂಪೇ ಗೌಡ I"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 94,
+      "id": "b3-q94",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "‘Charaka Sangha’ was founded at Bangalore by",
+      "optionText": [
+        "Gangadhara Rao Deshpande",
+        "R.R. Diwakar",
+        "Karnad Sadashiva Rao",
+        "N.S. Hardikar"
+      ],
+      "kannada": {
+        "stem": "‘ಚರಕ ಸಂಘ’ ವು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಯಾರಿಂದ ಸ್ಥಾಪಿಸಲಾಯಿತು ?",
+        "optionText": [
+          "ಗಂಗಾಧರ ರಾವ್ ದೇಶಪಾಂಡೆ",
+          "ಆರ್.ಆರ್. ದಿವಾಕರ್",
+          "ಕಾರ್ನಾಡ್ ಸದಾಶಿವ ರಾವ್",
+          "ಎನ್.ಎಸ್. ಹರ್ಡೀಕರ್"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 95,
+      "id": "b3-q95",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Who has been selected as the 14th President of the World Bank for a five year term beginning from June 2, 2023 ?",
+      "optionText": [
+        "Kaushik Basu",
+        "Ajay Banga",
+        "Indermit Gill",
+        "Gita Gopinath"
+      ],
+      "kannada": {
+        "stem": "ಜೂನ್ 2, 2023 ರಿಂದ ಮುಂದಿನ ಐದು ವರ್ಷಗಳವರೆಗೆ ಯಾರನ್ನು ವಿಶ್ವ ಬ್ಯಾಂಕಿನ 14 ನೇ ಅಧ್ಯಕ್ಷರನ್ನಾಗಿ ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ ?",
+        "optionText": [
+          "ಕೌಶಿಕ್ ಬಸು",
+          "ಅಜಯ್ ಬಂಗಾ",
+          "ಇಂದರ್‌ಮಿತ್ ಗಿಲ್",
+          "ಗೀತಾ ಗೋಪಿನಾಥ್"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 96,
+      "id": "b3-q96",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Consider the list of governors of various states of India given below and mention which of the following is wrongly matched.",
+      "optionText": [
+        "Shiv Pratap Shukla – Himachal Pradesh",
+        "Lakshman Prasad Acharya – Meghalaya",
+        "C.P. Radhakrishnan – Jharkhand",
+        "Justice S. Abdul Nazeer – Andhra Pradesh"
+      ],
+      "kannada": {
+        "stem": "ಈ ಕೆಳಗೆ ನೀಡಲಾದ ಭಾರತದ ವಿವಿಧ ರಾಜ್ಯಗಳ ರಾಜ್ಯಪಾಲರುಗಳ ಪಟ್ಟಿಯನ್ನು ಪರಿಗಣಿಸಿರಿ ಮತ್ತು ಯಾವುದು ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ ಎಂದು ತಿಳಿಸಿರಿ.",
+        "optionText": [
+          "ಶಿವ್ ಪ್ರತಾಪ್ ಶುಕ್ಲಾ – ಹಿಮಾಚಲ ಪ್ರದೇಶ",
+          "ಲಕ್ಷ್ಮಣ ಪ್ರಸಾದ್ ಆಚಾರ್ಯ – ಮೇಘಾಲಯ",
+          "ಸಿ.ಪಿ. ರಾಧಾಕೃಷ್ಣನ್ – ಜಾರ್ಖಂಡ್",
+          "ಜಸ್ಟಿಸ್ ಎಸ್. ಅಬ್ದುಲ್ ನಜೀರ್ – ಆಂಧ್ರ ಪ್ರದೇಶ"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 97,
+      "id": "b3-q97",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which country bagged the first place in the Global Innovation Index 2023 ?",
+      "optionText": [
+        "USA",
+        "France",
+        "China",
+        "UK"
+      ],
+      "kannada": {
+        "stem": "2023 ನೇ ಸಾಲಿನ ಜಾಗತಿಕ ನಾವೀನ್ಯತಾ ಸೂಚ್ಯಂಕದಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ರಾಷ್ಟ್ರವು ಪ್ರಥಮ ಸ್ಥಾನ ಗಳಿಸಿದೆ ?",
+        "optionText": [
+          "ಯುಎಸ್‌ಎ",
+          "ಫ್ರಾನ್ಸ್",
+          "ಚೀನಾ",
+          "ಯುಕೆ"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 98,
+      "id": "b3-q98",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following State/Union Territory has been declared as India’s first “Swachh Sujal Pradesh” ?",
+      "optionText": [
+        "Chandigarh",
+        "Haryana",
+        "Sikkim",
+        "Andaman and Nicobar Islands"
+      ],
+      "kannada": {
+        "stem": "ಭಾರತದ ಯಾವ ರಾಜ್ಯ/ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶವನ್ನು ಭಾರತದ ಪ್ರಥಮ “ಸ್ವಚ್ಛ ಸುಜಲ ಪ್ರದೇಶ” ಎಂದು ಘೋಷಿಸಲಾಯಿತು ?",
+        "optionText": [
+          "ಚಂಡೀಗಢ",
+          "ಹರಿಯಾಣ",
+          "ಸಿಕ್ಕಿಂ",
+          "ಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳು"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 99,
+      "id": "b3-q99",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Bahamani Empire was established in the year",
+      "optionText": [
+        "1399",
+        "1347",
+        "1437",
+        "1336"
+      ],
+      "kannada": {
+        "stem": "ಬಹಮನಿ ಸಾಮ್ರಾಜ್ಯವನ್ನು ______ ವರ್ಷದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಯಿತು.",
+        "optionText": [
+          "1399",
+          "1347",
+          "1437",
+          "1336"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 100,
+      "id": "b3-q100",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The book Gajashastra was written by",
+      "optionText": [
+        "Chavundaraya",
+        "Sripurusha",
+        "Madhava I",
+        "Rachawalla IV"
+      ],
+      "kannada": {
+        "stem": "“ಗಜಶಾಸ್ತ್ರ” ಪುಸ್ತಕವನ್ನು ಬರೆದವರು",
+        "optionText": [
+          "ಚಾವುಂಡರಾಯ",
+          "ಶ್ರೀಪುರುಷ",
+          "ಮಾಧವ I",
+          "ರಾಚಾಮಲ್ಲ IV"
+        ]
+      },
+      "sourcePages": [
+        30,
+        31
       ]
     }
   ]
