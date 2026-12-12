@@ -62,3 +62,15 @@ test('2021 SDA English Version D includes 100 questions, two passages and exact 
  assert.ok(pages.some(page=>page.content.includes('<u>extravagant</u>')));
  assert.ok(pages.some(page=>page.content.includes('currently unscored')));
 });
+test('2019 FDA Courts GK booklet A preserves 100 questions and both printed languages',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-courts-2019-06-09-gk-a');
+ assert.ok(p);assert.equal(p.duration,90);assert.equal(p.date,'9 June 2019');assert.equal(p.answerKey,null);
+ assert.equal(p.questions.length,100);assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&q.optionText.length===4));
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('|')).map(q=>q.n),[21,78]);
+ assert.match(p.questions[41].stem,/10% was the increase.*10% ಇಳಿಕೆಯಾಯಿತು/s);
+ assert.deepEqual(p.questions[99].sourcePages,[32,31]);
+ const pages=makePaperPages(p,'/test/',[]);
+ assert.ok(pages.some(page=>page.content.includes('Psychrometer')&&page.content.includes('paper-data-table')));
+ assert.ok(pages.some(page=>page.content.includes('currently unscored')));
+});
