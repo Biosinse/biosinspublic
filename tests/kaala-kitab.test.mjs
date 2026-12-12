@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {Script} from 'node:vm';
 const script=await readFile('apps/kaala-kitab/practice.js','utf8');
 const route='/exams/english-practice/';
+const mbook='/exams/general/study/english/mbook/';
 test('Kaala Kitab is published with the full source bank and executable scripts',async()=>{
   const source=await readFile('apps/kaala-kitab/index.html','utf8');
   const html=await readFile('dist'+route+'index.html','utf8');
@@ -23,7 +24,17 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
   assert.equal(bank.leaves.reduce((n,l)=>n+l.rows.length,0),20389);
   assert.equal(new Set(bank.leaves.map(l=>l.id)).size,40);
   for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(match[1]);
-  for(const page of ['dist/exams/general/study/english/index.html','dist/exams/general/subjects/aptitude-and-languages/index.html','dist/exams/general/practice/mock-tests/index.html'])assert.ok((await readFile(page,'utf8')).includes('href="'+route+'"'));
+  const english=await readFile('dist/exams/general/study/english/index.html','utf8');
+  assert.ok(english.includes('href="'+mbook+'"'));
+  const mbookHtml=await readFile('dist'+mbook+'index.html','utf8');
+  assert.match(mbookHtml,/<title>BioSins \| Mbook<\/title>/);
+  const canonicalMbook=mbookHtml.match(/<link rel="canonical" href="([^"]+)">/)[1];
+  assert.equal(new URL(canonicalMbook).pathname,mbook);
+  const mbookBank=JSON.parse(mbookHtml.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  assert.deepEqual(mbookBank,bank);
+  assert.equal(await readFile('dist'+mbook+'practice.js','utf8'),script);
+  assert.equal(await readFile('dist'+mbook+'practice.css','utf8'),await readFile('dist'+route+'practice.css','utf8'));
+  for(const page of ['dist/exams/general/subjects/aptitude-and-languages/index.html','dist/exams/general/practice/mock-tests/index.html'])assert.ok((await readFile(page,'utf8')).includes('href="'+route+'"'));
   assert.ok((await readFile('dist/sitemap.xml','utf8')).includes(route));
 });
 

@@ -12,7 +12,12 @@ test('general study is independent of exam revision, with Kannada and email requ
  const lang=map.get(generalStudyRoot+'languages/').content;
  assert.match(lang,/href="\/subjects\/general-kannada\/"/);
  assert.match(lang,/mailto:support@biosins\.com\?subject=/);
- for(const p of pages.filter(p=>p.path.startsWith(generalStudyRoot)))assert.doesNotMatch(p.content,/href="[^"]*quick-revision\//);
+ const englishRevision=generalStudyRoot+'english/quick-revision/';
+ assert.ok(map.has(englishRevision));
+ for(const p of pages.filter(p=>p.path.startsWith(generalStudyRoot))){
+  const links=[...p.content.matchAll(/href="([^"]*quick-revision\/[^"]*)"/g)].map(match=>match[1]);
+  assert.ok(links.every(path=>path===englishRevision),p.path);
+ }
 });
 test('verified CSIR syllabus shows every unit, section and subsection; CGL pattern uses notice-specific timings',()=>{
  const root='/exams/csir-net/life-sciences/';
@@ -37,6 +42,7 @@ test('shared resources are grouped under their own subjects and homepage feedbac
  assert.match(feedback,/Suggest a topic/);assert.match(feedback,/Report an error/);assert.match(feedback,/See what we are building/);
  assert.equal((feedback.match(/href="mailto:/g)||[]).length,2);
  assert.doesNotMatch(feedback,/>support@biosins\.com</);
- assert.match(map.get(generalStudyRoot+'english/').content,/href="\/exams\/english-practice\/"/);
+ const english=map.get(generalStudyRoot+'english/').content;
+ assert.ok(english.includes('href="'+generalStudyRoot+'english/mbook/"'));
  assert.match(map.get(generalStudyRoot+'general-awareness/').content,/href="\/subjects\/state-gk\/"/);
 });
