@@ -84,3 +84,14 @@ test('2019 SDA Courts Kannada booklet A has 100 original questions and its readi
  assert.deepEqual(p.questions[99].sourcePages,[25]);
  assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>ಚತುಷ್ಪದಿ</u>')));
 });
+test('2019 SDA Courts English booklet A has 100 questions and both original passages',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-sda-courts-2019-06-16-english-a');
+ assert.ok(p);assert.equal(p.questions.length,100);assert.equal(p.duration,90);assert.equal(p.answerKey,null);
+ assert.equal(p.date,'16 June 2019');assert.equal(p.parts[0].negative,0);
+ assert.deepEqual(p.questions.filter(q=>q.stemUnderline).map(q=>q.n),[1,2,3,4,5,6,7,42,43,44,45,46,47,48,49,50,51,52,53,54,55]);
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('\n\nPassage 1\n\n')).map(q=>q.n),[93,94,95,96,97]);
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('\n\nPassage 2\n\n')).map(q=>q.n),[98,99,100]);
+ assert.deepEqual(p.questions[99].sourcePages,[44]);
+ assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>piece of his mind</u>')));
+});
