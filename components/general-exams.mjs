@@ -1,3 +1,5 @@
+import {karnatakaPapers} from '../data/karnataka-past-papers.mjs';
+import {paperYearPanel,makePaperPages} from './past-paper.mjs';
 import {studyIndex} from './study-index.mjs';
 import {contactEmail} from './contact.mjs';
 import {sscArtwork} from '../data/ssc-card-artwork.mjs';
@@ -421,7 +423,21 @@ export function makeGeneralExamPages(){
  }
  const alphabet=kn+'alphabet/';
  const fdaCrumbs=[...base,['State government exams',stateRoot],['Karnataka',ka],['FDA & SDA',fda]];
- pages.push(page(fda,'Karnataka FDA & SDA','First and Second Division Assistant study pathway.',[...fdaCrumbs.slice(0,-1),['FDA & SDA']],notice('Preparation outline only. Exam pattern, eligibility and dates must be verified against the applicable official recruitment notice before publication.')+section('Study by paper',grid([card('Paper I','General Knowledge; outline in preparation.',null),card('Paper II','General Kannada, English and Computer Knowledge.',p2,'book','Outline available'),card('Compulsory Kannada','Qualifying language pathway in preparation.',null)]))));
+
+
+ const paperRoot=fda+'previous-year-papers/';
+ const paperCrumbs=[...fdaCrumbs,['Previous Year Papers',paperRoot]];
+ const years=[...new Set(karnatakaPapers.map(p=>p.year))];
+ const nativePaperDirectory=years.length?years.map(year=>section(String(year),grid(karnatakaPapers.filter(p=>p.year===year).map(p=>card(p.exam+' · '+p.date+' · '+p.subject,p.shift+' · '+p.questions.length+' questions · '+p.duration+' minutes',paperRoot+p.id+'/','book',''))))).join(''):'<p>No interactive previous-year papers are available yet.</p>';
+ pages.push(page(paperRoot,'FDA & SDA Previous Year Papers','Attempt original examination papers as timed tests or read them at your own pace.',[...fdaCrumbs,['Previous Year Papers']],nativePaperDirectory));
+ for(const p of karnatakaPapers){
+  const paperPath=paperRoot+p.id+'/';
+  const title=p.exam+' · '+p.date+' · '+p.subject;
+  const crumbs=[...paperCrumbs,[title,paperPath]];
+  const overview=page(paperPath,title,p.shift,[...paperCrumbs,[title]],paperYearPanel(p,paperPath));
+  pages.push({...overview,styles:[...overview.styles,'/css/past-paper.css']},...makePaperPages(p,paperPath,crumbs));
+ }
+ pages.push(page(fda,'Karnataka FDA & SDA','First and Second Division Assistant study pathway.',[...fdaCrumbs.slice(0,-1),['FDA & SDA']],notice('Preparation outline only. Exam pattern, eligibility and dates must be verified against the applicable official recruitment notice before publication.')+section('Study by paper',grid([card('Paper I','General Knowledge; outline in preparation.',null),card('Paper II','General Kannada, English and Computer Knowledge.',p2,'book','Outline available'),card('Compulsory Kannada','Qualifying language pathway in preparation.',null),card('Previous Year Papers','KEA and KPSC original-paper timed tests.',fda+'previous-year-papers/','book','')]))));
  pages.push(page(p2,'Paper II','Explore the proposed language and computer knowledge study subjects.',[...fdaCrumbs,['Paper II']],grid([card('General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · Shared subject library','/subjects/general-kannada/','book','Available'),card('General English','Grammar, vocabulary and comprehension.',null),card('Computer Knowledge','Computer fundamentals and applications.',null)])));
   pages.push(page(kn,'General Kannada','ಸಾಮಾನ್ಯ ಕನ್ನಡ · A chapter-wise grammar and language study plan.',[...fdaCrumbs,['Paper II',p2],['General Kannada']],'<p><a class="text-link" href="/subjects/general-kannada/">Open shared General Kannada library '+icon('arrow')+'</a></p>'+notice(`Chapters 1–${1+grammarChapters.length} are available.${1+grammarChapters.length<kannadaChapters.length?' Remaining lessons are in preparation.':''}`)+studyIndex(kannadaChapters.map(c=>card(String(c.number).padStart(2,'0')+' · '+c.title,c.kn,c.status==='available'?kn+c.slug+'/':null,'book',c.status==='available'?'Study · Available':'Planned')))));
  const lesson=page(alphabet,'Kannada Alphabet — ವರ್ಣಮಾಲೆ','Detailed General Kannada study, interactive letters, articulation and original practice.',[...fdaCrumbs,['Paper II',p2],['General Kannada',kn],['Kannada Alphabet']],kannadaAlphabetBody(kn,kannadaChapters[1]));

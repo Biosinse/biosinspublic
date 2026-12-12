@@ -1,0 +1,2232 @@
+{
+  "id": "kpsc-sda-2023-10-29-gk-b3",
+  "exam": "KEA",
+  "subject": "SDA / Junior Assistant · General Knowledge (Paper I)",
+  "year": 2023,
+  "session": "October 2023",
+  "date": "29 October 2023",
+  "shift": "Booklet B3 · 202308GK3",
+  "duration": 120,
+  "maxMarks": 100,
+  "source": "User-supplied question booklet scan (Adda247 archive, filename labeled KPSC). Transcribed in English and Kannada; dice figure faithfully redrawn. No answer key imported.",
+  "sourcePermission": "User supplied the file and explicitly requested digitisation for BioSins; separate publication license not independently established.",
+  "keySource": "https://cetonline.karnataka.gov.in/kea/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General Knowledge",
+      "count": 100,
+      "limit": 100,
+      "positive": 1,
+      "negative": 0.25
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "b3-q1",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "On June 1, 2023 RBI will launch which of the following campaign to settle unclaimed bank deposits across India ?\n\nಜೂನ್ 1, 2023 ರಿಂದ ಆರ್‌ಬಿಐ ಯು ಭಾರತದಾದ್ಯಂತ ಕ್ಲೈಮ್ ಮಾಡದ ಬ್ಯಾಂಕ್ ಠೇವಣಿಗಳನ್ನು ಇತ್ಯರ್ಥ ಮಾಡಲು ಈ ಕೆಳಗಿನ ಯಾವ ಅಭಿಯಾನವನ್ನು ಪ್ರಾರಂಭಿಸಿದೆ ?",
+      "optionText": [
+        "How can we help you ?\nನಾವು ಹೇಗೆ ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಲ್ಲೆವು ?",
+        "100 Days 100 Pays\n100 ದಿನಗಳು 100 ಪಾವತಿಗಳು",
+        "None of these\nಇವ್ಯಾವುದೂ ಅಲ್ಲ",
+        "Branch Adalat\nಬ್ರಾಂಚ್ ಅದಾಲತ್"
+      ],
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": 2,
+      "id": "b3-q2",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Justice Dhananjaya Y. Chandrachud is the 50th Chief Justice of India. Who was the 49th Chief Justice of India ?\n\nಜಸ್ಟಿಸ್ ಧನಂಜಯ ವಾಯ್. ಚಂದ್ರಚೂಡರು ಭಾರತದ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ 50ನೇ ಮುಖ್ಯ ನ್ಯಾಯಾಧೀಶರಾಗಿದ್ದಾರೆ. ಭಾರತದ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ 49 ನೇ ಮುಖ್ಯ ನ್ಯಾಯಾಧೀಶರು ಯಾರಾಗಿದ್ದರು ?",
+      "optionText": [
+        "N.V. Ramana\nಎನ್. ವಿ. ರಮಣ",
+        "Ranjan Gogoi\nರಂಜನ್ ಗೊಗೋಯ್",
+        "Sharad Arvind Bobde\nಶರದ್ ಅರವಿಂದ್ ಬೊಬ್ಡೆ",
+        "U.U. Lalith\nಯು.ಯು. ಲಲಿತ್"
+      ],
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": 3,
+      "id": "b3-q3",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The Union Health and Family Welfare Ministry was awarded with which of the following award/prize in 2023 in recognization of government’s strategy in managing COVID-19 pandemic ?\n\nಕೋವಿಡ್-19 ಸಾಂಕ್ರಾಮಿಕವನ್ನು ನಿರ್ವಹಿಸಲು ಸರ್ಕಾರವು ಅನುಸರಿಸಿದ ತಂತ್ರವನ್ನು ಗುರುತಿಸಿ, ಕೇಂದ್ರ ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯಕ್ಕೆ 2023 ರಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಪ್ರಶಸ್ತಿ/ಬಹುಮಾನವನ್ನು ನೀಡಲಾಗಿದೆ ?",
+      "optionText": [
+        "TOPRA Award\nಟೋಪ್ರಾ ಅವಾರ್ಡ್",
+        "World ADC Award\nವರ್ಲ್ಡ್ ಎಡಿಸಿ ಅವಾರ್ಡ್",
+        "Porter Prize\nಪೋರ್ಟರ್ ಪ್ರೈಜ್",
+        "TITAN Health Award\nಟೈಟಾನ್ ಹೆಲ್ತ್ ಅವಾರ್ಡ್"
+      ],
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": 4,
+      "id": "b3-q4",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following Kannada book written by Mudnakadu Chinnaswamy was awarded with Kendra Sahitya Academy Award 2022 ?\n\nಮೂಡ್ನಾಕಡು ಚಿನ್ನಸ್ವಾಮಿಯವರ ಈ ಕೆಳಗಿನ ಯಾವ ಕನ್ನಡ ಕೃತಿಗೆ 2022 ನೇ ಸಾಲಿನ ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ದೊರೆತಿದೆ ?",
+      "optionText": [
+        "Bahutvada Bharata Mattu Bouddha Tattvikate\nಬಹುತ್ವದ ಭಾರತ ಮತ್ತು ಬೌದ್ಧ ತಾತ್ವಿಕತೆ",
+        "Chappali Mattu Naanu\nಚಪ್ಪಲಿ ಮತ್ತು ನಾನು",
+        "Mohada Deepa\nಮೋಹದ ದೀಪ",
+        "Matte Male Baruva Munna\nಮತ್ತೆ ಮಳೆ ಬರುವ ಮುನ್ನ"
+      ],
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": 5,
+      "id": "b3-q5",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following lakes in Ladakh was recently announced as its first “Biodiversity Heritage site” ?\n\nಲಡಾಖ್‌ನ ಈ ಕೆಳಗಿನ ಯಾವ ಸರೋವರವನ್ನು ಇತ್ತೀಚೆಗೆ “ಪ್ರಥಮ ಜೀವವೈವಿಧ್ಯತೆಯ ಪರಂಪರೆಯ ತಾಣ” ವಾಗಿ ಘೋಷಿಸಲಾಯಿತು ?",
+      "optionText": [
+        "Yarab Tso\nಯಾರಬ್ ತ್ಸೋ",
+        "Tso Kar\nತ್ಸೋ ಕಾರ್",
+        "Yaya Tso\nಯಾಯಾ ತ್ಸೋ",
+        "Pangong\nಪಾಂಗೊಂಗ್"
+      ],
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": 6,
+      "id": "b3-q6",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In May 2023, which country launched a “gold backed digital currency” to stabilize and strengthen its currency ?\n\nಮೇ, 2023 ರಲ್ಲಿ ಯಾವ ರಾಷ್ಟ್ರವು ತನ್ನ ನಾಣ್ಯ (ಕರೆನ್ಸಿ)ದಲ್ಲಿ ಸ್ಥಿರತೆ ತರಲು ಮತ್ತು ಅದನ್ನು ಬಲಗೊಳಿಸಲು “ಚಿನ್ನ ಬೆಂಬಲಿತ ಡಿಜಿಟಲ್ ಕರೆನ್ಸಿ”ಯನ್ನು ಜಾರಿಗೆ ತಂದಿತು ?",
+      "optionText": [
+        "Zimbabwe\nಜಿಂಬಾಬ್ವೆ",
+        "USA\nಯುಎಸ್‌ಎ",
+        "Sweden\nಸ್ವೀಡನ್",
+        "Russia\nರಷ್ಯಾ"
+      ],
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": 7,
+      "id": "b3-q7",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The Constituent Assembly appointed a Drafting Committee on\n\nಸಂವಿಧಾನದ ಸಭೆಯು ಕರಡು ಸಮಿತಿಯನ್ನು ಈ ದಿನದಂದು ನೇಮಿಸಿತು ?",
+      "optionText": [
+        "26 November, 1946\n26 ನೇ ನವೆಂಬರ್, 1946",
+        "29 August, 1947\n29 ನೇ ಆಗಸ್ಟ್, 1947",
+        "26 November, 1949\n26 ನೇ ನವೆಂಬರ್, 1949",
+        "9 December, 1946\n9 ನೇ ಡಿಸೆಂಬರ್, 1946"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 8,
+      "id": "b3-q8",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Aedes aegypti is a vector for\n\nಏಡೀಸ್ ಈಜಿಪ್ಟಿ ಯು ಯಾವುದರ ವಾಹಕ (ವೆಕ್ಟರ್) ?",
+      "optionText": [
+        "Yellow fever\nಹಳದಿ ಜ್ವರ",
+        "Both Dengue and Yellow fever\nಡೆಂಗ್ಯೂ ಮತ್ತು ಹಳದಿ ಜ್ವರ ಎರಡೂ",
+        "Japanese encephalitis\nಜಪಾನೀಸ್ ಎನ್ಸೆಫಲಿಟೀಸ್",
+        "Dengue fever\nಡೆಂಗ್ಯೂ ಜ್ವರ"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 9,
+      "id": "b3-q9",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The INA Trials took place in the\n\nINA ವಿಚಾರಣೆಗಳು ಎಲ್ಲಿ ನಡೆದವು ?",
+      "optionText": [
+        "Supreme Court, Delhi\nಸುಪ್ರೀಂ ಕೋರ್ಟ್, ದೆಹಲಿ",
+        "High Court, Delhi\nಹೈ ಕೋರ್ಟ್, ದೆಹಲಿ",
+        "Royal Court, London\nರಾಯಲ್ ಕೋರ್ಟ್, ಲಂಡನ್",
+        "Red Fort, Delhi\nಕೆಂಪು ಕೋಟೆ, ದೆಹಲಿ"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 10,
+      "id": "b3-q10",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The Cabinet Mission to India was headed by\n\nಭಾರತಕ್ಕೆ ಕ್ಯಾಬಿನೆಟ್ ಮಿಷನ್ ನೇತೃತ್ವವನ್ನು ಯಾರು ವಹಿಸಿದ್ದರು ?",
+      "optionText": [
+        "A.V. Alexander\nಎ.ವಿ. ಅಲೆಕ್ಸಾಂಡರ್",
+        "Stafford Cripps\nಸ್ಟಾಫೋರ್ಡ್ ಕ್ರಿಪ್ಸ್",
+        "Mountbatten\nಮೌಂಟ್‌ಬ್ಯಾಟನ್",
+        "Lord Pethick Lawrence\nಲಾರ್ಡ್ ಪೆಥಿಕ್ ಲಾರೆನ್ಸ್"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 11,
+      "id": "b3-q11",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Under Article 371-J, the Governor have special provisions with respect to the state of\n\nವಿಧಿ 371-J ಅಡಿಯಲ್ಲಿ, ರಾಜ್ಯಪಾಲರು ಯಾವ ರಾಜ್ಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ವಿಶೇಷ ನಿಬಂಧನೆಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ ?",
+      "optionText": [
+        "Andhra Pradesh\nಆಂಧ್ರ ಪ್ರದೇಶ",
+        "Karnataka\nಕರ್ನಾಟಕ",
+        "Assam\nಅಸ್ಸಾಂ",
+        "Maharashtra\nಮಹಾರಾಷ್ಟ್ರ"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 12,
+      "id": "b3-q12",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Untouchability is abolished and its practice is punishable under\n\nಯಾವ ವಿಧೇಯಕದ ಪ್ರಕಾರ, ಅಸ್ಪೃಶ್ಯತೆ ನಿಷೇಧಿಸಿದೆ ಮತ್ತು ಅದರ ಆಚರಣೆಯು ಶಿಕ್ಷಾರ್ಹವಾಗಿದೆ ?",
+      "optionText": [
+        "Article 15\nವಿಧೇಯಕ 15",
+        "Article 17\nವಿಧೇಯಕ 17",
+        "Article 18\nವಿಧೇಯಕ 18",
+        "Article 14\nವಿಧೇಯಕ 14"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 13,
+      "id": "b3-q13",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Choose the right one in system introduced by the Government of India Act, 1935.\n\nಭಾರತ ಸರ್ಕಾರದ ಕಾಯಿದೆ, 1935 ಪರಿಚಯಿಸಿದ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಸರಿಯಾದುದನ್ನು ಆರಿಸಿ.",
+      "optionText": [
+        "Dyarchy at the provinces\nಪ್ರಾಂತ್ಯದಲ್ಲಿ ರಾಜಪ್ರಭುತ್ವ",
+        "Centerol control over the provinces\nಪ್ರಾಂತ್ಯಗಳ ಮೇಲೆ ಕೇಂದ್ರ ನಿಯಂತ್ರಣ",
+        "Provinces control over the centerol\nಕೇಂದ್ರದ ಮೇಲೆ ಪ್ರಾಂತ್ಯಗಳ ನಿಯಂತ್ರಣ",
+        "Dyarchy at the centre\nಕೇಂದ್ರದಲ್ಲಿ ರಾಜಪ್ರಭುತ್ವ"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 14,
+      "id": "b3-q14",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The plan of 3rd June 1947 is\n\nಜೂನ್ 3, 1947 ರ ಯೋಜನೆಯು",
+      "optionText": [
+        "Set-up two Independent Dominions\nಎರಡು ಸ್ವತಂತ್ರ ಪ್ರಭುತ್ವವನ್ನು ಸ್ಥಾಪಿಸುವುದು",
+        "Set-up of more Indian Provinces\nಹೆಚ್ಚು ಭಾರತೀಯ ಪ್ರಾಂತ್ಯಗಳನ್ನು ಸ್ಥಾಪಿಸುವುದು",
+        "Set-up of Constituent Assembly\nಸಂವಿಧಾನ ಸಭೆಯನ್ನು ಸ್ಥಾಪಿಸುವುದು",
+        "Transfer of power to Indians\nಭಾರತೀಯರಿಗೆ ಅಧಿಕಾರದ ವರ್ಗಾವಣೆ"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 15,
+      "id": "b3-q15",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The Ex-officio Chairman of Rajya Sabha\n\nರಾಜ್ಯಸಭೆಯ ಪದನಿಮಿತ್ತ ಅಧ್ಯಕ್ಷರು",
+      "optionText": [
+        "The Vice-President of India\nಭಾರತದ ಉಪ ರಾಷ್ಟ್ರಪತಿ",
+        "Deputy Chairman of Rajya Sabha\nರಾಜ್ಯಸಭೆಯ ಉಪಾಧ್ಯಕ್ಷರು",
+        "Speaker of Lok Sabha\nಲೋಕಸಭೆಯ ಸಭಾಪತಿ",
+        "The President of India\nಭಾರತದ ರಾಷ್ಟ್ರಪತಿ"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 16,
+      "id": "b3-q16",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The writ may be addressed to any person whatever an official or a private person who has another person in his custody.\n\nರಿಟ್ ಅನ್ನು ಯಾವುದೇ ವ್ಯಕ್ತಿಗೆ ಯಾವುದೇ ಅಧಿಕಾರಿ ಅಥವಾ ಖಾಸಗಿ ವ್ಯಕ್ತಿಗೆ, ವ್ಯಕ್ತಿಯು ತನ್ನ ವಶದಲ್ಲಿ ಹೊಂದಿರುವ ವ್ಯಕ್ತಿಗೆ ತಿಳಿಸಬಹುದು ?",
+      "optionText": [
+        "Mandamus\nಮ್ಯಾಂಡಮಸ್",
+        "Quo-warranto\nಕೋ – ವಾರಂಟೋ",
+        "Prohibition\nಪ್ರಾಹಿಬಿಷನ್",
+        "Habeas corpus\nಹೆಬಿಯಸ್ ಕಾರ್ಪಸ್"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 17,
+      "id": "b3-q17",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The physical state of water at 100° C is\n\n100° ಸೆ. ಇದ್ದಾಗ ನೀರಿನ ಭೌತಿಕ ರೂಪವೇನು ?",
+      "optionText": [
+        "Gaseous\nಅನಿಲ",
+        "Semi solid\nಅರೆ ಘನ",
+        "Solid\nಘನ",
+        "Liquid\nದ್ರವ"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 18,
+      "id": "b3-q18",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the Constitutional Amendment limited the Council of Ministers to 15% of the Lower House ?\n\nಯಾವ ಸಾಂವಿಧಾನಿಕ ತಿದ್ದುಪಡಿಯು ಮಂತ್ರಿಗಳ ಮಂಡಳಿಯನ್ನು ಕೆಳಮನೆಯ (Lower House) 15% ಗೆ ಸೀಮಿತಗೊಳಿಸಿತು ?",
+      "optionText": [
+        "91st Amendment\n91 ನೇ ತಿದ್ದುಪಡಿ",
+        "92nd Amendment\n92 ನೇ ತಿದ್ದುಪಡಿ",
+        "93rd Amendment\n93 ನೇ ತಿದ್ದುಪಡಿ",
+        "90th Amendment\n90 ನೇ ತಿದ್ದುಪಡಿ"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 19,
+      "id": "b3-q19",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Who will preside over the joint session of the Parliament in India ?\n\nಭಾರತದ ಸಂಸತ್ತಿನ ಜಂಟಿ ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆಯನ್ನು ಯಾರು ವಹಿಸುತ್ತಾರೆ ?",
+      "optionText": [
+        "The Vice President of India\nಭಾರತದ ಉಪ ರಾಷ್ಟ್ರಪತಿ",
+        "Deputy Chairman of Rajya Sabha\nರಾಜ್ಯ ಸಭೆಯ ಉಪಾಧ್ಯಕ್ಷರು",
+        "The President of India\nಭಾರತದ ರಾಷ್ಟ್ರಪತಿ",
+        "The Speaker of Lok Sabha\nಲೋಕಸಭೆಯ ಸಭಾಪತಿ"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 20,
+      "id": "b3-q20",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which among the Article empowered the State Assemblies by its resolution may establish or abolish the Legislative Council ?\n\nಯಾವ ಲೇಖನವು ಅದರ ನಿರ್ಣಯದ ಮೂಲಕ ರಾಜ್ಯ ಅಸೆಂಬ್ಲಿಗಳಿಗೆ, ಶಾಸಕಾಂಗ ಮಂಡಳಿಯನ್ನು ಸ್ಥಾಪಿಸಬಹುದಾದ ಅಥವಾ ರದ್ದು ಗೊಳಿಸಬಹುದಾದ ಅಧಿಕಾರ ನೀಡಿತು ?",
+      "optionText": [
+        "Article 169\nಆರ್ಟಿಕಲ್ 169",
+        "Article 170\nಆರ್ಟಿಕಲ್ 170",
+        "Article 171\nಆರ್ಟಿಕಲ್ 171",
+        "Article 168\nಆರ್ಟಿಕಲ್ 168"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 21,
+      "id": "b3-q21",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "How many molecules of H₂O₂ are present in 68g of H₂O₂ ?\n\n68g ಗ್ರಾಮ್ H₂O₂ ನಲ್ಲಿ, H₂O₂ ನ ಎಷ್ಟು ಪರಮಾಣುಗಳಿರುತ್ತವೆ ?",
+      "optionText": [
+        "12.044 × 10²³",
+        "3.011 × 10²³",
+        "24.088 × 10²³",
+        "6.022 × 10²³"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 22,
+      "id": "b3-q22",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Who is the recipient of first ‘World Food Prize’ that was awarded in 1987 ?\n\n1987 ರಲ್ಲಿ ಪ್ರದಾನ ಮಾಡಲಾದ ಪ್ರಥಮ ‘ವಿಶ್ವ ಆಹಾರ ಪ್ರಶಸ್ತಿ’ಗೆ ಭಾಜನರಾದವರು ಯಾರು ?",
+      "optionText": [
+        "Robert Chandler\nರಾಬರ್ಟ್ ಚಾಂಡ್ಲರ್",
+        "Verghese Kurien\nವರ್ಗೀಸ್ ಕುರಿಯನ್",
+        "Muhammad Yunus\nಮಹಮ್ಮದ್ ಯೂನುಸ್",
+        "M.S. Swaminathan\nಎಂ.ಎಸ್. ಸ್ವಾಮಿನಾಥನ್"
+      ],
+      "sourcePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 23,
+      "id": "b3-q23",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In the following question which character will complete the given pattern, when placed at the sign of interrogation ?\n\n| A | D | H |\n| F | I | M |\n| ? | N | R |\n\nಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಯಾವ ಅಕ್ಷರವು ಪ್ರಶ್ನಾರ್ಥಕ ಚಿಹ್ನೆಯ ಸ್ಥಾನದಲ್ಲಿ ಬರುವ ಮೂಲಕ ನೀಡಿರುವ ವಿಧಾನವು (ಪ್ಯಾಟರ್ನ್) ಪರಿಪೂರ್ಣವಾಗುತ್ತದೆ ?\n\n| A | D | H |\n| F | I | M |\n| ? | N | R |",
+      "optionText": [
+        "N",
+        "O",
+        "P",
+        "K"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 24,
+      "id": "b3-q24",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Aqua regia is a mixture of conc. Hydrochloric acid and conc. Nitric acid in ratio\n\nಸಾಂದ್ರೀಕೃತ ಹೈಡ್ರೋಕ್ಲೋರಿಕ್ ಆಮ್ಲ ಮತ್ತು ಸಾಂದ್ರೀಕೃತ ನೈಟ್ರಿಕ್ ಆಮ್ಲ, ಇವುಗಳ ಕೆಳಗೆ ನೀಡಿರುವ ಪ್ರಮಾಣದಲ್ಲಿರುವ ಮಿಶ್ರಣವೇ ಅಕ್ವಾ ರೆಜಿಯಾ",
+      "optionText": [
+        "2:1",
+        "1:5",
+        "2:3",
+        "3:1"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 25,
+      "id": "b3-q25",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The production unit producing shoe comes under\n\nಬೂಟು (ಶೂ) ಗಳನ್ನು ಉತ್ಪಾದಿಸುವ ಉತ್ಪಾದನಾ ಘಟಕವು ಯಾವ ವಲಯದಡಿ ಬರುತ್ತದೆ ?",
+      "optionText": [
+        "Secondary Sector\nದ್ವಿತೀಯ ವಲಯ",
+        "Tertiary Sector\nತೃತೀಯ ವಲಯ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ",
+        "Primary Sector\nಪ್ರಾಥಮಿಕ ವಲಯ"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 26,
+      "id": "b3-q26",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If 40% of 1620 + 30% of 960 = ? % of 5200, the value of ? is :\n\nಒಂದು ವೇಳೆ, 1620 ರ 40% + 960 ರ 30% = 5200 ರ ? % ಆದರೆ, ? ದ ಮೌಲ್ಯವೆಷ್ಟು ?",
+      "optionText": [
+        "24",
+        "5",
+        "18",
+        "12"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 27,
+      "id": "b3-q27",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "At the time of marriage a man was 6 years older than his wife, but 12 years after the marriage his age was 6/5 times the age of his wife. Their ages (in years) at the time of the marriage were\n\nಮದುವೆಯ ಸಮಯದಲ್ಲಿ ಪತಿಯು ಅವನ ಪತ್ನಿಗಿಂತ 6 ವರ್ಷ ದೊಡ್ಡವನಾಗಿದ್ದನು. ಆದರೆ ಮದುವೆಯಾಗಿ 12 ವರ್ಷಗಳ ನಂತರ ಅವನ ವಯಸ್ಸು ಅವನ ಪತ್ನಿಯ ವಯಸ್ಸಿನ 6/5 ಪಟ್ಟಿತ್ತು. ಹಾಗಾದರೆ ಮದುವೆಯಾದಾಗ ಅವರಿಬ್ಬರ ವಯಸ್ಸು (ವರ್ಷಗಳಲ್ಲಿ) ಎಷ್ಟಾಗಿತ್ತು ?",
+      "optionText": [
+        "24, 18",
+        "27, 21",
+        "30, 24",
+        "26, 20"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 28,
+      "id": "b3-q28",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "What angle will be traced by the hands of a clock at 12.55 ?\n\n12.55 ಗಂಟೆ ಸಮಯವಾದಾಗ ಗಡಿಯಾರದ ಮುಳ್ಳುಗಳು ಯಾವ ಕೋನದಲ್ಲಿರುತ್ತದೆ ?",
+      "optionText": [
+        "67 ½°",
+        "57 ½°",
+        "27 ½°",
+        "87 ½°"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 29,
+      "id": "b3-q29",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If B is 20 m South from A and C is 10 m North from D and A is 10 m West from D, then where is B from C ?\n\nಒಂದು ವೇಳೆ B ಯು A ಯಿಂದ 20 ಮೀ. ದಕ್ಷಿಣಕ್ಕಿದ್ದರೆ ಮತ್ತು C ಯು D ಯಿಂದ 10 ಮೀ. ಉತ್ತರಕ್ಕಿದ್ದರೆ ಹಾಗೂ A ಯು D ಯಿಂದ 10 ಮೀ. ಪಶ್ಚಿಮಕ್ಕಿದ್ದರೆ, B ಯು C ಯಿಂದ ಯಾವ ದಿಕ್ಕಿನಲ್ಲಿರುತ್ತದೆ ?",
+      "optionText": [
+        "North – West\nವಾಯುವ್ಯ",
+        "South – West\nನೈಋತ್ಯ",
+        "North\nಉತ್ತರ",
+        "North – East\nಈಶಾನ್ಯ"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 30,
+      "id": "b3-q30",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Complete the series from given options :\na _ c a a _ b c c _ a a b b b _ c c\n\nಕೆಳಗಿನ ಶ್ರೇಣಿಯನ್ನು ಕೆಳಗೆ ನೀಡಿರುವ ಆಯ್ಕೆಗಳಿಂದ ಪೂರ್ಣಗೊಳಿಸಿರಿ.\na _ c a a _ b c c _ a a b b b _ c c",
+      "optionText": [
+        "a b c a",
+        "b b a c",
+        "b a b c",
+        "b b c a"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "n": 31,
+      "id": "b3-q31",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "During recently held UK-India-Week celebration veteran Indian soldier Rajinder Singh was presented with ‘Points of Light Award’ by whom ?\n\nಇತ್ತೀಚೆಗೆ ಜರುಗಿದ ಯುಕೆ-ಇಂಡಿಯಾ ಸಪ್ತಾಹ ಸಮಾರಂಭದಲ್ಲಿ, ಭಾರತೀಯ ನಿವೃತ್ತ ಸೇನಾನಿ ರಾಜೇಂದ್ರರ್ ಸಿಂಗ್‌ರವರಿಗೆ ‘ಪಾಯಿಂಟ್ಸ್ ಆಫ್ ಲೈಟ್ ಅವಾರ್ಡ್’ (Points of Light Award) ಅನ್ನು ಯಾರು ಪ್ರದಾನಿಸಿದರು ?",
+      "optionText": [
+        "UK Secretary of State for Defence Ben Wallace\nಯುಕೆ ರಕ್ಷಣಾ ರಾಜ್ಯ ಕಾರ್ಯದರ್ಶಿ ಬೆನ್ ವ್ಯಾಲೇಸ್",
+        "UK Deputy Prime Minister Oliver Dowden\nಯುಕೆ ಉಪ ಪ್ರಧಾನ ಮಂತ್ರಿ ಓಲಿವರ್ ಡೌಡನ್",
+        "UK Home Secretary Suella Broverman\nಯುಕೆ ಗೃಹ ಕಾರ್ಯದರ್ಶಿ ಸುಯೆಲ್ಲಾ ಬ್ರೋವರ್‌ಮನ್",
+        "UK Prime Minister Rishi Sunak\nಯುಕೆ ಪ್ರಧಾನ ಮಂತ್ರಿ ರಿಷಿ ಸುನಕ್"
+      ],
+      "sourcePages": [
+        12,
+        13
+      ]
+    },
+    {
+      "n": 32,
+      "id": "b3-q32",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "On June 28, 2023 the Union Cabinet approved the introduction of NRF Bill in Parliament. Expand NRF.\n\n2023 ರ ಜೂನ್ 28 ರಂದು, ಎನ್‌ಆರ್‌ಎಫ್ ವಿಧೇಯಕ (NRF Bill) ಅನ್ನು ಸಂಸತ್ತಿನಲ್ಲಿ ಮಂಡಿಸಲು ಕೇಂದ್ರ ಕ್ಯಾಬಿನೆಟ್ ಅನುಮೋದಿಸಿತು. NRF ಅನ್ನು ವಿಸ್ತರಿಸಿ.",
+      "optionText": [
+        "National Railways Foundation\nನ್ಯಾಷನಲ್ ರೈಲ್ವೇಸ್ ಫೌಂಡೇಶನ್",
+        "National Road Foundation\nನ್ಯಾಷನಲ್ ರೋಡ್ ಫೌಂಡೇಶನ್",
+        "New Research Fund\nನ್ಯೂ ರಿಸರ್ಚ್ ಫಂಡ್",
+        "National Railways Fund\nನ್ಯಾಷನಲ್ ರೈಲ್ವೇಸ್ ಫಂಡ್"
+      ],
+      "sourcePages": [
+        12,
+        13
+      ]
+    },
+    {
+      "n": 33,
+      "id": "b3-q33",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If perimeter of a square is same as that of a rectangle whose length is 24 m is double of its breadth, then area of square will be\n\nಒಂದು ಚೌಕದ ಪರಿಧಿಯು 24 ಮೀ. ಉದ್ದವಿರುವ ಆಯತದ ಪರಿಧಿಯು ಒಂದೇ ಆಗಿದ್ದು, ಅದರ ಅಗಲವು ದ್ವಿಗುಣವಾಗಿರುತ್ತದೆ. ಆಗ ಚೌಕದ ವಿಸ್ತೀರ್ಣವು",
+      "optionText": [
+        "342 m²",
+        "224 m²",
+        "330 m²",
+        "324 m²"
+      ],
+      "sourcePages": [
+        12,
+        13
+      ]
+    },
+    {
+      "n": 34,
+      "id": "b3-q34",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is/are wrongly matched ?\n\n| Name of the Organization | Founder |\n| i. Prarthana Samaj | Keshab Chandra Sen |\n| ii. Arya Samaj | Swami Dayanand Sarswati |\n| iii. Ramakrishna Mission | Ramakrishna Paramahansa |\n| iv. The Servants of India Society | Gopalakrishna Gokhale |\n\nCodes :\n\nಈ ಕೆಳಗಿನ ಯಾವುದು/ಯಾವುವು ತಪ್ಪಾಗಿ ಹೊಂದಾಣಿಕೆಯಾಗಿವೆ ?\n\n| ಸಂಸ್ಥೆಯ ಹೆಸರು | ಸಂಸ್ಥಾಪಕರು |\n| i. ಪ್ರಾರ್ಥನಾ ಸಮಾಜ | ಕೇಶಬ್ ಚಂದ್ರ ಸೇನ್ |\n| ii. ಆರ್ಯ ಸಮಾಜ | ಸ್ವಾಮಿ ದಯಾನಂದ ಸರಸ್ವತಿ |\n| iii. ರಾಮಕೃಷ್ಣ ಮಿಷನ್ | ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸ |\n| iv. ದಿ ಸರ್ವಂಟ್ಸ್ ಆಫ್ ಇಂಡಿಯಾ ಸೊಸೈಟಿ | ಗೋಪಾಲಕೃಷ್ಣ ಗೋಖಲೆ |\n\nಸಂಕೇತಗಳು :",
+      "optionText": [
+        "Only i and iii\nಕೇವಲ i ಮತ್ತು iii",
+        "Only ii, iii and iv\nಕೇವಲ ii, iii ಮತ್ತು iv",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ",
+        "Only i\nಕೇವಲ i"
+      ],
+      "sourcePages": [
+        12,
+        13
+      ]
+    },
+    {
+      "n": 35,
+      "id": "b3-q35",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Name India’s first 24 × 7 solar-powered village, which has been achieved as a result of Project Suryagram.\n\nಸೂರ್ಯಗ್ರಾಮ್ ಯೋಜನೆಯ ಪರಿಣಾಮವಾಗಿ ಸಾಧಿಸಲಾಗಿರುವ, ಭಾರತದ ಮೊದಲ 24 × 7 ಸೌರ ಶಕ್ತಿಯ ಗ್ರಾಮವನ್ನು ಹೆಸರಿಸಿ.",
+      "optionText": [
+        "Athwal, Punjab\nಅಥ್ವಾಲ್, ಪಂಜಾಬ್",
+        "Bishnoi, Rajasthan\nಬಿಷ್ಣೋಯ್, ರಾಜಸ್ಥಾನ್",
+        "Khuri, Rajasthan\nಖುರಿ, ರಾಜಸ್ಥಾನ್",
+        "Modhera, Gujarat\nಮೊಢೇರಾ, ಗುಜರಾತ್"
+      ],
+      "sourcePages": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 36,
+      "id": "b3-q36",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Kaziranga National Park was declared as a World Heritage site by which of the following organisations ?\n\nಕೆಳಗಿನ ಯಾವ ಸಂಸ್ಥೆಗಳಿಂದ ಕಾಜಿರಂಗ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನವನ್ನು ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವೆಂದು ಘೋಷಿಸಲಾಗಿದೆ ?",
+      "optionText": [
+        "UNESCO",
+        "FAO",
+        "UNCTAD",
+        "UNICEF"
+      ],
+      "sourcePages": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 37,
+      "id": "b3-q37",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following state has won the 76th National Football Championship (Santosh Trophy) in March 2023 ?\n\nಈ ಕೆಳಗಿನ ಯಾವ ರಾಜ್ಯವು ಮಾರ್ಚ್ 2023 ರಲ್ಲಿ 76 ನೇ ರಾಷ್ಟ್ರೀಯ ಫುಟ್‌ಬಾಲ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್ (ಸಂತೋಷ್ ಟ್ರೋಫಿ) ಗೆದ್ದಿದೆ ?",
+      "optionText": [
+        "West Bengal\nಪಶ್ಚಿಮ ಬಂಗಾಳ",
+        "Karnataka\nಕರ್ನಾಟಕ",
+        "Punjab\nಪಂಜಾಬ್",
+        "Meghalaya\nಮೇಘಾಲಯ"
+      ],
+      "sourcePages": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 38,
+      "id": "b3-q38",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Ananta Kulkarni, who was conferred with Karnataka Rajyotsana Award-2022 is a famous ________.\n\nಕರ್ನಾಟಕ ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ -2022 ಪುರಸ್ಕೃತರಾದ ಅನಂತ ಕುಲಕರ್ಣಿ ಅವರು ಪ್ರಸಿದ್ಧ ________.",
+      "optionText": [
+        "Scientist\nವಿಜ್ಞಾನಿ",
+        "Journalist\nಪತ್ರಕರ್ತ",
+        "Classical Singer\nಶಾಸ್ತ್ರೀಯ ಗಾಯಕ",
+        "Civil Servant\nಪೌರ ಕಾರ್ಮಿಕ"
+      ],
+      "sourcePages": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 39,
+      "id": "b3-q39",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is/are correctly matched ?\n\n| Sports Cup / Trophies | Related Sports |\n| i. Ezra Cup | Polo |\n| ii. Durand Cup | Hockey |\n| iii. Z.R. Irani Cup | Football |\n| iv. Muragappa Cup | Hockey |\n\nCodes :\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು/ಯಾವುವು ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿವೆ ?\n\n| ಕ್ರೀಡೆಗಳ ಕಪ್/ಟ್ರೋಫಿಗಳು | ಸಂಬಂಧಿತ ಕ್ರೀಡೆಗಳು |\n| i. ಎಝ್ರಾ ಕಪ್ | ಪೋಲೋ |\n| ii. ಡ್ಯೂರಾಂಡ್ ಕಪ್ | ಹಾಕಿ |\n| iii. ಜೆಡ್.ಆರ್. ಇರಾನಿ ಕಪ್ | ಫುಟ್‌ಬಾಲ್ |\n| iv. ಮುರಗಪ್ಪ ಕಪ್ | ಹಾಕಿ |\n\nಸಂಕೇತಗಳು :",
+      "optionText": [
+        "Only iv\nಕೇವಲ iv",
+        "Only i and iv\nಕೇವಲ i ಮತ್ತು iv",
+        "All of these\nಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ",
+        "Only ii, iii and iv\nಕೇವಲ ii, iii ಮತ್ತು iv"
+      ],
+      "sourcePages": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 40,
+      "id": "b3-q40",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The 300 metre long ‘Atal Bridge’, which was recently inaugurated is built across which river in Ahmedabad ?\n\nಇತ್ತೀಚೆಗೆ ಉದ್ಘಾಟನೆಗೊಂಡ 300 ಮೀಟರ್ ಉದ್ದದ ‘ಅಟಲ್ ಸೇತುವೆ’ ಯನ್ನು ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ಯಾವ ನದಿಗೆ ಅಡ್ಡವಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ ?",
+      "optionText": [
+        "Mahi\nಮಾಹಿ",
+        "Tapi\nತಾಪಿ",
+        "Sabarmati\nಸಾಬರಮತಿ",
+        "Narmada\nನರ್ಮದಾ"
+      ],
+      "sourcePages": [
+        14,
+        15
+      ]
+    },
+    {
+      "n": 41,
+      "id": "b3-q41",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "42nd Amendment Act, 1976 of Indian Constitution is popularly known as ______\n\nಭಾರತೀಯ ಸಂವಿಧಾನದ 42ನೇ ತಿದ್ದುಪಡಿ ಕಾಯಿದೆ, 1976 ಅನ್ನು ಜನಪ್ರಿಯವಾಗಿ ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "Mini Constitution\nಮಿನಿ ಸಂವಿಧಾನ",
+        "Mega Constitution\nಮೆಗಾ ಸಂವಿಧಾನ",
+        "Special Constitution\nವಿಶೇಷ ಸಂವಿಧಾನ",
+        "Additional Constitution\nಹೆಚ್ಚುವರಿ ಸಂವಿಧಾನ"
+      ],
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 42,
+      "id": "b3-q42",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In Karnataka Legislative Assembly among 224 constituencies, how many constituencies are reserved for scheduled castes ?\n\nಕರ್ನಾಟಕ ವಿಧಾನ ಸಭೆಯಲ್ಲಿ 224 ಕ್ಷೇತ್ರಗಳ ಪೈಕಿ ಪರಿಶಿಷ್ಟ ಜಾತಿಗಳಿಗೆ ಎಷ್ಟು ಕ್ಷೇತ್ರಗಳನ್ನು ಮೀಸಲಿರಿಸಲಾಗಿದೆ ?",
+      "optionText": [
+        "15",
+        "25",
+        "30",
+        "36"
+      ],
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 43,
+      "id": "b3-q43",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Name the scheme of Government of Karnataka under which women heads of households will be given a monthly allowance of ₹ 2,000.\n\nಕುಟುಂಬದ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥರಿಗೆ ಮಾಸಿಕ ರೂ. 2,000 ಭತ್ಯೆ ದೊರೆಯುವ ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಯನ್ನು ಹೆಸರಿಸಿ.",
+      "optionText": [
+        "Karnataka Shakti Scheme (Yojana)\nಕರ್ನಾಟಕ ಶಕ್ತಿ ಸ್ಕೀಮ್ (ಯೋಜನೆ)",
+        "Karnataka Gruha Jyothi Scheme\nಕರ್ನಾಟಕ ಗೃಹ ಜ್ಯೋತಿ ಸ್ಕೀಮ್",
+        "Karnataka Gruha Lakshmi Scheme\nಕರ್ನಾಟಕ ಗೃಹ ಲಕ್ಷ್ಮಿ ಸ್ಕೀಮ್",
+        "Karnataka Santhwana Scheme\nಕರ್ನಾಟಕ ಸಾಂತ್ವನ ಸ್ಕೀಮ್"
+      ],
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 44,
+      "id": "b3-q44",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The four different positions of the dice are given below. Which number is on the face opposite to 6 ?\n\nಒಂದು ದಾಳದ ನಾಲ್ಕು ವಿವಿಧ ಸ್ಥಾನಗಳನ್ನು ಈ ಕೆಳಗೆ ನೀಡಲಾಗಿದೆ. ಯಾವ ಸಂಖ್ಯೆಯು ‘6’ ರ ವಿರುದ್ಧ ದಿಕ್ಕಿನಲ್ಲಿರುತ್ತದೆ ?",
+      "optionText": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "sourcePages": [
+        16,
+        17
+      ],
+      "image": "/assets/papers/karnataka-fda-sda/2023-10-29-b3-q44.svg",
+      "width": 520,
+      "height": 170,
+      "figureAlt": "Four dice views labeled 1 through 4.",
+      "figureRequired": true
+    },
+    {
+      "n": 45,
+      "id": "b3-q45",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which is the first Kannada movie to receive the National Film award for Best Feature film in Kannada in 1954 ?\n\n1954 ರಲ್ಲಿ ಕನ್ನಡದಲ್ಲಿ ಅತ್ಯುತ್ತಮ ಚಲನಚಿತ್ರಕ್ಕಾಗಿ ರಾಷ್ಟ್ರೀಯ ಚಲನಚಿತ್ರ ಪ್ರಶಸ್ತಿಯನ್ನು ಪಡೆದ ಮೊದಲ ಕನ್ನಡ ಚಲನಚಿತ್ರ ಯಾವುದು ?",
+      "optionText": [
+        "Mahakavi Kalidasa\nಮಹಾಕವಿ ಕಾಳಿದಾಸ",
+        "School Master\nಸ್ಕೂಲ್ ಮಾಸ್ಟರ್",
+        "Kittur Channamma\nಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ",
+        "Bedara Kannappa\nಬೇಡರ ಕಣ್ಣಪ್ಪ"
+      ],
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 46,
+      "id": "b3-q46",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is wrongly matched ?\n\nಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ ?",
+      "optionText": [
+        "Largest Gurudwara in India – Golden Temple, Amritsar\nಭಾರತದ ಅತಿದೊಡ್ಡ ಗುರುದ್ವಾರ – ಗೋಲ್ಡನ್ ಟೆಂಪಲ್, ಅಮೃತಸರ್",
+        "Largest Museum in India – Salarzung Museum, Hyderabad\nಭಾರತದ ಅತಿದೊಡ್ಡ ಸಂಗ್ರಹಾಲಯ – ಸಾಲಾರ್‌ಜಂಗ್ ಮ್ಯೂಸಿಯಂ, ಹೈದರಾಬಾದ್",
+        "Largest Planetarium in India – Birla Planetarium\nಭಾರತದ ಅತಿದೊಡ್ಡ ಪ್ಲಾನೆಟೋರಿಯಂ – ಬಿರ್ಲಾ ಪ್ಲಾನೆಟೋರಿಯಂ",
+        "Largest Dome in India – Gol Gumbaz, Vijayapur\nಭಾರತದ ಅತಿದೊಡ್ಡ ಗುಮ್ಮಟ – ಗೋಲ್ ಗುಂಬಜ್, ವಿಜಯಪುರ"
+      ],
+      "sourcePages": [
+        16,
+        17
+      ]
+    },
+    {
+      "n": 47,
+      "id": "b3-q47",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Arrange the following mountains based on their heights in descending order and select the right answer :\nBiligiri Rangana Betta, Bababudangiri, Shivaganga, Kudremukh, Kodachadri, Chamundi Betta.\n\nಕೆಳಗಿನ ಪರ್ವತಗಳನ್ನು ಅವುಗಳ ಎತ್ತರದ ಅನುಸಾರ ಅವರೋಹಣ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ ಮತ್ತು ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.\nಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಶಿವಗಂಗಾ, ಕುದುರೆಮುಖ, ಕೊಡಚಾದ್ರಿ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+      "optionText": [
+        "Kodachadri, Shivaganga, Bababudangiri, Biligiri Rangana Betta, Kudremukh, Chamundi Betta.\nಕೊಡಚಾದ್ರಿ, ಶಿವಗಂಗಾ, ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಕುದುರೆಮುಖ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+        "Kudremukh, Kodachadri, Bababudangiri, Biligiri Rangana Betta, Shivaganga, Chamundi Betta.\nಕುದುರೆಮುಖ, ಕೊಡಚಾದ್ರಿ, ಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಶಿವಗಂಗಾ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+        "Bababudangiri, Biligiri Rangana Betta, Shivaganga, Kudremukh, Kodachadri, Chamundi Betta.\nಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಶಿವಗಂಗಾ, ಕುದುರೆಮುಖ, ಕೊಡಚಾದ್ರಿ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+        "Bababudangiri, Kudremukh, Biligiri Rangana Betta, Shivaganga, Kodachadri, Chamundi Betta.\nಬಾಬಾಬುಡನ್‌ಗಿರಿ, ಕುದುರೆಮುಖ, ಬಿಳಿಗಿರಿರಂಗನಬೆಟ್ಟ, ಶಿವಗಂಗಾ, ಕೊಡಚಾದ್ರಿ, ಚಾಮುಂಡಿ ಬೆಟ್ಟ"
+      ],
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 48,
+      "id": "b3-q48",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "What is the full form of USB ?\n\nUSB ಯ ವಿಸ್ತೃತ ರೂಪವನ್ನು ಬರೆಯಿರಿ.",
+      "optionText": [
+        "Universal Serial Bus\nಯುನಿವರ್ಸಲ್ ಸೀರಿಯಲ್ ಬಸ್",
+        "Urgent Sent Bit\nಅರ್ಜೆಂಟ್ ಸೆಂಟ್ ಬಿಟ್",
+        "Ultimate Service Bit\nಅಲ್ಟಿಮೇಟ್ ಸರ್ವೀಸ್ ಬಿಟ್",
+        "Universal Sent Bit\nಯುನಿವರ್ಸಲ್ ಸೆಂಟ್ ಬಿಟ್"
+      ],
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 49,
+      "id": "b3-q49",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Arrange the following Ghats connecting between the place and select the right one :\n\n| a. Hulikal Ghat | 1. Connects Chikkamangaluru and Mangalore |\n| b. Charmudi Ghat | 2. Connects Shirur and Bindur |\n| c. Agumbe Ghat | 3. Connects Shivamoga and Udupi |\n| d. Kollur Ghat | 4. Connects Shivamoga and Kundapur |\n\nಸ್ಥಳಗಳ ನಡುವೆ ಸಂಪರ್ಕಿಸುವ ಘಾಟ್‌ಗಳನ್ನು ಜೋಡಿಸಿ ಮತ್ತು ಸರಿಯಾದುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.\n\n| a. ಹುಳಿಕಲ್ ಘಾಟ್ | 1. ಚಿಕ್ಕಮಗಳೂರು ಮತ್ತು ಮಂಗಳೂರು ಜೋಡಿಸುತ್ತದೆ |\n| b. ಚಾರ್ಮುಡಿ ಘಾಟ್ | 2. ಶಿರೂರ್ ಮತ್ತು ಬೈಂದೂರ್ ಜೋಡಿಸುತ್ತದೆ |\n| c. ಆಗುಂಬೆ ಘಾಟ್ | 3. ಶಿವಮೊಗ್ಗ ಮತ್ತು ಉಡುಪಿ ಜೋಡಿಸುತ್ತದೆ |\n| d. ಕೊಲ್ಲೂರು ಘಾಟ್ | 4. ಶಿವಮೊಗ್ಗ ಮತ್ತು ಕುಂದಾಪುರ ಜೋಡಿಸುತ್ತದೆ |",
+      "optionText": [
+        "a-1, b-3, c-4, d-2",
+        "a-4, b-1, c-3, d-2",
+        "a-4, b-3, c-2, d-1",
+        "a-3, b-4, c-1, d-2"
+      ],
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 50,
+      "id": "b3-q50",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is not correct in connection with the Maidan Region ?\n\nಮೈದಾನ ಪ್ರದೇಶಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಲ್ಲ ?",
+      "optionText": [
+        "The Maidan Region lies to the east of Malnad.\nಮೈದಾನ ಪ್ರದೇಶವು ಮಲೆನಾಡಿನ ಪೂರ್ವಕ್ಕೆ ಇದೆ.",
+        "The Maidan Region largely drained by Krishna and Cauvery rivers.\nಮೈದಾನ ಪ್ರದೇಶವು ಹೆಚ್ಚಾಗಿ ಕೃಷ್ಣ ಮತ್ತು ಕಾವೇರಿ ನದಿಗಳಿಂದ ಬರಿದಾಗಿದೆ.",
+        "The Maidan Region faces severe droughts.\nಮೈದಾನ ಪ್ರದೇಶವು ತೀವ್ರ ಬರ ಎದುರಿಸುತ್ತದೆ.",
+        "The Maidan Region is formed due to deposition.\nಮೈದಾನ ಪ್ರದೇಶವು ನಿಕ್ಷೇಪದಿಂದಾಗಿ ರೂಪುಗೊಂಡಿದೆ."
+      ],
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 51,
+      "id": "b3-q51",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Foot and Mouth disease in animals is caused by\n\nಪ್ರಾಣಿಗಳಲ್ಲಿರುವ ಕಾಲು – ಬಾಯಿ ರೋಗವು ಯಾವುದರಿಂದ ಉಂಟಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "fungus\nಫಂಗಸ್",
+        "protozoan\nಪ್ರೋಟೋಜೋವಾ",
+        "virus\nವೈರಸ್",
+        "bacterium\nಬ್ಯಾಕ್ಟೀರಿಯಂ"
+      ],
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 52,
+      "id": "b3-q52",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which Indian missile is capable of carrying nuclear weapons ?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಭಾರತೀಯ ಕ್ಷಿಪಣಿಯು ಅಣ್ವಸ್ತ್ರಗಳನ್ನು ಕೊಂಡೊಯ್ಯುವ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೊಂದಿದೆ ?",
+      "optionText": [
+        "Nag\nನಾಗ್",
+        "Prithvi\nಪೃಥ್ವಿ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ",
+        "Trishul\nತ್ರಿಶೂಲ್"
+      ],
+      "sourcePages": [
+        18,
+        19
+      ]
+    },
+    {
+      "n": 53,
+      "id": "b3-q53",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Choose the following river basins of Karnataka in descending order based on their basin size :\nNorth Pennar, South Pennar, Godavari, Krishna, Cauvery, West-flowing rivers, Palar.\n\nಕರ್ನಾಟಕದ ನದಿ, ಜಲಾನಯನ ಪ್ರದೇಶಗಳನ್ನು ಅವುಗಳ ಜಲಾನಯನ ಗಾತ್ರದ ಆಧಾರದ ಮೇಲೆ ಅವರೋಹಣ ಕ್ರಮದಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಿ.\nಉತ್ತರ ಪೆನ್ನಾರ್, ದಕ್ಷಿಣ ಪೆನ್ನಾರ್, ಗೋದಾವರಿ, ಕೃಷ್ಣ, ಕಾವೇರಿ, ಪಶ್ಚಿಮದ ಕಡೆ ಹರಿಯುವ ನದಿಗಳು, ಪಾಲಾರ್.",
+      "optionText": [
+        "Krishna, Cauvery, North Pennar, West-flowing rivers, South Pennar, Godavari, Palar\nಕೃಷ್ಣ, ಕಾವೇರಿ, ಉತ್ತರ ಪೆನ್ನಾರ್, ಪಶ್ಚಿಮದ ಕಡೆ ಹರಿಯುವ ನದಿಗಳು, ದಕ್ಷಿಣ ಪೆನ್ನಾರ್, ಗೋದಾವರಿ, ಪಾಲಾರ್.",
+        "Krishna, Cauvery, West-flowing rivers, North Pennar, Godavari, South Pennar, Palar\nಕೃಷ್ಣ, ಕಾವೇರಿ, ಪಶ್ಚಿಮಕ್ಕೆ ಹರಿಯುವ ನದಿಗಳು, ಉತ್ತರ ಪೆನ್ನಾರ್, ಗೋದಾವರಿ, ದಕ್ಷಿಣ ಪೆನ್ನಾರ್, ಪಾಲಾರ್.",
+        "Krishna, Cauvery, West-flowing rivers, Godavari, South Pennar, North Pennar, Palar\nಕೃಷ್ಣ, ಕಾವೇರಿ, ಪಶ್ಚಿಮಕ್ಕೆ ಹರಿಯುವ ನದಿಗಳು, ಗೋದಾವರಿ, ದಕ್ಷಿಣ ಪೆನ್ನಾರ್, ಉತ್ತರ ಪೆನ್ನಾರ್, ಪಾಲಾರ್.",
+        "Cauvery, West-flowing rivers, Krishna, North Pennar, South Pennar, Godavari, Palar\nಕಾವೇರಿ, ಪಶ್ಚಿಮದ ಕಡೆ ಹರಿಯುವ ನದಿಗಳು, ಕೃಷ್ಣ, ಉತ್ತರ ಪೆನ್ನಾರ್, ದಕ್ಷಿಣ ಪೆನ್ನಾರ್, ಗೋದಾವರಿ, ಪಾಲಾರ್."
+      ],
+      "sourcePages": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 54,
+      "id": "b3-q54",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "On which river Magodu Falls is located ?\n\nಯಾವ ನದಿಯ ಮೇಲೆ ಮಾಗೋಡು ಜಲಪಾತ ಇದೆ ?",
+      "optionText": [
+        "River Varahi\nವರಾಹಿ ನದಿ",
+        "River Sita\nಸೀತಾ ನದಿ",
+        "River Netravati\nನೇತ್ರಾವತಿ ನದಿ",
+        "River Bedti\nಬೇಡ್ತಿ ನದಿ"
+      ],
+      "sourcePages": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 55,
+      "id": "b3-q55",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Rural development aims at which of the following ?\n\nಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿಯು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದನ್ನು ಗುರಿಯಾಗಿಸಿಕೊಂಡಿದೆ ?",
+      "optionText": [
+        "Reducing poverty\nಬಡತನ ಕಡಿಮೆ ಮಾಡುವುದು",
+        "Developing infrastructure\nಮೂಲಭೂತ ಸೌಕರ್ಯಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು",
+        "Provision of food\nಆಹಾರವನ್ನು ಒದಗಿಸುವುದು",
+        "Improving health facilities\nಆರೋಗ್ಯ ಸೌಲಭ್ಯಗಳನ್ನು ಸುಧಾರಿಸುವುದು"
+      ],
+      "sourcePages": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 56,
+      "id": "b3-q56",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The Shimla Pact between India and Pakistan stood for\n\nಭಾರತ ಮತ್ತು ಪಾಕಿಸ್ತಾನ ಮಧ್ಯದ ಶಿಮ್ಲಾ ಒಪ್ಪಂದವು ಯಾವ ಕಾರಣಕ್ಕಾಗಿ ಏರ್ಪಟ್ಟಿತ್ತು ?",
+      "optionText": [
+        "bilateral settlement of disputes.\nವಿವಾದಗಳನ್ನು ದ್ವಿಪಕ್ಷೀಯವಾಗಿ ಪರಿಹರಿಸಿಕೊಳ್ಳುವುದು",
+        "final resolution of Jammu & Kashmir problem.\nಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರ ಸಮಸ್ಯೆಗೆ ಅಂತಿಮ ನಿರ್ಣಯ ಕೈಗೊಳ್ಳುವುದು",
+        "resolution of dispute relating to Rann of Kachchh.\nರಣ್ ಆಫ್ ಕಚ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ವಿವಾದಗಳನ್ನು ಪರಿಹರಿಸಿಕೊಳ್ಳುವುದು",
+        "abstaining from first use of nuclear weapons.\nಅಣ್ವಸ್ತ್ರಗಳನ್ನು ಮೊದಲು ಬಳಸುವುದನ್ನು ತಡೆಯಲು"
+      ],
+      "sourcePages": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 57,
+      "id": "b3-q57",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The western part of the Western Ghats is most wet in contrast to dry and drought prone eastern part which is due to\n1. The Western Ghats relief features running almost from North to South.\n2. The Southwest winds blowing will frost faced by western part of Western Ghats.\n3. Western Ghats are come under raised mountain chains.\n4. The western part of Western Ghats receives heavy orographic rainfall compare to the eastern part.\nBy reading above statements answer correctly.\n\nಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪಶ್ಚಿಮ ಭಾಗವು, ಶುಷ್ಕ ಮತ್ತು ಬರಪೀಡಿತ ಪೂರ್ವ ಭಾಗಕ್ಕೆ ವ್ಯತಿರಿಕ್ತವಾಗಿದೆ. ಇದಕ್ಕೆ ಕಾರಣ\n1. ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪರಿಹಾರ ವೈಶಿಷ್ಟ್ಯಗಳು ಬಹುತೇಕ ಉತ್ತರದಿಂದ ದಕ್ಷಿಣಕ್ಕೆ ಚಲಿಸುತ್ತದೆ.\n2. ನೈಋತ್ಯ ಗಾಳಿ ಬೀಸುವಿಕೆಯು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪಶ್ಚಿಮ ಭಾಗದಲ್ಲಿ ಹಿಮವನ್ನು ಎದುರಿಸುತ್ತದೆ.\n3. ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು ಎತ್ತರದ ಪರ್ವತ ಸರಪಳಿಗಳ ಅಡಿಯಲ್ಲಿ ಬರುತ್ತವೆ.\n4. ಬಲಭಾಗಕ್ಕೆ ಹೋಲಿಸಿದರೆ, ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪಶ್ಚಿಮ ಭಾಗದಲ್ಲಿ ಬಹಳ ಹೆಚ್ಚು ಒರೋಗ್ರಾಫಿಕ್ ಮಳೆ ಬರುತ್ತದೆ.\nಮೇಲಿನ ಹೇಳಿಕೆಗಳನ್ನು ಓದಿ ಸರಿಯಾಗಿ ಉತ್ತರಿಸಿ.",
+      "optionText": [
+        "1st, 3rd and 4th are correct and 2nd is incorrect.\n1, 3 ಮತ್ತು 4 ಸರಿಯಾಗಿದೆ ಆದರೆ 2 ನೆಯದು ಸರಿಯಾಗಿಲ್ಲ.",
+        "2nd, 3rd and 4th are correct and 1st is incorrect.\n2, 3 ಮತ್ತು 4 ಸರಿಯಾಗಿದೆ ಆದರೆ 1 ನೆಯದು ಸರಿಯಾಗಿಲ್ಲ.",
+        "All of these are correct.\nಇವೆಲ್ಲವೂ ಸರಿಯಾಗಿದೆ",
+        "1st, 2nd and 3rd are correct and 4th is incorrect.\n1, 2 ಮತ್ತು 3 ಸರಿಯಾಗಿದೆ ಆದರೆ 4 ನೆಯದು ಸರಿಯಾಗಿಲ್ಲ."
+      ],
+      "sourcePages": [
+        20,
+        21
+      ]
+    },
+    {
+      "n": 58,
+      "id": "b3-q58",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "One of the following is not a component of foreign exchange reserves in India :\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಭಾರತದ ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹದ ಭಾಗವಾಗಿಲ್ಲ ?",
+      "optionText": [
+        "Foreign Exchange reserves of RBI\nಆರ್‌ಬಿಐ ಬಳಿಯಿರುವ ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ",
+        "SDR holdings of government\nಸರ್ಕಾರ ಹೊಂದಿರುವ ಎಸ್‌ಡಿಆರ್‌ಗಳು",
+        "Foreign exchange assets of government\nಸರ್ಕಾರದ ಬಳಿಯಿರುವ ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ",
+        "Gold Stock of RBI\nಆರ್‌ಬಿಐನ ಬಳಿಯಿರುವ ಚಿನ್ನದ ಸಂಗ್ರಹ"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 59,
+      "id": "b3-q59",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Soil Health Card Scheme was introduced in which of the following year ?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವಾಗ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ (Soil Health Card Scheme) ಯನ್ನು ಪರಿಚಯಿಸಲಾಯಿತು ?",
+      "optionText": [
+        "2014",
+        "2015",
+        "2016",
+        "2009"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 60,
+      "id": "b3-q60",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The ‘World Economic Outlook Report’ is released by :\n\n‘ದಿ ವರ್ಲ್ಡ್ ಇಕನಾಮಿಕ್ ಔಟ್‌ಲುಕ್ ರಿಪೋರ್ಟ್’ ಅನ್ನು ಯಾರು ಬಿಡುಗಡೆ ಮಾಡುತ್ತಾರೆ ?",
+      "optionText": [
+        "International Monetary Fund\nಅಂತರಾಷ್ಟ್ರೀಯ ಹಣಕಾಸಿನ ನಿಧಿ",
+        "Asian Development Fund\nಏಷ್ಯಾ ಅಭಿವೃದ್ಧಿ ನಿಧಿ",
+        "International Labour Organisation\nಅಂತರಾಷ್ಟ್ರೀಯ ಕಾರ್ಮಿಕ ಸಂಘಟನೆ",
+        "World Bank\nವಿಶ್ವ ಬ್ಯಾಂಕ್"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 61,
+      "id": "b3-q61",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following is / are the example(s) of Transfer Payment(s) ?\n1. Unemployment allowance\n2. Payment of salary\n3. Social security payments\n4. Old age pension\nSelect the correct answer using the code given below :\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು / ಯಾವುವು ವರ್ಗಾವಣೆ ಪಾವತಿ (ಗಳ) ಉದಾಹರಣೆಗಳು ?\n1. ನಿರುದ್ಯೋಗ ಭತ್ಯೆ\n2. ಸಂಬಳ ಪಾವತಿ\n3. ಸಾಮಾಜಿಕ ಭದ್ರತೆ ಪಾವತಿಗಳು\n4. ವೃದ್ಧಾಪ್ಯ ವೇತನ\nಈ ಕೆಳಗಿನ ಕೋಡುಗಳಲ್ಲಿ ಸರಿಯಾದುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+      "optionText": [
+        "1, 2 and 3\n1, 2 ಮತ್ತು 3",
+        "1, 3 and 4\n1, 3 ಮತ್ತು 4",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ",
+        "1 and 3\n1 ಮತ್ತು 3"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 62,
+      "id": "b3-q62",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "On which of the following National Panchayath Raj day is celebrated in India ?\n\nಈ ಕೆಳಗಿನ ಯಾವ ದಿನದಂದು ರಾಷ್ಟ್ರೀಯ ಪಂಚಾಯತ್ ರಾಜ್ ದಿನವನ್ನು ಭಾರತದಲ್ಲಿ ಆಚರಿಸಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "5th August\n5ನೇ ಆಗಸ್ಟ್",
+        "5th September\n5ನೇ ಸೆಪ್ಟೆಂಬರ್",
+        "24th April\n24ನೇ ಏಪ್ರಿಲ್",
+        "1st May\n1ನೇ ಮೇ"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 63,
+      "id": "b3-q63",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following was launched by Prime Minister to strengthen Panchayath Raj in villages ?\n\nಗ್ರಾಮಗಳಲ್ಲಿ ಪಂಚಾಯತ್ ರಾಜ್ ಅನ್ನು ಬಲಪಡಿಸಲು ಪ್ರಧಾನ ಮಂತ್ರಿಗಳು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದನ್ನು ಪ್ರಾರಂಭಿಸಿದರು ?",
+      "optionText": [
+        "Gram Vikas se Bharath Vikas Movement\nಗ್ರಾಮ್ ವಿಕಾಸ್ ಸೇ ಭಾರತ್ ವಿಕಾಸ್ ಚಳುವಳಿ",
+        "Grameena Ujwal se Bharath Ujwal\nಗ್ರಾಮೀಣ ಉಜ್ವಲ್ ಸೇ ಭಾರತ್ ಉಜ್ವಲ್",
+        "Grameena Pragathi se Bharath Pragathi\nಗ್ರಾಮೀಣ ಪ್ರಗತಿ ಸೇ ಭಾರತ್ ಪ್ರಗತಿ",
+        "Gram Uday se Bharat Uday Abhiyan\nಗ್ರಾಮ್ ಉದಯ್ ಸೇ ಭಾರತ್ ಉದಯ್ ಅಭಿಯಾನ್"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 64,
+      "id": "b3-q64",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The ‘Rice Gene Bank’ of the world is situated in\n\nವಿಶ್ವದ ‘ಭತ್ತದ ಜೀನ್ ಬ್ಯಾಂಕ್’ ಎಲ್ಲಿದೆ ?",
+      "optionText": [
+        "Philippines\nಫಿಲಿಪ್ಪೀನ್ಸ್",
+        "Japan\nಜಪಾನ್",
+        "India\nಭಾರತ",
+        "China\nಚೀನಾ"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 65,
+      "id": "b3-q65",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The Jawaharlal Nehru Award is for\n\nಜವಾಹರಲಾಲ್ ನೆಹರು ಪ್ರಶಸ್ತಿಯನ್ನು ಯಾವ ಕ್ಷೇತ್ರಕ್ಕೆ ನೀಡಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "Literary Work\nಸಾಹಿತ್ಯಕ ಕಾರ್ಯ",
+        "International Understanding\nಅಂತರಾಷ್ಟ್ರೀಯ ತಿಳಿವಳಿಕೆ",
+        "Social Work\nಸಮಾಜ ಕಾರ್ಯ",
+        "Government Service\nಸರ್ಕಾರಿ ಸೇವೆ"
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 66,
+      "id": "b3-q66",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Micro credit programme is defined as\n\nಮೈಕ್ರೋ ಕ್ರೆಡಿಟ್ ಪ್ರೋಗ್ರಾಂ ಅನ್ನು ಹೀಗೆ ವ್ಯಾಖ್ಯಾನಿಸಲಾಗಿದೆ",
+      "optionText": [
+        "credit provision made by small farmers\nಸಣ್ಣ ರೈತರು ಮಾಡಿದ ಸಾಲ ಸೌಲಭ್ಯ",
+        "credit provision made by large farmers\nದೊಡ್ಡ ರೈತರು ಮಾಡಿದ ಸಾಲ ಸೌಲಭ್ಯ",
+        "credit provision made by banks\nಬ್ಯಾಂಕುಗಳಿಂದ ಮಾಡಿದ ಸಾಲ ಸೌಲಭ್ಯ",
+        "credit provision made by self-help groups to their members\nಸ್ವಸಹಾಯ ಗುಂಪುಗಳು ತಮ್ಮ ಸದಸ್ಯರಿಗೆ ಸಾಲವನ್ನು ಒದಗಿಸುತ್ತದೆ."
+      ],
+      "sourcePages": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 67,
+      "id": "b3-q67",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In a certain code language ‘3a, 2b, 7c’ means ‘Truth is Eternal’, ‘7c, 9a, 8b, 3a’ means ‘Enmity is not Eternal’ and ‘9a, 4d, 2b, 8b’ means ‘Truth does not Perish’. Which of the following means ‘Enmity’ in that language ?\n\nಯಾವುದೋ ಒಂದು ಸಂಕೇತ ಭಾಷೆಯಲ್ಲಿ ‘3a, 2b, 7c’ ಎಂದರೆ ‘Truth is Eternal’ ಎಂದಾಗುತ್ತದೆ. ‘7c, 9a, 8b, 3a’ ಎಂದರೆ ‘Enmity is not Eternal’ ಮತ್ತು ‘9a, 4d, 2b, 8b’ ಎಂದರೆ ‘Truth does not Perish’ ಎಂದಾದರೆ, ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಆ ಭಾಷೆಯಲ್ಲಿ ‘Enmity’ ಅನ್ನು ಸೂಚಿಸುತ್ತದೆ ?",
+      "optionText": [
+        "7c",
+        "8b",
+        "9a",
+        "3a"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 68,
+      "id": "b3-q68",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In the following question find out the missing term from the given alternatives.\nT/J : 2 :: X/H : ?\n\nಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಬಿಟ್ಟುಹೋಗಿರುವ ಸಂಖ್ಯೆಯನ್ನು ಕೆಳಗೆ ನೀಡಲಾದ ಆಯ್ಕೆಗಳಿಂದ ಹುಡುಕಿ ಬರೆಯಿರಿ.\nT/J : 2 :: X/H : ?",
+      "optionText": [
+        "3",
+        "23/7",
+        "4",
+        "2"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 69,
+      "id": "b3-q69",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Pointing to a man, a woman said, “He is the only son-in-law of my mother’s father”. How is the woman related to that man ?\n\nಒಬ್ಬ ಪುರುಷನನ್ನು ತೋರಿಸಿ ಮಹಿಳೆಯೊಬ್ಬರು “ಇವನು ನನ್ನ ತಾಯಿಯ ತಂದೆಯ ಒಬ್ಬನೇ ಅಳಿಯ” ಎಂದರು. ಆ ಮಹಿಳೆಯು ಪುರುಷನಿಗೆ ಹೇಗೆ ಸಂಬಂಧಿತಳು ?",
+      "optionText": [
+        "Daughter\nಮಗಳು",
+        "Sister\nಸಹೋದರಿ",
+        "Wife\nಹೆಂಡತಿ",
+        "Aunt\nಚಿಕ್ಕಮ್ಮ / ದೊಡ್ಡಮ್ಮ"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 70,
+      "id": "b3-q70",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The waste product from coal fired thermal power plants used in bricks, pavement blocks and cement is called\n\nಇಟ್ಟಿಗೆ, ಪಾದಾಚಾರಿ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸಿಮೆಂಟ್‌ಗಳಲ್ಲಿ ಬಳಸಲಾಗುವ ಕಲ್ಲಿದ್ದಲಿನ ಉಷ್ಣ ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳ ತ್ಯಾಜ್ಯ ಉತ್ಪನ್ನವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "Flue gas\nಫ್ಲೂ ಗ್ಯಾಸ್",
+        "Feldspar\nಫೆಲ್ಡ್‌ಸ್ಪಾರ್",
+        "Bagasse\nಬಗಾಸೆ",
+        "Fly ash\nಹಾರುಬೂದಿ"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 71,
+      "id": "b3-q71",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The island country expected to be submerged first due to rising sea levels is\n\nಏರುತ್ತಿರುವ ಸಮುದ್ರ ಮಟ್ಟದಿಂದಾಗಿ ಮೊದಲು ಮುಳುಗುವ ನಿರೀಕ್ಷೆಯಿರುವ ದ್ವೀಪ ದೇಶವು",
+      "optionText": [
+        "Kiribati\nಕಿರಿಬಾಟಿ",
+        "Trinidad and Tobago\nಟ್ರಿನಿಡಾಡ್ ಮತ್ತು ಟೊಬ್ಯಾಗೋ",
+        "Seychelles\nಸೇಶೆಲ್ಸ್",
+        "Maldives\nಮಾಲ್ಡೀವ್ಸ್"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 72,
+      "id": "b3-q72",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Global dimming refer to\n\nಜಾಗತಿಕ ಮಬ್ಬಾಗಿಸುವಿಕೆ ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ ?",
+      "optionText": [
+        "decreased ozone levels in lower atmosphere\nಕೆಳಗಿನ ವಾತಾವರಣದ ಕಮ್ಮಿಯಾದ ಓಝೋನ್ ಮಟ್ಟ",
+        "reduction in suspended particulate matter in atmosphere\nವಾತಾವರಣದಲ್ಲಿ ಅಮಾನತುಗೊಂಡಿರುವ ಕಣಗಳ ಕಡಿತ",
+        "reduction of solar irradiance\nಸೌರ ವಿಕಿರಣದ ಕಡಿತ",
+        "increased carbon-di-oxide in upper atmosphere\nಮೇಲಿನ ವಾತಾವರಣದಲ್ಲಿ ಹೆಚ್ಚಿದ ಇಂಗಾಲ ಡೈಆಕ್ಸೈಡ್"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 73,
+      "id": "b3-q73",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Osteoarthritic crippling disorder endemic to Malenadu region, identified around 1975 is called ______.\n\nಮಲೆನಾಡು ಪ್ರದೇಶದ ಸ್ಥಳೀಯ ಅಸ್ಥಿ ಸಂಧಿವಾತದ ಕ್ರಿಪ್ಲಿಂಗ್ ಡಿಸಾರ್ಡರ್ ಅನ್ನು 1975 ರಲ್ಲಿ ಗುರುತಿಸಲಾಗಿದ್ದು, ______ ಎಂದು ಕರೆಯಲಾಗಿದೆ.",
+      "optionText": [
+        "Handigodu Syndrome\nಹಂದಿಗೂಡು ಸಿಂಡ್ರೋಮ್",
+        "Swine flu\nಸ್ವೈನ್ ಫ್ಲೂ",
+        "Filariasis\nಫಿಲೇರಿಯಾಸಿಸ್",
+        "Kyasanur Forest Disease\nಕ್ಯಾಸನೂರು ಕಾಡು ರೋಗ"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 74,
+      "id": "b3-q74",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "In which of the following year Co-operative Societies Act was passed ?\n\nಕೆಳಗಿನ ಯಾವ ವರ್ಷದಲ್ಲಿ ಸಹಕಾರ ಸಂಘಗಳ ಕಾಯಿದೆಯನ್ನು ಅಂಗೀಕರಿಸಲಾಗಿದೆ ?",
+      "optionText": [
+        "1947",
+        "1951",
+        "1950",
+        "1912"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 75,
+      "id": "b3-q75",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If “TEACHER” is coded as ‘VGCEJGT’, what will be the code for ‘CHILDREN’ ?\n\nಒಂದು ವೇಳೆ “TEACHER” ಅನ್ನು ‘VGCEJGT’ ಎಂದು ಸಂಕೇತಾಕ್ಷರದಲ್ಲಿ ಬರೆದರೆ ‘CHILDREN’ ಅನ್ನು ಸಂಕೇತಾಕ್ಷರದಲ್ಲಿ ಹೇಗೆ ಬರೆಯಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "EJKNFHTP",
+        "EJKNFGTO",
+        "EJKNEGTP",
+        "EJKNFTGP"
+      ],
+      "sourcePages": [
+        24,
+        25
+      ]
+    },
+    {
+      "n": 76,
+      "id": "b3-q76",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Reverse osmosis is a method employed to remove minerals from\n\nರಿವರ್ಸ್ ಓಸ್ಮೋಸಿಸ್, ಯಾವುದರಿಂದ ಖನಿಜಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ಬಳಸುವ ಒಂದು ವಿಧಾನವಾಗಿದೆ ?",
+      "optionText": [
+        "Contaminated agricultural produce\nಕಲುಷಿತ ಕೃಷಿ ಉತ್ಪನ್ನ",
+        "Potable water and treated waste water\nಕುಡಿಯುವ ನೀರು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ತ್ಯಾಜ್ಯ ನೀರು",
+        "Industrial flue gas\nಕೈಗಾರಿಕಾ ಫ್ಲೂ ಗ್ಯಾಸ್",
+        "Polluted air\nಕಲುಷಿತ ಗಾಳಿ"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 77,
+      "id": "b3-q77",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The amount of oxygen required by aerobic micro-organisms in order to decompose organic matter in water bodies is referred to as\n\nಜಲಮೂಲಗಳಲ್ಲಿ, ಸಾವಯವ ಪದಾರ್ಥಗಳನ್ನು ಕೊಳೆಯಲು ಏರೋಬಿಕ್ ಸೂಕ್ಷ್ಮ ಜೀವಿಗಳಿಗೆ ಅಗತ್ಯವಿರುವ ಆಮ್ಲಜನಕದ ಪ್ರಮಾಣವನ್ನು ಹೀಗೆ ಉಲ್ಲೇಖಿಸಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "COD",
+        "VOC",
+        "DO",
+        "BOD"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 78,
+      "id": "b3-q78",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Indar walked 25 m towards south. Then turning to his right, he walks 30 m. Then turning to his left, he walks 20 m. Again, he turns to his left and walks 30 m. How far is he from his initial position ?\n\nಇಂದರ್ ದಕ್ಷಿಣದ ಕಡೆಗೆ 25 ಮೀ. ನಡೆದ ನಂತರ, ಅವನ ಬಲಕ್ಕೆ ತಿರುಗಿ 30 ಮೀ. ನಡೆಯುತ್ತಾನೆ. ನಂತರ ಅವನ ಎಡಕ್ಕೆ ತಿರುಗಿ 20 ಮೀ. ನಡೆಯುತ್ತಾನೆ. ಪುನಃ ಅವನು ತನ್ನ ಎಡಕ್ಕೆ ತಿರುಗುತ್ತಾನೆ ಮತ್ತು 30 ಮೀ. ನಡೆಯುತ್ತಾನೆ. ಈಗ ಅವನು ತನ್ನ ಪ್ರಾರಂಭದ ಸ್ಥಾನದಿಂದ ಎಷ್ಟು ದೂರದಲ್ಲಿದ್ದಾನೆ ?",
+      "optionText": [
+        "30 m\n30 ಮೀ.",
+        "45 m\n45 ಮೀ.",
+        "80 m\n80 ಮೀ.",
+        "20 m\n20 ಮೀ."
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 79,
+      "id": "b3-q79",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "An ecosystem is characterized by\n\nಪರಿಸರ ವ್ಯವಸ್ಥೆಯು ವಿಶಿಷ್ಟವಾಗಿದೆ",
+      "optionText": [
+        "a presence of animals that live and reproduce in that region\nಆ ಪ್ರದೇಶದಲ್ಲಿ ವಾಸಿಸುವ ಮತ್ತು ಸಂತಾನೋತ್ಪತ್ತಿ ಮಾಡುವ ಪ್ರಾಣಿಗಳ ಉಪಸ್ಥಿತಿ",
+        "an interaction between abiotic and biotic components associated with cycling of matter and unidirectional flow of energy\nವಸ್ತುವಿನ ಸೈಕ್ಲಿಂಗ್ ಮತ್ತು ಶಕ್ತಿಯ ಏಕಮುಖಿ ಹರಿವಿಗೆ ಸಂಬಂಧಿಸಿದ ಅಜೈವಿಕ ಮತ್ತು ಜೈವಿಕ ಘಟಕಗಳ ನಡುವಿನ ಪರಸ್ಪರ ಕ್ರಿಯೆ",
+        "an interaction among abiotic components including cycling of energy\nಶಕ್ತಿಯ ಸೈಕ್ಲಿಂಗ್ ಸೇರಿದಂತೆ ಅಜೈವಿಕ ಘಟಕಗಳ ನಡುವಿನ ಪರಸ್ಪರ ಕ್ರಿಯೆ",
+        "a mere presence of plants that are adopted to that region\nಆ ಪ್ರದೇಶಕ್ಕೆ ಅಳವಡಿಸಿಕೊಂಡ ಸಸ್ಯಗಳ ಕೇವಲ ಉಪಸ್ಥಿತಿ"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 80,
+      "id": "b3-q80",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "A significant environmental issue associated with using incompletely treated sewage for agriculture is\n\nಕೃಷಿಗಾಗಿ ಅಪೂರ್ಣ ಸಂಸ್ಕರಿಸಿದ ಒಳಚರಂಡಿಯನ್ನು ಬಳಸುವುದರೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದ ಮಹತ್ವದ ಪರಿಸರ ಸಮಸ್ಯೆ",
+      "optionText": [
+        "lack of nutrients\nಪೋಷಕಾಂಶಗಳ ಕೊರತೆ",
+        "accumulation of heavy metals in soils\nಮಣ್ಣಿನಲ್ಲಿ ಭಾರೀ ಲೋಹಗಳ ಶೇಖರಣೆ",
+        "reduction of water availability in urban areas\nನಗರ ಪ್ರದೇಶದಲ್ಲಿ ನೀರಿನ ಲಭ್ಯತೆಯ ಕಡಿತ",
+        "pumping of treated sewage\nಸಂಸ್ಕರಿಸಿದ ಒಳಚರಂಡಿಯನ್ನು ಪಂಪ್ ಮಾಡುವುದು"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 81,
+      "id": "b3-q81",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "When molten magma reaches the Earth’s surface releasing lava, gases and ash, it is called\n\nಕರಗಿದ ಶಿಲಾಪಾಕವು ಭೂಮಿಯ ಮೇಲ್ಮೈಯನ್ನು ತಲುಪಿದಾಗ ಲಾವಾ, ಅನಿಲಗಳು ಮತ್ತು ಬೂದಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",
+      "optionText": [
+        "a volcano\nಜ್ವಾಲಾಮುಖಿ",
+        "El-nino southern oscillation\nಎಲ್-ನಿನೋ ದಕ್ಷಿಣ ಆಸಿಲೇಷನ್",
+        "land slide\nಭೂ ಸ್ಖಲನ",
+        "an earthquake\nಭೂಕಂಪನ"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 82,
+      "id": "b3-q82",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The single flow model, the ‘Y’ shaped model and the universal model are utilized to depict ______ in an ecosystem.\n\nಏಕ ಹರಿವಿನ ಮಾದರಿ, ‘Y’ ಆಕಾರದ ಮಾದರಿ ಮತ್ತು ಸಾರ್ವತ್ರಿಕ ಮಾದರಿಗಳನ್ನು ಪರಿಸರ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ______ ಚಿತ್ರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+      "optionText": [
+        "transfer of biomass\nಜೀವರಾಶಿಯ ವರ್ಗಾವಣೆ",
+        "exchange of matter\nವಸ್ತುವಿನ ವಿನಿಮಯ",
+        "cycling of energy\nಶಕ್ತಿಯ ಸೈಕ್ಲಿಂಗ್",
+        "energy transfer through successive trophic levels\nಸತತ ಟ್ರೋಫಿಕ್ ಮಟ್ಟಗಳ ಮೂಲಕ ಶಕ್ತಿಯ ವರ್ಗಾವಣೆ"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 83,
+      "id": "b3-q83",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The unit of measurement of ambient noise is\n\nಸುತ್ತುವರಿದ ಶಬ್ದದ ಮಾಪನದ ಘಟಕವಾಗಿದೆ",
+      "optionText": [
+        "Lumen\nಲ್ಯೂಮೆನ್",
+        "Decibel\nಡೆಸಿಬೆಲ್",
+        "Millibar\nಮಿಲಿಬಾರ್",
+        "REM\nಆರ್‌ಇಎಮ್"
+      ],
+      "sourcePages": [
+        26,
+        27
+      ]
+    },
+    {
+      "n": 84,
+      "id": "b3-q84",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The total number of Sustainable Development Goals are\n\nಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ ಗುರಿಗಳ ಒಟ್ಟು ಸಂಖ್ಯೆ",
+      "optionText": [
+        "21",
+        "17",
+        "178",
+        "169"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 85,
+      "id": "b3-q85",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Pampa in his ‘Pampa Bharata’ compares his master Arikesari-II to which of the following Mahabharata character ?\n\nಪಂಪ ತನ್ನ ‘ಪಂಪ ಭಾರತ’ದಲ್ಲಿ ತನ್ನ ಗುರು ಅರಿಕೇಸರಿ-II ರನ್ನು ಮಹಾಭಾರತದ ಯಾವ ಪಾತ್ರಕ್ಕೆ ಹೋಲಿಸುತ್ತಾನೆ ?",
+      "optionText": [
+        "Bhima\nಭೀಮ",
+        "Arjuna\nಅರ್ಜುನ",
+        "Sahadeva\nಸಹದೇವ",
+        "Dharmaraja\nಧರ್ಮರಾಜ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 86,
+      "id": "b3-q86",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "During whose reign Farnao Nunij, a Portuguese traveller visited Vijayanagara ?\n\nಯಾರ ಆಳ್ವಿಕೆಯಲ್ಲಿ, ಫರ್ನೋ ನೂನಿಜ್ ಒಬ್ಬ ಪೋರ್ಚುಗೀಸ್ ಪ್ರವಾಸಿ ವಿಜಯನಗರಕ್ಕೆ ಭೇಟಿ ನೀಡಿದ್ದರು ?",
+      "optionText": [
+        "Devaraya-I\nದೇವರಾಯ-I",
+        "Saluva Narasimha\nಸಾಳುವ ನರಸಿಂಹ",
+        "Ramaraya\nರಾಮರಾಯ",
+        "Achyuta Devaraya\nಅಚ್ಯುತ ದೇವರಾಯ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 87,
+      "id": "b3-q87",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following places is NOT associated with the second Anglo-Mysore War ?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಸ್ಥಳಗಳು ಎರಡನೇ ಆಂಗ್ಲೋ ಮೈಸೂರು ಯುದ್ಧದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ ?",
+      "optionText": [
+        "Pollilore\nಪೊಲ್ಲಿಲೋರ್",
+        "Snolingur\nಸ್ನೋಲಿಂಗೂರ್",
+        "Wandiwash\nವ್ಯಾಂಡಿವಾಶ್",
+        "Porto Novo\nಪೋರ್ಟೋ ನೊವೋ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 88,
+      "id": "b3-q88",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "If 23rd February of 2008 was Saturday, what will be the day on 3rd November of the same year ?\n\nಒಂದು ವೇಳೆ 23 ನೇ ಫೆಬ್ರುವರಿ, 2008 ರಂದು ಶನಿವಾರವಾಗಿದ್ದರೆ, ಅದೇ ವರ್ಷದ 3 ನೇ ನವೆಂಬರ್ ಯಾವ ದಿನವಾಗಿರುತ್ತದೆ ?",
+      "optionText": [
+        "Tuesday\nಮಂಗಳವಾರ",
+        "Wednesday\nಬುಧವಾರ",
+        "Monday\nಸೋಮವಾರ",
+        "Sunday\nಭಾನುವಾರ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 89,
+      "id": "b3-q89",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Archaeopteryx is related to\n\nಆರ್ಕಿಯೋಪಟೆರಿಕ್ಸ್ (Archaeopteryx) ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ?",
+      "optionText": [
+        "Mammals\nಸಸ್ತನಿಗಳು",
+        "Pisces\nಪೈಸಸ್ (Pisces)",
+        "Reptiles\nರೆಪ್ಟೈಲ್ಸ್ (ಸರೀಸೃಪಗಳು)",
+        "Aves and reptiles\nಏವ್ಸ್ ಮತ್ತು ರೆಪ್ಟೈಲ್ಸ್"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 90,
+      "id": "b3-q90",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The book ‘Yashodara Charithe’ was written by\n\n‘ಯಶೋಧರ ಚರಿತೆ’ ಎಂಬ ಪುಸ್ತಕವನ್ನು ಬರೆದವರು",
+      "optionText": [
+        "Keshiraja\nಕೇಶಿರಾಜ",
+        "Raghavanka\nರಾಘವಾಂಕ",
+        "Janna\nಜನ್ನ",
+        "Ranna\nರನ್ನ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 91,
+      "id": "b3-q91",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "A food chain indicates\n\nಆಹಾರ ಸರಪಳಿಯು ಸೂಚಿಸುತ್ತದೆ",
+      "optionText": [
+        "a linear energy transfer process associated with biomass transfer\nಬಯೋಮಾಸ್ ವರ್ಗಾವಣೆಯೊಂದಿಗೆ ಸಂಯೋಜಿತವಾಗಿರುವ ರೇಖಾತ್ಮಕ ಶಕ್ತಿ ವರ್ಗಾವಣೆ ಪ್ರಕ್ರಿಯೆ",
+        "the biomass transfer from a consumer to the producer\nಬಯೋಮಾಸ್ ಗ್ರಾಹಕರಿಂದ ಉತ್ಪಾದಕರಿಗೆ ವರ್ಗಾವಣೆ",
+        "only a production of energy\nಶಕ್ತಿಯ ಉತ್ಪಾದನೆ ಮಾತ್ರ",
+        "a circular arrangement of energy transfer\nಶಕ್ತಿ ವರ್ಗಾವಣೆಯ ವೃತ್ತಾಕಾರದ ವ್ಯವಸ್ಥೆ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 92,
+      "id": "b3-q92",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The totality of genes, species and ecosystems of a region is collectively called\n\nಒಂದು ಪ್ರದೇಶದ ವಂಶವಾಹಿಗಳು, ಜಾತಿಗಳು ಮತ್ತು ಪರಿಸರ ವ್ಯವಸ್ಥೆಗಳ ಸಂಪೂರ್ಣತೆಯನ್ನು ಒಟ್ಟಾರೆಯಾಗಿ ಕರೆಯಲಾಗುತ್ತದೆ ?",
+      "optionText": [
+        "a green space\nಒಂದು ಹಸಿರು ಸ್ಥಳ",
+        "biodiversity\nಜೈವಿಕ ವೈವಿಧ್ಯತೆ",
+        "biosphere\nಬಯೋಸ್ಫಿಯರ್",
+        "a habitat\nಒಂದು ಆವಾಸ ಸ್ಥಾನ"
+      ],
+      "sourcePages": [
+        28,
+        29
+      ]
+    },
+    {
+      "n": 93,
+      "id": "b3-q93",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Who was called as Yalahanka Nadaprabhu ?\n\n“ಯಲಹಂಕ ನಾಡಪ್ರಭು” ಎಂದು ಯಾರನ್ನು ಕರೆಯುತ್ತಾರೆ ?",
+      "optionText": [
+        "Kempananje Gowda\nಕೆಂಪನಂಜೇ ಗೌಡ",
+        "Ranabhyregowda\nರಣಭೈರೇಗೌಡ",
+        "Kempe Gowda II\nಕೆಂಪೇ ಗೌಡ II",
+        "Kempe Gowda I\nಕೆಂಪೇ ಗೌಡ I"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 94,
+      "id": "b3-q94",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "‘Charaka Sangha’ was founded at Bangalore by\n\n‘ಚರಕ ಸಂಘ’ ವು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಯಾರಿಂದ ಸ್ಥಾಪಿಸಲಾಯಿತು ?",
+      "optionText": [
+        "Gangadhara Rao Deshpande\nಗಂಗಾಧರ ರಾವ್ ದೇಶಪಾಂಡೆ",
+        "R.R. Diwakar\nಆರ್.ಆರ್. ದಿವಾಕರ್",
+        "Karnad Sadashiva Rao\nಕಾರ್ನಾಡ್ ಸದಾಶಿವ ರಾವ್",
+        "N.S. Hardikar\nಎನ್.ಎಸ್. ಹರ್ಡೀಕರ್"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 95,
+      "id": "b3-q95",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Who has been selected as the 14th President of the World Bank for a five year term beginning from June 2, 2023 ?\n\nಜೂನ್ 2, 2023 ರಿಂದ ಮುಂದಿನ ಐದು ವರ್ಷಗಳವರೆಗೆ ಯಾರನ್ನು ವಿಶ್ವ ಬ್ಯಾಂಕಿನ 14 ನೇ ಅಧ್ಯಕ್ಷರನ್ನಾಗಿ ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ ?",
+      "optionText": [
+        "Kaushik Basu\nಕೌಶಿಕ್ ಬಸು",
+        "Ajay Banga\nಅಜಯ್ ಬಂಗಾ",
+        "Indermit Gill\nಇಂದರ್‌ಮಿತ್ ಗಿಲ್",
+        "Gita Gopinath\nಗೀತಾ ಗೋಪಿನಾಥ್"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 96,
+      "id": "b3-q96",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Consider the list of governors of various states of India given below and mention which of the following is wrongly matched.\n\nಈ ಕೆಳಗೆ ನೀಡಲಾದ ಭಾರತದ ವಿವಿಧ ರಾಜ್ಯಗಳ ರಾಜ್ಯಪಾಲರುಗಳ ಪಟ್ಟಿಯನ್ನು ಪರಿಗಣಿಸಿರಿ ಮತ್ತು ಯಾವುದು ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ ಎಂದು ತಿಳಿಸಿರಿ.",
+      "optionText": [
+        "Shiv Pratap Shukla – Himachal Pradesh\nಶಿವ್ ಪ್ರತಾಪ್ ಶುಕ್ಲಾ – ಹಿಮಾಚಲ ಪ್ರದೇಶ",
+        "Lakshman Prasad Acharya – Meghalaya\nಲಕ್ಷ್ಮಣ ಪ್ರಸಾದ್ ಆಚಾರ್ಯ – ಮೇಘಾಲಯ",
+        "C.P. Radhakrishnan – Jharkhand\nಸಿ.ಪಿ. ರಾಧಾಕೃಷ್ಣನ್ – ಜಾರ್ಖಂಡ್",
+        "Justice S. Abdul Nazeer – Andhra Pradesh\nಜಸ್ಟಿಸ್ ಎಸ್. ಅಬ್ದುಲ್ ನಜೀರ್ – ಆಂಧ್ರ ಪ್ರದೇಶ"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 97,
+      "id": "b3-q97",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which country bagged the first place in the Global Innovation Index 2023 ?\n\n2023 ನೇ ಸಾಲಿನ ಜಾಗತಿಕ ನಾವೀನ್ಯತಾ ಸೂಚ್ಯಂಕದಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ರಾಷ್ಟ್ರವು ಪ್ರಥಮ ಸ್ಥಾನ ಗಳಿಸಿದೆ ?",
+      "optionText": [
+        "USA\nಯುಎಸ್‌ಎ",
+        "France\nಫ್ರಾನ್ಸ್",
+        "China\nಚೀನಾ",
+        "UK\nಯುಕೆ"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 98,
+      "id": "b3-q98",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Which of the following State/Union Territory has been declared as India’s first “Swachh Sujal Pradesh” ?\n\nಭಾರತದ ಯಾವ ರಾಜ್ಯ/ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶವನ್ನು ಭಾರತದ ಪ್ರಥಮ “ಸ್ವಚ್ಛ ಸುಜಲ ಪ್ರದೇಶ” ಎಂದು ಘೋಷಿಸಲಾಯಿತು ?",
+      "optionText": [
+        "Chandigarh\nಚಂಡೀಗಢ",
+        "Haryana\nಹರಿಯಾಣ",
+        "Sikkim\nಸಿಕ್ಕಿಂ",
+        "Andaman and Nicobar Islands\nಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳು"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 99,
+      "id": "b3-q99",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "Bahamani Empire was established in the year\n\nಬಹಮನಿ ಸಾಮ್ರಾಜ್ಯವನ್ನು ______ ವರ್ಷದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಯಿತು.",
+      "optionText": [
+        "1399",
+        "1347",
+        "1437",
+        "1336"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    },
+    {
+      "n": 100,
+      "id": "b3-q100",
+      "part": "1",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stem": "The book Gajashastra was written by\n\n“ಗಜಶಾಸ್ತ್ರ” ಪುಸ್ತಕವನ್ನು ಬರೆದವರು",
+      "optionText": [
+        "Chavundaraya\nಚಾವುಂಡರಾಯ",
+        "Sripurusha\nಶ್ರೀಪುರುಷ",
+        "Madhava I\nಮಾಧವ I",
+        "Rachawalla IV\nರಾಚಾಮಲ್ಲ IV"
+      ],
+      "sourcePages": [
+        30,
+        31
+      ]
+    }
+  ]
+}

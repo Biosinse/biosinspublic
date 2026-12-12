@@ -1,3 +1,4 @@
+import {karnatakaPapers} from '../data/karnataka-past-papers.mjs';
 import {kannadaPracticeRecords} from '../data/kannada-practice-bank.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,12 +11,12 @@ test('general exam routes are unique, scoped, registered and internally linked',
  const pages=makeGeneralExamPages(), all=makePages(), routes=new Set(all.map(p=>p.path));
  assert.equal(routes.size,all.length);
  assert.ok(routes.has(root));
- assert.equal(pages.length,107+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
+ assert.equal(pages.length,108+3*karnatakaPapers.length+Object.values(recruitmentSubgroups).reduce((n,v)=>n+v.length,0));
  for(const p of pages){
    assert.ok(p.path.startsWith(root));
    assert.ok(routes.has(p.path));
    for(const [,link] of p.content.matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
-   assert.ok(p.styles.includes('/css/general-exams.css'));
+   assert.ok(p.styles.includes('/css/general-exams.css')||(/\/previous-year-papers\/[^/]+\/(view|attend)\/$/.test(p.path)&&p.styles.includes('/css/past-paper.css')));
    assert.equal(p.indexable,/\/(alphabet|sandhi|samasa|tadbhava-tatsama|nouns|pronouns|verbs|adjectives|gender|number|case-suffixes|tenses|indeclinables|synonyms|antonyms|multiple-meanings|idioms|proverbs|figures-of-speech|prosody|sentence-correction|spelling|kannada-literature|authors-and-works|literary-awards|comprehension)\/$/.test(p.path));
  }
  for(const [,link] of generalCatalogueSection().matchAll(/href="(\/exams\/general\/[^"]*)"/g)) assert.ok(routes.has(link),link);
