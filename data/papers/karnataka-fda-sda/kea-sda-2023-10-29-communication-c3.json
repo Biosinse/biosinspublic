@@ -1,0 +1,2146 @@
+{
+  "id": "kea-sda-2023-10-29-communication-c3",
+  "exam": "KEA",
+  "subject": "SDA / Junior Assistant · Communication (Paper II)",
+  "year": 2023,
+  "session": "October 2023",
+  "date": "29 October 2023",
+  "shift": "Booklet C3 · 202308KEC2",
+  "duration": 120,
+  "maxMarks": 100,
+  "source": "Owner-supplied scan of booklet C3. The supplied copy contains all 100 numbered items. The General Kannada and Computer Knowledge items are shown in Kannada, and General English items in English. The separately printed English Computer Knowledge pages are not in this copy. No answer key is supplied.",
+  "sourcePermission": "User supplied the question booklet and explicitly requested digitisation for BioSins; separate publication license not independently established.",
+  "keySource": "https://cetonline.karnataka.gov.in/kea/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General Kannada",
+      "count": 35,
+      "limit": 35,
+      "positive": 1,
+      "negative": 0.25
+    },
+    {
+      "id": "2",
+      "name": "General English",
+      "count": 35,
+      "limit": 35,
+      "positive": 1,
+      "negative": 0.25
+    },
+    {
+      "id": "3",
+      "name": "Computer Knowledge",
+      "count": 30,
+      "limit": 30,
+      "positive": 1,
+      "negative": 0.25
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "c3-q1",
+      "part": "1",
+      "stem": "ಕದಳಿ ಎಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಕಿತ್ತಳೆ",
+        "ದಾಳಿಂಬೆ",
+        "ಮಾವು",
+        "ಬಾಳೆ"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 2,
+      "id": "c3-q2",
+      "part": "1",
+      "stem": "‘ಬಿದ್ದರು’ ಕ್ರಿಯಾಪದದ ಧಾತು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಬೀಳು",
+        "ಬೀಳಬೇಡ",
+        "ಬಿದ್ದ",
+        "ಬೀಳುವರು"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "id": "c3-q3",
+      "part": "1",
+      "stem": "‘ಮಂಕುತಿಮ್ಮನ ಕಗ್ಗ’ ದ ಕೃತಿಕಾರರು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಕುವೆಂಪು",
+        "ಅ.ನ.ಕೃ.",
+        "ಡಿ.ವಿ.ಜಿ.",
+        "ಬಿ.ಎಂ.ಶ್ರೀ."
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "id": "c3-q4",
+      "part": "1",
+      "stem": "ರಾಮನಗರದಲ್ಲಿರುವ ‘ಜಾನಪದ ಲೋಕ’ದ ಸ್ಥಾಪಕರು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಎಚ್.ಎಲ್. ನಾಗೇಗೌಡ",
+        "ಕೆಂಪೇಗೌಡ",
+        "ಕಾಳೇಗೌಡ ನಾಗವಾರ",
+        "ರಾಜಾ ಹನುಮೇಗೌಡ"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "id": "c3-q5",
+      "part": "1",
+      "stem": "ಒಂದು ಅಕ್ಷರಕ್ಕೆ ಬದಲಾಗಿ ಮತ್ತೊಂದು ಅಕ್ಷರ ಬಂದು ಸೇರುವ ಸಂಧಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಲೋಪ",
+        "ಸವರ್ಣದೀರ್ಘ",
+        "ಆಗಮ",
+        "ಆದೇಶ"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 6,
+      "id": "c3-q6",
+      "part": "1",
+      "stem": "ಎರಡು ತಲೆಗಳುಳ್ಳ ಕಾಲ್ಪನಿಕ ಪಕ್ಷಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಗಂಡಭೇರುಂಡ",
+        "ಬಕ ಪಕ್ಷಿ",
+        "ಚಕ್ರವಾಕ",
+        "ಪಾರಿವಾಳ"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 7,
+      "id": "c3-q7",
+      "part": "1",
+      "stem": "ಕಂಠೀರವ ಎಂಬ ಹೆಸರುಳ್ಳ ಪ್ರಾಣಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಸಿಂಹ",
+        "ಆನೆ",
+        "ಚಿರತೆ",
+        "ಹುಲಿ"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 8,
+      "id": "c3-q8",
+      "part": "1",
+      "stem": "ಕದಂಬರ ರಾಜಧಾನಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಬೆಳವಂಗಲ",
+        "ಬೀದರ್",
+        "ಮಂಗಳೂರು",
+        "ಬನವಾಸಿ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 9,
+      "id": "c3-q9",
+      "part": "1",
+      "stem": "ಕರ್ನಾಟಕದ ಅತಿ ಎತ್ತರದ ಶಿಖರ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಮುಳ್ಳಯ್ಯನಗಿರಿ",
+        "ಅವಲಬೆಟ್ಟ",
+        "ನಂದಿಬೆಟ್ಟ",
+        "ಚಾಮುಂಡಿಬೆಟ್ಟ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 10,
+      "id": "c3-q10",
+      "part": "1",
+      "stem": "ಗುಂಪಿಗೆ ಸೇರದ ಪದವನ್ನು ಸೂಚಿಸಿ.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಅಂಜೂರ",
+        "ಗೋಧಿ",
+        "ರಾಗಿ",
+        "ಭತ್ತ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 11,
+      "id": "c3-q11",
+      "part": "1",
+      "stem": "ಆರು ಸಾಲಿನ ಛಂದೋಬಂಧ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ರಗಳೆ",
+        "ಕಂದ",
+        "ಷಟ್ಪದಿ",
+        "ತ್ರಿಪದಿ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 12,
+      "id": "c3-q12",
+      "part": "1",
+      "stem": "‘ಆದಿ ಪುರಾಣ’ ದ ಕೃತಿಕಾರ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಜನ್ನ",
+        "ಪೊನ್ನ",
+        "ನೃಪತುಂಗ",
+        "ಪಂಪ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 13,
+      "id": "c3-q13",
+      "part": "1",
+      "stem": "ಆಳಾಗಬಲ್ಲವನು ________",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಅರಸನಾಗಬಲ್ಲ",
+        "ಮಂತ್ರಿಯಾಗಬಲ್ಲ",
+        "ಹಾಳಾಗಬಲ್ಲ",
+        "ಸೇವಕನಾಗಬಲ್ಲ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 14,
+      "id": "c3-q14",
+      "part": "1",
+      "stem": "ತಂದೆಗೆ ಪತ್ರ ಬರೆಯುವಾಗ ಬಳಸುವ ಒಕ್ಕಣೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಪೂಜ್ಯತಂದೆ",
+        "ಪಿತೃದೇವ",
+        "ತೀರ್ಥರೂಪ",
+        "ಪಿತಾಶ್ರೀ"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 15,
+      "id": "c3-q15",
+      "part": "1",
+      "stem": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ಅಧೀನದಲ್ಲಿರುವ ಕನ್ನಡ ದೂರದರ್ಶನವಾಹಿನಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಕಸ್ತೂರಿ",
+        "ದಿಗ್ವಿಜಯ",
+        "ಚಂದನ",
+        "ಸುವರ್ಣ"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 16,
+      "id": "c3-q16",
+      "part": "1",
+      "stem": "ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪುರಸ್ಕೃತ ಬಿ.ಜಿ.ಎಲ್. ಸ್ವಾಮಿ ಅವರ ಕಾದಂಬರಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಹಸಿರು ಹೊನ್ನು",
+        "ವೃಕ್ಷಸಿರಿ",
+        "ಹಸಿರು ಕ್ರಾಂತಿ",
+        "ಸಸ್ಯಶೀಲ"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 17,
+      "id": "c3-q17",
+      "part": "1",
+      "stem": "ಜ್ಞಾನಭಾರತಿ ವಿಶ್ವವಿದ್ಯಾಲಯ ಇರುವ ಸ್ಥಳ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಹಂಪೆ",
+        "ಬೆಂಗಳೂರು",
+        "ಮಂಗಳೂರು",
+        "ಧಾರವಾಡ"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 18,
+      "id": "c3-q18",
+      "part": "1",
+      "stem": "ಕರ್ನಾಟಕದ ಡಾ. ಎಚ್.ಆರ್. ಸುದರ್ಶನ್ ಅವರಿಗೆ ಸಂದಿರುವ ಪ್ರಶಸ್ತಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಬೂಕರ್",
+        "ಜ್ಞಾನಪೀಠ",
+        "ಭಾರತರತ್ನ",
+        "ಮ್ಯಾಗ್ಸಸೆ"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 19,
+      "id": "c3-q19",
+      "part": "1",
+      "stem": "‘ಹಚ್ಚೇವು ಕನ್ನಡದ ದೀಪ’ ಕವಿತೆಯ ರಚನಕಾರ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಚೆನ್ನವೀರ ಕಣವಿ",
+        "ಡಾ. ಡಿ.ಎಸ್. ಕರ್ಕಿ",
+        "ನಿಸಾರ್ ಅಹಮದ್",
+        "ಪು.ತಿ.ನ."
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 20,
+      "id": "c3-q20",
+      "part": "1",
+      "stem": "ಕರ್ನಾಟಕದ ಸಂತ ಕವಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ",
+        "ಮುದ್ದಣ",
+        "ಶಿಶುನಾಳ ಷರೀಫ",
+        "ಗೋವಿಂದ ಪೈ"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 21,
+      "id": "c3-q21",
+      "part": "1",
+      "stem": "ಜೇಡರ ದಾಸಿಮಯ್ಯನ ಅಂಕಿತ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ವಿಶ್ವೇಶ್ವರ",
+        "ಶ್ರೀಚೆನ್ನ ಸೋಮೇಶ್ವರ",
+        "ಗುಹೇಶ್ವರ",
+        "ರಾಮನಾಥ"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "n": 22,
+      "id": "c3-q22",
+      "part": "1",
+      "stem": "‘ಓದಿದನು’ ಈ ಪದದ ವರ್ತಮಾನ ಕಾಲದ ರೂಪ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಓದುತ್ತಾನೆ",
+        "ಓದುವುದಿಲ್ಲ",
+        "ಓದಲಿ",
+        "ಓದಿಯಾನು"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 23,
+      "id": "c3-q23",
+      "part": "1",
+      "stem": "‘ಸವರ್ಣದೀರ್ಘಸಂಧಿ’ ಯ ಪದ ಗುರುತಿಸಿ.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಅತ್ಯಂತ",
+        "ಚಂದ್ರೋದಯ",
+        "ಹಗಲಿರುಳು",
+        "ದೇವಾಲಯ"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 24,
+      "id": "c3-q24",
+      "part": "1",
+      "stem": "‘ಅಂತೇ’ – ಎಂಬ ವಾಚಕವನ್ನು ಹೊಂದಿರುವ ಅಲಂಕಾರ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಉಪಮ",
+        "ಉತ್ಪ್ರೇಕ್ಷೆ",
+        "ರೂಪಕ",
+        "ದೀಪ"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 25,
+      "id": "c3-q25",
+      "part": "1",
+      "stem": "ಕರ್ನಾಟಕ ಎಂದು ಹೆಸರಿಸುವ ಮೊದಲು ನಮ್ಮ ರಾಜ್ಯಕ್ಕಿದ್ದ ಹೆಸರು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಧಾರವಾಡ",
+        "ಕಾಕೋಳು",
+        "ಬೆಂಗಳೂರು",
+        "ಮೈಸೂರು"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 26,
+      "id": "c3-q26",
+      "part": "1",
+      "stem": "‘ಮೈಸೂರು ಮಲ್ಲಿಗೆ’ ಕವನ ಸಂಕಲನದ ಕರ್ತೃ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಕೆ.ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ",
+        "ನಿಸಾರ್ ಅಹಮದ್",
+        "ಮೈಸೂರು ಅನಂತಸ್ವಾಮಿ",
+        "ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 27,
+      "id": "c3-q27",
+      "part": "1",
+      "stem": "‘ಪಟ ಪಟ’ ಎಂಬುದು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಸಂಬಂಧ ಸೂಚಕ",
+        "ಸಂಭಾವಾರ್ಥಕ",
+        "ಅನುಕರಣ",
+        "ವಿರುದ್ಧ ಪದ"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 28,
+      "id": "c3-q28",
+      "part": "1",
+      "stem": "‘ಅವನು’ ಎಂಬ ಪದ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಅಂಕಿತನಾಮ",
+        "ರೂಢನಾಮ",
+        "ಸರ್ವನಾಮ",
+        "ಗುಣವಾಚಕ"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 29,
+      "id": "c3-q29",
+      "part": "1",
+      "stem": "ಇತ್ತೀಚೆಗೆ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಪ್ರಧಾನಿಯಿಂದ ಅನಾವರಣಗೊಂಡ ಲೋಹದ ಪ್ರತಿಮೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಪುನೀತ್ ರಾಜ್‌ಕುಮಾರ್",
+        "ಕೆಂಪೇಗೌಡ",
+        "ಸರದಾರ್ ವಲ್ಲಭಭಾಯ್ ಪಟೇಲ್",
+        "ವಿವೇಕಾನಂದ"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 30,
+      "id": "c3-q30",
+      "part": "1",
+      "stem": "ಕರ್ನಾಟಕದಲ್ಲಿ ಅಭಿಮಾನ ಸ್ಟುಡಿಯೋ ಸ್ಥಾಪಿಸಿದ ನಟ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಟಿ.ಎನ್. ಬಾಲಕೃಷ್ಣ",
+        "ಮುಸುರಿ ಕೃಷ್ಣಮೂರ್ತಿ",
+        "ಶಿವರಾಂ",
+        "ದಿನೇಶ್"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 31,
+      "id": "c3-q31",
+      "part": "1",
+      "stem": "‘ಪೂರ್ವ’ ಈ ಪದದ ಸಮಾನಾರ್ಥಕ ರೂಪ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಪಡುವಣ",
+        "ಮೂಡಣ",
+        "ತೆಂಕಣ",
+        "ಬಡಗಣ"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 32,
+      "id": "c3-q32",
+      "part": "1",
+      "stem": "‘ಬಾಣವನ್ನು ಹೂಡಲು ಆಗದ ಬಿಲ್ಲು’ ಒಗಟಿನ ಅರ್ಥ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಮಂತ್ರ ದಂಡ",
+        "ಕಾಮನ ಬಿಲ್ಲು",
+        "ಕೋದಂಡ",
+        "ರಾಮನ ಬಿಲ್ಲು"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 33,
+      "id": "c3-q33",
+      "part": "1",
+      "stem": "‘ತಿನ್ನು’ ಪದದ ನಿಷೇಧಾರ್ಥಕ ರೂಪ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ತಿನ್ನನು",
+        "ಕುಡಿಯಬೇಡ",
+        "ಕುಡಿ",
+        "ತಿಂಡಿ"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 34,
+      "id": "c3-q34",
+      "part": "1",
+      "stem": "ಕರ್ನಾಟಕದ ಪ್ರಸಿದ್ಧ ರಂಗನತಿಟ್ಟು ಪಕ್ಷಿಧಾಮ ಇರುವ ಸ್ಥಳ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಬೆಳಗಾಂ",
+        "ಮಾಲೂರು",
+        "ಕಾರವಾರ",
+        "ಶ್ರೀರಂಗಪಟ್ಟಣ"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 35,
+      "id": "c3-q35",
+      "part": "1",
+      "stem": "‘ನಿತ್ಯೋತ್ಸವದ ಕವಿ’ ಎಂದು ಜನಪ್ರಿಯರಾದವರು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಜಯಂತ ಕಾಯ್ಕಿಣಿ",
+        "ಕೆ.ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್",
+        "ಕುವೆಂಪು",
+        "ಕೆ.ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 36,
+      "id": "c3-q36",
+      "part": "2",
+      "stem": "AFFLUENT means :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "clever",
+        "foolish",
+        "poor",
+        "rich"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 37,
+      "id": "c3-q37",
+      "part": "2",
+      "stem": "Raju works in _____ university.\nFill in the blank with the right word.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "to",
+        "a",
+        "an",
+        "the"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 38,
+      "id": "c3-q38",
+      "part": "2",
+      "stem": "Choose the opposite of the word FAR.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Near",
+        "Away",
+        "Further",
+        "Farther"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 39,
+      "id": "c3-q39",
+      "part": "2",
+      "stem": "A person having more than one wife is called :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Philanthropist",
+        "Polygamist",
+        "Polyandrist",
+        "Monogamist"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 40,
+      "id": "c3-q40",
+      "part": "2",
+      "stem": "Identify the correctly spelt word.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Sattellite",
+        "Satelite",
+        "Sattelite",
+        "Satellite"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 41,
+      "id": "c3-q41",
+      "part": "2",
+      "stem": "One of the students _____ absent.\nFill in the blank with the correct option.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "is",
+        "were",
+        "are",
+        "am"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 42,
+      "id": "c3-q42",
+      "part": "2",
+      "stem": "“_____ I come in, Sir” ? asked the student.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Would",
+        "Dare",
+        "May",
+        "Will"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 43,
+      "id": "c3-q43",
+      "part": "2",
+      "stem": "Identify the odd one in the group.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Poisonous",
+        "Constructive",
+        "Harmful",
+        "Destructive"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 44,
+      "id": "c3-q44",
+      "part": "2",
+      "stem": "Children _____ sweets.\nFill in the blank with right option.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "is liking",
+        "has liked",
+        "like",
+        "likes"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 45,
+      "id": "c3-q45",
+      "part": "2",
+      "stem": "“_____ you, please, lend me your bike ?”\nFill in the blank with the correct option.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Would",
+        "Dare",
+        "Must",
+        "Should"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 46,
+      "id": "c3-q46",
+      "part": "2",
+      "stem": "Meet me _____ the entrance of the park.\nChoose the right word to fill in the blank.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "above",
+        "to",
+        "at",
+        "on"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 47,
+      "id": "c3-q47",
+      "part": "2",
+      "stem": "Rahim sat _____ his father.\nChoose the right option to fill in the blank.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "away",
+        "to",
+        "besides",
+        "beside"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 48,
+      "id": "c3-q48",
+      "part": "2",
+      "stem": "There is a cut-throat competition in the Job-market.\nThe underlined word can be replaced with _____.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "smooth",
+        "tough",
+        "easy",
+        "negligible"
+      ],
+      "sourcePages": [
+        10
+      ],
+      "stemUnderline": "cut-throat"
+    },
+    {
+      "n": 49,
+      "id": "c3-q49",
+      "part": "2",
+      "stem": "Fear of water is known as :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "hydrophobia",
+        "toxicophobia",
+        "aerophobia",
+        "logophobia"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 50,
+      "id": "c3-q50",
+      "part": "2",
+      "stem": "Identify the correctly spelt word.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Maintainence",
+        "Maintenanse",
+        "Maintenence",
+        "Maintenance"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 51,
+      "id": "c3-q51",
+      "part": "2",
+      "stem": "Identify the correct sentence.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "I was learning English, now.",
+        "I had been learning English, now.",
+        "I have learning English, now.",
+        "I am learning English, now."
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 52,
+      "id": "c3-q52",
+      "part": "2",
+      "stem": "Many people _____ due to COVID-19 and the number of deaths is alarming.\nFill in the blank with right choice.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "passed-away",
+        "passed-in",
+        "passed-out",
+        "passed-by"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 53,
+      "id": "c3-q53",
+      "part": "2",
+      "stem": "John booked one _____ in the Tippu Express.\nFill in the blank with the correct option.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "berths",
+        "berth",
+        "birth",
+        "broth"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 54,
+      "id": "c3-q54",
+      "part": "2",
+      "stem": "Getting the Doctorate Degree has added one more feather in his cap.\nThe underlined phrase suggests :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "additional courage",
+        "additional insult",
+        "additional failure",
+        "additional success"
+      ],
+      "sourcePages": [
+        11
+      ],
+      "stemUnderline": "feather in his cap"
+    },
+    {
+      "n": 55,
+      "id": "c3-q55",
+      "part": "2",
+      "stem": "One who does not know reading and writing is called as :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "illiterate",
+        "uncivilized",
+        "educated",
+        "literate"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 56,
+      "id": "c3-q56",
+      "part": "2",
+      "stem": "Re-arrange the jumbled segments to form a meaningful sentence.\n(P) Playing / (Q) The children / (R) Cricket / (S) are",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "SPQR",
+        "RSPQ",
+        "QSPR",
+        "SQRP"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 57,
+      "id": "c3-q57",
+      "part": "2",
+      "stem": "Identify the odd one in the group.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "faithfulness",
+        "betrayal",
+        "loyalty",
+        "fidelity"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 58,
+      "id": "c3-q58",
+      "part": "2",
+      "stem": "Identify the correct sentence.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "I went to Bengaluru tomorrow.",
+        "I will go to Bengaluru tomorrow.",
+        "I had gone to Bengaluru tomorrow.",
+        "I was going to Bengaluru tomorrow."
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 59,
+      "id": "c3-q59",
+      "part": "2",
+      "stem": "Opposite of the word ‘HEALTH’ :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "dis-health",
+        "mis-health",
+        "ill-health",
+        "un-health"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 60,
+      "id": "c3-q60",
+      "part": "2",
+      "stem": "Identify the correct sentence.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Ravi said, “Do you like English, Meena” ?",
+        "Ravi said, “Do you like English, Meena ?”",
+        "Ravi said “Do you like English Meena” ?",
+        "Ravi said “Do you like English Meena ?”"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 61,
+      "id": "c3-q61",
+      "part": "2",
+      "stem": "One must _____ bad habits to lead a healthy life.\nFill in the blank with correct choice.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "give-up",
+        "give-in",
+        "give-away",
+        "give-out"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 62,
+      "id": "c3-q62",
+      "part": "2",
+      "stem": "The word ‘strike’ means hit. The same word in this sentence, “The workers went on strike to get their demands met” means :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "The workers worked enthusiastically.",
+        "The workers were ill and so could not work.",
+        "The workers were interested to work.",
+        "The workers refused to work."
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 63,
+      "id": "c3-q63",
+      "part": "2",
+      "stem": "The plural of the word ‘phenomenon’ :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "phenomenas",
+        "phenomenes",
+        "phenomena",
+        "phenomenons"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 64,
+      "id": "c3-q64",
+      "part": "2",
+      "stem": "Choose the correct word to fill in the blank :\nAs you _____, so you reap.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "sow",
+        "sew",
+        "show",
+        "sue"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 65,
+      "id": "c3-q65",
+      "part": "2",
+      "stem": "Mary always blows her own trumpet.\nThe underlined phrase suggests that :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "Mary criticises herself",
+        "Mary hates herself",
+        "Mary boasts herself",
+        "Mary condemns herself"
+      ],
+      "sourcePages": [
+        13
+      ],
+      "stemUnderline": "blows her own trumpet"
+    },
+    {
+      "n": 66,
+      "id": "c3-q66",
+      "part": "2",
+      "stem": "The word ACKNOWLEDGE means :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "criticise",
+        "ban",
+        "reject",
+        "accept"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 67,
+      "id": "c3-q67",
+      "part": "2",
+      "stem": "The opposite meaning of BARREN :",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "productive",
+        "civilized",
+        "intelligent",
+        "cultured"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 68,
+      "id": "c3-q68",
+      "part": "2",
+      "stem": "Ramu is _____ honest man.\nFill in the blank with correct option.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "the",
+        "of",
+        "an",
+        "a"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 69,
+      "id": "c3-q69",
+      "part": "2",
+      "stem": "I am angry _____ you.\nFill in the blank with the correct option.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "by",
+        "with",
+        "on",
+        "upon"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 70,
+      "id": "c3-q70",
+      "part": "2",
+      "stem": "Among the students, the poor _____ were given uniform and books free of cost.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "once",
+        "one",
+        "one’s",
+        "ones"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 71,
+      "id": "c3-q71",
+      "part": "3",
+      "stem": "ಡಿಫಾಲ್ಟ್ ಆಗಿ ನಾವು _____ ಸಂಖ್ಯೆಯ ಎಕ್ಸೆಲ್ ಶೀಟ್‌ಗಳನ್ನು ವರ್ಕ್ ಬುಕ್‌ನಲ್ಲಿ ನೋಡಬಹುದು.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "n": 72,
+      "id": "c3-q72",
+      "part": "3",
+      "stem": "DVD ಅಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಡಿಜಿ ವರ್ಸಟೈಲ್ ಡಿಸ್ಕ್",
+        "ಡಿಜಿ ವೀಡಿಯೋ ಡಿಸ್ಕ್",
+        "ಡಿಜಿಟಲ್ ವೀಡಿಯೋ ಡಿಸ್ಕ್",
+        "ಡಿಜಿಟಲ್ ವರ್ಸಟೈಲ್ ಡಿಸ್ಕ್"
+      ],
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "n": 73,
+      "id": "c3-q73",
+      "part": "3",
+      "stem": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅಂತರ್ಜಾಲವನ್ನು ಪ್ರವೇಶಿಸಲು ಬಳಸುವ ವೆಬ್ ಬ್ರೌಸರ್ ಆಗಿದೆ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಮೋಜಿಲ್ಲಾ ಫೈರ್‌ಫಾಕ್ಸ್",
+        "ಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ",
+        "ಇಂಟರ್ನೆಟ್ ಎಕ್ಸ್‌ಪ್ಲೋರರ್",
+        "ಗೂಗಲ್ ಕ್ರೋಮ್"
+      ],
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "n": 74,
+      "id": "c3-q74",
+      "part": "3",
+      "stem": "LAN ಎಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಲೋಕೇಶನ್ ಏರಿಯಾ ನೆಟ್‌ವರ್ಕ್",
+        "ಲೋಕಲೈಸ್‌ಡ್ ಏರಿಯಾ ನೆಟ್‌ವರ್ಕ್",
+        "ಲೋಕಲ್ ಏರಿಯಾ ನೆಟ್‌ವರ್ಕ್",
+        "ಲ್ಯಾಂಡ್ ಏರಿಯಾ ನೆಟ್‌ವರ್ಕ್"
+      ],
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "n": 75,
+      "id": "c3-q75",
+      "part": "3",
+      "stem": "ಕಂಪ್ಯೂಟರ್‌ನ ಪಿತಾಮಹ ಯಾರು ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಹರ್ಮನ್ ಹಾಲೆರಿತ್",
+        "ಲೆಬ್ನಿಜ್",
+        "ಬ್ಲೇಯ್ಸ್ ಪಾಸ್ಕಲ್",
+        "ಚಾರ್ಲ್ಸ್ ಬ್ಯಾಬೇಜ್"
+      ],
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "n": 76,
+      "id": "c3-q76",
+      "part": "3",
+      "stem": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಇನ್‌ಪುಟ್ ಸಾಧನವಲ್ಲ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಜಾಯ್‌ಸ್ಟಿಕ್",
+        "ಮಾನಿಟರ್",
+        "ಕೀಬೋರ್ಡ್",
+        "ಮೌಸ್"
+      ],
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "n": 77,
+      "id": "c3-q77",
+      "part": "3",
+      "stem": "ಪ್ರಮುಖ ಡೇಟಾದ ನಷ್ಟವನ್ನು ತಡೆಯಲು ಅವುಗಳನ್ನು ಮತ್ತೊಂದು ಸ್ಥಳಕ್ಕೆ ನಕಲಿಸುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು _____ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ನೇವಿಗೇಶನ್",
+        "ಬ್ಯಾಕ್‌ಅಪ್",
+        "ಅಟ್ಯಾಚ್‌ಮೆಂಟ್",
+        "ಸ್ಪ್ಯಾಮ್"
+      ],
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "n": 78,
+      "id": "c3-q78",
+      "part": "3",
+      "stem": "ಪತ್ರಗಳು ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ರಚಿಸಲು ಯಾವ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಬಳಸಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "MS-ಪವರ್‌ಪಾಯಿಂಟ್",
+        "MS-ಅಕ್ಸೆಸ್",
+        "MS-ವರ್ಡ್",
+        "MS-ಎಕ್ಸೆಲ್"
+      ],
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "n": 79,
+      "id": "c3-q79",
+      "part": "3",
+      "stem": "ಗಣಕಯಂತ್ರದ ಭೌತಿಕ ಘಟಕಗಳನ್ನು _____ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಹೈ ಲೆವೆಲ್ ಭಾಷೆ",
+        "ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್",
+        "ಸಾಫ್ಟ್‌ವೇರ್",
+        "ಹಾರ್ಡ್‌ವೇರ್"
+      ],
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "n": 80,
+      "id": "c3-q80",
+      "part": "3",
+      "stem": "ಯಾವುದು ಅತಿ ವೇಗವಾಗಿ ಕೆಲಸ ಮಾಡುವ ಗಣಕಯಂತ್ರ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಮಿನಿ ಕಂಪ್ಯೂಟರ್",
+        "ಸೂಪರ್ ಕಂಪ್ಯೂಟರ್",
+        "ಮೈನ್‌ಫ್ರೇಮ್ ಕಂಪ್ಯೂಟರ್",
+        "ಮೈಕ್ರೋ ಕಂಪ್ಯೂಟರ್"
+      ],
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "n": 81,
+      "id": "c3-q81",
+      "part": "3",
+      "stem": "ALU ಎಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಅಪ್ಲಿಕೇಶನ್ ಲಾಜಿಕ್ ಯೂನಿಟ್",
+        "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ",
+        "ಅರಿತ್‌ಮೆಟಿಕ್ ಲಾಜಿಕ್ ಯೂನಿಟ್",
+        "Array ಲಾಜಿಕ್ ಯೂನಿಟ್"
+      ],
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "n": 82,
+      "id": "c3-q82",
+      "part": "3",
+      "stem": "ಒಂದು ಸಂಸ್ಥೆಯೊಳಗಿನ ವ್ಯವಸ್ಥೆಗಳ ಜಾಲವನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಇಂಟ್ರಾನೆಟ್",
+        "ಟೆಲ್‌ನೆಟ್",
+        "ಇಂಟರ್‌ನೆಟ್",
+        "ಎಕ್ಸ್‌ಟ್ರಾನೆಟ್"
+      ],
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "n": 83,
+      "id": "c3-q83",
+      "part": "3",
+      "stem": "ISP ಎಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಇಂಟ್ರಾನೆಟ್ ಸರ್ವರ್ ಪ್ರೊವೈಡರ್",
+        "ಇಂಟರ್‌ನೆಟ್ ಸರ್ವರ್ ಪ್ರೊವೈಡರ್",
+        "ಇಂಟ್ರಾನೆಟ್ ಸರ್ವಿಸ್ ಪ್ರೊವೈಡರ್",
+        "ಇಂಟರ್‌ನೆಟ್ ಸರ್ವಿಸ್ ಪ್ರೊವೈಡರ್"
+      ],
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "n": 84,
+      "id": "c3-q84",
+      "part": "3",
+      "stem": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ವಿಂಡೋಸ್ _____.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಒಂದು ಡೇಟಾಬೇಸ್ ಪ್ರೋಗ್ರಾಮ್",
+        "ಒಂದು ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಲಾಂಗ್ವೇಜ್",
+        "ಒಂದು ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್",
+        "ಒಂದು ವರ್ಡ್ ಪ್ರೊಸೆಸರ್"
+      ],
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "n": 85,
+      "id": "c3-q85",
+      "part": "3",
+      "stem": "ಯಾವ ಸಾಫ್ಟ್‌ವೇರ್, ಸ್ಲೈಡ್ ಆಧಾರಿತ ಪ್ರಸ್ತುತಿಯನ್ನು ರಚಿಸಲು ಬಳಕೆದಾರರಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "MS-ಅಕ್ಸೆಸ್",
+        "MS-ಪವರ್ ಪಾಯಿಂಟ್",
+        "MS-ವರ್ಡ್",
+        "MS-ಔಟ್‌ಲುಕ್"
+      ],
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "n": 86,
+      "id": "c3-q86",
+      "part": "3",
+      "stem": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಕ್ರಮದಲ್ಲಿ, ಒಂದರ ನಂತರ ಮತ್ತೊಂದು ದಾಖಲೆಗಳು ಸಂಗ್ರಹ (ಸ್ಟೋರ್) ಆಗುವುದನ್ನು ಏನೆನ್ನುತ್ತಾರೆ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಸಿಕ್ವೆನ್ಸಿಯಲ್ ಫೈಲ್",
+        "ಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ",
+        "ಡೈರೆಕ್ಟ್ ಫೈಲ್",
+        "ರ್ಯಾಂಡಮ್ ಫೈಲ್"
+      ],
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "n": 87,
+      "id": "c3-q87",
+      "part": "3",
+      "stem": "ಇಂಟರ್‌ನೆಟ್ ಬಳಕೆಗಳು",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಶೇರಿಂಗ್",
+        "ಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ",
+        "ಆನ್‌ಲೈನ್ ಕಮ್ಯುನಿಕೇಶನ್",
+        "ಫೀಡ್‌ಬ್ಯಾಕ್"
+      ],
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "n": 88,
+      "id": "c3-q88",
+      "part": "3",
+      "stem": "ಮೊದಲ ಯಾಂತ್ರಿಕ ಲೆಕ್ಕಾಚಾರದ ಸಾಧನ (First mechanical calculating device)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ENIAC",
+        "UNIVAC",
+        "ಅಬಾಕಸ್",
+        "ಪಾಸ್ಕಲೈನ್"
+      ],
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "n": 89,
+      "id": "c3-q89",
+      "part": "3",
+      "stem": "MS-ಪವರ್ ಪಾಯಿಂಟ್ ಪ್ರಸ್ತುತಿಯಲ್ಲಿ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಎರಡನ್ನೂ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ",
+        "ಎರಡನ್ನೂ ಸೇರಿಸಬಹುದು",
+        "ಧ್ವನಿ ತುಣುಕುಗಳನ್ನು ಸೇರಿಸಬಹುದು",
+        "ಚಲನಚಿತ್ರ ತುಣುಕುಗಳನ್ನು ಸೇರಿಸಬಹುದು"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 90,
+      "id": "c3-q90",
+      "part": "3",
+      "stem": "MS-ಪವರ್ ಪಾಯಿಂಟ್‌ನಲ್ಲಿ ಸಂಪೂರ್ಣ ಸ್ಲೈಡ್ ಶೋ ನೋಡಲು ಯಾವುದು ಶಾರ್ಟ್ ಕಟ್ ಕೀ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "F2",
+        "F12",
+        "F7",
+        "F5"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 91,
+      "id": "c3-q91",
+      "part": "3",
+      "stem": "ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ನಲ್ಲಿರುವ ಮೂಲ ಘಟಕ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಟೇಬಲ್",
+        "ಸೆಲ್",
+        "ವರ್ಕ್‌ಶೀಟ್",
+        "ವರ್ಕ್‌ಬುಕ್"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 92,
+      "id": "c3-q92",
+      "part": "3",
+      "stem": "ATM ಎಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಅರಿತ್‌ಮ್ಯಾಟಿಕ್ ಟೆಲ್ಲರ್ ಮೆಷೀನ್",
+        "ಆರೆ ಟೆಲ್ಲರ್ ಮೆಷೀನ್",
+        "ಆಟೋಮ್ಯಾಟಿಕ್ ಟೆಲ್ಲರ್ ಮೆಷೀನ್",
+        "ಆಟೋಮೇಟೆಡ್ ಟೆಲ್ಲರ್ ಮೆಷೀನ್"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 93,
+      "id": "c3-q93",
+      "part": "3",
+      "stem": "WWW ಎಂದರೆ ಏನು ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ವೆಬ್ ವರ್ಲ್ಡ್ ವೈಡ್",
+        "ವರ್ಲ್ಡ್ ವೈಡ್ ವೆಬ್",
+        "ವರ್ಲ್ಡ್ ಹೋಲ್ ವೆಬ್",
+        "ವೈಡ್ ವರ್ಲ್ಡ್ ವೆಬ್"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 94,
+      "id": "c3-q94",
+      "part": "3",
+      "stem": "ಯಾವುದೇ ಕಂಪ್ಯೂಟರ್ ಸಿಸ್ಟಮ್‌ನ ಮೆದುಳು ಯಾವುದು ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಮೆಮೊರಿ ಯೂನಿಟ್",
+        "ಕಂಟ್ರೋಲ್ ಯೂನಿಟ್",
+        "ALU",
+        "CPU"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 95,
+      "id": "c3-q95",
+      "part": "3",
+      "stem": "ಇವುಗಳಲ್ಲಿ ಯಾವುದು ಔಟ್‌ಪುಟ್ ಸಾಧನವಲ್ಲ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಸ್ಪೀಕರ್",
+        "ಮಾನಿಟರ್",
+        "ಕೀಬೋರ್ಡ್",
+        "ಪ್ರಿಂಟರ್"
+      ],
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "n": 96,
+      "id": "c3-q96",
+      "part": "3",
+      "stem": "ವರ್ಡ್ ಫೈಲ್‌ನ ವಿಸ್ತರಣೆ ಏನು ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        ".doc",
+        ".txt",
+        ".ppt",
+        ".dot"
+      ],
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "n": 97,
+      "id": "c3-q97",
+      "part": "3",
+      "stem": "ಡಾಕ್ಯುಮೆಂಟ್‌ನಿಂದ ಆಯ್ದ ಮಾಹಿತಿಯನ್ನು ನಕಲಿಸಲು ಶಾರ್ಟ್ ಕಟ್ ಕೀ ಯಾವುದು ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ctrl + P",
+        "ctrl + X",
+        "ctrl + V",
+        "ctrl + C"
+      ],
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "n": 98,
+      "id": "c3-q98",
+      "part": "3",
+      "stem": "E-mail ಎಂದರೆ",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಎನ್‌ಹ್ಯಾನ್ಸ್‌ಡ್ ಮೇಲ್",
+        "ಎಲೆಕ್ಟಿಕ್ ಮೇಲ್",
+        "ಎಲೆಕ್ಟ್ರಿಕಲ್ ಮೇಲ್",
+        "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಮೇಲ್"
+      ],
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "n": 99,
+      "id": "c3-q99",
+      "part": "3",
+      "stem": "Mbps ಅನ್ನು ವಿಸ್ತರಿಸಿ.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "ಮೆಗಾ ಬಿಟ್ಸ್ ಪರ್ ಸೆಕೆಂಡ್",
+        "ಮಿನಿ ಬಿಟ್ಸ್ ಪರ್ ಸೆಕೆಂಡ್",
+        "ಮೆಗಾ ಬೈಟ್ಸ್ ಪರ್ ಸೆಕೆಂಡ್",
+        "ಮಿನಿ ಬೈಟ್ಸ್ ಪರ್ ಸೆಕೆಂಡ್"
+      ],
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "n": 100,
+      "id": "c3-q100",
+      "part": "3",
+      "stem": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಪ್ರಾಥಮಿಕ ಸ್ಮರಣೆ (Primary Memory) ಯಾಗಿದೆ ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionText": [
+        "CDROM",
+        "EPROM",
+        "RAM",
+        "ROM"
+      ],
+      "sourcePages": [
+        20
+      ]
+    }
+  ]
+}
