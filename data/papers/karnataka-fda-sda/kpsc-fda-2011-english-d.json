@@ -1,0 +1,2181 @@
+{
+  "id": "kpsc-fda-2011-english-d",
+  "exam": "KPSC",
+  "subject": "FDA · General English (Archive)",
+  "year": 2011,
+  "session": "2011 archive",
+  "date": "2011",
+  "shift": "Version D · E-I",
+  "duration": 120,
+  "maxMarks": 150,
+  "source": "Owner-supplied KPSC General English E-I/2011 Version D booklet. The booklet gives the year only; no examination date is claimed. The original questions, wording, answer options and directions are retained. No answer key is imported",
+  "sourceAttribution": {
+    "description": "The reading passage for questions 21–25 is the booklet’s adaptation of",
+    "title": "Religion",
+    "credit": "Wikipedia contributors, 28 March 2011 revision",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=421207907",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sourcePermission": "User supplied the question booklet and requested digitisation for BioSins; separate publication licence not independently established.",
+  "keySource": "https://kpsc.kar.nic.in/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General English",
+      "count": 100,
+      "limit": 100,
+      "positive": 1.5,
+      "negative": 0
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "a-q1",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\n_____ he would say if he learnt that his spectacles were broken, I kept silent about it.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Knowing what",
+        "Thinking what",
+        "Thinking that",
+        "Learning what"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 2,
+      "id": "a-q2",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\n_____ I would hand over the money to the police.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "If I was you",
+        "If I am you",
+        "If I were you",
+        "If I would have been you"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "id": "a-q3",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\n_____ had he entered the hotel than it started raining hard.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Soon",
+        "Just",
+        "No sooner",
+        "When"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "id": "a-q4",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\nHad you the faintest idea of how much you have hurt her feelings, you would _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "not have acted the way you did",
+        "have acted that way",
+        "apologise",
+        "care"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "id": "a-q5",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\nHe was _____ good to be a cheat.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "so",
+        "no",
+        "all",
+        "too"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 6,
+      "id": "a-q6",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\n_____ he seen it rain so hard!",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Not before and all",
+        "When",
+        "Never before had",
+        "Before and all"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 7,
+      "id": "a-q7",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\n_____ several early setbacks, he went to complete his education.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Despite of",
+        "Despite",
+        "Inspite",
+        "Although"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 8,
+      "id": "a-q8",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\n_____ I never met him in all my life.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Truthfully",
+        "Factually",
+        "In the fact",
+        "To tell you the truth"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 9,
+      "id": "a-q9",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\nLend your ears, _____ your heart.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "not but",
+        "only not",
+        "but not",
+        "alone, never"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 10,
+      "id": "a-q10",
+      "part": "1",
+      "stem": "Directions: Questions (1-10) contain sentences with a blank. Options (1), (2), (3) and (4) have words/phrases which complete these sentences. Darken the number which provides the right choice.\n\nHe went to the tree several times, _____ found anything miraculous about it.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "however",
+        "never",
+        "and always",
+        "but never"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "n": 11,
+      "id": "a-q11",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nThe judge described the story of the witness as ... (something that cannot be believed)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "In...",
+        "De...",
+        "Sub...",
+        "Ultra..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 12,
+      "id": "a-q12",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nThe police tried to ... the tension by keeping a low profile. (prevent from becoming explosive)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Al...",
+        "Cycl...",
+        "De...",
+        "Un..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 13,
+      "id": "a-q13",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nGood teachers don’t just fill in facts. They ... a purpose into the lives of their students. (to fill)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Re...",
+        "In..",
+        "Sub...",
+        "Poly..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 14,
+      "id": "a-q14",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nGrammatically this sentence is acceptable, but some of the words you have used are ... (old fashioned)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Quasi...",
+        "Uni...",
+        "Arch...",
+        "Anti..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 15,
+      "id": "a-q15",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nWe were left with no ... but to walk in the rain. (no other option)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Alter...",
+        "Ultra...",
+        "Im...",
+        "In..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 16,
+      "id": "a-q16",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nHis grandfather left him with a .... amount of money. (huge)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sub...",
+        "Sum..",
+        "Im...",
+        "In..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 17,
+      "id": "a-q17",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nThe doctors did not find anything .... in his behaviour (not usual)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ab...",
+        "In...",
+        "Peri...",
+        "Ad..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 18,
+      "id": "a-q18",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nHis gastric problems were .... (cannot be cured)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Un...",
+        "Im...",
+        "In...",
+        "Ad..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 19,
+      "id": "a-q19",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nMan has always dreamt of ... the world. (to go round)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Un...",
+        "Circum...",
+        "En...",
+        "Sub..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 20,
+      "id": "a-q20",
+      "part": "1",
+      "stem": "Directions: Questions (11-20) are designed to test your ability to use the right prefix. Darken the correct option from (1), (2), (3) and (4). The meaning of the desired word is given in the bracket.\n\nThe minister refused to express his opinion on the matter as it was ... (to be under the active consideration of a law court)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Under...",
+        "Be...",
+        "Sub...",
+        "Alter..."
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "n": 21,
+      "id": "a-q21",
+      "part": "1",
+      "stem": "Directions: Read the following passage and darken the correct option (1), (2), (3) or (4) against questions (21-25).\n\nPassage\n\nReligion is a cultural system that creates powerful and long-lasting meaning, by establishing symbols that relate humanity to beliefs and values. Many religions have narratives, symbols, traditions and sacred histories that are intended to give meaning to life or to explain the origin of life or the universe. They tend to derive morality, ethics, religious laws or a preferred lifestyle from their ideas about the cosmos and human nature.\n\nThe word religion is sometimes used interchangeably with faith or belief system, but religion differs from private belief in that it has a public aspect. Most religions have organized behaviours, including clerical hierarchies, a definition of what constitutes adherence or membership, congregations of laity, regular meetings or services for the purposes of veneration of a deity or for prayer, holy places (either natural or architectural), and/or scriptures. The practice of a religion may also include sermons, commemoration of the activities of a God or Gods, sacrifices, festivals, feasts, trance, initiations, funerary services, matrimonial services, meditation, music, art, dance, public service, or other aspects of human culture.\n\nThe development of religion has taken different forms in different cultures. Some religions place an emphasis on belief, while others emphasize practice. Some religions focus on the subjective experience of the religious individual, while others consider the activities of the religious community to be most important. Some religions claim to be universal, believing their laws and cosmology to be binding for everyone, while others are intended to be practiced only by a closely defined or localized group. In many places religion has been associated with public institutions such as education, hospitals, the family, Government and political hierarchies.\n\nSome academics studying the subject have divided religions into three broad categories: world religions, a term which refers to transcultural, international faiths; indigenous religions, which refers to smaller, culture-specific or nation-specific religious groups; and new religious movements, which refers to recently developed faiths. One modern academic theory of religion, social constructionism, says that religion is a modern concept that suggests all spiritual practice and worship follows a model similar to Christianity, and thus religion, as a concept, has been applied inappropriately to non-Western cultures.\n\nReligion can be broadly divided into",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Two categories: Western and Eastern",
+        "Three categories",
+        "Academic and non-academic",
+        "Modern and ancient"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 22,
+      "id": "a-q22",
+      "part": "1",
+      "stem": "Directions: Read the following passage and darken the correct option (1), (2), (3) or (4) against questions (21-25).\n\nPassage\n\nReligion is a cultural system that creates powerful and long-lasting meaning, by establishing symbols that relate humanity to beliefs and values. Many religions have narratives, symbols, traditions and sacred histories that are intended to give meaning to life or to explain the origin of life or the universe. They tend to derive morality, ethics, religious laws or a preferred lifestyle from their ideas about the cosmos and human nature.\n\nThe word religion is sometimes used interchangeably with faith or belief system, but religion differs from private belief in that it has a public aspect. Most religions have organized behaviours, including clerical hierarchies, a definition of what constitutes adherence or membership, congregations of laity, regular meetings or services for the purposes of veneration of a deity or for prayer, holy places (either natural or architectural), and/or scriptures. The practice of a religion may also include sermons, commemoration of the activities of a God or Gods, sacrifices, festivals, feasts, trance, initiations, funerary services, matrimonial services, meditation, music, art, dance, public service, or other aspects of human culture.\n\nThe development of religion has taken different forms in different cultures. Some religions place an emphasis on belief, while others emphasize practice. Some religions focus on the subjective experience of the religious individual, while others consider the activities of the religious community to be most important. Some religions claim to be universal, believing their laws and cosmology to be binding for everyone, while others are intended to be practiced only by a closely defined or localized group. In many places religion has been associated with public institutions such as education, hospitals, the family, Government and political hierarchies.\n\nSome academics studying the subject have divided religions into three broad categories: world religions, a term which refers to transcultural, international faiths; indigenous religions, which refers to smaller, culture-specific or nation-specific religious groups; and new religious movements, which refers to recently developed faiths. One modern academic theory of religion, social constructionism, says that religion is a modern concept that suggests all spiritual practice and worship follows a model similar to Christianity, and thus religion, as a concept, has been applied inappropriately to non-Western cultures.\n\nPowerful and long-lasting meaning is created by",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Humanity",
+        "Symbols",
+        "Beliefs and values",
+        "Cultural system"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 23,
+      "id": "a-q23",
+      "part": "1",
+      "stem": "Directions: Read the following passage and darken the correct option (1), (2), (3) or (4) against questions (21-25).\n\nPassage\n\nReligion is a cultural system that creates powerful and long-lasting meaning, by establishing symbols that relate humanity to beliefs and values. Many religions have narratives, symbols, traditions and sacred histories that are intended to give meaning to life or to explain the origin of life or the universe. They tend to derive morality, ethics, religious laws or a preferred lifestyle from their ideas about the cosmos and human nature.\n\nThe word religion is sometimes used interchangeably with faith or belief system, but religion differs from private belief in that it has a public aspect. Most religions have organized behaviours, including clerical hierarchies, a definition of what constitutes adherence or membership, congregations of laity, regular meetings or services for the purposes of veneration of a deity or for prayer, holy places (either natural or architectural), and/or scriptures. The practice of a religion may also include sermons, commemoration of the activities of a God or Gods, sacrifices, festivals, feasts, trance, initiations, funerary services, matrimonial services, meditation, music, art, dance, public service, or other aspects of human culture.\n\nThe development of religion has taken different forms in different cultures. Some religions place an emphasis on belief, while others emphasize practice. Some religions focus on the subjective experience of the religious individual, while others consider the activities of the religious community to be most important. Some religions claim to be universal, believing their laws and cosmology to be binding for everyone, while others are intended to be practiced only by a closely defined or localized group. In many places religion has been associated with public institutions such as education, hospitals, the family, Government and political hierarchies.\n\nSome academics studying the subject have divided religions into three broad categories: world religions, a term which refers to transcultural, international faiths; indigenous religions, which refers to smaller, culture-specific or nation-specific religious groups; and new religious movements, which refers to recently developed faiths. One modern academic theory of religion, social constructionism, says that religion is a modern concept that suggests all spiritual practice and worship follows a model similar to Christianity, and thus religion, as a concept, has been applied inappropriately to non-Western cultures.\n\nThe function of sacred histories is to",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Explain creation",
+        "Derive morality",
+        "Create preferred lifestyle",
+        "Create ideas about human nature"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 24,
+      "id": "a-q24",
+      "part": "1",
+      "stem": "Directions: Read the following passage and darken the correct option (1), (2), (3) or (4) against questions (21-25).\n\nPassage\n\nReligion is a cultural system that creates powerful and long-lasting meaning, by establishing symbols that relate humanity to beliefs and values. Many religions have narratives, symbols, traditions and sacred histories that are intended to give meaning to life or to explain the origin of life or the universe. They tend to derive morality, ethics, religious laws or a preferred lifestyle from their ideas about the cosmos and human nature.\n\nThe word religion is sometimes used interchangeably with faith or belief system, but religion differs from private belief in that it has a public aspect. Most religions have organized behaviours, including clerical hierarchies, a definition of what constitutes adherence or membership, congregations of laity, regular meetings or services for the purposes of veneration of a deity or for prayer, holy places (either natural or architectural), and/or scriptures. The practice of a religion may also include sermons, commemoration of the activities of a God or Gods, sacrifices, festivals, feasts, trance, initiations, funerary services, matrimonial services, meditation, music, art, dance, public service, or other aspects of human culture.\n\nThe development of religion has taken different forms in different cultures. Some religions place an emphasis on belief, while others emphasize practice. Some religions focus on the subjective experience of the religious individual, while others consider the activities of the religious community to be most important. Some religions claim to be universal, believing their laws and cosmology to be binding for everyone, while others are intended to be practiced only by a closely defined or localized group. In many places religion has been associated with public institutions such as education, hospitals, the family, Government and political hierarchies.\n\nSome academics studying the subject have divided religions into three broad categories: world religions, a term which refers to transcultural, international faiths; indigenous religions, which refers to smaller, culture-specific or nation-specific religious groups; and new religious movements, which refers to recently developed faiths. One modern academic theory of religion, social constructionism, says that religion is a modern concept that suggests all spiritual practice and worship follows a model similar to Christianity, and thus religion, as a concept, has been applied inappropriately to non-Western cultures.\n\nReligions include",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Interchangeability",
+        "Hospitals",
+        "Organized behaviour",
+        "Study"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 25,
+      "id": "a-q25",
+      "part": "1",
+      "stem": "Directions: Read the following passage and darken the correct option (1), (2), (3) or (4) against questions (21-25).\n\nPassage\n\nReligion is a cultural system that creates powerful and long-lasting meaning, by establishing symbols that relate humanity to beliefs and values. Many religions have narratives, symbols, traditions and sacred histories that are intended to give meaning to life or to explain the origin of life or the universe. They tend to derive morality, ethics, religious laws or a preferred lifestyle from their ideas about the cosmos and human nature.\n\nThe word religion is sometimes used interchangeably with faith or belief system, but religion differs from private belief in that it has a public aspect. Most religions have organized behaviours, including clerical hierarchies, a definition of what constitutes adherence or membership, congregations of laity, regular meetings or services for the purposes of veneration of a deity or for prayer, holy places (either natural or architectural), and/or scriptures. The practice of a religion may also include sermons, commemoration of the activities of a God or Gods, sacrifices, festivals, feasts, trance, initiations, funerary services, matrimonial services, meditation, music, art, dance, public service, or other aspects of human culture.\n\nThe development of religion has taken different forms in different cultures. Some religions place an emphasis on belief, while others emphasize practice. Some religions focus on the subjective experience of the religious individual, while others consider the activities of the religious community to be most important. Some religions claim to be universal, believing their laws and cosmology to be binding for everyone, while others are intended to be practiced only by a closely defined or localized group. In many places religion has been associated with public institutions such as education, hospitals, the family, Government and political hierarchies.\n\nSome academics studying the subject have divided religions into three broad categories: world religions, a term which refers to transcultural, international faiths; indigenous religions, which refers to smaller, culture-specific or nation-specific religious groups; and new religious movements, which refers to recently developed faiths. One modern academic theory of religion, social constructionism, says that religion is a modern concept that suggests all spiritual practice and worship follows a model similar to Christianity, and thus religion, as a concept, has been applied inappropriately to non-Western cultures.\n\nSocial constructionism questions",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Christianity",
+        "Religion as a modern concept",
+        "Universality of the concept of religion",
+        "Western culture"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 26,
+      "id": "a-q26",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nDickens : Novels",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Newspaper : Reader",
+        "Shakespeare : Plays",
+        "Literature : Critic",
+        "Drama : Actor"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 27,
+      "id": "a-q27",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nCourt : Judge",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Temple : Priest",
+        "Kitchen : Cleaner",
+        "Living Room : Children",
+        "Parliament : MPs"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 28,
+      "id": "a-q28",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nCamel : Desert",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ship : Ocean",
+        "Tiger : Forest",
+        "Crocodile : River",
+        "Snake : Grass"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 29,
+      "id": "a-q29",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nMagnet : Iron",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rose : Thorn",
+        "Black : White",
+        "Boy : Girl",
+        "Night : Day"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "n": 30,
+      "id": "a-q30",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nComputer : Electricity",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Carriage : Horse",
+        "Bus : Passengers",
+        "Ship : Water",
+        "Book : Reader"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 31,
+      "id": "a-q31",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nRed : Danger",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Green : Earth",
+        "Orange : Indecision",
+        "Blue : Ocean",
+        "Yellow : Sickness"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 32,
+      "id": "a-q32",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nSky : Earth",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Fire : Water",
+        "Fish : Bird",
+        "Cloud : Dust",
+        "Life : Pleasure"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 33,
+      "id": "a-q33",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nWealth : Generosity",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Poverty : Power",
+        "Might : Kindness",
+        "Beauty : Grandeur",
+        "Victory : Congratulation"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 34,
+      "id": "a-q34",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nYouth : Haste",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Middle age : Contemplation",
+        "Old age : Patience",
+        "Childhood : Dream",
+        "Death : God"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 35,
+      "id": "a-q35",
+      "part": "1",
+      "stem": "Directions: Questions from 26 through to 35 consist of pairs of words/phrases. Indicate from choices given (1), (2), (3) and (4) the pair that best expresses a similar relationship to that of the given pair.\nExample: EASY : DIFFICULT\n(1) High : Low\n(2) Far : Distant\n(3) Money : Wealth\n(4) Fly : Sky\nThe Answer is (1): Easy : Difficult expresses opposition and opposition is found in pair (1).\n\nGold : Iron",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Silver : Platinum",
+        "Dog : Master",
+        "Rose : Weed",
+        "Aluminium : Hindalium"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 36,
+      "id": "a-q36",
+      "part": "1",
+      "stem": "Directions: Each of the questions (36-40) contains a sentence with a blank which you should fill using appropriate alternatives from (1), (2), (3) or (4).\n\nDid you _____ the news on the TV yesterday ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "See",
+        "Look at",
+        "Watch",
+        "View"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 37,
+      "id": "a-q37",
+      "part": "1",
+      "stem": "Directions: Each of the questions (36-40) contains a sentence with a blank which you should fill using appropriate alternatives from (1), (2), (3) or (4).\n\nOf her many qualities, the one that stands out most is how she was _____ in organizing house-parties.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Adopt",
+        "Adept",
+        "Adapt",
+        "Android"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 38,
+      "id": "a-q38",
+      "part": "1",
+      "stem": "Directions: Each of the questions (36-40) contains a sentence with a blank which you should fill using appropriate alternatives from (1), (2), (3) or (4).\n\nWith the money that his father gave him, he bought some _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Earth",
+        "Ground",
+        "Field",
+        "Land"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 39,
+      "id": "a-q39",
+      "part": "1",
+      "stem": "Directions: Each of the questions (36-40) contains a sentence with a blank which you should fill using appropriate alternatives from (1), (2), (3) or (4).\n\nThe proverb, “all that glitter is not gold” suggests that we should not be fooled by _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Vision",
+        "Site",
+        "Sight",
+        "Looks"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 40,
+      "id": "a-q40",
+      "part": "1",
+      "stem": "Directions: Each of the questions (36-40) contains a sentence with a blank which you should fill using appropriate alternatives from (1), (2), (3) or (4).\n\nMany of his admirers were _____ from respectable families.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Females",
+        "Woman",
+        "Women",
+        "Womans"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "n": 41,
+      "id": "a-q41",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Pnumonia",
+        "Pneumonea",
+        "Pneumonia",
+        "Pneumoinea"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 42,
+      "id": "a-q42",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Closetted",
+        "Closeted",
+        "Closseted",
+        "Closseetted"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 43,
+      "id": "a-q43",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sanctimonious",
+        "Sanctimoneous",
+        "Sanctemonious",
+        "Sanctemoneous"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 44,
+      "id": "a-q44",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Paraphernelia",
+        "Paraphernalia",
+        "Parapharnalia",
+        "Parapharnalea"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 45,
+      "id": "a-q45",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Cocketry",
+        "Cockettery",
+        "Coquetry",
+        "Cocquetry"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 46,
+      "id": "a-q46",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Endengar",
+        "Endenger",
+        "Engender",
+        "Engander"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 47,
+      "id": "a-q47",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Travelling",
+        "Traveling",
+        "Travailing",
+        "Travling"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 48,
+      "id": "a-q48",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Afiliation",
+        "Afilliation",
+        "Afiliacion",
+        "Affiliation"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 49,
+      "id": "a-q49",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Honourable",
+        "Honorable",
+        "Hounorable",
+        "Honoureble"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 50,
+      "id": "a-q50",
+      "part": "1",
+      "stem": "Directions: Items from (41-50) contain four sets of spellings. Identify the correct spelling marking (1), (2), (3) or (4).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Debu",
+        "Debut",
+        "Debute",
+        "Dabut"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "n": 51,
+      "id": "a-q51",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nInsipid",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Weak",
+        "Liquidy",
+        "Water",
+        "Groovy"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 52,
+      "id": "a-q52",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nBrandish",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Wave",
+        "Show a brand",
+        "Belong to a band",
+        "Brand"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 53,
+      "id": "a-q53",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nDecrepit",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Without a Receipt",
+        "Immoral",
+        "Weak",
+        "Deceive"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 54,
+      "id": "a-q54",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nFormidable",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Causing shock",
+        "Causing sorrow",
+        "Causing loss of shape",
+        "Causing fear"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 55,
+      "id": "a-q55",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nExceptional",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Excepted",
+        "Outstanding",
+        "Left out",
+        "Objectionable"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 56,
+      "id": "a-q56",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nAmoral",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Immoral",
+        "Moral",
+        "Morally indifferent",
+        "Morally hostile"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 57,
+      "id": "a-q57",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nForsake",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Forgive",
+        "Forget",
+        "Give up",
+        "Give in"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 58,
+      "id": "a-q58",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nSuccumb",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Succulent",
+        "Resist",
+        "Yield",
+        "Agree"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 59,
+      "id": "a-q59",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nDesist",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Resist",
+        "Abstain",
+        "Retain",
+        "Insist"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 60,
+      "id": "a-q60",
+      "part": "1",
+      "stem": "Directions: The following ten items (51-60) test your skill in identifying synonyms (meaning nearest to the given word). Select the response (1), (2), (3) or (4) which is nearest in meaning by darkening the number related to your answer.\n\nCretin",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Wrinkled",
+        "Gathered up",
+        "Stupid",
+        "Bland"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "n": 61,
+      "id": "a-q61",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nPittance",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Large",
+        "Small",
+        "Ridiculous",
+        "Serious"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 62,
+      "id": "a-q62",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nImminent",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Eminent",
+        "Belated",
+        "Bright",
+        "Dull"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 63,
+      "id": "a-q63",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nExhilarate",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Gladden",
+        "Speed up",
+        "Sadden",
+        "Weaken"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 64,
+      "id": "a-q64",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nAccede",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Agree",
+        "Refuse",
+        "Over shoot",
+        "Oppose"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 65,
+      "id": "a-q65",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nAscent",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Fall",
+        "Rise",
+        "Raise",
+        "Pronunciation"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 66,
+      "id": "a-q66",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nAscetic",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sour",
+        "Hedonistic",
+        "Sweet",
+        "Austere"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 67,
+      "id": "a-q67",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nApathy",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Pathetic",
+        "Sympathy",
+        "Cruel",
+        "Pathological"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 68,
+      "id": "a-q68",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nHinder",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Lag",
+        "Let go",
+        "Obstruct",
+        "Challenge"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 69,
+      "id": "a-q69",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nVitiate",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Hearten",
+        "Vitalize",
+        "Spoil",
+        "Energise"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 70,
+      "id": "a-q70",
+      "part": "1",
+      "stem": "Directions: The following ten items (61-70) test your skill in identifying antonyms (opposites). Identify the antonyms in the series (1), (2), (3) and (4) and darken the correct option.\n\nSalubrious",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Healing",
+        "Salary Rise",
+        "Touching",
+        "Unhealthy"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "n": 71,
+      "id": "a-q71",
+      "part": "1",
+      "stem": "Directions: The following five items (71-75) test your familiarity with prepositions. Darken the correct option in the series (1), (2), (3) and (4).\n\nHis name was not _____ the list.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "in",
+        "within",
+        "on",
+        "over"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 72,
+      "id": "a-q72",
+      "part": "1",
+      "stem": "Directions: The following five items (71-75) test your familiarity with prepositions. Darken the correct option in the series (1), (2), (3) and (4).\n\nHe followed the order _____ a question.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "during",
+        "for",
+        "without",
+        "to"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 73,
+      "id": "a-q73",
+      "part": "1",
+      "stem": "Directions: The following five items (71-75) test your familiarity with prepositions. Darken the correct option in the series (1), (2), (3) and (4).\n\nHe wept _____ his subordinates.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "in spite of",
+        "in view of",
+        "by virtue of",
+        "in front of"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 74,
+      "id": "a-q74",
+      "part": "1",
+      "stem": "Directions: The following five items (71-75) test your familiarity with prepositions. Darken the correct option in the series (1), (2), (3) and (4).\n\nThey walked _____ the river.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "along",
+        "next to",
+        "off",
+        "in the side of"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 75,
+      "id": "a-q75",
+      "part": "1",
+      "stem": "Directions: The following five items (71-75) test your familiarity with prepositions. Darken the correct option in the series (1), (2), (3) and (4).\n\n_____ his hard work, the marks he scored in the examination are very low.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Notwithstanding",
+        "Considering",
+        "With regard to",
+        "In regard to"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 76,
+      "id": "a-q76",
+      "part": "1",
+      "stem": "Directions: The following five items (76-80) test your familiarity with the use of articles. Darken the correct option in the series (1), (2), (3) and (4).\n\nI read _____ book last week which says that poverty is good!",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "One",
+        "A",
+        "The",
+        "No article"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 77,
+      "id": "a-q77",
+      "part": "1",
+      "stem": "Directions: The following five items (76-80) test your familiarity with the use of articles. Darken the correct option in the series (1), (2), (3) and (4).\n\nHe is _____ MA in English.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "A",
+        "The",
+        "No Article",
+        "An"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 78,
+      "id": "a-q78",
+      "part": "1",
+      "stem": "Directions: The following five items (76-80) test your familiarity with the use of articles. Darken the correct option in the series (1), (2), (3) and (4).\n\n_____ Puranas are ancient Sanskrit texts.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "No Article",
+        "The",
+        "An",
+        "A"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 79,
+      "id": "a-q79",
+      "part": "1",
+      "stem": "Directions: The following five items (76-80) test your familiarity with the use of articles. Darken the correct option in the series (1), (2), (3) and (4).\n\nHe is _____ European by origin.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The",
+        "A",
+        "An",
+        "No Article"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 80,
+      "id": "a-q80",
+      "part": "1",
+      "stem": "Directions: The following five items (76-80) test your familiarity with the use of articles. Darken the correct option in the series (1), (2), (3) and (4).\n\nI am _____ Professor Dumbledore you are looking for!",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "No article",
+        "The",
+        "A",
+        "An"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "n": 81,
+      "id": "a-q81",
+      "part": "1",
+      "stem": "Directions: Fill in the blanks in the following items (81-84) from the options (1), (2), (3) and (4) so as to make meaningful and grammatically correct sentences. Darken the correct option.\n\n_____ are responsible for this act.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "You only",
+        "Yourself",
+        "You alone",
+        "You yourself"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 82,
+      "id": "a-q82",
+      "part": "1",
+      "stem": "Directions: Fill in the blanks in the following items (81-84) from the options (1), (2), (3) and (4) so as to make meaningful and grammatically correct sentences. Darken the correct option.\n\n_____ brave will stand and fight.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "None but the",
+        "All but the",
+        "Only but the",
+        "Seldom do the"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 83,
+      "id": "a-q83",
+      "part": "1",
+      "stem": "Directions: Fill in the blanks in the following items (81-84) from the options (1), (2), (3) and (4) so as to make meaningful and grammatically correct sentences. Darken the correct option.\n\n_____ books I read in my youth, David Copperfield has ever remained green in my mind.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Of some",
+        "Of all the",
+        "Some",
+        "Of some of the"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 84,
+      "id": "a-q84",
+      "part": "1",
+      "stem": "Directions: Fill in the blanks in the following items (81-84) from the options (1), (2), (3) and (4) so as to make meaningful and grammatically correct sentences. Darken the correct option.\n\nYou break the law, and _____ at your own risk.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "you doing that",
+        "you do so",
+        "you would",
+        "you might"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "n": 85,
+      "id": "a-q85",
+      "part": "1",
+      "stem": "Direction: The sentences in questions (85-90) have parts that are grammatically incorrect. Identify the incorrect part and darken the corresponding number.\n\nThe white horse over there (1)\nwas the one (2)\nthat won (3)\nthe race yesterday. (4)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The white horse over there",
+        "was the one",
+        "that won",
+        "the race yesterday."
+      ],
+      "sourcePages": [
+        13
+      ],
+      "stemUnderline": [
+        "The white horse over there",
+        "was the one",
+        "that won",
+        "the race yesterday."
+      ]
+    },
+    {
+      "n": 86,
+      "id": "a-q86",
+      "part": "1",
+      "stem": "Direction: The sentences in questions (85-90) have parts that are grammatically incorrect. Identify the incorrect part and darken the corresponding number.\n\nGandhi was one of the (1)\ngreatest leader (2)\nthat the world (3)\nhas ever seen. (4)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Gandhi was one of the",
+        "greatest leader",
+        "that the world",
+        "has ever seen."
+      ],
+      "sourcePages": [
+        13
+      ],
+      "stemUnderline": [
+        "Gandhi was one of the",
+        "greatest leader",
+        "that the world",
+        "has ever seen."
+      ]
+    },
+    {
+      "n": 87,
+      "id": "a-q87",
+      "part": "1",
+      "stem": "Direction: The sentences in questions (85-90) have parts that are grammatically incorrect. Identify the incorrect part and darken the corresponding number.\n\nHardly had the guests left (1)\nthen he realized (2)\nthat the necklace (3)\nwas missing. (4)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Hardly had the guests left",
+        "then he realized",
+        "that the necklace",
+        "was missing."
+      ],
+      "sourcePages": [
+        13
+      ],
+      "stemUnderline": [
+        "Hardly had the guests left",
+        "then he realized",
+        "that the necklace",
+        "was missing."
+      ]
+    },
+    {
+      "n": 88,
+      "id": "a-q88",
+      "part": "1",
+      "stem": "Direction: The sentences in questions (85-90) have parts that are grammatically incorrect. Identify the incorrect part and darken the corresponding number.\n\nHe was looking (1)\nfor some informations (2)\nin the library (3)\nwhen you arrived. (4)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "He was looking",
+        "for some informations",
+        "in the library",
+        "when you arrived."
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": [
+        "He was looking",
+        "for some informations",
+        "in the library",
+        "when you arrived."
+      ]
+    },
+    {
+      "n": 89,
+      "id": "a-q89",
+      "part": "1",
+      "stem": "Direction: The sentences in questions (85-90) have parts that are grammatically incorrect. Identify the incorrect part and darken the corresponding number.\n\nNone of the books (1)\nrecommended by him (2)\nwere decent enough (3)\nchildren to read. (4)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "None of the books",
+        "recommended by him",
+        "were decent enough",
+        "children to read."
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": [
+        "None of the books",
+        "recommended by him",
+        "were decent enough",
+        "children to read."
+      ]
+    },
+    {
+      "n": 90,
+      "id": "a-q90",
+      "part": "1",
+      "stem": "Direction: The sentences in questions (85-90) have parts that are grammatically incorrect. Identify the incorrect part and darken the corresponding number.\n\nWhen hearing from the headquarters (1)\nthat some important files (2)\nwere misplaced, (3)\nhe promptly disappeared. (4)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "When hearing from the headquarters",
+        "that some important files",
+        "were misplaced,",
+        "he promptly disappeared."
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": [
+        "When hearing from the headquarters",
+        "that some important files",
+        "were misplaced,",
+        "he promptly disappeared."
+      ]
+    },
+    {
+      "n": 91,
+      "id": "a-q91",
+      "part": "1",
+      "stem": "Directions: Questions (91-95) are designed to test your comprehension of words in sentences. Darken the correct option among (1), (2), (3) and (4) that explains the meaning of the underlined words.\n\nPoverty had taught him that forbearance was the best teacher.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Deference",
+        "Respect",
+        "Kindness",
+        "Patience"
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": "forbearance"
+    },
+    {
+      "n": 92,
+      "id": "a-q92",
+      "part": "1",
+      "stem": "Directions: Questions (91-95) are designed to test your comprehension of words in sentences. Darken the correct option among (1), (2), (3) and (4) that explains the meaning of the underlined words.\n\nHe fancied himself as a public speaker but always spoke atrociously.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Badly",
+        "Cautiously",
+        "Cruelly",
+        "Violently"
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": "atrociously"
+    },
+    {
+      "n": 93,
+      "id": "a-q93",
+      "part": "1",
+      "stem": "Directions: Questions (91-95) are designed to test your comprehension of words in sentences. Darken the correct option among (1), (2), (3) and (4) that explains the meaning of the underlined words.\n\nI listened to him till the end, with the full awareness that the veracity of his statements had to be ascertained.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Correctness",
+        "Truthfulness",
+        "Deceitfulness",
+        "Cunning"
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": "veracity"
+    },
+    {
+      "n": 94,
+      "id": "a-q94",
+      "part": "1",
+      "stem": "Directions: Questions (91-95) are designed to test your comprehension of words in sentences. Darken the correct option among (1), (2), (3) and (4) that explains the meaning of the underlined words.\n\nThe MP faced the angry media and adroitly avoided all the awkward questions.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Cunningly",
+        "Carefully",
+        "Cleverly",
+        "Nicely"
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": "adroitly"
+    },
+    {
+      "n": 95,
+      "id": "a-q95",
+      "part": "1",
+      "stem": "Directions: Questions (91-95) are designed to test your comprehension of words in sentences. Darken the correct option among (1), (2), (3) and (4) that explains the meaning of the underlined words.\n\nHe generally wore a look of boredom, but came out with scintillating ideas in science classes.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bright",
+        "Careful",
+        "Experimental",
+        "Proven"
+      ],
+      "sourcePages": [
+        14
+      ],
+      "stemUnderline": "scintillating"
+    },
+    {
+      "n": 96,
+      "id": "a-q96",
+      "part": "1",
+      "stem": "Directions: Read items (96-100) and darken the correct option for each.\n\nYoung Man: “I have never seen a more beautiful woman than her.”\nOlder Man: “Indeed, beauty is in the eye of the beholder. But looking at the power of your glasses, I have my doubts about how that girl looks.”\nThe older man means that",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Beauty is subjective",
+        "The young man might not have seen the girl properly",
+        "The young man wears spectacles",
+        "One must be careful about attractive girls"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 97,
+      "id": "a-q97",
+      "part": "1",
+      "stem": "Directions: Read items (96-100) and darken the correct option for each.\n\nFriend A: “My wife is an angel.”\nFriend B: “I am not so lucky. Mine is still alive.”\nFriend B is :",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Joking",
+        "Sad",
+        "Lying",
+        "Truthful"
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 98,
+      "id": "a-q98",
+      "part": "1",
+      "stem": "Directions: Read items (96-100) and darken the correct option for each.\n\nWife: “How did your speech go yesterday ?”\nHusband: “Well. But the audience was thin when my turn came.”",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "The audience was restless.",
+        "The audience was impatient.",
+        "The audience had lessened.",
+        "The audience had become lean."
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 99,
+      "id": "a-q99",
+      "part": "1",
+      "stem": "Directions: Read items (96-100) and darken the correct option for each.\n\nIt is said in the Bible, “It is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God.” This means",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rich men cannot go to heaven.",
+        "Rich men can go to heaven but it is difficult.",
+        "Rich men need to go through the eye of the needle first before going to heaven.",
+        "Camels go to heaven more easily."
+      ],
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "n": 100,
+      "id": "a-q100",
+      "part": "1",
+      "stem": "Directions: Read items (96-100) and darken the correct option for each.\n\nThe little boy waited patiently till the end and the grandmother gave him the biggest piece of sweet saying, “All good things come to he who waits.”\nThe statement means",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "If you wait long, you will get bigger rewards",
+        "Grandmothers love little children",
+        "Grandmothers have a lot of patience with young children",
+        "Patience is a virtue that is finally rewarded"
+      ],
+      "sourcePages": [
+        17
+      ]
+    }
+  ]
+}
