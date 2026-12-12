@@ -1,0 +1,2227 @@
+{
+  "id": "kpsc-sda-2021-09-19-gk-d",
+  "exam": "KPSC",
+  "subject": "SDA · General Knowledge (Paper III)",
+  "year": 2021,
+  "session": "September 2021",
+  "date": "19 September 2021",
+  "shift": "Version D · Subject 413",
+  "duration": 90,
+  "maxMarks": 100,
+  "source": "Owner-supplied English and Kannada scans of the same KPSC Version D booklet, matched by question number and option order. The questions reflect the examination date. No answer key is imported.",
+  "sourcePermission": "User supplied the question booklets and requested digitisation for BioSins; separate publication license not independently established.",
+  "keySource": "https://kpsc.kar.nic.in/",
+  "parts": [
+    {
+      "id": "1",
+      "name": "General Knowledge",
+      "count": 100,
+      "limit": 100,
+      "positive": 1,
+      "negative": 0
+    }
+  ],
+  "answerKey": null,
+  "questions": [
+    {
+      "n": 1,
+      "id": "d-q1",
+      "part": "1",
+      "stem": "Who introduced the Postage Stamps first Time in India?\n\nಭಾರತದಲ್ಲಿ ಮೊದಲ ಬಾರಿಗೆ ಅಂಚೆ ಚೀಟಿಯನ್ನು ಜಾರಿಗೊಳಿಸಿದವರು ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Lord Rippon\nಲಾರ್ಡ್ ರಿಪ್ಪನ್",
+        "Lord William Bentinck\nಲಾರ್ಡ್ ವಿಲಿಯಮ್ ಬೆಂಟಿಕ್",
+        "Lord Irwin\nಲಾರ್ಡ್ ಇರ್ವಿನ್",
+        "Lord Dalhousie\nಲಾರ್ಡ್ ಡಾಲ್‌ಹೌಸಿ"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 2,
+      "id": "d-q2",
+      "part": "1",
+      "stem": "Founder of the “Depressed Class League”\n\n“ಡಿಪ್ರೆಸ್ಡ್ ಕ್ಲಾಸ್ ಲೀಗ್” ಸ್ಥಾಪಕ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dr. B.R. Ambedkar\nಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್",
+        "Dr. Babu Jagajivan Ram\nಡಾ. ಬಾಬು ಜಗಜೀವನ ರಾಮ್",
+        "Periyar Ramaswami Nayakar\nಪೆರಿಯಾರ್ ರಾಮಸ್ವಾಮಿ ನಾಯ್ಕರ್",
+        "Jyothi Bhapule\nಜ್ಯೋತಿ ಬಾಪುಲೇ"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 3,
+      "id": "d-q3",
+      "part": "1",
+      "stem": "Who got the “Bharat Ratna” Award in 1963?\n\n1963ರಲ್ಲಿ ಭಾರತ ರತ್ನ ಪ್ರಶಸ್ತಿ ಪಡೆದವರು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "P.V. Kane\nಪಿ.ವಿ. ಕಾಣೆ",
+        "C. Rajagopalachari\nಸಿ. ರಾಜಗೋಪಾಲಾಚಾರಿ",
+        "Annamachari\nಅಣ್ಣಮಾಚಾರಿ",
+        "C.V. Raman\nಸಿ.ವಿ. ರಾಮನ್"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 4,
+      "id": "d-q4",
+      "part": "1",
+      "stem": "King Cobra research station in Karnataka is located at\n\nಕರ್ನಾಟಕದಲ್ಲಿ ಎಲ್ಲಿ ಕಾಳಿಂಗಸರ್ಪ ಸಂಶೋಧನಾ ಕೇಂದ್ರವಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Agumbe\nಆಗುಂಬೆ",
+        "Subramanya\nಸುಬ್ರಹ್ಮಣ್ಯ",
+        "Kushalnagara\nಕುಶಾಲನಗರ",
+        "Dandeli\nದಾಂಡೇಲಿ"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 5,
+      "id": "d-q5",
+      "part": "1",
+      "stem": "Which of the following is mismatched?\n\nಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿ ಹೊಂದಿಕೆಯಾಗಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "H5N1 – Birds\nH5N1 – ಹಕ್ಕಿಗಳು",
+        "H1N1 – Pigs\nH1N1 – ಹಂದಿಗಳು",
+        "NiV – Bats\nNiV – ಬಾವಲಿಗಳು",
+        "KFDV – Cattles\nKFDV – ದನಕರುಗಳು"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 6,
+      "id": "d-q6",
+      "part": "1",
+      "stem": "The name of the butterfly species which is adopted as Karnataka state butterfly is\n\nಕರ್ನಾಟಕ ರಾಜ್ಯದ ಪತಂಗ ಎಂಬುದಾಗಿ ಅಂಗೀಕೃತವಾಗಿರುವಂಥ ಪತಂಗದ ಪ್ರಭೇದದ ಹೆಸರೇನು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Northern Bird wing\nನಾರ್ದರ್ನ್ ಬರ್ಡ್ ವಿಂಗ್",
+        "Blue Mormon\nಬ್ಲೂ ಮೊರಾನ್",
+        "Tailed Jay\nಟೇಲ್ಡ್ ಜೇ",
+        "Southern Bird wing\nಸದರ್‌ನ್ ಬರ್ಡ್ ವಿಂಗ್"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 7,
+      "id": "d-q7",
+      "part": "1",
+      "stem": "Oxygen is transported in blood mainly by\n\nರಕ್ತದಲ್ಲಿ ಮುಖ್ಯವಾಗಿ ಆಮ್ಲಜನಕವು ಈ ಮೂಲಕ ಸಾಗಣೆ ಆಗುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Blood plasma\nರಕ್ತ ಪ್ಲಾಸ್ಮಾ",
+        "Erythrocytes\nಕೆಂಪು ರಕ್ತ ಕಣಗಳು",
+        "Leucocytes\nಬಿಳಿ ರಕ್ತ ಕಣಗಳು",
+        "Thrombocytes\nಥ್ರಂಬೋಸೈಟ್ಸ್‌ಗಳು"
+      ],
+      "sourcePages": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": 8,
+      "id": "d-q8",
+      "part": "1",
+      "stem": "Which of the following is the master gland?\n\n‘ಮಾಸ್ಟರ್ ಗ್ಲ್ಯಾಂಡ್’ ಎಂದು ಯಾವುದನ್ನು ಕರೆಯುತ್ತಾರೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Thyroid\nಥೈರಾಯ್ಡ್",
+        "Pituitary\nಪಿಟ್ಯುಟರಿ",
+        "Pancreas\nಮೇದೋಜೀರಕ ಗ್ರಂಥಿ",
+        "None of the above\nಮೇಲಿನವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        6,
+        6
+      ]
+    },
+    {
+      "n": 9,
+      "id": "d-q9",
+      "part": "1",
+      "stem": "From the following scientists, select the name of Indian ornithologist\n\nಈ ಕೆಳಕಂಡ ವಿಜ್ಞಾನಿಗಳಲ್ಲಿ ಭಾರತದ ಪಕ್ಷಿತಜ್ಞನನ್ನು ಗುರುತಿಸಿ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Abdul Kalam\nಅಬ್ದುಲ್ ಕಲಾಂ",
+        "Swami Nathan\nಸ್ವಾಮಿನಾಥನ್",
+        "Salim Ali\nಸಲೀಂ ಆಲಿ",
+        "C.N.R. Rao\nಸಿ.ಎನ್.ಆರ್. ರಾವ್"
+      ],
+      "sourcePages": [
+        6,
+        6
+      ]
+    },
+    {
+      "n": 10,
+      "id": "d-q10",
+      "part": "1",
+      "stem": "Which of the following is the best source of Vitamin A?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದರಲ್ಲಿ ವಿಟಮಿನ್ ‘ಎ’ ಅತ್ಯಧಿಕ ಪ್ರಮಾಣದಲ್ಲಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Apple\nಸೇಬು",
+        "Banana\nಬಾಳೆಹಣ್ಣು",
+        "Honey\nಜೇನುತುಪ್ಪ",
+        "Lemon\nಲಿಂಬೆಹಣ್ಣು"
+      ],
+      "sourcePages": [
+        6,
+        6
+      ]
+    },
+    {
+      "n": 11,
+      "id": "d-q11",
+      "part": "1",
+      "stem": "India owns patent for\n\nಭಾರತವು ಈ ಕೆಳಗಿನವುಗಳ ಪೇಟೆಂಟ್ ಹೊಂದಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Neem\nಬೇವು",
+        "Turmeric\nಅರಿಶಿನ",
+        "Both (1) and (2)\n(1) ಮತ್ತು (2) ಸಹ",
+        "None of the above\nಮೇಲಿನವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        6,
+        6
+      ]
+    },
+    {
+      "n": 12,
+      "id": "d-q12",
+      "part": "1",
+      "stem": "Penicillin, an antibiotic known as a ‘Wonder drug’ which saved the lives of millions of wounded soldiers during II world war is produced by a\n\nಎರಡನೆಯ ಮಹಾಯುದ್ಧದ ಸಮಯದಲ್ಲಿ ಗಾಯಗೊಂಡ ಲಕ್ಷಾಂತರ ಸೈನಿಕರ ಜೀವವನ್ನು ಉಳಿಸಿದ ಅದ್ಭುತ ಔಷಧ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಪ್ರತಿಜೀವಕ ಪೆನಿಸಿಲಿನ್ ಈ ಕೆಳಗಿನ ಸೂಕ್ಷ್ಮ ಜೀವಾಣುವಿನಿಂದ ತಯಾರಿಸಲ್ಪಡುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bacterium\nಬ್ಯಾಕ್ಟೀರಿಯಂ",
+        "Virus\nವೈರಾಣು",
+        "Actinomycete\nಆಕ್ಟಿನೋಮೈಸೀಟ್",
+        "Fungus\nಶಿಲೀಂಧ್ರ"
+      ],
+      "sourcePages": [
+        6,
+        6
+      ]
+    },
+    {
+      "n": 13,
+      "id": "d-q13",
+      "part": "1",
+      "stem": "The acid found in soil is\n\nಮಣ್ಣಿನಲ್ಲಿ ಕಂಡುಬರುವ ಆಮ್ಲ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Acetic acid\nಅಸೆಟಿಕ್ ಆಮ್ಲ",
+        "Formic acid\nಫಾರ್ಮಿಕ್ ಆಮ್ಲ",
+        "Carbonic acid\nಕಾರ್ಬೋನಿಕ್ ಆಮ್ಲ",
+        "Humic acid\nಹ್ಯೂಮಿಕ್ ಆಮ್ಲ"
+      ],
+      "sourcePages": [
+        6,
+        6
+      ]
+    },
+    {
+      "n": 14,
+      "id": "d-q14",
+      "part": "1",
+      "stem": "Alum purifies muddy water by\n\nಅಲಂ ಮಣ್ಣಿನ ನೀರನ್ನು ______ ನಿಂದ ಶುದ್ಧೀಕರಿಸುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Coagulation\nಹೆಪ್ಪುಗಟ್ಟುವಿಕೆ",
+        "Dialysis\nಡಯಾಲಿಸಸ್",
+        "Absorption\nಹೀರಿಕೊಳ್ಳುವಿಕೆ",
+        "Forming true solution\nನಿಜವಾದ ದ್ರಾವಣವನ್ನು ರೂಪಿಸುವುದು"
+      ],
+      "sourcePages": [
+        7,
+        7
+      ]
+    },
+    {
+      "n": 15,
+      "id": "d-q15",
+      "part": "1",
+      "stem": "In nuclear reactors, ______ is used as moderators.\n\nನ್ಯೂಕ್ಲಿಯ ಕ್ರಿಯಾಕಾರಿಯಲ್ಲಿ ______ ಅನ್ನು ಮಂದಕಾರಿಯಾಗಿ ಬಳಸುತ್ತಾರೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dry ice\nಡ್ರೈ ಐಸ್",
+        "Heavy water\nಭಾರ ಜಲ",
+        "Coke\nಇದ್ದಿಲು",
+        "Hydrogen\nಜಲಜನಕ"
+      ],
+      "sourcePages": [
+        7,
+        7
+      ]
+    },
+    {
+      "n": 16,
+      "id": "d-q16",
+      "part": "1",
+      "stem": "Emission-test in vehicles is done to measure quantity of ______ gas emitted.\n\nವಾಹನಗಳಲ್ಲಿ ಹೊರಸೂಸುವಿಕೆ ಪರೀಕ್ಷೆಯನ್ನು ______ ಅನಿಲದ ಪ್ರಮಾಣವನ್ನು ಅಳೆಯಲು ಮಾಡಲಾಗುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "CO₂",
+        "S₂",
+        "NO",
+        "CO"
+      ],
+      "sourcePages": [
+        7,
+        7
+      ]
+    },
+    {
+      "n": 17,
+      "id": "d-q17",
+      "part": "1",
+      "stem": "Which of the following is responsible for the ‘Minamata’ disease (caused due to water pollution)?\n\nಜಲಮಾಲಿನ್ಯದಿಂದ ಬರುವ ‘ಮಿನಮಟ’ ರೋಗವು ಈ ಕೆಳಕಂಡ ಸಂಯುಕ್ತಗಳಿಂದ ಉಂಟಾಗುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Compounds of Lead\nಸೀಸ",
+        "Compounds of Cadmium\nಕ್ಯಾಡ್ಮಿಯಂ",
+        "Compounds of Mercury\nಪಾದರಸ",
+        "Compounds of Iron\nಕಬ್ಬಿಣ"
+      ],
+      "sourcePages": [
+        7,
+        7
+      ]
+    },
+    {
+      "n": 18,
+      "id": "d-q18",
+      "part": "1",
+      "stem": "Which of the following radiations used for treatment of Cancer?\n\nಕ್ಯಾನ್ಸರ್ ಚಿಕಿತ್ಸೆಗೆ ಈ ಕೆಳಗಿನ ಯಾವ ವಿಕಿರಣಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Alpha\nಆಲ್ಫಾ",
+        "Gamma\nಗಾಮಾ",
+        "Beta\nಬೀಟಾ",
+        "All of these\nಇವುಗಳಲ್ಲಿ ಎಲ್ಲವೂ"
+      ],
+      "sourcePages": [
+        7,
+        7
+      ]
+    },
+    {
+      "n": 19,
+      "id": "d-q19",
+      "part": "1",
+      "stem": "Chlorophyll contains\n\nಕ್ಲೋರೋಫಿಲ್ ______ ಅನ್ನು ಹೊಂದಿರುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Iron complex\nಕಬ್ಬಿಣದ ಸಂಕೀರ್ಣ",
+        "Magnesium complex\nಮೆಗ್ನೀಷಿಯಮ್ ಸಂಕೀರ್ಣ",
+        "Calcium complex\nಕ್ಯಾಲ್ಸಿಯಂ ಸಂಕೀರ್ಣ",
+        "Potassium complex\nಪೊಟ್ಯಾಶಿಯಮ್ ಸಂಕೀರ್ಣ"
+      ],
+      "sourcePages": [
+        7,
+        7
+      ]
+    },
+    {
+      "n": 20,
+      "id": "d-q20",
+      "part": "1",
+      "stem": "Which of the following is not a chemical change?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ರಾಸಾಯನಿಕ ಬದಲಾವಣೆಯಲ್ಲ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Burning of paper\nಕಾಗದವನ್ನು ಸುಡುವುದು",
+        "Conversion of milk to curd\nಹಾಲನ್ನು ಮೊಸರಿಗೆ ಪರಿವರ್ತಿಸುವುದು",
+        "Addition of sugar to water\nನೀರಿಗೆ ಸಕ್ಕರೆ ಸೇರಿಸುವುದು",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ"
+      ],
+      "sourcePages": [
+        8,
+        8
+      ]
+    },
+    {
+      "n": 21,
+      "id": "d-q21",
+      "part": "1",
+      "stem": "When lift is going down with acceleration, the apparent weight of the body is\n\nವೇಗವರ್ಧನೆಯಿಂದ ಲಿಫ್ಟ್ ಕೆಳಗೆ ಚಲಿಸುವಾಗ, ದೇಹದ ಸ್ಪಷ್ಟ ತೂಕ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Less than the true weight\nನಿಜವಾದ ತೂಕಕ್ಕಿಂತ ಕಡಿಮೆ",
+        "More than the true weight\nನಿಜವಾದ ತೂಕಕ್ಕಿಂತ ಹೆಚ್ಚು",
+        "Weightless\nಲಘುವಾದ",
+        "Remain same\nಬದಲಾಗುವುದಿಲ್ಲ"
+      ],
+      "sourcePages": [
+        8,
+        8
+      ]
+    },
+    {
+      "n": 22,
+      "id": "d-q22",
+      "part": "1",
+      "stem": "Optical Fibre works on the principle of\n\nದ್ಯುತಿ ತಂತು ಯಾವ ತತ್ವದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Scattering of light\nಬೆಳಕಿನ ಚದುರುವಿಕೆ",
+        "Total internal absorption\nಒಟ್ಟು ಆಂತರಿಕ ಹೀರಿಕೊಳ್ಳುವಿಕೆ",
+        "Total internal reflection\nಒಟ್ಟು ಆಂತರಿಕ ಪ್ರತಿಫಲನ",
+        "Optical rotation\nದ್ಯುತಿ ಭ್ರಮಣ"
+      ],
+      "sourcePages": [
+        8,
+        8
+      ]
+    },
+    {
+      "n": 23,
+      "id": "d-q23",
+      "part": "1",
+      "stem": "Washing Machine works on the principle of\n\nಬಟ್ಟೆ ಒಗೆಯುವ ಯಂತ್ರವು ಯಾವ ತತ್ವದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "reverse osmosis\nರಿವರ್ಸ್ ಆಸ್ಮೋಸಿಸ್",
+        "diffusion\nಪ್ರಸರಣ",
+        "centrifugation\nಬೇರ್ಪಡಿಸು",
+        "dialysis\nವಿಗಲನ"
+      ],
+      "sourcePages": [
+        8,
+        8
+      ]
+    },
+    {
+      "n": 24,
+      "id": "d-q24",
+      "part": "1",
+      "stem": "At the time of short circuit, the current in the circuit\n\nಶಾರ್ಟ್ ಸರ್ಕ್ಯೂಟ್ ಸಮಯದಲ್ಲಿ, ಸರ್ಕ್ಯೂಟ್‌ನ ಕರೆಂಟ್",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "reduces substantially\nಗಣನೀಯವಾಗಿ ಕಡಿಮೆ ಆಗುವುದು",
+        "does not change\nಬದಲಾಗುವುದಿಲ್ಲ",
+        "increases heavily\nಹೆಚ್ಚು ಹೆಚ್ಚಾಗುತ್ತದೆ",
+        "vary continuously\nನಿರಂತರವಾಗಿ ಬದಲಾಗುತ್ತದೆ"
+      ],
+      "sourcePages": [
+        8,
+        8
+      ]
+    },
+    {
+      "n": 25,
+      "id": "d-q25",
+      "part": "1",
+      "stem": "When we breath in air, nitrogen also goes inside along with oxygen. What is the fate of nitrogen?\n\nನಾವು ಗಾಳಿಯನ್ನು ಉಸಿರಾಡುವಾಗ, ಆಮ್ಲಜನಕದ ಜೊತೆಗೆ ಸಾರಜನಕವನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತೇವೆ. ಸಾರಜನಕದ ವಿಧಿ ಏನು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "It moves along with oxygen into the cells\nಅದು ಆಮ್ಲಜನಕದ ಜೊತೆಗೆ ಕೋಶದಲ್ಲಿ ಚಲಿಸುತ್ತದೆ",
+        "It comes out with the CO₂ during exhalation\nಅದು ಇಂಗಾಲದ ಡೈ ಆಕ್ಸೈಡ್ ಜೊತೆಗೆ ನಿಶ್ವಾಸದ ಸಮಯದಲ್ಲಿ ಹೊರ ಬರುತ್ತದೆ",
+        "It is absorbed only by the nasal cells\nಅದು ಮೂಗಿನ ಕೋಶಗಳಿಂದ ಮಾತ್ರ ಹೀರಿಕೊಳ್ಳುತ್ತದೆ",
+        "Nitrogen concentration is already more in the cells so it is not at all absorbed\nಸಾರಜನಕದ ಪ್ರಮಾಣ ಮೊದಲೇ ಕೋಶದಲ್ಲಿ ತುಂಬ ಇರುವುದರಿಂದ ಅದು ಹೀರಿಕೊಳ್ಳುವುದಿಲ್ಲ"
+      ],
+      "sourcePages": [
+        8,
+        8
+      ]
+    },
+    {
+      "n": 26,
+      "id": "d-q26",
+      "part": "1",
+      "stem": "Which state has recently adopted a new Logo for its Legislature Assembly, which consists of Foxtail Orchid?\n\nಕೆಳಗಿನ ಯಾವ ರಾಜ್ಯವು ತನ್ನ ಶಾಸಕ ಸಭೆಗೆ ಹೊಸ ಲಾಂಛನವನ್ನು (Logo) ಅಳವಡಿಸಿಕೊಂಡಿದೆ ಮತ್ತು ಅದು ಫಾಕ್ಸ್‌ಟೇಲ್ ಆರ್ಕಿಡ್ (Foxtail Orchid)ನ್ನು ಒಳಗೊಂಡಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Arunachal Pradesh\nಅರುಣಾಚಲ ಪ್ರದೇಶ",
+        "Mizoram\nಮಿಜೋರಾಮ್",
+        "Assam\nಅಸ್ಸಾಂ",
+        "Himachal Pradesh\nಹಿಮಾಚಲ ಪ್ರದೇಶ"
+      ],
+      "sourcePages": [
+        9,
+        9
+      ]
+    },
+    {
+      "n": 27,
+      "id": "d-q27",
+      "part": "1",
+      "stem": "Which State of India has decided to establish three capital cities?\n\nಭಾರತದ ಯಾವ ರಾಜ್ಯ ಮೂರು ರಾಜಧಾನಿಗಳನ್ನು ಸ್ಥಾಪಿಸಲು ನಿರ್ಧರಿಸಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Telangana\nತೆಲಂಗಾಣ",
+        "Andhra Pradesh\nಆಂಧ್ರ ಪ್ರದೇಶ",
+        "Rajasthan\nರಾಜಸ್ಥಾನ",
+        "Karnataka\nಕರ್ನಾಟಕ"
+      ],
+      "sourcePages": [
+        9,
+        9
+      ]
+    },
+    {
+      "n": 28,
+      "id": "d-q28",
+      "part": "1",
+      "stem": "First Kissan rail started between which of the following states?\n\nಕೆಳಗಿನ ಯಾವ ರಾಜ್ಯಗಳ ಮಧ್ಯೆ ಪ್ರಥಮ ಕಿಸಾನ್ ರೈಲ್ವೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲಾಯಿತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Karnataka and Maharashtra\nಕರ್ನಾಟಕ ಮತ್ತು ಮಹಾರಾಷ್ಟ್ರ",
+        "Maharashtra and Bihar\nಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ಬಿಹಾರ್",
+        "Maharashtra and Tamil Nadu\nಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ತಮಿಳುನಾಡು",
+        "Kerala and Tamil Nadu\nಕೇರಳ ಮತ್ತು ತಮಿಳುನಾಡು"
+      ],
+      "sourcePages": [
+        9,
+        9
+      ]
+    },
+    {
+      "n": 29,
+      "id": "d-q29",
+      "part": "1",
+      "stem": "How many taluks are added to newly formed Vijaynagar district of Karnataka?\n\nಕರ್ನಾಟಕದ ವಿಜಯನಗರ ಹೊಸ ಜಿಲ್ಲೆಯಲ್ಲಿ ಎಷ್ಟು ತಾಲೂಕುಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "05",
+        "06",
+        "04",
+        "08"
+      ],
+      "sourcePages": [
+        9,
+        9
+      ]
+    },
+    {
+      "n": 30,
+      "id": "d-q30",
+      "part": "1",
+      "stem": "Which of the following district selected as Pilot project to use EVM in 2021 Karnataka Grama Panchayat Election?\n\n2021ರ ಕರ್ನಾಟಕದ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಚುನಾವಣೆಯಲ್ಲಿ EVMನ್ನು ಬಳಸಲು ಈ ಕೆಳಗಿನ ಯಾವ ಜಿಲ್ಲೆಯನ್ನು ಪ್ರಾಯೋಗಿಕ ಯೋಜನೆಯಾಗಿ ಆಯ್ಕೆ ಮಾಡಲಾಗಿತ್ತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Koppal\nಕೊಪ್ಪಳ",
+        "Bidar\nಬೀದರ್",
+        "Bijapur\nಬಿಜಾಪುರ",
+        "Gulbarga\nಗುಲ್ಬರ್ಗಾ"
+      ],
+      "sourcePages": [
+        9,
+        9
+      ]
+    },
+    {
+      "n": 31,
+      "id": "d-q31",
+      "part": "1",
+      "stem": "Who among the following Asian American elected as first Women Vice President of America?\n\nಏಷ್ಯನ್ ಅಮೆರಿಕಾ ಮೂಲದ ಯಾವ ಮಹಿಳೆ ಅಮೆರಿಕಾದ ಪ್ರಥಮ ಮಹಿಳಾ ಉಪಾಧ್ಯಕ್ಷರಾಗಿ ಆಯ್ಕೆಗೊಂಡಿದ್ದಾರೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "George Clinton\nಜಾರ್ಜ್ ಕ್ಲಿಂಟನ್",
+        "Jerry Brown\nಜೇರಿ ಬ್ರೌನ್",
+        "Kamala Harris\nಕಮಲಾ ಹ್ಯಾರಿಸ್",
+        "None of the above\nಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        9,
+        9
+      ]
+    },
+    {
+      "n": 32,
+      "id": "d-q32",
+      "part": "1",
+      "stem": "The word ‘Socialist’ was inserted into the preamble to the Constitution of India through which one of the following Acts?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಕಾಯಿದೆಯ ಪ್ರಕಾರ ಸಮಾಜವಾದ ಎಂಬ ಪದವನ್ನು ಭಾರತದ ಸಂವಿಧಾನ ಪ್ರಸ್ತಾವನೆಯಲ್ಲಿ ಸೇರಿಸಲಾಯಿತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "41st Amendment Act\n41ನೆಯ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ",
+        "42nd Amendment Act\n42ನೆಯ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ",
+        "43rd Amendment Act\n43ನೆಯ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ",
+        "44th Amendment Act\n44ನೆಯ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 33,
+      "id": "d-q33",
+      "part": "1",
+      "stem": "Which of the following era was called the ‘Golden age of Jain Literature’ in the history of Karnataka?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಯುಗವನ್ನು “ಜೈನ ಸಾಹಿತ್ಯದ ಸುವರ್ಣಯುಗ” ಎಂದು ಕರೆಯಲಾಗಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rastrakuta’s\nರಾಷ್ಟ್ರಕೂಟರ ಯುಗ",
+        "Hoysala’s\nಹೊಯ್ಸಳರ ಯುಗ",
+        "Chalukya’s\nಚಾಲುಕ್ಯರ ಯುಗ",
+        "Shatavahana’s\nಶಾತವಾಹನರ ಯುಗ"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 34,
+      "id": "d-q34",
+      "part": "1",
+      "stem": "What was the year, when ‘Gol-Gumbaz’ of Bijapur built?\n\nಬಿಜಾಪುರದ ‘ಗೋಲ್ ಗುಂಬಜ್’ ಅನ್ನು ಕಟ್ಟಿಸಿದ ವರ್ಷ ಯಾವುದು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1620-58",
+        "1627-57",
+        "1561-1568",
+        "None of the above\nಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 35,
+      "id": "d-q35",
+      "part": "1",
+      "stem": "Who was the last Chalukya ruler?\n\nಕೊನೆಯ ಚಾಲುಕ್ಯ ಆಡಳಿತಗಾರ ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kirtivarma-II\nಎರಡನೇ ಕೀರ್ತಿವರ್ಮ",
+        "Dantidurga\nದಂತಿದುರ್ಗ",
+        "Indra-II\nಎರಡನೇ ಇಂದ್ರ",
+        "Karka-I\nಒಂದನೇ ಕರ್ಕ"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 36,
+      "id": "d-q36",
+      "part": "1",
+      "stem": "Who was the author of ‘Talagunda Inscription’?\n\n‘ತಾಳಗುಂದ ಶಾಸನ’ದ ಕರ್ತೃ ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Ravikeerthi\nರವಿಕೀರ್ತಿ",
+        "Kubjakavi\nಕುಬ್ಜಕವಿ",
+        "Harisena\nಹರಿಸೇನ",
+        "None of the above\nಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 37,
+      "id": "d-q37",
+      "part": "1",
+      "stem": "Who hailed Basaveshwara as ‘Martin Luther of Karnataka’?\n\nಯಾರು ಬಸವೇಶ್ವರರನ್ನು ‘ಕರ್ನಾಟಕದ ಮಾರ್ಟಿನ್ ಲೂಥರ್’ ಎಂದು ಹೊಗಳಿದ್ದಾರೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Sir Arthur Myler\nಸರ್ ಆರ್ಥರ್ ಮೈಲರ್",
+        "Bijjala\nಬಿಜ್ಜಳ",
+        "John Pleter\nಜಾನ್ ಪ್ಲೀಟರ್",
+        "Jathveda Muni\nಜಾತವೇದ ಮುನಿ"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 38,
+      "id": "d-q38",
+      "part": "1",
+      "stem": "Who wrote “Hind Swaraj” Book?\n\n“ಹಿಂದ್ ಸ್ವರಾಜ್ಯ” ಪುಸ್ತಕದ ಕರ್ತೃ ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Jawaharlal Nehru\nಜವಾಹರಲಾಲ್ ನೆಹರು",
+        "Motilal Nehru\nಮೋತಿಲಾಲ್ ನೆಹರು",
+        "Gandhiji\nಎಂ.ಕೆ. ಗಾಂಧಿ",
+        "Balagangadhara Tilak\nಬಾಲಗಂಗಾಧರ ತಿಲಕ್"
+      ],
+      "sourcePages": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 39,
+      "id": "d-q39",
+      "part": "1",
+      "stem": "The year of “Mahad Satyagraha” under the leadership of Dr. B.R. Ambedkar?\n\nಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್‌ರವರ ನೇತೃತ್ವದಲ್ಲಿ “ಮಹಾಡ್ ಸತ್ಯಾಗ್ರಹ” ನಡೆದ ವರ್ಷ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1927",
+        "1929",
+        "1930",
+        "1932"
+      ],
+      "sourcePages": [
+        11,
+        11
+      ]
+    },
+    {
+      "n": 40,
+      "id": "d-q40",
+      "part": "1",
+      "stem": "Who published an English Newspaper “Prabhuddha Bharata”?\n\n“ಪ್ರಬುದ್ಧ ಭಾರತ” ಎಂಬ ಆಂಗ್ಲ ಪತ್ರಿಕೆಯನ್ನು ಈ ಕೆಳಗಿನವರಲ್ಲಿ ಯಾರು ಪ್ರಕಟಿಸಿದರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Swami Dayanand Saraswati\nಸ್ವಾಮಿ ದಯಾನಂದ ಸರಸ್ವತಿ",
+        "Raja Ram Mohan Roy\nರಾಜಾರಾಮ ಮೋಹನ್‌ರಾಯ್",
+        "Annie Besant\nಆನಿಬೆಸೆಂಟ್",
+        "Swami Vivekananda\nಸ್ವಾಮಿ ವಿವೇಕಾನಂದ"
+      ],
+      "sourcePages": [
+        11,
+        11
+      ]
+    },
+    {
+      "n": 41,
+      "id": "d-q41",
+      "part": "1",
+      "stem": "Which Governor General introduced “Indian Civil Services” in India?\n\nಭಾರತದಲ್ಲಿ ಪ್ರಥಮ ಬಾರಿಗೆ “ಇಂಡಿಯನ್ ಸಿವಿಲ್ ಸರ್ವೀಸ್” (ಭಾರತ ನಾಗರಿಕ ಸೇವೆ) ಜಾರಿಗೆ ತಂದ ಗವರ್ನರ್ ಜನರಲ್ ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Warren Hastings\nವಾರನ್ ಹೇಸ್ಟಿಂಗ್ಸ್",
+        "Lord Carnwallis\nಲಾರ್ಡ್ ಕಾರ್ನ್‌ವಾಲೀಸ್",
+        "Lord William Bentick\nಲಾರ್ಡ್ ವಿಲಿಯಂ ಬೆಂಟಿಕ್",
+        "Lord Wellesley\nಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿ"
+      ],
+      "sourcePages": [
+        11,
+        11
+      ]
+    },
+    {
+      "n": 42,
+      "id": "d-q42",
+      "part": "1",
+      "stem": "Which treaty ended ‘Battle of Buxar’?\n\nಬಕ್ಸಾರ್ ಕದನವು ಯಾವ ಒಪ್ಪಂದದೊಂದಿಗೆ ಮುಕ್ತಾಯವಾಯಿತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Madras Treaty\nಮದ್ರಾಸ್ ಒಪ್ಪಂದ",
+        "Ali Nagar Treaty\nಅಲಿ ನಗರ ಒಪ್ಪಂದ",
+        "Pondicherry Treaty\nಪಾಂಡಿಚೇರಿ ಒಪ್ಪಂದ",
+        "Allahabad Treaty\nಅಲಹಾಬಾದ್ ಒಪ್ಪಂದ"
+      ],
+      "sourcePages": [
+        11,
+        11
+      ]
+    },
+    {
+      "n": 43,
+      "id": "d-q43",
+      "part": "1",
+      "stem": "Who was the Philosophical Guru of Shivaji?\n\nಶಿವಾಜಿಯ ಆಧ್ಯಾತ್ಮಿಕ ಗುರು ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Tulsidas\nತುಳಸಿದಾಸ",
+        "Dadaji Kondadev\nದಾದಾಜಿ ಕೊಂಡದೇವ",
+        "Ramadas\nರಾಮದಾಸ",
+        "Tukaram\nತುಕಾರಾಮ"
+      ],
+      "sourcePages": [
+        11,
+        11
+      ]
+    },
+    {
+      "n": 44,
+      "id": "d-q44",
+      "part": "1",
+      "stem": "Match the Part-I with Part-II and choose the correct answer from the codes given below:\n\n|Part-I: Buddhist Councils|Part-II: King’s|\n|(A) 1st Buddhist Council|(i) Kalashoka|\n|(B) IInd Buddhist Council|(ii) Ashoka|\n|(C) IIIrd Buddhist Council|(iii) Kanishka|\n|(D) IVth Buddhist Council|(iv) Ajatashatru|\n\nCodes: (A), (B), (C), (D)\n\nಕೆಳಗಿನ ಪಟ್ಟಿ-I ಮತ್ತು ಪಟ್ಟಿ-IIನ್ನು ಹೊಂದಿಸಿ. ಸರಿ ಹೊಂದಾಣಿಕೆಯನ್ನು ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಆಯ್ಕೆ ಮಾಡಿ.\n\n|ಪಟ್ಟಿ-I: ಬೌದ್ಧ ಮಹಾಸಭೆಗಳು|ಪಟ್ಟಿ-II: ಅರಸರು|\n|(A) Iನೇ ಬೌದ್ಧ ಮಹಾಸಭೆ|(i) ಕಾಲಾಶೋಕ|\n|(B) IIನೇ ಬೌದ್ಧ ಮಹಾಸಭೆ|(ii) ಅಶೋಕ|\n|(C) IIIನೇ ಬೌದ್ಧ ಮಹಾಸಭೆ|(iii) ಕನಿಷ್ಕ|\n|(D) IVನೇ ಬೌದ್ಧ ಮಹಾಸಭೆ|(iv) ಅಜಾತ ಶತ್ರು|\n\nಸಂಕೇತಗಳು: (A), (B), (C), (D)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(ii) (i) (iv) (iii)",
+        "(iv) (iii) (ii) (i)",
+        "(i) (ii) (iii) (iv)",
+        "(iv) (i) (ii) (iii)"
+      ],
+      "sourcePages": [
+        12,
+        12
+      ]
+    },
+    {
+      "n": 45,
+      "id": "d-q45",
+      "part": "1",
+      "stem": "The following are some of the organisations/institutions founded of Hindu Reformers and Social Workers during the period of Freedom Movement\n(A) Gopal Ganesh Agarkar – Deva Samaj\n(B) Shiv Narayan Agnihotri – Deccan Education Society\n(C) Gopalakrishna Gokhale – The Servants of Indian Society\n(D) N.M. Joshi – The Social Service League\nSelect the correct code:\n\nಈ ಕೆಳಕಂಡ ಪ್ರಮುಖ ಸಂಘಟನೆಗಳು/ಸಂಸ್ಥೆಗಳನ್ನು ಭಾರತೀಯ ಹಿಂದೂ ನಾಯಕರು/ಸಮಾಜ ಸುಧಾರಕರು ಸ್ವಾತಂತ್ರ್ಯ ಚಳುವಳಿ ಸಮಯದಲ್ಲಿ ಸ್ಥಾಪಿಸಿದರು.\n(A) ಗೋಪಾಲ ಗಣೇಶ ಅಗರಕರ್ – ದೇವ ಸಮಾಜ\n(B) ಶಿವನಾರಾಯಣ ಅಗ್ನಿಹೋತ್ರಿ – ಡೆಕ್ಕನ್ ಎಜ್ಯುಕೇಶನ್ ಸೊಸೈಟಿ\n(C) ಗೋಪಾಲ ಕೃಷ್ಣ ಗೋಖಲೆ – ದಿ ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ಇಂಡಿಯಾ ಸೊಸೈಟಿ\n(D) ಎನ್.ಎಂ. ಜೋಶಿ – ದಿ ಸೋಷಿಯಲ್ ಸರ್ವೀಸ್ ಲೀಗ್",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(A) and (B)\n(A) ಮತ್ತು (B)",
+        "(B), (C) and (D)\n(B), (C) ಮತ್ತು (D)",
+        "(C) and (D)\n(C) ಮತ್ತು (D)",
+        "(C) only\n(C) ಮಾತ್ರ"
+      ],
+      "sourcePages": [
+        12,
+        12
+      ]
+    },
+    {
+      "n": 46,
+      "id": "d-q46",
+      "part": "1",
+      "stem": "Match List I with List II and select the correct answer using the codes given below:\n\n|List I: Karnataka Pradesha Congress Sessions|List II: Presidents|\n|(A) Dhawad Session – 1920|(i) C. Rajagopalachari|\n|(B) Mangalore Session – 1922|(ii) Srinivas Iyengar|\n|(C) Bijapur Session – 1923|(iii) Sarojini Naidu|\n|(D) Bellary Session – 1926|(iv) Gangadar Rao Deshpande|\n\n(A), (B), (C), (D)\n\nಈ ಕೆಳಕಂಡ ಪಟ್ಟಿ-I ರ ಜೊತೆಗೆ ಪಟ್ಟಿ-II ನ್ನು ಹೊಂದಿಸಿ, ಕೆಳಗೆ ನೀಡಿರುವ ಸರಿಯಾದ ಆಯ್ಕೆಯನ್ನು ಪರಿಗಣಿಸಿ.\n\n|ಪಟ್ಟಿ-I: ಕರ್ನಾಟಕ ಪ್ರದೇಶ ಕಾಂಗ್ರೆಸ್ ಅಧಿವೇಶನಗಳು|ಪಟ್ಟಿ-II: ಅಧ್ಯಕ್ಷರು|\n|(A) 1920ರ ಧಾರವಾಡದ ಅಧಿವೇಶನ|(i) ಸಿ. ರಾಜಗೋಪಾಲಾಚಾರಿ|\n|(B) 1922ರ ಮಂಗಳೂರ ಅಧಿವೇಶನ|(ii) ಶ್ರೀನಿವಾಸ್ ಅಯ್ಯಂಗಾರ್|\n|(C) 1923ರ ಬಿಜಾಪುರ ಅಧಿವೇಶನ|(iii) ಸರೋಜಿನಿ ನಾಯ್ಡು|\n|(D) 1926ರ ಬಳ್ಳಾರಿ ಅಧಿವೇಶನ|(iv) ಗಂಗಾಧರರಾವ್ ದೇಶಪಾಂಡೆ|\n\n(A), (B), (C), (D)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(i) (ii) (iii) (iv)",
+        "(iv) (iii) (i) (ii)",
+        "(iv) (iii) (ii) (i)",
+        "(iii) (iv) (ii) (i)"
+      ],
+      "sourcePages": [
+        13,
+        13
+      ]
+    },
+    {
+      "n": 47,
+      "id": "d-q47",
+      "part": "1",
+      "stem": "Which of the following language become ‘Court Language’ during the Kadambas reign?\n\nಈ ಕೆಳಗಿನ ಯಾವ ಭಾಷೆಯು ಕದಂಬರ ಕಾಲದ “ಕೋರ್ಟ್ ಲ್ಯಾಂಗ್ವೇಜ್” ಆಗಿತ್ತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kannada and Sanskrit\nಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತ",
+        "Karashti and Sanskrit\nಕರೋಷ್ಠಿ ಮತ್ತು ಸಂಸ್ಕೃತ",
+        "Prakrit and Sanskrit\nಪ್ರಾಕೃತ ಮತ್ತು ಸಂಸ್ಕೃತ",
+        "Armanic and Greek\nಅರ್ಮನಿಕ್ ಮತ್ತು ಗ್ರೀಕ್"
+      ],
+      "sourcePages": [
+        13,
+        13
+      ]
+    },
+    {
+      "n": 48,
+      "id": "d-q48",
+      "part": "1",
+      "stem": "During the Mouryan period who had built ‘Sudarshan Saravor’\n\nಮೌರ್ಯರ ಕಾಲದಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾರು ಸುದರ್ಶನ ಸರೋವರವನ್ನು ಕಟ್ಟಿದರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Chandragupta Mourya\nಚಂದ್ರಗುಪ್ತ ಮೌರ್ಯ",
+        "Tushaspa\nತುಶಾಸ್ಪ",
+        "Ashoka\nಅಶೋಕ",
+        "Pushyagupta\nಪುಷ್ಯಗುಪ್ತ"
+      ],
+      "sourcePages": [
+        13,
+        13
+      ]
+    },
+    {
+      "n": 49,
+      "id": "d-q49",
+      "part": "1",
+      "stem": "“The Indian farmers were born indebt lived in debt and died in debt” due to the following Land Tax Policy of the British\n\n“ಭಾರತದ ರೈತರು ಸಾಲದಲ್ಲೇ ಹುಟ್ಟಿ, ಸಾಲದಲ್ಲೇ ಬದುಕಿ, ಸಾಲದಲ್ಲೇ ಸತ್ತರು”. ಎನ್ನುವ ಸೂಕ್ತಿಗೆ ಬ್ರಿಟಿಷ್ ಕಾಲದ ಕೆಳಗಿನ ಯಾವ ಪದ್ಧತಿಯು ಕಾರಣವಾಗಿತ್ತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Zamindar System\nಜಮೀನ್ದಾರಿ ಪದ್ಧತಿ",
+        "Mahalwari System\nಮಹಲ್ವಾರಿ ಪದ್ಧತಿ",
+        "Ryotwari System\nರೈತವಾರಿ ಪದ್ಧತಿ",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        13,
+        13
+      ]
+    },
+    {
+      "n": 50,
+      "id": "d-q50",
+      "part": "1",
+      "stem": "Which of the following statements with regard to the Indian Mangrove Forests is NOT correct?\n\nಭಾರತೀಯ ಮ್ಯಾಂಗ್ರೋವ್ ಅರಣ್ಯಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವ ಹೇಳಿಕೆಯು ಸರಿಯಾಗಿಲ್ಲ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "It is a tidal forest are found in the coastal areas\nಇದು ತೀರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಕಂಡುಬರುವ ಉಬ್ಬರವಿಳಿತ ಕಾಡುಗಳು",
+        "Royal Bengal Tiger is the famous animal in these forests\nಈ ಕಾಡುಗಳು ರಾಯಲ್ ಬೆಂಗಾಲ್ ಹುಲಿಗಳಿಗೆ ಪ್ರಸಿದ್ಧವಾಗಿದೆ",
+        "They are also called as xerophytic vegetation\nಇವುಗಳನ್ನು ಉಷ್ಣಪೋಷಿತ ಸಸ್ಯವರ್ಗ ಎಂದು ಕರೆಯುತ್ತಾರೆ",
+        "Because of sundari trees it is known as Sundarbans\nಸುಂದರಿ ಮರಗಳಿಂದಾಗಿ ಇದನ್ನು ಸುಂದರಬನ ಎನ್ನುತ್ತಾರೆ"
+      ],
+      "sourcePages": [
+        14,
+        14
+      ]
+    },
+    {
+      "n": 51,
+      "id": "d-q51",
+      "part": "1",
+      "stem": "Which one of the following rivers crosses the equator two times?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಒಂದು ನದಿ ಸಮಭಾಜಕ ವೃತ್ತವನ್ನು 2 ಸಲ ಹಾಯ್ದು ಹೋಗುವುದು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Congo\nಕಾಂಗೋ ನದಿ",
+        "Amazon\nಅಮೆಜಾನ್ ನದಿ",
+        "Niger\nನೈಜರ್ ನದಿ",
+        "Nile\nನೈಲ್ ನದಿ"
+      ],
+      "sourcePages": [
+        14,
+        14
+      ]
+    },
+    {
+      "n": 52,
+      "id": "d-q52",
+      "part": "1",
+      "stem": "What is the width of Karnataka in (East and West)?\n\nಕರ್ನಾಟಕದ ಪೂರ್ವ ಪಶ್ಚಿಮದ ಅಗಲವೆಷ್ಟು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "400 km\n400 ಕಿ.ಮೀ.",
+        "350 km\n350 ಕಿ.ಮೀ.",
+        "300 km\n300 ಕಿ.ಮೀ.",
+        "375 km\n375 ಕಿ.ಮೀ."
+      ],
+      "sourcePages": [
+        14,
+        14
+      ]
+    },
+    {
+      "n": 53,
+      "id": "d-q53",
+      "part": "1",
+      "stem": "Match List I with List II and select the correct answer using the codes given below the Lists:\n\n|List-I (Crops)|List-II (States)|\n|(A) Sugarcane|(i) Karnataka|\n|(B) Coconut|(ii) Maharashtra|\n|(C) Coffee|(iii) Andhra Pradesh|\n|(D) Groundnut|(iv) Kerala|\n\nCodes: (A), (B), (C), (D)\n\nಕೆಳಗಿನ ಪಟ್ಟಿ-I (ಬೆಳೆಗಳು) ಮತ್ತು ಪಟ್ಟಿ-II (ರಾಜ್ಯದ ಹೆಸರು) ಹೊಂದಿಸಿ, ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಸಂಕೇತಗಳಿಂದ ಸರಿಯಾದ ಆಯ್ಕೆ ಮಾಡಿ.\n\n|ಪಟ್ಟಿ-I (ಬೆಳೆಗಳು)|ಪಟ್ಟಿ-II (ರಾಜ್ಯಗಳು)|\n|(A) ಕಬ್ಬು|(i) ಕರ್ನಾಟಕ|\n|(B) ತೆಂಗು|(ii) ಮಹಾರಾಷ್ಟ್ರ|\n|(C) ಕಾಫಿ|(iii) ಆಂಧ್ರ ಪ್ರದೇಶ|\n|(D) ಶೇಂಗಾ (ನೆಲಗಡಲೆ)|(iv) ಕೇರಳ|\n\nಸಂಕೇತಗಳು: (A), (B), (C), (D)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(ii) (iv) (iii) (i)",
+        "(iv) (ii) (iii) (i)",
+        "(ii) (iv) (i) (iii)",
+        "(iv) (ii) (i) (iii)"
+      ],
+      "sourcePages": [
+        14,
+        14
+      ]
+    },
+    {
+      "n": 54,
+      "id": "d-q54",
+      "part": "1",
+      "stem": "City of Seven Hills is\n\nಏಳು ಬೆಟ್ಟಗಳ ನಗರ ಯಾವುದು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "London\nಲಂಡನ್",
+        "Rome\nರೋಮ್",
+        "NewYork\nನ್ಯೂಯಾರ್ಕ್",
+        "Tokyo\nಟೋಕಿಯೋ"
+      ],
+      "sourcePages": [
+        14,
+        14
+      ]
+    },
+    {
+      "n": 55,
+      "id": "d-q55",
+      "part": "1",
+      "stem": "Which one of the following pair is not correctly matched?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವ ಒಂದು ಜೋಡಿಯು ಸರಿಯಾಗಿ ಹೊಂದಾಣಿಕೆಯಾಗಿರುವುದಿಲ್ಲ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "World Ocean day – June 8th\nಜಾಗತಿಕ ಸಾಗರ ದಿನ – ಜೂನ್ 8",
+        "World forest day – March 21st\nಜಾಗತಿಕ ಅರಣ್ಯ ದಿನ – ಮಾರ್ಚ್ 21",
+        "Earth day – April 22nd\nಭೂಮಿ ದಿನ – ಏಪ್ರಿಲ್ 22",
+        "World population day – July 25th\nಜಾಗತಿಕ ಜನಸಂಖ್ಯೆ ದಿನ – ಜುಲೈ 25"
+      ],
+      "sourcePages": [
+        15,
+        15
+      ]
+    },
+    {
+      "n": 56,
+      "id": "d-q56",
+      "part": "1",
+      "stem": "Tropical forests are denser due to\n\nಉಷ್ಣವಲಯ ಕಾಡುಗಳು ದಟ್ಟವಾಗಿವೆ : ಕಾರಣ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Wild Animals\nವನ್ಯ ಪ್ರಾಣಿಗಳು",
+        "High temperature and low rain fall\nಅತಿಯಾದ ಉಷ್ಣತೆ ಮತ್ತು ಕಡಿಮೆ ಮಳೆ",
+        "Low temperature and low rain fall\nಕಡಿಮೆ ಉಷ್ಣಾಂಶ ಮತ್ತು ಕಡಿಮೆ ಮಳೆ",
+        "High temperature and high rain fall\nಅಧಿಕ ಉಷ್ಣಾಂಶ ಮತ್ತು ಅಧಿಕ ಮಳೆ"
+      ],
+      "sourcePages": [
+        15,
+        15
+      ]
+    },
+    {
+      "n": 57,
+      "id": "d-q57",
+      "part": "1",
+      "stem": "Which of the following is not correctly matched?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸರಿಯಾಗಿ ಹೋಲಿಕೆಯಾಗುವುದಿಲ್ಲ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kodachadri hill – Shivamogga\nಕೊಡಚಾದ್ರಿ ಬೆಟ್ಟ – ಶಿವಮೊಗ್ಗ",
+        "Mullayyanagiri hill – Chikka-mangalore\nಮುಳ್ಳಯ್ಯನಗಿರಿ ಬೆಟ್ಟ – ಚಿಕ್ಕಮಂಗಳೂರು",
+        "Shivaganga hill – Tumkur\nಶಿವಗಂಗೆ ಬೆಟ್ಟ – ತುಮಕೂರು",
+        "Pushpagiri hill – Kodagu\nಪುಷ್ಪಗಿರಿ ಬೆಟ್ಟ – ಕೊಡಗು"
+      ],
+      "sourcePages": [
+        15,
+        15
+      ]
+    },
+    {
+      "n": 58,
+      "id": "d-q58",
+      "part": "1",
+      "stem": "Which of the following is the largest Archipelago in the world?\n\nಜಗತ್ತಿನ ಅತೀ ದೊಡ್ಡ ದ್ವೀಪ ಸಮೂಹ ಯಾವುದು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Andaman and Nicobar Island\nಅಂಡಮಾನ್ ಮತ್ತು ನಿಕೋಬಾರ್",
+        "Malaysia\nಮಲೇಷಿಯಾ",
+        "Indonesia\nಇಂಡೋನೇಷಿಯಾ",
+        "Maldives\nಮಾಲ್ಡೀವ್ಸ್"
+      ],
+      "sourcePages": [
+        15,
+        15
+      ]
+    },
+    {
+      "n": 59,
+      "id": "d-q59",
+      "part": "1",
+      "stem": "The length of coast line in Karnataka\n\nಕರ್ನಾಟಕದ ಕರಾವಳಿಯ ಉದ್ದ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "320 Kms.\n320 ಕಿ.ಮೀ.",
+        "325 Kms.\n325 ಕಿ.ಮೀ.",
+        "321 Kms.\n321 ಕಿ.ಮೀ.",
+        "330 Kms.\n330 ಕಿ.ಮೀ."
+      ],
+      "sourcePages": [
+        15,
+        15
+      ]
+    },
+    {
+      "n": 60,
+      "id": "d-q60",
+      "part": "1",
+      "stem": "Barometer measures the atmospheric\n\nವಾಯುಭಾರ ಮಾಪಕ ಏನನ್ನು ಅಳೆಯುತ್ತದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Wind velocity\nಗಾಳಿಯ ವೇಗ",
+        "Wind direction\nಗಾಳಿಯ ದಿಕ್ಕು",
+        "Pressure\nಒತ್ತಡ",
+        "Humidity\nಆರ್ದ್ರತೆ"
+      ],
+      "sourcePages": [
+        15,
+        15
+      ]
+    },
+    {
+      "n": 61,
+      "id": "d-q61",
+      "part": "1",
+      "stem": "Which of the following feature does not support the federal character of Indian Constitution?\n\nಈ ಕೆಳಗಿನ ಯಾವ ವೈಶಿಷ್ಟ್ಯವು ಭಾರತೀಯ ಸಂವಿಧಾನದ ಸಂಯುಕ್ತ ಪಾತ್ರವನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Distribution of powers between center and states\nಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯಗಳ ನಡುವಣ ಅಧಿಕಾರಗಳ ವಿಂಗಡಣೆ",
+        "Authority of courts\nನ್ಯಾಯಾಲಯಗಳ ಅಧಿಕಾರಗಳು",
+        "Supremacy of the constitution\nಸಂವಿಧಾನವೇ ಸರ್ವಶ್ರೇಷ್ಠವೆಂಬ ಅಂಶ",
+        "Single citizenship\nಏಕ ಪೌರತ್ವ"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 62,
+      "id": "d-q62",
+      "part": "1",
+      "stem": "Which one of the following Articles empowers the President to Appoint Prime Minister of India?\n\nಈ ಕೆಳಗಿನ ಯಾವ ವಿಧಿಯು ಭಾರತದ ಪ್ರಧಾನಮಂತ್ರಿಯನ್ನು ನೇಮಿಸಲು ರಾಷ್ಟ್ರಪತಿಗೆ ಅಧಿಕಾರ ನೀಡುತ್ತದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Article 74\nವಿಧಿ 74",
+        "Article 75\nವಿಧಿ 75",
+        "Article 76\nವಿಧಿ 76",
+        "Article 77\nವಿಧಿ 77"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 63,
+      "id": "d-q63",
+      "part": "1",
+      "stem": "First woman judge to be appointed to Supreme Court was\n\nಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಮೊಟ್ಟಮೊದಲಿಗೆ ಮಹಿಳಾ ನ್ಯಾಯಾಧೀಶರಾಗಿ ನೇಮಕಗೊಂಡವರು ಯಾರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Rani Jethmalani\nರಾಣಿ ಜೇಠಮಲಾನಿ",
+        "Anna George Malhotra\nಅಣ್ಣಾ ಜಾರ್ಜ್ ಮಲ್ಹೋತ್ರಾ",
+        "M. Fathima Beevi\nಎಂ. ಫಾತಿಮಾ ಬೀವಿ",
+        "Leila Seth\nಲೀಲಾ ಸೇಠ್"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 64,
+      "id": "d-q64",
+      "part": "1",
+      "stem": "The Age of retirement of High Court Judges is\n\nಹೈಕೋರ್ಟ್‌ನ ನ್ಯಾಯಾಧೀಶರ ನಿವೃತ್ತಿ ಅವಧಿಯು ______ ಆಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "60 years\n60 ವರ್ಷ",
+        "62 years\n62 ವರ್ಷ",
+        "58 years\n58 ವರ್ಷ",
+        "65 years\n65 ವರ್ಷ"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 65,
+      "id": "d-q65",
+      "part": "1",
+      "stem": "Sovereignty in democracy resides in\n\nಸಾರ್ವಭೌಮಾಧಿಕಾರವು ಪ್ರಜಾಪ್ರಭುತ್ವದಲ್ಲಿ ______ ನೆಲೆಸಿರುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "President\nರಾಷ್ಟ್ರಾಧ್ಯಕ್ಷರಲ್ಲಿ",
+        "People\nಜನತೆಯಲ್ಲಿ",
+        "Prime-Minister\nಪ್ರಧಾನಮಂತ್ರಿಯಲ್ಲಿ",
+        "Civil Servants\nನಾಗರಿಕ ಸೇವಾ ವರ್ಗದಲ್ಲಿ"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 66,
+      "id": "d-q66",
+      "part": "1",
+      "stem": "When was Karnataka High Court was established?\n\nಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್ ಸ್ಥಾಪನೆಯಾಗಿದ್ದು ಯಾವಾಗ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "1885",
+        "1884",
+        "1886",
+        "1890"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 67,
+      "id": "d-q67",
+      "part": "1",
+      "stem": "Which is the minimum age to become the Governor of Indian States?\n\nಭಾರತದಲ್ಲಿ ರಾಜ್ಯದ ರಾಜ್ಯಪಾಲರಾಗಲು ಅರ್ಹ ವಯಸ್ಸೆಷ್ಟು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "30 years\n30 ವರ್ಷ",
+        "25 years\n25 ವರ್ಷ",
+        "35 years\n35 ವರ್ಷ",
+        "40 years\n40 ವರ್ಷ"
+      ],
+      "sourcePages": [
+        16,
+        16
+      ]
+    },
+    {
+      "n": 68,
+      "id": "d-q68",
+      "part": "1",
+      "stem": "The most effective means of citizen’s control over administration is\n\nಆಡಳಿತದ ಮೇಲೆ ನಾಗರಿಕರ ಪರಿಣಾಮಕಾರಿ ನಿಯಂತ್ರಣದ ವಿಧಾನವೆಂದರೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Election\nಚುನಾವಣೆ",
+        "Public opinion\nಸಾರ್ವಜನಿಕ ಅಭಿಪ್ರಾಯ",
+        "Pressure groups\nಒತ್ತಡ ಗುಂಪುಗಳು",
+        "Advisory Committees\nಸಲಹಾ ಸಮಿತಿಗಳು"
+      ],
+      "sourcePages": [
+        17,
+        17
+      ]
+    },
+    {
+      "n": 69,
+      "id": "d-q69",
+      "part": "1",
+      "stem": "Central list, State list and concurrent lists are defined which schedule of the constitution\n\nಕೇಂದ್ರ ಪಟ್ಟಿ, ರಾಜ್ಯ ಪಟ್ಟಿ ಮತ್ತು ಸಮವರ್ತಿ ಪಟ್ಟಿಗಳ ಬಗ್ಗೆ ಸಂವಿಧಾನದ ಯಾವ ಷೆಡ್ಯೂಲ್‌ನಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Schedule-I\nಷೆಡ್ಯೂಲ್–I",
+        "Schedule-III\nಷೆಡ್ಯೂಲ್–III",
+        "Schedule-V\nಷೆಡ್ಯೂಲ್–V",
+        "Schedule-VII\nಷೆಡ್ಯೂಲ್–VII"
+      ],
+      "sourcePages": [
+        17,
+        17
+      ]
+    },
+    {
+      "n": 70,
+      "id": "d-q70",
+      "part": "1",
+      "stem": "Which is the ‘Constitutional Body’ in the following?\n\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸಂವಿಧಾನಾತ್ಮಕ ಸಂಸ್ಥೆಯಾಗಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "CBI\nಕೇಂದ್ರ ತನಿಖಾ ಆಯೋಗ",
+        "CVC\nಸಿ.ವಿ.ಸಿ.",
+        "KPSC\nಕರ್ನಾಟಕ ಲೋಕ ಸೇವಾ ಆಯೋಗ",
+        "State Women’s Commission\nರಾಜ್ಯ ಮಹಿಳಾ ಆಯೋಗ"
+      ],
+      "sourcePages": [
+        17,
+        17
+      ]
+    },
+    {
+      "n": 71,
+      "id": "d-q71",
+      "part": "1",
+      "stem": "Which article of the constitution deals with the procedure of amending the constitution?\n\nಭಾರತ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿಯ ವಿಧಾನವನ್ನು ತಿಳಿಸುತ್ತದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Article 268\n268ನೇ ವಿಧಿ",
+        "Article 325\n325ನೇ ವಿಧಿ",
+        "Article 365\n365ನೇ ವಿಧಿ",
+        "Article 368\n368ನೇ ವಿಧಿ"
+      ],
+      "sourcePages": [
+        17,
+        17
+      ]
+    },
+    {
+      "n": 72,
+      "id": "d-q72",
+      "part": "1",
+      "stem": "The words ‘Socialist’ and ‘Secular’ were added in the preamble to the constitution of India by\n\n‘ಸಮಾಜವಾದಿ’ ಹಾಗೂ ‘ಜಾತ್ಯಾತೀತ’ ಎಂಬ ಪದಗಳನ್ನು ಭಾರತ ಸಂವಿಧಾನದ ಪೂರ್ವಪೀಠಿಕೆಯಲ್ಲಿ ______ ಮೂಲಕ ಸೇರ್ಪಡಿಸಲಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "42nd Amendment\n42ನೇ ತಿದ್ದುಪಡಿ",
+        "44th Amendment\n44ನೇ ತಿದ್ದುಪಡಿ",
+        "23rd Amendment\n23ನೇ ತಿದ್ದುಪಡಿ",
+        "24th Amendment\n24ನೇ ತಿದ್ದುಪಡಿ"
+      ],
+      "sourcePages": [
+        17,
+        17
+      ]
+    },
+    {
+      "n": 73,
+      "id": "d-q73",
+      "part": "1",
+      "stem": "Who shall act as the Chairman of the Inter-state Council Constituted under Article 263 of the Indian Constitution?\n\nಭಾರತೀಯ ಸಂವಿಧಾನದ 263ನೇ ಅನುಚ್ಛೇದದ ಅಡಿಯಲ್ಲಿ ರಚಿತವಾದ ಅಂತರ ರಾಜ್ಯ ಪರಿಷತ್ತಿನ ಅಧ್ಯಕ್ಷರಾಗಿ ಯಾರು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಾರೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Prime Minister of India\nಭಾರತದ ಪ್ರಧಾನ ಮಂತ್ರಿಗಳು",
+        "Chief Minister of the State\nರಾಜ್ಯದ ಮುಖ್ಯ ಮಂತ್ರಿಗಳು",
+        "The President\nರಾಷ್ಟ್ರಪತಿಗಳು",
+        "Chief Justice of India\nಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಾಧೀಶರು"
+      ],
+      "sourcePages": [
+        17,
+        17
+      ]
+    },
+    {
+      "n": 74,
+      "id": "d-q74",
+      "part": "1",
+      "stem": "Whether a bill is a money bill or not, the decision of ______ is final.\n\nಒಂದು ವಿಧೇಯಕವು ಧನ ವಿಧೇಯಕವೇ ಅಥವಾ ಅಲ್ಲವೇ ಎಂಬ ಯಾವುದೇ ಪ್ರಶ್ನೆ ಉದ್ಭವಿಸಿದರೆ ಯಾರ ತೀರ್ಮಾನವು ಅಂತಿಮವಾದುದಾಗಿರತಕ್ಕದ್ದು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Deputy speaker\nಉಪ ಸಭಾಪತಿಯವರು",
+        "Speaker\nಸಭಾಪತಿಯವರು",
+        "The President\nರಾಷ್ಟ್ರಪತಿಯವರು",
+        "The Governor\nರಾಜ್ಯದ ರಾಜ್ಯಪಾಲರು"
+      ],
+      "sourcePages": [
+        18,
+        18
+      ]
+    },
+    {
+      "n": 75,
+      "id": "d-q75",
+      "part": "1",
+      "stem": "“No person shall be prosecuted and punished for the same offence more than once”. This provision of double jeopardy is spoken under which article of the Indian Constitution\n\n“ಯಾರೇ ವ್ಯಕ್ತಿಯನ್ನು ಒಂದೇ ಅಪರಾಧಕ್ಕಾಗಿ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಲ ಪ್ರಾಸಿಕ್ಯೂಷನ್‌ಗೆ ಗುರಿಪಡಿಸತಕ್ಕದ್ದಲ್ಲ ಹಾಗೂ ದಂಡಿಸತಕ್ಕದ್ದಲ್ಲ” – ಈ ನಿಯಮವನ್ನು ಭಾರತೀಯ ಸಂವಿಧಾನದಲ್ಲಿ ಯಾವ ಅನುಚ್ಛೇದದಲ್ಲಿ ಮಾತನಾಡಲಾಗಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Article 20 (2)\nಅನುಚ್ಛೇದ 20 (2)",
+        "Article 19(g)\nಅನುಚ್ಛೇದ 19 (g)",
+        "Article 21\nಅನುಚ್ಛೇದ 21",
+        "Article 22\nಅನುಚ್ಛೇದ 22"
+      ],
+      "sourcePages": [
+        18,
+        18
+      ]
+    },
+    {
+      "n": 76,
+      "id": "d-q76",
+      "part": "1",
+      "stem": "Who is the longest serving Chief Minister of any Indian States?\n\nಕೆಳಗಿನ ಯಾರು ಅತೀ ಹೆಚ್ಚು ವರ್ಷಗಳ ಕಾಲ ಮುಖ್ಯಮಂತ್ರಿಯಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಿದವರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Pawan Kumar Chamling\nಪವನ್ ಕುಮಾರ್ ಚಾಮ್ಲಿಂಗ್",
+        "Jyothi Basu\nಜ್ಯೋತಿ ಬಸು",
+        "Gegeng Apang\nಗೇಗೆಂಗ್ ಅಪಾಂಗ್",
+        "Lal Thanhawla\nಲಾಲ್ ಥಾನ್ಹಾವಾಲ"
+      ],
+      "sourcePages": [
+        18,
+        18
+      ]
+    },
+    {
+      "n": 77,
+      "id": "d-q77",
+      "part": "1",
+      "stem": "Which country hosted the 36th ‘ASEAN’ Summit?\n\nಕೆಳಗಿನ ಯಾವ ದೇಶವು 36ನೆಯ ‘ಆಸಿಯಾನ್’ (ASEAN) ಸಮ್ಮೇಳನವನ್ನು ಆಯೋಜಿಸಿತ್ತು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Japan\nಜಪಾನ್",
+        "India\nಭಾರತ",
+        "China\nಚೀನಾ",
+        "Vietnam\nವಿಯೆಟ್ನಾಂ"
+      ],
+      "sourcePages": [
+        18,
+        18
+      ]
+    },
+    {
+      "n": 78,
+      "id": "d-q78",
+      "part": "1",
+      "stem": "Which country is planning to host ‘BRICS” games 2021?\n\nಕೆಳಗಿನ ಯಾವ ದೇಶವು ಬ್ರಿಕ್ಸ್ ಕ್ರೀಡಾಕೂಟ (BRICS Games 2021) 2021ನ್ನು ಆಯೋಜಿಸುವ ಯೋಜನೆಯನ್ನು ಹಾಕಿಕೊಂಡಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Brazil\nಬ್ರೆಜಿಲ್",
+        "Russia\nರಷ್ಯಾ",
+        "India\nಭಾರತ",
+        "China\nಚೀನಾ"
+      ],
+      "sourcePages": [
+        18,
+        18
+      ]
+    },
+    {
+      "n": 79,
+      "id": "d-q79",
+      "part": "1",
+      "stem": "Which of the following is the first state to implement the e-cabinet?\n\nಕೆಳಗಿನ ಯಾವ ರಾಜ್ಯ ಪ್ರಥಮವಾಗಿ ಇ–ಕ್ಯಾಬಿನೆಟ್ (‘e-cabinet’)ನ್ನು ಜಾರಿಗೊಳಿಸಲು ನಿರ್ಧರಿಸಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Kerala\nಕೇರಳ",
+        "Himachal Pradesh\nಹಿಮಾಚಲ ಪ್ರದೇಶ",
+        "Assam\nಅಸ್ಸಾಂ",
+        "Karnataka\nಕರ್ನಾಟಕ"
+      ],
+      "sourcePages": [
+        18,
+        18
+      ]
+    },
+    {
+      "n": 80,
+      "id": "d-q80",
+      "part": "1",
+      "stem": "Consider the following statements with reference to the “Bengaluru Tech Summit – 2020”\n(A) Summit held virtually from 19th to 21st November 2020\n(B) Prime Minister Sri. Narendra Modi inaugurated the summit via video conference\n(C) Theme of the Summit is “Next is now”.\nWhich of the above statement/s is/are correct?\nChoose the correct answer from the options given below:\n\n“ಬೆಂಗಳೂರು ತಾಂತ್ರಿಕ ಶೃಂಗ–2020”ಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(A) ಈ ಶೃಂಗ ಸಭೆಯು ವಾಸ್ತವಿಕವಾಗಿ (Virtually) 2020ರ ನವೆಂಬರ್ 19 ರಿಂದ 21 ರವರೆಗೆ ಜರುಗಿತು.\n(B) ಪ್ರಧಾನಮಂತ್ರಿ ಶ್ರೀ ನರೇಂದ್ರ ಮೋದಿ ಅವರು ವೀಡಿಯೋ ಕಾನ್ಫರೆನ್ಸ್ ಮೂಲಕ ಶೃಂಗಸಭೆಯನ್ನು ಉದ್ಘಾಟಿಸಿದರು\n(C) ಶೃಂಗಸಭೆಯ ಧ್ಯೇಯವಾಕ್ಯ “ಮುಂದಿನದು ಈಗ”.\nಈ ಮೇಲಿನ ಯಾವ ಹೇಳಿಕೆ/ಗಳು ಸರಿ?\nಕೆಳಗೆ ನೀಡಲಾದ ಆಯ್ಕೆಗಳಿಂದ ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆರಿಸಿ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(A) only\n(A) ಮಾತ್ರ",
+        "(A) and (B) only\n(A) ಮತ್ತು (B) ಮಾತ್ರ",
+        "(A) and (C) only\n(A) ಮತ್ತು (C) ಮಾತ್ರ",
+        "All of the above\nಮೇಲಿನ ಎಲ್ಲವೂ"
+      ],
+      "sourcePages": [
+        19,
+        19
+      ]
+    },
+    {
+      "n": 81,
+      "id": "d-q81",
+      "part": "1",
+      "stem": "The ‘Karnataka Jansevaka’ Scheme-2021 is related to\n\n2021ರ “ಕರ್ನಾಟಕ ಜನಸೇವಕ” ಯೋಜನೆಯು ______ ಗೆ ಸಂಬಂಧಿಸಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Doorstep delivery of Govt. Services\nಸರ್ಕಾರಿ ಸೇವೆಗಳನ್ನು ಮನೆ ಮನೆಗೆ ತಲುಪಿಸುವುದು",
+        "Selection of leader to each village\nಪ್ರತಿ ಗ್ರಾಮಕ್ಕೆ ಮುಖಂಡರನ್ನು ನೇಮಿಸುವುದು",
+        "Appointment of postal agent\nಪೋಸ್ಟಲ್ ಜನಸೇವಕ ಪ್ರತಿನಿಧಿ",
+        "Government nominee to provide loans\nಸಾಲ ಒದಗಿಸಲು ಸರ್ಕಾರದ ಪ್ರತಿನಿಧಿ"
+      ],
+      "sourcePages": [
+        19,
+        19
+      ]
+    },
+    {
+      "n": 82,
+      "id": "d-q82",
+      "part": "1",
+      "stem": "The Literacy rate in Karnataka according to 2011 census is\n\nಕರ್ನಾಟಕದ 2011ರ ಜನಗಣತಿ ಪ್ರಕಾರ ಅಕ್ಷರಸ್ಥರ ಸಂಖ್ಯೆ ______",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "75.36",
+        "76.36",
+        "77.36",
+        "78.36"
+      ],
+      "sourcePages": [
+        19,
+        19
+      ]
+    },
+    {
+      "n": 83,
+      "id": "d-q83",
+      "part": "1",
+      "stem": "Karnataka Chief Minister Sri. B.S.Yedurappa launched “Krishi Sanjeevani” scheme on 09-01-2021 which is related\n\nಕರ್ನಾಟಕದ ಸನ್ಮಾನ್ಯ ಮುಖ್ಯಮಂತ್ರಿ ಶ್ರೀ.ಬಿ.ಎಸ್. ಯಡಿಯೂರಪ್ಪನವರು ದಿನಾಂಕ : 09-01-2021 ರಂದು ಜಾರಿಗೆ ತಂದ “ಕೃಷಿ ಸಂಜೀವಿನಿ” ಯೋಜನೆ ______ ಗೆ ಸಂಬಂಧಿಸಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "To provide subsidiary to drip irrigation\nನೀರಾವರಿ ಯೋಜನೆಯಲ್ಲಿ ರಿಯಾಯಿತಿ ನೀಡುವುದು",
+        "To provide pension to farmers\nರೈತರಿಗೆ ಪಿಂಚಣಿ ಯೋಜನೆ",
+        "To test soil, water and pest control measures\nಮಣ್ಣು ಪರೀಕ್ಷೆ, ನೀರು ಮತ್ತು ರೋಗ ನಿವಾರಣೆ ಬಗ್ಗೆ ಕ್ರಮ ಕೈಗೊಳ್ಳುವುದು",
+        "To provide loan facility to farmers\nರೈತರಿಗೆ ಸಾಲ ಒದಗಿಸುವುದು"
+      ],
+      "sourcePages": [
+        19,
+        19
+      ]
+    },
+    {
+      "n": 84,
+      "id": "d-q84",
+      "part": "1",
+      "stem": "AVALOKANA was launched on\n\nAVALOKANA ಜಾರಿಯಾದುದು",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "20 Jan. 2021\n20 ಜನವರಿ 2021",
+        "26 Jan. 2021\n26 ಜನವರಿ 2021",
+        "30 Jan. 2021\n30 ಜನವರಿ 2021",
+        "31 Jan. 2021\n31 ಜನವರಿ 2021"
+      ],
+      "sourcePages": [
+        20,
+        20
+      ]
+    },
+    {
+      "n": 85,
+      "id": "d-q85",
+      "part": "1",
+      "stem": "Which of the following is the first country to get the Covid Vaccines from India?\n\nಕೆಳಗಿನವುಗಳಲ್ಲಿ ಭಾರತ ತಯಾರಿಸಿದ ಕೋವಿಡ್ ಲಸಿಕೆಗಳನ್ನು ಮೊದಲು ಪಡೆದ ದೇಶ ಯಾವುದು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Bangladesh\nಬಾಂಗ್ಲಾದೇಶ",
+        "Maldives\nಮಾಲ್ಡೀವ್ಸ್",
+        "Bhutan\nಭೂತಾನ್",
+        "Myanmar\nಮಯನ್ಮಾರ್"
+      ],
+      "sourcePages": [
+        20,
+        20
+      ]
+    },
+    {
+      "n": 86,
+      "id": "d-q86",
+      "part": "1",
+      "stem": "Government of India’s revenues from education cess has been ear marked for spending on\n\nಭಾರತ ಸರ್ಕಾರ ಶಿಕ್ಷಣದ ಮೇಲು ತೆರಿಗೆಯಿಂದ ಬರುವ ಆದಾಯವನ್ನು ಈ ಕೆಳಕಂಡ ಶಿಕ್ಷಣದ ಮೇಲಿನ ವೆಚ್ಚಕ್ಕಾಗಿ ಮೀಸಲಿಡುತ್ತದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Higher Education\nಉನ್ನತ ಶಿಕ್ಷಣ",
+        "Primary Education\nಪ್ರಾಥಮಿಕ ಶಿಕ್ಷಣ",
+        "Secondary Education\nಮಾಧ್ಯಮಿಕ ಶಿಕ್ಷಣ",
+        "None of the above\nಮೇಲಿನವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        20,
+        20
+      ]
+    },
+    {
+      "n": 87,
+      "id": "d-q87",
+      "part": "1",
+      "stem": "Expand : MPCE\n\nವಿಸ್ತರಿಸಿ : MPCE",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Monthly Per Capita Consumption Expenditure\nಮಾಸಿಕ ತಲಾ ಅನುಭೋಗ ವೆಚ್ಚ (Monthly Per Capita Consumption Expenditure)",
+        "Monthly Per Capita Consumption Earnings\nಮಾಸಿಕ ತಲಾ ಅನುಭೋಗ ಗಳಿಕೆ (Monthly Per Capita Consumption Earnings)",
+        "Monthly Per Capita Production Expenditure\nಮಾಸಿಕ ತಲಾ ಉತ್ಪಾದನಾ ವೆಚ್ಚ (Monthly Per Capita Production Expenditure)",
+        "None of the above\nಮೇಲಿನವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        20,
+        20
+      ]
+    },
+    {
+      "n": 88,
+      "id": "d-q88",
+      "part": "1",
+      "stem": "Example of direct tax\n\nನೇರ ತೆರಿಗೆಗೆ ಉದಾಹರಣೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Taxes on incomes of individuals\nವೈಯಕ್ತಿಕ ಆದಾಯದ ಮೇಲಿನ ತೆರಿಗೆ",
+        "Goods and Service Tax\nಸರಕು ಮತ್ತು ಸೇವೆಗಳ ಮೇಲಿನ ತೆರಿಗೆ",
+        "Both (1) and (2) are correct\n(1) ಮತ್ತು (2) ಸಹ ಸರಿ",
+        "Both (1) and (2) are incorrect\n(1) ಮತ್ತು (2) ಸಹ ತಪ್ಪು"
+      ],
+      "sourcePages": [
+        20,
+        20
+      ]
+    },
+    {
+      "n": 89,
+      "id": "d-q89",
+      "part": "1",
+      "stem": "The contribution made by Agriculture, Industry and Service sectors to GDP makes up the ______ of the economy.\n\nGDPಗೆ ಕೃಷಿ, ಕೈಗಾರಿಕೆ ಮತ್ತು ಸೇವಾ ಕ್ಷೇತ್ರಗಳು ನೀಡಿದ ಕೊಡುಗೆ ಆರ್ಥಿಕತೆಯ ______ ಆಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Design\nವಿನ್ಯಾಸ",
+        "Structural Productivity\nರಚನಾತ್ಮಕ ಉತ್ಪಾದಕತೆ",
+        "Foundation\nಪ್ರತಿಷ್ಠಾನ",
+        "Structural Composition\nರಚನಾತ್ಮಕ ಸಂಯೋಜನೆ"
+      ],
+      "sourcePages": [
+        20,
+        20
+      ]
+    },
+    {
+      "n": 90,
+      "id": "d-q90",
+      "part": "1",
+      "stem": "Who published the report titled ‘India and the Knowledge Economy : Leveraging Strengths and Opportunities’?\n\n“ಭಾರತ ಮತ್ತು ಜ್ಞಾನ ಆರ್ಥಿಕತೆ : ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಅವಕಾಶಗಳನ್ನು ನಿಯಂತ್ರಿಸುವುದು” ಎಂಬ ಶೀರ್ಷಿಕೆಯ ವರದಿಯನ್ನು ಯಾರು ಪ್ರಕಟಿಸಿದರು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "RBI\nಆರ್.ಬಿ.ಐ.",
+        "NITI Aayog\nNITI ಆಯೋಗ್",
+        "World Bank\nವಿಶ್ವ ಬ್ಯಾಂಕ್",
+        "None of these\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        21,
+        21
+      ]
+    },
+    {
+      "n": 91,
+      "id": "d-q91",
+      "part": "1",
+      "stem": "In the first phase of the green revolution, the use of HYV seeds primarily benefited the ______ growing regions only.\n\nಹಸಿರು ಕ್ರಾಂತಿಯ ಮೊದಲ ಹಂತದಲ್ಲಿ, HYV ಬೀಜಗಳ ಬಳಕೆಯು ಪ್ರಾಥಮಿಕವಾಗಿ ______ ಬೆಳೆಯುತ್ತಿರುವ ಪ್ರದೇಶಗಳಿಗೆ ಮಾತ್ರ ಪ್ರಯೋಜನವನ್ನು ನೀಡಿತು.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Wheat\nಗೋಧಿ",
+        "Cotton\nಹತ್ತಿ",
+        "Sugarcane\nಕಬ್ಬು",
+        "Ragi\nರಾಗಿ"
+      ],
+      "sourcePages": [
+        21,
+        21
+      ]
+    },
+    {
+      "n": 92,
+      "id": "d-q92",
+      "part": "1",
+      "stem": "Indian GST council is headed by\n\nಭಾರತೀಯ GST ಕೌನ್ಸಿಲ್ ______ ನೇತೃತ್ವದಲ್ಲಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "President\nರಾಷ್ಟ್ರಪತಿಗಳು",
+        "Prime Minister\nಪ್ರಧಾನ ಮಂತ್ರಿಗಳು",
+        "Finance Minister\nಹಣಕಾಸು ಸಚಿವರು",
+        "Home Minister\nಗೃಹ ಸಚಿವರು"
+      ],
+      "sourcePages": [
+        21,
+        21
+      ]
+    },
+    {
+      "n": 93,
+      "id": "d-q93",
+      "part": "1",
+      "stem": "According to the censes 2011, which of the following district is having lowest percentage of poverty in Karnataka?\n\n2011ರ ಜನಗಣತಿಯ ಪ್ರಕಾರ, ಈ ಕೆಳಗಿನ ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅತೀ ಕಡಿಮೆ ಶೇಕಡಾವಾರು ಬಡತನವನ್ನು ಹೊಂದಿದೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Dhaksina Kannada\nದಕ್ಷಿಣ ಕನ್ನಡ",
+        "Bengaluru Urban\nಬೆಂಗಳೂರು ನಗರ",
+        "Kodagu\nಕೊಡಗು",
+        "Uttara Kannada\nಉತ್ತರ ಕನ್ನಡ"
+      ],
+      "sourcePages": [
+        21,
+        21
+      ]
+    },
+    {
+      "n": 94,
+      "id": "d-q94",
+      "part": "1",
+      "stem": "Atmanirbhar Bharat 3.0 package announced on ______ Date.\n\nಆತ್ಮನಿರ್ಭರ ಭಾರತ್ 3.0 ಪ್ಯಾಕೇಜ್ ______ ದಿನಾಂಕದಂದು ಪ್ರಕಟಿಸಲಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "12th May 2020\n12ನೇ ಮೇ 2020",
+        "12th October 2020\n12ನೇ ಅಕ್ಟೋಬರ್ 2020",
+        "12th November 2020\n12ನೇ ನವೆಂಬರ್ 2020",
+        "12th December 2020\n12ನೇ ಡಿಸೆಂಬರ್ 2020"
+      ],
+      "sourcePages": [
+        21,
+        21
+      ]
+    },
+    {
+      "n": 95,
+      "id": "d-q95",
+      "part": "1",
+      "stem": "What is Cash Reserve Ratio (CRR)?\n\nನಗದು ಮೀಸಲು ಅನುಪಾತ (CRR) ಎಂದರೇನು?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Share of a commercial bank’s total deposit kept with itself\nವಾಣಿಜ್ಯ ಬ್ಯಾಂಕಿನ ಒಟ್ಟು ಠೇವಣಿಯ ಭಾಗವನ್ನು ಸ್ವತಃ ತನ್ನಲ್ಲಿಯೇ ಇಡಬೇಕು",
+        "Share of a commercial bank’s total deposit kept with RBI\nವಾಣಿಜ್ಯ ಬ್ಯಾಂಕಿನ ಒಟ್ಟು ಠೇವಣಿಯ ಭಾಗವನ್ನು ಆರ್‌ಬಿಐನಲ್ಲಿ ಇಡಬೇಕು",
+        "Commercial banks need to have portion of their total deposit in the form of gold\nವಾಣಿಜ್ಯ ಬ್ಯಾಂಕುಗಳು ತಮ್ಮ ಒಟ್ಟು ಠೇವಣಿಯ ಭಾಗವನ್ನು ಚಿನ್ನದ ರೂಪದಲ್ಲಿ ಹೊಂದುವುದು",
+        "None of the above\nಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"
+      ],
+      "sourcePages": [
+        21,
+        21
+      ]
+    },
+    {
+      "n": 96,
+      "id": "d-q96",
+      "part": "1",
+      "stem": "MUDRA stands for\n\nಎಮ್‌ಯುಡಿಆರ್‌ಎ ಎಂದರೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Macro Units Development and Refinance Agency Bank\nಮ್ಯಾಕ್ರೋ ಯುನಿಟ್ಸ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಮತ್ತು ರಿಫೈನಾನ್ಸ್ ಎಜೆನ್ಸಿ ಬ್ಯಾಂಕ್",
+        "Medium Units Development and Refinance Agency Bank\nಮೀಡಿಯಂ ಯುನಿಟ್ಸ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಮತ್ತು ರಿಫೈನಾನ್ಸ್ ಎಜೆನ್ಸಿ ಬ್ಯಾಂಕ್",
+        "Micro Units Development and Refinance Agency Bank\nಮೈಕ್ರೋ ಯುನಿಟ್ಸ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಮತ್ತು ರಿಫೈನಾನ್ಸ್ ಎಜೆನ್ಸಿ ಬ್ಯಾಂಕ್",
+        "Micro Units Development and Replacement Agency Bank\nಮೈಕ್ರೋ ಯುನಿಟ್ಸ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಮತ್ತು ರಿಪ್ಲೇಸ್‌ಮೆಂಟ್ ಎಜೆನ್ಸಿ ಬ್ಯಾಂಕ್"
+      ],
+      "sourcePages": [
+        24,
+        24
+      ]
+    },
+    {
+      "n": 97,
+      "id": "d-q97",
+      "part": "1",
+      "stem": "Human Development index is aggregate measure of development progress in ______ dimensions.\n\nಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕವು ______ ಆಯಾಮಗಳ ಒಟ್ಟು ಅಭಿವೃದ್ಧಿಯ ಪ್ರಗತಿಯ ಅಳತೆಯಾಗಿದೆ.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Three\nಮೂರು",
+        "Four\nನಾಲ್ಕು",
+        "Two\nಎರಡು",
+        "Five\nಐದು"
+      ],
+      "sourcePages": [
+        24,
+        24
+      ]
+    },
+    {
+      "n": 98,
+      "id": "d-q98",
+      "part": "1",
+      "stem": "PPPP stands for\n\nಪಿಪಿಪಿಪಿ ಎಂದರೆ",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "Public Private Party Partnership\nಪಬ್ಲಿಕ್ ಪ್ರೈವೇಟ್ ಪಾರ್ಟಿ ಪಾರ್ಟ್‌ನರ್‌ಶಿಪ್",
+        "Public Private Partnership Push\nಪಬ್ಲಿಕ್ ಪ್ರೈವೇಟ್ ಪಾರ್ಟ್‌ನರ್‌ಶಿಪ್ ಪುಷ್",
+        "Public People Political Partnership\nಪಬ್ಲಿಕ್ ಪೀಪಲ್ ಪೊಲಿಟಿಕಲ್ ಪಾರ್ಟ್‌ನರ್‌ಶಿಪ್",
+        "Public Private People Partnership\nಪಬ್ಲಿಕ್ ಪ್ರೈವೇಟ್ ಪೀಪಲ್ ಪಾರ್ಟ್‌ನರ್‌ಶಿಪ್"
+      ],
+      "sourcePages": [
+        24,
+        24
+      ]
+    },
+    {
+      "n": 99,
+      "id": "d-q99",
+      "part": "1",
+      "stem": "Consider the following places of Karnataka\n(A) Molakalmur\n(B) Gangavathi\n(C) Karwar\n(D) Mysore\nWhich of the above are famous for the production of traditional sarees/fabric?\n\nಕರ್ನಾಟಕದ ಈ ಕೆಳಗಿನ ಸ್ಥಳಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(A) ಮೊಳಕಾಲ್ಮೂರು\n(B) ಗಂಗಾವತಿ\n(C) ಕಾರವಾರ\n(D) ಮೈಸೂರು\nಈ ಮೇಲಿನ ಸ್ಥಳಗಳಲ್ಲಿ ಯಾವುದು ಸಾಂಪ್ರದಾಯಿಕ ಸೀರೆಗಳನ್ನು ಉತ್ಪಾದಿಸುವಲ್ಲಿ ಪ್ರಸಿದ್ಧಿಯಾಗಿವೆ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(A) only\n(A) ಮಾತ್ರ",
+        "(B), (C) and (D)\n(B), (C) ಮತ್ತು (D)",
+        "(A) and (D)\n(A) ಮತ್ತು (D)",
+        "(D), (A) and (C)\n(D), (A) ಮತ್ತು (C)"
+      ],
+      "sourcePages": [
+        24,
+        24
+      ]
+    },
+    {
+      "n": 100,
+      "id": "d-q100",
+      "part": "1",
+      "stem": "Match the following:\n\n|Items|Categories|\n|(A) Adichunchanagiri|(i) Bird sanctuary|\n|(B) Mandagadde|(ii) National park|\n|(C) Nagarahole|(iii) Deciduous forest|\n|(D) Sandalwood tree|(iv) Peacock sanctuary|\n|(E) Western ghats|(v) Evergreen forest|\n\n(A), (B), (C), (D), (E)\n\nಹೊಂದಿಸಿ ಬರೆಯಿರಿ.\n\n|ವಿಷಯಗಳು|ವರ್ಗಗಳು|\n|(A) ಆದಿಚುಂಚನಗಿರಿ|(i) ಪಕ್ಷಿಧಾಮ|\n|(B) ಮಂಡಗದ್ದೆ|(ii) ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ|\n|(C) ನಾಗರಹೊಳೆ|(iii) ಎಲೆ ಉದುರುವ ಕಾಡುಗಳು|\n|(D) ಶ್ರೀಗಂಧದ ಮರ|(iv) ನವಿಲು ಧಾಮ|\n|(E) ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು|(v) ನಿತ್ಯಹರಿದ್ವರ್ಣ ಕಾಡುಗಳು|\n\n(A), (B), (C), (D), (E)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionText": [
+        "(i) (ii) (iii) (iv) (v)",
+        "(iv) (i) (ii) (iii) (v)",
+        "(iv) (i) (v) (iii) (ii)",
+        "(iv) (v) (ii) (i) (iii)"
+      ],
+      "sourcePages": [
+        24,
+        24
+      ]
+    }
+  ]
+}

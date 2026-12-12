@@ -39,3 +39,14 @@ test('2021 FDA Kannada Paper II preserves the supplied language option and origi
  assert.ok([reader,mock].some(page=>page.content.includes('<u>ಮೀನಾಮೇಷ</u>')));
  assert.ok([reader,mock].some(page=>page.content.includes('currently unscored')));
 });
+test('2021 SDA GK Version D is one complete bilingual paper without an imported key',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const papers=karnatakaPapers.filter(p=>p.id==='kpsc-sda-2021-09-19-gk-d');assert.equal(papers.length,1);
+ const [p]=papers;assert.equal(p.duration,90);assert.equal(p.date,'19 September 2021');assert.equal(p.questions.length,100);
+ assert.equal(p.answerKey,null);assert.equal(p.parts[0].negative,0);
+ assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&/[A-Za-z]/.test(q.stem)&&q.optionText.length===4));
+ assert.deepEqual(p.questions.filter(q=>q.stem.includes('|')).map(q=>q.n),[44,46,53,100]);
+ assert.deepEqual(p.questions.slice(95).map(q=>q.sourcePages),Array.from({length:5},()=>[24,24]));
+ const pages=makePaperPages(p,'/test/',[]);assert.ok(pages.some(page=>page.content.includes('Buddhist Councils')&&page.content.includes('paper-data-table')));
+ assert.ok(pages.some(page=>page.content.includes('currently unscored')));
+});
