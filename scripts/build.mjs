@@ -62,6 +62,12 @@ const mockPage=mockSource
   .replace('</head>',`<meta name="robots" content="index, follow"><link rel="canonical" href="${origin}/exams/english-practice/"></head>`);
 if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion failed');
 await writeFile(path.join(mockRoute,'index.html'),mockPage);
+// Keep legacy English practice URLs and saved hashes working; Mbook is the same application and storage.
+const mbookRoute=path.join(out,'exams/general/study/english/mbook');
+await mkdir(mbookRoute,{recursive:true});
+for(const asset of ['practice.js','practice.css']) await copyFile(path.join(root,'apps/kaala-kitab',asset),path.join(mbookRoute,asset));
+const mbookPage=mockPage.replaceAll('English Vocabulary Practice','Mbook').replace('href="'+origin+'/exams/english-practice/"','href="'+origin+'/exams/general/study/english/mbook/"').replace('<a href="/exams/">BioSins Exams</a>','<a href="/exams/general/study/english/">English</a>');
+await writeFile(path.join(mbookRoute,'index.html'),mbookPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
 await mkdir(path.join(out,'data'),{recursive:true});
 await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));

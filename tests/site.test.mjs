@@ -26,9 +26,15 @@ test('all generated pages have working local links, assets and fragment targets'
  assert.ok(html.size>=20);
  const failures=[];
  for(const [filename,content] of html){
-  // The standalone mock player uses hash routes and dynamic print markup.
-  // Its dedicated test validates the complete app, source bank and navigation.
-  if(filename.endsWith('/exams/english-practice/index.html'))continue;
+  // Both routes serve the identical standalone mock app; static shell assertions do not fit its dynamic hash routes.
+  // Its dedicated test compares the embedded bank, scripts, styling and canonical URLs across both routes.
+  if(['/exams/english-practice/index.html','/exams/general/study/english/mbook/index.html'].some(suffix=>filename.endsWith(suffix))){
+   assert.match(content,/<html lang="en" data-theme=/);
+   assert.match(content,/<meta name="viewport"/);
+   assert.match(content,/<main id="main">/);
+   for(const asset of ['practice.js','practice.css'])await stat(path.join(path.dirname(filename),asset));
+   continue;
+  }
   assert.match(content,/<html lang="en">/);assert.match(content,/<meta name="viewport"/);assert.match(content,/<main id="main"/);
   assert.equal((content.match(/<h1[\s>]/g)||[]).length,1,filename+' must have one H1');
   for(const m of content.matchAll(/(?:href|src)="([^"]+)"/g)){

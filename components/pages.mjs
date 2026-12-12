@@ -1,3 +1,4 @@
+import {makeEnglishLibraryPages,englishRoot} from './english-library.mjs';
 import {studyIndex} from './study-index.mjs';
 import {addRelatedStudyLinks} from './related-study.mjs';
 import {biosinemaPages} from './biosinema.mjs';
@@ -114,7 +115,7 @@ add(notePath,'Cell membrane','An interactive undergraduate note on membrane stru
 add('/exams/','Competitive Exams','Biology exam pathways and dedicated aptitude areas.','exams',examLanding(),'',{styles:['/css/exam-directory.css','/css/category-studio.css']});
 add(generalHubPath,'General Competitive Exams','KPSC, UPSC, FDA, SDA, SSC, banking and other general exam preparation pathways.','exams',generalExamHub(),'general-hub-page',{styles:['/css/learning-hubs.css','/css/exam-directory.css','/css/general-exams.css','/css/category-studio.css'],scripts:['/js/general-applications.js']});
 pages.push(...generalDashboardPages());
-pages.push(...makeGeneralExamPages(),...makeSharedSubjectPages(),...makeGeneralStudyPages());
+pages.push(...makeGeneralExamPages(),...makeSharedSubjectPages(),...makeGeneralStudyPages().filter(p=>!p.path.startsWith(englishRoot)),...makeEnglishLibraryPages());
 for(const e of exams)if(e.slug!=='upessc'&&!examDirectory.some(d=>d.slug===e.slug))add('/exams/'+e.slug+'/',e.name,e.description,'exams',examPathway(e),'',e.slug==='csir-net'?{styles:['/css/ecology.css']}:{ });
 pages.push(...makeUpesscPages());
 pages.push(...makeEcologyPages());
