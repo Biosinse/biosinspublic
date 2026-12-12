@@ -50,3 +50,15 @@ test('2021 SDA GK Version D is one complete bilingual paper without an imported 
  const pages=makePaperPages(p,'/test/',[]);assert.ok(pages.some(page=>page.content.includes('Buddhist Councils')&&page.content.includes('paper-data-table')));
  assert.ok(pages.some(page=>page.content.includes('currently unscored')));
 });
+test('2021 SDA English Version D includes 100 questions, two passages and exact option order',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-sda-2021-09-19-english-d');
+ assert.ok(p);assert.equal(p.duration,90);assert.equal(p.questions.length,100);assert.equal(p.answerKey,null);
+ assert.deepEqual(p.questions.filter(q=>q.stemUnderline).map(q=>q.n),Array.from({length:21},(_,i)=>i+6));
+ assert.deepEqual(p.questions.filter(q=>q.sourcePages.length===2).map(q=>q.n),[79,80,81,82,83,84,85,86,87]);
+ assert.deepEqual(p.questions[56].optionText,['That a refree sees','that a boxer is hurt','he should stop the fight.','No error']);
+ assert.deepEqual(p.questions.slice(92).map(q=>q.sourcePages),Array.from({length:8},()=>[23]));
+ const pages=makePaperPages(p,'/test/',[]);
+ assert.ok(pages.some(page=>page.content.includes('<u>extravagant</u>')));
+ assert.ok(pages.some(page=>page.content.includes('currently unscored')));
+});
