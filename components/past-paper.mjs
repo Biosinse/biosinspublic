@@ -1,6 +1,7 @@
 
 import {escape,pageIntro,icon} from './ui.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
+import {underlinedParts} from '../js/paper-question-dom.mjs';
 const opts=['1','2','3','4'];
 const safe=s=>escape(s);
 const withheldCount=p=>p.questions.filter(q=>q.withheld).length;
@@ -18,12 +19,7 @@ const fig=(q,lazy=true)=>'<div class="paper-question-art"><img src="'+safe(q.ima
 // Escape all transcribed text. Figures are separate assets, not question screenshots.
 const nativeFigure=q=>q.image?'<figure class="paper-question-art"><img src="'+safe(q.image)+'" width="'+q.width+'" height="'+q.height+'" alt="'+safe(q.figureAlt)+'" loading="lazy" decoding="async"></figure>':'';
 const isTable=block=>block.split('\n').length>1&&block.split('\n').every(line=>line.trim().startsWith('|')&&line.trim().endsWith('|'));
-const underlinedStem=(text,phrase)=>{
- const at=typeof phrase==='string'&&phrase?text.indexOf(phrase):-1;
- if(at<0)return safe(text);
- const end=at+phrase.length;
- return safe(text.slice(0,at))+'<u>'+safe(text.slice(at,end))+'</u>'+safe(text.slice(end));
-};
+const underlinedStem=(text,cue)=>underlinedParts(text,cue).map(([value,underline])=>underline?'<u>'+safe(value)+'</u>':safe(value)).join('');
 function nativeStem(q){
  const blocks=q.stem.split(/\n\s*\n/),embedded=blocks.includes('[[figure]]'),structured=embedded||blocks.some(isTable);
  if(!structured)return '<p class="paper-stem">'+underlinedStem(q.stem,q.stemUnderline)+'</p>'+nativeFigure(q);
