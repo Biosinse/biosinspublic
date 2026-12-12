@@ -141,7 +141,10 @@ test('2011 FDA English E-I D preserves 100 questions, the reading passage and li
  assert.deepEqual(p.questions.slice(95).map(q=>q.sourcePages),[[17],[17],[17],[17],[17]]);
  const q=p.questions[84];assert.deepEqual(underlinedParts(q.stem,q.stemUnderline).filter(([,u])=>u).map(([s])=>s),q.optionText);
  const pages=makePaperPages(p,'/test/',[]);
- assert.ok(pages.every(page=>page.content.includes('oldid=421207907')&&page.content.includes('CC BY-SA 4.0')));
+ const view=pages.find(page=>page.path.endsWith('/view/'));
+ assert.equal((view.content.match(/class="paper-text-credit"/g)||[]).length,5);
+ assert.ok(view.content.includes('oldid=421207907')&&view.content.includes('CC BY-SA 4.0'));
+ assert.ok(!view.content.includes('class="paper-provenance"'));
  assert.ok(pages.some(page=>page.content.includes('<u>forbearance</u>')));
 });
 test('2011 FDA Kannada K-I specimen E preserves all original questions and grouped Kannada cues',async()=>{
@@ -155,4 +158,15 @@ test('2011 FDA Kannada K-I specimen E preserves all original questions and group
  assert.deepEqual(p.questions.slice(93).map(q=>q.sourcePages),Array.from({length:7},()=>[19]));
  const q=p.questions[74];assert.deepEqual(underlinedParts(q.stem,q.stemUnderline).filter(([,u])=>u).map(([s])=>s),['ಗಾನಯೋಗಿ','ಎಂಬ','ಅವರಿಗೆ','ಬಿರುದು ಇದೆ']);
  assert.ok(makePaperPages(p,'/test/',[]).some(page=>page.content.includes('<u>ಮೆಡಲ್</u>')&&page.content.includes('ಕೀರ್ತಿವರ್ಮನು')));
+});
+
+test('FDA/SDA paper landing and reader omit generic source boxes, preserving other exam provenance',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const {paperYearPanel}=await import('../components/past-paper.mjs');
+ for(const p of karnatakaPapers){
+  assert.ok(!paperYearPanel(p,'/test/').includes('paper-provenance'));
+  assert.ok(!makePaperPages(p,'/test/',[]).find(page=>page.path.endsWith('/view/')).content.includes('paper-provenance'));
+ }
+ const control={...karnatakaPapers[0],examFamily:'csir-net'};
+ assert.ok(paperYearPanel(control,'/test/').includes('paper-provenance'));
 });

@@ -1,15 +1,21 @@
 import {recordLearning} from './learning-history.mjs';
-import {appendOptionFigure,nativeFigure,appendStem} from './paper-question-dom.mjs';
+import {appendOptionFigure,nativeFigure,appendStem,questionTextCredit} from './paper-question-dom.mjs';
 
 import {counts,choose,summarise,sanitise} from './past-paper-model.mjs';
 const get=(k,fallback)=>{try{return JSON.parse(localStorage.getItem(k)||'null')??fallback;}catch{return fallback;}};
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch{}};
 const btn=(label,action)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',action);return b;};
 const show=(el,on)=>{if(el)el.hidden=!on;};
-function questionBody(item,withOptions=true){
+function questionBody(item,withOptions=true,paper=null){
  const root=document.createElement('div');root.className=item.stem?'paper-native':'paper-question-art';
  if(item.stem)appendStem(root,item);
  else if(item.image)root.append(nativeFigure(item));
+ const credit=paper&&questionTextCredit(paper,item.n);
+ if(credit){
+  const p=document.createElement('p');p.className='paper-text-credit';
+  const link=(href,label)=>{const a=document.createElement('a');a.href=href;a.textContent=label;a.target='_blank';a.rel='noopener noreferrer';return a;};
+  p.append(credit.description+' ',link(credit.url,credit.title),' ('+credit.credit+'). Passage available under ',link(credit.licenceUrl,credit.licence),'.');root.append(p);
+ }
  if(item.stem&&withOptions&&!item.withheld){const ol=document.createElement('ol');ol.className='paper-native-options';for(const [i,option] of item.optionText.entries()){const li=document.createElement('li');li.textContent=option;appendOptionFigure(li,item,i);ol.append(li);}root.append(ol);}
  return root;
 }
@@ -67,7 +73,7 @@ if(exam){
  }
  function render(){
   const item=p.questions[state.index],part=p.parts.find(x=>x.id===item.part);q('question-title').textContent='Question '+item.n+' · Part '+item.part;q('question-marks').textContent=item.withheld?'Withheld · not scored':'+'+part.positive+' / −'+part.negative;
-  q('question-body').replaceChildren(questionBody(item,false));
+  q('question-body').replaceChildren(questionBody(item,false,p));
   show(q('options'),!item.withheld);q('clear').disabled=Boolean(item.withheld);q('flag').disabled=Boolean(item.withheld);
   q('options').classList.toggle('paper-options-native',Boolean(item.stem));
   for(const b of exam.querySelectorAll('[data-option]')){const i=Number(b.dataset.option);b.disabled=Boolean(item.withheld);b.textContent=item.stem&&!item.withheld?(i+1)+'. '+item.optionText[i]:'Option '+(i+1);appendOptionFigure(b,item,i);}
@@ -99,7 +105,7 @@ if(exam){
  q('submit').addEventListener('click',()=>{if(confirm('Submit this examination? Your answers will be locked.'))finish();});
  q('exit').addEventListener('click',()=>{pauseFlexible();active=false;stop();save();show(q('active'),false);show(q('intro'),true);show(q('resume'),true);});
  q('new').addEventListener('click',()=>{show(q('results'),false);show(q('intro'),true);show(q('resume'),false);});
- q('review-attempt').addEventListener('click',()=>{const list=q('review-list');if(!list.hidden){show(list,false);return;}if(!list.children.length){for(const item of p.questions){const a=document.createElement('article');a.className='paper-question';const h=document.createElement('h3');h.textContent='Question '+item.n+' · '+(item.withheld?'Withheld':state.answers[item.id]?'Option '+(item.options.indexOf(state.answers[item.id])+1):'Unanswered');a.append(h,questionBody(item));if(p.answerKey&&!item.withheld){const line=document.createElement('p');line.textContent=p.answerKey[item.id]==='excluded'?'Excluded from estimated score':p.answerKey[item.id]==='dropped'?'Dropped question':(p.answerKeyType==='biosins-independent'?'BioSins option: ':'Correct option: ')+p.answerKey[item.id].map(x=>item.options.indexOf(x)+1).join(' / ');a.append(line);if(p.answerNotes?.[item.id]){const note=document.createElement('p');note.textContent=p.answerNotes[item.id];a.append(note);}}if(item.explanation){const explanation=document.createElement('p');explanation.className='paper-stem';explanation.textContent=item.explanation;a.append(explanation);}list.append(a);}}show(list,true);});
+ q('review-attempt').addEventListener('click',()=>{const list=q('review-list');if(!list.hidden){show(list,false);return;}if(!list.children.length){for(const item of p.questions){const a=document.createElement('article');a.className='paper-question';const h=document.createElement('h3');h.textContent='Question '+item.n+' · '+(item.withheld?'Withheld':state.answers[item.id]?'Option '+(item.options.indexOf(state.answers[item.id])+1):'Unanswered');a.append(h,questionBody(item,true,p));if(p.answerKey&&!item.withheld){const line=document.createElement('p');line.textContent=p.answerKey[item.id]==='excluded'?'Excluded from estimated score':p.answerKey[item.id]==='dropped'?'Dropped question':(p.answerKeyType==='biosins-independent'?'BioSins option: ':'Correct option: ')+p.answerKey[item.id].map(x=>item.options.indexOf(x)+1).join(' / ');a.append(line);if(p.answerNotes?.[item.id]){const note=document.createElement('p');note.textContent=p.answerNotes[item.id];a.append(note);}}if(item.explanation){const explanation=document.createElement('p');explanation.className='paper-stem';explanation.textContent=item.explanation;a.append(explanation);}list.append(a);}}show(list,true);});
  window.addEventListener('pagehide',()=>{if(active){pauseFlexible();save();}stop();});window.addEventListener('pageshow',e=>{if(e.persisted&&active){if(state.timingMode==='flexible'&&state.pausedRemaining!=null){state.deadline=Date.now()+state.pausedRemaining;state.started=state.deadline-p.duration*60000;state.pausedRemaining=null;save();}stop();clock();if(active)interval=setInterval(clock,500);}});
  if(state?.submitted)result();else if(state){if(state.timingMode!=='flexible'&&state.deadline<=Date.now()){finish();}else show(q('resume'),true);}
 }
