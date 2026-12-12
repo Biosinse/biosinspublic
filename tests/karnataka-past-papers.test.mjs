@@ -28,3 +28,14 @@ test('2021 FDA GK version A exposes one bilingual unscored paper',async()=>{
  assert.ok([reader,mock].some(page=>page.content.includes('National Parks and Wildlife Sanctuaries')&&page.content.includes('paper-data-table')));
  assert.ok([reader,mock].some(page=>page.content.includes('currently unscored')));
 });
+test('2021 FDA Kannada Paper II preserves the supplied language option and original underlines',async()=>{
+ const {karnatakaPapers}=await import('../data/karnataka-past-papers.mjs');
+ const p=karnatakaPapers.find(p=>p.id==='kpsc-fda-2021-02-28-kannada-a');
+ assert.ok(p);assert.equal(p.duration,90);assert.equal(p.questions.length,100);
+ assert.equal(p.answerKey,null);assert.equal(p.parts[0].negative,0);
+ assert.equal(p.questions.filter(q=>q.stemUnderline).length,15);
+ assert.ok(p.questions.every(q=>/\p{Script=Kannada}/u.test(q.stem)&&q.optionText.length===4));
+ const [reader,mock]=makePaperPages(p,'/test/',[]);
+ assert.ok([reader,mock].some(page=>page.content.includes('<u>ಮೀನಾಮೇಷ</u>')));
+ assert.ok([reader,mock].some(page=>page.content.includes('currently unscored')));
+});
