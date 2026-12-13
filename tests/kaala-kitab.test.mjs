@@ -26,9 +26,9 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
   assert.deepEqual(bank.leaves.slice(0,original.leaves.length),original.leaves);
   const additional=bank.leaves.find(l=>l.id==='A5-ADDITIONAL');
   assert.ok(additional);
-  assert.equal(additional.rows.length,7);
+  assert.equal(additional.rows.length,6);
   assert.equal(bank.leaves.length,41);
-  assert.equal(bank.leaves.reduce((n,l)=>n+l.rows.length,0),20396);
+  assert.equal(bank.leaves.reduce((n,l)=>n+l.rows.length,0),20395);
   assert.equal(new Set(bank.leaves.map(l=>l.id)).size,bank.leaves.length);
   for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(match[1]);
   const english=await readFile('dist/exams/general/study/english/index.html','utf8');
@@ -258,7 +258,7 @@ test('alphabet practice uses book entries across topics and intersects their sou
 });
 
 
-test('additional substitutions generate seven valid questions without changing the legacy source',async()=>{
+test('additional substitutions generate six valid questions without changing the legacy source',async()=>{
   const html=await readFile('dist'+mbook+'index.html','utf8');
   const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
   const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions};')({getElementById:()=>({textContent:json})});
@@ -266,6 +266,6 @@ test('additional substitutions generate seven valid questions without changing t
   engine.state.countMode='all';
   engine.state.order='source';
   const questions=engine.buildQuestions().questions;
-  assert.equal(questions.length,7);
+  assert.equal(questions.length,6);
   for(const q of questions){assert.equal(q.leafId,'A5-ADDITIONAL');assert.equal(q.options.length,4);assert.equal(new Set(q.options.map(s=>s.trim().toLowerCase())).size,4);assert.equal(q.options[q.correctIndex],q.answerText);}
 });
