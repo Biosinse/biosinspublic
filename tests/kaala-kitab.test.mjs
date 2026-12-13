@@ -20,9 +20,16 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
   assert.match(html,/<html lang="en" data-theme=/);
   assert.ok(html.includes('href="/exams/"'));
   const bank=JSON.parse(html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1]);
-  assert.equal(bank.leaves.length,40);
-  assert.equal(bank.leaves.reduce((n,l)=>n+l.rows.length,0),20389);
-  assert.equal(new Set(bank.leaves.map(l=>l.id)).size,40);
+  const original=JSON.parse(await readFile('apps/kaala-kitab/editorial/source-bank.json','utf8'));
+  assert.equal(original.leaves.length,40);
+  assert.equal(original.leaves.reduce((n,l)=>n+l.rows.length,0),20389);
+  assert.deepEqual(bank.leaves.slice(0,original.leaves.length),original.leaves);
+  const additional=bank.leaves.find(l=>l.id==='A5-ADDITIONAL');
+  assert.ok(additional);
+  assert.equal(additional.rows.length,7);
+  assert.equal(bank.leaves.length,41);
+  assert.equal(bank.leaves.reduce((n,l)=>n+l.rows.length,0),20396);
+  assert.equal(new Set(bank.leaves.map(l=>l.id)).size,bank.leaves.length);
   for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(match[1]);
   const english=await readFile('dist/exams/general/study/english/index.html','utf8');
   assert.ok(english.includes('href="'+mbook+'"'));
@@ -248,4 +255,17 @@ test('alphabet practice uses book entries across topics and intersects their sou
   state.initialLetters=['Z'];
   state.selected=new Set(['A4']); state.mode='original'; state.perLeaf.A4={set:'1'};
   assert.equal(buildQuestions().questions.length,10);
+});
+
+
+test('additional substitutions generate seven valid questions without changing the legacy source',async()=>{
+  const html=await readFile('dist'+mbook+'index.html','utf8');
+  const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions};')({getElementById:()=>({textContent:json})});
+  engine.state.selected=new Set(['A5-ADDITIONAL']);
+  engine.state.countMode='all';
+  engine.state.order='source';
+  const questions=engine.buildQuestions().questions;
+  assert.equal(questions.length,7);
+  for(const q of questions){assert.equal(q.leafId,'A5-ADDITIONAL');assert.equal(q.options.length,4);assert.equal(new Set(q.options.map(s=>s.trim().toLowerCase())).size,4);assert.equal(q.options[q.correctIndex],q.answerText);}
 });
