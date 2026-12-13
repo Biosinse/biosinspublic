@@ -1,4 +1,4 @@
-import {generalVocabularyWords,generalVocabularySpellings,generalVocabularyRecords} from './general-vocabulary.mjs';
+import {generalVocabularyWords,generalVocabularySpellings} from './general-vocabulary.mjs';
 import {synonymExamTerms} from './fingerprint-exam-synonyms.mjs';
 import {antonymExamTerms} from './fingerprint-exam-antonyms.mjs';
 import {oneWordExamTerms} from './fingerprint-exam-one-word.mjs';
@@ -28,7 +28,7 @@ export const vocabularyCandidateSections={
  'word-meanings':makeRows(optionWords),
  synonyms:makeRows(synonymCandidates,synonymPairCandidates),
  antonyms:makeRows(antonymCandidates,antonymPairCandidates),
- 'one-word-substitutions':makeRows(oneWordCandidates.filter(word=>!generalVocabularyRecords['one-word-substitutions'].some(row=>typeof row==='string'?row.toLowerCase().startsWith(word+' ('):row.word===word))),
+ 'one-word-substitutions':makeRows(oneWordCandidates),
  'idioms-and-phrases':makeRows([...new Set([...idiomCandidates,...idiomExamTerms])].sort((a,b)=>a.localeCompare(b,'en'))),
  spellings:makeRows(extraSpellingCandidates),
  'phrasal-verbs':makeRows(phrasalCandidates),
