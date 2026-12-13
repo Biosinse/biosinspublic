@@ -50,5 +50,33 @@
     "Avoid unsupported exact exam and shift metadata.",
     "Some source statements and exhaustive state-language lists are held for further checking; this is a selected first batch, not complete transcription.",
     "Pages 10–13 examined; selected factual abbreviations and milestones rewritten. Less certain claims, outdated institutions and duplicates require additional review. Individual verification not completed for every added statement."
-  ]
+  ],
+  "latestCheckpoint": {
+    "previousIntegratedThroughPage": 36,
+    "latestSelectedPages": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "nextPage": 43,
+    "totalPointersInCollection": 1178,
+    "bookPointersStaged": 1053,
+    "addedInThisBatch": 110,
+    "groups": {
+      "Static GK: Nobel Prizes and Scientific Honours": 32,
+      "Static GK: Literature and International Cultural Awards": 20,
+      "Art and Culture: Cinema and Music Awards": 19,
+      "Static GK: Indian Civilian, Sports and Public Service Awards": 21,
+      "Art and Culture: Selected Performing Arts Honours": 18
+    },
+    "status": "selected draft; not exhaustive or individually fact-checked",
+    "notes": "Page 37 contains a short continuation of institutional facts; no new entries retained from that page. Pages 38–42 contain awards; duplicate and unclear or conflicting statements were excluded. Historical award years and categories still require full review. Previous audit's batch 2 fields preserved as historical record; earlier pages 14–36 represented in the integrated dataset.",
+    "sources": [
+      "https://jnanpith.net/laureates.html?id=3",
+      "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=151772&lang=1&reg=3"
+    ]
+  }
 }
