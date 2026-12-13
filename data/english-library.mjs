@@ -1,3 +1,4 @@
+import {englishQuizIntake04} from './english-quiz-intake-04.mjs';
 export const englishChapters = [
   {
     "slug": "grammar",
@@ -294,6 +295,7 @@ export const englishQuestions = [
     "Although retains the contrast while removing unnecessary words."
   ]
 ];
+englishQuestions.push(...englishQuizIntake04);
 export const englishPointers = [
   [
     "Agreement",
