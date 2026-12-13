@@ -1,0 +1,22 @@
+{
+  "resource": "Book 04: supplied SSC vocabulary quiz HTML",
+  "sourceRecords": 4689,
+  "embeddedQuizzes": 80,
+  "yearLabels": [
+    2010,
+    2025
+  ],
+  "categoryCounts": {
+    "idioms-and-phrases": 1049,
+    "synonyms": 811,
+    "antonyms": 853,
+    "spellings": 783,
+    "one-word-substitutions": 1193
+  },
+  "exactDuplicateGroups": 9,
+  "extraDuplicateRecords": 11,
+  "sourceAnswerAndExamClaimsVerified": false,
+  "sourceQuestionsPublished": 0,
+  "originalExercisesAdded": 50,
+  "notes": "Aggregate first-pass intake counts. Original exercises are newly authored practice, not claimed PYQs. Source answer accuracy, individual exam metadata, question-level comparison with Mbook and publication rights remain unverified. No original source questions are published."
+}

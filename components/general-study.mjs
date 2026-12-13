@@ -1,3 +1,4 @@
+import {generalVocabularyRoot,generalVocabularyRecords,vocabularySections,vocabularyEntryCount} from '../data/general-vocabulary.mjs';
 import {generalStudyIntake} from '../data/general-study-intake.mjs';
 import {studyIndex} from './study-index.mjs';
 import {escape as e,pageIntro,preparationBanner,icon} from './ui.mjs';
@@ -76,15 +77,26 @@ const studyMedallion=id=>{const g='ge-study-gold-'+id;return '<span class="ge-ca
 const illustratedStudyCard=(id,title,desc,href,emblem=id)=>{const art=generalStudyArtwork[id];const scene=art?'<span class="editorial-card-scene" aria-hidden="true"><img class="studio-recruitment-group-artwork ge-study-artwork" src="'+e(art.path)+'" alt="" width="'+art.width+'" height="'+art.height+'" loading="lazy" decoding="async"></span>':'';return '<a class="directory-card ge-category-card ge-study-card'+(art?' ge-study-art-card':'')+'" href="'+e(href)+'">'+studyMedallion(emblem)+'<h3>'+e(title)+'</h3><p>'+e(desc)+'</p>'+scene+'</a>';};
 const illustratedStudyGrid=items=>'<section class="ge-recruitment-categories">'+grid(items)+'</section>';
 const illustratedStudyCards=()=>illustratedStudyGrid(generalStudySubjects.map(([id,title,desc])=>illustratedStudyCard(id,title,desc,generalStudyRoot+id+'/')));
+function renderGeneralVocabulary(groups){
+ const spellingPath='/exams/general/study/english/spelling-bank/';
+ const populated=vocabularySections.filter(item=>generalVocabularyRecords[item.id].length);
+ const index=studyIndex(populated.map(({id,title})=>'<a class="study-index-link" href="'+(id==='spellings'?spellingPath:'#'+id)+'"><h3>'+e(title)+'</h3><p>'+generalVocabularyRecords[id].length+' study entries</p></a>'),'English vocabulary sections');
+ const sections=populated.filter(({id})=>id!=='spellings').map(({id,title})=>{
+  const items=generalVocabularyRecords[id];
+  const body=items.map(row=>typeof row==='string'?'<li>'+e(row)+'</li>':id==='word-meanings'?'<li><strong>'+e(row.word)+'</strong> ('+e(row.partOfSpeech)+'): '+e(row.meaning)+'. <strong>Example:</strong> '+e(row.example)+'</li>':'<li><strong>'+e(row.word)+'</strong>: '+e(row.meaning)+'</li>').join('');
+  return '<section class="content-prose" id="'+id+'"><h2>'+e(title)+'</h2><ol>'+body+'</ol></section>';
+ }).join('');
+ return '<section class="content-prose"><h2>English Vocabulary Bank</h2><p>'+vocabularyEntryCount.toLocaleString('en-IN')+' study entries across the vocabulary collection.</p>'+index+'</section>'+sections+'<section class="content-prose"><h2>General Hindi</h2><ol>'+groups['General Hindi'].map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>';
+}
 export function makeGeneralStudyPages(){
  const pages=[],base=[['General Competitive Exams','/exams/general/'],['General Studies',generalStudyRoot]];
  const add=(path,title,desc,crumbs,body)=>pages.push({path,title,description:desc,pillar:'exams',bodyClass:(path===generalStudyRoot||path===generalStudyRoot+'languages/')?'general-exams-page recruitment-hub-page general-study-hub-page':'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css',...((path===generalStudyRoot||path===generalStudyRoot+'languages/')?['/css/general-study-list.css']:[])],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General Studies',title:e(title),description:e(desc),crumbs})+body+'</div>',indexable:false});
- const intakeLabels={'pointers':'Pointers','formulae':'Formulae','word-bank':'Word Banks'};
+ const intakeLabels={'pointers':'Pointers','formulae':'Formulae','word-bank':'Vocabulary Bank'};
  const intakeRoot=generalStudyRoot+'collections/';
- const intakeLinks=Object.entries(generalStudyIntake).map(([key,groups])=>{const count=Object.values(groups).flat().length;return '<a class="study-index-link" href="'+intakeRoot+key+'/"><h3>'+e(intakeLabels[key])+'</h3><p>'+count+' entries</p></a>';});
+ const intakeLinks=Object.entries(generalStudyIntake).map(([key,groups])=>{const count=key==='word-bank'?vocabularyEntryCount+groups['General Hindi'].length:Object.values(groups).flat().length;return '<a class="study-index-link" href="'+intakeRoot+key+'/"><h3>'+e(intakeLabels[key])+'</h3><p>'+count+' entries</p></a>';});
  add(generalStudyRoot,'General Studies','Browse the general study collection or explore subjects.',[base[0],['General Studies']],'<section class="content-prose"><h2>General Study Collection</h2>'+studyIndex(intakeLinks,'General Study Collection')+'</section>'+illustratedStudyCards());
  for(const [key,groups] of Object.entries(generalStudyIntake)){
-   const body=Object.entries(groups).map(([group,items])=>'<section class="content-prose"><h2>'+e(group)+'</h2><ol>'+items.map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>').join('');
+   const body=key==='word-bank'?renderGeneralVocabulary(groups):Object.entries(groups).map(([group,items])=>'<section class="content-prose"><h2>'+e(group)+'</h2><ol>'+items.map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>').join('');
    add(intakeRoot+key+'/',intakeLabels[key],'Browse '+intakeLabels[key].toLowerCase()+' across the General Study collection.',[...base,[intakeLabels[key]]],body);
  }
  for(const [id,title,desc,mark,sections] of generalStudySubjects){
