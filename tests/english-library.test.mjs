@@ -11,7 +11,10 @@ test('English landing links to populated study, revision, word bank and practice
  assert.equal(englishChapters.reduce((n,c)=>n+c.chapters.length,0),24);
  assert.ok(englishWords.every(w=>w.length===6));
  assert.ok(englishQuestions.every(q=>q[2].length===4&&Number.isInteger(q[3])&&q[3]>=0&&q[3]<4&&q[4]));
- assert.equal(englishQuestions.length,12);
+ assert.equal(englishQuestions.length,62);
+ for(const topic of ['Synonyms','Antonyms','Idioms and phrases','One-word substitutions','Spellings'])assert.equal(englishQuestions.filter(q=>q[0]===topic).length,10);
+ assert.equal(new Set(englishQuestions.map(q=>q[1].toLowerCase())).size,62);
+ assert.ok(englishQuestions.every(q=>new Set(q[2].map(x=>x.toLowerCase())).size===4));
  assert.ok(paths.has(mbookPath));
 });
 test('Mbook builds from the original vocabulary application without removing its legacy route',()=>{
