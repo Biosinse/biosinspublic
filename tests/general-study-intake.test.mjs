@@ -10,7 +10,7 @@ test('General Study intake contains nonempty categorized original entries',()=>{
     assert.ok(entries.every(entry=>typeof entry==='string'&&entry.trim().length>0));
     assert.equal(new Set(entries.map(entry=>entry.trim().toLowerCase())).size,entries.length);
   }
-  assert.deepEqual(counts,{pointers:1178,formulae:22,'word-bank':40});
+  assert.deepEqual(counts,{pointers:1659,formulae:22,'word-bank':40});
 });
 test('Intake pages are linked from General Studies and do not replace subject routes',()=>{
   const pages=makeGeneralStudyPages();
@@ -37,7 +37,7 @@ test('Computer Knowledge intake adds 56 original pointers without duplicating th
   assert.ok(pointers[keys[1]].some(entry=>entry.includes('refresh')));
   assert.ok(pointers[keys[2]].some(entry=>entry.includes('4 GiB')));
   const landing=makeGeneralStudyPages().find(page=>page.path===generalStudyRoot);
-  assert.ok(landing.content.includes('1178 entries'));
+  assert.ok(landing.content.includes('1659 entries'));
 });
 
 
@@ -82,4 +82,10 @@ test('Book 05 award pointers retain categorized counts and distinguish prize typ
  const p=generalStudyIntake.pointers;
  for(const [k,n] of Object.entries({"Static GK: Nobel Prizes and Scientific Honours":32,"Static GK: Literature and International Cultural Awards":20,"Art and Culture: Cinema and Music Awards":19,"Static GK: Indian Civilian, Sports and Public Service Awards":21,"Art and Culture: Selected Performing Arts Honours":18})) assert.equal(p[k].length,n);
  assert.ok(p['Static GK: Nobel Prizes and Scientific Honours'].some(s=>s.includes('1968')&&s.includes('1969')));
+});
+
+
+test('Book 05 expanded thematic collections retain expected counts',()=>{
+ const p=generalStudyIntake.pointers;
+ for(const [k,n] of Object.entries({"Art and Culture: Indian Temple Architecture":38,"Art and Culture: Sacred Sites and Traditions":90,"Art and Culture: Heritage Inscription Years":58,"Art and Culture: Painting, Textiles and Crafts":51,"Art and Culture: Instruments and Musical Traditions":51,"Static GK: Observance Dates":51,"Art and Culture: Dance Concepts and Folk Traditions":69,"Static GK: Literature and Authors":49,"Static GK: Railways and Selected National Institutions":24})) assert.equal(p[k].length,n);
 });
