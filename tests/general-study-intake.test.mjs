@@ -10,7 +10,7 @@ test('General Study intake contains nonempty categorized original entries',()=>{
     assert.ok(entries.every(entry=>typeof entry==='string'&&entry.trim().length>0));
     assert.equal(new Set(entries.map(entry=>entry.trim().toLowerCase())).size,entries.length);
   }
-  assert.deepEqual(counts,{pointers:428,formulae:22,'word-bank':40});
+  assert.deepEqual(counts,{pointers:759,formulae:22,'word-bank':40});
 });
 test('Intake pages are linked from General Studies and do not replace subject routes',()=>{
   const pages=makeGeneralStudyPages();
@@ -37,7 +37,7 @@ test('Computer Knowledge intake adds 56 original pointers without duplicating th
   assert.ok(pointers[keys[1]].some(entry=>entry.includes('refresh')));
   assert.ok(pointers[keys[2]].some(entry=>entry.includes('4 GiB')));
   const landing=makeGeneralStudyPages().find(page=>page.path===generalStudyRoot);
-  assert.ok(landing.content.includes('428 entries'));
+  assert.ok(landing.content.includes('759 entries'));
 });
 
 
@@ -56,4 +56,14 @@ test('Static GK abbreviations and milestones remain categorized and correct comm
  assert.ok(p['Computer Knowledge: Technical Abbreviations'].some(s=>s.includes('Wi-Fi')&&s.includes('not an official abbreviation')));
  assert.ok(p['Indian Economy: Banking and Economic Abbreviations'].some(s=>s.includes('Bank for Agriculture and Rural Development')));
  assert.ok(p['Indian Polity: Institutional Abbreviations'].some(s=>s.includes('Voter Verifiable Paper Audit Trail')));
+});
+
+
+test('Static GK milestone and culture collections retain all categorized entries',()=>{
+ const p=generalStudyIntake.pointers;
+ const expected={"Static GK: Constitutional and Public Service Milestones":32,"Static GK: Transport and Industry Milestones":19,"Static GK: Science and International Milestones":24,"Static GK: Sports and Cultural Milestones":30,"Art and Culture: Hindustani Music Gharanas":24,"Art and Culture: Tabla, Sitar and Kathak Gharanas":18,"Art and Culture: Seasonal and Religious Festivals":30,"Art and Culture: Regional Festivals of North and West India":36,"Art and Culture: Regional Festivals of South India":33,"Art and Culture: Festivals of East and Northeast India":62,"Art and Culture: Fairs and Pilgrimage Gatherings":23};
+ for(const [group,count] of Object.entries(expected))assert.equal(p[group].length,count);
+ assert.ok(p['Static GK: Sports and Cultural Milestones'].some(s=>s.includes('Murlikant Petkar')&&s.includes('1972')));
+ assert.ok(p['Art and Culture: Seasonal and Religious Festivals'].some(s=>s.includes('1 Shawwal')&&s.includes('tenth')));
+ assert.ok(p['Art and Culture: Fairs and Pilgrimage Gatherings'].some(s=>s.includes('Kumbh Mela')&&s.includes('2017')));
 });
