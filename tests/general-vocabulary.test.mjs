@@ -1,3 +1,4 @@
+import {vocabularyCandidateSections,vocabularyCandidateCount} from '../data/general-vocabulary-candidates.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generalVocabularyRoot,generalVocabularyRecords,generalVocabularySpellings,generalVocabularyWords,vocabularySections,vocabularyEntryCount} from '../data/general-vocabulary.mjs';
@@ -19,10 +20,20 @@ test('General Studies and English link to one vocabulary collection and keep Mbo
  const bank=pages.find(p=>p.path===generalVocabularyRoot);
  assert.ok(root.content.includes('href="'+generalVocabularyRoot+'"'));
  assert.ok(bank.content.includes('href="'+englishRoot+'spelling-bank/"'));
- assert.ok(bank.content.includes('2207 entries'));
+ assert.ok(bank.content.includes('2207 study entries'));
  for(const {id} of vocabularySections.filter(s=>s.id!=='spellings'&&generalVocabularyRecords[s.id].length))assert.ok(bank.content.includes('id="'+id+'"'));
  for(const {id} of vocabularySections.filter(s=>!generalVocabularyRecords[s.id].length))assert.ok(!bank.content.includes('href="#'+id+'"'));
+ for(const [id,rows] of Object.entries(vocabularyCandidateSections)){if(rows.length)assert.ok(pages.some(p=>p.path===generalVocabularyRoot+id+'/'));}
  const english=makeEnglishLibraryPages();
  assert.ok(english.find(p=>p.path===englishRoot).content.includes('href="'+generalVocabularyRoot+'"'));
  assert.ok(english.some(p=>p.path===englishRoot+'mbook/'));
+});
+
+test('Exam-wise intake stays separate from completed records',()=>{
+ assert.equal(vocabularyCandidateCount,12580);
+ assert.equal(vocabularyCandidateSections['word-meanings'].length,4378);
+ assert.equal(vocabularyCandidateSections['idioms-and-phrases'].length,1537);
+ assert.equal(vocabularyCandidateSections.spellings.length,4);
+ assert.ok(Object.values(vocabularyCandidateSections).flat().every(row=>row.status==='pending-review'));
+ assert.equal(new Set(vocabularyCandidateSections['word-meanings'].map(r=>r.word)).size,4378);
 });
