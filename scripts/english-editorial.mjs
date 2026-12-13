@@ -1,3 +1,4 @@
+import {blackbookOws} from '../data/blackbook-ows-reviewed.mjs';
 import { readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
@@ -7,6 +8,32 @@ const normalise = text => text.normalize('NFKC').toLowerCase().replace(/\s+/g, '
 
 // Reuse is an explicit editorial decision, never a word-only automatic match.
 const senseNorm = text => normalise(text).replace(/[’‘]/g, "'").replace(/[.!?]+$/, '').trim();
+
+
+// Add new vocabulary without changing any source row positions or existing review keys.
+export function appendAdditionalOws(bank) {
+  const id='A5-ADDITIONAL';
+  if(bank.leaves.some(leaf=>leaf.id===id))return bank;
+  const alias = new Map([['amphibians','amphibian'],['imposter','impostor']]);
+  const key = word => {const w=senseNorm(String(word)); return alias.get(w) ?? w;};
+  const existing=new Set();
+  for(const leaf of bank.leaves.filter(leaf=>leaf.kind.startsWith('ows'))){
+    for(const row of leaf.rows){
+      const review=bank.reviews?.[leaf.id]?.[row[0]];
+      existing.add(key(review?.answer ?? row[6]));
+      existing.add(key(row[6]));
+    }
+  }
+  const rows=[];
+  for(const item of blackbookOws){
+    if(existing.has(key(item.word)))continue;
+    existing.add(key(item.word));
+    const position=rows.length+1;
+    rows.push([position,String(position),'','','','',item.word,item.meaning,'',null,'',1,'']);
+  }
+  if(rows.length)bank.leaves.push({id,code:'A5',title:'A5. Additional One-word Substitutions',section:'SECTION I',part:'PART A — ONE WORD SUBSTITUTIONS',kind:'ows',rows});
+  return bank;
+}
 
 export async function compileEnglishBank() {
   const raw = await readFile(new URL('source-bank.json', editorial));
@@ -89,5 +116,5 @@ export async function compileEnglishBank() {
       reviewed[pos] = { answer, stem, distractors: options.slice(1), explanation };
     }
   }
-  return bank;
+  return appendAdditionalOws(bank);
 }
