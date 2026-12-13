@@ -1,4 +1,3 @@
-import {blackbookOws} from './blackbook-ows-reviewed.mjs';
 import {generalStudyIntake} from './general-study-intake.mjs';
 import {spellingBank} from './english-spelling-bank.mjs';
 import {fingerprintSpellingBank} from './english-fingerprint-spelling-bank.mjs';
@@ -31,7 +30,7 @@ export const generalVocabularyRecords={
  synonyms:generalVocabularyWords.map(({word,synonyms})=>({word,meaning:synonyms})),
  antonyms:generalVocabularyWords.map(({word,antonyms})=>({word,meaning:antonyms})),
  spellings:generalVocabularySpellings,
- 'one-word-substitutions':[...groups['One-word Substitution'],...blackbookOws.filter(row=>!groups['One-word Substitution'].some(existing=>existing.toLowerCase().startsWith(row.word+' (')))],
+ 'one-word-substitutions':groups['One-word Substitution'],
  'idioms-and-phrases':groups['Idioms and Phrases'],
  'phrasal-verbs':[],
  'confusing-words':[],
