@@ -10,7 +10,7 @@ test('General Study intake contains nonempty categorized original entries',()=>{
     assert.ok(entries.every(entry=>typeof entry==='string'&&entry.trim().length>0));
     assert.equal(new Set(entries.map(entry=>entry.trim().toLowerCase())).size,entries.length);
   }
-  assert.deepEqual(counts,{pointers:759,formulae:22,'word-bank':40});
+  assert.deepEqual(counts,{pointers:1068,formulae:22,'word-bank':40});
 });
 test('Intake pages are linked from General Studies and do not replace subject routes',()=>{
   const pages=makeGeneralStudyPages();
@@ -37,7 +37,7 @@ test('Computer Knowledge intake adds 56 original pointers without duplicating th
   assert.ok(pointers[keys[1]].some(entry=>entry.includes('refresh')));
   assert.ok(pointers[keys[2]].some(entry=>entry.includes('4 GiB')));
   const landing=makeGeneralStudyPages().find(page=>page.path===generalStudyRoot);
-  assert.ok(landing.content.includes('759 entries'));
+  assert.ok(landing.content.includes('1068 entries'));
 });
 
 
@@ -66,4 +66,13 @@ test('Static GK milestone and culture collections retain all categorized entries
  assert.ok(p['Static GK: Sports and Cultural Milestones'].some(s=>s.includes('Murlikant Petkar')&&s.includes('1972')));
  assert.ok(p['Art and Culture: Seasonal and Religious Festivals'].some(s=>s.includes('1 Shawwal')&&s.includes('tenth')));
  assert.ok(p['Art and Culture: Fairs and Pilgrimage Gatherings'].some(s=>s.includes('Kumbh Mela')&&s.includes('2017')));
+});
+
+
+test('Sports, dates and organization pointers have consistent category totals',()=>{
+ const p=generalStudyIntake.pointers;
+ for(const [k,n] of Object.entries({"Sports: Games, Terminology and Rules":112,"Sports: Olympic History and Institutions":28,"Static GK: Major Events and Historical Dates":31,"Static GK: United Nations System":33,"Static GK: International Organizations and Agreements":32,"Static GK: Indian Institutions and Their Locations":73}))assert.equal(p[k].length,n);
+ assert.ok(p['Sports: Games, Terminology and Rules'].some(s=>s.includes('no longer than thirty-eight inches')));
+ assert.ok(p['Sports: Olympic History and Institutions'].some(s=>s.includes('Stockholm')&&s.includes('quarantine')));
+ assert.ok(p['Static GK: United Nations System'].some(s=>s.includes('six principal organs')));
 });
