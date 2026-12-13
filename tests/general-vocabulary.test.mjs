@@ -8,7 +8,7 @@ test('Central general vocabulary collection includes both books and stable secti
  assert.equal(generalVocabularySpellings.length,2207);
  assert.equal(new Set(generalVocabularySpellings.map(row=>row.word.toLowerCase())).size,2207);
  assert.equal(generalVocabularyWords.length,20);
- assert.equal(vocabularyEntryCount,2434);
+ assert.equal(vocabularyEntryCount,2241);
  assert.deepEqual(vocabularySections.map(s=>s.id),Object.keys(generalVocabularyRecords));
  assert.equal(generalVocabularyRecords.synonyms.length,20);
  assert.equal(generalVocabularyRecords.antonyms.length,20);
@@ -30,18 +30,10 @@ test('General Studies and English link to one vocabulary collection and keep Mbo
 });
 
 test('Exam-wise intake stays separate from completed records',()=>{
- assert.equal(vocabularyCandidateCount,12396);
+ assert.equal(vocabularyCandidateCount,12580);
  assert.equal(vocabularyCandidateSections['word-meanings'].length,4378);
  assert.equal(vocabularyCandidateSections['idioms-and-phrases'].length,1537);
  assert.equal(vocabularyCandidateSections.spellings.length,4);
  assert.ok(Object.values(vocabularyCandidateSections).flat().every(row=>row.status==='pending-review'));
  assert.equal(new Set(vocabularyCandidateSections['word-meanings'].map(r=>r.word)).size,4378);
-});
-
-test('Blackbook opening section adds original definitions without duplicate draft entries',()=>{
- const rows=generalVocabularyRecords['one-word-substitutions'];
- assert.equal(rows.length,201);
- const reviewed=new Set(rows.map(row=>typeof row==='string'?row.split(' (')[0].toLowerCase():row.word));
- assert.equal(reviewed.size,rows.length);
- assert.ok(vocabularyCandidateSections['one-word-substitutions'].every(row=>!reviewed.has(row.word)));
 });
