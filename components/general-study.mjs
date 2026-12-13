@@ -1,4 +1,3 @@
-import {vocabularyCandidateSections,vocabularyCandidateCount} from '../data/general-vocabulary-candidates.mjs';
 import {generalVocabularyRoot,generalVocabularyRecords,vocabularySections,vocabularyEntryCount} from '../data/general-vocabulary.mjs';
 import {generalStudyIntake} from '../data/general-study-intake.mjs';
 import {studyIndex} from './study-index.mjs';
@@ -80,20 +79,14 @@ const illustratedStudyGrid=items=>'<section class="ge-recruitment-categories">'+
 const illustratedStudyCards=()=>illustratedStudyGrid(generalStudySubjects.map(([id,title,desc])=>illustratedStudyCard(id,title,desc,generalStudyRoot+id+'/')));
 function renderGeneralVocabulary(groups){
  const spellingPath='/exams/general/study/english/spelling-bank/';
- const populated=vocabularySections.filter(item=>generalVocabularyRecords[item.id].length||vocabularyCandidateSections[item.id]?.length);
- const index=studyIndex(populated.map(({id,title})=>'<a class="study-index-link" href="'+(id==='spellings'?spellingPath:generalVocabularyRecords[id].length?'#'+id:generalVocabularyRoot+id+'/')+'"><h3>'+e(title)+'</h3><p>'+(generalVocabularyRecords[id].length?generalVocabularyRecords[id].length+' study entries':'')+(vocabularyCandidateSections[id]?.length?(generalVocabularyRecords[id].length?' · ':'')+vocabularyCandidateSections[id].length+' draft entries':'')+'</p></a>'),'English vocabulary sections');
- const sections=populated.filter(({id})=>id!=='spellings'&&generalVocabularyRecords[id].length).map(({id,title})=>{
- const items=generalVocabularyRecords[id];
- const body=items.map(row=>typeof row==='string'?'<li>'+e(row)+'</li>':id==='word-meanings'?'<li><strong>'+e(row.word)+'</strong> ('+e(row.partOfSpeech)+'): '+e(row.meaning)+'. <strong>Example:</strong> '+e(row.example)+'</li>':'<li><strong>'+e(row.word)+'</strong>: '+e(row.meaning)+'</li>').join('');
- return '<section class="content-prose" id="'+id+'"><h2>'+e(title)+'</h2><ol>'+body+'</ol>'+(vocabularyCandidateSections[id]?.length?'<p><a href="'+generalVocabularyRoot+id+'/">Draft collection ('+vocabularyCandidateSections[id].length+' entries)</a></p>':'')+'</section>';
+ const populated=vocabularySections.filter(item=>generalVocabularyRecords[item.id].length);
+ const index=studyIndex(populated.map(({id,title})=>'<a class="study-index-link" href="'+(id==='spellings'?spellingPath:'#'+id)+'"><h3>'+e(title)+'</h3><p>'+generalVocabularyRecords[id].length+' study entries</p></a>'),'English vocabulary sections');
+ const sections=populated.filter(({id})=>id!=='spellings').map(({id,title})=>{
+  const items=generalVocabularyRecords[id];
+  const body=items.map(row=>typeof row==='string'?'<li>'+e(row)+'</li>':id==='word-meanings'?'<li><strong>'+e(row.word)+'</strong> ('+e(row.partOfSpeech)+'): '+e(row.meaning)+'. <strong>Example:</strong> '+e(row.example)+'</li>':'<li><strong>'+e(row.word)+'</strong>: '+e(row.meaning)+'</li>').join('');
+  return '<section class="content-prose" id="'+id+'"><h2>'+e(title)+'</h2><ol>'+body+'</ol></section>';
  }).join('');
- return '<section class="content-prose"><h2>English Vocabulary Bank</h2><p>'+vocabularyEntryCount.toLocaleString('en-IN')+' study entries across the vocabulary collection; '+vocabularyCandidateCount.toLocaleString('en-IN')+' additional draft records awaiting editorial review.</p>'+index+'</section>'+sections+'<section class="content-prose"><h2>General Hindi</h2><ol>'+groups['General Hindi'].map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>';
-}
-function renderVocabularyDraft(id){
- const records=vocabularyCandidateSections[id]||[];
- const byGroup=new Map();
- for(const row of records){const key=row.category||row.word[0].toUpperCase();if(!byGroup.has(key))byGroup.set(key,[]);byGroup.get(key).push(row);}
- return '<p><a href="'+generalVocabularyRoot+'">All vocabulary sections</a></p><p>Editorial draft. Suggested word relationships and spellings have not yet been fully checked.</p>'+[...byGroup].map(([group,items])=>'<section class="content-prose"><h2>'+e(group)+'</h2><ol>'+items.map(row=>'<li><strong>'+e(row.word)+'</strong>'+(row.suggestions?.length?' — '+e(row.suggestions.join(', ')):'')+'</li>').join('')+'</ol></section>').join('');
+ return '<section class="content-prose"><h2>English Vocabulary Bank</h2><p>'+vocabularyEntryCount.toLocaleString('en-IN')+' study entries across the vocabulary collection.</p>'+index+'</section>'+sections+'<section class="content-prose"><h2>General Hindi</h2><ol>'+groups['General Hindi'].map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>';
 }
 export function makeGeneralStudyPages(){
  const pages=[],base=[['General Competitive Exams','/exams/general/'],['General Studies',generalStudyRoot]];
@@ -106,7 +99,6 @@ export function makeGeneralStudyPages(){
    const body=key==='word-bank'?renderGeneralVocabulary(groups):Object.entries(groups).map(([group,items])=>'<section class="content-prose"><h2>'+e(group)+'</h2><ol>'+items.map(item=>'<li>'+e(item)+'</li>').join('')+'</ol></section>').join('');
    add(intakeRoot+key+'/',intakeLabels[key],'Browse '+intakeLabels[key].toLowerCase()+' across the General Study collection.',[...base,[intakeLabels[key]]],body);
  }
- for(const {id,title} of vocabularySections){if(vocabularyCandidateSections[id]?.length)add(generalVocabularyRoot+id+'/',title,'Vocabulary collection',[...base,['Vocabulary Bank',generalVocabularyRoot],[title]],renderVocabularyDraft(id));}
  for(const [id,title,desc,mark,sections] of generalStudySubjects){
   const root=generalStudyRoot+id+'/',crumbs=[...base,[title,root]];
   const links=id==='languages'?illustratedStudyGrid(sections.map(([name,topics,href])=>illustratedStudyCard('general-kannada',name,topics.replaceAll(';',' ·'),href,'languages'))):studyIndex(sections.map(([name,topics,href])=>card(name,topics.replaceAll(';',' ·'),href||root+slug(name)+'/',mark)));
