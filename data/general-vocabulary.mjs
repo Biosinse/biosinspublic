@@ -37,4 +37,4 @@ export const generalVocabularyRecords={
  'special-vocabulary':[],
  'reading-vocabulary':[],
 };
-export const uniqueVocabularyCount=generalVocabularyWords.length+generalVocabularySpellings.length+generalVocabularyRecords['one-word-substitutions'].length+generalVocabularyRecords['idioms-and-phrases'].length;
+export const vocabularyEntryCount=generalVocabularyWords.length+generalVocabularySpellings.length+generalVocabularyRecords['one-word-substitutions'].length+generalVocabularyRecords['idioms-and-phrases'].length;
