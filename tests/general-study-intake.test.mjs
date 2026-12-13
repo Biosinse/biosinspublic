@@ -10,7 +10,7 @@ test('General Study intake contains nonempty categorized original entries',()=>{
     assert.ok(entries.every(entry=>typeof entry==='string'&&entry.trim().length>0));
     assert.equal(new Set(entries.map(entry=>entry.trim().toLowerCase())).size,entries.length);
   }
-  assert.deepEqual(counts,{pointers:233,formulae:22,'word-bank':40});
+  assert.deepEqual(counts,{pointers:428,formulae:22,'word-bank':40});
 });
 test('Intake pages are linked from General Studies and do not replace subject routes',()=>{
   const pages=makeGeneralStudyPages();
@@ -37,7 +37,7 @@ test('Computer Knowledge intake adds 56 original pointers without duplicating th
   assert.ok(pointers[keys[1]].some(entry=>entry.includes('refresh')));
   assert.ok(pointers[keys[2]].some(entry=>entry.includes('4 GiB')));
   const landing=makeGeneralStudyPages().find(page=>page.path===generalStudyRoot);
-  assert.ok(landing.content.includes('233 entries'));
+  assert.ok(landing.content.includes('428 entries'));
 });
 
 
@@ -47,4 +47,13 @@ test('Static GK census and language intake is categorized and distinguishes fina
  assert.ok(p['Geography: Census 2011 and Population'].some(s=>s.includes('72.98%')&&s.includes('74.04%')));
  assert.ok(p['Indian Polity: Constitutional Language Provisions'].some(s=>s.includes('21st')&&s.includes('Sindhi')));
  assert.ok(p['History and Culture: Indian Languages'].some(s=>s.includes('October 2024')&&s.includes('eleven')));
+});
+
+
+test('Static GK abbreviations and milestones remain categorized and correct common misleading expansions',()=>{
+ const p=generalStudyIntake.pointers;
+ assert.deepEqual(["Computer Knowledge: Technical Abbreviations","Indian Economy: Banking and Economic Abbreviations","Indian Polity: Institutional Abbreviations","Static GK: International Organizations and Sport Abbreviations","Biology: Biological and Medical Abbreviations","Physics and Chemistry: Scientific Abbreviations","Environment: Pollution Abbreviations","Space Science: Agency and Mission Abbreviations","Static GK: Milestones in India and the World"].map(k=>p[k].length),[34,33,25,14,17,14,5,20,33]);
+ assert.ok(p['Computer Knowledge: Technical Abbreviations'].some(s=>s.includes('Wi-Fi')&&s.includes('not an official abbreviation')));
+ assert.ok(p['Indian Economy: Banking and Economic Abbreviations'].some(s=>s.includes('Bank for Agriculture and Rural Development')));
+ assert.ok(p['Indian Polity: Institutional Abbreviations'].some(s=>s.includes('Voter Verifiable Paper Audit Trail')));
 });
