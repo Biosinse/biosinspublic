@@ -52,31 +52,40 @@
     "Pages 10–13 examined; selected factual abbreviations and milestones rewritten. Less certain claims, outdated institutions and duplicates require additional review. Individual verification not completed for every added statement."
   ],
   "latestCheckpoint": {
-    "previousIntegratedThroughPage": 36,
-    "latestSelectedPages": [
-      37,
-      38,
-      39,
-      40,
-      41,
-      42
-    ],
-    "nextPage": 43,
-    "totalPointersInCollection": 1178,
-    "bookPointersStaged": 1053,
-    "addedInThisBatch": 110,
+    "previousIntegratedThroughPage": 42,
+    "selectedCoverage": "Selected topics from pages 43–99, not exhaustive",
+    "addedInThisBatch": 481,
+    "totalPointersInCollection": 1659,
+    "bookPointersStaged": 1534,
     "groups": {
-      "Static GK: Nobel Prizes and Scientific Honours": 32,
-      "Static GK: Literature and International Cultural Awards": 20,
-      "Art and Culture: Cinema and Music Awards": 19,
-      "Static GK: Indian Civilian, Sports and Public Service Awards": 21,
-      "Art and Culture: Selected Performing Arts Honours": 18
+      "Art and Culture: Indian Temple Architecture": 38,
+      "Art and Culture: Sacred Sites and Traditions": 90,
+      "Art and Culture: Heritage Inscription Years": 58,
+      "Art and Culture: Painting, Textiles and Crafts": 51,
+      "Art and Culture: Instruments and Musical Traditions": 51,
+      "Static GK: Observance Dates": 51,
+      "Art and Culture: Dance Concepts and Folk Traditions": 69,
+      "Static GK: Literature and Authors": 49,
+      "Static GK: Railways and Selected National Institutions": 24
     },
-    "status": "selected draft; not exhaustive or individually fact-checked",
-    "notes": "Page 37 contains a short continuation of institutional facts; no new entries retained from that page. Pages 38–42 contain awards; duplicate and unclear or conflicting statements were excluded. Historical award years and categories still require full review. Previous audit's batch 2 fields preserved as historical record; earlier pages 14–36 represented in the integrated dataset.",
-    "sources": [
-      "https://jnanpith.net/laureates.html?id=3",
-      "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=151772&lang=1&reg=3"
+    "status": "Draft, exact-normalized duplicate screen only; subject-by-subject fact checking and semantic deduplication pending",
+    "references": [
+      "https://whc.unesco.org/en/statesparties/in/",
+      "https://ich.unesco.org/en/state/india-IN?info=elements-on-the-lists",
+      "https://www.un.org/en/observances/list-days-weeks"
     ]
+  },
+  "bulkIntake": {
+    "rawBulletRecords": 5921,
+    "uniqueNormalizedWithinTopic": 5847,
+    "exactDuplicateCandidates": 74,
+    "unassignedNonBulletLines": 394,
+    "pagesScanned": [
+      5,
+      99
+    ],
+    "totalPdfPages": 99,
+    "archive": "Book05_StaticGK_private_intake.zip (owner conversation attachment; not committed or published)",
+    "status": "Machine-extracted private source intake; counts are preliminary and not equivalent to verified new website content."
   }
 }
