@@ -2,9 +2,9 @@
   "schema": 1,
   "sourceCommit": "a16e922dfc50810b188b2f241bce0b5b7549b91c",
   "sourceDigest": "9156c72340b909f283bc26631ea49f5908cf6b75b8b9417c064a477cba7f68b8",
-  "totalSourceEntries": 20396,
+  "totalSourceEntries": 20395,
   "completedEntries": 20389,
-  "pendingEntries": 7,
+  "pendingEntries": 6,
   "correctedEntries": 18695,
   "reconstructedQuestions": 18847,
   "preservedEntries": 495,
@@ -511,14 +511,14 @@
     },
     {
       "id": "A5-ADDITIONAL",
-      "total": 7,
+      "total": 6,
       "completed": 0,
       "quarantined": 0,
-      "pending": 7,
+      "pending": 6,
       "percentage": 0,
       "reused": 0,
-      "eligibleSourceRows": 7,
-      "uniqueFullScopeQuestions": 7,
+      "eligibleSourceRows": 6,
+      "uniqueFullScopeQuestions": 6,
       "automatedFlags": 0
     }
   ],
@@ -2284,14 +2284,14 @@
       "contentCommit": "bd2b51004d83a77356b2de6637a137da5146513f"
     },
     {
-      "id": "A5-ADDITIONAL-0001-0007",
+      "id": "A5-ADDITIONAL-0001-0006",
       "from": 1,
-      "to": 7,
+      "to": 6,
       "status": "pending",
       "completed": 0,
       "contentCommit": null
     }
   ],
   "lastCompletedCheckpoint": "G-0301-0309",
-  "nextPendingBatch": "A5-ADDITIONAL-0001-0007"
+  "nextPendingBatch": "A5-ADDITIONAL-0001-0006"
 }
