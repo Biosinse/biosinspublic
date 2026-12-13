@@ -10,7 +10,7 @@ test('General Study intake contains nonempty categorized original entries',()=>{
     assert.ok(entries.every(entry=>typeof entry==='string'&&entry.trim().length>0));
     assert.equal(new Set(entries.map(entry=>entry.trim().toLowerCase())).size,entries.length);
   }
-  assert.deepEqual(counts,{pointers:125,formulae:22,'word-bank':40});
+  assert.deepEqual(counts,{pointers:233,formulae:22,'word-bank':40});
 });
 test('Intake pages are linked from General Studies and do not replace subject routes',()=>{
   const pages=makeGeneralStudyPages();
@@ -37,5 +37,14 @@ test('Computer Knowledge intake adds 56 original pointers without duplicating th
   assert.ok(pointers[keys[1]].some(entry=>entry.includes('refresh')));
   assert.ok(pointers[keys[2]].some(entry=>entry.includes('4 GiB')));
   const landing=makeGeneralStudyPages().find(page=>page.path===generalStudyRoot);
-  assert.ok(landing.content.includes('125 entries'));
+  assert.ok(landing.content.includes('233 entries'));
+});
+
+
+test('Static GK census and language intake is categorized and distinguishes final census data',()=>{
+ const p=generalStudyIntake.pointers;
+ assert.deepEqual(["Geography: Census 2011 and Population","Geography: Demographic Concepts","History and Culture: Indian Languages","Indian Polity: Constitutional Language Provisions"].map(key=>p[key].length),[46,23,27,12]);
+ assert.ok(p['Geography: Census 2011 and Population'].some(s=>s.includes('72.98%')&&s.includes('74.04%')));
+ assert.ok(p['Indian Polity: Constitutional Language Provisions'].some(s=>s.includes('21st')&&s.includes('Sindhi')));
+ assert.ok(p['History and Culture: Indian Languages'].some(s=>s.includes('October 2024')&&s.includes('eleven')));
 });
