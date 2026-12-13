@@ -23,7 +23,8 @@ test('General Studies and English link to one vocabulary collection and keep Mbo
  assert.ok(bank.content.includes('2207 study entries'));
  for(const {id} of vocabularySections.filter(s=>s.id!=='spellings'&&generalVocabularyRecords[s.id].length))assert.ok(bank.content.includes('id="'+id+'"'));
  for(const {id} of vocabularySections.filter(s=>!generalVocabularyRecords[s.id].length))assert.ok(!bank.content.includes('href="#'+id+'"'));
- for(const [id,rows] of Object.entries(vocabularyCandidateSections)){if(rows.length)assert.ok(pages.some(p=>p.path===generalVocabularyRoot+id+'/'));}
+ for(const id of Object.keys(vocabularyCandidateSections))assert.ok(!pages.some(p=>p.path===generalVocabularyRoot+id+'/'));
+ assert.doesNotMatch(bank.content,/draft entries|awaiting editorial review|Suggested word relationships/);
  const english=makeEnglishLibraryPages();
  assert.ok(english.find(p=>p.path===englishRoot).content.includes('href="'+generalVocabularyRoot+'"'));
  assert.ok(english.some(p=>p.path===englishRoot+'mbook/'));
