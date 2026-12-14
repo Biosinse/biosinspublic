@@ -1,3 +1,4 @@
+import {electrophysiologyLessons} from './unit14-electrophysiology.mjs';
 import {studyIndex,textbookOnly,unit13Introduction} from './study-index.mjs';
 import {unit13VectorCosmids} from './unit13-vector-cosmids.mjs';
 import {unit13VectorM13} from './unit13-vector-m13.mjs';
@@ -294,9 +295,21 @@ for(const e of examDirectory){
   }
   existing=unit13Introduction()+'<h2 class="directory-heading">Chapters</h2>'+unit13Sections.map(section=>{const sc='13'+section.slug.toUpperCase(),sr=study+section.slug+'/';return '<section class="study-index-section"><h3><a href="'+sr+'">'+escape(sc+' · '+section.title)+'</a></h3>'+studyIndex(section.chapters.map((ch,j)=>card(sr+pad(j+1)+'/',sc+'.'+pad(j+1)+' · '+ch.title,chapterMap(section.slug,j)?.size?chapterMap(section.slug,j).size+' of '+ch.topicCount+' lessons available':ch.topicCount+' concepts · Planned',ch.topics?'View contents':'Chapter overview','book')),'Chapters')+'</section>';}).join('');
  }
+ if(lsArchive(e,p)&&i===13){
+  const study=ur+'study/',chapter=study+'electrophysiology/';
+  const links=electrophysiologyLessons.map((lesson,k)=>{
+   const url=chapter+lesson.slug+'/';
+   const prev=k?button('Previous concept',chapter+electrophysiologyLessons[k-1].slug+'/','outline'):'';
+   const next=k+1<electrophysiologyLessons.length?button('Next: '+electrophysiologyLessons[k+1].title,chapter+electrophysiologyLessons[k+1].slug+'/','outline'):'';
+   add(url,lesson.title,'Principles, scientific diagrams and worked examples.',[...uc,['Study',study],['Electrophysiology',chapter],[lesson.title]],textbookOnly(lesson.html)+'<nav class="study-pager" aria-label="Concept navigation">'+prev+button('Back to chapter',chapter,'outline')+next+'</nav>',true).styles.push('/css/unit13-study.css');
+   return card(url,lesson.title,'Available · Full textbook lesson','Principles, diagrams and interpretation.','book');
+  });
+  add(chapter,'Electrophysiology and brain activity recording','Electrical recording from ion channels, neurons and the brain.',[...uc,['Study',study],['Electrophysiology']],'<h2 class="directory-heading">Contents</h2>'+studyIndex(links),true).styles.push('/css/unit13-study.css');
+  existing='<article class="u13-lesson"><h2>Methods in Biology</h2><p>Biological methods connect experimental measurements to the processes that generate them. Electrophysiological techniques investigate electrical activity at the level of ion channels, individual cells and neuronal populations.</p></article>'+studyIndex([card(chapter,'Electrophysiology and brain activity recording','3 lessons available','Single-unit recording, patch clamp and electroencephalography.','book')],'Chapters');
+ }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
- if(lsArchive(e,p)&&i===12)pages.at(-1).styles.push('/css/unit13-study.css');
+ if(lsArchive(e,p)&&(i===12||i===13))pages.at(-1).styles.push('/css/unit13-study.css');
 
  if(lsArchive(e,p)){const target=pages.find(page=>page.path===tableUnitUrl(i));pages.push({...target,path:ur+'quick-revision/',indexable:false});}else add(ur+'quick-revision/',u+' · Quick Revision','High-yield review.',[...uc,['Quick Revision']],pending('Quick revision'));
  const ua=ur+'previous-year-papers/';
