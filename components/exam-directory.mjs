@@ -1,3 +1,4 @@
+import {unit14Chapters} from '../data/csir-unit14-study-index.mjs';
 import {electrophysiologyLessons} from './unit14-electrophysiology.mjs';
 import {studyIndex,textbookOnly,unit13Introduction} from './study-index.mjs';
 import {unit13VectorCosmids} from './unit13-vector-cosmids.mjs';
@@ -297,6 +298,7 @@ for(const e of examDirectory){
  }
  if(lsArchive(e,p)&&i===13){
   const study=ur+'study/',chapter=study+'electrophysiology/';
+  const published=new Map(electrophysiologyLessons.map(lesson=>[lesson.title,lesson]));
   const links=electrophysiologyLessons.map((lesson,k)=>{
    const url=chapter+lesson.slug+'/';
    const prev=k?button('Previous concept',chapter+electrophysiologyLessons[k-1].slug+'/','outline'):'';
@@ -304,8 +306,13 @@ for(const e of examDirectory){
    add(url,lesson.title,'Principles, scientific diagrams and worked examples.',[...uc,['Study',study],['Electrophysiology',chapter],[lesson.title]],textbookOnly(lesson.html)+'<nav class="study-pager" aria-label="Concept navigation">'+prev+button('Back to chapter',chapter,'outline')+next+'</nav>',true).styles.push('/css/unit13-study.css');
    return card(url,lesson.title,'Available · Full textbook lesson','Principles, diagrams and interpretation.','book');
   });
-  add(chapter,'Electrophysiology and brain activity recording','Electrical recording from ion channels, neurons and the brain.',[...uc,['Study',study],['Electrophysiology']],'<h2 class="directory-heading">Contents</h2>'+studyIndex(links),true).styles.push('/css/unit13-study.css');
-  existing='<article class="u13-lesson"><h2>Methods in Biology</h2><p>Biological methods connect experimental measurements to the processes that generate them. Electrophysiological techniques investigate electrical activity at the level of ion channels, individual cells and neuronal populations.</p></article>'+studyIndex([card(chapter,'Electrophysiology and brain activity recording','3 lessons available','Single-unit recording, patch clamp and electroencephalography.','book')],'Chapters');
+  const groups=unit14Chapters.map((ch,j)=>{
+   const url=study+ch.slug+'/',ready=ch.slug==='electrophysiology',num=String(j+1).padStart(2,'0');
+   const body='<h2 class="directory-heading">Contents</h2>'+(ready?studyIndex(links):'')+'<ol class="study-index" aria-label="Planned topics">'+ch.topics.filter(t=>!ready||!published.has(t)).map(t=>'<li><div class="study-index-link"><span class="eyebrow">Planned</span><h3>'+escape(t)+'</h3></div></li>').join('')+'</ol>';
+   add(url,'Chapter '+num+' · '+ch.title,ch.topics.length+' concepts',[...uc,['Study',study],[ch.title]],body+'<nav class="study-pager" aria-label="Chapter navigation">'+button('Back to Unit 14',study,'outline')+'</nav>',ready).styles.push('/css/unit13-study.css');
+   return card(url,'Chapter '+num+' · '+ch.title,ready?'3 of '+ch.topics.length+' lessons available':ch.topics.length+' concepts · Planned',ch.topics.slice(0,3).join(' · '),'book');
+  });
+  existing='<article class="u13-lesson"><h2>Introduction to Methods in Biology</h2><p>Biological techniques help isolate, identify, measure and visualize living systems. The study pathway progresses from experimental foundations and sample preparation to molecular measurements, imaging, field methods and data interpretation.</p><p>Each technique is organized around its principle, measurable signal, interpretation, applications and limitations. Sequencing and gene expression methods connect with Unit 13 biotechnology.</p></article><h2 class="directory-heading">Chapters</h2>'+studyIndex(groups,'Methods in Biology chapters');
  }
  add(ur+'study/',u+' · Study','Concept explanations and study notes.',[...uc,['Study']],(existing||pending('Study'))+'<nav class="study-pager" aria-label="Unit navigation">'+(i>0?button('Previous: '+p.units[i-1],unitRoot(e,p,i-1)+'study/','outline'):'')+button('All units',pr+'study/','outline')+(i+1<p.units.length?button('Next: '+p.units[i+1],unitRoot(e,p,i+1)+'study/','outline'):'')+'</nav>');
  if(isUnit09)pages.at(-1).styles.push('/css/unit09-a1-study.css','/css/unit09-textbook.css');
