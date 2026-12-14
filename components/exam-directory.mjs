@@ -1,3 +1,4 @@
+import {microscopyLessons} from './unit14-microscopy.mjs';
 import {medicalImagingLessons} from './unit14-medical-imaging.mjs';
 import {unit14Chapters} from '../data/csir-unit14-study-index.mjs';
 import {electrophysiologyLessons} from './unit14-electrophysiology.mjs';
@@ -299,7 +300,7 @@ for(const e of examDirectory){
  }
  if(lsArchive(e,p)&&i===13){
   const study=ur+'study/',chapter=study+'electrophysiology/';
-  const published=new Map([...electrophysiologyLessons,...medicalImagingLessons].map(lesson=>[lesson.title,lesson]));
+  const published=new Map([...electrophysiologyLessons,...medicalImagingLessons,...microscopyLessons].map(lesson=>[lesson.title,lesson]));
   const lessonLinks=(chapter,lessons,chapterTitle)=>lessons.map((lesson,k)=>{
    const url=chapter+lesson.slug+'/';
    const prev=k?button('Previous concept',chapter+lessons[k-1].slug+'/','outline'):'';
@@ -309,9 +310,10 @@ for(const e of examDirectory){
   });
   const links=lessonLinks(chapter,electrophysiologyLessons,'Electrophysiology');
   const imagingLinks=lessonLinks(study+'medical-imaging/',medicalImagingLessons,'Medical and Functional Imaging');
+  const microscopyLinks=lessonLinks(study+'microscopy/',microscopyLessons,'Microscopy and Cellular Imaging');
   const groups=unit14Chapters.map((ch,j)=>{
-   const url=study+ch.slug+'/',ready=ch.slug==='electrophysiology'||ch.slug==='medical-imaging',num=String(j+1).padStart(2,'0');
-   const body='<h2 class="directory-heading">Contents</h2>'+(ready?studyIndex(ch.slug==='electrophysiology'?links:imagingLinks):'')+'<ol class="study-index" aria-label="Planned topics">'+ch.topics.filter(t=>!ready||!published.has(t)).map(t=>'<li><div class="study-index-link"><span class="eyebrow">Planned</span><h3>'+escape(t)+'</h3></div></li>').join('')+'</ol>';
+   const url=study+ch.slug+'/',ready=ch.slug==='electrophysiology'||ch.slug==='medical-imaging'||ch.slug==='microscopy',num=String(j+1).padStart(2,'0');
+   const body='<h2 class="directory-heading">Contents</h2>'+(ready?studyIndex(ch.slug==='electrophysiology'?links:ch.slug==='medical-imaging'?imagingLinks:microscopyLinks):'')+'<ol class="study-index" aria-label="Planned topics">'+ch.topics.filter(t=>!ready||!published.has(t)).map(t=>'<li><div class="study-index-link"><span class="eyebrow">Planned</span><h3>'+escape(t)+'</h3></div></li>').join('')+'</ol>';
    add(url,'Chapter '+num+' · '+ch.title,ch.topics.length+' concepts',[...uc,['Study',study],[ch.title]],body+'<nav class="study-pager" aria-label="Chapter navigation">'+button('Back to Unit 14',study,'outline')+'</nav>',ready).styles.push('/css/unit13-study.css');
    return card(url,'Chapter '+num+' · '+ch.title,ready?ch.topics.filter(t=>published.has(t)).length+' of '+ch.topics.length+' lessons available':ch.topics.length+' concepts · Planned',ch.topics.slice(0,3).join(' · '),'book');
   });
