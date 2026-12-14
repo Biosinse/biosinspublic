@@ -1,3 +1,4 @@
+import {medicalImagingLessons} from './unit14-medical-imaging.mjs';
 import {unit14Chapters} from '../data/csir-unit14-study-index.mjs';
 import {electrophysiologyLessons} from './unit14-electrophysiology.mjs';
 import {studyIndex,textbookOnly,unit13Introduction} from './study-index.mjs';
@@ -298,19 +299,21 @@ for(const e of examDirectory){
  }
  if(lsArchive(e,p)&&i===13){
   const study=ur+'study/',chapter=study+'electrophysiology/';
-  const published=new Map(electrophysiologyLessons.map(lesson=>[lesson.title,lesson]));
-  const links=electrophysiologyLessons.map((lesson,k)=>{
+  const published=new Map([...electrophysiologyLessons,...medicalImagingLessons].map(lesson=>[lesson.title,lesson]));
+  const lessonLinks=(chapter,lessons,chapterTitle)=>lessons.map((lesson,k)=>{
    const url=chapter+lesson.slug+'/';
-   const prev=k?button('Previous concept',chapter+electrophysiologyLessons[k-1].slug+'/','outline'):'';
-   const next=k+1<electrophysiologyLessons.length?button('Next: '+electrophysiologyLessons[k+1].title,chapter+electrophysiologyLessons[k+1].slug+'/','outline'):'';
-   add(url,lesson.title,'Principles, scientific diagrams and worked examples.',[...uc,['Study',study],['Electrophysiology',chapter],[lesson.title]],textbookOnly(lesson.html)+'<nav class="study-pager" aria-label="Concept navigation">'+prev+button('Back to chapter',chapter,'outline')+next+'</nav>',true).styles.push('/css/unit13-study.css');
+   const prev=k?button('Previous concept',chapter+lessons[k-1].slug+'/','outline'):'';
+   const next=k+1<lessons.length?button('Next: '+lessons[k+1].title,chapter+lessons[k+1].slug+'/','outline'):'';
+   add(url,lesson.title,'Principles, scientific diagrams and worked examples.',[...uc,['Study',study],[chapterTitle,chapter],[lesson.title]],textbookOnly(lesson.html)+'<nav class="study-pager" aria-label="Concept navigation">'+prev+button('Back to chapter',chapter,'outline')+next+'</nav>',true).styles.push('/css/unit13-study.css');
    return card(url,lesson.title,'Available · Full textbook lesson','Principles, diagrams and interpretation.','book');
   });
+  const links=lessonLinks(chapter,electrophysiologyLessons,'Electrophysiology');
+  const imagingLinks=lessonLinks(study+'medical-imaging/',medicalImagingLessons,'Medical and Functional Imaging');
   const groups=unit14Chapters.map((ch,j)=>{
-   const url=study+ch.slug+'/',ready=ch.slug==='electrophysiology',num=String(j+1).padStart(2,'0');
-   const body='<h2 class="directory-heading">Contents</h2>'+(ready?studyIndex(links):'')+'<ol class="study-index" aria-label="Planned topics">'+ch.topics.filter(t=>!ready||!published.has(t)).map(t=>'<li><div class="study-index-link"><span class="eyebrow">Planned</span><h3>'+escape(t)+'</h3></div></li>').join('')+'</ol>';
+   const url=study+ch.slug+'/',ready=ch.slug==='electrophysiology'||ch.slug==='medical-imaging',num=String(j+1).padStart(2,'0');
+   const body='<h2 class="directory-heading">Contents</h2>'+(ready?studyIndex(ch.slug==='electrophysiology'?links:imagingLinks):'')+'<ol class="study-index" aria-label="Planned topics">'+ch.topics.filter(t=>!ready||!published.has(t)).map(t=>'<li><div class="study-index-link"><span class="eyebrow">Planned</span><h3>'+escape(t)+'</h3></div></li>').join('')+'</ol>';
    add(url,'Chapter '+num+' · '+ch.title,ch.topics.length+' concepts',[...uc,['Study',study],[ch.title]],body+'<nav class="study-pager" aria-label="Chapter navigation">'+button('Back to Unit 14',study,'outline')+'</nav>',ready).styles.push('/css/unit13-study.css');
-   return card(url,'Chapter '+num+' · '+ch.title,ready?'3 of '+ch.topics.length+' lessons available':ch.topics.length+' concepts · Planned',ch.topics.slice(0,3).join(' · '),'book');
+   return card(url,'Chapter '+num+' · '+ch.title,ready?(ch.slug==='electrophysiology'?3:2)+' of '+ch.topics.length+' lessons available':ch.topics.length+' concepts · Planned',ch.topics.slice(0,3).join(' · '),'book');
   });
   existing='<article class="u13-lesson"><h2>Introduction to Methods in Biology</h2><p>Biological techniques help isolate, identify, measure and visualize living systems. The study pathway progresses from experimental foundations and sample preparation to molecular measurements, imaging, field methods and data interpretation.</p><p>Each technique is organized around its principle, measurable signal, interpretation, applications and limitations. Sequencing and gene expression methods connect with Unit 13 biotechnology.</p></article><h2 class="directory-heading">Chapters</h2>'+studyIndex(groups,'Methods in Biology chapters');
  }
