@@ -1,0 +1,4 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {makeDirectoryPages} from '../components/exam-directory.mjs';
+test('microscopy foundations available in Chapter 9',()=>{const pages=makeDirectoryPages(),root='/exams/csir-net/life-sciences/unit-14/study/',url=root+'microscopy/fundamentals/';const get=p=>{const m=pages.filter(x=>x.path===p);assert.equal(m.length,1,p);return Object.values(m[0]).filter(v=>typeof v==='string').join(' ');};assert.ok(get(root+'microscopy/').includes(url));assert.match(get(root),/1 of 10 lessons available/);assert.match(get(url),/Rayleigh criterion/);assert.ok((get(url).match(/<svg[^>]*role="img"/g)||[]).length===3);});
