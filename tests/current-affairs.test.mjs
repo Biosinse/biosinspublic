@@ -30,3 +30,21 @@ test('verified milestone lessons are discoverable by month, topic and separate p
  assert.match(pages.get(root+'practice/'),/Spain/);
  assert.match(pages.get(root+'timeline/'),/19 July 2026/);
 });
+
+
+test('December 2025 lookback is distinct from December 2026 and precedes January',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,{title,body}),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const december=pages.get(root+'months/december-2025/');
+ assert.equal(december.title,'December 2025');
+ for(const id of ['operation-sagar-bandhu','subansiri-unit2-inauguration','rashtriya-vigyan-puraskar-2025','santhali-constitution-release']){
+  assert.ok(pages.has(root+id+'/'),id);
+  assert.match(december.body,new RegExp(id));
+ }
+ assert.match(pages.get(root+'santhali-constitution-release/').body,/25 December 2025/);
+ const timeline=pages.get(root+'timeline/').body;
+ assert.ok(timeline.indexOf('25 December 2025')<timeline.indexOf('3 January 2026'));
+ assert.match(pages.get(root+'months/march/').body,/khelo-india-tribal-games-2026/);
+ assert.match(pages.get(root+'practice/').body,/Ol Chiki/);
+});
