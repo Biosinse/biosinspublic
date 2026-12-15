@@ -1,0 +1,46 @@
+{
+  "reviewStatus": "draft",
+  "source": "User-supplied Pathfinder Academy copy of NTA response sheet",
+  "date": "18 December 2025",
+  "shift": 1,
+  "sourcePdfSha256": "a37f882a1400de7817d256dad9d060016fc7e05f314301387a149796e60fe5ad",
+  "pages": 99,
+  "questions": 145,
+  "optionIds": 580,
+  "dropped": [
+    {
+      "n": 35,
+      "id": "209355287"
+    },
+    {
+      "n": 81,
+      "id": "209355344"
+    }
+  ],
+  "multipleAccepted": [
+    {
+      "n": 24,
+      "id": "209355320",
+      "correct": "1 or 4"
+    },
+    {
+      "n": 59,
+      "id": "209355324",
+      "correct": "1 or 3"
+    }
+  ],
+  "juneComparison": {
+    "uploadedHeadings": 145,
+    "uploadedQuestionIds": 145,
+    "existingQuestions": 145,
+    "matched": 145,
+    "missingFromUpload": [],
+    "missingFromPublished": [],
+    "note": "Mechanical ID comparison only; text and figures require a separate editorial comparison."
+  },
+  "releaseBlockers": [
+    "Question text must be visually proofread, especially Hindi-only and OCR-corrupted items.",
+    "Figures must be cropped from the supplied original and reviewed; tables must be transcribed natively.",
+    "No approved native manifest until editorial validation, scoring and browser tests pass."
+  ]
+}
