@@ -224,3 +224,20 @@ test('interactive CA tools are scoped to the library and keep static learning co
  assert.match(get(root+'practice/').content,/data-ca-start/);
  assert.match(get(root+'practice/').content,/Reveal answer/);
 });
+
+
+test('real photographs and diagrams are visible in subject notes and visual revision',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const visuals=pages.get(root+'visuals/');
+ assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,13);
+ assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,9);
+ assert.match(visuals,/archival photograph, not the 2025 inauguration/);
+ assert.match(visuals,/not the IADT-02 event/);
+ assert.match(visuals,/CC BY-SA 4.0/);
+ assert.match(pages.get(root+'topics/economy/'),/class="ca-study-media"/);
+ assert.match(pages.get(root+'topics/important-days/'),/Anopheles_stephensi.jpeg/);
+ assert.match(pages.get(root+'gaganyaan-iadt02/'),/Indian Space Research Organisation/);
+ assert.match(pages.get(root),/visuals\//);
+});

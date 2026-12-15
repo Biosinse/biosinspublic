@@ -110,7 +110,18 @@ export const batch02Stories=[
       "Molecular interaction",
       "Shifted frequency",
       "Spectral fingerprint"
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/C_V_Raman_1924.jpg",
+    "photo": {
+      "width": 765,
+      "height": 1283,
+      "alt": "Historical portrait of Chandrasekhara Venkata Raman published in 1924",
+      "credit": "Unknown photographer / The Modern Review, March 1924",
+      "file": "https://commons.wikimedia.org/wiki/File:C_V_Raman_1924.jpg",
+      "license": "Public domain (1924 publication)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "C. V. Raman in 1924, archival portrait."
+    }
   },
   {
     "id": "t20-world-cup-2026",
@@ -347,7 +358,18 @@ export const batch02Stories=[
       "Parachute deployment",
       "Controlled descent",
       "Sea recovery"
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Dummy_Gaganyaan_Crew_Module_for_TV-D1_abort_test_02.jpg",
+    "photo": {
+      "width": 1280,
+      "height": 1280,
+      "alt": "Gaganyaan dummy crew module on a support platform",
+      "credit": "Indian Space Research Organisation",
+      "file": "https://commons.wikimedia.org/wiki/File:Dummy_Gaganyaan_Crew_Module_for_TV-D1_abort_test_02.jpg",
+      "license": "GODL-India",
+      "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+      "caption": "Dummy crew module for the 2023 TV-D1 test; archival technical photograph, not the IADT-02 event."
+    }
   },
   {
     "id": "piprahwa-relics-exposition",
@@ -619,7 +641,18 @@ export const batch02Stories=[
       "Turbine rotation",
       "Generator",
       "Electricity supply"
-    ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Subansiri_Lower_Dam_Geruka_mukh_Lakhimpur_Assam.jpg/960px-Subansiri_Lower_Dam_Geruka_mukh_Lakhimpur_Assam.jpg",
+    "photo": {
+      "width": 960,
+      "height": 540,
+      "alt": "Lower Subansiri dam construction site in a valley on the Subansiri River",
+      "credit": "Nayan j Nath",
+      "file": "https://commons.wikimedia.org/wiki/File:Subansiri_Lower_Dam_Geruka_mukh_Lakhimpur_Assam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Lower Subansiri dam, photographed 1 January 2023; archival photograph, not the 2025 inauguration."
+    }
   },
   {
     "id": "rashtriya-vigyan-puraskar-2025",
@@ -2258,7 +2291,18 @@ export const batch02Stories=[
       "Mosquito vector",
       "Transmission",
       "Prevention"
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Anopheles_stephensi.jpeg",
+    "photo": {
+      "width": 3032,
+      "height": 2008,
+      "alt": "Female Anopheles stephensi mosquito feeding",
+      "credit": "Jim Gathany / CDC PHIL 5814",
+      "file": "https://commons.wikimedia.org/wiki/File:Anopheles_stephensi.jpeg",
+      "license": "Public domain (US government)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Anopheles stephensi, photographed in 2004; biological reference photograph."
+    }
   },
   {
     "id": "world-no-tobacco-day-2026",
@@ -2428,7 +2472,18 @@ export const batch02Stories=[
       "Warp and weft",
       "Hand weaving",
       "Textile livelihoods"
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Weaver_in_India.jpg",
+    "photo": {
+      "width": 702,
+      "height": 479,
+      "alt": "Weaver preparing long warp threads near Kanchipuram",
+      "credit": "Claude Renault (crop by Commons uploader)",
+      "file": "https://commons.wikimedia.org/wiki/File:Weaver_in_India.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Warp preparation near Kanchipuram, 2006; contextual photograph."
+    }
   },
   {
     "id": "international-literacy-day-2026",
