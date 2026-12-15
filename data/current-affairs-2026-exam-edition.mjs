@@ -589,6 +589,169 @@ export const examEditionStories = [
       "upsc"
     ]
   }
+,
+  {
+    "id": "services-sector-conclave-2026",
+    "title": "First National Services Sector Conclave",
+    "category": "Economy",
+    "date": "4 December 2026",
+    "month": "December",
+    "summary": "NITI Aayog and Gujarat brought policymakers and industry together in Ahmedabad.",
+    "intro": "The first National Services Sector Conclave looked at how India could build on its services exports by improving skills, using technology and helping states develop their own strengths. It took place on 4 December. NITI Aayog’s release was published on 14 December.",
+    "sections": [
+      [
+        "Services beyond IT",
+        "The agenda also considered the care economy, tourism, hospitality and state-level employment. Recognising paid and unpaid care work was part of the discussion."
+      ],
+      [
+        "What the meeting produced",
+        "Participants discussed recommendations for a National Services Growth Agenda. The meeting did not announce a new scheme or set a numerical export target."
+      ]
+    ],
+    "facts": [
+      "Organisers: NITI Aayog and the Government of Gujarat.",
+      "Venue: Entrepreneurship Development Institute of India, Ahmedabad.",
+      "The theme brought together talent, technology and trade."
+    ],
+    "question": "Which state government partnered with NITI Aayog?",
+    "answer": "Gujarat.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349288&lang=1&reg=3",
+    "sourceName": "Press Information Bureau · NITI Aayog",
+    "exams": [
+      "ssc",
+      "upsc",
+      "banking"
+    ]
+  },
+  {
+    "id": "heritage-public-private-partnerships-2026",
+    "title": "National Policy for Heritage Public–Private Partnerships",
+    "category": "Art & Culture",
+    "date": "9 December 2026",
+    "month": "December",
+    "summary": "The Cabinet approved private participation in visitor infrastructure, while conservation remains a government function.",
+    "intro": "The policy applies to centrally protected monuments and sites. Private partners can help develop amenities such as interpretation centres, guided tours and accessible facilities. They do not take over conservation or regulation.",
+    "sections": [
+      [
+        "Investment model",
+        "The government envisages competitive projects with 15-year concessions. Ticket sales and revenue from visitor amenities can help fund them. Viability gap funding may be considered under the applicable guidelines."
+      ],
+      [
+        "Targets, not results",
+        "The Cabinet release envisages phasing the number of ticketed monuments from 144 to 500 and mobilising about ₹10,000 crore of private investment over three years. These are policy targets, not figures for investment already made."
+      ]
+    ],
+    "facts": [
+      "The Union Cabinet approved the policy on 9 December 2026.",
+      "A Heritage Investment Cell is envisaged within the Archaeological Survey of India (ASI).",
+      "Conservation, preservation and regulatory functions stay with the government."
+    ],
+    "question": "Under the policy, who retains responsibility for conservation and regulation?",
+    "answer": "The government.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&lang=1&reg=3",
+    "sourceName": "Press Information Bureau · Cabinet decision",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "india-uk-economic-financial-dialogue-2026",
+    "title": "14th India–UK Economic and Financial Dialogue",
+    "category": "Economy",
+    "date": "10 December 2026",
+    "month": "December",
+    "summary": "The two countries adopted a joint statement on financial and economic cooperation in New Delhi.",
+    "intro": "The Economic and Financial Dialogue is a forum for the Indian finance ministry and the UK Treasury. At the 14th meeting, officials discussed infrastructure funding, sustainable finance, regulation and digital finance.",
+    "sections": [
+      [
+        "Infrastructure Financing Bridge",
+        "The India–UK Infrastructure Financing Bridge is a channel for cooperation on infrastructure investment. It is not the name of a physical bridge or a standalone loan."
+      ],
+      [
+        "Dialogue is not a trade agreement",
+        "This meeting produced a joint statement. The 14th dialogue and the India–UK Comprehensive Economic and Trade Agreement are separate developments."
+      ]
+    ],
+    "facts": [
+      "Venue: New Delhi.",
+      "Co-chairs: Nirmala Sitharaman and John Healey.",
+      "Infrastructure financing and digital finance featured in the talks."
+    ],
+    "question": "What was the formal outcome of the 14th dialogue?",
+    "answer": "India and the UK adopted a joint statement.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347914&lang=1&reg=6",
+    "sourceName": "Press Information Bureau · Ministry of Finance",
+    "exams": [
+      "banking",
+      "upsc"
+    ]
+  },
+  {
+    "id": "delimitation-laws-2026",
+    "title": "Delimitation, the 107th Amendment and women’s reservation",
+    "category": "Nation & Governance",
+    "date": "12 December 2026",
+    "month": "December",
+    "summary": "The three delimitation-related laws commenced on 12 December. Commencement did not itself redraw constituencies.",
+    "intro": "Delimitation determines how constituencies are drawn and how seats are distributed under the applicable law. In December 2026, three linked Acts received assent and separate notifications brought them into force.",
+    "sections": [
+      [
+        "Bill number and Act number",
+        "The Constitution (132nd Amendment) Bill became the Constitution (107th Amendment) Act, 2026. The other two laws are the Delimitation Act, 2026 and the Union Territories Laws (Amendment) Act, 2026."
+      ],
+      [
+        "Commencement and application",
+        "Article 334A ties the start of women’s reservation to the first delimitation exercise undertaken after commencement. The amendment changes the ceilings in Article 81 to 815 elected members from states and 35 from Union territories. These are constitutional maxima, not the current number of MPs."
+      ]
+    ],
+    "facts": [
+      "The Union Government appointed 12 December 2026 as the commencement date.",
+      "The Constitution (107th Amendment) Act substituted Article 334A.",
+      "The first delimitation after commencement is the trigger specified for applying women’s reservation."
+    ],
+    "question": "Did women’s reservation take effect immediately when the 107th Amendment Act commenced?",
+    "answer": "No. Article 334A makes it effective after the first delimitation exercise undertaken following commencement.",
+    "source": "https://egazette.gov.in/WriteReadData/2026/278682.pdf",
+    "sourceName": "Gazette of India · Constitution (107th Amendment) Act",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "national-energy-conservation-day-2026",
+    "title": "National Energy Conservation Day and Awards",
+    "category": "Important Days",
+    "date": "14 December 2026",
+    "month": "December",
+    "summary": "The Bureau of Energy Efficiency held the national awards ceremony at Vigyan Bhawan, New Delhi.",
+    "intro": "India marks National Energy Conservation Day on 14 December. In 2026, the Bureau of Energy Efficiency organised the National Energy Conservation Awards and recognised winners of the national painting competition.",
+    "sections": [
+      [
+        "What the bureau does",
+        "The Bureau of Energy Efficiency was established on 1 March 2002 under the Energy Conservation Act, 2001. It works under the Ministry of Power to reduce the energy intensity of the economy."
+      ],
+      [
+        "Conservation and efficiency",
+        "Switching off an unused light saves energy through conservation. Replacing a bulb with a more efficient one saves energy while providing the same service."
+      ]
+    ],
+    "facts": [
+      "Annual Indian observance: 14 December.",
+      "Organiser: Bureau of Energy Efficiency under the Ministry of Power.",
+      "The 2026 energy awards drew 658 applications."
+    ],
+    "question": "Under which Act was the Bureau of Energy Efficiency established?",
+    "answer": "The Energy Conservation Act, 2001.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349525&lang=1&reg=3",
+    "sourceName": "Press Information Bureau · Ministry of Power",
+    "exams": [
+      "ssc",
+      "upsc"
+    ],
+    "annualDate": "14 December"
+  }
 ];
 
 export const editionPhotos = {
