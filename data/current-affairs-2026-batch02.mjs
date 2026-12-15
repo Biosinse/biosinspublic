@@ -1698,7 +1698,7 @@ export const batch02Stories=[
       "International Year of Volunteers for Sustainable Development.",
       "International Volunteer Day: 5 December."
     ],
-    "question": "Which 2026 UN international year was omitted if only women farmers and pastoralists were listed?",
+    "question": "Which UN international year in 2026 focuses on unpaid community participation in sustainable development?",
     "answer": "International Year of Volunteers for Sustainable Development.",
     "source": "https://www.un.org/en/observances/international-years",
     "sourceName": "United Nations",
@@ -1707,6 +1707,108 @@ export const batch02Stories=[
       "Rangelands and pastoralists",
       "Volunteers",
       "Sustainable development"
+    ]
+  },
+  {
+    "id": "global-innovation-index-2026",
+    "title": "Global Innovation Index 2026",
+    "category": "Reports & Indices",
+    "date": "29 September 2026",
+    "month": "September",
+    "summary": "WIPO assessed innovation performance in 139 economies.",
+    "intro": "The Global Innovation Index was released on 29 September 2026. India ranked 38th and led its income group and region according to the WIPO ranking table.",
+    "sections": [
+      [
+        "Innovation inputs and outputs",
+        "Inputs include resources and conditions supporting innovation, such as research, infrastructure and institutions. Outputs reflect the knowledge, technology and creative activity generated."
+      ],
+      [
+        "Country and cluster rankings",
+        "The report ranks economies and separately identifies innovation clusters. A country's position and a city's cluster position describe different units of analysis."
+      ]
+    ],
+    "facts": [
+      "Publisher: World Intellectual Property Organization (WIPO).",
+      "India: 38th among 139 economies.",
+      "Switzerland ranked first."
+    ],
+    "question": "What was India's rank in the 2026 Global Innovation Index?",
+    "answer": "38th.",
+    "source": "https://www.wipo.int/gii-ranking/en/rank",
+    "sourceName": "WIPO",
+    "steps": [
+      "Research and skills",
+      "Infrastructure",
+      "Innovation output",
+      "Economic and creative value"
+    ]
+  },
+  {
+    "id": "global-gender-gap-report-2026",
+    "title": "Global Gender Gap Report 2026",
+    "category": "Reports & Indices",
+    "date": "16 September 2026",
+    "month": "September",
+    "summary": "The World Economic Forum published its twentieth report edition.",
+    "intro": "The 2026 edition of the Global Gender Gap Report was released on 16 September. India was ranked 131st, the same position as in the 2025 edition.",
+    "sections": [
+      [
+        "The four dimensions",
+        "The index assesses gaps in economic participation and opportunity, educational attainment, health and survival, and political empowerment."
+      ],
+      [
+        "Interpreting parity",
+        "The index measures relative gender gaps rather than the absolute level of a country's income or development. Identical overall ranks in different years need not imply unchanged component scores."
+      ]
+    ],
+    "facts": [
+      "Publisher: World Economic Forum.",
+      "India rank: 131 (2026 edition).",
+      "Four dimensions of gender parity."
+    ],
+    "question": "How many dimensions make up the Global Gender Gap Index?",
+    "answer": "Four.",
+    "source": "https://www.weforum.org/publications/global-gender-gap-report-2026/benchmarking-gender-gaps-2026",
+    "sourceName": "World Economic Forum",
+    "steps": [
+      "Economic participation",
+      "Education",
+      "Health",
+      "Political empowerment"
+    ]
+  },
+  {
+    "id": "asia-power-index-2026",
+    "title": "Asia Power Index 2026",
+    "category": "Reports & Indices",
+    "date": "22 November 2026",
+    "month": "November",
+    "summary": "The Lowy Institute assessed regional resources and influence.",
+    "intro": "The Lowy Institute's Asia Power Index compares 27 countries and territories by their capacity to affect their external environment. Its 2026 edition places India third with a score of 40.5.",
+    "sections": [
+      [
+        "What the index covers",
+        "The index combines resource measures, such as economic and military capabilities, with influence measures such as diplomatic and cultural influence."
+      ],
+      [
+        "Reading comparative indices",
+        "A composite score is specific to the publisher's indicators and weighting. It should not be confused with GDP rank, population rank or an official international legal classification."
+      ]
+    ],
+    "facts": [
+      "Publisher: Lowy Institute.",
+      "2026 India rank: 3; score: 40.5.",
+      "Coverage: 27 countries and territories."
+    ],
+    "question": "Which institute publishes the Asia Power Index?",
+    "answer": "Lowy Institute.",
+    "source": "https://power.lowyinstitute.org/countries/india/",
+    "sourceName": "Lowy Institute",
+    "steps": [
+      "Economic resources",
+      "Military capabilities",
+      "Diplomatic influence",
+      "Cultural influence"
     ]
   }
 ];
