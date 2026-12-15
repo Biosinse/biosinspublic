@@ -152,7 +152,7 @@ test('observance reference separates recurring dates from event timeline and lin
  const root=currentAffairsRoot+'yearly/2026/';
  const calendar=pages.get(root+'calendar/');
  assert.ok(calendar);
- assert.equal((calendar.match(/class="ca-calendar-row"/g)||[]).length,48);
+ assert.equal((calendar.match(/class="ca-calendar-row"/g)||[]).length,49);
  assert.equal((calendar.match(/class="ca-calendar-month"/g)||[]).length,12);
  assert.match(calendar,/2026-01-12/);
  assert.match(calendar,/2026-08-12/);
@@ -231,7 +231,7 @@ test('real photographs and diagrams are visible in subject notes and visual revi
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const root=currentAffairsRoot+'yearly/2026/';
  const visuals=pages.get(root+'visuals/');
- assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,43);
+ assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,45);
  assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,27);
  assert.match(visuals,/archival photograph, not the 2025 inauguration/);
  assert.match(visuals,/not the IADT-02 event/);
@@ -248,7 +248,7 @@ test('exam tracks, atlas and new verified material connect to Study and Practice
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const base=currentAffairsRoot+'yearly/2026/';
  const home=pages.get(base), manifest=JSON.parse(home.match(/data-ca-manifest>([^<]+)<[/]script>/)[1]);
- assert.equal(manifest.length,100);
+ assert.equal(manifest.length,105);
  assert.equal(new Set(manifest.map(m=>m.id)).size,manifest.length);
  for(const track of ['ssc','upsc','banking']){
   assert.match(home,new RegExp('exams/'+track+'/'));
@@ -280,4 +280,18 @@ test('the next edition keeps dates and separately verified media precise',()=>{
  assert.match(pages.get(base+'india-bbnj-ratification-2026/'),/the site is not shown as an area beyond national jurisdiction/);
  assert.match(pages.get(base+'adb-india-state-projects-december-2026/'),/Illustrative; not identified as an ADB project site/);
  assert.match(pages.get(base+'atlas/'),/Nagoya, Japan/);
+});
+
+test('December follow-up links fresh topics to exam tracks and distinguishes legal milestones',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ for(const id of ["services-sector-conclave-2026","heritage-public-private-partnerships-2026","india-uk-economic-financial-dialogue-2026","delimitation-laws-2026","national-energy-conservation-day-2026"])assert.ok(pages.has(root+id+'/'),id);
+ assert.match(pages.get(root+'exams/banking/'),/india-uk-economic-financial-dialogue-2026/);
+ assert.match(pages.get(root+'exams/ssc/'),/national-energy-conservation-day-2026/);
+ const law=pages.get(root+'delimitation-laws-2026/');
+ assert.match(law,/107th Amendment/);
+ assert.match(law,/constitutional maxima/);
+ assert.match(law,/egazette.gov.in/);
+ assert.match(pages.get(root+'visuals/'),/When does the reservation provision apply/);
 });
