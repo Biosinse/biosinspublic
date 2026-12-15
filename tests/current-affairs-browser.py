@@ -14,7 +14,7 @@ ROOT="/exams/general/study/general-awareness/current-affairs/yearly/2026/"
 
 def serve(route):
     url=urlsplit(route.request.url)
-    if url.netloc=="thumb.wikimedia.org":
+    if url.netloc in {"thumb.wikimedia.org","upload.wikimedia.org","static.pib.gov.in"}:
         # A deterministic local fixture exercises the loaded-image UI.
         return route.fulfill(body=base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aaksAAAAASUVORK5CYII="),content_type="image/png")
     if url.netloc!="preview.test":
@@ -100,7 +100,7 @@ with sync_playwright() as p:
         no_overflow()
         go("visuals/")
         page.locator("[data-ca-media-kind]").select_option("photo")
-        expect(page.locator(".ca-visual-item:visible")).to_have_count(28)
+        expect(page.locator(".ca-visual-item:visible")).to_have_count(43)
         page.locator("[data-ca-media-subject]").select_option("Sports")
         expect(page.locator(".ca-visual-item:visible")).to_have_count(6)
         photo=page.locator(".ca-visual-item:visible [data-ca-image-open]").first
@@ -120,6 +120,9 @@ with sync_playwright() as p:
         render.scroll_into_view_if_needed()
         assert render.evaluate("async i=>{await i.decode();return i.naturalWidth===1200}")
         no_overflow()
+        go("cosmos-mysuru-planetarium/")
+        expect(page.locator(".ca-photo figcaption")).to_contain_text("13 November 2026")
+        expect(page.get_by_role("link",name="Official source",exact=True)).to_be_visible()
         go("atlas/")
         expect(page.locator(".ca-atlas-list li")).to_have_count(17)
         page.get_by_role("link",name="Yaoundé, Cameroon",exact=True).focus()
