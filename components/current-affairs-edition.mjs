@@ -22,7 +22,10 @@ export const places=[
  ['t20-world-cup-2026','Ahmedabad, India',72.60,23.09],['brics-summit-new-delhi','New Delhi, India',77.21,28.61],
  ['asean-india-summit-manila','Manila, Philippines',120.98,14.60],['g20-miami-2026','Miami, United States',-80.19,25.76],
  ['cosmos-mysuru-planetarium','Mysuru, India',76.64,12.30],['ramsar-surha-tal-100','Ballia, India',84.15,25.76],
- ['india-oman-cepa-entry-into-force','Muscat, Oman',58.41,23.59],['fifa-world-cup-2026','East Rutherford, United States',-74.07,40.81]
+ ['india-oman-cepa-entry-into-force','Muscat, Oman',58.41,23.59],['fifa-world-cup-2026','East Rutherford, United States',-74.07,40.81],
+ ['asian-games-aichi-nagoya-2026','Nagoya, Japan',136.91,35.18],
+ ['unesco-henna-india-2026','Xiamen, China',118.09,24.48],
+ ['bangkok-space-applications-declaration-2026','Bangkok, Thailand',100.50,13.76]
 ];
 const locationsNote='Markers show selected host cities or reference locations, not every venue. Ballia marks the district, not the boundary of Surha Tal.';
 export const renderAtlas=(root,stories)=>{
@@ -40,6 +43,10 @@ const measurements={
  'inflation-target-2026-2031':{title:'India’s inflation target and tolerance band',context:'Headline CPI inflation; effective from April 2026 to March 2031.',max:8,ticks:[0,2,4,6,8],values:[['Lower tolerance',2],['Target',4],['Upper tolerance',6]],unit:'%'}
 };
 const processes={
+ 'panchayat-advancement-index-3-2026':{title:'From local indicators to village planning',nodes:[['Gram Panchayat','Collect local indicators'],['PAI 3.0','Identify gaps by theme'],['Development Plan','Prioritise actions']]},
+ 'bangkok-space-applications-declaration-2026':{title:'How Earth observation supports decisions',nodes:[['Earth observation','Repeated measurements'],['Analysis','Detect change over time'],['Applications','Disaster risk and crops']]},
+ 'india-myanmar-coastal-shipping-2026':{title:'Distinguish the treaty milestones',nodes:[['Cabinet approval','9 December 2026'],['Signing and ratification','Separate steps'],['Entry into force','Check treaty provisions']]},
+
  'financial-inclusion-saturation-2026':{title:'Four routes to financial inclusion',nodes:[['Bank account','PMJDY'],['Life insurance','PMJJBY'],['Accident cover','PMSBY'],['Pension','APY']]},
  'ibc-amendment-2026':{title:'From assent to commencement',nodes:[['Assent','6 April 2026'],['Notification','Government sets date'],['Commencement','Specified provisions apply']]},
  'india-canada-cepa-negotiations-2026':{title:'A trade deal has separate milestones',nodes:[['Negotiations','Conclusion announced'],['Signature','Separate milestone'],['Entry into force','After required procedures']]},
