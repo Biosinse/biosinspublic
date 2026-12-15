@@ -171,3 +171,33 @@ test('observance reference separates recurring dates from event timeline and lin
   assert.match(pages.get(root+'topics/important-days/'),new RegExp(id));
  }
 });
+
+
+test('CA landing is a study index, not a chronological article feed',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const home=pages.get(root);
+ assert.match(home,/Study by subject/);
+ assert.match(home,/Study by month/);
+ assert.match(home,/Quick revision/);
+ assert.match(home,/class="ca-subject-list"/);
+ assert.match(home,/class="ca-month-grid"/);
+ assert.doesNotMatch(home,/class="ca-story-link"/);
+ assert.doesNotMatch(home,/Operation Sagar Bandhu/);
+ assert.match(home,/topics\/environment-ecology\//);
+ assert.doesNotMatch(home,/topics\/planet-environment\//);
+ assert.ok(pages.has(root+'topics/planet-environment/'));
+ const economy=pages.get(root+'topics/economy/');
+ assert.match(economy,/class="ca-contents"/);
+ assert.match(economy,/class="ca-note"/);
+ assert.match(economy,/12.22 lakh crore/);
+ assert.match(economy,/Understand the topic/);
+ assert.doesNotMatch(economy,/Reveal answer/);
+ assert.match(pages.get(root+'months/january/'),/class="ca-facts"/);
+ assert.match(pages.get(root+'topics/environment-ecology/'),/ramsar-january-additions/);
+ assert.match(pages.get(root+'pointers/'),/class="ca-review-group"/);
+ assert.match(pages.get(root+'practice/'),/class="ca-question"/);
+ assert.match(pages.get(root+'practice/'),/Reveal answer/);
+ assert.match(pages.get(root+'timeline/'),/class="ca-story-link"/);
+});
