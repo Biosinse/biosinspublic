@@ -48,3 +48,27 @@ test('December 2025 lookback is distinct from December 2026 and precedes January
  assert.match(pages.get(root+'months/march/').body,/khelo-india-tribal-games-2026/);
  assert.match(pages.get(root+'practice/').body,/Ol Chiki/);
 });
+
+
+test('third audit batch includes distinct dated milestones, category rankings and month routes',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const ids=['padma-awards-2026','australian-open-2026','winter-olympics-2026','ramsar-surha-tal-100','ramsar-glaw-lake-101','ramsar-october-103','nvs03-launch','dakar-youth-olympics','cop31-antalya','swachh-survekshan-2025-26','cosmos-mysuru-planetarium'];
+ for(const id of ids){
+  const body=pages.get(root+id+'/');
+  assert.ok(body,id);
+  assert.match(body,/ca-concept-steps/);
+  assert.doesNotMatch(body,/Reveal answer/);
+  assert.match(pages.get(root+'pointers/'),new RegExp(id));
+ }
+ const timeline=pages.get(root+'timeline/');
+ assert.ok(timeline.indexOf('5 June 2026')<timeline.indexOf('3 August 2026'));
+ assert.ok(timeline.indexOf('3 August 2026')<timeline.indexOf('15 October 2026'));
+ assert.match(pages.get(root+'nvs03-launch/'),/3 December 2026/);
+ assert.match(pages.get(root+'swachh-survekshan-2025-26/'),/Super Swachh League: Navi Mumbai/);
+ assert.match(pages.get(root+'swachh-survekshan-2025-26/'),/Million-plus category: Visakhapatnam/);
+ assert.match(pages.get(root+'cop31-antalya/'),/22 November 2026/);
+ assert.match(pages.get(root+'months/november/'),/cosmos-mysuru-planetarium/);
+ assert.match(pages.get(root+'practice/'),/Elena Rybakina|Carlos Alcaraz/);
+});
