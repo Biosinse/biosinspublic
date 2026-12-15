@@ -1,0 +1,91 @@
+{
+  "book": "Static GK 5800+ PYQ One-Liner (English)",
+  "batch": 2,
+  "processedPdfPages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "nextPdfPage": 14,
+  "totalPdfPages": 99,
+  "added": 303,
+  "groups": {
+    "Geography: Census 2011 and Population": 46,
+    "Geography: Demographic Concepts": 23,
+    "History and Culture: Indian Languages": 27,
+    "Indian Polity: Constitutional Language Provisions": 12,
+    "Computer Knowledge: Technical Abbreviations": 34,
+    "Indian Economy: Banking and Economic Abbreviations": 33,
+    "Indian Polity: Institutional Abbreviations": 25,
+    "Static GK: International Organizations and Sport Abbreviations": 14,
+    "Biology: Biological and Medical Abbreviations": 17,
+    "Physics and Chemistry: Scientific Abbreviations": 14,
+    "Environment: Pollution Abbreviations": 5,
+    "Space Science: Agency and Mission Abbreviations": 20,
+    "Static GK: Milestones in India and the World": 33
+  },
+  "sources": [
+    "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=95372",
+    "https://www.censusindia.gov.in/census.website/en/about/organisation",
+    "https://censusindia.gov.in/nada/index.php/catalog/6191",
+    "https://censusindia.gov.in/nada/index.php/catalog/10191",
+    "https://sansad.in/getFile/loksabhaquestions/annex/173/AU55.pdf?source=pqals",
+    "https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=3&relid=126326",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081129&lang=1&reg=3",
+    "https://www.isro.gov.in/ISRO_EN/Launchers.html",
+    "https://www.npci.org.in/what-we-do/upi/faqs",
+    "https://www.mha.gov.in/sites/default/files/2024-04/BharatRatna_15042024.pdf",
+    "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151027&lang=3&reg=48"
+  ],
+  "editorialNotes": [
+    "Use final 2011 data where applicable and explicitly label provisional figures.",
+    "Separate state rankings by absolute population and population proportion.",
+    "Historical rankings use 2011 boundaries. Do not treat old territories as current administrative units.",
+    "Avoid unsupported exact exam and shift metadata.",
+    "Some source statements and exhaustive state-language lists are held for further checking; this is a selected first batch, not complete transcription.",
+    "Pages 10–13 examined; selected factual abbreviations and milestones rewritten. Less certain claims, outdated institutions and duplicates require additional review. Individual verification not completed for every added statement."
+  ],
+  "latestCheckpoint": {
+    "previousIntegratedThroughPage": 42,
+    "selectedCoverage": "Selected topics from pages 43–99, not exhaustive",
+    "addedInThisBatch": 481,
+    "totalPointersInCollection": 1659,
+    "bookPointersStaged": 1534,
+    "groups": {
+      "Art and Culture: Indian Temple Architecture": 38,
+      "Art and Culture: Sacred Sites and Traditions": 90,
+      "Art and Culture: Heritage Inscription Years": 58,
+      "Art and Culture: Painting, Textiles and Crafts": 51,
+      "Art and Culture: Instruments and Musical Traditions": 51,
+      "Static GK: Observance Dates": 51,
+      "Art and Culture: Dance Concepts and Folk Traditions": 69,
+      "Static GK: Literature and Authors": 49,
+      "Static GK: Railways and Selected National Institutions": 24
+    },
+    "status": "Draft, exact-normalized duplicate screen only; subject-by-subject fact checking and semantic deduplication pending",
+    "references": [
+      "https://whc.unesco.org/en/statesparties/in/",
+      "https://ich.unesco.org/en/state/india-IN?info=elements-on-the-lists",
+      "https://www.un.org/en/observances/list-days-weeks"
+    ]
+  },
+  "bulkIntake": {
+    "rawBulletRecords": 5921,
+    "uniqueNormalizedWithinTopic": 5847,
+    "exactDuplicateCandidates": 74,
+    "unassignedNonBulletLines": 394,
+    "pagesScanned": [
+      5,
+      99
+    ],
+    "totalPdfPages": 99,
+    "archive": "Book05_StaticGK_private_intake.zip (owner conversation attachment; not committed or published)",
+    "status": "Machine-extracted private source intake; counts are preliminary and not equivalent to verified new website content."
+  }
+}
