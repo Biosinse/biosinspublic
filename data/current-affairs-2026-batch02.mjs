@@ -1810,5 +1810,318 @@ export const batch02Stories=[
       "Diplomatic influence",
       "Cultural influence"
     ]
+  },
+  {
+    "id": "brics-summit-new-delhi",
+    "title": "18th BRICS Summit",
+    "category": "International Affairs",
+    "date": "12 September 2026",
+    "month": "September",
+    "summary": "India hosted the eighteenth summit of BRICS leaders.",
+    "intro": "The summit took place in New Delhi on 12–13 September 2026, during India's chairship. Leaders adopted the New Delhi BRICS Leaders' Declaration.",
+    "sections": [
+      [
+        "Purpose of BRICS cooperation",
+        "The grouping brings participating economies together to discuss economic development, international cooperation and global governance. A leaders' declaration records agreed positions rather than creating a binding treaty by itself."
+      ],
+      [
+        "Theme and agenda",
+        "The Indian presidency emphasized resilience, innovation, cooperation and sustainability. The summit included discussion of inclusive global governance and multilateral institutions."
+      ]
+    ],
+    "facts": [
+      "Host: New Delhi, India.",
+      "Dates: 12–13 September 2026.",
+      "Edition: 18th.",
+      "Outcome: New Delhi BRICS Leaders' Declaration."
+    ],
+    "question": "Which city hosted the eighteenth BRICS summit?",
+    "answer": "New Delhi.",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309505&lang=1&reg=3",
+    "sourceName": "PIB · BRICS declaration",
+    "steps": [
+      "Resilience",
+      "Innovation",
+      "Cooperation",
+      "Sustainability"
+    ]
+  },
+  {
+    "id": "asean-india-summit-manila",
+    "title": "23rd ASEAN–India Summit",
+    "category": "International Affairs",
+    "date": "17 November 2026",
+    "month": "November",
+    "summary": "India and ASEAN discussed regional cooperation in Manila.",
+    "intro": "The Philippines hosted the 23rd ASEAN–India Summit on 17 November 2026 in its capacity as ASEAN chair. A joint statement on cooperation in disaster management was among the outcomes.",
+    "sections": [
+      [
+        "ASEAN and partner countries",
+        "The Association of Southeast Asian Nations is a regional organization. India engages with ASEAN as a partner; participating in the ASEAN–India summit does not make India a member of ASEAN."
+      ],
+      [
+        "Disaster management",
+        "Regional cooperation can help countries exchange warning information, coordinate emergency support and share expertise. The November outcome also included plans for maritime cooperation and technical exchanges."
+      ]
+    ],
+    "facts": [
+      "Host country: Philippines.",
+      "Venue: Manila.",
+      "Edition: 23rd.",
+      "Outcome: joint statement on disaster management."
+    ],
+    "question": "Which country chaired ASEAN in 2026?",
+    "answer": "The Philippines.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337611&lang=2&reg=48",
+    "sourceName": "PIB · official outcomes",
+    "steps": [
+      "Regional dialogue",
+      "Disaster preparedness",
+      "Maritime cooperation",
+      "Technical exchanges"
+    ]
+  },
+  {
+    "id": "east-asia-summit-2026",
+    "title": "21st East Asia Summit",
+    "category": "International Affairs",
+    "date": "17 November 2026",
+    "month": "November",
+    "summary": "The East Asia Summit met in the Philippines.",
+    "intro": "The 21st East Asia Summit convened in Manila on 17 November 2026. Its outcomes included a leaders' statement addressing online scams and associated offences.",
+    "sections": [
+      [
+        "A distinct regional forum",
+        "The East Asia Summit involves ASEAN members and other participating countries. It is distinct from the ASEAN–India dialogue held during the same visit."
+      ],
+      [
+        "Transnational online fraud",
+        "Digital fraud can cross national borders. Cooperation among countries can support information sharing and lawful investigations."
+      ]
+    ],
+    "facts": [
+      "Edition: 21st.",
+      "Venue: Manila, Philippines.",
+      "Date: 17 November 2026.",
+      "A leaders' statement addressed online scams."
+    ],
+    "question": "Which summit issued a leaders' statement on online scams in Manila?",
+    "answer": "The East Asia Summit.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337611&lang=2&reg=48",
+    "sourceName": "PIB · official outcomes",
+    "steps": [
+      "Regional forum",
+      "Cross-border challenges",
+      "Information sharing",
+      "Cooperation"
+    ]
+  },
+  {
+    "id": "surya-kiran-xx",
+    "title": "Exercise Suryakiran XX",
+    "category": "Defence & Security",
+    "date": "25 November 2026",
+    "month": "November",
+    "summary": "The twentieth India–Nepal joint military exercise began in Nepal.",
+    "intro": "The Ministry of Defence announced the commencement of Suryakiran XX in Nepal on 25 November 2026, with the exercise scheduled to continue through 8 December.",
+    "sections": [
+      [
+        "Bilateral exercises",
+        "A bilateral exercise involves two countries. Such events provide a framework for familiarization, training and defence cooperation."
+      ],
+      [
+        "Reading exercise names",
+        "Suryakiran identifies the India–Nepal military exercise. Its Roman numeral distinguishes the edition from previous events."
+      ]
+    ],
+    "facts": [
+      "Participating countries: India and Nepal.",
+      "Edition: XX (20th).",
+      "Scheduled dates: 25 November–8 December 2026."
+    ],
+    "question": "Suryakiran is a joint exercise between India and which country?",
+    "answer": "Nepal.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341241&lang=1&reg=3",
+    "sourceName": "Ministry of Defence · PIB",
+    "steps": [
+      "India",
+      "Nepal",
+      "Joint training",
+      "Defence cooperation"
+    ]
+  },
+  {
+    "id": "harimau-shakti-vi",
+    "title": "Exercise Harimau Shakti VI",
+    "category": "Defence & Security",
+    "date": "19 November 2026",
+    "month": "November",
+    "summary": "The sixth India–Malaysia exercise began in Ipoh.",
+    "intro": "The sixth edition of Harimau Shakti started on 19 November 2026 in Ipoh, Malaysia, with training scheduled through 30 November.",
+    "sections": [
+      [
+        "Alternating hosts",
+        "India and Malaysia host this bilateral military training event in turn. The 2026 host was Malaysia."
+      ],
+      [
+        "Interoperability",
+        "Interoperability describes the ability of different organizations or forces to work together effectively. Joint training can strengthen familiarity and coordination."
+      ]
+    ],
+    "facts": [
+      "Countries: India and Malaysia.",
+      "Edition: 6th.",
+      "Host: Ipoh, Malaysia.",
+      "Scheduled dates: 19–30 November 2026."
+    ],
+    "question": "Which country hosted the sixth Harimau Shakti exercise?",
+    "answer": "Malaysia.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338498&lang=1&reg=3",
+    "sourceName": "Ministry of Defence · PIB",
+    "steps": [
+      "India",
+      "Malaysia",
+      "Joint training",
+      "Coordination"
+    ]
+  },
+  {
+    "id": "sea-vigil-26",
+    "title": "Sea Vigil 2026",
+    "category": "Defence & Security",
+    "date": "11 November 2026",
+    "month": "November",
+    "summary": "India conducted a nationwide coastal defence exercise.",
+    "intro": "The fifth edition of Sea Vigil was announced for 11–19 November 2026, with the Indian Navy as the coordinating agency. Some regional activities had separate schedules.",
+    "sections": [
+      [
+        "Coastal security",
+        "Coastal defence involves coordination among maritime security agencies and relevant civilian authorities. A nationwide exercise can examine how these institutions work together."
+      ],
+      [
+        "National and regional dates",
+        "The Andaman and Nicobar Command subsequently reported its regional exercise period as 5–26 November. This is distinct from the announced national exercise window."
+      ]
+    ],
+    "facts": [
+      "Edition: fifth.",
+      "National window: 11–19 November 2026.",
+      "Lead agency: Indian Navy.",
+      "Regional schedules may differ."
+    ],
+    "question": "Which service coordinated Sea Vigil 2026 nationally?",
+    "answer": "Indian Navy.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335093&lang=2&reg=48",
+    "sourceName": "Ministry of Defence · PIB",
+    "steps": [
+      "Coastal authorities",
+      "Maritime agencies",
+      "Coordination",
+      "Preparedness"
+    ]
+  },
+  {
+    "id": "ccpi-2027",
+    "title": "Climate Change Performance Index 2027",
+    "category": "Reports & Indices",
+    "date": "11 November 2026",
+    "month": "November",
+    "summary": "The climate performance index assessed countries' mitigation efforts.",
+    "intro": "Published during COP31 on 11 November 2026, the 2027 edition placed India at rank 28. The edition number is not the calendar year of its release.",
+    "sections": [
+      [
+        "What is assessed?",
+        "The index compares emissions, renewable energy, energy use and climate policy. It assesses climate mitigation performance, not the damage a country has suffered from weather events."
+      ],
+      [
+        "Why distinguish climate indices?",
+        "The Climate Risk Index instead examines observed impacts of extreme weather. A country's position in one index does not determine its position in the other."
+      ]
+    ],
+    "facts": [
+      "2027 edition released: 11 November 2026.",
+      "India rank: 28.",
+      "Publishers include Germanwatch and NewClimate Institute."
+    ],
+    "question": "What was India's rank in CCPI 2027?",
+    "answer": "28th.",
+    "source": "https://ccpi.org/country/ind/",
+    "sourceName": "Climate Change Performance Index",
+    "steps": [
+      "Greenhouse gases",
+      "Renewables",
+      "Energy use",
+      "Climate policy"
+    ]
+  },
+  {
+    "id": "climate-risk-index-2027",
+    "title": "Climate Risk Index 2027",
+    "category": "Reports & Indices",
+    "date": "17 November 2026",
+    "month": "November",
+    "summary": "Germanwatch released a new assessment of extreme-weather impacts.",
+    "intro": "The Climate Risk Index 2027 was presented on 17 November at COP31 in Antalya. India ranked tenth in the long-term assessment covering 1996–2025.",
+    "sections": [
+      [
+        "What climate risk means here",
+        "The report uses recorded human and economic impacts associated with extreme weather. It is retrospective, rather than a forecast of future weather damage."
+      ],
+      [
+        "Long-term versus annual ranking",
+        "The long-term ranking aggregates three decades of impacts. The report also contains a separate assessment for 2025 alone, so the time window must always accompany a rank."
+      ]
+    ],
+    "facts": [
+      "Publisher: Germanwatch.",
+      "India's long-term rank: 10th.",
+      "Long-term period: 1996–2025.",
+      "Release: 17 November 2026."
+    ],
+    "question": "Which period is covered by India's tenth position in the 2027 Climate Risk Index?",
+    "answer": "1996–2025.",
+    "source": "https://www.germanwatch.org/en/93639",
+    "sourceName": "Germanwatch",
+    "steps": [
+      "Extreme weather",
+      "Human impacts",
+      "Economic losses",
+      "Long-term comparison"
+    ]
+  },
+  {
+    "id": "g20-miami-2026",
+    "title": "21st G20 Leaders' Summit",
+    "category": "International Affairs",
+    "date": "14 December 2026",
+    "month": "December",
+    "summary": "The United States hosted the G20 leaders in Miami.",
+    "intro": "The 21st G20 Leaders' Summit was scheduled for 14–15 December 2026 in Miami, Florida. The Indian government confirmed participation in the opening plenary. This entry records the opening and host, not any unverified final outcomes.",
+    "sections": [
+      [
+        "The G20 forum",
+        "The G20 brings major economies and regional organizations together to discuss international economic cooperation."
+      ],
+      [
+        "Summit and chairship",
+        "The chair rotates between members. A scheduled summit, opening session and final declaration are separate milestones."
+      ]
+    ],
+    "facts": [
+      "Host: United States.",
+      "Venue: Miami, Florida.",
+      "Scheduled dates: 14–15 December 2026.",
+      "Edition: 21st."
+    ],
+    "question": "Which city hosted the 21st G20 Leaders' Summit?",
+    "answer": "Miami.",
+    "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349657&lang=2&reg=48",
+    "sourceName": "PIB · opening plenary",
+    "steps": [
+      "Host country",
+      "Leaders' dialogue",
+      "Economic cooperation",
+      "Summit outcomes"
+    ]
   }
 ];
