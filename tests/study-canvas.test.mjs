@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {cleanRecord,parseBackup,mergeRecords,fingerprint,nearestStroke,validPath} from '../js/study-canvas-model.mjs';
+import {readFileSync} from 'node:fs';
+const base={id:'id-1',path:'/exams/general/study/',title:'Study',updated:10,color:'#2168bb'};
+test('validated plain-text note and safe path',()=>{const n=cleanRecord({...base,kind:'note',text:'<script>private text</script>'});assert.equal(n.text,'<script>private text</script>');assert.equal(cleanRecord({...n,path:'//evil.example/'}),null);assert.equal(cleanRecord({...n,path:'/../'}),null);assert.equal(validPath('/'),true);});
+test('highlights require a valid exact quote and range',()=>{assert.ok(cleanRecord({...base,kind:'highlight',anchor:'p:abc:1',start:4,end:7,quote:'abc'}));assert.equal(cleanRecord({...base,kind:'highlight',anchor:'p:abc:1',start:4,end:9,quote:'abc'}),null);});
+test('ink is bounded, portable and contains no executable values',()=>{const r={...base,kind:'ink',anchor:'figure:abc:1',tool:'pen',ratio:1.5,width:4,points:[[0,.5,.4],[1,.5,.8]]};assert.deepEqual(cleanRecord(r).points,r.points);assert.equal(cleanRecord({...r,points:[[2,0,0]]}),null);assert.equal(cleanRecord({...r,points:[[0,0,NaN]]}),null);assert.equal(nearestStroke(r.points,50,51,100,100),1);});
+test('backups validate before import; merge prefers newer records',()=>{const n=cleanRecord({...base,kind:'note',text:'old'}),newer={...n,updated:20,text:'new'};assert.deepEqual(parseBackup({format:'biosins-study-canvas',version:1,records:[n]}),[n]);assert.throws(()=>parseBackup({format:'biosins-study-canvas',version:1,records:[n,{}]}));assert.deepEqual(mergeRecords([newer],[n]),[newer]);assert.deepEqual(mergeRecords([n],[newer]),[newer]);});
+test('content fingerprints and site-wide integration',()=>{assert.equal(fingerprint('same'),fingerprint('same'));assert.notEqual(fingerprint('old'),fingerprint('new'));for(const p of ['components/ui.mjs','scripts/build.mjs']){const src=readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(src,/\/js\/study-canvas\.js/);assert.match(src,/\/css\/study-canvas\.css/);}});
