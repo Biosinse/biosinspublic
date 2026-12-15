@@ -348,5 +348,209 @@ export const batch02Stories=[
       "Controlled descent",
       "Sea recovery"
     ]
-  }
+  },
+{
+  "id": "piprahwa-relics-exposition",
+  "title": "Sacred Piprahwa relics exposition",
+  "category": "Art & Culture",
+  "date": "3 January 2026",
+  "month": "January",
+  "summary": "Repatriated Buddhist antiquities were displayed alongside existing museum collections in New Delhi.",
+  "intro": "A major exhibition brought together relics associated with the Buddha and archaeological material from Piprahwa. It opened at the Rai Pithora Cultural Complex on 3 January 2026.",
+  "sections": [
+    [
+      "Archaeological context",
+      "Relics and their containers can help historians examine religious practices, patronage and the movement of cultural objects. The association of an object with a tradition should be distinguished from what its archaeological context establishes."
+    ],
+    [
+      "Repatriation and conservation",
+      "Returning objects to their country of origin can enable museums to reunite dispersed collections and interpret them in a wider historical context. Preservation and documentation remain important after their return."
+    ]
+  ],
+  "facts": [
+    "Opening: 3 January 2026.",
+    "Venue: Rai Pithora Cultural Complex, New Delhi.",
+    "Exhibition: The Light and the Lotus."
+  ],
+  "question": "At which cultural complex was the Piprahwa exhibition inaugurated?",
+  "answer": "Rai Pithora Cultural Complex, New Delhi.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2211145&lang=2&reg=48",
+  "sourceName": "Ministry of Culture",
+  "steps": [
+    "Excavation",
+    "Documentation",
+    "Repatriation",
+    "Museum interpretation"
+  ]
+},
+{
+  "id": "export-preparedness-index-2024",
+  "title": "Export Preparedness Index 2024",
+  "category": "Economy",
+  "date": "14 January 2026",
+  "month": "January",
+  "summary": "NITI Aayog assessed how well states and territories are positioned to participate in international trade.",
+  "intro": "NITI Aayog released the fourth edition of its Export Preparedness Index on 14 January 2026. The year in the title refers to the edition, not its publication date. Maharashtra led the large-state category and Uttarakhand led the other grouped category.",
+  "sections": [
+    [
+      "What preparedness measures",
+      "Export success depends on more than the quantity already sold abroad. Transport connections, access to credit, workforce capabilities and institutional support all affect the ability of firms to reach overseas buyers."
+    ],
+    [
+      "How the score is constructed",
+      "The business ecosystem contributes 40% of the index. Infrastructure, governance and export performance each account for 20%. Comparing states within defined groups helps account for their different circumstances."
+    ]
+  ],
+  "facts": [
+    "Release: 14 January 2026.",
+    "Fourth edition: 13 sub-pillars and 70 indicators.",
+    "Maharashtra led large states; Uttarakhand led the small-state, North Eastern state and UT group."
+  ],
+  "question": "Which pillar has the largest weight in the EPI 2024?",
+  "answer": "Business ecosystem (40%).",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214514&lang=1&reg=3",
+  "sourceName": "NITI Aayog",
+  "steps": [
+    "Infrastructure 20%",
+    "Business ecosystem 40%",
+    "Governance 20%",
+    "Export performance 20%"
+  ]
+},
+{
+  "id": "kavach-rail-safety-january",
+  "title": "Kavach 4.0 railway safety rollout",
+  "category": "Science & Technology",
+  "date": "30 January 2026",
+  "month": "January",
+  "summary": "Three railway sections received an additional 472.3 route kilometres of automatic train protection.",
+  "intro": "Indian Railways commissioned Kavach 4.0 across three sections on 30 January 2026. The additional coverage brought the total for this version to 1,306.3 route kilometres at that milestone.",
+  "sections": [
+    [
+      "Automatic train protection",
+      "An automatic protection system monitors train movement and relevant signalling information. When an unsafe condition is identified, it can issue a warning and intervene through the braking system when necessary."
+    ],
+    [
+      "Understanding the coverage figure",
+      "The new sections measured 344, 35 and 93.3 route kilometres. Adding them yields 472.3. A route kilometre describes corridor length rather than adding together every parallel track."
+    ]
+  ],
+  "facts": [
+    "Commissioning: 30 January 2026.",
+    "Additional coverage: 472.3 route km.",
+    "Version 4.0 coverage at that date: 1,306.3 route km."
+  ],
+  "question": "What kind of safety technology is Kavach?",
+  "answer": "Automatic Train Protection (ATP).",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221011&lang=2&reg=3",
+  "sourceName": "Ministry of Railways",
+  "steps": [
+    "Movement monitoring",
+    "Unsafe condition detected",
+    "Driver warning",
+    "Braking intervention if needed"
+  ]
+},
+{
+  "id": "pm-rahat-2026",
+  "title": "PM-RAHAT road accident treatment scheme",
+  "category": "Nation & Governance",
+  "date": "13 February 2026",
+  "month": "February",
+  "summary": "A nationwide scheme supports cashless emergency treatment for eligible road accident victims.",
+  "intro": "PM-RAHAT began nationwide on 13 February 2026. It operates under the legal framework of Section 162 of the Motor Vehicles Act, 1988, and seeks to reduce delays in care after crashes.",
+  "sections": [
+    [
+      "Why prompt treatment matters",
+      "Serious traumatic injuries can worsen quickly without medical intervention. The golden hour is a useful public-health concept emphasizing rapid access to care, rather than an exact biological deadline for every injury."
+    ],
+    [
+      "Financial protection",
+      "The scheme provides eligible victims with cashless treatment at designated facilities, within the prescribed coverage and time limits. Its purpose is to reduce barriers to urgent hospital care."
+    ]
+  ],
+  "facts": [
+    "Nationwide launch: 13 February 2026.",
+    "Coverage ceiling: ₹1.5 lakh per eligible victim.",
+    "Maximum coverage period: seven days from the accident."
+  ],
+  "question": "Which section of the Motor Vehicles Act provides the legal framework for this scheme?",
+  "answer": "Section 162.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298285&lang=2&reg=48",
+  "sourceName": "Ministry of Road Transport and Highways",
+  "steps": [
+    "Road accident",
+    "Prompt hospital access",
+    "Emergency care",
+    "Eligible cashless coverage"
+  ]
+},
+{
+  "id": "india-oman-cepa-entry-into-force",
+  "title": "India–Oman CEPA enters into force",
+  "category": "International Affairs",
+  "date": "1 June 2026",
+  "month": "June",
+  "summary": "A trade agreement signed in December 2025 became operational in June 2026.",
+  "intro": "India and Oman signed their Comprehensive Economic Partnership Agreement on 18 December 2025. It took effect on 1 June 2026, creating new opportunities for trade between the two countries.",
+  "sections": [
+    [
+      "From signature to implementation",
+      "Signing records agreement on treaty terms. Entry into force is the point at which the agreement becomes operational according to its provisions. These milestones must not be confused in examinations."
+    ],
+    [
+      "Market access",
+      "Preferential trade agreements may lower tariffs on eligible products. Firms still need to comply with applicable origin requirements and other rules to receive preferential treatment."
+    ]
+  ],
+  "facts": [
+    "Signing: 18 December 2025.",
+    "Entry into force: 1 June 2026.",
+    "CEPA: Comprehensive Economic Partnership Agreement."
+  ],
+  "question": "When did the India–Oman CEPA enter into force?",
+  "answer": "1 June 2026.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268595&lang=1&reg=3",
+  "sourceName": "Ministry of Textiles",
+  "steps": [
+    "Negotiation",
+    "Signature: Dec 2025",
+    "Entry into force: Jun 2026",
+    "Preferential trade"
+  ]
+},
+{
+  "id": "fifa-world-cup-2026",
+  "title": "FIFA Men's World Cup 2026",
+  "category": "Sports",
+  "date": "19 July 2026",
+  "month": "July",
+  "summary": "Spain won the first men's FIFA World Cup contested by 48 national teams.",
+  "intro": "The tournament concluded on 19 July 2026 with Spain defeating Argentina 1–0 after extra time. Canada, Mexico and the United States jointly hosted the expanded competition, which ran from 11 June.",
+  "sections": [
+    [
+      "An expanded tournament",
+      "The 48-team format increased the number of fixtures to 104, played across 16 host cities. This was a departure from the previous 32-team format."
+    ],
+    [
+      "The final result",
+      "Spain secured its second men's World Cup title at the New York New Jersey Stadium. Argentina finished as runner-up."
+    ]
+  ],
+  "facts": [
+    "Champions: Spain; runners-up: Argentina.",
+    "Three host countries: Canada, Mexico and United States.",
+    "48 teams, 104 matches and 16 host cities."
+  ],
+  "question": "Which country won the 2026 men's FIFA World Cup?",
+  "answer": "Spain.",
+  "source": "https://www.fifa.com/en/tournaments/mens/worldcup/2026/articles/knockout-stage-match-schedule-bracket",
+  "sourceName": "FIFA official tournament results",
+  "steps": [
+    "48 teams",
+    "104 fixtures",
+    "16 host cities",
+    "Spain: champions"
+  ]
+}
 ];
