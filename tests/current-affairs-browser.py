@@ -1,5 +1,7 @@
 """Browser smoke tests for the Current Affairs study workspace."""
+import base64
 import mimetypes
+import os
 from pathlib import Path
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright, expect
@@ -12,6 +14,9 @@ ROOT="/exams/general/study/general-awareness/current-affairs/yearly/2026/"
 
 def serve(route):
     url=urlsplit(route.request.url)
+    if url.netloc=="thumb.wikimedia.org":
+        # A deterministic local fixture exercises the loaded-image UI.
+        return route.fulfill(body=base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aaksAAAAASUVORK5CYII="),content_type="image/png")
     if url.netloc!="preview.test":
         return route.abort()
     f=(DIST/url.path.lstrip("/")).resolve()
@@ -22,7 +27,7 @@ def serve(route):
     return route.fulfill(path=f,content_type=mimetypes.guess_type(f)[0] or "application/octet-stream")
 
 with sync_playwright() as p:
-    browser=p.chromium.launch(channel="chrome",args=["--no-sandbox"])
+    browser=p.chromium.launch(executable_path=os.environ["CA_CHROMIUM"],args=["--no-sandbox"]) if os.environ.get("CA_CHROMIUM") else p.chromium.launch(channel="chrome",args=["--no-sandbox"])
     for label,width,height in [("desktop",1440,960),("mobile",390,844),("small-mobile",360,780)]:
         ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="reduce")
         ctx.route("**/*",serve)
@@ -88,6 +93,33 @@ with sync_playwright() as p:
         go("topics/economy/")
         no_overflow()
         page.screenshot(path=str(OUT/f"{label}-study-dark.png"),animations="disabled")
+        go("exams/banking/")
+        expect(page.locator('.ca-note[data-ca-note="rbi-digital-payments-index-march-2026"]')).to_be_visible()
+        page.get_by_role("link",name="Practice this track").click()
+        expect(page.locator("[data-ca-session-exam]")).to_have_value("banking")
+        no_overflow()
+        go("visuals/")
+        page.locator("[data-ca-media-kind]").select_option("photo")
+        expect(page.locator(".ca-visual-item:visible")).to_have_count(23)
+        page.locator("[data-ca-media-subject]").select_option("Sports")
+        expect(page.locator(".ca-visual-item:visible")).to_have_count(5)
+        photo=page.locator(".ca-visual-item:visible [data-ca-image-open]").first
+        photo.scroll_into_view_if_needed()
+        expect(photo.locator("img")).to_be_visible()
+        photo.locator("img").evaluate("i=>i.decode()")
+        photo.click()
+        expect(page.get_by_role("dialog")).to_be_visible()
+        page.keyboard.press("Escape")
+        expect(page.get_by_role("dialog")).to_be_hidden()
+        expect(photo).to_be_focused()
+        no_overflow()
+        go("atlas/")
+        expect(page.locator(".ca-atlas-list li")).to_have_count(14)
+        page.get_by_role("link",name="Yaoundé, Cameroon",exact=True).focus()
+        page.keyboard.press("Enter")
+        expect(page.locator("#ca-place-1:target")).to_be_visible()
+        no_overflow()
+        page.screenshot(path=str(OUT/f"{label}-atlas-dark.png"),animations="disabled")
         assert not errors,errors
         ctx.close()
     browser.close()
