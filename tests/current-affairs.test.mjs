@@ -8,3 +8,25 @@ test('study views share original story facts and practice is separate',()=>{cons
 test('January and February stories have distinct visuals and chronological navigation',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';const timeline=pages.get(root+'timeline/');assert.ok(timeline.indexOf('12 January 2026')<timeline.indexOf('26 January 2026'));assert.ok(timeline.indexOf('30 January 2026')<timeline.indexOf('1 February 2026'));for(const id of ['republic-day-2026','india-eu-trade-agreement','economic-survey-2025-26','ramsar-january-additions','pslv-c62-eos-n1'])assert.ok(pages.has(root+id+'/'));assert.match(pages.get(root+'republic-day-2026/'),/Kartavya Path/);assert.match(pages.get(root+'india-eu-trade-agreement/'),/CC BY 4.0/);assert.match(pages.get(root+'economic-survey-2025-26/'),/January 2026 Economic Survey estimates/);assert.match(pages.get(root+'pslv-c62-eos-n1/'),/unsuccessful/);assert.match(pages.get(root+'topics/economy/'),/Economic Survey/);assert.doesNotMatch(pages.get(root+'topics/economy/'),/Ramsar wetlands/);});
 
 test('expanded batch has standalone explainers, visuals and separate recall',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';for(const id of ['biopharma-shakti','semicon-2','national-science-day','t20-world-cup-2026','isro-aiims-space-medicine','academy-awards-2026','world-tb-day-2026','wto-mc14','world-health-day-2026','gaganyaan-iadt02']){const body=pages.get(root+id+'/');assert.ok(body,id);assert.match(body,/ca-concept-steps/);assert.doesNotMatch(body,/Reveal answer/);}assert.match(pages.get(root+'topics/sports/'),/T20 World Cup/);assert.match(pages.get(root+'timeline/'),/July/);});
+
+
+test('verified milestone lessons are discoverable by month, topic and separate practice',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const ids=['piprahwa-relics-exposition','export-preparedness-index-2024','kavach-rail-safety-january','pm-rahat-2026','india-oman-cepa-entry-into-force','fifa-world-cup-2026'];
+ for(const id of ids){
+   const body=pages.get(root+id+'/');
+   assert.ok(body,id);
+   assert.match(body,/ca-concept-steps/);
+   assert.doesNotMatch(body,/Reveal answer/);
+   assert.match(pages.get(root+'pointers/'),new RegExp(id));
+ }
+ assert.match(pages.get(root+'months/january/'),/14 January 2026/);
+ assert.match(pages.get(root+'months/january/'),/30 January 2026/);
+ assert.match(pages.get(root+'kavach-rail-safety-january/'),/472\.3 route km/);
+ assert.match(pages.get(root+'months/june/'),/1 June 2026/);
+ assert.match(pages.get(root+'topics/sports/'),/fifa-world-cup-2026/);
+ assert.match(pages.get(root+'practice/'),/Spain/);
+ assert.match(pages.get(root+'timeline/'),/19 July 2026/);
+});
