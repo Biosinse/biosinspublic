@@ -231,7 +231,7 @@ test('real photographs and diagrams are visible in subject notes and visual revi
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const root=currentAffairsRoot+'yearly/2026/';
  const visuals=pages.get(root+'visuals/');
- assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,46);
+ assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,47);
  assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,28);
  assert.match(visuals,/archival photograph, not the 2025 inauguration/);
  assert.match(visuals,/not the IADT-02 event/);
@@ -301,6 +301,7 @@ test('the original 3D model is discoverable and distinct from event photographs'
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const base=currentAffairsRoot+'yearly/2026/';
  assert.match(pages.get(base+'visuals/'),/data-ca-media-card="render"/);
+ assert.match(pages.get(base+'national-energy-conservation-day-2026/'),/led-incandescent-comparison[.]svg/);
  const wetland=pages.get(base+'ramsar-surha-tal-100/');
  assert.match(wetland,/wetland-cross-section[.]svg/);
  assert.match(wetland,/not a photograph or a reconstruction of Surha Tal/);
