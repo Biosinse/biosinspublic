@@ -231,8 +231,8 @@ test('real photographs and diagrams are visible in subject notes and visual revi
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const root=currentAffairsRoot+'yearly/2026/';
  const visuals=pages.get(root+'visuals/');
- assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,47);
- assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,28);
+ assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,58);
+ assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,43);
  assert.match(visuals,/archival photograph, not the 2025 inauguration/);
  assert.match(visuals,/not the IADT-02 event/);
  assert.match(visuals,/CC BY-SA 4.0/);
@@ -308,4 +308,24 @@ test('the original 3D model is discoverable and distinct from event photographs'
  const heritage=pages.get(base+'heritage-public-private-partnerships-2026/');
  assert.match(heritage,/CC BY-SA 4.0/);
  assert.match(heritage,/Who does what under the Heritage PPP policy/);
+});
+
+test('expanded photo coverage includes distinct licensed sources and preserves teaching diagrams',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const visuals=pages.get(root+'visuals/');
+ const imageSources=[...visuals.matchAll(/class="ca-photo"><a [^>]+><img src="([^"]+)"/g)].map(x=>x[1]);
+ assert.equal(imageSources.length,43);
+ assert.equal(new Set(imageSources).size,43);
+ for(const id of ["brics-summit-new-delhi","budget-2026-rail-corridors","delimitation-laws-2026","g20-miami-2026","kavach-rail-safety-january","national-voters-day-2026","nvs03-launch","pslv-c62-eos-n1","rbi-december-mpc-2026","sebi-mutual-fund-regulations-2026","shilp-guru-handicrafts-awards-2025","cosmos-mysuru-planetarium","asean-india-summit-manila","east-asia-summit-2026","rashtriya-vigyan-puraskar-2025"]){
+  const study=pages.get(root+id+'/');
+  assert.match(study,/class="ca-photo"/,id);
+  assert.match(study,/Photograph:/,id);
+  assert.match(study,/Enlarge image:/,id);
+ }
+ assert.match(pages.get(root+'pslv-c62-eos-n1/'),/not the actual flight path/);
+ assert.match(pages.get(root+'rbi-december-mpc-2026/'),/The December policy rate decision/);
+ assert.match(pages.get(root+'budget-2026-rail-corridors/'),/not one of the seven links/);
+ assert.match(pages.get(root+'delimitation-laws-2026/'),/Not a photograph of the December 2026 proceedings/);
 });

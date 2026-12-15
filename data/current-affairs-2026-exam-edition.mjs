@@ -755,6 +755,221 @@ export const examEditionStories = [
 ];
 
 export const editionPhotos = {
+  "brics-summit-new-delhi": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/18th_BRICS_Summit_family_picture.jpg/960px-18th_BRICS_Summit_family_picture.jpg",
+    "photo": {
+      "width": 960,
+      "height": 502,
+      "alt": "BRICS leaders standing outside Bharat Mandapam in New Delhi",
+      "caption": "Leaders at the 18th BRICS Summit, Bharat Mandapam, New Delhi, 12 September 2026.",
+      "credit": "Prime Minister’s Office, Government of India",
+      "file": "https://commons.wikimedia.org/wiki/File:18th_BRICS_Summit_family_picture.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/18th_BRICS_Summit_family_picture.jpg",
+      "license": "GODL-India",
+      "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+    }
+  },
+  "budget-2026-rail-corridors": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/MAHSR_corridor%2C_India.jpg",
+    "photo": {
+      "width": 896,
+      "height": 639,
+      "alt": "Elevated Mumbai–Ahmedabad high-speed rail viaduct crossing green fields",
+      "caption": "Mumbai–Ahmedabad high-speed rail corridor, June 2026. Infrastructure context; this is not one of the seven links proposed in the February Budget.",
+      "credit": "Kshitij08",
+      "file": "https://commons.wikimedia.org/wiki/File:MAHSR_corridor%2C_India.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/MAHSR_corridor%2C_India.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "delimitation-laws-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/View_of_Lok_Sabha_chamber_in_the_New_Parliament_building%2C_New_Delhi.jpg/960px-View_of_Lok_Sabha_chamber_in_the_New_Parliament_building%2C_New_Delhi.jpg",
+    "photo": {
+      "width": 960,
+      "height": 467,
+      "alt": "Rows of seats in the Lok Sabha chamber of the new Parliament building",
+      "caption": "Lok Sabha chamber, New Delhi, photographed in 2023. Not a photograph of the December 2026 proceedings.",
+      "credit": "Ministry of Parliamentary Affairs, Government of India",
+      "file": "https://commons.wikimedia.org/wiki/File:View_of_Lok_Sabha_chamber_in_the_New_Parliament_building%2C_New_Delhi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/View_of_Lok_Sabha_chamber_in_the_New_Parliament_building%2C_New_Delhi.jpg",
+      "license": "GODL-India",
+      "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+    }
+  },
+  "g20-miami-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Prime_Minister_Andy_Burnham_poses_for_a_family_photo.jpg/960px-Prime_Minister_Andy_Burnham_poses_for_a_family_photo.jpg",
+    "photo": {
+      "width": 960,
+      "height": 640,
+      "alt": "G20 leaders gathered on an outdoor stage in Doral, Florida",
+      "caption": "G20 leaders’ group photograph at the summit venue in Doral, Florida, 14 December 2026.",
+      "credit": "Simon Dawson / No 10 Downing Street",
+      "file": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_poses_for_a_family_photo.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Prime_Minister_Andy_Burnham_poses_for_a_family_photo.jpg",
+      "license": "Open Government Licence 3.0",
+      "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  },
+  "kavach-rail-safety-january": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/TCAS_Retrofitted_DMI_P7.jpg/960px-TCAS_Retrofitted_DMI_P7.jpg",
+    "photo": {
+      "width": 960,
+      "height": 959,
+      "alt": "Kavach driver display inside a retrofitted WAP-7 locomotive",
+      "caption": "Driver interface on a Kavach-equipped WAP-7 locomotive, 2024. Equipment context, not a photograph of the January 2026 rollout.",
+      "credit": "GKP07",
+      "file": "https://commons.wikimedia.org/wiki/File:TCAS_Retrofitted_DMI_P7.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/TCAS_Retrofitted_DMI_P7.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "national-voters-day-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Inked_Index_Finger_After_Voting.jpg/960px-Inked_Index_Finger_After_Voting.jpg",
+    "photo": {
+      "width": 960,
+      "height": 1280,
+      "alt": "An index finger marked with indelible ink after voting",
+      "caption": "Indelible ink after voting in Chinawal, Maharashtra, in the 2014 Assembly election. Not the 2026 National Voters’ Day event.",
+      "credit": "ABHIJEET",
+      "file": "https://commons.wikimedia.org/wiki/File:Inked_Index_Finger_After_Voting.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Inked_Index_Finger_After_Voting.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "nvs03-launch": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/NVS-03_satellite_in_clean-room.webp",
+    "photo": {
+      "width": 816,
+      "height": 1180,
+      "alt": "The NVS-03 satellite with its solar panel folded in a clean room",
+      "caption": "NVS-03 in a clean room before the mission. This photograph shows the satellite, not the GSLV-F18 launch.",
+      "credit": "Indian Space Research Organisation",
+      "file": "https://commons.wikimedia.org/wiki/File:NVS-03_satellite_in_clean-room.webp",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/NVS-03_satellite_in_clean-room.webp",
+      "license": "ISRO copyright policy",
+      "licenseUrl": "https://www.isro.gov.in/Copyright_Policy.html",
+      "source": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF18_gallery.html"
+    }
+  },
+  "pslv-c62-eos-n1": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/EOS_N1.webp/960px-EOS_N1.webp",
+    "photo": {
+      "width": 960,
+      "height": 640,
+      "alt": "EOS-N1 payload visible between the halves of the PSLV payload fairing",
+      "caption": "EOS-N1 during pre-launch preparations for PSLV-C62. This is a pre-launch photograph, not an in-orbit image.",
+      "credit": "Indian Space Research Organisation",
+      "file": "https://commons.wikimedia.org/wiki/File:EOS_N1.webp",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/EOS_N1.webp",
+      "license": "ISRO copyright policy",
+      "licenseUrl": "https://www.isro.gov.in/Copyright_Policy.html",
+      "source": "https://www.isro.gov.in/Mission_PSLV_C62_Gallery.html"
+    }
+  },
+  "rbi-december-mpc-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tower_and_building_of_Reserve_Bank_of_India%2C_Mumbai_04.jpg/960px-Tower_and_building_of_Reserve_Bank_of_India%2C_Mumbai_04.jpg",
+    "photo": {
+      "width": 960,
+      "height": 720,
+      "alt": "Reserve Bank of India tower and the adjacent building seen from the street in Mumbai",
+      "caption": "RBI tower and Mumbai office, June 2018. Institutional context, not the December 2026 MPC meeting.",
+      "credit": "Pinakpani",
+      "file": "https://commons.wikimedia.org/wiki/File:Tower_and_building_of_Reserve_Bank_of_India%2C_Mumbai_04.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Tower_and_building_of_Reserve_Bank_of_India%2C_Mumbai_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "sebi-mutual-fund-regulations-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/SEBI_Bhavan.jpg/960px-SEBI_Bhavan.jpg",
+    "photo": {
+      "width": 960,
+      "height": 720,
+      "alt": "The glass exterior of SEBI Bhavan in Mumbai",
+      "caption": "SEBI Bhavan, Mumbai, October 2006. Institutional context for the 2026 mutual fund regulations.",
+      "credit": "Jimmy vikas",
+      "file": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/SEBI_Bhavan.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "shilp-guru-handicrafts-awards-2025": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Dayanidhi_Maran_presenting_the_Shilp_Guru_Award_2007_to_Mohd._A._Khatri_from_Gujarat_for_Tie_%26_Dye_Bandhani.jpg/960px-Dayanidhi_Maran_presenting_the_Shilp_Guru_Award_2007_to_Mohd._A._Khatri_from_Gujarat_for_Tie_%26_Dye_Bandhani.jpg",
+    "photo": {
+      "width": 960,
+      "height": 651,
+      "alt": "Dayanidhi Maran presenting the Shilp Guru award to Mohd. A. Khatri",
+      "caption": "Mohd. A. Khatri receiving the Shilp Guru Award for bandhani at a 2010 ceremony. Archival photograph, not the 2025 awards presentation.",
+      "credit": "Ministry of Textiles, Government of India",
+      "file": "https://commons.wikimedia.org/wiki/File:Dayanidhi_Maran_presenting_the_Shilp_Guru_Award_2007_to_Mohd._A._Khatri_from_Gujarat_for_Tie_%26_Dye_Bandhani.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dayanidhi_Maran_presenting_the_Shilp_Guru_Award_2007_to_Mohd._A._Khatri_from_Gujarat_for_Tie_%26_Dye_Bandhani.jpg",
+      "license": "GODL-India",
+      "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+    }
+  },
+  "cosmos-mysuru-planetarium": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/The_Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_at_the_inauguration_of_the_COSMOS-Mysuru_Planetarium_in_Mysuru.jpg/960px-The_Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_at_the_inauguration_of_the_COSMOS-Mysuru_Planetarium_in_Mysuru.jpg",
+    "photo": {
+      "width": 960,
+      "height": 618,
+      "alt": "Dignitaries with a commemorative plaque at the COSMOS-Mysuru Planetarium inauguration",
+      "caption": "COSMOS-Mysuru Planetarium inauguration, Mysuru, 13 November 2026.",
+      "credit": "Prime Minister’s Office / Press Information Bureau",
+      "file": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_at_the_inauguration_of_the_COSMOS-Mysuru_Planetarium_in_Mysuru.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_at_the_inauguration_of_the_COSMOS-Mysuru_Planetarium_in_Mysuru.jpg",
+      "license": "PIB copyright policy",
+      "licenseUrl": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=6",
+      "source": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Nov/H20261113220093.JPG"
+    }
+  },
+  "asean-india-summit-manila": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/PM_Narendra_Modi_in_a_group_family_photograph_along_with_ASEAN_member_at_the_23rd_ASEAN-India_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg/960px-PM_Narendra_Modi_in_a_group_family_photograph_along_with_ASEAN_member_at_the_23rd_ASEAN-India_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg",
+    "photo": {
+      "width": 960,
+      "height": 580,
+      "alt": "Leaders standing beneath the 23rd ASEAN–India Summit sign",
+      "caption": "Leaders at the 23rd ASEAN–India Summit in Manila, 17 November 2026.",
+      "credit": "Prime Minister’s Office / Press Information Bureau",
+      "file": "https://commons.wikimedia.org/wiki/File:PM_Narendra_Modi_in_a_group_family_photograph_along_with_ASEAN_member_at_the_23rd_ASEAN-India_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/PM_Narendra_Modi_in_a_group_family_photograph_along_with_ASEAN_member_at_the_23rd_ASEAN-India_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg",
+      "license": "PIB copyright policy",
+      "licenseUrl": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=6",
+      "source": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Nov/H20261117220330.JPG"
+    }
+  },
+  "east-asia-summit-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PM_Modi_in_a_group_photograph_during_the_21st_East_Asia_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg/960px-PM_Modi_in_a_group_photograph_during_the_21st_East_Asia_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg",
+    "photo": {
+      "width": 960,
+      "height": 454,
+      "alt": "Delegates posing in front of the 21st East Asia Summit backdrop",
+      "caption": "Delegates at the 21st East Asia Summit in Manila, 17 November 2026.",
+      "credit": "Prime Minister’s Office / Press Information Bureau",
+      "file": "https://commons.wikimedia.org/wiki/File:PM_Modi_in_a_group_photograph_during_the_21st_East_Asia_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/PM_Modi_in_a_group_photograph_during_the_21st_East_Asia_Summit_at_Manila%2C_in_Philippines_on_November_17%2C_2026.jpg",
+      "license": "PIB copyright policy",
+      "licenseUrl": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=6",
+      "source": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Nov/H20261117220366.JPG"
+    }
+  },
+  "rashtriya-vigyan-puraskar-2025": {
+    "image": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2025/Dec/T20251223199859.JPG",
+    "photo": {
+      "width": 770,
+      "height": 614,
+      "alt": "President Droupadi Murmu presenting an award scroll in the ceremonial hall at Rashtrapati Bhavan",
+      "caption": "President Droupadi Murmu presents an award at the Rashtriya Vigyan Puraskar ceremony, Rashtrapati Bhavan, 23 December 2025.",
+      "credit": "Manoj Kumar / Photo Division, Press Information Bureau",
+      "file": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=211960&lang=1&reg=1",
+      "original": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2025/Dec/H20251223199859.JPG",
+      "license": "PIB copyright policy",
+      "licenseUrl": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=6"
+    }
+  },
   "heritage-public-private-partnerships-2026": {
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sanchi_Stupa%2C_Sanchi.jpg/960px-Sanchi_Stupa%2C_Sanchi.jpg",
     "photo": {
