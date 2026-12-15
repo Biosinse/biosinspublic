@@ -231,8 +231,8 @@ test('real photographs and diagrams are visible in subject notes and visual revi
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const root=currentAffairsRoot+'yearly/2026/';
  const visuals=pages.get(root+'visuals/');
- assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,45);
- assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,27);
+ assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,46);
+ assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,28);
  assert.match(visuals,/archival photograph, not the 2025 inauguration/);
  assert.match(visuals,/not the IADT-02 event/);
  assert.match(visuals,/CC BY-SA 4.0/);
@@ -294,4 +294,17 @@ test('December follow-up links fresh topics to exam tracks and distinguishes leg
  assert.match(law,/constitutional maxima/);
  assert.match(law,/egazette.gov.in/);
  assert.match(pages.get(root+'visuals/'),/When does the reservation provision apply/);
+});
+
+test('the original 3D model is discoverable and distinct from event photographs',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const base=currentAffairsRoot+'yearly/2026/';
+ assert.match(pages.get(base+'visuals/'),/data-ca-media-card="render"/);
+ const wetland=pages.get(base+'ramsar-surha-tal-100/');
+ assert.match(wetland,/wetland-cross-section[.]svg/);
+ assert.match(wetland,/not a photograph or a reconstruction of Surha Tal/);
+ const heritage=pages.get(base+'heritage-public-private-partnerships-2026/');
+ assert.match(heritage,/CC BY-SA 4.0/);
+ assert.match(heritage,/Who does what under the Heritage PPP policy/);
 });
