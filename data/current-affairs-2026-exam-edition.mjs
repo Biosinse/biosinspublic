@@ -755,6 +755,20 @@ export const examEditionStories = [
 ];
 
 export const editionPhotos = {
+  "heritage-public-private-partnerships-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sanchi_Stupa%2C_Sanchi.jpg/960px-Sanchi_Stupa%2C_Sanchi.jpg",
+    "photo": {
+      "width": 960,
+      "height": 540,
+      "alt": "Stone gateway and the dome of the Great Stupa at Sanchi",
+      "caption": "The Great Stupa at Sanchi, Madhya Pradesh, December 2017. An example of protected heritage, not a site identified for a 2026 PPP project.",
+      "credit": "achi28",
+      "file": "https://commons.wikimedia.org/wiki/File:Sanchi_Stupa,_Sanchi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sanchi_Stupa%2C_Sanchi.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
   "wto-mc14": {
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/960px-Centre_William-Rappard_1.jpg",
     "photo": {
