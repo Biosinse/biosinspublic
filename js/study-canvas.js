@@ -12,7 +12,7 @@ function init(){
  async function read(){const d=await db();return new Promise((resolve,reject)=>{const r=d.transaction(storeName,'readonly').objectStore(storeName).getAll();r.onsuccess=()=>resolve(r.result.map(cleanRecord).filter(Boolean));r.onerror=()=>reject(r.error);});}
  async function write(puts=[],deletes=[]){const d=await db();return new Promise((resolve,reject)=>{const t=d.transaction(storeName,'readwrite'),s=t.objectStore(storeName);for(const r of puts)s.put(r);for(const id of deletes)s.delete(id);t.oncomplete=resolve;t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error||Error('Save aborted'));});}
  const launcher=btn('Study Canvas',()=>toggle(!active));launcher.className='sc-launcher';launcher.setAttribute('aria-expanded','false');
- const header=document.querySelector('.header-actions');if(header)header.prepend(launcher);else main.prepend(launcher);
+ const entry=el('div','','sc-entry');entry.append(launcher);main.prepend(entry);
  const notebookLink=btn('My Notebook',()=>openNotebook());notebookLink.className='sc-notebook-link';if(path==='/saved/'){main.prepend(notebookLink);}
  const panel=el('section','', 'sc-toolbar');panel.hidden=true;panel.setAttribute('aria-label','Study Canvas tools');
  const toolbar=el('div','','sc-tools');const status=el('p','Private · stored in this browser','sc-status');status.setAttribute('role','status');
