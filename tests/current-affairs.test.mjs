@@ -152,7 +152,7 @@ test('observance reference separates recurring dates from event timeline and lin
  const root=currentAffairsRoot+'yearly/2026/';
  const calendar=pages.get(root+'calendar/');
  assert.ok(calendar);
- assert.equal((calendar.match(/class="ca-calendar-row"/g)||[]).length,48);
+ assert.equal((calendar.match(/class="ca-calendar-row"/g)||[]).length,49);
  assert.equal((calendar.match(/class="ca-calendar-month"/g)||[]).length,12);
  assert.match(calendar,/2026-01-12/);
  assert.match(calendar,/2026-08-12/);
