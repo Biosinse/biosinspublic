@@ -127,3 +127,20 @@ test('annual index reports include verified edition ranks and chronological rout
  assert.match(pages.get(root+'global-gender-gap-report-2026/'),/131st/);
  assert.match(pages.get(root+'asia-power-index-2026/'),/40\.5/);
 });
+
+
+test('sixth audit batch connects summits, defence events and climate indices without conflating periods',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ for(const id of ['brics-summit-new-delhi','asean-india-summit-manila','east-asia-summit-2026','surya-kiran-xx','harimau-shakti-vi','sea-vigil-26','ccpi-2027','climate-risk-index-2027','g20-miami-2026']){
+  assert.ok(pages.get(root+id+'/'),id);
+  assert.match(pages.get(root+id+'/'),/ca-concept-steps/);
+  assert.match(pages.get(root+'pointers/'),new RegExp(id));
+ }
+ assert.match(pages.get(root+'climate-risk-index-2027/'),/1996–2025/);
+ assert.match(pages.get(root+'ccpi-2027/'),/28/);
+ assert.match(pages.get(root+'g20-miami-2026/'),/not any unverified final outcomes/);
+ assert.match(pages.get(root+'topics/defence-security/'),/surya-kiran-xx/);
+ assert.match(pages.get(root+'months/december/'),/g20-miami-2026/);
+});
