@@ -112,3 +112,18 @@ test('fifth audit batch distinguishes indices, release vintages and UN observanc
  assert.match(pages.get(root+'topics/reports-indices/'),/corruption-perceptions-index-2025/);
  assert.match(pages.get(root+'practice/'),/Mining, manufacturing and electricity/);
 });
+
+
+test('annual index reports include verified edition ranks and chronological routes',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ for(const id of ['global-innovation-index-2026','global-gender-gap-report-2026','asia-power-index-2026']){
+  assert.ok(pages.get(root+id+'/'),id);
+  assert.match(pages.get(root+'topics/reports-indices/'),new RegExp(id));
+  assert.match(pages.get(root+id+'/'),/ca-concept-steps/);
+ }
+ assert.match(pages.get(root+'global-innovation-index-2026/'),/38th among 139/);
+ assert.match(pages.get(root+'global-gender-gap-report-2026/'),/131st/);
+ assert.match(pages.get(root+'asia-power-index-2026/'),/40\.5/);
+});
