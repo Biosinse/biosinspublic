@@ -231,8 +231,8 @@ test('real photographs and diagrams are visible in subject notes and visual revi
  addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
  const root=currentAffairsRoot+'yearly/2026/';
  const visuals=pages.get(root+'visuals/');
- assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,13);
- assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,9);
+ assert.equal((visuals.match(/class="ca-visual-item"/g)||[]).length,36);
+ assert.equal((visuals.match(/class="ca-photo"/g)||[]).length,23);
  assert.match(visuals,/archival photograph, not the 2025 inauguration/);
  assert.match(visuals,/not the IADT-02 event/);
  assert.match(visuals,/CC BY-SA 4.0/);
@@ -240,4 +240,30 @@ test('real photographs and diagrams are visible in subject notes and visual revi
  assert.match(pages.get(root+'topics/important-days/'),/Anopheles_stephensi.jpeg/);
  assert.match(pages.get(root+'gaganyaan-iadt02/'),/Indian Space Research Organisation/);
  assert.match(pages.get(root),/visuals\//);
+});
+
+
+test('exam tracks, atlas and new verified material connect to Study and Practice',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const base=currentAffairsRoot+'yearly/2026/';
+ const home=pages.get(base), manifest=JSON.parse(home.match(/data-ca-manifest>([^<]+)<[/]script>/)[1]);
+ assert.equal(manifest.length,92);
+ assert.equal(new Set(manifest.map(m=>m.id)).size,manifest.length);
+ for(const track of ['ssc','upsc','banking']){
+  assert.match(home,new RegExp('exams/'+track+'/'));
+  assert.ok(pages.get(base+'exams/'+track+'/').includes('practice/?exam='+track));
+ }
+ const bank=pages.get(base+'exams/banking/').split('<script')[0];
+ assert.match(bank,/Digital Payments Index/);
+ assert.match(bank,/December RBI monetary policy decision/);
+ assert.doesNotMatch(bank,/Dakar 2026 Youth Olympic Games/);
+ const atlas=pages.get(base+'atlas/');
+ assert.match(atlas,/Natural Earth, public domain/);
+ assert.equal((atlas.match(/id="ca-place-/g)||[]).length,14);
+ for(const id of ['cop31-antalya','wto-mc14','australian-open-2026'])assert.ok(atlas.includes(base+id+'/'));
+ const charts=pages.get(base+'rbi-digital-payments-index-march-2026/');
+ assert.match(charts,/536.85/);assert.match(charts,/index points, not percentages/);
+ assert.match(charts,/role="img"/);assert.equal((charts.match(/ca-graphic-watermark/g)||[]).length,15);
+ assert.match(pages.get(base+'padma-awards-2026/'),/Enlarge image/);
 });
