@@ -65,7 +65,18 @@ export const batch02Stories=[
       "Fabrication",
       "Packaging",
       "Testing"
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Silicon_wafer_close_view.jpg",
+    "photo": {
+      "width": 2048,
+      "height": 1536,
+      "alt": "Close-up of repeated microelectronic circuits on a silicon wafer",
+      "credit": "Le hollandais volant",
+      "file": "https://commons.wikimedia.org/wiki/File:Silicon_wafer_close_view.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Silicon wafer, 2017 · illustrative photograph, not a Semicon 2.0 event."
+    }
   },
   {
     "id": "national-science-day",
