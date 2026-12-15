@@ -144,3 +144,30 @@ test('sixth audit batch connects summits, defence events and climate indices wit
  assert.match(pages.get(root+'topics/defence-security/'),/surya-kiran-xx/);
  assert.match(pages.get(root+'months/december/'),/g20-miami-2026/);
 });
+
+
+test('observance reference separates recurring dates from event timeline and links to annual lessons',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ const calendar=pages.get(root+'calendar/');
+ assert.ok(calendar);
+ assert.equal((calendar.match(/class="ca-calendar-row"/g)||[]).length,48);
+ assert.equal((calendar.match(/class="ca-calendar-month"/g)||[]).length,12);
+ assert.match(calendar,/2026-01-12/);
+ assert.match(calendar,/2026-08-12/);
+ assert.match(calendar,/National Youth Day/);
+ assert.match(calendar,/International Youth Day/);
+ assert.match(calendar,/world-environment-day-2026/);
+ assert.match(calendar,/https:\/\/www\.who\.int\/campaigns/);
+ assert.match(pages.get(root),/calendar\/"/);
+ assert.match(pages.get(root+'world-environment-day-2026/'),/Azerbaijan/);
+ assert.match(pages.get(root+'national-voters-day-2026/'),/My India, My Vote/);
+ assert.match(pages.get(root+'national-handloom-day-2026/'),/2019–20/);
+ assert.doesNotMatch(pages.get(root+'timeline/'),/World Braille Day/);
+ for(const id of ['national-voters-day-2026','national-youth-day-2026','world-water-day-2026','world-malaria-day-2026','world-no-tobacco-day-2026','world-environment-day-2026','world-blood-donor-day-2026','world-hepatitis-day-2026','national-handloom-day-2026','international-literacy-day-2026']){
+  assert.ok(pages.get(root+id+'/'),id);
+  assert.match(pages.get(root+id+'/'),/ca-concept-steps/);
+  assert.match(pages.get(root+'topics/important-days/'),new RegExp(id));
+ }
+});
