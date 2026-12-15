@@ -5,7 +5,7 @@ import {makeGeneralStudyPages} from '../components/general-study.mjs';
 test('yearly CA routes are unique and integrated',()=>{const pages=makeGeneralStudyPages();const root=currentAffairsRoot+'yearly/2026/';const paths=pages.map(p=>p.path);for(const route of [currentAffairsRoot,currentAffairsRoot+'yearly/',root,root+'timeline/',root+'pointers/',root+'practice/',root+'union-budget-2026-27/',root+'india-ai-impact-summit/']){assert.equal(paths.filter(p=>p===route).length,1,route);assert.ok(pages.find(p=>p.path===route).styles.includes('/css/current-affairs.css'));}assert.ok(pages.find(p=>p.path===currentAffairsRoot.replace('current-affairs/','')).content.includes(currentAffairsRoot));});
 test('study views share original story facts and practice is separate',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';assert.match(pages.get(root+'pointers/'),/12.22 lakh crore/);assert.match(pages.get(root+'practice/'),/Reveal answer/);assert.doesNotMatch(pages.get(root+'union-budget-2026-27/'),/Reveal answer/);assert.match(pages.get(root+'india-ai-impact-summit/'),/GODL-India/);});
 
-test('January and February stories have distinct visuals and chronological navigation',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';const timeline=pages.get(root+'timeline/');assert.ok(timeline.indexOf('12 January 2026')<timeline.indexOf('26 January 2026'));assert.ok(timeline.indexOf('30 January 2026')<timeline.indexOf('1 February 2026'));for(const id of ['republic-day-2026','india-eu-trade-agreement','economic-survey-2025-26','ramsar-january-additions','pslv-c62-eos-n1'])assert.ok(pages.has(root+id+'/'));assert.match(pages.get(root+'republic-day-2026/'),/Kartavya Path/);assert.match(pages.get(root+'india-eu-trade-agreement/'),/CC BY 4.0/);assert.match(pages.get(root+'economic-survey-2025-26/'),/January 2026 Economic Survey estimates/);assert.match(pages.get(root+'pslv-c62-eos-n1/'),/unsuccessful/);assert.match(pages.get(root+'topics/economy/'),/Economic Survey/);assert.doesNotMatch(pages.get(root+'topics/economy/'),/Ramsar wetlands/);});
+test('January and February stories have distinct visuals and chronological navigation',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';const timeline=pages.get(root+'timeline/');assert.ok(timeline.indexOf('12 January 2026')<timeline.indexOf('26 January 2026'));assert.ok(timeline.indexOf('30 January 2026')<timeline.indexOf('1 February 2026'));for(const id of ['republic-day-2026','india-eu-trade-agreement','economic-survey-2025-26','ramsar-january-additions','pslv-c62-eos-n1'])assert.ok(pages.has(root+id+'/'));assert.match(pages.get(root+'republic-day-2026/'),/Kartavya Path/);assert.match(pages.get(root+'india-eu-trade-agreement/'),/CC BY 4.0/);assert.match(pages.get(root+'economic-survey-2025-26/'),/January 2026 Economic Survey estimates/);assert.match(pages.get(root+'pslv-c62-eos-n1/'),/unsuccessful/);assert.match(pages.get(root+'topics/economy/'),/Economic Survey/);assert.doesNotMatch(pages.get(root+'topics/economy/').replace(/<script type="application\/json" data-ca-manifest>[\s\S]*?<\/script>/g,''),/Ramsar wetlands/);});
 
 test('expanded batch has standalone explainers, visuals and separate recall',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';for(const id of ['biopharma-shakti','semicon-2','national-science-day','t20-world-cup-2026','isro-aiims-space-medicine','academy-awards-2026','world-tb-day-2026','wto-mc14','world-health-day-2026','gaganyaan-iadt02']){const body=pages.get(root+id+'/');assert.ok(body,id);assert.match(body,/ca-concept-steps/);assert.doesNotMatch(body,/Reveal answer/);}assert.match(pages.get(root+'topics/sports/'),/T20 World Cup/);assert.match(pages.get(root+'timeline/'),/July/);});
 
@@ -184,7 +184,7 @@ test('CA landing is a study index, not a chronological article feed',()=>{
  assert.match(home,/class="ca-subject-list"/);
  assert.match(home,/class="ca-month-grid"/);
  assert.doesNotMatch(home,/class="ca-story-link"/);
- assert.doesNotMatch(home,/Operation Sagar Bandhu/);
+ assert.doesNotMatch(home.replace(/<script type="application\/json" data-ca-manifest>[\s\S]*?<\/script>/g,''),/Operation Sagar Bandhu/);
  assert.match(home,/topics\/environment-ecology\//);
  assert.doesNotMatch(home,/topics\/planet-environment\//);
  assert.ok(pages.has(root+'topics/planet-environment/'));
@@ -200,4 +200,27 @@ test('CA landing is a study index, not a chronological article feed',()=>{
  assert.match(pages.get(root+'practice/'),/class="ca-question"/);
  assert.match(pages.get(root+'practice/'),/Reveal answer/);
  assert.match(pages.get(root+'timeline/'),/class="ca-story-link"/);
+});
+
+test('interactive CA tools are scoped to the library and keep static learning content',()=>{
+ const pages=makeGeneralStudyPages();
+ const root=currentAffairsRoot+'yearly/2026/';
+ const get=path=>pages.find(p=>p.path===path);
+ const home=get(root).content;
+ const raw=home.match(/<script type="application\/json" data-ca-manifest>([\s\S]*?)<\/script>/)[1];
+ const manifest=JSON.parse(raw);
+ assert.ok(manifest.length>=79);
+ assert.equal(new Set(manifest.map(t=>t.id)).size,manifest.length);
+ assert.ok(manifest.every(t=>t.url===root+t.id+'/'&&t.facts.length&&t.question&&t.answer&&t.subject));
+ assert.match(home,/id="ca-find-input"/);
+ assert.match(home,/data-ca-progress/);
+ assert.ok(get(root).scripts.includes('/js/current-affairs-study.js'));
+ assert.ok(!get(currentAffairsRoot.replace('current-affairs/','')).scripts.includes('/js/current-affairs-study.js'));
+ assert.match(get(root+'topics/economy/').content,/data-ca-action="learned"/);
+ assert.match(get(root+'topics/economy/').content,/data-ca-action="save"/);
+ assert.match(get(root+'topics/economy/').content,/ca-status-filter/);
+ assert.match(get(root+'saved/').content,/data-ca-saved/);
+ assert.match(get(root+'practice/').content,/data-ca-session-subject/);
+ assert.match(get(root+'practice/').content,/data-ca-start/);
+ assert.match(get(root+'practice/').content,/Reveal answer/);
 });
