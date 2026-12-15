@@ -8,3 +8,44 @@
 @media print{.sc-launcher,.sc-toolbar,.sc-dialog,.sc-overlay,.sc-drawing,.sc-notebook-link{display:none!important}}
 
 .sc-entry{display:flex;justify-content:flex-end;max-width:1200px;margin:8px auto;padding-inline:clamp(12px,3vw,32px);box-sizing:border-box;min-width:0}.sc-entry .sc-launcher{max-width:100%;white-space:normal}@media print{.sc-entry{display:none!important}}
+
+/* BioSins floating instrument palette — original vector stationery, quiet glass and tactile controls. */
+.sc-toolbar{--sc-glass:rgba(249,251,250,.96);--sc-outline:#52635e;--sc-metal:#dce5e1;--sc-shine:#fff;--sc-ink:#202124;--sc-divider:#dbe4df;--sc-selected:#e0eee7;--sc-hover:#edf2ef;position:fixed;width:max-content;max-width:calc(100vw - 24px);box-sizing:border-box;inset:auto 12px max(72px,calc(env(safe-area-inset-bottom) + 58px));padding:6px 8px;border:1px solid rgba(119,145,132,.3);border-radius:23px;overflow:visible;max-height:none;background:var(--sc-glass);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);box-shadow:0 16px 44px -12px #1a3a3545,0 3px 9px #152d251c,inset 0 1px 0 #ffffff90;color:#253c33}
+.sc-toolbar.sc-dock-top{inset:max(84px,calc(env(safe-area-inset-top) + 68px)) 12px auto}
+.sc-toolbar .sc-tools{flex-wrap:nowrap;gap:3px;align-items:center}
+.sc-toolbar .sc-icon-button,.sc-toolbar summary{display:grid;place-items:center;flex:0 0 auto;width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:14px;background:transparent;color:inherit;cursor:pointer;position:relative;transition:background .15s ease,transform .15s ease}
+.sc-toolbar .sc-icon-button svg,.sc-toolbar summary svg{pointer-events:none;width:25px;height:29px;overflow:visible}
+.sc-toolbar .sc-tool-pen svg,.sc-toolbar .sc-tool-marker svg,.sc-toolbar .sc-tool-erase svg{filter:drop-shadow(0 2px 1px #10251b23)}
+.sc-toolbar .sc-icon-button[aria-pressed=true]{background:var(--sc-selected);color:inherit;box-shadow:inset 0 0 0 1px #659a7e44}
+.sc-toolbar .sc-icon-button[aria-pressed=true]::after{content:'';position:absolute;bottom:3px;left:calc(50% - 6px);width:12px;height:2px;border-radius:2px;background:#368467}
+.sc-toolbar .sc-icon-button[aria-pressed=true] svg{transform:translateY(-2px)}
+.sc-toolbar .sc-icon-button:hover,.sc-toolbar summary:hover,.sc-toolbar details[open]>summary{background:var(--sc-hover);color:inherit}
+.sc-toolbar .sc-icon-button:active{transform:scale(.93)}
+.sc-toolbar .sc-tool-undo,.sc-toolbar .sc-tool-notebook{margin-left:5px}
+.sc-toolbar .sc-tool-undo::before,.sc-toolbar .sc-tool-notebook::before{content:'';position:absolute;left:-5px;top:11px;bottom:11px;width:1px;background:var(--sc-divider)}
+.sc-style,.sc-more{position:relative}
+.sc-toolbar summary{list-style:none}
+.sc-toolbar summary::-webkit-details-marker{display:none}
+.sc-toolbar summary:focus-visible{outline:2px solid #318565;outline-offset:2px}
+.sc-ink-chip{width:23px;height:23px;box-sizing:border-box;border:2px solid var(--sc-glass);border-radius:50%;box-shadow:0 0 0 1px #7c9388,0 2px 5px #17392a22}
+.sc-extra,.sc-style-panel{position:absolute;bottom:calc(100% + 15px);right:-30px;width:min(280px,calc(100vw - 24px));box-sizing:border-box;padding:13px;border:1px solid var(--sc-divider);border-radius:18px;background:var(--sc-glass);box-shadow:0 12px 32px #16342b29;display:flex;flex-wrap:wrap;gap:6px;align-items:center;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.sc-style-panel{right:auto;left:50%;transform:translateX(-50%)}
+.sc-dock-top .sc-extra,.sc-dock-top .sc-style-panel{bottom:auto;top:calc(100% + 15px)}
+.sc-menu-label{display:block;flex-basis:100%;font-size:.72rem;letter-spacing:.04em;font-weight:700;line-height:1.3;color:inherit;opacity:.8;padding:2px 3px}
+.sc-swatches,.sc-weights{display:flex;align-items:center;justify-content:space-between;gap:5px;width:100%;margin:3px 0 9px}
+.sc-toolbar .sc-swatch,.sc-toolbar .sc-weight{display:grid;place-items:center;min-width:0;min-height:37px;height:37px;flex:1;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:inherit}
+.sc-toolbar .sc-swatch[aria-pressed=true],.sc-toolbar .sc-weight[aria-pressed=true]{border-color:#66987e;background:var(--sc-selected)}
+.sc-swatch::before{content:'';width:23px;height:23px;border-radius:50%;background:var(--swatch);box-shadow:inset 0 0 0 1px #0002}
+.sc-weight span{display:block;width:25px;border-radius:12px;background:var(--sc-ink)}
+.sc-extra .sc-icon-button:has(.sc-menu-tool-label){display:flex;justify-content:flex-start;gap:9px;width:100%;padding:0 10px}
+.sc-menu-tool-label{font-size:.83rem;font-weight:500}
+.sc-toolbar .sc-position{width:100%;min-height:36px;border:0;background:var(--sc-hover);color:inherit;font-weight:600;border-radius:10px;margin-top:4px}
+.sc-extra .sc-instruction{flex-basis:100%;font-size:.75rem}
+.sc-toolbar>.sc-status:not(.sc-alert){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sc-toolbar>.sc-alert{max-width:280px;margin:4px 6px;font-size:.75rem}
+main.sc-inking{touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair}
+main.sc-inking a,main.sc-inking button{cursor:pointer}
+@media(max-width:480px){.sc-toolbar{max-width:calc(100vw - 12px);inset-inline:6px;padding:4px;border-radius:18px}.sc-toolbar .sc-tools{gap:1px}.sc-toolbar .sc-icon-button,.sc-toolbar summary{width:clamp(27px,calc((100vw - 35px)/10),40px);height:42px;min-height:42px;border-radius:10px}.sc-toolbar .sc-icon-button svg,.sc-toolbar summary svg{width:22px;height:26px}.sc-toolbar .sc-tool-undo,.sc-toolbar .sc-tool-notebook{margin-left:2px}.sc-toolbar .sc-tool-undo::before,.sc-toolbar .sc-tool-notebook::before{left:-2px}.sc-ink-chip{width:20px;height:20px}.sc-extra{right:-25px}.sc-style-panel{width:min(254px,calc(100vw - 24px))}}
+html[data-theme=dark] .sc-toolbar,html.dark .sc-toolbar,body.dark .sc-toolbar{--sc-glass:rgba(25,37,33,.97);--sc-outline:#9caea5;--sc-metal:#a4b5ad;--sc-divider:#3c5148;--sc-selected:#304b3d;--sc-hover:#293c33;color:#e8f1eb;box-shadow:0 16px 44px -12px #0008,inset 0 1px 0 #ffffff12}
+html[data-theme=dark] .sc-toolbar p,html.dark .sc-toolbar p,body.dark .sc-toolbar p{color:#b8cdc0}
+@media(prefers-reduced-motion:reduce){.sc-toolbar .sc-icon-button,.sc-toolbar summary{transition:none}}
