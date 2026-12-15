@@ -552,5 +552,175 @@ export const batch02Stories=[
     "16 host cities",
     "Spain: champions"
   ]
+},
+{
+  "id": "operation-sagar-bandhu",
+  "title": "Operation Sagar Bandhu",
+  "category": "International Affairs",
+  "date": "2 December 2025",
+  "month": "December 2025",
+  "summary": "India provided disaster-relief assistance to Sri Lanka after Cyclone Ditwah.",
+  "intro": "India began Operation Sagar Bandhu on 28 November 2025. On 2 December, the Ministry of Defence reported Indian Navy relief activities in Sri Lanka, where Cyclone Ditwah had affected communities and infrastructure.",
+  "sections": [
+    [
+      "Humanitarian assistance and disaster relief",
+      "A disaster response can combine emergency supplies, medical support, logistics and restoration of essential services. The nature and scale of assistance depend on conditions in the affected region."
+    ],
+    [
+      "Regional cooperation",
+      "International relief efforts can supplement the resources of the affected country. Cooperation with local authorities is central to identifying needs and distributing assistance."
+    ]
+  ],
+  "facts": [
+    "Operation launched: 28 November 2025.",
+    "Recipient country: Sri Lanka.",
+    "Trigger: Cyclone Ditwah."
+  ],
+  "question": "Which country received India's Operation Sagar Bandhu assistance?",
+  "answer": "Sri Lanka.",
+  "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157371&id=157371&lang=2&reg=48",
+  "sourceName": "Government of India",
+  "steps": [
+    "Cyclone impact",
+    "Emergency needs",
+    "Humanitarian assistance",
+    "Recovery support"
+  ]
+},
+{
+  "id": "subansiri-unit2-inauguration",
+  "title": "Subansiri Lower hydroelectric project: Unit 2",
+  "category": "Economy",
+  "date": "23 December 2025",
+  "month": "December 2025",
+  "summary": "The commercial operation of a 250 MW unit was inaugurated at a major hydropower project.",
+  "intro": "On 23 December 2025, the Union Power Minister inaugurated commercial operation of Unit 2 of the Subansiri Lower project. The project lies on the Subansiri River near the Assam–Arunachal Pradesh boundary.",
+  "sections": [
+    [
+      "How hydropower works",
+      "Flowing water transfers energy to a turbine, which drives an electricity generator. The amount of power depends on the flow, the hydraulic head and the efficiency of the machinery."
+    ],
+    [
+      "Unit capacity versus project capacity",
+      "Each of the eight planned generating units has a rated capacity of 250 MW, giving a combined installed capacity of 2,000 MW. The inauguration of one unit does not mean all eight units are already operational."
+    ]
+  ],
+  "facts": [
+    "Unit 2 commercial operation inaugurated: 23 December 2025.",
+    "Unit capacity: 250 MW; planned combined capacity: 2,000 MW.",
+    "Project developer: NHPC."
+  ],
+  "question": "What is the planned combined generating capacity of the Subansiri Lower project?",
+  "answer": "2,000 MW.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207797&lang=1&reg=1",
+  "sourceName": "Ministry of Power",
+  "steps": [
+    "Water flow",
+    "Turbine rotation",
+    "Generator",
+    "Electricity supply"
+  ]
+},
+{
+  "id": "rashtriya-vigyan-puraskar-2025",
+  "title": "Rashtriya Vigyan Puraskar 2025",
+  "category": "Awards & Honours",
+  "date": "23 December 2025",
+  "month": "December 2025",
+  "summary": "The national science awards recognised lifetime achievements, research and collaborative contributions.",
+  "intro": "The President presented the second edition of the Rashtriya Vigyan Puraskar on 23 December 2025. Astrophysicist Jayant Vishnu Narlikar received the Vigyan Ratna posthumously for his lifetime contributions.",
+  "sections": [
+    [
+      "Lifetime achievement and research",
+      "Science awards may recognise a sustained research career, individual breakthroughs or collaborative work. Vigyan Ratna is the lifetime-achievement category of the national science awards."
+    ],
+    [
+      "Different forms of recognition",
+      "The award framework distinguishes Vigyan Ratna, Vigyan Shri, Vigyan Yuva and Vigyan Team. Team recognition reflects the importance of coordinated scientific and technological work."
+    ]
+  ],
+  "facts": [
+    "Ceremony: 23 December 2025.",
+    "Vigyan Ratna: Jayant Vishnu Narlikar (posthumous).",
+    "Second edition: 24 awards across four categories."
+  ],
+  "question": "Which national science award category recognises lifetime achievement?",
+  "answer": "Vigyan Ratna.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207860&lang=2&reg=3",
+  "sourceName": "Rashtriya Vigyan Puraskar ceremony",
+  "steps": [
+    "Lifetime contribution",
+    "Individual achievement",
+    "Young scientists",
+    "Team research"
+  ]
+},
+{
+  "id": "santhali-constitution-release",
+  "title": "Constitution of India in Santhali",
+  "category": "Nation & Governance",
+  "date": "25 December 2025",
+  "month": "December 2025",
+  "summary": "A Santhali translation written in Ol Chiki was released at Rashtrapati Bhavan.",
+  "intro": "On 25 December 2025, President Droupadi Murmu released a Santhali version of the Constitution of India. The translation uses Ol Chiki, a script developed by Pandit Raghunath Murmu in 1925.",
+  "sections": [
+    [
+      "Language and script",
+      "A language is a system of communication, whereas a script is a system of symbols used to write a language. Ol Chiki is the script used for the published Santhali translation."
+    ],
+    [
+      "Constitutional accessibility",
+      "Translations can help readers engage with constitutional concepts in a familiar language. The release took place during the centenary year of the Ol Chiki script."
+    ]
+  ],
+  "facts": [
+    "Release: 25 December 2025, Rashtrapati Bhavan.",
+    "Language: Santhali; script: Ol Chiki.",
+    "Ol Chiki developed by Raghunath Murmu in 1925."
+  ],
+  "question": "Which script was used for the Santhali translation of the Constitution?",
+  "answer": "Ol Chiki.",
+  "source": "https://presidentofindia.nic.in/press_releases/president-india-releases-constitution-india-santhali-language",
+  "sourceName": "President of India",
+  "steps": [
+    "Constitutional text",
+    "Translation",
+    "Ol Chiki script",
+    "Wider accessibility"
+  ]
+},
+{
+  "id": "khelo-india-tribal-games-2026",
+  "title": "First Khelo India Tribal Games",
+  "category": "Sports",
+  "date": "25 March 2026",
+  "month": "March",
+  "summary": "Chhattisgarh hosted the inaugural national multi-sport event for tribal athletes.",
+  "intro": "The first Khelo India Tribal Games opened on 25 March 2026 and ran through 3 April. Events were hosted across Raipur, Jagdalpur and Surguja in Chhattisgarh.",
+  "sections": [
+    [
+      "Grassroots sport",
+      "A multi-sport event gives athletes the opportunity to compete in organised events and provides a setting for identifying emerging talent."
+    ],
+    [
+      "Why multiple host locations matter",
+      "Distributing events among venues allows organisers to use facilities suited to particular sports and can extend participation beyond a single city."
+    ]
+  ],
+  "facts": [
+    "First edition: 25 March–3 April 2026.",
+    "Host state: Chhattisgarh.",
+    "Host locations: Raipur, Jagdalpur and Surguja."
+  ],
+  "question": "Which state hosted the inaugural Khelo India Tribal Games?",
+  "answer": "Chhattisgarh.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245880&lang=1&reg=1",
+  "sourceName": "Ministry of Youth Affairs and Sports",
+  "steps": [
+    "Grassroots participation",
+    "Competitive events",
+    "Talent identification",
+    "Training pathways"
+  ]
 }
 ];
