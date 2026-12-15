@@ -722,5 +722,377 @@ export const batch02Stories=[
     "Talent identification",
     "Training pathways"
   ]
+},
+{
+  "id": "padma-awards-2026",
+  "title": "Padma Awards 2026",
+  "category": "Awards & Honours",
+  "date": "25 January 2026",
+  "month": "January",
+  "summary": "The annual civilian honours list comprised 131 awards.",
+  "intro": "The President approved 131 Padma Awards for 2026. The list was announced on 25 January, before the investiture ceremonies. Two joint-recipient cases were counted as one award each.",
+  "sections": [
+    [
+      "Three levels of recognition",
+      "Padma Vibhushan recognises exceptional and distinguished service; Padma Bhushan recognises distinguished service of a high order; Padma Shri recognises distinguished service."
+    ],
+    [
+      "Announcement and conferment",
+      "The announcement identifies the approved awards. The subsequent investiture is the formal presentation of honours. These dates should not be confused."
+    ]
+  ],
+  "facts": [
+    "5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri.",
+    "131 awards, including two duo cases.",
+    "19 women and 16 posthumous awardees in the announced list."
+  ],
+  "question": "Which Padma category accounted for the largest number of awards in 2026?",
+  "answer": "Padma Shri (113).",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218547&lang=2&reg=3",
+  "sourceName": "Ministry of Home Affairs",
+  "steps": [
+    "Padma Vibhushan: 5",
+    "Padma Bhushan: 13",
+    "Padma Shri: 113",
+    "Total: 131"
+  ]
+},
+{
+  "id": "australian-open-2026",
+  "title": "Australian Open 2026 singles champions",
+  "category": "Sports",
+  "date": "1 February 2026",
+  "month": "February",
+  "summary": "Carlos Alcaraz and Elena Rybakina won the men's and women's singles titles.",
+  "intro": "Alcaraz won the men's final on 1 February against Novak Djokovic. Elena Rybakina defeated Aryna Sabalenka in the women's final. Both earned their first Australian Open singles titles.",
+  "sections": [
+    [
+      "A career Grand Slam",
+      "Winning each of the four major tournaments at least once is called a career Grand Slam. At 22, Alcaraz became the youngest man to complete that achievement."
+    ],
+    [
+      "The four majors",
+      "The Australian Open and US Open use hard courts, the French Open uses clay, and Wimbledon uses grass. A career Grand Slam is distinct from winning all four in one calendar year."
+    ]
+  ],
+  "facts": [
+    "Men's singles: Carlos Alcaraz (Spain).",
+    "Women's singles: Elena Rybakina (Kazakhstan).",
+    "Venue: Melbourne Park, Australia."
+  ],
+  "question": "Who became the youngest man to complete a career Grand Slam at the 2026 Australian Open?",
+  "answer": "Carlos Alcaraz.",
+  "source": "https://ausopen.com/articles/news/ao-download-your-rapid-recap-ao-2026",
+  "sourceName": "Australian Open",
+  "steps": [
+    "Australian Open",
+    "Roland-Garros",
+    "Wimbledon",
+    "US Open"
+  ]
+},
+{
+  "id": "winter-olympics-2026",
+  "title": "Milano Cortina Winter Olympics",
+  "category": "Sports",
+  "date": "6 February 2026",
+  "month": "February",
+  "summary": "Italy hosted the 2026 Winter Olympic Games across multiple locations.",
+  "intro": "The Winter Olympics took place in Italy between 6 and 22 February 2026. Milan and Cortina d'Ampezzo were the principal host locations, with competitions distributed among additional mountain and urban venues.",
+  "sections": [
+    [
+      "Winter sport disciplines",
+      "Ice sports, such as figure skating and curling, use ice surfaces, while snow sports include skiing and snowboarding. Sliding disciplines use specially designed tracks."
+    ],
+    [
+      "Host history",
+      "Cortina d'Ampezzo hosted the Winter Olympics in 1956 and Turin hosted them in 2006. The 2026 edition was Italy's third Winter Olympics."
+    ]
+  ],
+  "facts": [
+    "Host country: Italy.",
+    "Dates: 6–22 February 2026.",
+    "Principal hosts: Milan and Cortina d'Ampezzo."
+  ],
+  "question": "Which country hosted the 2026 Winter Olympic Games?",
+  "answer": "Italy.",
+  "source": "https://support.olympics.com/hc/en-gb/articles/43002165477267-Where-and-when-will-the-2026-Olympic-Winter-Games-take-place",
+  "sourceName": "International Olympic Committee",
+  "steps": [
+    "Cortina 1956",
+    "Turin 2006",
+    "Milano Cortina 2026"
+  ]
+},
+{
+  "id": "ramsar-surha-tal-100",
+  "title": "India's 100th Ramsar site: Surha Tal",
+  "category": "Environment & Ecology",
+  "date": "5 June 2026",
+  "month": "June",
+  "summary": "A wetland in eastern Uttar Pradesh marked a national conservation milestone.",
+  "intro": "On 5 June 2026 the government highlighted the designation of Jai Prakash Narayan Bird Sanctuary, also known as Surha Tal, as India's 100th Ramsar site. It is located in Ballia district, Uttar Pradesh.",
+  "sections": [
+    [
+      "Wetland functions",
+      "Wetlands can store water, moderate floods and provide habitat for aquatic organisms and migratory birds."
+    ],
+    [
+      "A dated tally",
+      "The designation count is a snapshot rather than a permanent statistic. Subsequent additions must be recorded with their own dates instead of overwriting earlier milestones."
+    ]
+  ],
+  "facts": [
+    "100th Indian Ramsar site: Surha Tal.",
+    "Location: Ballia, Uttar Pradesh.",
+    "Milestone announced on 5 June 2026."
+  ],
+  "question": "Where is India's 100th Ramsar site located?",
+  "answer": "Ballia district, Uttar Pradesh.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269189&lang=1&reg=20",
+  "sourceName": "Government of India",
+  "steps": [
+    "Wetland habitat",
+    "Water regulation",
+    "Bird conservation",
+    "International designation"
+  ]
+},
+{
+  "id": "ramsar-glaw-lake-101",
+  "title": "Glaw Lake: Arunachal Pradesh's first Ramsar site",
+  "category": "Environment & Ecology",
+  "date": "3 August 2026",
+  "month": "August",
+  "summary": "Glaw Lake became India's 101st Ramsar site.",
+  "intro": "The environment ministry announced Glaw Lake's designation on 3 August 2026. The designation marked the first Ramsar site in Arunachal Pradesh and brought the national total to 101 at that time.",
+  "sections": [
+    [
+      "Why wetland recognition matters",
+      "The Ramsar Convention provides a framework for conserving wetlands and encouraging their wise use. A designated site may contain distinctive habitats or support species of conservation significance."
+    ],
+    [
+      "Regional milestone",
+      "National totals and the first designation within a state are separate facts. Glaw Lake is both a national numerical milestone and a first for Arunachal Pradesh."
+    ]
+  ],
+  "facts": [
+    "India's 101st site at the August announcement.",
+    "First Ramsar site in Arunachal Pradesh.",
+    "Announcement: 3 August 2026."
+  ],
+  "question": "Which state obtained its first Ramsar site with Glaw Lake?",
+  "answer": "Arunachal Pradesh.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294036&lang=1&reg=3",
+  "sourceName": "Ministry of Environment, Forest and Climate Change",
+  "steps": [
+    "Wetland inventory",
+    "Ecological importance",
+    "Designation",
+    "Conservation"
+  ]
+},
+{
+  "id": "ramsar-october-103",
+  "title": "India's Ramsar tally reaches 103",
+  "category": "Environment & Ecology",
+  "date": "15 October 2026",
+  "month": "October",
+  "summary": "Sukhna Wetland and Sauj Jheel were added to the national list.",
+  "intro": "The government reported that the national Ramsar count reached 103 on 15 October 2026 with two additions. Sukhna Wetland is in Chandigarh and Sauj Jheel is in Uttar Pradesh.",
+  "sections": [
+    [
+      "Two different locations",
+      "Chandigarh is a union territory, whereas Uttar Pradesh is a state. Linking each wetland to the correct location is important for geography-based revision."
+    ],
+    [
+      "International conservation context",
+      "India's earliest Ramsar designations were Chilika Lake in Odisha and Keoladeo National Park in Rajasthan in 1981. The list has expanded over time."
+    ]
+  ],
+  "facts": [
+    "Sukhna Wetland — Chandigarh.",
+    "Sauj Jheel — Uttar Pradesh.",
+    "103 sites as of 15 October 2026; not an undated current total."
+  ],
+  "question": "Which two additions brought India's Ramsar tally to 103 in October 2026?",
+  "answer": "Sukhna Wetland and Sauj Jheel.",
+  "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160558&lang=1&reg=6",
+  "sourceName": "Government of India",
+  "steps": [
+    "June: 100",
+    "August: 101",
+    "October: 103"
+  ]
+},
+{
+  "id": "nvs03-launch",
+  "title": "NVS-03 navigation satellite",
+  "category": "Space",
+  "date": "30 October 2026",
+  "month": "October",
+  "summary": "ISRO launched a navigation satellite aboard GSLV-F18.",
+  "intro": "GSLV-F18 launched NVS-03 on 30 October 2026. Following orbit manoeuvres and testing, ISRO reported that the spacecraft entered operational service on 3 December 2026.",
+  "sections": [
+    [
+      "Positioning, navigation and timing",
+      "Navigation satellites broadcast signals containing time and orbital information. A receiver uses these signals to estimate its position and time."
+    ],
+    [
+      "Launch versus operational service",
+      "A satellite may need orbit adjustments, subsystem checks and signal testing after launch. NVS-03's launch and operational dates therefore refer to different mission milestones."
+    ]
+  ],
+  "facts": [
+    "Launch vehicle: GSLV-F18.",
+    "Launch date: 30 October 2026.",
+    "Operational from 3 December 2026; ISRO reported restoration of PNT service with four satellites."
+  ],
+  "question": "When did NVS-03 become operational?",
+  "answer": "3 December 2026.",
+  "source": "https://www.isro.gov.in/ISRO_EN/Update_on_GSLV_F18_NVS_03.html",
+  "sourceName": "ISRO",
+  "steps": [
+    "Launch: 30 Oct",
+    "Orbit manoeuvres",
+    "In-orbit checks",
+    "Operational: 3 Dec"
+  ]
+},
+{
+  "id": "dakar-youth-olympics",
+  "title": "Dakar 2026 Youth Olympic Games",
+  "category": "Sports",
+  "date": "31 October 2026",
+  "month": "October",
+  "summary": "Senegal hosted the first Olympic event held on African soil.",
+  "intro": "The Youth Olympic Games in Dakar ran from 31 October to 13 November 2026. The event marked an important geographic milestone for the Olympic movement.",
+  "sections": [
+    [
+      "Youth Olympic Games",
+      "The Youth Olympics bring young athletes together for sport and educational activities. They are distinct from the senior Summer Olympic Games."
+    ],
+    [
+      "African host milestone",
+      "Dakar is the capital of Senegal, a West African country on the Atlantic coast. Hosting this event expanded the geographical reach of the Olympic movement."
+    ]
+  ],
+  "facts": [
+    "Host city: Dakar.",
+    "Host country: Senegal.",
+    "Dates: 31 October–13 November 2026."
+  ],
+  "question": "Which country hosted the first Olympic event on African soil?",
+  "answer": "Senegal.",
+  "source": "https://www.un.org/en/dakar-2026-africa%E2%80%99s-first-olympic-event-celebrates-youth-equality-inclusion",
+  "sourceName": "United Nations",
+  "steps": [
+    "Youth participation",
+    "Sport",
+    "Education",
+    "International exchange"
+  ]
+},
+{
+  "id": "cop31-antalya",
+  "title": "COP31: Antalya climate conference",
+  "category": "International Affairs",
+  "date": "9 November 2026",
+  "month": "November",
+  "summary": "Türkiye hosted the 31st UN climate conference in Antalya.",
+  "intro": "COP31 opened on 9 November 2026 in Antalya. The official calendar listed 9–20 November, while the UN climate chief delivered closing plenary remarks on 22 November. Scheduled and actual closing dates should be distinguished.",
+  "sections": [
+    [
+      "What is a COP?",
+      "The Conference of the Parties is the principal decision-making body of the UN Framework Convention on Climate Change. Parties discuss implementation, cooperation and responses to climate change."
+    ],
+    [
+      "Three major areas",
+      "Mitigation seeks to reduce greenhouse gas emissions; adaptation seeks to reduce vulnerability to climate impacts; climate finance supports implementation. Negotiation proposals should not be treated as adopted decisions."
+    ]
+  ],
+  "facts": [
+    "COP31 host: Antalya, Türkiye.",
+    "Scheduled conference: 9–20 November 2026.",
+    "Closing plenary remarks: 22 November 2026."
+  ],
+  "question": "Where was COP31 held?",
+  "answer": "Antalya, Türkiye.",
+  "source": "https://unfccc.int/cop31",
+  "sourceName": "UNFCCC",
+  "steps": [
+    "Mitigation",
+    "Adaptation",
+    "Climate finance",
+    "International negotiations"
+  ]
+},
+{
+  "id": "swachh-survekshan-2025-26",
+  "title": "Swachh Survekshan Awards 2025–26",
+  "category": "Nation & Governance",
+  "date": "11 November 2026",
+  "month": "November",
+  "summary": "The tenth urban sanitation survey recognised cities across distinct categories.",
+  "intro": "The awards were presented on 11 November 2026. The survey assessed 4,751 urban local bodies. Navi Mumbai led the Super Swachh League, whereas Visakhapatnam led the million-plus Swachh Shehar category.",
+  "sections": [
+    [
+      "Why the ranking category matters",
+      "The league and population-based awards compare different groups. A city leading one category should not automatically be described as the single national winner across every category."
+    ],
+    [
+      "What is evaluated?",
+      "Assessment considers waste collection, segregation, treatment, sanitation services and public feedback. The survey also recognised riverfront, coastal and Himalayan towns."
+    ]
+  ],
+  "facts": [
+    "Super Swachh League: Navi Mumbai, Surat, Vijayawada (top three).",
+    "Million-plus category: Visakhapatnam, Jabalpur, Lucknow (top three).",
+    "10th edition; 4,751 ULBs assessed."
+  ],
+  "question": "Which city led the million-plus Swachh Shehar category?",
+  "answer": "Visakhapatnam.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335207&lang=2&reg=48",
+  "sourceName": "Ministry of Housing and Urban Affairs",
+  "steps": [
+    "Waste segregation",
+    "Collection",
+    "Processing",
+    "Sanitation assessment"
+  ]
+},
+{
+  "id": "cosmos-mysuru-planetarium",
+  "title": "COSMOS-Mysuru LED dome planetarium",
+  "category": "Science & Technology",
+  "date": "13 November 2026",
+  "month": "November",
+  "summary": "India's first LED dome planetarium was inaugurated in Mysuru.",
+  "intro": "The COSMOS-Mysuru facility opened on 13 November 2026 in Karnataka. The government described it as India's first planetarium using an LED dome display.",
+  "sections": [
+    [
+      "How dome displays work",
+      "A conventional planetarium projects images onto a curved screen. A direct-view LED dome instead uses light-emitting display elements arranged over a curved surface, creating a wide field of view."
+    ],
+    [
+      "Learning astronomy",
+      "A planetarium can simulate the apparent motion of celestial objects and illustrate scales and relationships that are difficult to observe directly from the ground. It is not the same as an observatory, which collects observations of the sky."
+    ]
+  ],
+  "facts": [
+    "Location: Mysuru, Karnataka.",
+    "Inauguration: 13 November 2026.",
+    "National first: LED dome planetarium."
+  ],
+  "question": "Where was India's first LED dome planetarium inaugurated?",
+  "answer": "Mysuru, Karnataka.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335999&lang=1&reg=3",
+  "sourceName": "Prime Minister's Office",
+  "steps": [
+    "Digital sky model",
+    "LED display elements",
+    "Curved dome",
+    "Immersive learning"
+  ]
 }
 ];
