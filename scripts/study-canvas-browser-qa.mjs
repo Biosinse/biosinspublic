@@ -20,7 +20,16 @@ for(let i=0;i<100&&(await count())!==1;i++)await page.waitForTimeout(50);assert.
 await page.getByRole('button',{name:'Undo',exact:true}).click();for(let i=0;i<100&&(await count())!==0;i++)await page.waitForTimeout(50);assert.equal(await count(),0);
 await page.getByRole('button',{name:'Redo',exact:true}).click();for(let i=0;i<100&&(await count())!==1;i++)await page.waitForTimeout(50);assert.equal(await count(),1);
 await page.reload();await page.getByRole('button',{name:'Study Canvas',exact:true}).click();await page.waitForFunction(()=>document.querySelector('.sc-overlay line')!==null);
+assert.equal(await page.locator('.sc-ink-chip').evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(33, 104, 187)','ink preference survives reload');
+const waitCount=async n=>{for(let i=0;i<100&&(await count())!==n;i++)await page.waitForTimeout(50);assert.equal(await count(),n);};
+const stroke=async(x1,y1,x2,y2)=>{await touch('touchStart',[{x:x1,y:y1}]);await touch('touchMove',[{x:x2,y:y2}]);await touch('touchEnd',[]);};
+await page.getByRole('button',{name:'Marker',exact:true}).click();await stroke(x,y+65,x+70,y+65);await waitCount(2);await page.waitForFunction(()=>document.querySelector('.sc-overlay path[opacity="0.35"]')!==null);
+await page.locator('.sc-more > summary').click();await page.getByRole('button',{name:'Rectangle',exact:true}).click();await stroke(x+10,y+120,x+90,y+180);await waitCount(3);
+await page.getByRole('button',{name:'Eraser',exact:true}).click();await touch('touchStart',[{x:x+10,y:y+150}]);await touch('touchEnd',[]);await waitCount(2);
+await page.getByRole('button',{name:'Pen',exact:true}).click();for(let i=0;i<3;i++)await stroke(x,y+220+i*18,x+45,y+224+i*18);await waitCount(5);
 await page.getByRole('button',{name:'Read / scroll',exact:true}).click();assert.equal(await page.locator('main').evaluate(n=>getComputedStyle(n).touchAction),'auto');
+for(const width of [320,390,768,1024]){await page.setViewportSize({width,height:800});const rect=await page.locator('.sc-toolbar').boundingBox();assert.ok(rect.x>=0&&rect.x+rect.width<=width+1,'palette stays in viewport at '+width);await page.locator('.sc-style > summary').click();const popup=await page.locator('.sc-style-panel').boundingBox();assert.ok(popup.x>=0&&popup.x+popup.width<=width+1,'style popup stays in viewport at '+width);await page.locator('.sc-style > summary').click();}
+
 await page.goto(base+'/placeholder/');assert.equal(await page.locator('.sc-launcher').count(),0);assert.deepEqual(errors,[]);
 console.log('Study Canvas mobile touch, persistence, undo/redo, compact layout, placeholder gating passed');
 }finally{await browser.close();await new Promise(r=>server.close(r));}
