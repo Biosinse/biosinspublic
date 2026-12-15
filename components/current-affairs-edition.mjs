@@ -43,6 +43,8 @@ const measurements={
  'inflation-target-2026-2031':{title:'India’s inflation target and tolerance band',context:'Headline CPI inflation; effective from April 2026 to March 2031.',max:8,ticks:[0,2,4,6,8],values:[['Lower tolerance',2],['Target',4],['Upper tolerance',6]],unit:'%'}
 };
 const processes={
+ 'delimitation-laws-2026':{title:'When does the reservation provision apply?',nodes:[['Assent and commencement','12 December 2026'],['First delimitation','After commencement'],['Reservation applies','After that delimitation']]},
+ 'heritage-public-private-partnerships-2026':{title:'Who does what under the Heritage PPP policy?',nodes:[['Government','Conserves and regulates'],['Heritage Investment Cell','Supports ASI projects'],['Private partners','Develop visitor services']]},
  'panchayat-advancement-index-3-2026':{title:'From local indicators to village planning',nodes:[['Gram Panchayat','Collect local indicators'],['PAI 3.0','Identify gaps by theme'],['Development Plan','Prioritise actions']]},
  'bangkok-space-applications-declaration-2026':{title:'How Earth observation supports decisions',nodes:[['Earth observation','Repeated measurements'],['Analysis','Detect change over time'],['Applications','Disaster risk and crops']]},
  'india-myanmar-coastal-shipping-2026':{title:'Distinguish the treaty milestones',nodes:[['Cabinet approval','9 December 2026'],['Signing and ratification','Separate steps'],['Entry into force','Check treaty provisions']]},
