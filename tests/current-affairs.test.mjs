@@ -72,3 +72,22 @@ test('third audit batch includes distinct dated milestones, category rankings an
  assert.match(pages.get(root+'months/november/'),/cosmos-mysuru-planetarium/);
  assert.match(pages.get(root+'practice/'),/Elena Rybakina|Carlos Alcaraz/);
 });
+
+
+test('fourth audit batch distinguishes historical survey estimates, rebasing and budget proposals',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ for(const id of ['survey-external-trade-2025-26','survey-msme-2025-26','survey-employment-2025-26','budget-2026-rail-corridors','budget-infrastructure-risk-guarantee','gdp-base-year-2022-23','survey-fiscal-strategy-2025-26','gdp-q2-fy27']){
+  const body=pages.get(root+id+'/');
+  assert.ok(body,id);
+  assert.match(body,/ca-concept-steps/);
+  assert.doesNotMatch(body,/Reveal answer/);
+  assert.match(pages.get(root+'pointers/'),new RegExp(id));
+  assert.match(pages.get(root+'topics/economy/'),new RegExp(id));
+ }
+ assert.match(pages.get(root+'gdp-base-year-2022-23/'),/7\.6%/);
+ assert.match(pages.get(root+'gdp-q2-fy27/'),/7\.9%/);
+ assert.match(pages.get(root+'budget-2026-rail-corridors/'),/proposed/);
+ assert.match(pages.get(root+'months/november/'),/gdp-q2-fy27/);
+});
