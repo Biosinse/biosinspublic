@@ -1094,5 +1094,277 @@ export const batch02Stories=[
     "Curved dome",
     "Immersive learning"
   ]
+},
+{
+  "id": "survey-external-trade-2025-26",
+  "title": "Economic Survey: external trade and reserves",
+  "category": "Economy",
+  "date": "29 January 2026",
+  "month": "January",
+  "summary": "The survey assessed export performance and external buffers.",
+  "intro": "The January 2026 survey reported total merchandise and services exports of US$825.3 billion in FY25. It also described the position of reserves as of 16 January 2026.",
+  "sections": [
+    [
+      "Goods and services",
+      "Merchandise exports involve physical products, whereas services exports include activities such as software development and business support. The aggregate combines both."
+    ],
+    [
+      "Reserve adequacy",
+      "Import cover expresses foreign exchange reserves in terms of the approximate number of months of imports they could finance. It is a dated indicator, not a prediction of how long trade can continue."
+    ]
+  ],
+  "facts": [
+    "FY25 total exports: US$825.3 billion.",
+    "FY25 total export growth: 6.1%.",
+    "FY25 services export growth: 13.6%."
+  ],
+  "question": "What was the reported FY25 growth rate of services exports?",
+  "answer": "13.6%.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219966&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "Merchandise exports",
+    "Services exports",
+    "Foreign exchange earnings",
+    "External resilience"
+  ]
+},
+{
+  "id": "survey-msme-2025-26",
+  "title": "Economic Survey: MSMEs and employment",
+  "category": "Economy",
+  "date": "29 January 2026",
+  "month": "January",
+  "summary": "Small enterprises play a large role in industrial employment.",
+  "intro": "The Economic Survey highlighted the scale of micro, small and medium enterprises and their role in providing work beyond agriculture.",
+  "sections": [
+    [
+      "What MSMEs are",
+      "India classifies MSMEs using investment and annual turnover thresholds. The category spans manufacturing and service enterprises; it is not restricted to factories."
+    ],
+    [
+      "Why credit matters",
+      "Access to working capital allows firms to pay suppliers and employees before customers pay their invoices. Longer-term finance can support equipment upgrades."
+    ]
+  ],
+  "facts": [
+    "Over 7.47 crore enterprises reported.",
+    "Employment: over 32.82 crore people, as reported by the Survey.",
+    "The Survey identifies MSMEs as the second-largest employer after agriculture."
+  ],
+  "question": "What sector was identified as the largest employer ahead of MSMEs?",
+  "answer": "Agriculture.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219984&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "Small enterprises",
+    "Working capital",
+    "Production",
+    "Employment"
+  ]
+},
+{
+  "id": "survey-employment-2025-26",
+  "title": "Economic Survey: labour force participation",
+  "category": "Economy",
+  "date": "29 January 2026",
+  "month": "January",
+  "summary": "The survey recorded changes in labour market participation and unemployment.",
+  "intro": "Labour market measures describe distinct aspects of employment. The Economic Survey drew attention to rising female labour force participation between 2017–18 and 2023–24.",
+  "sections": [
+    [
+      "Labour force participation",
+      "The labour force includes people who are employed or unemployed but seeking or available for work under the survey definition. The participation rate uses the relevant population as its denominator."
+    ],
+    [
+      "Unemployment rate",
+      "The denominator for the unemployment rate is the labour force rather than the entire population. An increase in participation therefore does not automatically imply an increase in unemployment."
+    ]
+  ],
+  "facts": [
+    "Female labour force participation: 23.3% in 2017–18.",
+    "Female labour force participation: 41.7% in 2023–24.",
+    "Survey-reported unemployment rate: 3.2% in 2023–24, compared with 5.6% in 2017–18."
+  ],
+  "question": "What is the denominator of the unemployment rate?",
+  "answer": "The labour force.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "Population",
+    "Labour force",
+    "Employed",
+    "Unemployed"
+  ]
+},
+{
+  "id": "budget-2026-rail-corridors",
+  "title": "Union Budget: high-speed rail corridors",
+  "category": "Economy",
+  "date": "1 February 2026",
+  "month": "February",
+  "summary": "Seven proposed passenger rail corridors connect major urban centres.",
+  "intro": "The Budget outlined seven high-speed rail links, alongside freight rail and inland water transport proposals. The passenger corridors were proposals at the time of the speech, not completed lines.",
+  "sections": [
+    [
+      "Western and southern corridors",
+      "Mumbai–Pune, Pune–Hyderabad, Hyderabad–Bengaluru, Hyderabad–Chennai and Chennai–Bengaluru were identified."
+    ],
+    [
+      "Northern and eastern connections",
+      "Delhi–Varanasi and Varanasi–Siliguri complete the seven proposed links. Dedicated freight corridors serve goods movement rather than primarily passenger travel."
+    ]
+  ],
+  "facts": [
+    "Seven high-speed rail corridors proposed.",
+    "One dedicated freight corridor proposed.",
+    "Twenty new national waterways proposed."
+  ],
+  "question": "How many high-speed rail corridors were proposed in the Budget?",
+  "answer": "Seven.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221425&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "Passenger corridors",
+    "Intercity connectivity",
+    "Freight rail",
+    "Inland waterways"
+  ]
+},
+{
+  "id": "budget-infrastructure-risk-guarantee",
+  "title": "Union Budget: Infrastructure Risk Guarantee Fund",
+  "category": "Economy",
+  "date": "1 February 2026",
+  "month": "February",
+  "summary": "The proposed fund would address part of the financing risk of infrastructure construction.",
+  "intro": "Infrastructure projects often require major initial capital, but their revenue may begin only after construction. The Budget proposed a guarantee mechanism aimed at strengthening lender confidence.",
+  "sections": [
+    [
+      "Credit guarantee",
+      "A guarantee is a promise to cover specified losses under agreed conditions. It can reduce some of a lender's exposure, rather than eliminating all project risk."
+    ],
+    [
+      "Why construction is different",
+      "Delays, cost increases and uncertain revenue timing can make project loans riskier. Partial guarantees seek to share specified risks while retaining incentives for sound lending."
+    ]
+  ],
+  "facts": [
+    "Proposed in Union Budget 2026–27.",
+    "Focus: infrastructure development and construction risk.",
+    "Mechanism: partial credit guarantees to lenders."
+  ],
+  "question": "Who is the proposed partial credit guarantee intended to protect?",
+  "answer": "Lenders to infrastructure projects.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221425&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "Project developer",
+    "Lender",
+    "Partial guarantee",
+    "Construction finance"
+  ]
+},
+{
+  "id": "gdp-base-year-2022-23",
+  "title": "GDP rebasing: 2022–23 series",
+  "category": "Economy",
+  "date": "27 February 2026",
+  "month": "February",
+  "summary": "MoSPI released a revised national accounts series with a new reference year.",
+  "intro": "The new GDP series replaced the 2011–12 reference year with 2022–23. As part of the February release, real growth for FY2025–26 was estimated at 7.6%, distinct from the January Economic Survey estimate.",
+  "sections": [
+    [
+      "Real and nominal GDP",
+      "Nominal GDP uses current prices. Real GDP seeks to isolate changes in output from price changes by using a constant-price framework."
+    ],
+    [
+      "Why estimates change",
+      "Rebasing updates the reference period and can incorporate changes in economic structure, data sources and methods. A figure must be identified with its release date and series before comparing it with older estimates."
+    ]
+  ],
+  "facts": [
+    "Old GDP base year: 2011–12.",
+    "New GDP base year: 2022–23.",
+    "February release FY26 real growth estimate: 7.6%, not a final annual figure."
+  ],
+  "question": "Which base year replaced 2011–12 in the February 2026 GDP release?",
+  "answer": "2022–23.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233792&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "New economic data",
+    "Updated reference year",
+    "Revised national accounts",
+    "Dated estimates"
+  ]
+},
+{
+  "id": "survey-fiscal-strategy-2025-26",
+  "title": "Economic Survey: fiscal consolidation",
+  "category": "Economy",
+  "date": "29 January 2026",
+  "month": "January",
+  "summary": "The survey traced changes in deficit and public investment indicators.",
+  "intro": "The Economic Survey discussed the composition of expenditure and the reduction of deficits relative to GDP. It distinguished recurring expenditure from investment that supports public assets.",
+  "sections": [
+    [
+      "Revenue deficit",
+      "Revenue deficit is revenue expenditure minus revenue receipts. It indicates the gap within the government's revenue account."
+    ],
+    [
+      "Effective capital expenditure",
+      "Effective capital expenditure includes capital expenditure and grants for the creation of capital assets. It is therefore broader than direct capital expenditure alone."
+    ]
+  ],
+  "facts": [
+    "FY26 budgeted fiscal deficit: 4.4% of GDP.",
+    "FY26 revenue deficit cited in Survey: 0.8% of GDP.",
+    "Effective capital expenditure increased from 2.7% of GDP before the pandemic to 4.3% in FY26, as cited in the Survey."
+  ],
+  "question": "What is revenue deficit?",
+  "answer": "Revenue expenditure minus revenue receipts.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220005&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "Revenue receipts",
+    "Revenue expenditure",
+    "Revenue deficit",
+    "Capital asset creation"
+  ]
+},
+{
+  "id": "gdp-q2-fy27",
+  "title": "India GDP: second quarter of FY2026–27",
+  "category": "Economy",
+  "date": "30 November 2026",
+  "month": "November",
+  "summary": "MoSPI released the July–September quarterly GDP estimates.",
+  "intro": "The national accounts release estimated real GDP growth for the second quarter of FY2026–27 at 7.9% relative to the corresponding quarter a year earlier.",
+  "sections": [
+    [
+      "Fiscal quarters",
+      "For India, the financial year starts in April. Q1 covers April–June and Q2 covers July–September."
+    ],
+    [
+      "Reading a growth rate",
+      "Year-on-year growth compares the same quarter in successive years. It should not be confused with a quarter-on-quarter change or a full-year growth rate."
+    ]
+  ],
+  "facts": [
+    "Q2 real GDP growth: 7.9%.",
+    "Q2 real GDP level: ₹81.39 lakh crore.",
+    "Corresponding prior-year Q2 real GDP: ₹75.41 lakh crore."
+  ],
+  "question": "Which months make up India's second fiscal quarter?",
+  "answer": "July, August and September.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+  "sourceName": "Government of India · Press Information Bureau",
+  "steps": [
+    "July–September 2025",
+    "July–September 2026",
+    "Constant-price comparison",
+    "Year-on-year growth"
+  ]
 }
 ];
