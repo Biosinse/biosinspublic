@@ -2123,5 +2123,345 @@ export const batch02Stories=[
       "Economic cooperation",
       "Summit outcomes"
     ]
+  },
+  {
+    "id": "national-voters-day-2026",
+    "title": "National Voters' Day 2026",
+    "category": "Important Days",
+    "date": "25 January 2026",
+    "month": "January",
+    "summary": "India marked the Election Commission's foundation day.",
+    "intro": "National Voters' Day is observed on 25 January, the foundation date of the Election Commission of India. The annual observance began in 2011.",
+    "sections": [
+      [
+        "Constitutional framework",
+        "Article 324 provides for the Election Commission's superintendence, direction and control of elections within its constitutional remit."
+      ],
+      [
+        "2026 focus",
+        "The official theme was “My India, My Vote”, with the accompanying tagline Citizen at the Heart of Indian Democracy. The observance encourages eligible citizens to register and participate in elections."
+      ]
+    ],
+    "facts": [
+      "Annual date: 25 January.",
+      "First observance: 2011.",
+      "2026 theme: My India, My Vote."
+    ],
+    "question": "Which constitutional institution's foundation day is commemorated?",
+    "answer": "Election Commission of India.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218351&lang=1&reg=3",
+    "sourceName": "PIB",
+    "steps": [
+      "Eligible citizens",
+      "Registration",
+      "Electoral rolls",
+      "Participation"
+    ]
+  },
+  {
+    "id": "national-youth-day-2026",
+    "title": "National Youth Day 2026",
+    "category": "Important Days",
+    "date": "12 January 2026",
+    "month": "January",
+    "summary": "India commemorated Swami Vivekananda's birth anniversary.",
+    "intro": "The observance takes place on 12 January. India's youth programmes include MY Bharat, an autonomous body under the Ministry of Youth Affairs and Sports.",
+    "sections": [
+      [
+        "Why the date matters",
+        "Swami Vivekananda was born on 12 January 1863. The Indian observance differs from the UN's International Youth Day, held in August."
+      ],
+      [
+        "Youth programmes",
+        "MY Bharat brings volunteering, learning opportunities and civic participation into a digital platform. It was introduced in October 2023."
+      ]
+    ],
+    "facts": [
+      "National Youth Day: 12 January.",
+      "International Youth Day: 12 August.",
+      "MY Bharat introduced: 31 October 2023."
+    ],
+    "question": "Whose birth anniversary is observed as India's National Youth Day?",
+    "answer": "Swami Vivekananda.",
+    "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156899&lang=2&reg=3",
+    "sourceName": "PIB",
+    "steps": [
+      "Youth",
+      "Skills",
+      "Volunteering",
+      "Participation"
+    ]
+  },
+  {
+    "id": "world-water-day-2026",
+    "title": "World Water Day 2026",
+    "category": "Important Days",
+    "date": "22 March 2026",
+    "month": "March",
+    "summary": "The UN campaign linked access to water and gender equality.",
+    "intro": "The 2026 observance highlighted the role that access to safe water and sanitation plays in achieving equality.",
+    "sections": [
+      [
+        "Development context",
+        "Safe drinking water and sanitation are central to Sustainable Development Goal 6. Access affects health, education and time available for paid work."
+      ],
+      [
+        "2026 campaign",
+        "The theme emphasized women's participation in water-related decisions and services. The campaign slogan was “Where water flows, equality grows”."
+      ]
+    ],
+    "facts": [
+      "Annual date: 22 March.",
+      "2026 focus: water and gender equality.",
+      "Related goal: SDG 6."
+    ],
+    "question": "Which SDG addresses clean water and sanitation?",
+    "answer": "SDG 6.",
+    "source": "https://www.un.org/en/desa/world-water-day-2026",
+    "sourceName": "United Nations",
+    "steps": [
+      "Water access",
+      "Sanitation",
+      "Health",
+      "Equality"
+    ]
+  },
+  {
+    "id": "world-malaria-day-2026",
+    "title": "World Malaria Day 2026",
+    "category": "Important Days",
+    "date": "25 April 2026",
+    "month": "April",
+    "summary": "WHO emphasized continued progress towards ending malaria.",
+    "intro": "World Malaria Day is observed on 25 April. In 2026, WHO launched a campaign focused on ending malaria.",
+    "sections": [
+      [
+        "Disease and vector",
+        "Malaria is caused by Plasmodium parasites, commonly transmitted to humans by infected female Anopheles mosquitoes."
+      ],
+      [
+        "Control and elimination",
+        "Preventing mosquito bites, prompt diagnosis and effective treatment reduce disease burden. Elimination describes interruption of local transmission in a defined area, not global eradication."
+      ]
+    ],
+    "facts": [
+      "Annual date: 25 April.",
+      "2026 campaign: Driven to End Malaria: Now We Can.",
+      "Vector: female Anopheles mosquito."
+    ],
+    "question": "Which genus of mosquito transmits human malaria?",
+    "answer": "Anopheles.",
+    "source": "https://www.who.int/campaigns/world-malaria-day/2026",
+    "sourceName": "WHO",
+    "steps": [
+      "Parasite",
+      "Mosquito vector",
+      "Transmission",
+      "Prevention"
+    ]
+  },
+  {
+    "id": "world-no-tobacco-day-2026",
+    "title": "World No Tobacco Day 2026",
+    "category": "Important Days",
+    "date": "31 May 2026",
+    "month": "May",
+    "summary": "WHO highlighted the marketing and appeal of addictive nicotine products.",
+    "intro": "The 2026 campaign addressed the ways tobacco and nicotine products are made attractive, including to young people.",
+    "sections": [
+      [
+        "Nicotine and dependence",
+        "Nicotine is an addictive substance. Tobacco smoke contains additional harmful chemicals, and the health risks of different products are not identical."
+      ],
+      [
+        "Public health campaign",
+        "The WHO Framework Convention on Tobacco Control is an international treaty supporting measures to reduce tobacco consumption and exposure."
+      ]
+    ],
+    "facts": [
+      "Annual date: 31 May.",
+      "2026 theme: Unmasking the appeal – countering nicotine and tobacco addiction.",
+      "WHO leads the campaign."
+    ],
+    "question": "Which substance in tobacco contributes to dependence?",
+    "answer": "Nicotine.",
+    "source": "https://www.who.int/news/item/17-10-2025-world-no-tobacco-day-2026--unmasking-the-appeal---countering-nicotine-and-tobacco-addiction",
+    "sourceName": "WHO",
+    "steps": [
+      "Product appeal",
+      "Nicotine exposure",
+      "Dependence",
+      "Prevention"
+    ]
+  },
+  {
+    "id": "world-environment-day-2026",
+    "title": "World Environment Day 2026",
+    "category": "Important Days",
+    "date": "5 June 2026",
+    "month": "June",
+    "summary": "Azerbaijan hosted the UNEP-led global observance on climate action.",
+    "intro": "The 2026 observance focused on climate change. Azerbaijan served as host country, with Baku as the host city.",
+    "sections": [
+      [
+        "Climate action",
+        "Mitigation addresses the causes of climate change through reducing greenhouse gas emissions or increasing removals. Adaptation addresses impacts and vulnerabilities."
+      ],
+      [
+        "Host distinction",
+        "Azerbaijan hosted COP29 in 2024 and World Environment Day in 2026. These are different events with different institutional roles."
+      ]
+    ],
+    "facts": [
+      "Annual date: 5 June.",
+      "2026 host: Azerbaijan.",
+      "2026 focus: climate action."
+    ],
+    "question": "Which country hosted World Environment Day 2026?",
+    "answer": "Azerbaijan.",
+    "source": "https://www.unep.org/en/events/un-day/world-environment-day-2026",
+    "sourceName": "UNEP",
+    "steps": [
+      "Emissions",
+      "Climate change",
+      "Mitigation",
+      "Adaptation"
+    ]
+  },
+  {
+    "id": "world-blood-donor-day-2026",
+    "title": "World Blood Donor Day 2026",
+    "category": "Important Days",
+    "date": "14 June 2026",
+    "month": "June",
+    "summary": "WHO recognized voluntary blood donors.",
+    "intro": "The annual observance highlights the importance of reliable and safe blood supplies for healthcare.",
+    "sections": [
+      [
+        "Blood components",
+        "Donated blood can be separated into components, including red blood cells, platelets and plasma. The required component depends on clinical need."
+      ],
+      [
+        "2026 slogan",
+        "The campaign emphasized humanity and the life-saving value of voluntary donation. Donor screening and compatibility testing are important parts of safe transfusion services."
+      ]
+    ],
+    "facts": [
+      "Annual date: 14 June.",
+      "2026 slogan: One Drop of Humanity. Give Blood. Save Lives.",
+      "WHO campaign."
+    ],
+    "question": "Which blood component carries oxygen through haemoglobin?",
+    "answer": "Red blood cells.",
+    "source": "https://www.who.int/campaigns/world-blood-donor-day/2026/about",
+    "sourceName": "WHO",
+    "steps": [
+      "Donation",
+      "Testing",
+      "Blood components",
+      "Transfusion"
+    ]
+  },
+  {
+    "id": "world-hepatitis-day-2026",
+    "title": "World Hepatitis Day 2026",
+    "category": "Important Days",
+    "date": "28 July 2026",
+    "month": "July",
+    "summary": "WHO called for removal of barriers to hepatitis services.",
+    "intro": "Hepatitis means inflammation of the liver. Viral hepatitis is a major focus of the annual observance on 28 July.",
+    "sections": [
+      [
+        "Distinguishing hepatitis B and C",
+        "Effective vaccines are available against hepatitis B. Direct-acting antiviral treatment can cure most hepatitis C infections; hepatitis B treatment may require long-term management."
+      ],
+      [
+        "2026 focus",
+        "The campaign highlighted access to prevention, testing and care. Reducing these barriers can help prevent severe liver disease."
+      ]
+    ],
+    "facts": [
+      "Annual date: 28 July.",
+      "2026 theme: Hepatitis: Let’s break it down.",
+      "Hepatitis affects the liver."
+    ],
+    "question": "Which organ is inflamed in hepatitis?",
+    "answer": "Liver.",
+    "source": "https://www.who.int/campaigns/world-hepatitis-day/2026",
+    "sourceName": "WHO",
+    "steps": [
+      "Prevention",
+      "Testing",
+      "Treatment",
+      "Liver health"
+    ]
+  },
+  {
+    "id": "national-handloom-day-2026",
+    "title": "National Handloom Day 2026",
+    "category": "Important Days",
+    "date": "7 August 2026",
+    "month": "August",
+    "summary": "India observed its annual celebration of weaving heritage.",
+    "intro": "National Handloom Day commemorates the launch of the Swadeshi Movement in 1905. India instituted the observance in 2015.",
+    "sections": [
+      [
+        "Handloom and livelihoods",
+        "The Fourth All India Handloom Census, conducted in 2019–20, recorded 35.22 lakh weavers and allied workers. This is a census count, not a new 2026 census."
+      ],
+      [
+        "Sector profile",
+        "The government reported that women accounted for over 72% of the recorded workforce. Handloom production includes weaving and related preparation and finishing activities."
+      ]
+    ],
+    "facts": [
+      "Annual date: 7 August.",
+      "Linked event: Swadeshi Movement, 1905.",
+      "Fourth Handloom Census: 2019–20."
+    ],
+    "question": "Which movement is commemorated by National Handloom Day?",
+    "answer": "Swadeshi Movement.",
+    "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159448&lang=+2&reg=3",
+    "sourceName": "PIB",
+    "steps": [
+      "Yarn preparation",
+      "Warp and weft",
+      "Hand weaving",
+      "Textile livelihoods"
+    ]
+  },
+  {
+    "id": "international-literacy-day-2026",
+    "title": "International Literacy Day 2026",
+    "category": "Important Days",
+    "date": "8 September 2026",
+    "month": "September",
+    "summary": "UNESCO highlighted literacy's role in development.",
+    "intro": "International Literacy Day is observed on 8 September. UNESCO's 2026 focus linked literacy with people, the environment and prosperity.",
+    "sections": [
+      [
+        "Literacy and learning",
+        "Literacy supports participation in education, employment and everyday life. Digital information also requires the ability to understand and evaluate content."
+      ],
+      [
+        "Development goals",
+        "Literacy is connected with SDG 4 on inclusive and equitable quality education and lifelong learning."
+      ]
+    ],
+    "facts": [
+      "Annual date: 8 September.",
+      "2026 theme: Literacy for people, the planet and prosperity.",
+      "Lead organization: UNESCO."
+    ],
+    "question": "Which UN agency leads International Literacy Day?",
+    "answer": "UNESCO.",
+    "source": "https://www.unesco.org/en/days/literacy",
+    "sourceName": "UNESCO",
+    "steps": [
+      "Reading",
+      "Understanding",
+      "Participation",
+      "Lifelong learning"
+    ]
   }
 ];
