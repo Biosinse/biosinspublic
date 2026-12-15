@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {addCurrentAffairsPages,currentAffairsRoot} from '../components/current-affairs.mjs';
+import {makeGeneralStudyPages} from '../components/general-study.mjs';
+test('yearly CA routes are unique and integrated',()=>{const pages=makeGeneralStudyPages();const root=currentAffairsRoot+'yearly/2026/';const paths=pages.map(p=>p.path);for(const route of [currentAffairsRoot,currentAffairsRoot+'yearly/',root,root+'timeline/',root+'pointers/',root+'practice/',root+'union-budget-2026-27/',root+'india-ai-impact-summit/']){assert.equal(paths.filter(p=>p===route).length,1,route);assert.ok(pages.find(p=>p.path===route).styles.includes('/css/current-affairs.css'));}assert.ok(pages.find(p=>p.path===currentAffairsRoot.replace('current-affairs/','')).content.includes(currentAffairsRoot));});
+test('study views share original story facts and practice is separate',()=>{const pages=new Map();addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);const root=currentAffairsRoot+'yearly/2026/';assert.match(pages.get(root+'pointers/'),/12.22 lakh crore/);assert.match(pages.get(root+'practice/'),/Reveal answer/);assert.doesNotMatch(pages.get(root+'union-budget-2026-27/'),/Reveal answer/);assert.match(pages.get(root+'india-ai-impact-summit/'),/GODL-India/);});
