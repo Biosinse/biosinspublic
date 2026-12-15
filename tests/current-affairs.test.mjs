@@ -91,3 +91,24 @@ test('fourth audit batch distinguishes historical survey estimates, rebasing and
  assert.match(pages.get(root+'budget-2026-rail-corridors/'),/proposed/);
  assert.match(pages.get(root+'months/november/'),/gdp-q2-fy27/);
 });
+
+
+test('fifth audit batch distinguishes indices, release vintages and UN observances',()=>{
+ const pages=new Map();
+ addCurrentAffairsPages((path,title,desc,crumbs,body)=>pages.set(path,body),[]);
+ const root=currentAffairsRoot+'yearly/2026/';
+ for(const id of ['cpi-rebasing-2024','wpi-ppi-rebasing-2022-23','iip-rebasing-2022-23','survey-pli-2025-26','survey-banking-npa-2025-26','survey-inflation-2025-26','human-development-report-2026','corruption-perceptions-index-2025','world-wetlands-day-2026','un-international-years-2026']){
+  const body=pages.get(root+id+'/');
+  assert.ok(body,id);
+  assert.match(body,/ca-concept-steps/);
+  assert.doesNotMatch(body,/Reveal answer/);
+  assert.match(pages.get(root+'pointers/'),new RegExp(id));
+ }
+ assert.match(pages.get(root+'cpi-rebasing-2024/'),/2024=100/);
+ assert.match(pages.get(root+'iip-rebasing-2022-23/'),/superseded/);
+ assert.match(pages.get(root+'human-development-report-2026/'),/India rank 127; HDI 0\.700/);
+ assert.match(pages.get(root+'un-international-years-2026/'),/International Year of Volunteers for Sustainable Development/);
+ assert.match(pages.get(root+'months/december/'),/human-development-report-2026/);
+ assert.match(pages.get(root+'topics/reports-indices/'),/corruption-perceptions-index-2025/);
+ assert.match(pages.get(root+'practice/'),/Mining, manufacturing and electricity/);
+});
