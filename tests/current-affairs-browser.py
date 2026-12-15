@@ -115,8 +115,8 @@ with sync_playwright() as p:
         no_overflow()
         go("visuals/")
         page.locator("[data-ca-media-kind]").select_option("render")
-        expect(page.locator(".ca-visual-item:visible")).to_have_count(1)
-        render=page.locator(".ca-visual-item:visible .ca-render img")
+        expect(page.locator(".ca-visual-item:visible")).to_have_count(2)
+        render=page.locator(".ca-visual-item:visible .ca-render img").first
         render.scroll_into_view_if_needed()
         assert render.evaluate("async i=>{await i.decode();return i.naturalWidth===1200}")
         no_overflow()
