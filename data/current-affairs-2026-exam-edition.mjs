@@ -1,4 +1,4 @@
-// Original explainers. Photo credits refer to each exact Commons file.
+// Original explainers with evidence links and exact photo licensing.
 export const examEditionStories = [
   {
     "id": "rbi-december-mpc-2026",
@@ -364,6 +364,230 @@ export const examEditionStories = [
       "ssc",
       "upsc"
     ]
+  },
+  {
+    "id": "asian-games-aichi-nagoya-2026",
+    "title": "Aichi–Nagoya Asian Games 2026",
+    "category": "Sports",
+    "date": "4 October 2026",
+    "month": "October",
+    "summary": "India finished fourth at the Asian Games in Japan with 85 medals.",
+    "intro": "The 20th Asian Games took place in Aichi–Nagoya, Japan, from 19 September to 4 October. India won medals across several disciplines and finished fourth in the medal table.",
+    "sections": [
+      [
+        "Do not mix the two medal tables",
+        "The Asian Games and Asian Para Games are separate competitions. India’s total of 85 is for the Asian Games. The Asian Para Games had a separate Indian tally of 114 medals."
+      ]
+    ],
+    "facts": [
+      "20th Asian Games: Aichi–Nagoya, Japan.",
+      "India: fourth place with 85 medals.",
+      "Breakdown: 21 gold, 27 silver and 37 bronze."
+    ],
+    "question": "How many medals did India win at the Aichi–Nagoya Asian Games?",
+    "answer": "85 medals.",
+    "source": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151080&lang=1&reg=48",
+    "sourceName": "Press Information Bureau · Asian Games fact sheet",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "shilp-guru-handicrafts-awards-2025",
+    "title": "Shilp Guru and National Handicrafts Awards 2025",
+    "category": "Awards & Honours",
+    "date": "11 December 2026",
+    "month": "December",
+    "summary": "The President conferred the 2025 handicrafts awards in December 2026.",
+    "intro": "At the ceremony in New Delhi, President Droupadi Murmu honoured 27 awardees from 18 states and union territories. The awards recognise contributions to Indian handicraft traditions.",
+    "sections": [
+      [
+        "Award year versus ceremony date",
+        "The award cycle is named for 2025, while the conferment happened in December 2026. A current-affairs question may use either date, depending on what it asks."
+      ]
+    ],
+    "facts": [
+      "Six Shilp Guru awardees and 21 National Awardees.",
+      "27 awardees from 18 states and union territories.",
+      "Conferred by President Droupadi Murmu on 11 December 2026."
+    ],
+    "question": "How many Shilp Guru awardees were honoured?",
+    "answer": "Six.",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348461&lang=2&reg=48",
+    "sourceName": "Press Information Bureau · Conferment announcement",
+    "exams": [
+      "ssc"
+    ]
+  },
+  {
+    "id": "unesco-henna-india-2026",
+    "title": "India joins UNESCO’s henna inscription",
+    "category": "Art & Culture",
+    "date": "3 December 2026",
+    "month": "December",
+    "summary": "UNESCO extended the multinational henna inscription to include India.",
+    "intro": "At its 21st intangible heritage committee session in Xiamen, China, UNESCO extended the existing multinational inscription for henna rituals and social practices to India. The wider inscription dates to 2024.",
+    "sections": [
+      [
+        "A living practice, not a World Heritage Site",
+        "The inscription recognises practices and knowledge passed on within communities. It is part of the Representative List of Intangible Cultural Heritage, not a listing of a monument or natural site."
+      ]
+    ],
+    "facts": [
+      "Henna became India’s 17th element on the Representative List.",
+      "The original multinational inscription dates to 2024.",
+      "India’s inclusion was agreed at Xiamen in December 2026."
+    ],
+    "question": "Which living practice joined India’s UNESCO intangible heritage list in December 2026?",
+    "answer": "Henna rituals, aesthetic and social practices.",
+    "source": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity",
+    "sourceName": "UNESCO · India’s henna inscription",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "india-bbnj-ratification-2026",
+    "title": "India ratifies the High Seas Treaty",
+    "category": "Environment & Ecology",
+    "date": "4 December 2026",
+    "month": "December",
+    "summary": "India deposited its ratification of the agreement on biodiversity beyond national jurisdiction.",
+    "intro": "The High Seas Treaty, formally the BBNJ Agreement, provides a framework for conserving and sustainably using marine biodiversity in areas beyond national jurisdiction. It is an agreement under the United Nations Convention on the Law of the Sea.",
+    "sections": [
+      [
+        "Three dates to keep apart",
+        "The agreement entered into force globally on 17 January 2026. India deposited ratification on 4 December 2026. The UN depositary lists 3 January 2027 as the date of entry into force for India."
+      ]
+    ],
+    "facts": [
+      "Formal abbreviation: BBNJ.",
+      "India’s deposit of ratification: 4 December 2026.",
+      "Entry into force for India: 3 January 2027."
+    ],
+    "question": "Under which convention was the BBNJ Agreement adopted?",
+    "answer": "The United Nations Convention on the Law of the Sea (UNCLOS).",
+    "source": "https://treaties.un.org/doc/Publication/CN/2026/CN.550.2026-Eng.pdf",
+    "sourceName": "United Nations depositary notification",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "panchayat-advancement-index-3-2026",
+    "title": "Panchayat Advancement Index 3.0",
+    "category": "Nation & Governance",
+    "date": "4 December 2026",
+    "month": "December",
+    "summary": "The Ministry of Panchayati Raj launched a multilingual portal for the new reporting cycle.",
+    "intro": "The Panchayat Advancement Index measures Gram Panchayat progress on nine locally adapted Sustainable Development Goal themes. The 3.0 portal supports the FY 2025–26 assessment and helps identify gaps for village development planning.",
+    "sections": [
+      [
+        "Measurement is not funding",
+        "The index helps panchayats diagnose where performance is weak. The launch did not create a new grant or change how local bodies are constituted."
+      ]
+    ],
+    "facts": [
+      "Ministry: Panchayati Raj.",
+      "Unit of assessment: Gram Panchayat.",
+      "PAI 3.0 covers nine localised SDG themes."
+    ],
+    "question": "Which level of local government does PAI 3.0 assess?",
+    "answer": "Gram Panchayats.",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345856&lang=1&reg=1",
+    "sourceName": "Press Information Bureau · Ministry of Panchayati Raj",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "bangkok-space-applications-declaration-2026",
+    "title": "Bangkok Declaration on space applications",
+    "category": "Space",
+    "date": "29 October 2026",
+    "month": "October",
+    "summary": "Asia-Pacific ministers adopted a declaration on using space applications for sustainable development.",
+    "intro": "The fifth UN ESCAP ministerial conference on space applications met in Bangkok on 28–29 October. It addressed how data obtained from space can support civilian policy needs such as monitoring agriculture and understanding disaster risk.",
+    "sections": [
+      [
+        "Application versus launch",
+        "Earth observation supplies repeated information about changes on the ground. A declaration guides cooperation on using the information; it is not a mission launch or a satellite designation."
+      ]
+    ],
+    "facts": [
+      "Conference venue: Bangkok, Thailand.",
+      "Convening body: UN ESCAP.",
+      "Focus: space applications for sustainable development."
+    ],
+    "question": "Where was the declaration adopted?",
+    "answer": "Bangkok, Thailand.",
+    "source": "https://www.unescap.org/sites/default/d8files/event-documents/2600314E.pdf",
+    "sourceName": "UN ESCAP · Bangkok Declaration",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
+  },
+  {
+    "id": "adb-india-state-projects-december-2026",
+    "title": "ADB loans for Karnataka and Tripura",
+    "category": "Economy",
+    "date": "15 December 2026",
+    "month": "December",
+    "summary": "India signed two Asian Development Bank loans totaling US$516.83 million.",
+    "intro": "The packages cover different sectors. Karnataka’s loan supports rural road connectivity; Tripura’s supports renewable energy and electricity access. These figures are the value of financing agreements, not a measure of works already delivered.",
+    "sections": [
+      [
+        "Separate the amount from the outcome",
+        "Karnataka’s project is intended to improve access through rural roads across its 31 districts. The loan signature makes the financing agreement a dated event; it does not establish that the roads or energy works are complete."
+      ]
+    ],
+    "facts": [
+      "Karnataka rural roads: US$341.33 million.",
+      "Tripura renewable energy and access: US$175.50 million.",
+      "Combined amount: US$516.83 million."
+    ],
+    "question": "Which sector does the Karnataka loan support?",
+    "answer": "Rural road connectivity.",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349931&lang=1&reg=3",
+    "sourceName": "Press Information Bureau · Loan-signing announcement",
+    "exams": [
+      "ssc",
+      "upsc",
+      "banking"
+    ]
+  },
+  {
+    "id": "india-myanmar-coastal-shipping-2026",
+    "title": "India–Myanmar coastal shipping agreement approval",
+    "category": "International Affairs",
+    "date": "9 December 2026",
+    "month": "December",
+    "summary": "The Cabinet approved signing and ratification of a coastal shipping agreement with Myanmar.",
+    "intro": "The proposed agreement aims to make cargo movement between the two countries easier by streamlining procedures and creating opportunities for shipping companies from both sides.",
+    "sections": [
+      [
+        "Approval is not entry into force",
+        "A Cabinet decision can authorise signing and ratification. The announcement by itself does not show that the agreement has entered into force or that a particular shipping service has started."
+      ]
+    ],
+    "facts": [
+      "Partner country: Myanmar.",
+      "Sector: coastal shipping and cargo movement.",
+      "Cabinet approval: 9 December 2026."
+    ],
+    "question": "Which neighbouring country is the partner in the coastal shipping agreement?",
+    "answer": "Myanmar.",
+    "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?Lang=1&PRID=2347690&Reg=3",
+    "sourceName": "Press Information Bureau · Cabinet decision",
+    "exams": [
+      "ssc",
+      "upsc"
+    ]
   }
 ];
 
@@ -562,6 +786,62 @@ export const editionPhotos = {
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "caption": "Keoladeo National Park in Rajasthan, August 2015. A wetland habitat, not the 2026 observance."
+    }
+  },
+  "asian-games-aichi-nagoya-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mizuho_Stadium_before_2026_Asian_Games_opening_ceremony_260919_1.jpg/960px-Mizuho_Stadium_before_2026_Asian_Games_opening_ceremony_260919_1.jpg",
+    "photo": {
+      "width": 960,
+      "height": 540,
+      "alt": "Mizuho Stadium and its stands before the Asian Games opening ceremony",
+      "caption": "Mizuho Stadium, Nagoya, before the opening ceremony on 19 September 2026.",
+      "credit": "Aspere",
+      "file": "https://commons.wikimedia.org/wiki/File:Mizuho_Stadium_before_2026_Asian_Games_opening_ceremony_260919_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mizuho_Stadium_before_2026_Asian_Games_opening_ceremony_260919_1.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "unesco-henna-india-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Application_of_mehendi_%28henna%29_design_on_hand_in_India.jpg/960px-Application_of_mehendi_%28henna%29_design_on_hand_in_India.jpg",
+    "photo": {
+      "width": 960,
+      "height": 960,
+      "alt": "Henna paste being applied to a hand in a patterned design",
+      "caption": "Traditional mehendi application in India, April 2025. Cultural context, not the UNESCO decision.",
+      "credit": "The open draft",
+      "file": "https://commons.wikimedia.org/wiki/File:Application_of_mehendi_%28henna%29_design_on_hand_in_India.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Application_of_mehendi_%28henna%29_design_on_hand_in_India.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "india-bbnj-ratification-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Coral_Reef%2C_Indian_Ocean.jpg/960px-Coral_Reef%2C_Indian_Ocean.jpg",
+    "photo": {
+      "width": 960,
+      "height": 960,
+      "alt": "Underwater view of an Indian Ocean coral reef in the Maldives",
+      "caption": "A coastal coral reef in the Maldives, 2007. Biodiversity context only: the site is not shown as an area beyond national jurisdiction.",
+      "credit": "Dr. Ondřej Havelka (cestovatel)",
+      "file": "https://commons.wikimedia.org/wiki/File:Coral_Reef%2C_Indian_Ocean.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Coral_Reef%2C_Indian_Ocean.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "adb-india-state-projects-december-2026": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Rural_women_and_cattle_on_a_village_road_in_Raichur.jpg/960px-Rural_women_and_cattle_on_a_village_road_in_Raichur.jpg",
+    "photo": {
+      "width": 960,
+      "height": 640,
+      "alt": "Two women and cattle on a rural dirt road in Raichur district",
+      "caption": "A rural road in Raichur district, Karnataka, June 2025. Illustrative; not identified as an ADB project site.",
+      "credit": "Vraj Acharya, WELL Labs",
+      "file": "https://commons.wikimedia.org/wiki/File:Rural_women_and_cattle_on_a_village_road_in_Raichur.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Rural_women_and_cattle_on_a_village_road_in_Raichur.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   }
 };
