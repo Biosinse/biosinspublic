@@ -1,3 +1,4 @@
+import {addCurrentAffairsPages,currentAffairsRoot} from './current-affairs.mjs';
 import {generalVocabularyRoot,generalVocabularyRecords,vocabularySections,vocabularyEntryCount} from '../data/general-vocabulary.mjs';
 import {generalStudyIntake} from '../data/general-study-intake.mjs';
 import {studyIndex} from './study-index.mjs';
@@ -13,7 +14,7 @@ export const generalStudySubjects=[
   ['Economy','National income; inflation; fiscal policy; monetary policy; development'],
   ['Static GK','Arts and culture; awards; sports; institutions; books; national and international organisations','/exams/static-gk/'],
   ['State & UT GK','All 36 states and union territories: geography, history, culture, administration and economy','/subjects/state-gk/'],
-  ['Current Affairs','National; international; science; economy; appointments; sports']]],
+  ['Current Affairs','National; international; science; economy; appointments; sports',currentAffairsRoot]]],
  ['reasoning','Reasoning','Verbal, non-verbal, logical and analytical reasoning.','branch',[
   ['Verbal reasoning','Analogy; classification; series; coding and decoding; blood relations; directions; ranking'],
   ['Logical reasoning','Syllogisms; statements and conclusions; assumptions; argument evaluation; Venn diagrams'],
@@ -90,7 +91,7 @@ function renderGeneralVocabulary(groups){
 }
 export function makeGeneralStudyPages(){
  const pages=[],base=[['General Competitive Exams','/exams/general/'],['General Studies',generalStudyRoot]];
- const add=(path,title,desc,crumbs,body)=>pages.push({path,title,description:desc,pillar:'exams',bodyClass:(path===generalStudyRoot||path===generalStudyRoot+'languages/')?'general-exams-page recruitment-hub-page general-study-hub-page':'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css',...((path===generalStudyRoot||path===generalStudyRoot+'languages/')?['/css/general-study-list.css']:[])],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General Studies',title:e(title),description:e(desc),crumbs})+body+'</div>',indexable:false});
+ const add=(path,title,desc,crumbs,body)=>pages.push({path,title,description:desc,pillar:'exams',bodyClass:(path===generalStudyRoot||path===generalStudyRoot+'languages/')?'general-exams-page recruitment-hub-page general-study-hub-page':'general-exams-page',styles:['/css/exam-directory.css','/css/general-exams.css','/css/learning-hubs.css',...(path.startsWith(currentAffairsRoot)?['/css/current-affairs.css']:[]),...((path===generalStudyRoot||path===generalStudyRoot+'languages/')?['/css/general-study-list.css']:[])],content:'<div class="container exam-directory ge-portal">'+pageIntro({eyebrow:'BioSins / General Studies',title:e(title),description:e(desc),crumbs})+body+'</div>',indexable:false});
  const intakeLabels={'pointers':'Pointers','formulae':'Formulae','word-bank':'Vocabulary Bank'};
  const intakeRoot=generalStudyRoot+'collections/';
  const intakeLinks=Object.entries(generalStudyIntake).map(([key,groups])=>{const count=key==='word-bank'?vocabularyEntryCount+groups['General Hindi'].length:Object.values(groups).flat().length;return '<a class="study-index-link" href="'+intakeRoot+key+'/"><h3>'+e(intakeLabels[key])+'</h3><p>'+count+' entries</p></a>';});
@@ -106,5 +107,6 @@ export function makeGeneralStudyPages(){
   add(root,title,desc,[...base,[title]],links+request);
   for(const [name,topics,href] of sections){if(href)continue;add(root+slug(name)+'/',name,'Study roadmap',[...crumbs,[name]],'<h2>Topics</h2><ol>'+topics.split(';').map(t=>'<li>'+e(t.trim())+'</li>').join('')+'</ol>'+preparationBanner(root,'All '+title+' topics'));}
  }
+ addCurrentAffairsPages(add,base);
  return pages;
 }
