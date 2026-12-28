@@ -1,0 +1,4243 @@
+[
+  {
+    "category": "BRIC",
+    "key": "NII",
+    "name": "National Institute of Immunology",
+    "location": "New Delhi",
+    "focus": "Immunology, Cell biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nii.res.in/announcements"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://nii.res.in/en/doctoral-programme"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "NCCS",
+    "name": "National Centre for Cell Science",
+    "location": "Pune, Maharashtra",
+    "focus": "Cell biology, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nccs.res.in/Career/6"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://nccs.res.in/Academics/Academics-Phd"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "ILS",
+    "name": "Institute of Life Sciences",
+    "location": "Bhubaneswar, Odisha",
+    "focus": "Biotechnology, Molecular biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ils.res.in/advertisements/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.ils.res.in/ph-d-programme/"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "RGCB",
+    "name": "Rajiv Gandhi Centre for Biotechnology",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Biotechnology, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.rgcb.res.in/positions/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD January 2027 notice",
+        "url": "https://www.rgcb.res.in/phdadmission-2027-I/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.rgcb.res.in/admission/"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "CDFD",
+    "name": "Centre for DNA Fingerprinting and Diagnostics",
+    "location": "Hyderabad, Telangana",
+    "focus": "Genomics, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cdfd.org.in/jobs-current-openings"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://cdfd.org.in/phd-program"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "NBRC",
+    "name": "National Brain Research Centre",
+    "location": "Manesar, Haryana",
+    "focus": "Neuroscience",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nbrc.ac.in/about/jobs/current-openings"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.nbrc.ac.in/academics/doctor-of-philosophy"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "NIPGR",
+    "name": "National Institute of Plant Genome Research",
+    "location": "New Delhi",
+    "focus": "Plant science, Genomics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nipgr.ac.in/nipgrv4/latest-vacancies/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://nipgr.ac.in/nipgrv4/ph-d-admission/"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "IBSD",
+    "name": "Institute of Bioresources and Sustainable Development",
+    "location": "Imphal, Manipur",
+    "focus": "Bioresources, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ibsd.gov.in/ibsd/home/index.php/notice-tender-vacancy/vacancy"
+      },
+      {
+        "url": "https://rcb.res.in/ibric-phd-programmes",
+        "label": "iBRIC PhD information",
+        "role": "phd"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "NIAB",
+    "name": "National Institute of Animal Biotechnology",
+    "location": "Hyderabad, Telangana",
+    "focus": "Animal biology, One Health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.niab.org.in/notifications.aspx"
+      },
+      {
+        "role": "phd",
+        "label": "Research Scholars Programme notice",
+        "url": "https://www.niab.org.in/Notifications_RSP_5_2026.aspx"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "inStem",
+    "name": "Institute for Stem Cell Science and Regenerative Medicine",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Cell biology, Regenerative medicine",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://instem.res.in/opportunities/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://instem.res.in/academics/phd-programmes/i3c-bric/"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "NIBMG",
+    "name": "National Institute of Biomedical Genomics",
+    "location": "Kalyani, West Bengal",
+    "focus": "Genomics, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nibmg.ac.in/p/career"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.nibmg.ac.in/p/phd-programme"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "THSTI",
+    "name": "Translational Health Science and Technology Institute",
+    "location": "Faridabad, Haryana",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://thsti.res.in/public/en/Jobs"
+      },
+      {
+        "role": "phd",
+        "label": "iBRIC PhD information",
+        "url": "https://rcb.res.in/ibric-phd-programmes"
+      },
+      {
+        "role": "phd",
+        "label": "Institute PhD page",
+        "url": "https://thsti.res.in/public/hn/phd-programme"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "NABI (including former CIAB)",
+    "name": "National Agri-Food and Biomanufacturing Institute",
+    "location": "Mohali, Punjab",
+    "focus": "Food science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nabi.res.in/site/career"
+      },
+      {
+        "url": "https://rcb.res.in/ibric-phd-programmes",
+        "label": "iBRIC PhD information",
+        "role": "phd"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "RCB",
+    "name": "Regional Centre for Biotechnology",
+    "location": "Faridabad, Haryana",
+    "focus": "Biotechnology, Molecular biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://rcb.res.in/current-opportunities"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://rcb.res.in/rcb-phd-programme-biotechnology"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "ICGEB",
+    "name": "International Centre for Genetic Engineering and Biotechnology",
+    "location": "New Delhi",
+    "focus": "Genetic engineering, Molecular biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.icgeb.org/category/vacancies/vacancies-delhi/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.icgeb.org/fellowships/arturo-falaschi-phd-fellowships/"
+      }
+    ]
+  },
+  {
+    "category": "BRIC",
+    "key": "C-CAMP",
+    "name": "Centre for Cellular and Molecular Platforms",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Biotechnology, Research platforms",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ccamp.res.in/careers"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "CCMB",
+    "name": "Centre for Cellular and Molecular Biology",
+    "location": "Hyderabad, Telangana",
+    "focus": "Molecular biology, Genetics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://recruitment.ccmb.res.in/project_pos/public/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.ccmb.res.in/academics/"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "CDRI",
+    "name": "Central Drug Research Institute",
+    "location": "Lucknow, Uttar Pradesh",
+    "focus": "Drug discovery, Pharmacology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cdri.res.in/archive?notice=vacancy"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "CIMAP",
+    "name": "Central Institute of Medicinal and Aromatic Plants",
+    "location": "Lucknow, Uttar Pradesh",
+    "focus": "Plant science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cimap.res.in/pages/Vacancies.aspx"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "CFTRI",
+    "name": "Central Food Technological Research Institute",
+    "location": "Mysuru, Karnataka",
+    "focus": "Food science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://patcell.cftri.res.in/"
+      },
+      {
+        "role": "jobs",
+        "label": "General recruitment",
+        "url": "https://www.cftri.res.in/recruitments"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "IGIB",
+    "name": "Institute of Genomics and Integrative Biology",
+    "location": "Delhi",
+    "focus": "Genomics, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://igib.res.in/projects_positions"
+      },
+      {
+        "role": "jobs",
+        "label": "Permanent recruitment",
+        "url": "https://www.igib.res.in/PermanentPositions"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "IHBT",
+    "name": "Institute of Himalayan Bioresource Technology",
+    "location": "Palampur, Himachal Pradesh",
+    "focus": "Plant science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ihbt.res.in/other-links/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "IICB",
+    "name": "Indian Institute of Chemical Biology",
+    "location": "Kolkata, West Bengal",
+    "focus": "Biomedical research, Biochemistry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iicb.res.in/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "IIIM",
+    "name": "Indian Institute of Integrative Medicine",
+    "location": "Jammu, Jammu and Kashmir",
+    "focus": "Natural products, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iiim.res.in/IIIMW/jobs.php"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "IMTECH",
+    "name": "Institute of Microbial Technology",
+    "location": "Chandigarh",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.imtech.res.in/en/recruitment"
+      },
+      {
+        "role": "phd",
+        "label": "PhD January 2027 notice",
+        "url": "https://www.imtech.res.in/en/phd-admission-jan-2027/about"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "IITR",
+    "name": "Indian Institute of Toxicology Research",
+    "location": "Lucknow, Uttar Pradesh",
+    "focus": "Toxicology, Environmental biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iitr.res.in/en/Recruitment.aspx"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "NBRI",
+    "name": "National Botanical Research Institute",
+    "location": "Lucknow, Uttar Pradesh",
+    "focus": "Plant science, Mycology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Institute notices",
+        "url": "https://www.nbri.res.in/hi/NewsNotifications/WhatsNew"
+      },
+      {
+        "role": "phd",
+        "label": "NBRI PhD via AcSIR",
+        "url": "https://www.nbri.res.in/hi/39/101/AcSIR"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "NIIST",
+    "name": "National Institute for Interdisciplinary Science and Technology",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Bioprocessing, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "News and notices",
+        "url": "https://www.niist.res.in/news"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "NEIST",
+    "name": "North East Institute of Science and Technology",
+    "location": "Jorhat, Assam",
+    "focus": "Bioresources, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.neist.res.in/prostaff/"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "NCL",
+    "name": "National Chemical Laboratory",
+    "location": "Pune, Maharashtra",
+    "focus": "Biochemical sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ncl-india.org/JoinUs/JobVacancies/TemporaryJobs?lang=en-US"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "CSMCRI",
+    "name": "Central Salt and Marine Chemicals Research Institute",
+    "location": "Bhavnagar, Gujarat",
+    "focus": "Marine biotechnology, Algae",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.csmcri.res.in/jobs"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "NEERI",
+    "name": "National Environmental Engineering Research Institute",
+    "location": "Nagpur, Maharashtra",
+    "focus": "Environmental microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://neeri.res.in/contents/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "CSIR",
+    "key": "CLRI",
+    "name": "Central Leather Research Institute",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Industrial biotechnology, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.clri.org/careers.aspx"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIV",
+    "name": "National Institute of Virology",
+    "location": "Pune, Maharashtra",
+    "focus": "Virology, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Institute notices",
+        "url": "https://niv.icmr.gov.in/show_content.php?lang=1&level=1&lid=354&ls_id=316"
+      },
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NITVAR (formerly NARI)",
+    "name": "National Institute of Translational Virology and AIDS Research",
+    "location": "Pune, Maharashtra",
+    "focus": "Virology, HIV",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIRT",
+    "name": "National Institute for Research in Tuberculosis",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Tuberculosis, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nirt.res.in/openings"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIRBI (formerly NICED)",
+    "name": "National Institute for Research in Bacterial Infections",
+    "location": "Kolkata, West Bengal",
+    "focus": "Bacteriology, Enteric infections",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      },
+      {
+        "role": "jobs",
+        "label": "Institute job notices",
+        "url": "https://www.niced.org.in/noticeboard/NICED-Placements.htm"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIMR",
+    "name": "National Institute of Malaria Research",
+    "location": "New Delhi",
+    "focus": "Parasitology, Vector biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nimr.icmr.org.in/index.php/notifications/vacancies"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIVCR (formerly VCRC)",
+    "name": "National Institute of Vector Control Research",
+    "location": "Puducherry",
+    "focus": "Vector biology, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://vcrc.icmr.org.in/notifications/vacancies"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIN",
+    "name": "National Institute of Nutrition",
+    "location": "Hyderabad, Telangana",
+    "focus": "Nutrition, Food science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nin.res.in/employement.html"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIE",
+    "name": "National Institute of Epidemiology",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Epidemiology, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIRWoH (formerly NIRRCH)",
+    "name": "National Institute for Research on Women's Health",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Reproductive biology, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Institute application portal",
+        "url": "https://application.nirrch.res.in/"
+      },
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NICHR (formerly NIP)",
+    "name": "National Institute of Child Health Research",
+    "location": "New Delhi",
+    "focus": "Pathology, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nichr.icmr.org.in/career"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIREH",
+    "name": "National Institute for Research in Environmental Health",
+    "location": "Bhopal, Madhya Pradesh",
+    "focus": "Environmental health, Toxicology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nireh.icmr.org.in/Career"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIOHR (formerly NIOH)",
+    "name": "National Institute of Occupational Health Research",
+    "location": "Ahmedabad, Gujarat",
+    "focus": "Occupational health, Toxicology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nioh.org/recruitments/"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NITHR",
+    "name": "National Institute for Tribal Health Research",
+    "location": "Jabalpur, Madhya Pradesh",
+    "focus": "Infectious disease, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nirth.res.in/vacancies-project.php"
+      },
+      {
+        "role": "jobs",
+        "label": "General vacancies",
+        "url": "https://nithr.icmr.org.in/vacancies.php"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NJILOMD",
+    "name": "National JALMA Institute for Leprosy and Other Mycobacterial Diseases",
+    "location": "Agra, Uttar Pradesh",
+    "focus": "Mycobacteriology, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://jalma-icmr.org.in/jobs.html"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIRDH (formerly NIMS)",
+    "name": "National Institute for Research in Digital Health",
+    "location": "New Delhi",
+    "focus": "Health data, Biostatistics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NINE (formerly NCDIR)",
+    "name": "National Institute of NCDs Epidemiology",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Disease informatics, Epidemiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.icmrnine.org/Ncdir_Career.aspx"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NITM",
+    "name": "National Institute of Traditional Medicine",
+    "location": "Belagavi, Karnataka",
+    "focus": "Ethnopharmacology, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIHR Dibrugarh (formerly RMRC NE)",
+    "name": "National Institute of Health Research",
+    "location": "Dibrugarh, Assam",
+    "focus": "Infectious disease, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIHR Bhubaneswar (formerly RMRCBB)",
+    "name": "National Institute of Health Research",
+    "location": "Bhubaneswar, Odisha",
+    "focus": "Infectious disease, Epidemiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.rmrcbbsr.gov.in/career/"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "RMRC Sri Vijaya Puram",
+    "name": "Regional Medical Research Centre, Sri Vijaya Puram",
+    "location": "Sri Vijaya Puram, Andaman and Nicobar Islands",
+    "focus": "Infectious disease, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIHR Gorakhpur (formerly RMRC)",
+    "name": "National Institute of Health Research",
+    "location": "Gorakhpur, Uttar Pradesh",
+    "focus": "Infectious disease, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nihrgkp.icmr.org.in/root/career-page"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "RM-NIHR (formerly RMRIMS)",
+    "name": "Rajendra Memorial National Institute of Health Research",
+    "location": "Patna, Bihar",
+    "focus": "Parasitology, Infectious disease",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIRBID (formerly NIIH)",
+    "name": "National Institute for Research on Blood and Immune Disorders",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Immunology, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIHR Jodhpur (formerly NIIRNCD)",
+    "name": "National Institute of Health Research",
+    "location": "Jodhpur, Rajasthan",
+    "focus": "Public health, Epidemiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIPCR (formerly NARFBR)",
+    "name": "National Institute for Pre-Clinical Research",
+    "location": "Hyderabad, Telangana",
+    "focus": "Animal models, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nipcr.icmr.gov.in/notifications/vacancies/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IARI",
+    "name": "Indian Agricultural Research Institute",
+    "location": "New Delhi",
+    "focus": "Plant science, Agricultural microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iari.res.in/bms/announcements/jobs.php?hl=en-IN"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IVRI",
+    "name": "Indian Veterinary Research Institute",
+    "location": "Izatnagar, Uttar Pradesh",
+    "focus": "Veterinary science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ivri.nic.in/otherpages/NewJobs.aspx"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NDRI",
+    "name": "National Dairy Research Institute",
+    "location": "Karnal, Haryana",
+    "focus": "Dairy microbiology, Food science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ndri.res.in/recruitments"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIFE",
+    "name": "Central Institute of Fisheries Education",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Fisheries, Aquaculture",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cife.edu.in/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NBAIR",
+    "name": "National Bureau of Agricultural Insect Resources",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Entomology, Biocontrol",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nbair.res.in/job-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NBAGR",
+    "name": "National Bureau of Animal Genetic Resources",
+    "location": "Karnal, Haryana",
+    "focus": "Animal genetics, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "News and notices",
+        "url": "https://nbagr.res.in/news-events"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NIPB",
+    "name": "National Institute for Plant Biotechnology",
+    "location": "New Delhi",
+    "focus": "Plant science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "News and notices",
+        "url": "https://www.nipb.res.in/news"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NIVEDI",
+    "name": "National Institute of Veterinary Epidemiology and Disease Informatics",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Veterinary epidemiology, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nivedi.res.in/employment.php"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IIHR",
+    "name": "Indian Institute of Horticultural Research",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Horticulture, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iihr.res.in/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IIOR",
+    "name": "Indian Institute of Oilseeds Research",
+    "location": "Hyderabad, Telangana",
+    "focus": "Plant science, Crop genetics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://icar-iior.org.in/news-employment"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IIMR",
+    "name": "Indian Institute of Millets Research",
+    "location": "Hyderabad, Telangana",
+    "focus": "Plant science, Food science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.millets.res.in/ad.php"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NRRI",
+    "name": "National Rice Research Institute",
+    "location": "Cuttack, Odisha",
+    "focus": "Plant science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://icar-crri.in/vacancies/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IISR Spices",
+    "name": "Indian Institute of Spices Research",
+    "location": "Kozhikode, Kerala",
+    "focus": "Plant science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.spices.res.in/jobs"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IIPR",
+    "name": "Indian Institute of Pulses Research",
+    "location": "Kanpur, Uttar Pradesh",
+    "focus": "Plant science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.icar-iipr.org.in/jobs/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IISS",
+    "name": "Indian Institute of Soil Science",
+    "location": "Bhopal, Madhya Pradesh",
+    "focus": "Soil microbiology, Environment",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iiss.res.in/recruitment.php"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CPCRI",
+    "name": "Central Plantation Crops Research Institute",
+    "location": "Kasaragod, Kerala",
+    "focus": "Plant science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cpcri.gov.in/page/vacancies"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CTCRI",
+    "name": "Central Tuber Crops Research Institute",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Plant science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ctcri.org/en/careers"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NRCB",
+    "name": "National Research Centre for Banana",
+    "location": "Tiruchirappalli, Tamil Nadu",
+    "focus": "Plant science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nrcb.org.in/Pages/job_opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIFT",
+    "name": "Central Institute of Fisheries Technology",
+    "location": "Kochi, Kerala",
+    "focus": "Food microbiology, Fisheries",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cift.res.in/project-work"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CMFRI",
+    "name": "Central Marine Fisheries Research Institute",
+    "location": "Kochi, Kerala",
+    "focus": "Marine biology, Fisheries",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cmfri.org.in/career"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIBA",
+    "name": "Central Institute of Brackishwater Aquaculture",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Aquaculture, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ciba.res.in/recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIFA",
+    "name": "Central Institute of Freshwater Aquaculture",
+    "location": "Bhubaneswar, Odisha",
+    "focus": "Aquaculture, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cifa.nic.in/jobs/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIFRI",
+    "name": "Central Inland Fisheries Research Institute",
+    "location": "Barrackpore, West Bengal",
+    "focus": "Fisheries, Freshwater ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cifri.res.in/walkininterview.html"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CARI",
+    "name": "Central Avian Research Institute",
+    "location": "Izatnagar, Uttar Pradesh",
+    "focus": "Poultry, Animal science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cari.res.in/employee-vacancy"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NIANP",
+    "name": "National Institute of Animal Nutrition and Physiology",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Animal nutrition, Physiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nianp.res.in/careers"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CSWRI",
+    "name": "Central Sheep and Wool Research Institute",
+    "location": "Avikanagar, Rajasthan",
+    "focus": "Animal science, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment notices",
+        "url": "https://cswri.res.in/announcement?activeTab=1"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIRB",
+    "name": "Central Institute for Research on Buffaloes",
+    "location": "Hisar, Haryana",
+    "focus": "Animal science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cirb.res.in/vacancies-result/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "DPR",
+    "name": "Directorate of Poultry Research",
+    "location": "Hyderabad, Telangana",
+    "focus": "Animal science, Poultry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://pdonpoultry.org/downloads/recruitments/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NIASM",
+    "name": "National Institute of Abiotic Stress Management",
+    "location": "Baramati, Maharashtra",
+    "focus": "Plant science, Stress biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://niam.res.in/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CIARI",
+    "name": "Central Island Agricultural Research Institute",
+    "location": "Sri Vijaya Puram, Andaman and Nicobar Islands",
+    "focus": "Agriculture, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ciari.res.in/Employment.html"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "CAZRI",
+    "name": "Central Arid Zone Research Institute",
+    "location": "Jodhpur, Rajasthan",
+    "focus": "Ecology, Agriculture",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cazri.res.in/job-vacancies.php"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "NRIIPM (formerly NCIPM)",
+    "name": "National Research Institute for Integrated Pest Management",
+    "location": "New Delhi",
+    "focus": "Entomology, Plant pathology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nriipm.res.in/employment.aspx"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "IIVR",
+    "name": "Indian Institute of Vegetable Research",
+    "location": "Varanasi, Uttar Pradesh",
+    "focus": "Plant science, Horticulture",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://icariivr.org.in/notification/recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "DOGR",
+    "name": "Directorate of Onion and Garlic Research",
+    "location": "Pune district, Maharashtra",
+    "focus": "Plant science, Horticulture",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.dogr.res.in/index.php/component/content/article/jobs?layout=edit"
+      }
+    ]
+  },
+  {
+    "category": "ICAR",
+    "key": "DWR",
+    "name": "Directorate of Weed Research",
+    "location": "Jabalpur, Madhya Pradesh",
+    "focus": "Plant science, Weed ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://dwr.org.in/Vacancies.aspx"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "IISc",
+    "name": "Indian Institute of Science",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Life sciences, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iisc.ac.in/careers/contract-project-staff/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iisc.ac.in/admissions/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NCBS",
+    "name": "National Centre for Biological Sciences, TIFR",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Biology, Ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ncbs.res.in/jobportal/node"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.ncbs.res.in/node/504"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "TIFR",
+    "name": "Tata Institute of Fundamental Research, Mumbai",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Biology, Biophysics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.tifr.res.in/portal/work_at_tifr.php"
+      },
+      {
+        "role": "phd",
+        "label": "Biology graduate admissions",
+        "url": "https://www.tifr.res.in/~academics/jgeebils.php"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "TIFR Hyderabad",
+    "name": "Tata Institute of Fundamental Research, Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "focus": "Biology, Biophysics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.tifrh.res.in/careers/jrf-srf-positions/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "JNCASR",
+    "name": "Jawaharlal Nehru Centre for Advanced Scientific Research",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Molecular biology, Genetics",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.jncasr-admissions.in/index.php"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NISER",
+    "name": "National Institute of Science Education and Research",
+    "location": "Bhubaneswar, Odisha",
+    "focus": "Biology, Biophysics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Announcements and vacancies",
+        "url": "https://niser.ac.in/ann-curr"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.niser.ac.in/acad/admission"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "Bose Institute",
+    "name": "Bose Institute",
+    "location": "Kolkata, West Bengal",
+    "focus": "Microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.jcbose.ac.in/vacant-positions"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIB",
+    "name": "National Institute of Biologicals",
+    "location": "Noida, Uttar Pradesh",
+    "focus": "Biologics, Diagnostics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nib.gov.in/advertisement.aspx"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "ACTREC",
+    "name": "Advanced Centre for Treatment, Research and Education in Cancer",
+    "location": "Navi Mumbai, Maharashtra",
+    "focus": "Cancer biology, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.actrec.gov.in/jobs"
+      },
+      {
+        "role": "phd",
+        "label": "JRF and PhD 2027 notice",
+        "url": "https://www.actrec.gov.in/jrf-2027"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "TMC",
+    "name": "Tata Memorial Centre",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Cancer research, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://tmc.gov.in/postmaster/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "BARC",
+    "name": "Bhabha Atomic Research Centre",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Biosciences, Radiation biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://barc.gov.in/careers/recruitment.html"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "IGCAR",
+    "name": "Indira Gandhi Centre for Atomic Research",
+    "location": "Kalpakkam, Tamil Nadu",
+    "focus": "Radiation biology, Environmental science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.igcar.gov.in/recruitment.html"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "SCTIMST",
+    "name": "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Biomedical science, Biomaterials",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://rect.sctimst.ac.in/activeNotification"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIMHANS",
+    "name": "National Institute of Mental Health and Neuro Sciences",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Neuroscience, Clinical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nimhans.ac.in/announcements/project-vacancy-announcement"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Mohali",
+    "name": "National Institute of Pharmaceutical Education and Research, S.A.S. Nagar",
+    "location": "Mohali, Punjab",
+    "focus": "Pharmaceutical sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.niper.gov.in/jobs"
+      },
+      {
+        "role": "phd",
+        "label": "NIPER JEE 2026 notices",
+        "url": "https://www.niper.gov.in/niperjee2026/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Hyderabad",
+    "name": "National Institute of Pharmaceutical Education and Research, Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "focus": "Pharmaceutical sciences, Drug discovery",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.niperhyd.ac.in/careers_of_niper_hyderabad.html"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Ahmedabad",
+    "name": "National Institute of Pharmaceutical Education and Research, Ahmedabad",
+    "location": "Gandhinagar, Gujarat",
+    "focus": "Pharmaceutical sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://niperahm.ac.in/career/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Guwahati",
+    "name": "National Institute of Pharmaceutical Education and Research, Guwahati",
+    "location": "Guwahati, Assam",
+    "focus": "Pharmaceutical sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://niperguwahati.ac.in/project_recruitment.html"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Kolkata",
+    "name": "National Institute of Pharmaceutical Education and Research, Kolkata",
+    "location": "Kolkata, West Bengal",
+    "focus": "Pharmaceutical sciences, Drug discovery",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.niperkolkata.edu.in/CareerNew.aspx"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Raebareli",
+    "name": "National Institute of Pharmaceutical Education and Research, Raebareli",
+    "location": "Lucknow, Uttar Pradesh",
+    "focus": "Pharmaceutical sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.niperraebareli.edu.in/project.html"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIPER Hajipur",
+    "name": "National Institute of Pharmaceutical Education and Research, Hajipur",
+    "location": "Hajipur, Bihar",
+    "focus": "Pharmaceutical sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://niperhajipur.ac.in/recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "WII",
+    "name": "Wildlife Institute of India",
+    "location": "Dehradun, Uttarakhand",
+    "focus": "Wildlife, Ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://wii.gov.in/recruitments"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "BSI",
+    "name": "Botanical Survey of India",
+    "location": "Kolkata, West Bengal",
+    "focus": "Plant taxonomy, Biodiversity",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://bsi.gov.in/page/en/bsi-recruitment"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "ZSI",
+    "name": "Zoological Survey of India",
+    "location": "Kolkata, West Bengal",
+    "focus": "Zoology, Taxonomy",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://zsi.gov.in/advertisement"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "ICFRE",
+    "name": "Indian Council of Forestry Research and Education",
+    "location": "Dehradun, Uttarakhand",
+    "focus": "Forestry, Ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://recruitment.icfre.gov.in/advertisement"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "FRI",
+    "name": "Forest Research Institute and Deemed University",
+    "location": "Dehradun, Uttarakhand",
+    "focus": "Forestry, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://fri.icfre.gov.in/vacancies/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "IWST",
+    "name": "Institute of Wood Science and Technology",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Forest science, Wood microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iwst.icfre.gov.in/vacancy.html"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "TFRI",
+    "name": "Tropical Forest Research Institute",
+    "location": "Jabalpur, Madhya Pradesh",
+    "focus": "Forestry, Ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://tfri.icfre.gov.in/vacancy"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "IFGTB",
+    "name": "Institute of Forest Genetics and Tree Breeding",
+    "location": "Coimbatore, Tamil Nadu",
+    "focus": "Forest genetics, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ifgtb.icfre.gov.in/vacancy"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NCESS",
+    "name": "National Centre for Earth Science Studies",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Environmental science, Marine biogeochemistry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://vacancy.ncess.gov.in/ncess-recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NCPOR",
+    "name": "National Centre for Polar and Ocean Research",
+    "location": "Vasco da Gama, Goa",
+    "focus": "Polar microbiology, Marine science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ncpor.res.in/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NIOT",
+    "name": "National Institute of Ocean Technology",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Marine biotechnology, Ocean science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://services.niot.res.in/Recruit/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "NCSCM",
+    "name": "National Centre for Sustainable Coastal Management",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Marine ecology, Environment",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ncscm.res.in/career/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "SACON",
+    "name": "Salim Ali Centre for Ornithology and Natural History",
+    "location": "Coimbatore, Tamil Nadu",
+    "focus": "Ornithology, Ecology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.sacon.in/career/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "ATREE",
+    "name": "Ashoka Trust for Research in Ecology and the Environment",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Ecology, Conservation",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.atree.org/atree-careers/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "BNHS",
+    "name": "Bombay Natural History Society",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Ecology, Conservation",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.bnhs.org/public/career"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "TDU and FRLHT",
+    "name": "University of Trans-Disciplinary Health Sciences and Technology",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Bioresources, Integrative health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.tdu.edu.in/careers"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "ARI",
+    "name": "Agharkar Research Institute",
+    "location": "Pune, Maharashtra",
+    "focus": "Microbiology, Biodiversity",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://aripune.res.in/jobs/"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "GBPNIHE",
+    "name": "G. B. Pant National Institute of Himalayan Environment",
+    "location": "Almora, Uttarakhand",
+    "focus": "Ecology, Biodiversity",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Institute notices and vacancies",
+        "url": "https://www.gbpihed.gov.in/view_all_notices.php"
+      }
+    ]
+  },
+  {
+    "category": "DISC",
+    "key": "DRDO",
+    "name": "Defence Research and Development Organisation, Life Sciences labs",
+    "location": "India-wide",
+    "focus": "Life sciences, Physiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://drdo.gov.in/drdo/en/offerings/vacancies/know-more"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Delhi",
+    "name": "All India Institute of Medical Sciences, New Delhi",
+    "location": "New Delhi",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment"
+      },
+      {
+        "role": "phd",
+        "label": "PhD course notices",
+        "url": "https://www.aiimsexams.ac.in/landingpage/courses/advertisement/68df72661a6ed1d99b6d696b"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Bhubaneswar",
+    "name": "All India Institute of Medical Sciences, Bhubaneswar",
+    "location": "Bhubaneswar, Odisha",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://aiimsbhubaneswar.nic.in/category_recrutimentnotice/research-project-recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Rishikesh",
+    "name": "All India Institute of Medical Sciences, Rishikesh",
+    "location": "Rishikesh, Uttarakhand",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://aiimsrishikesh.edu.in/a1_1/?page_id=6279"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Patna",
+    "name": "All India Institute of Medical Sciences, Patna",
+    "location": "Patna, Bihar",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://aiimspatna.edu.in/advertisement"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Raipur",
+    "name": "All India Institute of Medical Sciences, Raipur",
+    "location": "Raipur, Chhattisgarh",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.aiimsraipur.edu.in/user/vacancies-faculty.php?pst=intraextra"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Nagpur",
+    "name": "All India Institute of Medical Sciences, Nagpur",
+    "location": "Nagpur, Maharashtra",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://aiimsnagpur.edu.in/recruitment"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Mangalagiri",
+    "name": "All India Institute of Medical Sciences, Mangalagiri",
+    "location": "Mangalagiri, Andhra Pradesh",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.aiimsmangalagiri.edu.in/vacancies/"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "AIIMS Guwahati",
+    "name": "All India Institute of Medical Sciences, Guwahati",
+    "location": "Guwahati, Assam",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.aiimsguwahati.ac.in/page/recruitapp"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "PGIMER",
+    "name": "Postgraduate Institute of Medical Education and Research",
+    "location": "Chandigarh",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://pgimer.edu.in/PGIMER_PORTAL/PGIMERPORTAL/Vacancies/JSP/VIEW_CALL.jsp"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "JIPMER",
+    "name": "Jawaharlal Institute of Postgraduate Medical Education and Research",
+    "location": "Puducherry",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://jipmer.edu.in/announcement/jobs"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "SGPGIMS",
+    "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences",
+    "location": "Lucknow, Uttar Pradesh",
+    "focus": "Biomedical research, Medical genetics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://sgpgims.org.in/Home/Recruitment_active.html"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "CMC Vellore",
+    "name": "Christian Medical College, Vellore",
+    "location": "Vellore, Tamil Nadu",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cmch-vellore.edu/careers/"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "St. John's",
+    "name": "St. John's Research Institute",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Nutrition, Clinical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.sjri.res.in/careers"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "PHFI",
+    "name": "Public Health Foundation of India",
+    "location": "India-wide",
+    "focus": "Public health, Epidemiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://phfi.org/work-with-us"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "LVPEI",
+    "name": "L V Prasad Eye Institute",
+    "location": "Hyderabad, Telangana",
+    "focus": "Vision science, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.lvpei.org/about-us/careers/"
+      }
+    ]
+  },
+  {
+    "category": "MED",
+    "key": "MAHE",
+    "name": "Manipal Academy of Higher Education",
+    "location": "Manipal, Karnataka",
+    "focus": "Biomedical research, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.manipal.edu/career/research-positions"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER Pune",
+    "name": "Indian Institute of Science Education and Research Pune",
+    "location": "Pune, Maharashtra",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iiserpune.ac.in/opportunities/openings"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iiserpune.ac.in/education/admissions/phd-programme"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER Mohali",
+    "name": "Indian Institute of Science Education and Research Mohali",
+    "location": "Mohali, Punjab",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iisermohali.ac.in/project-positions"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iisermohali.ac.in/admission-news/admissions-to-phd-program"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER Bhopal",
+    "name": "Indian Institute of Science Education and Research Bhopal",
+    "location": "Bhopal, Madhya Pradesh",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iiserb.ac.in/careers/rnd"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iiserb.ac.in/doaa/admission"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER Kolkata",
+    "name": "Indian Institute of Science Education and Research Kolkata",
+    "location": "Mohanpur, West Bengal",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://apply.iiserkol.ac.in/career.html"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://apply.iiserkol.ac.in/phd/index.html"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER TVM",
+    "name": "Indian Institute of Science Education and Research Thiruvananthapuram",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iisertvm.ac.in/openings?post_category=Project"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://phdadmission.iisertvm.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER Tirupati",
+    "name": "Indian Institute of Science Education and Research Tirupati",
+    "location": "Tirupati, Andhra Pradesh",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iisertirupati.ac.in/job-category/teaching/pa-pf/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iisertirupati.ac.in/admission-phd/"
+      }
+    ]
+  },
+  {
+    "category": "IISER",
+    "key": "IISER Berhampur",
+    "name": "Indian Institute of Science Education and Research Berhampur",
+    "location": "Berhampur, Odisha",
+    "focus": "Biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iiserbpr.ac.in/opportunity/contractual"
+      },
+      {
+        "role": "jobs",
+        "label": "Postdoctoral opportunities",
+        "url": "https://iiserbpr.ac.in/opportunity/post-doc"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iiserbpr.ac.in/opportunity/phd-admissions"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Bombay",
+    "name": "Indian Institute of Technology Bombay",
+    "location": "Mumbai, Maharashtra",
+    "focus": "Biosciences, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/projstaffinfo.jsp"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://acad.iitb.ac.in/admissions/research"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Delhi",
+    "name": "Indian Institute of Technology Delhi",
+    "location": "New Delhi",
+    "focus": "Biochemical engineering, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://ird.iitd.ac.in/rec"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Kanpur",
+    "name": "Indian Institute of Technology Kanpur",
+    "location": "Kanpur, Uttar Pradesh",
+    "focus": "Biological sciences, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iitk.ac.in/dord/project/online_Recruitment/iitk_online/"
+      },
+      {
+        "role": "phd",
+        "label": "Doctoral admissions",
+        "url": "https://www.iitk.ac.in/doaa/pgadmission/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Kharagpur",
+    "name": "Indian Institute of Technology Kharagpur",
+    "location": "Kharagpur, West Bengal",
+    "focus": "Bioscience, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://erp.iitkgp.ac.in/SRICStaffRecruitment/Advertise.jsp"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iitkgp.ac.in/admission-phd"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Madras",
+    "name": "Indian Institute of Technology Madras",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Biotechnology, Biological engineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://icandsr.iitm.ac.in/careers/current-openings"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://research.iitm.ac.in/?tab=Departments"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Guwahati",
+    "name": "Indian Institute of Technology Guwahati",
+    "location": "Guwahati, Assam",
+    "focus": "Biosciences, Bioengineering",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iitg.ac.in/admission/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Roorkee",
+    "name": "Indian Institute of Technology Roorkee",
+    "location": "Roorkee, Uttarakhand",
+    "focus": "Biosciences, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iitr.ac.in/Careers/Project%20Jobs.html"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iitr.ac.in/Academics/Admission%20To%20Doctoral%20Programmes.html"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Hyderabad",
+    "name": "Indian Institute of Technology Hyderabad",
+    "location": "Sangareddy, Telangana",
+    "focus": "Biotechnology, Biomedical engineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://careers.iith.ac.in/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://iith.ac.in/phdadmissions/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Indore",
+    "name": "Indian Institute of Technology Indore",
+    "location": "Indore, Madhya Pradesh",
+    "focus": "Biosciences, Biomedical engineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iiti.ac.in/careers/project_positions?page=1"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iiti.ac.in/admissions/phd_admissions"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Jodhpur",
+    "name": "Indian Institute of Technology Jodhpur",
+    "location": "Jodhpur, Rajasthan",
+    "focus": "Bioscience, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://erponline.iitj.ac.in/RnDOutside/projectTemporaryAppointment.htm"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iitj.ac.in/office-of-academics/en/ph.d."
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Mandi",
+    "name": "Indian Institute of Technology Mandi",
+    "location": "Mandi, Himachal Pradesh",
+    "focus": "Biosciences, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iitmandi.ac.in/index.php/recruitments/project"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Gandhinagar",
+    "name": "Indian Institute of Technology Gandhinagar",
+    "location": "Gandhinagar, Gujarat",
+    "focus": "Biological engineering, Cognitive science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iitgn.ac.in/careers"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://iitgn.ac.in/admissions/phd"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Bhubaneswar",
+    "name": "Indian Institute of Technology Bhubaneswar",
+    "location": "Bhubaneswar, Odisha",
+    "focus": "Environmental biotechnology, Interdisciplinary science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://eims.iitbbs.ac.in/CAREER/auth/careerOpening.htm"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iitbbs.ac.in/index.php/home/academics/admission-ph-d/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT BHU",
+    "name": "Indian Institute of Technology (BHU) Varanasi",
+    "location": "Varanasi, Uttar Pradesh",
+    "focus": "Biochemical engineering, Biomedical engineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iitbhu.ac.in/positions"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://pgadmission.iitbhu.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Ropar",
+    "name": "Indian Institute of Technology Ropar",
+    "location": "Rupnagar, Punjab",
+    "focus": "Biomedical engineering, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iitrpr.ac.in/project-positions"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Palakkad",
+    "name": "Indian Institute of Technology Palakkad",
+    "location": "Palakkad, Kerala",
+    "focus": "Biological sciences, Interdisciplinary science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iitpkd.ac.in/resstaffrect"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://resap.iitpkd.ac.in/how-to-apply"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Dharwad",
+    "name": "Indian Institute of Technology Dharwad",
+    "location": "Dharwad, Karnataka",
+    "focus": "Biosciences, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Project recruitment archive",
+        "url": "https://iitdh.ac.in/archive-project-staff-recruitment"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://iitdh.ac.in/phd"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Jammu",
+    "name": "Indian Institute of Technology Jammu",
+    "location": "Jammu, Jammu and Kashmir",
+    "focus": "Biosciences, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iitjammu.ac.in/aicpmu/career-project-staff.html"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIT Tirupati",
+    "name": "Indian Institute of Technology Tirupati",
+    "location": "Tirupati, Andhra Pradesh",
+    "focus": "Bioscience, Interdisciplinary research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://iittp.ac.in/Project_Positions"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://sa.iittp.ac.in/ph-d-admission"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "IIIT Delhi",
+    "name": "Indraprastha Institute of Information Technology Delhi",
+    "location": "New Delhi",
+    "focus": "Computational biology, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.iiitd.ac.in/careers/ra"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.iiitd.ac.in/admission/phd"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "NIT Rourkela",
+    "name": "National Institute of Technology Rourkela",
+    "location": "Rourkela, Odisha",
+    "focus": "Life science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nitrkl.ac.in/SRICCE/Career/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.nitrkl.ac.in/Academic/ResearchProgramme/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "NIT Warangal",
+    "name": "National Institute of Technology Warangal",
+    "location": "Warangal, Telangana",
+    "focus": "Biotechnology, Bioengineering",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nitw.ac.in/Careers/"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "NIT Calicut",
+    "name": "National Institute of Technology Calicut",
+    "location": "Kozhikode, Kerala",
+    "focus": "Biotechnology, Bioscience",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://nitc.ac.in/contract-adhoc-recruitment-project-staff"
+      }
+    ]
+  },
+  {
+    "category": "IIT",
+    "key": "NIT Karnataka",
+    "name": "National Institute of Technology Karnataka",
+    "location": "Surathkal, Karnataka",
+    "focus": "Biotechnology, Interdisciplinary research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Contract positions",
+        "url": "https://www.nitk.ac.in/recruitment-of-contractual-positions"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "UoH",
+    "name": "University of Hyderabad",
+    "location": "Hyderabad, Telangana",
+    "focus": "Life sciences, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "JRF and SRF",
+        "url": "https://uohyd.ac.in/careers-uoh/jobs/jrf-srf/"
+      },
+      {
+        "role": "jobs",
+        "label": "Project staff",
+        "url": "https://uohyd.ac.in/careers-uoh/jobs/project-staff/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD January 2027 notice",
+        "url": "https://acad.uohyd.ac.in/phd27jan.html"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "JNU",
+    "name": "Jawaharlal Nehru University",
+    "location": "New Delhi",
+    "focus": "Life sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.jnu.ac.in/career/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://jnu.ac.in/admissions"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "DU",
+    "name": "University of Delhi",
+    "location": "Delhi",
+    "focus": "Life sciences, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.du.ac.in/index.php/index.php?page=work-with-du"
+      },
+      {
+        "role": "phd",
+        "label": "Admissions portal",
+        "url": "https://www.admission.uod.ac.in/?src=android"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "BHU",
+    "name": "Banaras Hindu University",
+    "location": "Varanasi, Uttar Pradesh",
+    "focus": "Life sciences, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://bhu.ac.in/Site/TempVacancy/1_2_16"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "AMU",
+    "name": "Aligarh Muslim University",
+    "location": "Aligarh, Uttar Pradesh",
+    "focus": "Life sciences, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.amu.ac.in/university-jobs"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Jamia Millia",
+    "name": "Jamia Millia Islamia",
+    "location": "New Delhi",
+    "focus": "Biosciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://jobs.jmi.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Panjab University",
+    "name": "Panjab University",
+    "location": "Chandigarh",
+    "focus": "Microbial biotechnology, Biochemistry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Research facility notices",
+        "url": "https://www.saif.puchd.ac.in/show-noticeboard.php?nbid=1"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://phdadmissions.puchd.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "GNDU",
+    "name": "Guru Nanak Dev University",
+    "location": "Amritsar, Punjab",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://eservices.gndu.ac.in/recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "GBPUAT",
+    "name": "Govind Ballabh Pant University of Agriculture and Technology",
+    "location": "Pantnagar, Uttarakhand",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://gbpuat.ac.in/employments/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://gbpuat.ac.in/academics/admissions/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Tezpur University",
+    "name": "Tezpur University",
+    "location": "Tezpur, Assam",
+    "focus": "Molecular biology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.tezu.ernet.in/ProjectWalkin/project_jobs.htm"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.tezu.ernet.in/Academic/phd_adm_proc.html"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Gauhati University",
+    "name": "Gauhati University",
+    "location": "Guwahati, Assam",
+    "focus": "Biotechnology, Zoology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://gauhati.ac.in/notices/recruitment/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://admissions.gauhati.ac.in/phd/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "NEHU",
+    "name": "North-Eastern Hill University",
+    "location": "Shillong, Meghalaya",
+    "focus": "Biotechnology, Biochemistry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.nehu.ac.in/projectVacancy"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Assam University",
+    "name": "Assam University",
+    "location": "Silchar, Assam",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.aus.ac.in/employment-notification/project-vacancies/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Jadavpur University",
+    "name": "Jadavpur University",
+    "location": "Kolkata, West Bengal",
+    "focus": "Life science, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://jadavpuruniversity.in/type-notifications/fellowship/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Pondicherry University",
+    "name": "Pondicherry University",
+    "location": "Puducherry",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.pondiuni.edu.in/ph-d-admissions/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Madurai Kamaraj",
+    "name": "Madurai Kamaraj University",
+    "location": "Madurai, Tamil Nadu",
+    "focus": "Genomics, Biotechnology",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://research.mkuniversity.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Bharathidasan University",
+    "name": "Bharathidasan University",
+    "location": "Tiruchirappalli, Tamil Nadu",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.bdu.ac.in/employment-notifications.php"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.bdu.ac.in/research/phd-admissions.php"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Bharathiar University",
+    "name": "Bharathiar University",
+    "location": "Coimbatore, Tamil Nadu",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://b-u.ac.in/recruitment"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://b-u.ac.in/297/research-admission"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Anna University",
+    "name": "Anna University",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Biotechnology, Bioprocessing",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.annauniv.edu/recruitment.php"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "University of Madras",
+    "name": "University of Madras",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Microbiology, Life sciences",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://egovernance.unom.ac.in/PHD/PhdOnlineApplication/LoginAdmission.aspx"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "TNAU",
+    "name": "Tamil Nadu Agricultural University",
+    "location": "Coimbatore, Tamil Nadu",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://admissionsatpgschool.tnau.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "TANUVAS",
+    "name": "Tamil Nadu Veterinary and Animal Sciences University",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Veterinary microbiology, Animal science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://tanuvas.ac.in/vacancies.php"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://tanuvas.ac.in/academics-phd.php"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "University of Kerala",
+    "name": "University of Kerala",
+    "location": "Thiruvananthapuram, Kerala",
+    "focus": "Microbiology, Biochemistry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://keralauniversity.ac.in/jobs"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.research.keralauniversity.ac.in/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "CUSAT",
+    "name": "Cochin University of Science and Technology",
+    "location": "Kochi, Kerala",
+    "focus": "Marine biology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://recruit.cusat.ac.in/notifications.php"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Kerala Agricultural University",
+    "name": "Kerala Agricultural University",
+    "location": "Thrissur, Kerala",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Vacancies archive",
+        "url": "https://www.kau.in/ml/jobs-archive"
+      },
+      {
+        "role": "phd",
+        "label": "PhD programme notices",
+        "url": "https://admissions.kau.in/kauonline/main/newsdetails.php?id=768"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "KUFOS",
+    "name": "Kerala University of Fisheries and Ocean Studies",
+    "location": "Kochi, Kerala",
+    "focus": "Aquaculture, Marine biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Vacancies archive",
+        "url": "https://kufos.ac.in/archive-vacancies/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Goa University",
+    "name": "Goa University",
+    "location": "Taleigao Plateau, Goa",
+    "focus": "Microbiology, Marine science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://unigoa.ac.in/goa-university-vacancies-listing.php"
+      },
+      {
+        "role": "phd",
+        "label": "Admissions notices",
+        "url": "https://unigoa.ac.in/pockets/admission-news.html"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "SPPU",
+    "name": "Savitribai Phule Pune University",
+    "location": "Pune, Maharashtra",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://unipune.ac.in/university_files/Job_Opening.htm"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://bcud.unipune.ac.in/phd/ph.d_addmission/index.html"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Gujarat Biotechnology University",
+    "name": "Gujarat Biotechnology University",
+    "location": "Gandhinagar, Gujarat",
+    "focus": "Biotechnology, Synthetic biology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://gbu.edu.in/project-positions/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://gbu.edu.in/phd-admission/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "MSU Baroda",
+    "name": "Maharaja Sayajirao University of Baroda",
+    "location": "Vadodara, Gujarat",
+    "focus": "Microbiology, Biochemistry",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://msubaroda.ac.in/Recruitment"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://msubaroda.ac.in/Admission_PhD"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Central University Punjab",
+    "name": "Central University of Punjab",
+    "location": "Bathinda, Punjab",
+    "focus": "Life sciences, Bioinformatics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cup.edu.in/non-teaching_jobs.php"
+      },
+      {
+        "role": "phd",
+        "label": "PhD July 2026 notices",
+        "url": "https://www.cup.edu.in/Ph.D.Admissions-July2026Intake"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Central University Rajasthan",
+    "name": "Central University of Rajasthan",
+    "location": "Ajmer district, Rajasthan",
+    "focus": "Biotechnology, Microbiology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://curaj.ac.in/jrf-research"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Central University Kerala",
+    "name": "Central University of Kerala",
+    "location": "Kasaragod, Kerala",
+    "focus": "Biochemistry, Genomics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cukerala.ac.in/Notifications/CUK_AdHocVacancies"
+      },
+      {
+        "role": "phd",
+        "label": "PhD 2026–27 notices",
+        "url": "https://www.cukerala.ac.in/Admissions/Admissions_CUK_PhD_2026_27"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Central University Tamil Nadu",
+    "name": "Central University of Tamil Nadu",
+    "location": "Thiruvarur, Tamil Nadu",
+    "focus": "Microbiology, Life sciences",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://cutn.ac.in/careers/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://cutn.ac.in/admissions-phd-programmes/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Andhra University",
+    "name": "Andhra University",
+    "location": "Visakhapatnam, Andhra Pradesh",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "phd",
+        "label": "Directorate of Admissions",
+        "url": "https://audoa.andhrauniversity.edu.in/Default.aspx"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Sri Venkateswara University",
+    "name": "Sri Venkateswara University",
+    "location": "Tirupati, Andhra Pradesh",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://svuniversity.edu.in/recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Osmania University",
+    "name": "Osmania University",
+    "location": "Hyderabad, Telangana",
+    "focus": "Microbiology, Genetics",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.osmania.ac.in/career-research.php"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.osmania.ac.in/research-phd.php"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Ashoka University",
+    "name": "Ashoka University",
+    "location": "Sonipat, Haryana",
+    "focus": "Biology, Environmental science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://careers.ashoka.edu.in/research-assistants-research-associate-field-assistants-junior-research-fellows-post-doctoral-fellows-interns/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.ashoka.edu.in/admissions/phd-programmes-overview/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "Shiv Nadar University",
+    "name": "Shiv Nadar Institution of Eminence",
+    "location": "Greater Noida, Uttar Pradesh",
+    "focus": "Life sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://snu.edu.in/careers-app/staff"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://snu.edu.in/admissions/graduate-programs/"
+      }
+    ]
+  },
+  {
+    "category": "UNI",
+    "key": "BITS Pilani",
+    "name": "Birla Institute of Technology and Science, Pilani",
+    "location": "Multiple campuses",
+    "focus": "Biological sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.bits-pilani.ac.in/opportunities/project-opportunities/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.bits-pilani.ac.in/news/phd-admission-opening/"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "Bangalore University",
+    "name": "Bangalore University",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://buphd.inhawk.com/"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "Mangalore University",
+    "name": "Mangalore University",
+    "location": "Mangalagangotri, Karnataka",
+    "focus": "Microbiology, Biosciences",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://mangaloreuniversity.ac.in/job-opportunities"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.mangaloreuniversity.ac.in/phd-0"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "Karnatak University",
+    "name": "Karnatak University, Dharwad",
+    "location": "Dharwad, Karnataka",
+    "focus": "Microbiology, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "University notifications",
+        "url": "https://kud.ac.in/notifications.php"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "Karnataka State Akkamahadevi",
+    "name": "Karnataka State Akkamahadevi Women's University",
+    "location": "Vijayapura, Karnataka",
+    "focus": "Biotechnology, Life sciences",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://kswu.ac.in/ksawuv-recruitment"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "Central University Karnataka",
+    "name": "Central University of Karnataka",
+    "location": "Kalaburagi, Karnataka",
+    "focus": "Life sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.cuk.ac.in/careers"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://cms.ui.cuk.ac.in/admissions/doctoral"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "UAS Bengaluru",
+    "name": "University of Agricultural Sciences, Bengaluru",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.uasbangalore.edu.in/en/recruitments/"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.uasbangalore.edu.in/en/doctoral-programmes/"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "UAS Dharwad",
+    "name": "University of Agricultural Sciences, Dharwad",
+    "location": "Dharwad, Karnataka",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://uasd.edu/en/category/recruitment/"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "UAS Raichur",
+    "name": "University of Agricultural Sciences, Raichur",
+    "location": "Raichur, Karnataka",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "University notifications",
+        "url": "https://uasraichur.karnataka.gov.in/192/notification/kn"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "UAHS Shivamogga",
+    "name": "Keladi Shivappa Nayaka University of Agricultural and Horticultural Sciences",
+    "location": "Shivamogga, Karnataka",
+    "focus": "Agricultural microbiology, Plant science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://uahs.edu.in/recruitment/"
+      },
+      {
+        "role": "phd",
+        "label": "Academic programmes",
+        "url": "https://uahs.edu.in/programmes/"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "KVAFSU",
+    "name": "Karnataka Veterinary, Animal and Fisheries Sciences University",
+    "location": "Bidar, Karnataka",
+    "focus": "Veterinary microbiology, Animal science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.kvafsu.edu.in/contract_recruitment.html"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.kvafsu.edu.in/admission.html"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "JSS AHER",
+    "name": "JSS Academy of Higher Education and Research",
+    "location": "Mysuru, Karnataka",
+    "focus": "Life sciences, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://www.jssuni.edu.in/JSSWEB/WCNotificationList.aspx?K=ak081109669bdf578a-b466-42ad-8902-4f30376d111a"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "Yenepoya",
+    "name": "Yenepoya (Deemed to be University)",
+    "location": "Mangaluru, Karnataka",
+    "focus": "Biotechnology, Biomedical research",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://yenepoya.edu.in/career.php"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://www.yenepoya.edu.in/phd.php"
+      }
+    ]
+  },
+  {
+    "category": "KA",
+    "key": "CHRIST University",
+    "name": "CHRIST (Deemed to be University)",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Life sciences, Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Recruitment",
+        "url": "https://christuniversity.in/careers"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Biocon",
+    "name": "Biocon",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Biotechnology, Biopharma",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://careers.biocon.com/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Biocon Biologics",
+    "name": "Biocon Biologics",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Biologics, Biopharma",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.bioconbiologics.com/working-with-us/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Syngene",
+    "name": "Syngene International",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Drug discovery, Microbiology",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Dedicated R&D jobs",
+        "url": "https://careers.syngeneintl.com/go/Dedicated-Centre/9594300"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Bharat Biotech",
+    "name": "Bharat Biotech",
+    "location": "Hyderabad, Telangana",
+    "focus": "Vaccines, Biotechnology",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://bharatbiotech.com/job_listing.html"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Serum Institute",
+    "name": "Serum Institute of India",
+    "location": "Pune, Maharashtra",
+    "focus": "Vaccines, Microbiology",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.seruminstitute.com/careers.php"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Indian Immunologicals",
+    "name": "Indian Immunologicals Limited",
+    "location": "Hyderabad, Telangana",
+    "focus": "Vaccines, Biotechnology",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.indimmune.com/careers/job-opportunities/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Biological E.",
+    "name": "Biological E. Limited",
+    "location": "Hyderabad, Telangana",
+    "focus": "Vaccines, Biopharma",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.biologicale.com/careers"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Dr. Reddy's",
+    "name": "Dr. Reddy's Laboratories",
+    "location": "Hyderabad, Telangana",
+    "focus": "Pharma, Biologics",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://careers.drreddys.com/Jobs"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Aurigene",
+    "name": "Aurigene Pharmaceutical Services",
+    "location": "Hyderabad and Bengaluru, Karnataka",
+    "focus": "Drug discovery, Biologics",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.aurigeneservices.com/career"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Aragen",
+    "name": "Aragen Life Sciences",
+    "location": "Hyderabad and Bengaluru, Karnataka",
+    "focus": "Drug discovery, Biology",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.aragen.com/careers/career-opportunities/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Eurofins",
+    "name": "Eurofins India",
+    "location": "Chennai, Tamil Nadu",
+    "focus": "Microbiology testing, Food science",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Eurofins jobs, Chennai filter",
+        "url": "https://careers.smartrecruiters.com/Eurofins?location=Chennai&search="
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "MedGenome",
+    "name": "MedGenome",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Genomics, Bioinformatics",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://diagnostics.medgenome.com/career/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Strand Life Sciences",
+    "name": "Strand Life Sciences",
+    "location": "Bengaluru, Karnataka",
+    "focus": "Genomics, Bioinformatics",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://us.strandls.com/careers/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Thermo Fisher",
+    "name": "Thermo Fisher Scientific, India",
+    "location": "India-wide",
+    "focus": "Biotechnology, Research support",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://jobs.thermofisher.com/global/en/india-jobs/"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Jubilant Biosys",
+    "name": "Jubilant Biosys",
+    "location": "Bengaluru, Karnataka and Greater Noida",
+    "focus": "Drug discovery, Bioassays",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://jubilantcareer.jubl.com/explorejobs/biosys"
+      }
+    ]
+  },
+  {
+    "category": "IND",
+    "key": "Premas Biotech",
+    "name": "Premas Biotech",
+    "location": "Gurugram, Haryana",
+    "focus": "Biologics, Biotechnology",
+    "links": [
+      {
+        "role": "industry",
+        "label": "Company careers",
+        "url": "https://www.premasbiotech.com/biotalknology/career-opportunities/"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "BMHRC",
+    "name": "Bhopal Memorial Hospital and Research Centre",
+    "location": "Bhopal, Madhya Pradesh",
+    "focus": "Clinical research, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NICPR",
+    "name": "National Institute of Cancer Prevention and Research",
+    "location": "Noida, Uttar Pradesh",
+    "focus": "Cancer prevention, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "NIOH Nagpur",
+    "name": "National Institute of One Health",
+    "location": "Nagpur, Maharashtra",
+    "focus": "One Health, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "ICMR",
+    "key": "ICMR CHAMP",
+    "name": "ICMR Centre for High Altitude Medicine and Public Health Research",
+    "location": "Keylong, Himachal Pradesh",
+    "focus": "Physiology, Public health",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICMR notices, filter by institute",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "BRIC / iBRIC",
+    "name": "Biotechnology Research and Innovation Council",
+    "location": "India-wide",
+    "focus": "Biotechnology, Life sciences",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "iBRIC advertisements",
+        "url": "https://www.bric.nic.in/ibric-advertisements/"
+      },
+      {
+        "role": "network",
+        "label": "BRIC institute directory",
+        "url": "https://www.bric.nic.in/ibric/"
+      },
+      {
+        "role": "phd",
+        "label": "BRIC PhD admissions",
+        "url": "https://www.bric.nic.in/phd_admission_2026/"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "DBT",
+    "name": "Department of Biotechnology",
+    "location": "India-wide",
+    "focus": "Biotechnology",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "DBT recruitment",
+        "url": "https://dbt.gov.in/offerings/recruitments"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "AcSIR",
+    "name": "Academy of Scientific and Innovative Research",
+    "location": "India-wide",
+    "focus": "PhD across CSIR and partner institutes",
+    "links": [
+      {
+        "role": "network",
+        "label": "CSIR institutes",
+        "url": "https://acsir.ac.in/about/csir-institutes"
+      },
+      {
+        "role": "network",
+        "label": "ICMR institutes",
+        "url": "https://acsir.ac.in/about/icmr-institutes"
+      },
+      {
+        "role": "phd",
+        "label": "PhD admissions",
+        "url": "https://acsir.ac.in/admissions"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "CSIR",
+    "name": "Council of Scientific and Industrial Research",
+    "location": "India-wide",
+    "focus": "Biological sciences, Applied research",
+    "links": [
+      {
+        "role": "network",
+        "label": "Biological science labs",
+        "url": "https://www.csir.res.in/en/Biological-sciences"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "ICMR",
+    "name": "Indian Council of Medical Research",
+    "location": "India-wide",
+    "focus": "Biomedical research, Project posts",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Employment notices",
+        "url": "https://www.icmr.gov.in/employment-opportunities"
+      },
+      {
+        "role": "jobs",
+        "label": "Online recruitment portal",
+        "url": "https://recruitment.icmr.org.in/"
+      },
+      {
+        "role": "network",
+        "label": "Institute directory",
+        "url": "https://www.icmr.gov.in/institutes"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "ICAR",
+    "name": "Indian Council of Agricultural Research",
+    "location": "India-wide",
+    "focus": "Agriculture, Veterinary and fisheries science",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "ICAR vacancies",
+        "url": "https://icar.gov.in/en/vacancies"
+      },
+      {
+        "role": "network",
+        "label": "Institute directory",
+        "url": "https://icar.gov.in/institutes"
+      },
+      {
+        "role": "fellowships",
+        "label": "AICE-JRF/SRF (PhD)",
+        "url": "https://exams.nta.nic.in/icar/"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "JGEEBILS",
+    "name": "TIFR Graduate School biology entrance and participating institutes",
+    "location": "India-wide",
+    "focus": "Biology, Interdisciplinary research",
+    "links": [
+      {
+        "role": "phd",
+        "label": "Biology admissions and participating institutes",
+        "url": "https://www.tifr.res.in/"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "CSIR–UGC NET",
+    "name": "National Testing Agency",
+    "location": "India-wide",
+    "focus": "JRF and PhD eligibility",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "Exam information",
+        "url": "https://csirnet.nta.nic.in/about-joint-csir-ugc/"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "DBT BET",
+    "name": "Biotechnology Eligibility Test",
+    "location": "India-wide",
+    "focus": "DBT Junior Research Fellowship",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "BET information",
+        "url": "https://rcb.res.in/BET/"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "DHR BRET",
+    "name": "Department of Health Research schemes portal",
+    "location": "India-wide",
+    "focus": "Biomedical Research Eligibility Test and health research fellowships",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "DHR schemes and notices",
+        "url": "https://schemes.dhr.gov.in/"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "INSPIRE",
+    "name": "Department of Science and Technology",
+    "location": "India-wide",
+    "focus": "Doctoral fellowships",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "INSPIRE scheme",
+        "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "India Alliance",
+    "name": "DBT/Wellcome Trust India Alliance",
+    "location": "India-wide",
+    "focus": "Biomedical fellowships",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "Fellowship programmes",
+        "url": "https://www.indiaalliance.org/fellowships"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "PMRF",
+    "name": "Prime Minister's Research Fellows scheme",
+    "location": "India-wide",
+    "focus": "Doctoral fellowship",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "Fellowship information",
+        "url": "https://www.pmrf.in/fellowship.html"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "ANRF N-PDF",
+    "name": "Anusandhan National Research Foundation",
+    "location": "India-wide",
+    "focus": "Postdoctoral fellowship",
+    "links": [
+      {
+        "role": "fellowships",
+        "label": "National Post Doctoral Fellowship",
+        "url": "https://www.anrfonline.in/ANRF/npdf?HomePage=New"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "IndiaBioscience",
+    "name": "Life science job board",
+    "location": "India-wide",
+    "focus": "Supplementary listings for JRF, PhD and research jobs",
+    "links": [
+      {
+        "role": "jobs",
+        "label": "Life science jobs board",
+        "url": "https://indiabioscience.org/jobs"
+      }
+    ]
+  },
+  {
+    "category": "HUB",
+    "key": "ICFRE network",
+    "name": "Indian Council of Forestry Research and Education",
+    "location": "India-wide",
+    "focus": "Forestry institutes and research centres",
+    "links": [
+      {
+        "role": "network",
+        "label": "Forestry institute directory",
+        "url": "https://english.icfre.gov.in/en/institutes"
+      }
+    ]
+  }
+]
