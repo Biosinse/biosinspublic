@@ -170,6 +170,34 @@ export const generalStudyIntake = {
       "Cone volume V = πr²h/3, where r is base radius and h is perpendicular height, not slant height. Example: r = 3 cm and h = 4 cm give 12π cm³.",
       "Sphere volume V = 4πr³/3 and surface area A = 4πr², where r is radius. Example: r = 3 cm gives volume 36π cm³ and surface area 36π cm²."
     ],
+    "Geometry: Angles and Triangles": [
+      "Angles on one side of a straight line add to 180°. If one of two adjacent angles is 68°, the other is 112°. They are supplementary, not necessarily equal.",
+      "When a line crosses two parallel lines, alternate interior angles are equal and interior angles on the same side add to 180°. If one is 73°, its alternate interior angle is 73° and its same-side interior angle is 107°.",
+      "The three interior angles of a Euclidean triangle add to 180°. A triangle with angles 44° and 71° has a third angle of 65°.",
+      "An exterior angle formed by extending one side of a triangle equals the sum of the two nonadjacent interior angles. If those two angles are 46° and 58°, the exterior angle is 104°.",
+      "If a and b are two positive side lengths of a triangle and c is the third, |a − b| < c < a + b. With sides 4 cm and 7 cm, c must be greater than 3 cm and less than 11 cm. Equality gives a flat shape, not a triangle.",
+      "When two sides of a triangle are equal, the angles opposite those sides are equal. If the angle between the equal sides is 38°, each base angle is (180° − 38°) ÷ 2 = 71°.",
+      "An internal angle bisector meets the opposite side in the ratio of the two sides that form the angle. If AB = 6 cm and AC = 9 cm, and the bisector from A meets BC at D, then BD : DC = 2 : 3. If BC = 20 cm, BD is 8 cm.",
+      "The centroid lies two-thirds of the way along each median from its vertex. A median is the segment from a vertex to the midpoint of the opposite side. On a 15 cm median, the centroid is 10 cm from the vertex and 5 cm from the midpoint.",
+      "The incenter is where the three internal angle bisectors meet. Its perpendicular distance to every side is the same. That distance is the radius of the circle that touches all three sides.",
+      "The circumcenter is where the perpendicular bisectors of the sides meet. Its distance to each vertex is the radius of the circle through those vertices. For a right triangle, the circumcenter is the midpoint of the hypotenuse.",
+      "For similar triangles with corresponding side lengths in the ratio m : n, their areas have ratio m² : n². If the side ratio is 2 : 5 and the larger triangle has area 75 cm², the smaller has area 12 cm².",
+      "Heron’s formula gives the area from three side lengths: A = √[s(s − a)(s − b)(s − c)], where s = (a + b + c) ÷ 2. The sides must form a valid triangle. Sides 5, 12 and 13 cm give s = 15 cm and area 30 cm².",
+      "For an equilateral triangle with side a, the height is a√3/2 and the area is a²√3/4. A side of 6 cm gives height 3√3 cm and area 9√3 cm²."
+    ],
+    "Geometry: Quadrilaterals and Circles": [
+      "A simple quadrilateral has an interior angle sum of 360°. If three interior angles are 78°, 102° and 95°, the fourth is 85°.",
+      "For a simple polygon with n vertices, the number of diagonals is n(n − 3)/2. Each vertex has n − 3 diagonal partners, and dividing by two avoids counting each segment twice. A hexagon has 9 diagonals.",
+      "A parallelogram has area bh, where b is a chosen base and h is the perpendicular distance to the opposite side. An 11 cm base and 5 cm perpendicular height give 55 cm², regardless of the sloping side length.",
+      "A rhombus has area d₁d₂/2, where d₁ and d₂ are the full lengths of its diagonals. For diagonals of 10 cm and 16 cm, the area is 80 cm².",
+      "A trapezium with parallel sides a and b and perpendicular height h has area (a + b)h/2. Parallel sides of 9 cm and 13 cm with height 4 cm give 44 cm².",
+      "If a central angle θ is measured in degrees, its arc length is (θ/360) × 2πr and its sector area is (θ/360) × πr². With θ = 90° and r = 8 cm, these are 4π cm and 16π cm², respectively.",
+      "To find a chord’s length, draw a line from the circle’s centre that meets the chord at a right angle. It divides the chord into two equal lengths. If the radius is 13 cm and the perpendicular distance to the chord is 5 cm, half the chord is √(169 − 25) = 12 cm, so the chord is 24 cm long.",
+      "An angle formed at the centre by two radii is twice an angle at the circumference that intercepts the same arc. An arc of 124° makes an inscribed angle of 62°. A diameter, which spans an arc of 180°, subtends a right angle.",
+      "In a cyclic quadrilateral, all four vertices lie on one circle and opposite angles add to 180°. If one angle is 113°, its opposite angle is 67°. Adjacent angles need not be supplementary.",
+      "A tangent is perpendicular to the radius drawn to its point of contact. Two tangent segments drawn from the same external point have equal lengths, so if one measures 7 cm, the other also measures 7 cm.",
+      "If chords AB and CD cross at P inside a circle, PA × PB = PC × PD. For PA = 3 cm, PB = 8 cm and PC = 4 cm, PD is 6 cm. Use the lengths from the intersection, not the full lengths of the chords."
+    ],
     "Algebra and Trigonometry": [
       "(a + b)² = a² + 2ab + b². This identity expands a square of a sum for real numbers a and b. Example: 12² = (10 + 2)² = 100 + 40 + 4 = 144.",
       "(a − b)² = a² − 2ab + b². Note the positive b² term and negative middle term. Example: 19² = (20 − 1)² = 400 − 40 + 1 = 361.",
