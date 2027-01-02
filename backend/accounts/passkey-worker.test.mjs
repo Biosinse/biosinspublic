@@ -85,3 +85,45 @@ test('recovery creates a replacement passkey, rotates recovery key, revokes old 
  assert.equal(sql.prepare('SELECT id FROM accounts WHERE username=?').get(username).id,before);
  assert.equal(sql.prepare('SELECT count(*) n FROM passkey_credentials WHERE account_id=?').get(before).n,1);
 });
+
+test('multi-device enrollment, last-device protection, paginated learning and passkey-verified account deletion',async()=>{
+ const username='lifecycle_test',primary=makeAuthenticator(),secondary=makeAuthenticator();
+ const regOpts=await call('/v1/passkey/register/options',{username,privacyAcknowledged:true});
+ const reg=await call('/v1/passkey/register/verify',{ticket:regOpts.body.ticket,credential:primary.register(regOpts.body.options)});
+ assert.equal(reg.status,201);
+ for(let i=1;i<=3;i++){
+  assert.equal((await call('/v1/progress',{resource_id:'unit-'+i,progress:i*25,completed:i===3},{Cookie:reg.cookie})).status,200);
+ }
+ // Pagination checks (backward-compatible default + explicit limit/offset).
+ const page1=await call('/v1/learning?limit=2&offset=0',undefined,{Cookie:reg.cookie});
+ assert.equal(page1.status,200);
+ assert.equal(page1.body.progress.length,2);
+ assert.equal(page1.body.pagination.progress.total,3);
+ assert.equal(page1.body.pagination.progress.has_more,true);
+ const page2=await call('/v1/learning?limit=2&offset=2',undefined,{Cookie:reg.cookie});
+ assert.equal(page2.body.progress.length,1);
+ assert.equal(page2.body.pagination.progress.has_more,false);
+ // Cannot remove sole passkey.
+ assert.equal((await call('/v1/passkey/devices/remove',{credential_id:primary.cid},{Cookie:reg.cookie})).status,409);
+ // Add second passkey without revoking existing session.
+ const addOpts=await call('/v1/passkey/devices/options',{},{Cookie:reg.cookie});
+ assert.equal(addOpts.status,200,JSON.stringify(addOpts.body));
+ const addRes=await call('/v1/passkey/devices/verify',{ticket:addOpts.body.ticket,credential:secondary.register(addOpts.body.options)},{Cookie:reg.cookie});
+ assert.equal(addRes.status,201,JSON.stringify(addRes.body));
+ const list=await call('/v1/passkey/devices',undefined,{Cookie:reg.cookie});
+ assert.equal(list.status,200);
+ assert.equal(list.body.devices.length,2);
+ assert.equal('public_key' in list.body.devices[0],false);
+ // Remove primary passkey now that secondary exists.
+ assert.equal((await call('/v1/passkey/devices/remove',{credential_id:primary.cid},{Cookie:reg.cookie})).status,200);
+ // Now secondary is the last passkey and cannot be removed.
+ assert.equal((await call('/v1/passkey/devices/remove',{credential_id:secondary.cid},{Cookie:reg.cookie})).status,409);
+ // Passkey-verified account deletion removes account and cascades data.
+ const delOpts=await call('/v1/passkey/delete/options',{},{Cookie:reg.cookie});
+ assert.equal(delOpts.status,200,JSON.stringify(delOpts.body));
+ const delRes=await call('/v1/passkey/delete/verify',{ticket:delOpts.body.ticket,credential:secondary.login(delOpts.body.options,regOpts.body.options.user.id)},{Cookie:reg.cookie});
+ assert.equal(delRes.status,200,JSON.stringify(delRes.body));
+ assert.equal((await call('/v1/me',undefined,{Cookie:reg.cookie})).status,401);
+ assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM accounts WHERE username=?').get(username).n,0);
+ assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM learning_progress WHERE resource_id IN (?,?,?)').get('unit-1','unit-2','unit-3').n,0);
+});

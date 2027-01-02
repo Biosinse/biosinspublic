@@ -19,7 +19,11 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
   assert.match(html,/<meta name="viewport"/);
   assert.match(html,/<html lang="en" data-theme=/);
   assert.ok(html.includes('href="/exams/"'));
-  const bank=JSON.parse(html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  const bankRaw=await readFile('dist/data/english-bank.json','utf8');
+  const bank=JSON.parse(bankRaw);
+  const srcMatch=html.match(/<script id="embedded-bank" type="application\/json" data-bank-src="([^"]+)"><\/script>/);
+  assert.ok(srcMatch&&srcMatch[1].startsWith('/data/english-bank.json?v='));
+  assert.ok(Buffer.byteLength(html)<50*1024,'HTML should not inline the full multi-MB bank');
   const original=JSON.parse(await readFile('apps/kaala-kitab/editorial/source-bank.json','utf8'));
   assert.equal(original.leaves.length,40);
   assert.equal(original.leaves.reduce((n,l)=>n+l.rows.length,0),20389);
@@ -37,7 +41,10 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
   assert.match(mbookHtml,/<title>BioSins \| Mbook<\/title>/);
   const canonicalMbook=mbookHtml.match(/<link rel="canonical" href="([^"]+)">/)[1];
   assert.equal(new URL(canonicalMbook).pathname,mbook);
-  const mbookBank=JSON.parse(mbookHtml.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  const mbookSrcMatch=mbookHtml.match(/<script id="embedded-bank" type="application\/json" data-bank-src="([^"]+)"><\/script>/);
+  assert.ok(mbookSrcMatch&&mbookSrcMatch[1]===srcMatch[1]);
+  assert.ok(Buffer.byteLength(mbookHtml)<50*1024,'Mbook HTML should not inline the full multi-MB bank');
+  const mbookBank=bank;
   assert.deepEqual(mbookBank,bank);
   assert.equal(await readFile('dist'+mbook+'practice.js','utf8'),script);
   assert.equal(await readFile('dist'+mbook+'practice.css','utf8'),await readFile('dist'+route+'practice.css','utf8'));
@@ -47,7 +54,7 @@ test('Kaala Kitab is published with the full source bank and executable scripts'
 
 test('A1 serials 301–500 generate every non-quarantined source row with valid four-option questions',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
-  const bank=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const bank=await readFile('dist/data/english-bank.json','utf8');
   const logic=script.split('const LS_KEYS=')[0];
   const run=new Function('document',logic+
     "state.perLeaf.A1={from:301,to:500,minFreq:null,exam:'ALL',panel:'ALL',set:'ALL'};state.countMode='all';return {pool:combinedPool(),built:buildQuestions()};");
@@ -74,7 +81,7 @@ test('A1 serials 301–500 generate every non-quarantined source row with valid 
 
 test('fresh tests, resume, submission and retries have independent attempt lifecycles',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
-  const bank=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const bank=await readFile('dist/data/english-bank.json','utf8');
   const logic=script.split("window.addEventListener('hashchange', route);")[0];
   const storage=new Map(), location={hash:'#/builder'}, alerts=[];
   let decision=true, id=0;
@@ -128,7 +135,7 @@ test('fresh tests, resume, submission and retries have independent attempt lifec
 
 test('every reviewed row produces its authored choices, explanation and exact source locator',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
-  const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const json=await readFile('dist/data/english-bank.json','utf8');
   const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions,filteredPool,rowEligible,locator};')({
     getElementById:()=>({textContent:json})
   });
@@ -224,7 +231,7 @@ test('explicit OWS reuse preserves the destination source serial, exam and locat
 
 test('alphabet practice uses book entries across topics and intersects their source ranges',async()=>{
   const html=await readFile('dist'+route+'index.html','utf8');
-  const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const json=await readFile('dist/data/english-bank.json','utf8');
   const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions,toggleBookLetter,selectedLetters,letterLabel};')({
     getElementById:()=>({textContent:json})
   });
@@ -260,7 +267,7 @@ test('alphabet practice uses book entries across topics and intersects their sou
 
 test('additional substitutions generate six valid questions without changing the legacy source',async()=>{
   const html=await readFile('dist'+mbook+'index.html','utf8');
-  const json=html.match(/<script id="embedded-bank" type="application\/json">([\s\S]*?)<\/script>/)[1];
+  const json=await readFile('dist/data/english-bank.json','utf8');
   const engine=new Function('document',script.split('const LS_KEYS=')[0]+';return {state,buildQuestions};')({getElementById:()=>({textContent:json})});
   engine.state.selected=new Set(['A5-ADDITIONAL']);
   engine.state.countMode='all';

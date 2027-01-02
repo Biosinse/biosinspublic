@@ -7,6 +7,8 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
+    "test:fast": "node --test tests/engineering-hardening.test.mjs tests/sitewide-design.test.mjs tests/homepage-refinement.test.mjs tests/open-library.test.mjs tests/daily-why.test.mjs tests/biology-discovery.test.mjs tests/accounts-pilot.test.mjs tests/kaala-kitab.test.mjs",
+    "check:media": "node scripts/check-external-media.mjs",
     "optimize:images": "node scripts/optimize-artwork.mjs",
     "build:production": "npm run build && npm run optimize:images"
   },

@@ -145,8 +145,20 @@ export default {async fetch(req,env){
   const a=await account(req,db);
   if(p==='/v1/me'&&req.method==='GET')return json(req,{username:a.username,created_at:a.created_at});
   if(p==='/v1/learning'&&req.method==='GET'){
-   const data=await db.batch([statement(db,'SELECT resource_id,progress,completed,updated_at FROM learning_progress WHERE account_id=? ORDER BY updated_at DESC LIMIT 500',a.id),statement(db,'SELECT resource_id,created_at FROM bookmarks WHERE account_id=? ORDER BY created_at DESC LIMIT 500',a.id),statement(db,'SELECT id,exam_id,total_questions,correct_answers,wrong_answers,skipped_questions,score,max_score,duration_seconds,attempted_at FROM exam_results WHERE account_id=? ORDER BY attempted_at DESC LIMIT 200',a.id)]);
-   return json(req,{progress:data[0].results,bookmarks:data[1].results,exam_results:data[2].results});
+   const rawLimit=url.searchParams.get('limit'),rawOffset=url.searchParams.get('offset');
+   const parseIntBound=(v,def,min,max)=>{if(v===null)return def;if(!/^\d+$/.test(v))fail(400,'Invalid pagination parameter');const n=Number(v);if(!Number.isSafeInteger(n)||n<min||n>max)fail(400,'Invalid pagination parameter');return n;};
+   const lim=parseIntBound(rawLimit,null,1,500),off=parseIntBound(rawOffset,0,0,100000);
+   const pLim=lim??500,eLim=lim??200;
+   const data=await db.batch([
+    statement(db,'SELECT resource_id,progress,completed,updated_at FROM learning_progress WHERE account_id=? ORDER BY updated_at DESC LIMIT ? OFFSET ?',a.id,pLim,off),
+    statement(db,'SELECT resource_id,created_at FROM bookmarks WHERE account_id=? ORDER BY created_at DESC LIMIT ? OFFSET ?',a.id,pLim,off),
+    statement(db,'SELECT id,exam_id,total_questions,correct_answers,wrong_answers,skipped_questions,score,max_score,duration_seconds,attempted_at FROM exam_results WHERE account_id=? ORDER BY attempted_at DESC LIMIT ? OFFSET ?',a.id,eLim,off),
+    statement(db,'SELECT COUNT(*) AS n FROM learning_progress WHERE account_id=?',a.id),
+    statement(db,'SELECT COUNT(*) AS n FROM bookmarks WHERE account_id=?',a.id),
+    statement(db,'SELECT COUNT(*) AS n FROM exam_results WHERE account_id=?',a.id)
+   ]);
+   const meta=(idx,limitVal)=>{const total=Number(data[idx]?.results?.[0]?.n||0);return {total,limit:limitVal,offset:off,has_more:off+limitVal<total};};
+   return json(req,{progress:data[0].results,bookmarks:data[1].results,exam_results:data[2].results,pagination:{progress:meta(3,pLim),bookmarks:meta(4,pLim),exam_results:meta(5,eLim)}});
   }
   if(p==='/v1/progress'&&req.method==='POST'){
    const b=await body(req);exactFields(b,['resource_id','progress','completed']);const r=resource(b.resource_id);

@@ -1,6 +1,7 @@
 "use strict";
 
-let BANK=null; try{BANK=JSON.parse(document.getElementById('embedded-bank').textContent);}catch(e){BANK={version:1,leaves:[]};}
+const bankEl=document.getElementById('embedded-bank');
+let BANK=null; try{const raw=(bankEl?.textContent||'').trim(); BANK=raw?JSON.parse(raw):{version:1,leaves:[]};}catch(e){BANK={version:1,leaves:[]};}
 let state={bank:BANK, selected:new Set(['A1']), perLeaf:{}, initialLetters:[], mode:'drills', order:'shuffled', countMode:'preset-50', count:50, studiedOnly:false, timingMode:'strict', current:null, resultsFilter:'all', resultsSub:null, sortKey:'leaf', sortDir:1};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function norm(s){return String(s==null?'':s).normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ');}
@@ -15,7 +16,12 @@ function leafById(id){return state.bank.leaves.find(l=>l.id===id);}
 function isPracticeKind(k){return k.startsWith('practice')||k==='delhi';}
 function isVocabKind(k){return !isPracticeKind(k);}
 // Stored imports share a review only when the original curriculum row matches.
-const publishedLeaves = new Map(BANK.leaves.map(leaf => [leaf.id, leaf]));
+let publishedLeaves = new Map(BANK.leaves.map(leaf => [leaf.id, leaf]));
+function setPublishedBank(data){
+  BANK=data||{version:1,leaves:[]};
+  publishedLeaves=new Map((BANK.leaves||[]).map(leaf=>[leaf.id,leaf]));
+  state.bank=BANK;
+}
 function reviewFor(leaf, row) {
   const review = BANK.reviews?.[leaf.id]?.[row[0]];
   if (!review) return null;
@@ -1063,8 +1069,40 @@ document.addEventListener('pointerdown',e=>{
   ripple.addEventListener('animationend',()=>ripple.remove(),{once:true});setTimeout(()=>ripple.remove(),600);
 },{passive:true});
 window.addEventListener('hashchange', route);
+async function loadExternalBank(){
+  const src=bankEl?.dataset?.bankSrc;
+  if(BANK?.leaves?.length||!src||typeof fetch!=='function') return true;
+  const builderEl=document.getElementById('view-builder');
+  if(builderEl) builderEl.innerHTML='<p class="muted loading-status" role="status">Loading vocabulary bank…</p>';
+  const cacheKey='bank-cache:'+src;
+  try{
+    const cached=await storageGet(cacheKey,null);
+    if(cached?.leaves?.length){ setPublishedBank(cached); return true; }
+  }catch{}
+  try{
+    const res=await fetch(src);
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    const data=await res.json();
+    if(!data||!Array.isArray(data.leaves)||!data.leaves.length) throw new Error('Invalid vocabulary bank data.');
+    setPublishedBank(data);
+    storageSet(cacheKey,data).catch(()=>{});
+    return true;
+  }catch(e){
+    if(builderEl) builderEl.innerHTML='<div class="card" role="alert"><h2>Could not load the vocabulary bank</h2><p class="muted">'+esc(e.message||'Please check your connection and try again.')+'</p><button class="btn" type="button" id="retryBankBtn">Retry</button></div>';
+    document.getElementById('retryBankBtn')?.addEventListener('click',async()=>{ if(await loadExternalBank()){ if(!location.hash) location.hash='#/builder'; else await route(); } });
+    return false;
+  }
+}
 (async function init(){
   try{ await Promise.race([idbOpen(), new Promise(r=>setTimeout(()=>r(false), 1500))]); }catch(e){}
-  try{ const stored=await storageGet('bank',null); if(stored && stored.leaves && stored.leaves.length) state.bank=repairLegacyBank(stored); }catch(e){}
+  let hasCustom=false;
+  try{ const stored=await storageGet('bank',null); if(stored && stored.leaves && stored.leaves.length){ state.bank=repairLegacyBank(stored); hasCustom=true; } }catch(e){}
+  if(!hasCustom){
+    const ok=await loadExternalBank();
+    if(!ok) return;
+  }else if(bankEl?.dataset?.bankSrc && !BANK?.leaves?.length){
+    // Background-load published bank reviews for custom-imported banks if available.
+    loadExternalBank().then(()=>{ state.bank=repairLegacyBank(state.bank); }).catch(()=>{});
+  }
   if(!location.hash) location.hash='#/builder'; else await route();
 })();

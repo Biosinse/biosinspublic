@@ -82,10 +82,71 @@ export default {async fetch(req,env){
  if(!ORIGINS.has(origin))fail(403,'Origin required');
  // Only selected existing session/learning routes are reused. Legacy password routes are inaccessible.
  if(['/v1/me','/v1/learning','/v1/progress','/v1/bookmark','/v1/logout'].includes(p))return legacy.fetch(req,env);
+ if(p==='/v1/passkey/devices'&&req.method==='GET'){
+  const a=await account(req,db);
+  const rows=(await statement(db,'SELECT credential_id,device_type,backed_up,transports,created_at,last_used_at FROM passkey_credentials WHERE account_id=? ORDER BY created_at ASC LIMIT 20',a.id).all()).results;
+  return json(req,{devices:rows.map(r=>({credential_id:r.credential_id,device_type:r.device_type,backed_up:Boolean(r.backed_up),transports:transports(JSON.parse(r.transports||'[]')),created_at:r.created_at,last_used_at:r.last_used_at}))});
+ }
  if(req.method!=='POST'||!p.startsWith('/v1/passkey/'))fail(404,'Not found');
  await limit(db,secret,'passkey-global','all',60,60);
  await run(db,'DELETE FROM passkey_challenges WHERE id IN (SELECT id FROM passkey_challenges WHERE expires_at<=? LIMIT 100)',now());
  const b=await body(req);
+ if(p==='/v1/passkey/devices/options'){
+  exactFields(b,[]);
+  const a=await account(req,db);
+  await limit(db,secret,'passkey-add',a.id,10,3600);
+  const existing=(await statement(db,'SELECT credential_id,transports FROM passkey_credentials WHERE account_id=? LIMIT 20',a.id).all()).results;
+  if(existing.length>=10)fail(400,'Maximum of 10 passkeys per account');
+  const options=await generateRegistrationOptions({rpName:'BioSins',rpID:RP,userName:a.username,userDisplayName:a.username,userID:new TextEncoder().encode(a.id),timeout:120000,attestationType:'none',supportedAlgorithmIDs:[-7],authenticatorSelection:{residentKey:'required',userVerification:'required'},excludeCredentials:existing.map(r=>({id:r.credential_id,transports:transports(JSON.parse(r.transports||'[]'))}))});
+  return json(req,await challenge(db,{purpose:'add',username:a.username,id:a.id,origin,options,existing:true}));
+ }
+ if(p==='/v1/passkey/devices/verify'){
+  exactFields(b,['ticket','credential']);
+  const a=await account(req,db);
+  const response=credential(b.credential);
+  const c=await consume(db,b.ticket,'add',origin);
+  if(c.account_id!==a.id)invalid();
+  let v;try{v=await verifyRegistrationResponse({response,expectedChallenge:c.challenge,expectedOrigin:c.origin,expectedRPID:RP,requireUserVerification:true,supportedAlgorithmIDs:[-7]})}catch{invalid()}
+  if(!v?.verified||!v.registrationInfo)invalid();const info=v.registrationInfo,cred=info.credential;
+  if(cred.id!==response.id||!['singleDevice','multiDevice'].includes(info.credentialDeviceType))invalid();
+  try{await run(db,'INSERT INTO passkey_credentials(credential_id,account_id,public_key,sign_count,transports,device_type,backed_up) VALUES(?,?,?,?,?,?,?)',cred.id,a.id,encode(cred.publicKey),cred.counter,JSON.stringify(transports(cred.transports)),info.credentialDeviceType,Number(info.credentialBackedUp));}
+  catch(e){if(/unique constraint/i.test(String(e)))fail(409,'This passkey is already registered');throw e}
+  return json(req,{ok:true,credential_id:cred.id,device_type:info.credentialDeviceType},201);
+ }
+ if(p==='/v1/passkey/devices/remove'){
+  exactFields(b,['credential_id']);
+  const a=await account(req,db);
+  if(!isID(b.credential_id))fail(400,'Invalid credential identifier');
+  const countRow=await first(db,'SELECT COUNT(*) AS n FROM passkey_credentials WHERE account_id=?',a.id);
+  if(!countRow||countRow.n<=1)fail(409,'Cannot remove your last passkey');
+  const r=await run(db,'DELETE FROM passkey_credentials WHERE credential_id=? AND account_id=? AND (SELECT COUNT(*) FROM passkey_credentials WHERE account_id=?)>1',b.credential_id,a.id,a.id);
+  if(!changes(r))fail(404,'Passkey not found or cannot remove last passkey');
+  return json(req,{ok:true});
+ }
+ if(p==='/v1/passkey/delete/options'){
+  exactFields(b,[]);
+  const a=await account(req,db);
+  await limit(db,secret,'passkey-delete',a.id,5,900);
+  const rows=(await statement(db,'SELECT credential_id,transports FROM passkey_credentials WHERE account_id=? LIMIT 20',a.id).all()).results;
+  if(!rows.length)invalid();
+  const options=await generateAuthenticationOptions({rpID:RP,timeout:120000,userVerification:'required',allowCredentials:rows.map(r=>({id:r.credential_id,transports:transports(JSON.parse(r.transports||'[]'))}))});
+  return json(req,await challenge(db,{purpose:'delete',username:a.username,id:a.id,origin,options,existing:true}));
+ }
+ if(p==='/v1/passkey/delete/verify'){
+  exactFields(b,['ticket','credential']);
+  const a=await account(req,db);
+  const response=credential(b.credential);
+  const c=await consume(db,b.ticket,'delete',origin);
+  if(c.account_id!==a.id)invalid();
+  if(response.response.userHandle!=null&&response.response.userHandle!==c.user_handle)invalid();
+  const r=await first(db,'SELECT k.* FROM passkey_credentials k JOIN accounts a ON a.id=k.account_id WHERE k.credential_id=? AND k.account_id=? AND a.status=? AND a.password_hash=?',response.id,a.id,'active',marker);
+  if(!r)invalid();
+  let v;try{v=await verifyAuthenticationResponse({response,expectedChallenge:c.challenge,expectedOrigin:c.origin,expectedRPID:RP,requireUserVerification:true,credential:{id:r.credential_id,publicKey:decode(r.public_key),counter:r.sign_count,transports:transports(JSON.parse(r.transports||'[]'))}})}catch{invalid()}
+  if(!v?.verified||!v.authenticationInfo||v.authenticationInfo.credentialDeviceType!==r.device_type)invalid();
+  const del=await run(db,'DELETE FROM accounts WHERE id=? AND password_hash=?',a.id,marker);
+  if(!changes(del))invalid();
+  return json(req,{ok:true,message:'Account and learning data deleted'},200,{'Set-Cookie':cookie('',0)});
+ }
  if(p==='/v1/passkey/register/options'){
  exactFields(b,['username','privacyAcknowledged']);if(b.privacyAcknowledged!==true)fail(400,'Read the privacy commitment first');
  const u=name(b.username);await limit(db,secret,'passkey-register','all',10,3600);

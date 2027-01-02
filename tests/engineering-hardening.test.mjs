@@ -42,7 +42,9 @@ test('shell emits clean Open Graph, Twitter card and JSON-LD metadata without du
   assert.doesNotMatch(homeHtml, /BioSins · BioSins/);
   assert.match(homeHtml, /<meta property="og:title" content="BioSins — Free education for everyone">/);
   assert.match(homeHtml, /<meta property="og:site_name" content="BioSins">/);
-  assert.match(homeHtml, /<meta property="og:image" content="https:\/\/www\.biosins\.com\/assets\/home-artwork-01-option-3\.webp">/);
+  assert.match(homeHtml, /<meta property="og:image" content="https:\/\/www\.biosins\.com\/assets\/og-biosins\.png">/);
+  assert.match(homeHtml, /<meta property="og:image:width" content="1200">/);
+  assert.match(homeHtml, /<meta property="og:image:height" content="630">/);
   assert.match(homeHtml, /<meta name="twitter:card" content="summary_large_image">/);
   assert.match(homeHtml, /<link rel="preload" as="image" href="\/assets\/home-artwork-01-option-3\.webp" fetchpriority="high">/);
   const ldMatch = homeHtml.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);
@@ -98,4 +100,20 @@ test('generated dist reflects production origin, headers and valid sitemap', asy
   const headers = await readFile(new URL('dist/_headers', root), 'utf8');
   assert.match(headers, /Strict-Transport-Security:/);
   assert.match(headers, /\/media-optimized\/\*/);
+  assert.match(headers, /\/assets\/bundles\/\*/);
+  const sitemap = await readFile(new URL('dist/sitemap.xml', root), 'utf8');
+  assert.match(sitemap, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
+  assert.ok(existsSync(new URL('assets/og-biosins.png', root)));
+  assert.ok(existsSync(new URL('dist/data/english-bank.json', root)));
+  assert.ok(existsSync(new URL('dist/data/library-questions-csir.json', root)));
+  assert.ok(existsSync(new URL('dist/data/library-questions-english.json', root)));
+  assert.ok(existsSync(new URL('lighthouserc.json', root)));
+  assert.ok(existsSync(new URL('scripts/check-external-media.mjs', root)));
+  assert.ok(existsSync(new URL('docs/security-headers.md', root)));
+});
+
+test('Daily Why space photo uses 1280px thumbnail instead of full 4928px original', async () => {
+  const dw = await readFile(new URL('data/daily-why.mjs', root), 'utf8');
+  assert.match(dw, /1280px-ISS-51_Moon/);
+  assert.doesNotMatch(dw, /width":4928/);
 });
