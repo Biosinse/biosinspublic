@@ -40,6 +40,7 @@ import {catalog,levels,exams,categories} from '../data/catalog.mjs';
 import {examDirectory} from '../data/exam-directory.mjs';
 import {releases} from '../components/open-library.mjs';
 import {buildLibraryData} from './library-index.mjs';
+import {flattenNavigation} from './nav-flatten.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const out=path.join(root,'dist');
 const origin=new URL(process.env.BIOSINS_SITE_ORIGIN || 'https://www.biosins.com').origin;
@@ -59,10 +60,12 @@ async function buildCssBundle(name,files){
 const landingPaths=new Set(['/','/biology/','/exams/','/exams/general/','/about/','/support/','/privacy/','/terms/','/accessibility/','/updates/','/contribute/','/account/','/research-careers/','/search/','/library/','/saved/','/saved/analytics/','/saved/review/','/tools/','/offline/','/404/']);
 const bundles={
   coreBase:await buildCssBundle('core-base',['site.css','premium.css','open-library.css']),
-  coreTheme:await buildCssBundle('core-theme',['navigation-cards.css','reading-theme.css','editorial-design.css','content-reading-contrast.css','quick-search.css','print.css']),
+  coreTheme:await buildCssBundle('core-theme',['navigation-cards.css','reading-theme.css','editorial-design.css','content-reading-contrast.css','quick-search.css','quick-jump.css','print.css']),
   readingTools:await buildCssBundle('reading-tools',['study-canvas.css','reading-navigation.css','reading-outline.css','study-index.css','reading-aids.css'])
 };
-const pages=makePages();
+const rawPages=makePages();
+const {pages,stats:navStats}=flattenNavigation(rawPages);
+console.log('nav-flatten:',JSON.stringify(navStats));
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin,bundles,includeReadingTools:!landingPaths.has(page.path)}));}
 // Publish the self-contained mock application at its existing English Practice route with an external shared bank.
 const mockSource=await readFile(path.join(root,'apps/kaala-kitab/index.html'),'utf8');
