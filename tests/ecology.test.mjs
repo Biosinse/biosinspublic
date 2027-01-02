@@ -37,7 +37,7 @@ test('A1 retains complete theory and local figures without unsafe Meta runtime o
  assert.doesNotMatch(html,/data-a1-answer=|class="a1-question-lab"/);
  assert.match(html,new RegExp('href="'+ecologyA2.url+'"'));
  assert.doesNotMatch(html,/single genetic unit|3-SECOND IDENTIFICATION|Most studies are snapshots|React Artifact|fonts\.googleapis|data:image\/| style=| onclick=/i);
- assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)[^>]*>/);
+ assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)(?![^>]*\btype="application\/ld\+json")[^>]*>/);
  assert.match(html,/<dialog id="a1-figure-dialog"/);
  assert.match(html,/data-bookmark="ecology-levels-of-organisation"/);
  assert.match(html,/data-complete="ecology-levels-of-organisation"/);

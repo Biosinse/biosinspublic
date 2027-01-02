@@ -4,7 +4,9 @@ import {readFile,readdir,stat} from 'node:fs/promises';
 import path from 'node:path';
 import {searchCatalog,sanitiseLearning,frapValues} from '../js/model.mjs';
 import {catalog} from '../data/catalog.mjs';
+import {fileURLToPath} from 'node:url';
 const root=new URL('../dist/',import.meta.url);
+const rootDir=fileURLToPath(root);
 async function allFiles(directory){const entries=await readdir(directory,{withFileTypes:true});return (await Promise.all(entries.map(async e=>e.isDirectory()?allFiles(new URL(e.name+'/',directory)):[new URL(e.name,directory)]))).flat();}
 test('intent and depth filters never leak results between pillars',()=>{
  assert.deepEqual(searchCatalog(catalog,{query:'FRAP',mode:'academics'}).map(i=>i.id),['membrane-academic']);
@@ -22,13 +24,14 @@ test('untrusted saved data cannot add arbitrary concept IDs or duplicate progres
 });
 test('all generated pages have working local links, assets and fragment targets',async()=>{
  const files=await allFiles(root);const html=new Map();
- for(const f of files)if(f.pathname.endsWith('.html'))html.set(f.pathname,await readFile(f,'utf8'));
+ for(const f of files)if(f.pathname.endsWith('.html')){const fp=fileURLToPath(f);html.set(fp,await readFile(fp,'utf8'));}
  assert.ok(html.size>=20);
  const failures=[];
  for(const [filename,content] of html){
+  const normFile=filename.replaceAll('\\','/');
   // Both routes serve the identical standalone mock app; static shell assertions do not fit its dynamic hash routes.
   // Its dedicated test compares the embedded bank, scripts, styling and canonical URLs across both routes.
-  if(['/exams/english-practice/index.html','/exams/general/study/english/mbook/index.html'].some(suffix=>filename.endsWith(suffix))){
+  if(['/exams/english-practice/index.html','/exams/general/study/english/mbook/index.html'].some(suffix=>normFile.endsWith(suffix))){
    assert.match(content,/<html lang="en" data-theme=/);
    assert.match(content,/<meta name="viewport"/);
    assert.match(content,/<main id="main">/);
@@ -39,8 +42,8 @@ test('all generated pages have working local links, assets and fragment targets'
   assert.equal((content.match(/<h1[\s>]/g)||[]).length,1,filename+' must have one H1');
   for(const m of content.matchAll(/(?:href|src)="([^"]+)"/g)){
    const raw=m[1];if(!raw.startsWith('/')&&!raw.startsWith('#'))continue;
-   const url=new URL(raw,'https://test.invalid'+filename.split('/dist')[1]);
-   let target=path.join(root.pathname,decodeURIComponent(url.pathname));
+   const url=new URL(raw,'https://test.invalid'+normFile.split('/dist')[1]);
+   let target=path.join(rootDir,decodeURIComponent(url.pathname));
    if(url.pathname.endsWith('/'))target=path.join(target,'index.html');
    try{await stat(target);}catch{failures.push(filename+' → '+raw);continue;}
    if(url.hash&&target.endsWith('.html')){const dest=html.get(target)||await readFile(target,'utf8');if(!dest.includes('id="'+decodeURIComponent(url.hash.slice(1))+'"'))failures.push(filename+' → missing anchor '+raw);}

@@ -31,7 +31,8 @@
 .biology-landing-page [hidden]{display:none!important}
 .biology-landing-page .bio-discover-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .biology-landing-page .bio-discover-card figure{margin:0;padding:12px 12px 0;background:transparent}
-.biology-landing-page .bio-discover-card figure img{display:block;width:auto;max-width:100%;height:auto;max-height:360px;aspect-ratio:auto;object-fit:contain;background:transparent;border-radius:12px;margin:auto}
+.biology-landing-page .bio-discover-image-link{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:color-mix(in srgb,var(--studio-category-green) 45%,transparent)}
+.biology-landing-page .bio-discover-card figure img{display:block;width:auto;max-width:100%;height:auto;max-height:100%;aspect-ratio:auto;object-fit:contain;background:transparent;border-radius:12px;margin:auto}
 .biology-landing-page .bio-discover-card h3{font-size:clamp(22px,2vw,30px)}
 .biology-landing-page .bio-discover{padding-bottom:clamp(32px,5vw,64px)}
 @media(max-width:900px){.biology-landing-page .bio-daily-grid{grid-template-columns:1fr}.biology-landing-page .bio-fact-image img{max-height:320px}}
@@ -40,5 +41,4 @@
 
 .biology-landing-page .bio-article-link{display:inline-flex;margin-top:15px;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:650;color:var(--studio-category-ink)}
 .biology-landing-page .bio-fact-image>a{display:block;flex:1 1 auto;min-height:0}
-.biology-landing-page .bio-discover-image-link{display:block}
 .biology-landing-page .bio-discover-card h3 a{color:inherit}

@@ -119,12 +119,14 @@ export default {async fetch(req,env){
  if(await first(db,'SELECT credential_id FROM passkey_credentials WHERE credential_id=?',cred.id))fail(409,'Create a new passkey for recovery');
  // All mutations are conditional on the newly rotated, unguessable recovery verifier.
  // A stale or competing recovery has no effect, and failed inserts roll back the batch.
- const result=await db.batch([
+ let result;
+ try{result=await db.batch([
  statement(db,'UPDATE recovery_keys SET key_hash=?,created_at=? WHERE account_id=? AND key_hash=? AND EXISTS(SELECT 1 FROM accounts WHERE id=? AND status=? AND password_hash=?)',next,n,id,c.authorization_hash,id,'active',marker),
  statement(db,'DELETE FROM passkey_credentials WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next),
  statement(db,'INSERT INTO passkey_credentials(credential_id,account_id,public_key,sign_count,transports,device_type,backed_up) SELECT ?,?,?,?,?,?,? FROM recovery_keys WHERE account_id=? AND key_hash=?',cred.id,id,encode(cred.publicKey),cred.counter,JSON.stringify(transports(cred.transports)),info.credentialDeviceType,Number(info.credentialBackedUp),id,next),
  statement(db,'DELETE FROM sessions WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next),
- statement(db,'DELETE FROM passkey_challenges WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next)]);
+ statement(db,'DELETE FROM passkey_challenges WHERE account_id=? AND EXISTS(SELECT 1 FROM recovery_keys WHERE account_id=? AND key_hash=?)',id,id,next)]);}
+ catch(e){if(/unique constraint/i.test(String(e)))fail(409,'Create a new passkey for recovery');throw e}
  if(changes(result[0])!==1||changes(result[2])!==1)invalid();
  return json(req,{username:c.username,recovery_key:k,message:'Account recovered; save the new recovery key and sign in again'},200,{'Set-Cookie':cookie('',0)});}
  if(p==='/v1/passkey/login/options'){

@@ -55,7 +55,7 @@ test('A3 retains complete structure, reviewed figures, references and adjacent-n
  assert.match(html,/<dialog id="a3-figure-dialog"/);
  assert.match(html,/Next \/ A4 · In preparation/);
  assert.doesNotMatch(html,/data:image\/|React Artifact|fonts\.googleapis| style=| onclick=/i);
- assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)[^>]*>/);
+ assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)(?![^>]*\btype="application\/ld\+json")[^>]*>/);
  assert.doesNotMatch(html,/\[\d+,\s*\d+\]/);
  for(const word of ['quiescence','diapause','pseudoreplication','reciprocal transplant','common-garden','apparent competition','complementary','cross-tolerance','reaction norm','nonadditivity','R*','difference-in-differences'])assert.ok(html.toLowerCase().includes(word.toLowerCase()),word);
  const reviewedFiles={

@@ -10,7 +10,6 @@ await mkdir(out,{recursive:true});
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const eligible=/^assets\/(?:home-artwork-|biosins-|artwork-)[a-z0-9-]+\.(?:png|webp|jpg|jpeg)$/i;
 const remote=/^https:\/\/media\.biosins\.com\/media\/v1\/([a-f0-9]{64})\/(assets\/[a-z0-9./_-]+)$/i;
-const imageUrl=/(?:https:\/\/media\.biosins\.com\/media\/v1\/[a-f0-9]{64}\/)?\/?assets\/(?:home-artwork-|biosins-|artwork-)[a-z0-9-]+\.(?:png|webp|jpg|jpeg)(?![a-z0-9_.?/-])/gi;
 const hero='/assets/home-artwork-01-option-3.webp';
 const fullSizeOnly=new Set(['/assets/home-artwork-02-dna-aquatic.png','/assets/home-artwork-03-appointment-order.webp']);
 async function walk(dir){const result=[];for(const e of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isDirectory()){if(!['assets','media-optimized','data','js'].includes(e.name))result.push(...await walk(p));}else if(/\.(html|css)$/.test(e.name))result.push(p);}return result;}
@@ -74,12 +73,12 @@ for(const source of sources){
 }
 const sizes='(max-width: 580px) 780px, 100vw';
 const srcset=variants=>variants.map(v=>v.url+' '+v.width+'w').join(', ');
-function attrs(tag,name,value){return new RegExp('\\s'+name+'="[^"]*"','i').test(tag)?tag.replace(new RegExp('\\s'+name+'="[^"]*"','i'),' '+name+'="'+value+'"'):tag.replace(/>$/,' '+name+'="'+value+'">');}
+function attrs(tag,name,value){return new RegExp('\\s'+name+'="[^"]*"','i').test(tag)?tag.replace(new RegExp('\\s'+name+'="[^"]*"','i'),' '+name+'="'+value+'"'):tag.replace(/\s*\/?>$/,' '+name+'="'+value+'">');}
 for(const f of files){
  const original=await readFile(f,'utf8');let changed=original;
  if(f.endsWith('.css')){
   changed=changed.replace(/url\(\s*["']?([^"')\s]+)["']?\s*\)/g,(all,url)=>mappings.has(url)?'url("'+mappings.get(url).primary.url+'")':all);
-  if(f.endsWith('/home-studio.css'))changed+='\n/* Keep the approved full-bleed hero layout with AVIF fallback. */\n.studio-hero-art>picture{display:contents}\n';
+  if(f.replaceAll('\\','/').endsWith('/home-studio.css'))changed+='\n/* Keep the approved full-bleed hero layout with AVIF fallback. */\n.studio-hero-art>picture{display:contents}\n';
  }else{
   changed=changed.replace(/<img\b[^>]*\bsrc="([^"]+)"[^>]*>/gi,(tag,source)=>{
    const e=mappings.get(source);if(!e)return tag;
@@ -95,6 +94,13 @@ for(const f of files){
    }
    return img;
   });
+  if(mappings.has(hero)){
+   const e=mappings.get(hero);
+   const preloadTag=e.avif.length
+    ?'<link rel="preload" as="image" type="image/avif" imagesrcset="'+srcset(e.avif)+'" imagesizes="'+sizes+'" fetchpriority="high">'
+    :(e.webp.length>1?'<link rel="preload" as="image" type="image/webp" imagesrcset="'+srcset(e.webp)+'" imagesizes="'+sizes+'" fetchpriority="high">':'<link rel="preload" as="image" href="'+e.primary.url+'" fetchpriority="high">');
+   changed=changed.replace('<link rel="preload" as="image" href="'+hero+'" fetchpriority="high">',preloadTag);
+  }
  }
  if(changed!==original)await writeFile(f,changed);
 }

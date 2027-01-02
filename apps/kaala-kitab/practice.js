@@ -863,6 +863,7 @@ function validateBackup(o){
 async function importBackupFile(file){
   const msg=document.getElementById('myMsg');
   try{
+    if(file.size>50*1024*1024) throw new Error('Backup file exceeds the 50 MB safety limit.');
     const text=await file.text(); const obj=JSON.parse(text);
     if(!obj || typeof obj!=='object' || !obj.id || !Array.isArray(obj.questions) || !obj.answers || !obj.scoring) throw new Error('Not a valid vocabulary practice result backup.');
     if(obj.scoring.plus!==2 || obj.scoring.minus!==-0.5 || obj.scoring.zero!==0) throw new Error('Scoring scheme does not match +2 / \u22120.5 / 0.');
@@ -874,7 +875,7 @@ async function importBackupFile(file){
 async function renderPrint(id){
   const el=document.getElementById('view-print'); const att=await getAttempt(id); if(!att){ el.innerHTML='<p>Result not found.</p>'; return; }
   const s=scoreAttempt(att);
-  el.innerHTML='<div class="print-only"><h1>BioSins | English Vocabulary Practice \u2014 Result</h1></div><h2>Result \u2014 '+new Date(att.submittedAt||att.createdAt).toLocaleString()+'</h2><p>'+esc(att.mode)+letterSuffix(att.scope)+' \u2022 '+att.questions.length+' questions \u2022 Topics: '+esc(att.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</p><div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+(s.accuracy==null?' \u2014 ':s.accuracy.toFixed(1)+'%')+'</div></div><div class="card"><div class="muted">Coverage</div><div class="big">'+s.coverage.toFixed(1)+'%</div></div></div><p>Elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+(s.avgActive==null?' \u2014 ':s.avgActive.toFixed(1)+' sec')+' \u2022 Scoring +2 / \u22120.5 / 0</p><div class="no-print" style="display:flex;gap:8px"><button class="btn" id="printNowBtn" type="button">Print / Save as PDF</button><a class="btn secondary" href="#/results/'+att.id+'">Back to result</a></div><h3>Subsection breakdown</h3><table><thead><tr><th>Subsection</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Score</th></tr></thead><tbody>'+groupByLeaf(att).map(g=>{ let c=0,w=0,sk=0; for(const q of g.qs){ const o=outcomeFor(att,q); if(o==='correct')c++; else if(o==='wrong')w++; else sk++; } return '<tr><td>'+esc(g.leafCode)+' \u2014 '+esc(g.leafTitle)+'</td><td>'+g.qs.length+'</td><td>'+c+'</td><td>'+w+'</td><td>'+sk+'</td><td>'+(c*2+w*(-0.5)).toFixed(1)+'</td></tr>'; }).join('')+'</tbody></table><h3>Review</h3>'+att.questions.map((q,i)=>{ const o=outcomeFor(att,q); const a=att.answers[q.qid]; const cand=q.type==='mcq'? (a.selected!=null? q.options[a.selected]:'Skipped') : ((a.text||'').trim()?a.text:'Skipped'); const corr=q.type==='mcq'? q.options[q.correctIndex]:q.answerText; return '<div class="review"><div class="loc">'+esc(q.loc)+'</div><p><strong>Q'+(i+1)+' ('+o+')</strong> '+esc(q.prompt)+'</p><p>Your answer: '+esc(String(cand))+' \u2022 Correct: '+esc(String(corr))+' \u2022 Active '+(((a.activeMs||0)/1000).toFixed(1))+' sec</p></div>'; }).join('');
+  el.innerHTML='<div class="print-only"><h1>BioSins | English Vocabulary Practice \u2014 Result</h1></div><h2>Result \u2014 '+new Date(att.submittedAt||att.createdAt).toLocaleString()+'</h2><p>'+esc(att.mode)+letterSuffix(att.scope)+' \u2022 '+att.questions.length+' questions \u2022 Topics: '+esc(att.scope.leafIds.map(id=>{const l=leafById(id); return l?l.code:id;}).join(', '))+'</p><div class="kpi"><div class="card"><div class="muted">Net score</div><div class="big">'+s.score.toFixed(1)+' / '+s.max+'</div></div><div class="card"><div class="muted">Correct / Incorrect / Skipped</div><div class="big">'+s.correct+' / '+s.wrong+' / '+s.skipped+'</div></div><div class="card"><div class="muted">Accuracy</div><div class="big">'+(s.accuracy==null?' \u2014 ':s.accuracy.toFixed(1)+'%')+'</div></div><div class="card"><div class="muted">Coverage</div><div class="big">'+s.coverage.toFixed(1)+'%</div></div></div><p>Elapsed '+fmtDur(s.elapsedSec)+' \u2022 Avg active per attempted '+(s.avgActive==null?' \u2014 ':s.avgActive.toFixed(1)+' sec')+' \u2022 Scoring +2 / \u22120.5 / 0</p><div class="no-print" style="display:flex;gap:8px"><button class="btn" id="printNowBtn" type="button">Print / Save as PDF</button><a class="btn secondary" href="#/results/'+esc(att.id)+'">Back to result</a></div><h3>Subsection breakdown</h3><table><thead><tr><th>Subsection</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Score</th></tr></thead><tbody>'+groupByLeaf(att).map(g=>{ let c=0,w=0,sk=0; for(const q of g.qs){ const o=outcomeFor(att,q); if(o==='correct')c++; else if(o==='wrong')w++; else sk++; } return '<tr><td>'+esc(g.leafCode)+' \u2014 '+esc(g.leafTitle)+'</td><td>'+g.qs.length+'</td><td>'+c+'</td><td>'+w+'</td><td>'+sk+'</td><td>'+(c*2+w*(-0.5)).toFixed(1)+'</td></tr>'; }).join('')+'</tbody></table><h3>Review</h3>'+att.questions.map((q,i)=>{ const o=outcomeFor(att,q); const a=att.answers[q.qid]; const cand=q.type==='mcq'? (a.selected!=null? q.options[a.selected]:'Skipped') : ((a.text||'').trim()?a.text:'Skipped'); const corr=q.type==='mcq'? q.options[q.correctIndex]:q.answerText; return '<div class="review"><div class="loc">'+esc(q.loc)+'</div><p><strong>Q'+(i+1)+' ('+o+')</strong> '+esc(q.prompt)+'</p><p>Your answer: '+esc(String(cand))+' \u2022 Correct: '+esc(String(corr))+' \u2022 Active '+(((a.activeMs||0)/1000).toFixed(1))+' sec</p></div>'; }).join('');
   document.getElementById('printNowBtn')?.addEventListener('click',()=>window.print());
 }
 
@@ -884,22 +885,44 @@ function headingToLeafJS(txt){
   const m=[["A1.","A1"],["A2.","A2"],["A3.","A3"],["A4.","A4"],["B1.","B1"],["B2.","B2"],["B3. Exam wise","B3-EXAM"],["B3. Practice","B3-PRACTICE"],["C1.","C1"],["C2.","C2"],["C3.","C3"],["C4.","C4"],["C5.","C5"],["C6.","C6"],["C7.","C7"],["C8.","C8"],["C9.","C9"],["D1.","D1"],["D2.","D2"],["D3.","D3"],["D4.","D4"],["E.","E"],["i. List of Common","F-i"],["Homonym Questions","F-DELHI"],["ii. List of 500","F-ii"],["iii. List of Phobia","F-iii"],["iv. List of Mania","F-iv"],["v. List of Phile","F-v"],["vi. Words for Killing","F-vi"],["vii. Words Denoting Age","F-vii"],["viii. Words Related to Sleep","F-viii"],["ix. Words Denoting Places","F-ix"],["x. List of Logy","F-x"],["xi. List of Graphy","F-xi"],["xii. Form of Government","F-xii"],["xiii. Form of Worship","F-xiii"],["xiv. Name of Scientific","F-xiv"],["xv. Literary","F-xv"],["xvi. Foreign","F-xvi"],["G.","G"]];
   for(const [pfx,lid] of m) if(t.startsWith(pfx)) return lid; return null;
 }
+const MAX_DOCX_BYTES=25*1024*1024;
+const MAX_ZIP_ENTRIES=2000;
+const MAX_UNCOMPRESSED_BYTES=64*1024*1024;
+async function readStreamBounded(stream,limitBytes){
+  const reader=stream.getReader(); const chunks=[]; let total=0;
+  for(;;){
+    const {value,done}=await reader.read(); if(done) break;
+    total+=value.byteLength;
+    if(total>limitBytes){ await reader.cancel(); throw new Error('DOCX contents exceed safety size limit.'); }
+    chunks.push(value);
+  }
+  const merged=new Uint8Array(total); let offset=0;
+  for(const chunk of chunks){ merged.set(chunk,offset); offset+=chunk.byteLength; }
+  return merged;
+}
 async function unzipDocx(buf){
+  if(buf.byteLength>MAX_DOCX_BYTES) throw new Error('DOCX file exceeds the 25 MB safety limit.');
   const view=new DataView(buf); let eocd=-1; for(let i=buf.byteLength-22;i>=Math.max(0,buf.byteLength-66000);i--){ if(view.getUint32(i,true)===0x06054b50){ eocd=i; break; } }
   if(eocd<0) throw new Error('Not a valid DOCX (no ZIP directory).');
   const cdCount=view.getUint16(eocd+10,true); const cdOff=view.getUint32(eocd+16,true);
-  const out=new Map(); let off=cdOff;
+  if(cdCount>MAX_ZIP_ENTRIES) throw new Error('DOCX contains too many archive entries.');
+  if(cdOff<0||cdOff+4>buf.byteLength) throw new Error('Invalid ZIP central directory offset.');
+  const out=new Map(); let off=cdOff; let totalOut=0;
   for(let n=0;n<cdCount;n++){
+    if(off+46>buf.byteLength) throw new Error('Truncated ZIP central directory.');
     if(view.getUint32(off,true)!==0x02014b50) break;
     const method=view.getUint16(off+10,true); const compSize=view.getUint32(off+20,true);
     const fnLen=view.getUint16(off+28,true); const exLen=view.getUint16(off+30,true); const comLen=view.getUint16(off+32,true);
     const localOff=view.getUint32(off+42,true);
+    if(off+46+fnLen+exLen+comLen>buf.byteLength) throw new Error('Invalid ZIP filename entry.');
     const fnBytes=new Uint8Array(buf, off+46, fnLen); const fname=new TextDecoder().decode(fnBytes);
+    if(localOff+30>buf.byteLength) throw new Error('Invalid ZIP local file header.');
     const lview=new DataView(buf, localOff); const lfnLen=lview.getUint16(26,true); const lexLen=lview.getUint16(28,true); const dataStart=localOff+30+lfnLen+lexLen;
+    if(dataStart+compSize>buf.byteLength) throw new Error('Truncated ZIP entry data.');
     const comp=new Uint8Array(buf, dataStart, compSize);
     let text='';
-    if(method===0) text=new TextDecoder().decode(comp);
-    else if(method===8){ const ds=new DecompressionStream('deflate-raw'); const dec=await new Response(new Blob([comp]).stream().pipeThrough(ds)).arrayBuffer(); text=new TextDecoder().decode(dec); }
+    if(method===0){ totalOut+=comp.byteLength; if(totalOut>MAX_UNCOMPRESSED_BYTES) throw new Error('DOCX contents exceed safety size limit.'); text=new TextDecoder().decode(comp); }
+    else if(method===8){ const ds=new DecompressionStream('deflate-raw'); const dec=await readStreamBounded(new Blob([comp]).stream().pipeThrough(ds),MAX_UNCOMPRESSED_BYTES-totalOut); totalOut+=dec.byteLength; text=new TextDecoder().decode(dec); }
     else throw new Error('Unsupported ZIP method '+method);
     out.set(fname, text); off+=46+fnLen+exLen+comLen;
   }
@@ -952,7 +975,9 @@ function jsCleanPracticeRow(leaf, d, pos){
 async function importDocxFile(file, statusEl){
   statusEl.innerHTML='<p>Reading DOCX\u2026 this may take a few seconds.</p>';
   try{
+    if(file.size>MAX_DOCX_BYTES) throw new Error('DOCX file exceeds the 25 MB safety limit.');
     const buf=await file.arrayBuffer(); const files=await unzipDocx(buf); const xml=files.get('word/document.xml'); if(!xml) throw new Error('word/document.xml not found in DOCX.');
+    if(/<!(?:DOCTYPE|ENTITY)\b/i.test(xml)) throw new Error('Unsafe XML declarations are not permitted in DOCX files.');
     const parser=new DOMParser(); const doc=parser.parseFromString(xml,'application/xml'); if(doc.getElementsByTagName('parsererror').length) throw new Error('Could not parse document.xml.');
     const body=doc.getElementsByTagName('w:body')[0]||doc.documentElement; const raw={}; for(const l of state.bank.leaves) raw[l.id]=[];
     let cur=null, curH4=null;

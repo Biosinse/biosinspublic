@@ -47,7 +47,7 @@ test('A2 includes the complete manuscript structure, accessible controls and cor
  assert.match(html,/data-bookmark="ecology-physical-environment"/);
  for(const concept of ['thermoneutral','photoperiod','attenuation','Arrhenius','plasmolysis','sodicity','alkalinity','nitrification','critical depth','aerenchyma','pressure','water potential','factorial'])assert.ok(html.toLowerCase().includes(concept.toLowerCase()),concept);
  assert.doesNotMatch(html,/data:image\/|fonts\.googleapis|React Artifact| style=| onclick=/i);
- assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)[^>]*>/);
+ assert.doesNotMatch(html,/<script(?![^>]*\bsrc=)(?![^>]*\btype="application\/ld\+json")[^>]*>/);
  // These A1 content, styles and interactions must remain byte-for-byte unchanged.
  const reviewedFiles={
   'components/ecology-a1.html':'fe2fcf479f04d75f2a83131d719457ac296439e2',

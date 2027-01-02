@@ -7,3 +7,4 @@ dist/
 .openai/*.local.json
 work/
 outputs/
+backend/accounts/out/

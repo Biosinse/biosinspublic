@@ -45,6 +45,9 @@ html[data-reading-dark=true] .theme-floater button[aria-pressed=true]{background
 @media(max-width:680px){.theme-floater{right:10px;bottom:calc(69px + env(safe-area-inset-bottom))}.theme-floater button{width:44px;height:44px}.general-exams-page:has(.ka-editorial) .theme-floater{bottom:calc(69px + env(safe-area-inset-bottom));right:10px}html[data-theme=biosins] .theme-floater{bottom:calc(12px + env(safe-area-inset-bottom))}}
 body:has(dialog[open]) .theme-floater{visibility:hidden}
 @media print{.theme-floater{display:none!important}}
+/* Reserve bottom clearance so fixed appearance toggle and back-to-top button never cover footer links at scroll bottom. */
+.site-footer{padding-bottom:calc(148px + env(safe-area-inset-bottom))}
+@media(max-width:680px){.site-footer{padding-bottom:calc(132px + env(safe-area-inset-bottom))}}
 
 /* Sitewide semantic contrast palette; retain original art, photographs and SVG fills. */
 html[data-reading-dark=true]{--link:#c0e2b4;--soft:#2b4638;--accent-text:#bcdcae;--gold-text:#f0d296;--good-bg:#294d38;--good-text:#c7edbf;--bad-bg:#512e30;--bad-text:#ffc9c3;--warning-bg:#4f3e29;--warning-text:#ffe0a6;--violet-bg:#3a344f;--violet-text:#e3d2ff;--blue-bg:#263e52;--blue-text:#c9e6ff;--teal-bg:#244743;--teal-text:#b9ede4}

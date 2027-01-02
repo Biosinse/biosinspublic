@@ -1,0 +1,36 @@
+# Enforce consistent LF line endings across Windows, macOS, and Linux so
+# integrity SHA checks in data/past-papers.mjs and component parsers match CI.
+* text=auto eol=lf
+
+*.json text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sql text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+*.py text eol=lf
+*.xml text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.docx binary
+*.mp3 binary
+*.mp4 binary
+*.wav binary
+*.webm binary
+*.zip binary
