@@ -21,16 +21,6 @@ const QUICK_JUMPS = new Map([
     ['Home Science', '/exams/kset/home-science/'],
     ['Paper II', '/exams/kset/paper-ii/'],
     ['Bio-Tools', '/tools/']
-  ]],
-  ['/exams/general/', [
-    ['SSC', '/exams/general/central/ssc/'],
-    ['UPSC', '/exams/general/central/upsc/'],
-    ['Banking (IBPS)', '/exams/general/central/banking/'],
-    ['Railways', '/exams/general/central/railways/'],
-    ['FDA / SDA (Karnataka)', '/exams/general/state/karnataka/fda-sda/'],
-    ['English Practice', '/exams/english-practice/'],
-    ['Kannada', '/exams/general/state/karnataka/fda-sda/paper-2/kannada/'],
-    ['Current Affairs', '/exams/general/study/current-affairs/']
   ]]
 ]);
 

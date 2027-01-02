@@ -76,15 +76,10 @@ test('homepage avoids CLS on biology artwork and lazy-loads hidden Daily Why ima
   }
 });
 
-test('Kaala Kitab DOCX importer and backup loader enforce safety limits and escape result IDs', async () => {
-  const js = await readFile(new URL('apps/kaala-kitab/practice.js', root), 'utf8');
-  assert.match(js, /MAX_DOCX_BYTES/);
-  assert.match(js, /MAX_ZIP_ENTRIES/);
-  assert.match(js, /MAX_UNCOMPRESSED_BYTES/);
-  assert.match(js, /readStreamBounded/);
-  assert.match(js, /Unsafe XML declarations/);
-  assert.match(js, /Backup file exceeds the 50 MB safety limit/);
-  assert.match(js, /href="#\/results\/'\+esc\(att\.id\)\+'"/);
+test('Biology-only build excludes general exam artifacts and English bank', async () => {
+  assert.equal(existsSync(new URL('apps/kaala-kitab', root)), false);
+  assert.equal(existsSync(new URL('dist/data/english-bank.json', root)), false);
+  assert.equal(existsSync(new URL('dist/exams/general', root)), false);
 });
 
 test('optimize-artwork handles cross-platform CSS paths and self-closing img tags', async () => {
@@ -104,9 +99,9 @@ test('generated dist reflects production origin, headers and valid sitemap', asy
   const sitemap = await readFile(new URL('dist/sitemap.xml', root), 'utf8');
   assert.match(sitemap, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
   assert.ok(existsSync(new URL('assets/og-biosins.png', root)));
-  assert.ok(existsSync(new URL('dist/data/english-bank.json', root)));
   assert.ok(existsSync(new URL('dist/data/library-questions-csir.json', root)));
-  assert.ok(existsSync(new URL('dist/data/library-questions-english.json', root)));
+  assert.equal(existsSync(new URL('dist/data/english-bank.json', root)), false);
+  assert.equal(existsSync(new URL('dist/data/library-questions-english.json', root)), false);
   assert.ok(existsSync(new URL('lighthouserc.json', root)));
   assert.ok(existsSync(new URL('scripts/check-external-media.mjs', root)));
   assert.ok(existsSync(new URL('docs/security-headers.md', root)));

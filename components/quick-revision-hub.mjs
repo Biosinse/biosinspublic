@@ -2,7 +2,6 @@ import {csirMechanisms,csirFormulae,csirRecall} from '../data/csir-quick-revisio
 import {oneLinerOverview,addOneLinerUnits} from './csir-one-liners.mjs';
 import {escape, pageIntro, preparationBanner} from './ui.mjs';
 import {scientificIcon} from './scientific-icons.mjs';
-import {recruitmentSubgroups} from './general-exams.mjs';
 
 // Stable slugs keep all existing bookmarks and artwork intact.
 export const revisionCategories=[
@@ -100,7 +99,4 @@ export function applyQuickRevisionHubs(pages){
   const parent=byPath.get(p.path.slice(0,-'quick-revision/'.length));
   if(parent)hub(p.path,parent,false,p);
  }
- // Only concrete exam routes receive Quick Revision. Existing scientific subject and unit routes remain intact.
- const generalPaths=new Set(['/exams/general/state/karnataka/fda-sda/',...Object.entries(recruitmentSubgroups).flatMap(([group,items])=>items.map(item=>'/exams/general/'+group+'/'+item[0]+'/'))]);
- for(const path of generalPaths){const p=byPath.get(path);if(!p)continue;const url=path+'quick-revision/';hub(url,p,true);insertLink(p,url);}
 }

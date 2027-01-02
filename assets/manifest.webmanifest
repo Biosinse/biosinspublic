@@ -1,7 +1,7 @@
 {
-  "name": "BioSins — Free Biology & Competitive Exam Learning",
+  "name": "BioSins — Free Biology & Life Sciences Learning",
   "short_name": "BioSins",
-  "description": "Free, notes-first education for Biology, Life Sciences, and general competitive examinations.",
+  "description": "Free, notes-first Biology and Life Sciences education, exam preparation, and lab calculators.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -9,7 +9,7 @@
   "background_color": "#faf9f5",
   "theme_color": "#163d32",
   "lang": "en-IN",
-  "categories": ["education", "reference"],
+  "categories": ["education", "science", "reference"],
   "icons": [
     {
       "src": "/assets/favicon.svg",
@@ -26,10 +26,10 @@
   ],
   "shortcuts": [
     {
-      "name": "Search Library",
+      "name": "Search Biology Library",
       "short_name": "Library",
       "url": "/library/",
-      "description": "Search notes, exams and reviewed questions"
+      "description": "Search notes, exams and reviewed CSIR questions"
     },
     {
       "name": "Bio-Calculators & Tools",
@@ -44,10 +44,10 @@
       "description": "Spaced-repetition flashcards and study streak"
     },
     {
-      "name": "English Practice",
-      "short_name": "English",
-      "url": "/exams/english-practice/",
-      "description": "Timed vocabulary mock tests"
+      "name": "Research Careers",
+      "short_name": "Careers",
+      "url": "/research-careers/",
+      "description": "Biology research institutes & universities in India"
     }
   ]
 }

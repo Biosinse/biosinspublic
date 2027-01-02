@@ -17,7 +17,6 @@ import {unit09VirusesAssets} from '../components/unit09-viruses-chapter.mjs';
 import {unit09MicrobialAssets} from '../components/unit09-microbial-chapter.mjs';
 import {unit09TaxonomyAssets} from '../components/unit09-taxonomy-chapter.mjs';
 import {unit09HumanEvolutionAssets} from '../components/unit09-human-evolution-chapter.mjs';
-import {kannadaPracticeData} from '../data/kannada-practice-bank.mjs';
 import {csirPracticeTaxonomy,csirPracticeRecords,csirPracticeCoverage,csirPracticeSyllabus} from '../data/csir-pyp-practice-bank.mjs';
 import {paperAssets} from '../data/past-papers.mjs';
 import {unit09CoevolutionAssets} from '../components/unit09-coevolution-chapter.mjs';
@@ -32,7 +31,6 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {compileEnglishBank} from './english-editorial.mjs';
 import {buildExamSelection} from '../components/exam-selection.mjs';
 import {makePages} from '../components/pages.mjs';
 import {shell} from '../components/ui.mjs';
@@ -57,7 +55,7 @@ async function buildCssBundle(name,files){
   await writeFile(path.join(bundleDir,fileName),combined);
   return '/assets/bundles/'+fileName;
 }
-const landingPaths=new Set(['/','/biology/','/exams/','/exams/general/','/about/','/support/','/privacy/','/terms/','/accessibility/','/updates/','/contribute/','/account/','/research-careers/','/search/','/library/','/saved/','/saved/analytics/','/saved/review/','/tools/','/offline/','/404/']);
+const landingPaths=new Set(['/','/biology/','/exams/','/about/','/support/','/privacy/','/terms/','/accessibility/','/updates/','/contribute/','/account/','/research-careers/','/search/','/library/','/saved/','/saved/analytics/','/saved/review/','/tools/','/offline/','/404/']);
 const bundles={
   coreBase:await buildCssBundle('core-base',['site.css','premium.css','open-library.css']),
   coreTheme:await buildCssBundle('core-theme',['navigation-cards.css','reading-theme.css','editorial-design.css','content-reading-contrast.css','quick-search.css','quick-jump.css','print.css']),
@@ -67,46 +65,15 @@ const rawPages=makePages();
 const {pages,stats:navStats}=flattenNavigation(rawPages);
 console.log('nav-flatten:',JSON.stringify(navStats));
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin,bundles,includeReadingTools:!landingPaths.has(page.path)}));}
-// Publish the self-contained mock application at its existing English Practice route with an external shared bank.
-const mockSource=await readFile(path.join(root,'apps/kaala-kitab/index.html'),'utf8');
-const mockBank=await compileEnglishBank();
-const mockBankJson=JSON.stringify(mockBank).replaceAll('<','\\u003c');
-const bankHash=shortHash(mockBankJson);
 await mkdir(path.join(out,'data'),{recursive:true});
-await writeFile(path.join(out,'data/english-bank.json'),mockBankJson);
-const bankSrc=`/data/english-bank.json?v=${bankHash}`;
-const mockRoute=path.join(out,'exams/english-practice');
-await mkdir(mockRoute,{recursive:true});
-for(const asset of ['practice.js','practice.css']){
-  await copyFile(path.join(root,'apps/kaala-kitab',asset),path.join(mockRoute,asset));
-}
-const mockPage=mockSource
-  .replace('{{BANK_SRC}}',()=>bankSrc)
-  .replace('{{BANK}}','')
-  .replace('<nav id="mainnav">','<nav id="mainnav"><a href="/exams/">BioSins Exams</a>')
-  .replace('<main>','<main id="main">')
-  .replace('</head>','<link rel="stylesheet" href="/css/editorial-design.css"><script type="module" src="/js/open-library.js"></script><link rel="stylesheet" href="/css/study-canvas.css"><script type="module" src="/js/study-canvas.js"></script></head>')
-  .replace('</head>',`<meta name="robots" content="index, follow"><meta name="description" content="Free English vocabulary mock tests, alphabet-wise practice and performance analysis on BioSins."><meta property="og:site_name" content="BioSins"><meta property="og:title" content="BioSins | English Vocabulary Practice"><meta property="og:description" content="Free English vocabulary mock tests, alphabet-wise practice and performance analysis on BioSins."><meta property="og:type" content="website"><meta property="og:url" content="${origin}/exams/english-practice/"><meta property="og:image" content="${origin}/assets/og-biosins.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="${origin}/exams/english-practice/"></head>`);
-if(mockPage===mockSource)throw new Error('Kaala Kitab navigation insertion failed');
-await writeFile(path.join(mockRoute,'index.html'),mockPage);
-// Keep legacy English practice URLs and saved hashes working; Mbook is the same application and storage.
-const mbookRoute=path.join(out,'exams/general/study/english/mbook');
-await mkdir(mbookRoute,{recursive:true});
-for(const asset of ['practice.js','practice.css']) await copyFile(path.join(root,'apps/kaala-kitab',asset),path.join(mbookRoute,asset));
-const mbookPage=mockPage.replaceAll('English Vocabulary Practice','Mbook').replaceAll(origin+'/exams/english-practice/',origin+'/exams/general/study/english/mbook/').replace('<a href="/exams/">BioSins Exams</a>','<a href="/exams/general/study/english/">English</a>');
-await writeFile(path.join(mbookRoute,'index.html'),mbookPage);
 await copyFile(path.join(out,'404/index.html'),path.join(out,'404.html'));
-await mkdir(path.join(out,'data'),{recursive:true});
 await writeFile(path.join(out,'data/exam-selection.json'),JSON.stringify(buildExamSelection(pages)));
 await writeFile(path.join(out,'data/catalog.json'),JSON.stringify({catalog,levels,exams,categories}));
 await writeFile(path.join(out,'data/csir-pyp-practice-bank.json'),JSON.stringify({taxonomy:csirPracticeTaxonomy,records:csirPracticeRecords,coverage:csirPracticeCoverage,syllabus:csirPracticeSyllabus}));
-await writeFile(path.join(out,'data/kannada-practice-bank.json'),JSON.stringify(kannadaPracticeData()));
-const library=buildLibraryData(pages,csirPracticeRecords,mockBank,examDirectory,releases);
+const library=buildLibraryData(pages,csirPracticeRecords,examDirectory,releases);
 await writeFile(path.join(out,'data/library-index.json'),JSON.stringify(library.index));
 await writeFile(path.join(out,'data/library-questions.json'),JSON.stringify(library.questions));
 if(library.questionShards.csir.length)await writeFile(path.join(out,'data/library-questions-csir.json'),JSON.stringify(library.questionShards.csir));
-if(library.questionShards.english.length)await writeFile(path.join(out,'data/library-questions-english.json'),JSON.stringify(library.questionShards.english));
-if(library.questionShards.other.length)await writeFile(path.join(out,'data/library-questions-other.json'),JSON.stringify(library.questionShards.other));
 await writeFile(path.join(out,'data/library-summary.json'),JSON.stringify(library.summary));
 const sitemapPages=pages.filter(page=>page.indexable);
 let lastmod='';
@@ -116,13 +83,12 @@ await writeFile(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-
 await writeFile(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /saved/\nDisallow: /404/\nDisallow: /offline/\nSitemap: ${origin}/sitemap.xml\n`);
 // Stamp offline service worker with build version hash
 const swSrc=await readFile(path.join(root,'sw.js'),'utf8');
-const swVersion=shortHash(bundles.coreBase+bundles.coreTheme+bankHash);
+const swVersion=shortHash(bundles.coreBase+bundles.coreTheme+String(pages.length));
 await writeFile(path.join(out,'sw.js'),swSrc.replaceAll('__BIOSINS_SW_VERSION__',swVersion));
 // Emit RSS 2.0 feed for published library highlights and tools
 const xmlEsc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const feedItems=[
   ...releases.map(r=>({title:r.label,link:origin+r.path,description:r.detail})),
-  {title:'Bio-Calculators & Study Tools',link:origin+'/tools/',description:'Offline-ready molarity, dilution, Hardy–Weinberg, DNA/RNA Tm, Beer–Lambert, timer, comparison matrix and share cards.'},
   {title:'Biology Research Careers in India',link:origin+'/research-careers/',description:'Directory of 237 Indian biology research institutes and universities.'}
 ];
 const feedDate=/^\d{4}-\d{2}-\d{2}$/.test(lastmod)?new Date(lastmod+'T00:00:00Z').toUTCString():new Date().toUTCString();

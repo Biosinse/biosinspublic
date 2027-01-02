@@ -4,8 +4,8 @@ import { searchRows } from './library-search.mjs';
 const quickItems = [
   { title: 'Bio-Calculators & Study Tools', detail: 'Molarity, Hardy–Weinberg, DNA Tm, Timer, Comparisons', url: '/tools/', kind: 'Tool' },
   { title: 'Daily Review & Study Streak', detail: 'Spaced-repetition flashcards stored on this device', url: '/saved/review/', kind: 'Tool' },
-  { title: 'English Vocabulary Practice', detail: 'Timed SSC/general vocabulary mock tests', url: '/exams/english-practice/', kind: 'Tool' },
   { title: 'CSIR NET Previous-Year Papers', detail: 'Official-key archive and timed practice', url: '/exams/csir-net/life-sciences/previous-year-papers/', kind: 'Archive' },
+  { title: 'Cell Membrane (Interactive Note)', detail: 'Structure, fluidity, FRAP lab & active recall', url: '/academics/undergraduate/cell-biology/cell-membrane/', kind: 'Note' },
   { title: 'Biology Research Careers in India', detail: '237 institutes & universities directory', url: '/research-careers/', kind: 'Directory' }
 ];
 

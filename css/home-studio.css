@@ -28,6 +28,9 @@
 .home-page .studio-portals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;flex:1}
 .home-page .studio-portals .hub-feature{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;isolation:isolate;gap:12px;min-height:285px;padding:clamp(23px,2.7vw,43px);border-radius:28px;position:relative;overflow:hidden}
 .home-page .studio-portals .hub-science{background:radial-gradient(ellipse at 83% 55%,#407658,#184936 55%,#123b2e 95%);color:#f8f5e5;border-color:#315e46}
+.home-page .studio-portals .hub-tools{background:radial-gradient(ellipse at 82% 65%,#2f5e4e,#183d32 68%,#102a22 98%);color:#f4f7ec;border-color:#315e46}
+.home-page .studio-portals .hub-tools .hub-feature-copy{width:100%}
+.home-page .studio-portals .hub-tools .hub-card-exams{width:100%;max-width:44ch}
 .home-page .studio-portals .hub-general{background:radial-gradient(ellipse at 82% 65%,#fff9e4,#ede3cb 68%,#e4d5b4);color:#253d2d;border-color:#d7c5a0}
 .home-page .studio-portals .hub-feature::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-radial-gradient(circle at 82% 60%,transparent 0 28px,currentColor 29px 29.5px,transparent 30px 48px);opacity:.07;mask-image:linear-gradient(90deg,transparent 40%,#000)}
 .home-page .studio-portals .hub-feature-top{position:relative;z-index:1}

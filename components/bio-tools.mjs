@@ -8,7 +8,7 @@ export function bioToolsPage() {
     ${pageIntro({
       eyebrow: 'BioSins Lab & Study Tools',
       title: 'Calculators, timers &amp; <em>comparisons.</em>',
-      description: 'Fast, offline-ready tools for BSc, MSc, CSIR NET, GATE, NEET and general competitive exam preparation. Everything runs privately in your browser.',
+      description: 'Fast, offline-ready tools for BSc, MSc, CSIR NET, GATE XL, CUET and NEET Biology preparation. Everything runs privately in your browser.',
       crumbs: [['Tools']]
     })}
     <div class="bio-tools-tabs" role="tablist" aria-label="Study tools">

@@ -13,10 +13,10 @@ test('homepage places Daily Why immediately after both learning portals',()=>{
  const html=pages.get('/').content;
  const pathStart=html.indexOf('id="paths"');
  const biology=html.indexOf('id="home-biology-title"',pathStart);
- const general=html.indexOf('id="home-general-title"',pathStart);
- const pathEnd=html.indexOf('</section>',general);
+ const tools=html.indexOf('id="home-tools-title"',pathStart);
+ const pathEnd=html.indexOf('</section>',tools);
  const daily=html.indexOf('<section class="dw-home"',pathEnd);
- assert.ok(pathStart>=0&&biology>pathStart&&general>biology&&pathEnd>general&&daily>pathEnd);
+ assert.ok(pathStart>=0&&biology>pathStart&&tools>biology&&pathEnd>tools&&daily>pathEnd);
  assert.equal(html.slice(pathEnd+'</section>'.length,daily).trim(),'');
  assert.equal((html.match(/class="dw-home"/g)||[]).length,1);
 });
