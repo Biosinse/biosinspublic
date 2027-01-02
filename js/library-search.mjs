@@ -1,9 +1,15 @@
 const norm=v=>String(v??'').normalize('NFKC').toLocaleLowerCase();
 const tokens=v=>norm(v).match(/[\p{L}\p{M}\p{N}]+/gu)||[];
 const synonyms={pyp:['previous year','past paper','previous-year'],pyq:['previous year','past paper','previous-year'],csir:['csir'],dna:['deoxyribonucleic acid'],rna:['ribonucleic acid'],mitochondria:['mitochondrion'],signalling:['signaling'],signaling:['signalling']};
+// Keep the count, suggestions and paginated results on the same set of links.
+export function isLibraryDestination(url){
+ return typeof url==='string' && !url.includes('//') &&
+   /^\/(?:academics|exams|explore|tools)\/[a-z0-9/_-]*(?:#[a-z0-9_-]+)?$/i.test(url);
+}
+
 export function searchRows(rows,query){
  const terms=tokens(query), phrase=terms.join(' ');
- const matches=(term,where)=>[term,...(synonyms[term]||[])].some(value=>where.includes(value));
+ const matches=(term,where)=>[term,...(Object.hasOwn(synonyms,term)?synonyms[term]:[])].some(value=>where.includes(value));
  return rows.map(r=>{
    const title=norm(r.title),hay=norm([title,r.detail,r.keywords].join(' '));
    const plainTitle=tokens(title.replace(/^\s*\d+[.)]\s+/u,'')).join(' ');
