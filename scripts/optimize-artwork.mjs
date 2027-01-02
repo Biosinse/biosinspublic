@@ -37,7 +37,7 @@ async function compare(ref,encoded){
 }
 async function encode(input,format,maxBytes){
  const ref=await pixels(input);
- const settings=format==='webp'?[90,95,98]:[65,75,85,95];
+ const settings=format==='webp'?[90,95,98,99]:[65,75,85,95];
  for(const quality of settings){
   const pipe=sharp(input).toColourspace('srgb');
   const data=await (format==='webp'?pipe.webp({quality,alphaQuality:100,smartSubsample:true,effort:5}):pipe.avif({quality,chromaSubsampling:'4:4:4',effort:4})).toBuffer();

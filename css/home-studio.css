@@ -321,3 +321,56 @@ html[data-reading-dark=true] .home-page #main .studio-hero .hub-home-heading>p.h
  .home-page #main .home-principles dl>div{padding-left:10px}
 }
 @media(max-width:380px){.home-page #main .home-principles dl{grid-template-columns:minmax(0,1fr)}}
+
+/* Homepage learning-path cards: Academics and Exam Prep full-bleed artwork. */
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep){
+ background:#102a1d;color:#f8f5e5;border:0;box-shadow:none;
+}
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep)::before{display:none}
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-feature-art{
+ position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;
+}
+.home-page #main .studio-portals .studio-academics-home-artwork,
+.home-page #main .studio-portals .studio-exam-prep-home-artwork{
+ display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease;
+}
+.home-page #main .studio-portals .studio-academics-home-artwork{object-position:72% center}
+.home-page #main .studio-portals .studio-exam-prep-home-artwork{object-position:62% center}
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep):hover :is(.studio-academics-home-artwork,.studio-exam-prep-home-artwork){
+ transform:scale(1.025);
+}
+.home-page #main .studio-portals .hub-academics::after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(8,29,18,.92) 0%,rgba(10,34,21,.82) 40%,rgba(10,34,21,.28) 62%,transparent 84%);
+}
+.home-page #main .studio-portals .hub-exam-prep::after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(13,28,21,.95) 0%,rgba(16,32,24,.88) 42%,rgba(18,34,26,.54) 60%,rgba(18,34,26,.14) 76%,transparent 90%);
+}
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-feature-copy{width:50%;max-width:34ch}
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-card-exams{
+ width:48%;max-width:34ch;color:rgba(248,245,229,.95);opacity:1;text-shadow:0 1px 10px rgba(8,22,15,.5);
+}
+.home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) h3{
+ text-shadow:0 2px 14px rgba(8,22,15,.45);
+}
+@media(max-width:900px){
+ .home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep){justify-content:center}
+ .home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-feature-copy{width:70%}
+ .home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-card-exams{width:68%}
+}
+@media(max-width:680px){
+ .home-page #main .studio-portals .hub-academics::after{
+  background:linear-gradient(90deg,rgba(8,29,18,.92) 0%,rgba(10,34,21,.80) 48%,rgba(10,34,21,.28) 76%,transparent 100%);
+ }
+ .home-page #main .studio-portals .hub-exam-prep::after{
+  background:linear-gradient(90deg,rgba(16,32,24,.94) 0%,rgba(18,35,26,.84) 50%,rgba(18,35,26,.38) 78%,transparent 100%);
+ }
+ .home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-feature-copy{width:72%}
+ .home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep) .hub-card-exams{width:72%}
+}
+@media(prefers-reduced-motion:reduce){
+ .home-page #main .studio-portals .studio-academics-home-artwork,
+ .home-page #main .studio-portals .studio-exam-prep-home-artwork{transition:none}
+ .home-page #main .studio-portals :is(.hub-academics,.hub-exam-prep):hover :is(.studio-academics-home-artwork,.studio-exam-prep-home-artwork){transform:none}
+}

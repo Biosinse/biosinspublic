@@ -4,13 +4,15 @@ import {shell} from '../components/ui.mjs';
 import {premiumHome} from '../components/home.mjs';
 import {makePages} from '../components/pages.mjs';
 
-test('homepage focuses purely on Biology & Life Sciences and Bio-Tools',()=>{
+test('homepage highlights Academics and Exam Prep learning paths',()=>{
  const html=premiumHome();
- const portals=[...html.matchAll(/<a class="hub-feature (hub-science|hub-tools)" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
- assert.deepEqual(portals.map(m=>[m[1],m[2]]),[['hub-science','/biology/'],['hub-tools','/tools/']]);
- assert.match(portals[0][3],/Biology &amp;<br>Life Sciences/);
- assert.match(portals[0][3],/CSIR NET · GATE XL · GATE BT · GATE EY · NEET UG · CUET UG · KCET · SET · KSET/);
- assert.match(portals[1][3],/Bio-Tools &amp;<br>Calculators/);
+ const portals=[...html.matchAll(/<a class="hub-feature (hub-academics|hub-exam-prep)" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+ assert.deepEqual(portals.map(m=>[m[1],m[2]]),[['hub-academics','/academics/'],['hub-exam-prep','/exams/']]);
+ assert.match(portals[0][3],/>Academics<\/h3>/);
+ assert.match(portals[0][3],/Undergraduate · Postgraduate · Advanced/);
+ assert.match(portals[1][3],/>Exam Prep<\/h3>/);
+ assert.match(portals[1][3],/CSIR NET · GATE XL · GATE BT · GATE EY · NEET UG · CUET UG · KCET · SET · KSET/);
+ assert.ok(!html.includes('hub-tools'));
  assert.match(html,/id="my-exams"/);
  assert.match(html,/class="container studio-home"/);
  for(const href of ['/exams/general/','/exams/english-practice/','/subjects/general-kannada/','/subjects/state-gk/'])assert.ok(!html.includes('href="'+href+'"'),href);

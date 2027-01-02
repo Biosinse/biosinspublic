@@ -8,9 +8,11 @@ test('Homepage retains the mission, artwork, search and pathways; exam selection
  assert.match(home,/Education belongs<br><em>to everyone\.<\/em>/);
  assert.match(home,/Free access.*No compulsory registration/);
  assert.match(home,/home-library-query/);
- for(const asset of ['home-artwork-01-option-3.webp','home-artwork-02-dna-aquatic.png'])assert.ok(home.includes(asset),asset);
+ for(const asset of ['home-artwork-01-option-3.webp','artwork-04-academics-ivy-archway.png','artwork-05-competitive-campus.png'])assert.ok(home.includes(asset),asset);
  assert.ok(!home.includes('home-artwork-03-appointment-order.webp'));
- assert.ok(home.includes('href="/tools/"'));
+ assert.ok(home.includes('href="/academics/"'));
+ assert.ok(home.includes('href="/exams/"'));
+ assert.ok(!home.includes('class="hub-feature hub-tools"'));
  assert.ok(!home.includes('/exams/general/'));
  const order=['id="studio-heading"','id="my-exams"','id="paths"','class="dw-home"','id="home-explore-title"','class="home-library-band"','id="home-principles-title"','class="container open-community"'];
  for(let i=1;i<order.length;i++)assert.ok(home.indexOf(order[i])>home.indexOf(order[i-1]),order[i]);

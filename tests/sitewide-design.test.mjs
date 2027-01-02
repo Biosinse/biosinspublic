@@ -19,7 +19,7 @@ test('Universal header stays focused on shared tools while mobile Study targets 
   assert.ok(quick.includes('href="/biology/"'));
  }
  const home=pages.find(p=>p.path==='/').content;
- for(const url of ['/biology/','/tools/'])assert.ok(home.includes('href="'+url+'"'),url);
+ for(const url of ['/academics/','/exams/'])assert.ok(home.includes('href="'+url+'"'),url);
 });
 test('responsive navigation CSS and script share a breakpoint',()=>{
  const css=readFileSync(new URL('../css/premium.css',import.meta.url),'utf8');

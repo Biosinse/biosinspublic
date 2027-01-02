@@ -66,9 +66,10 @@ test('shell emits clean Open Graph, Twitter card and JSON-LD metadata without du
   assert.ok(Array.isArray(subLd) && subLd.some(x => x['@type'] === 'LearningResource') && subLd.some(x => x['@type'] === 'BreadcrumbList'));
 });
 
-test('homepage avoids CLS on biology artwork and lazy-loads hidden Daily Why images', () => {
+test('homepage avoids CLS on learning-path artwork and lazy-loads hidden Daily Why images', () => {
   const home = makePages().find(p => p.path === '/').content;
-  assert.match(home, /class="studio-biology-artwork"[^>]*width="1672"[^>]*height="941"/);
+  assert.match(home, /class="studio-academics-home-artwork"[^>]*width="1672"[^>]*height="941"/);
+  assert.match(home, /class="studio-exam-prep-home-artwork"[^>]*width="1619"[^>]*height="971"/);
   const hiddenBlocks = [...home.matchAll(/<div class="dw-feature"[^>]*hidden>([\s\S]*?)<\/div><div class="dw-feature"|<div class="dw-feature"[^>]*hidden>([\s\S]*?)<\/figure><\/div>/g)];
   for (const m of hiddenBlocks) {
     const block = m[1] || m[2] || '';

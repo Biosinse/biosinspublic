@@ -24,8 +24,8 @@ export function premiumHome(){
   ${examSelectionHome().replace('class="container my-exams"','class="my-exams"')}
   <section class="hub-home-paths studio-paths" id="paths" aria-labelledby="hub-paths-title"><h2 id="hub-paths-title">Choose your learning path.</h2>
    <div class="hub-duo studio-portals">
-    <a class="hub-feature hub-science" href="/biology/" aria-labelledby="home-biology-title"><div class="hub-feature-copy"><h3 id="home-biology-title">Biology &amp;<br>Life Sciences</h3></div><div class="hub-feature-art"><img class="studio-biology-artwork" src="/assets/home-artwork-02-dna-aquatic.png" alt="" width="1672" height="941" decoding="async"></div><p class="hub-card-exams">${scienceExams.join(' · ')}</p></a>
-    <a class="hub-feature hub-tools" href="/tools/" aria-labelledby="home-tools-title"><div class="hub-feature-copy"><h3 id="home-tools-title">Bio-Tools &amp;<br>Calculators</h3></div><p class="hub-card-exams">Molarity · Hardy–Weinberg · DNA Tm · Beer–Lambert · Comparisons · Timer</p></a>
+    <a class="hub-feature hub-academics" href="/academics/" aria-labelledby="home-academics-title"><div class="hub-feature-copy"><h3 id="home-academics-title">Academics</h3></div><div class="hub-feature-art"><img class="studio-academics-home-artwork" src="/assets/artwork-04-academics-ivy-archway.png" alt="" width="1672" height="941" decoding="async"></div><p class="hub-card-exams">Life &amp; Nature · Foundation · School · Senior Secondary · Undergraduate · Postgraduate · Advanced</p></a>
+    <a class="hub-feature hub-exam-prep" href="/exams/" aria-labelledby="home-exam-prep-title"><div class="hub-feature-copy"><h3 id="home-exam-prep-title">Exam Prep</h3></div><div class="hub-feature-art"><img class="studio-exam-prep-home-artwork" src="/assets/artwork-05-competitive-campus.png" alt="" width="1619" height="971" decoding="async"></div><p class="hub-card-exams">${scienceExams.join(' · ')}</p></a>
    </div>
    <div class="open-actions">${button('Biology research careers in India',researchCareersPath,'outline')}${button('Daily review & streak','/saved/review/','outline')}</div>
   </section>

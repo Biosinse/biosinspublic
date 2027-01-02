@@ -53,8 +53,9 @@ test('all generated pages have working local links, assets and fragment targets'
 });
 test('homepage links strictly to Biology pathways without general competitive exams',async()=>{
  const homepage=await readFile(new URL('index.html',root),'utf8');
- assert.match(homepage,/class="hub-feature hub-science" href="\/biology\/"/);
- assert.match(homepage,/class="hub-feature hub-tools" href="\/tools\/"/);
+ assert.match(homepage,/class="hub-feature hub-academics" href="\/academics\/"/);
+ assert.match(homepage,/class="hub-feature hub-exam-prep" href="\/exams\/"/);
+ assert.doesNotMatch(homepage,/class="hub-feature hub-tools"/);
  assert.doesNotMatch(homepage,/href="\/exams\/general\/"|href="\/exams\/english-practice\/"|href="\/subjects\/general-kannada\/"/);
  const biology=await readFile(new URL("biology/index.html",root),"utf8");
  for(const route of ["/academics/","/exams/","/explore/"])assert.ok(biology.includes('class="hub-item biology-pathway-card" href="'+route+'"'),route);
