@@ -7,7 +7,7 @@ import {
   calcHardyWeinberg, analyzeSequence, calcBeerLambert,
   calcAgeAndCountdown, comparisonTopics
 } from '../js/bio-tools-model.mjs';
-import { scheduleCard, recordActivity, computeStreak, sanitiseDeck, DAY_MS } from '../js/review-model.mjs';
+import { scheduleCard, recordActivity, computeStreak, sanitiseDeck, sanitiseActivity, DAY_MS } from '../js/review-model.mjs';
 
 const root = new URL('../', import.meta.url);
 
@@ -31,6 +31,14 @@ test('bio-tools calculations are mathematically accurate and reject invalid inpu
 
   const hwDev = calcHardyWeinberg({ aa: 80, ab: 10, bb: 10 });
   assert.equal(hwDev.inEquilibrium, false);
+
+  const hwMono = calcHardyWeinberg({ aa: 50, ab: 0, bb: 0 });
+  assert.equal(hwMono.chiSquare, null);
+  assert.equal(hwMono.inEquilibrium, null);
+
+  const beerZero = calcBeerLambert({ absorbance: 0, epsilon: 6600, pathCm: 1, concentrationM: '' });
+  assert.equal(beerZero.solved, 'concentrationM');
+  assert.equal(beerZero.value, 0);
 
   const seq = analyzeSequence('atgcgatc', false);
   assert.equal(seq.length, 8);
@@ -84,6 +92,14 @@ test('spaced-repetition scheduler, streaks and deck sanitizer behave safely', ()
   const clean = sanitiseDeck([{ id: 'ok', front: '  Hi ', back: ' There ' }, { bad: true }, null]);
   assert.equal(clean.length, 1);
   assert.equal(clean[0].front, 'Hi');
+
+  const unchanged = scheduleCard(base, 'invalid-grade', t0);
+  assert.deepEqual(unchanged, base);
+
+  assert.deepEqual(
+    sanitiseActivity({ '2027-01-02': 3.9, '2027-01-01': -2, 'bad-key': 5, '2026-12-30': NaN, '2026-12-29': '4' }),
+    { '2027-01-02': 3, '2026-12-29': 4 }
+  );
 });
 
 test('PWA manifest, service worker, RSS feed, routes and contributing kit exist after build', async () => {

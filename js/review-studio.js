@@ -1,18 +1,27 @@
-import { dateKey, scheduleCard, recordActivity, computeStreak, sanitiseDeck, starterCards } from './review-model.mjs';
+import { dateKey, scheduleCard, recordActivity, computeStreak, sanitiseDeck, sanitiseActivity, starterCards } from './review-model.mjs';
 
 const KEY_DECK = 'biosins.srs.deck.v1';
 const KEY_ACTIVITY = 'biosins.srs.activity.v1';
 
 const loadJson = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k) || 'null') ?? fallback; } catch { return fallback; } };
-const saveJson = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let storageWarned = false;
+const saveJson = (k, v) => {
+  try { localStorage.setItem(k, JSON.stringify(v)); }
+  catch {
+    const el = document.querySelector('[data-rev-status]');
+    if (!storageWarned && el) {
+      storageWarned = true;
+      el.textContent = 'Browser storage is unavailable or full — reviews will only last for this session.';
+    }
+  }
+};
 
 let deck = sanitiseDeck(loadJson(KEY_DECK, null));
 if (!deck.length) {
   deck = sanitiseDeck(starterCards.map(c => ({ ...c, reps: 0, intervalDays: 0, ease: 2.5, dueAt: 0, lastReviewedAt: 0 })));
   saveJson(KEY_DECK, deck);
 }
-let activity = loadJson(KEY_ACTIVITY, {});
-if (!activity || typeof activity !== 'object') activity = {};
+let activity = sanitiseActivity(loadJson(KEY_ACTIVITY, {}));
 
 const dueEl = document.querySelector('[data-rev-due]');
 const todayEl = document.querySelector('[data-rev-today]');
@@ -111,11 +120,24 @@ if (cardEl) {
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); }
   });
   document.addEventListener('keydown', e => {
-    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+    if (['INPUT', 'TEXTAREA', 'SELECT', 'BUTTON', 'A'].includes(document.activeElement?.tagName)) return;
     if (e.key === ' ' && current && !showingAnswer) { e.preventDefault(); flip(); }
     if (showingAnswer && e.key === '1') grade('again');
     if (showingAnswer && e.key === '2') grade('good');
     if (showingAnswer && e.key === '3') grade('easy');
+  });
+  window.addEventListener('storage', e => {
+    if (e.key === KEY_DECK || e.key === null) {
+      const next = sanitiseDeck(loadJson(KEY_DECK, null));
+      if (next.length) deck = next;
+    }
+    if (e.key === KEY_ACTIVITY || e.key === null) {
+      activity = sanitiseActivity(loadJson(KEY_ACTIVITY, {}));
+    }
+    if (e.key === KEY_DECK || e.key === KEY_ACTIVITY || e.key === null) {
+      renderStats();
+      showCurrent();
+    }
   });
   document.querySelectorAll('[data-rev-grade]').forEach(btn => btn.addEventListener('click', () => grade(btn.dataset.revGrade)));
 

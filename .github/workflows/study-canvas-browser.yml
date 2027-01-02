@@ -6,6 +6,8 @@ on:
       - 'css/study-canvas.css'
       - 'scripts/study-canvas-browser-qa.mjs'
       - '.github/workflows/study-canvas-browser.yml'
+permissions:
+  contents: read
 jobs:
   browser:
     runs-on: ubuntu-latest

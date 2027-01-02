@@ -12,7 +12,7 @@ test('personal exam catalogue offers Biology & Life Sciences exams with real des
  assert.ok(!JSON.stringify(tree).includes('/exams/general/'));
  const home=pages.find(p=>p.path==='/');
  assert.ok(home.content.indexOf('id="my-exams"')>home.content.indexOf('id="studio-heading"'));
- assert.ok(home.content.indexOf('id="my-exams"')<home.content.indexOf('id="home-tools-title"'));
+ assert.ok(home.content.indexOf('id="my-exams"')<home.content.indexOf('id="home-exam-prep-title"'));
  assert.ok(home.scripts.includes('/js/exam-selection.js'));
  assert.doesNotMatch(home.content,/data-workspace-recent|data-workspace-favourites|data-continue/);
 });

@@ -89,10 +89,10 @@ jobs:
         if: steps.scope.outputs.scope == 'one-liners'
         run: node --test tests/csir-one-liners.test.mjs tests/one-liner-validation-scope.test.mjs
       - if: steps.scope.outputs.scope == 'general-study'
-        run: node --test tests/general-study-artwork.test.mjs
+        run: node --test tests/card-visuals.test.mjs
       - name: Verify directory card artwork and decoration
         if: steps.scope.outputs.scope == 'directory-list'
-        run: node --test tests/ssc-card-artwork.test.mjs tests/general-study-artwork.test.mjs tests/card-visuals.test.mjs
+        run: node --test tests/card-visuals.test.mjs
       - name: Verify homepage and exam selector
         if: steps.scope.outputs.scope == 'homepage'
         run: node --test tests/homepage-refinement.test.mjs tests/exam-selection.test.mjs

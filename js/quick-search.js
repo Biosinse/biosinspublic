@@ -32,13 +32,22 @@ function ensureDialog() {
   const input = dialog.querySelector('.qs-input');
   const list = dialog.querySelector('.qs-list');
 
-  const draw = () => {
+  const draw = (notice = '') => {
     list.replaceChildren();
+    let activeId = '';
+    if (notice) {
+      const info = document.createElement('li');
+      info.className = 'qs-empty';
+      info.textContent = notice;
+      list.append(info);
+    }
     results.slice(0, 12).forEach((item, i) => {
       if (!/^\/[a-z0-9/_#?=-]*$/i.test(item.url) || item.url.includes('//')) return;
       const li = document.createElement('li');
+      li.id = `qs-opt-${i}`;
       li.setAttribute('role', 'option');
       li.setAttribute('aria-selected', String(i === activeIdx));
+      if (i === activeIdx) activeId = li.id;
       const a = document.createElement('a');
       a.href = item.url;
       const title = document.createElement('strong');
@@ -50,7 +59,9 @@ function ensureDialog() {
       li.append(a);
       list.append(li);
     });
-    if (!results.length) {
+    if (activeId) input.setAttribute('aria-activedescendant', activeId);
+    else input.removeAttribute('aria-activedescendant');
+    if (!results.length && !notice) {
       const empty = document.createElement('li');
       empty.className = 'qs-empty';
       empty.textContent = 'No matching pages found.';
@@ -59,7 +70,9 @@ function ensureDialog() {
   };
 
   let timer;
+  let searchSeq = 0;
   const runSearch = async () => {
+    const seq = ++searchSeq;
     const q = input.value.trim();
     if (!q) {
       results = quickItems;
@@ -67,20 +80,31 @@ function ensureDialog() {
       draw();
       return;
     }
+    let failed = false;
     try {
-      const rows = await (indexPromise ??= fetch('/data/library-index.json').then(r => r.ok ? r.json() : []).catch(() => { indexPromise = null; return []; }));
+      const rows = await (indexPromise ??= fetch('/data/library-index.json').then(r => {
+        if (!r.ok) throw Error('Unavailable');
+        return r.json();
+      }).catch(() => {
+        indexPromise = null;
+        failed = true;
+        return [];
+      }));
+      if (seq !== searchSeq) return;
       results = [...searchRows(quickItems, q), ...searchRows(rows, q)];
       const seen = new Set();
       results = results.filter(r => { if (seen.has(r.url)) return false; seen.add(r.url); return true; });
       activeIdx = 0;
-      draw();
+      draw(failed ? 'Full library index unavailable — showing quick links.' : '');
     } catch {
+      if (seq !== searchSeq) return;
       results = searchRows(quickItems, q);
-      draw();
+      activeIdx = 0;
+      draw('Full library index unavailable — showing quick links.');
     }
   };
 
-  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(runSearch, 100); });
+  input.addEventListener('input', () => { searchSeq++; clearTimeout(timer); timer = setTimeout(runSearch, 100); });
   input.addEventListener('keydown', e => {
     const max = Math.min(results.length, 12);
     if (e.key === 'ArrowDown' && max > 0) { e.preventDefault(); activeIdx = (activeIdx + 1) % max; draw(); }

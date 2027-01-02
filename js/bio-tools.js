@@ -20,6 +20,8 @@ if (tabs.length) {
       const i = tabs.indexOf(tab);
       if (e.key === 'ArrowRight') { e.preventDefault(); const n = tabs[(i + 1) % tabs.length]; n.focus(); selectTab(n.dataset.toolTab); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); const n = tabs[(i - 1 + tabs.length) % tabs.length]; n.focus(); selectTab(n.dataset.toolTab); }
+      if (e.key === 'Home') { e.preventDefault(); tabs[0].focus(); selectTab(tabs[0].dataset.toolTab); }
+      if (e.key === 'End') { e.preventDefault(); tabs[tabs.length - 1].focus(); selectTab(tabs[tabs.length - 1].dataset.toolTab); }
     });
   }
   const initial = location.hash.slice(1);
@@ -62,14 +64,17 @@ bindCalc('beer', (f, out) => {
 bindCalc('seq', (f, out) => {
   const r = analyzeSequence(formVal(f, 'sequence'), f.elements.isRna.checked);
   if (!r) { out.textContent = 'Enter A, C, G, T (or U) bases.'; return; }
-  out.innerHTML = `<strong>Length:</strong> ${r.length} nt · <strong>GC:</strong> ${esc(fmt(r.gc, 1))}% · <strong>Approx. T<sub>m</sub>:</strong> ${esc(fmt(r.tmC, 1))} °C<br><strong>Approx. MW:</strong> ${esc(fmt(r.ssMw / 1000, 2))} kDa (ss) / ${esc(fmt(r.dsMw / 1000, 2))} kDa (ds)<br><strong>Rev. complement (5′→3′):</strong> <code class="tool-code">${esc(r.reverseComplement)}</code>`;
+  const tmNote = r.isRna ? ' (DNA-oligo approx.; RNA duplexes differ)' : r.length <= 14 ? ' (Wallace rule)' : ' (salt-adjusted approx.)';
+  out.innerHTML = `<strong>Length:</strong> ${r.length} nt · <strong>GC:</strong> ${esc(fmt(r.gc, 1))}% · <strong>Approx. T<sub>m</sub>:</strong> ${esc(fmt(r.tmC, 1))} °C${tmNote}<br><strong>Approx. MW (5′-phosphate basis):</strong> ${esc(fmt(r.ssMw / 1000, 2))} kDa (ss) / ${esc(fmt(r.dsMw / 1000, 2))} kDa (ds)<br><strong>Rev. complement (5′→3′):</strong> <code class="tool-code">${esc(r.reverseComplement)}</code>`;
 });
 
 bindCalc('hw', (f, out) => {
   const r = calcHardyWeinberg({ aa: formVal(f, 'aa'), ab: formVal(f, 'ab'), bb: formVal(f, 'bb') });
   if (!r) { out.textContent = 'Enter non-negative counts with total > 0.'; return; }
-  const eq = r.inEquilibrium === null ? 'χ² undefined' : `${r.inEquilibrium ? 'Consistent with HWE' : 'Significant deviation from HWE'} (χ² = ${fmt(r.chiSquare, 3)})`;
-  out.innerHTML = `<strong>N = ${r.total}</strong> · p = <strong>${esc(fmt(r.p, 4))}</strong> · q = <strong>${esc(fmt(r.q, 4))}</strong><br>Expected: AA ${esc(fmt(r.expAA, 2))} · Aa ${esc(fmt(r.expAB, 2))} · aa ${esc(fmt(r.expBB, 2))}<br><strong>${esc(eq)}</strong>`;
+  const eq = r.inEquilibrium === null ? 'χ² undefined (monomorphic or zero expected class)' : `${r.inEquilibrium ? 'Consistent with HWE' : 'Significant deviation from HWE'} (χ² = ${fmt(r.chiSquare, 3)}, df = 1, α = 0.05)`;
+  const smallExpected = Math.min(r.expAA, r.expAB, r.expBB) < 5;
+  const caution = smallExpected && r.chiSquare !== null ? '<br><em>Note: an expected class is &lt; 5; Pearson χ² is approximate — prefer an exact HWE test.</em>' : '';
+  out.innerHTML = `<strong>N = ${r.total}</strong> · p = <strong>${esc(fmt(r.p, 4))}</strong> · q = <strong>${esc(fmt(r.q, 4))}</strong><br>Expected: AA ${esc(fmt(r.expAA, 2))} · Aa ${esc(fmt(r.expAB, 2))} · aa ${esc(fmt(r.expBB, 2))}<br><strong>${esc(eq)}</strong>${caution}`;
 });
 
 bindCalc('age', (f, out) => {

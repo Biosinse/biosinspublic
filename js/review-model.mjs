@@ -11,6 +11,7 @@ export function dateKey(now = new Date()) {
 
 export function scheduleCard(card, grade, nowMs = Date.now()) {
   // grade: 'again' | 'good' | 'easy'
+  if (!['again', 'good', 'easy'].includes(grade)) return { ...card };
   const prevReps = Number.isInteger(card?.reps) && card.reps >= 0 ? card.reps : 0;
   const prevInterval = Number.isFinite(card?.intervalDays) && card.intervalDays >= 0 ? card.intervalDays : 0;
   const prevEase = Number.isFinite(card?.ease) && card.ease >= 1.3 ? card.ease : 2.5;
@@ -59,6 +60,17 @@ export function computeStreak(activityMap, now = new Date()) {
     cursor.setDate(cursor.getDate() - 1);
   }
   return streak;
+}
+
+export function sanitiseActivity(raw) {
+  const out = {};
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  for (const [k, v] of Object.entries(raw)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(k)) continue;
+    const n = Number(v);
+    if (Number.isFinite(n) && n > 0) out[k] = Math.floor(n);
+  }
+  return out;
 }
 
 export function sanitiseDeck(raw) {

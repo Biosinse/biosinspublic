@@ -9,7 +9,7 @@ const dedupeTokens=(v,maxLen=1800)=>{
  return out.join(' ');
 };
 const searchableText=v=>dedupeTokens(String(v??'').replace(/<(?:script|style|svg)\b[^>]*>[\s\S]*?<\/(?:script|style|svg)>/gi,' '));
-const studyPath=p=>/^\/(academics|exams|explore|tools)\//.test(p);
+const studyPath=p=>/^\/(academics|exams|explore|tools|research-careers)\//.test(p);
 export function buildLibraryData(pages,csir,examDirectory,releases){
  const map=new Map(pages.map(p=>[p.path,p]));
  const index=pages.filter(p=>studyPath(p.path)&&!p.libraryHidden&&!p.content?.includes('class="preparation-banner"')&&!(/^\/exams\/csir-net\/life-sciences\/unit-\d+\/quick-revision\/$/.test(p.path))).map(p=>({url:p.path,title:clean(p.title),detail:clean(p.description),kind:p.indexable?'Study resource':'Pathway or outline',keywords:p.path.replace(/[-/]/g,' ')+((p.indexable||p.focusDirectory)&&!p.path.includes('/previous-year-papers/')?' '+searchableText(p.content):'')}));
