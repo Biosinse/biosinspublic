@@ -56,11 +56,11 @@ async function buildCssBundle(name,files){
   await writeFile(path.join(bundleDir,fileName),combined);
   return '/assets/bundles/'+fileName;
 }
-const landingPaths=new Set(['/','/biology/','/exams/','/exams/general/','/about/','/support/','/privacy/','/terms/','/accessibility/','/updates/','/contribute/','/account/','/research-careers/','/search/','/library/','/saved/','/saved/analytics/','/404/']);
+const landingPaths=new Set(['/','/biology/','/exams/','/exams/general/','/about/','/support/','/privacy/','/terms/','/accessibility/','/updates/','/contribute/','/account/','/research-careers/','/search/','/library/','/saved/','/saved/analytics/','/saved/review/','/tools/','/offline/','/404/']);
 const bundles={
   coreBase:await buildCssBundle('core-base',['site.css','premium.css','open-library.css']),
-  coreTheme:await buildCssBundle('core-theme',['navigation-cards.css','reading-theme.css','editorial-design.css','content-reading-contrast.css']),
-  readingTools:await buildCssBundle('reading-tools',['study-canvas.css','reading-navigation.css','reading-outline.css','study-index.css'])
+  coreTheme:await buildCssBundle('core-theme',['navigation-cards.css','reading-theme.css','editorial-design.css','content-reading-contrast.css','quick-search.css','print.css']),
+  readingTools:await buildCssBundle('reading-tools',['study-canvas.css','reading-navigation.css','reading-outline.css','study-index.css','reading-aids.css'])
 };
 const pages=makePages();
 for(const page of pages){const directory=path.join(out,page.path);await mkdir(directory,{recursive:true});await writeFile(path.join(directory,'index.html'),shell({...page,origin,bundles,includeReadingTools:!landingPaths.has(page.path)}));}
@@ -110,6 +110,19 @@ let lastmod='';
 try{lastmod=process.env.SOURCE_DATE_EPOCH?new Date(Number(process.env.SOURCE_DATE_EPOCH)*1000).toISOString().slice(0,10):execFileSync('git',['log','-1','--format=%cs'],{cwd:root,encoding:'utf8'}).trim();}catch{}
 const lastmodTag=/^\d{4}-\d{2}-\d{2}$/.test(lastmod)?`<lastmod>${lastmod}</lastmod>`:'';
 await writeFile(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+sitemapPages.map(page=>`  <url><loc>${origin+page.path}</loc>${lastmodTag}</url>`).join('\n')+'\n</urlset>\n');
-await writeFile(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /saved/\nDisallow: /404/\nSitemap: ${origin}/sitemap.xml\n`);
+await writeFile(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /saved/\nDisallow: /404/\nDisallow: /offline/\nSitemap: ${origin}/sitemap.xml\n`);
+// Stamp offline service worker with build version hash
+const swSrc=await readFile(path.join(root,'sw.js'),'utf8');
+const swVersion=shortHash(bundles.coreBase+bundles.coreTheme+bankHash);
+await writeFile(path.join(out,'sw.js'),swSrc.replaceAll('__BIOSINS_SW_VERSION__',swVersion));
+// Emit RSS 2.0 feed for published library highlights and tools
+const xmlEsc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+const feedItems=[
+  ...releases.map(r=>({title:r.label,link:origin+r.path,description:r.detail})),
+  {title:'Bio-Calculators & Study Tools',link:origin+'/tools/',description:'Offline-ready molarity, dilution, Hardy–Weinberg, DNA/RNA Tm, Beer–Lambert, timer, comparison matrix and share cards.'},
+  {title:'Biology Research Careers in India',link:origin+'/research-careers/',description:'Directory of 237 Indian biology research institutes and universities.'}
+];
+const feedDate=/^\d{4}-\d{2}-\d{2}$/.test(lastmod)?new Date(lastmod+'T00:00:00Z').toUTCString():new Date().toUTCString();
+await writeFile(path.join(out,'feed.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n  <title>BioSins — Library Updates</title>\n  <link>${xmlEsc(origin+'/')}</link>\n  <description>Free, notes-first Biology and competitive exam learning updates.</description>\n  <language>en-in</language>\n  <lastBuildDate>${feedDate}</lastBuildDate>\n  <atom:link href="${xmlEsc(origin+'/feed.xml')}" rel="self" type="application/rss+xml"/>\n${feedItems.map(it=>`  <item><title>${xmlEsc(it.title)}</title><link>${xmlEsc(it.link)}</link><guid isPermaLink="true">${xmlEsc(it.link)}</guid><description>${xmlEsc(it.description)}</description></item>`).join('\n')}\n</channel>\n</rss>\n`);
 await writeFile(path.join(out,'_headers'),`/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://media.biosins.com; connect-src 'self'; media-src 'self' https://media.biosins.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\n/media-optimized/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/bundles/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/*\n  Cache-Control: public, max-age=604800, stale-while-revalidate=86400\n`);
 console.log(JSON.stringify({pages:pages.length,referenceConcepts:new Set(catalog.map(item=>item.conceptId)).size,output:out}));

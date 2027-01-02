@@ -1,0 +1,65 @@
+/* Clean print and Save-as-PDF styles across BioSins study notes and tools. */
+@media print {
+  @page { margin: 14mm 12mm; }
+  html, body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
+  }
+  .site-header,
+  .mobile-nav,
+  .mobile-quick-nav,
+  .theme-floater,
+  .reading-progress-bar,
+  .reading-focus-widget,
+  .quick-search-dialog,
+  .back-to-top,
+  .study-canvas-launcher,
+  .toast,
+  .skip-link,
+  .section-copy-link,
+  .reading-preferences,
+  .note-actions,
+  .bio-tools-tabs,
+  .no-print {
+    display: none !important;
+  }
+  .site-footer {
+    padding: 12pt 0 0 !important;
+    border-top: 1px solid #cccccc !important;
+    background: #ffffff !important;
+    color: #333333 !important;
+  }
+  main#main {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  figure, table, .lab, .practice-question, .tool-panel, .comparison-matrix-wrap {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  h1, h2, h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+    color: #111111 !important;
+  }
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8.5pt;
+    color: #444444;
+    word-break: break-word;
+  }
+  .container {
+    width: 100% !important;
+    max-width: none !important;
+    padding-inline: 0 !important;
+  }
+  .breadcrumbs {
+    font-size: 9pt;
+    color: #555555;
+    margin-bottom: 8pt;
+  }
+}

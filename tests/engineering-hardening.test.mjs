@@ -63,7 +63,7 @@ test('shell emits clean Open Graph, Twitter card and JSON-LD metadata without du
   assert.match(subHtml, /<meta property="og:title" content="Cell membrane · BioSins">/);
   assert.doesNotMatch(subHtml, /rel="preload" as="image"/);
   const subLd = JSON.parse(subHtml.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
-  assert.equal(subLd['@type'], 'WebPage');
+  assert.ok(Array.isArray(subLd) && subLd.some(x => x['@type'] === 'LearningResource') && subLd.some(x => x['@type'] === 'BreadcrumbList'));
 });
 
 test('homepage avoids CLS on biology artwork and lazy-loads hidden Daily Why images', () => {

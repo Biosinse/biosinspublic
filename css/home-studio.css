@@ -158,7 +158,7 @@ html[data-reading-dark=true] .home-page .studio-portals .hub-general:has(.studio
 }
 .home-page .studio-portals .hub-general:has(.studio-general-artwork)::after{
  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
- background:linear-gradient(90deg,rgba(5,35,20,.88),rgba(5,35,20,.84) 40%,rgba(5,35,20,.46) 58%,transparent 76%);
+ background:linear-gradient(90deg,rgba(5,35,20,.90),rgba(5,35,20,.86) 46%,rgba(5,35,20,.54) 64%,transparent 82%);
 }
 .home-page .studio-portals .hub-general:has(.studio-general-artwork) .hub-feature-copy{width:46%;margin:0;max-width:none}
 .home-page .studio-portals .hub-general:has(.studio-general-artwork) h3{

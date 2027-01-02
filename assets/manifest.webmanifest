@@ -1,0 +1,53 @@
+{
+  "name": "BioSins — Free Biology & Competitive Exam Learning",
+  "short_name": "BioSins",
+  "description": "Free, notes-first education for Biology, Life Sciences, and general competitive examinations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf9f5",
+  "theme_color": "#163d32",
+  "lang": "en-IN",
+  "categories": ["education", "reference"],
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/og-biosins.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search Library",
+      "short_name": "Library",
+      "url": "/library/",
+      "description": "Search notes, exams and reviewed questions"
+    },
+    {
+      "name": "Bio-Calculators & Tools",
+      "short_name": "Tools",
+      "url": "/tools/",
+      "description": "Molarity, Hardy-Weinberg, DNA Tm, Timer & Comparisons"
+    },
+    {
+      "name": "Daily Review",
+      "short_name": "Review",
+      "url": "/saved/review/",
+      "description": "Spaced-repetition flashcards and study streak"
+    },
+    {
+      "name": "English Practice",
+      "short_name": "English",
+      "url": "/exams/english-practice/",
+      "description": "Timed vocabulary mock tests"
+    }
+  ]
+}
